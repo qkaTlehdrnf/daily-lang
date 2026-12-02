@@ -192,3 +192,22 @@ button:disabled { opacity: .45; cursor: default; }
 .bar-col { display: grid; grid-template-rows: auto 1fr auto; height: 100%; text-align: center; align-items: end; }
 .bar { background: var(--line); border-radius: 6px 6px 2px 2px; min-height: 4px; width: 70%; justify-self: center; }
 .bar.hit { background: var(--gold); }
+
+/* v0.3 추가 */
+.level-head { display: flex; align-items: center; gap: 10px; color: var(--muted); font-weight: 800; letter-spacing: 1px; }
+.level-head::before, .level-head::after { content: ""; flex: 1; height: 2px; background: var(--line); }
+.stale { background: #fff8ee; color: var(--accent); border: none; border-radius: 99px; padding: 6px 12px; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 rgba(0,0,0,.15); }
+.hint.left { text-align: left; }
+.tok { position: relative; border-bottom: 1px dotted var(--muted); cursor: pointer; }
+.gloss { position: absolute; left: 0; top: 120%; z-index: 15; white-space: nowrap; background: var(--ink); color: var(--bg); font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 14px; padding: 6px 10px; border-radius: 10px; animation: fade .15s; }
+.gloss .py { color: var(--gold); }
+.type-input { font: inherit; font-size: 22px; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: var(--ink); width: 100%; text-align: center; }
+.type-input:focus { outline: none; border-color: var(--accent); }
+.type-input.correct { border-color: var(--good); background: var(--good-soft); }
+.type-input.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.mic { width: 96px; height: 96px; border-radius: 50%; border: none; background: var(--accent); color: #fff; font-size: 40px; box-shadow: 0 5px 0 var(--accent-dark); }
+.mic.on { animation: pulse 1s infinite; }
+.pad { border: 2px dashed var(--line); border-radius: 14px; background:
+  linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat,
+  linear-gradient(var(--line), var(--line)) center / 1px 100% no-repeat; touch-action: none; }
+.pad.on { border-color: var(--accent); border-style: solid; }

@@ -1,29 +1,50 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.2.0';
+const APP_VERSION = '0.3.0';
 const STORE_KEY = 'daily-lang:v2';
-// 간격 반복: 상자 번호가 오를수록 다음 복습까지의 날짜가 길어집니다.
-const INTERVALS = [0, 1, 2, 4, 8, 16, 32, 60];
-const KNOWN_BOX = 5;
-const LESSONS_PER_UNIT = 5;
+const SCHEMA = 3;
+const TARGET_RECALL = 0.9;   // 기억할 확률이 90%로 떨어질 즈음 복습
+const KNOWN_STABILITY = 21;  // 기억 안정도가 3주를 넘으면 "외움"
 
 const $app = document.getElementById('app');
 
 /* ================= 저장 ================= */
 const defaultState = () => ({
-  settings: { lang: 'zh', dailyGoal: 20, sound: true, autoSpeak: true },
-  langs: {},           // { [lang]: { words: {id: srs}, lessons: {key: {stars, plays}} } }
+  schema: SCHEMA,
+  settings: { lang: 'zh', dailyGoal: 20, sound: true, autoSpeak: true, speaking: true },
+  langs: {},           // { [lang]: { words: {id: memory}, lessons: {key: {stars, plays}} } }
   streak: { count: 0, last: null, best: 0 },
-  xp: { total: 0, days: {} },  // days: { [date]: xp }
+  xp: { total: 0, days: {} },
 });
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem(STORE_KEY));
     if (!s) return defaultState();
     const d = defaultState();
-    return { ...d, ...s, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
+    const st = { ...d, ...s, schema: s.schema || 2, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
+    return migrate(st);
   } catch (e) { return defaultState(); }
+}
+// v0.2 (상자 방식, 단원당 레슨 5개) → v0.3 (기억 안정도 방식, 단원당 레슨 6개)
+function migrate(st) {
+  if ((st.schema || 2) >= SCHEMA) return st;
+  const OLD = [0, 1, 2, 4, 8, 16, 32, 60];
+  for (const l of Object.values(st.langs || {})) {
+    for (const [id, c] of Object.entries(l.words || {})) {
+      if (c.s != null) continue;
+      const s = Math.max(0.5, OLD[c.box] || 0.5);
+      l.words[id] = { s, d: 5, last: addDays(c.due, -Math.max(1, Math.round(s))), due: c.due, reps: (c.right || 0) + (c.wrong || 0), lapses: c.wrong || 0 };
+    }
+    const lessons = {};
+    for (const [k, v] of Object.entries(l.lessons || {})) {
+      const [u, i] = k.split('-').map(Number);
+      lessons[`${u}-${i >= 3 ? i + 1 : i}`] = v;
+    }
+    l.lessons = lessons;
+  }
+  st.schema = SCHEMA;
+  return st;
 }
 let state = load();
 function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
@@ -38,47 +59,99 @@ function dayKey(d = new Date()) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 function addDays(key, n) { const [y, m, d] = key.split('-').map(Number); return dayKey(new Date(y, m - 1, d + n)); }
+function daysBetween(a, b) { const p = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); }; return Math.round((p(b) - p(a)) / 864e5); }
 const todayXp = () => state.xp.days[dayKey()] || 0;
 function currentStreak() {
   const t = dayKey();
   return (state.streak.last === t || state.streak.last === addDays(t, -1)) ? state.streak.count : 0;
 }
 
+/* ================= 기억 모델 =================
+   FSRS(Ye 등, 2022)의 망각 곡선을 단순화했습니다.
+   R(t) = (1 + t / (9·S))^-1  → S일이 지나면 기억할 확률이 90%가 됩니다.
+   잊기 직전에 맞힐수록(R이 낮을수록) 안정도 S가 크게 늘어납니다(간격 효과). */
+function recall(c, today = dayKey()) {
+  const t = Math.max(0, daysBetween(c.last, today));
+  return Math.pow(1 + t / (9 * c.s), -1);
+}
+function updateMemory(c, ok, today) {
+  if (!c) {
+    // 처음 배운 날: 한 번에 맞혔으면 2일, 헷갈렸으면 내일 다시
+    c = { s: ok ? 2 : 0.6, d: ok ? 5 : 6.5, last: today, reps: 1, lapses: ok ? 0 : 1 };
+  } else {
+    const R = recall(c, today);
+    if (ok) {
+      const growth = Math.exp(1.0) * (11 - c.d) * Math.pow(c.s, -0.1) * (Math.exp(1.0 * (1 - R)) - 1);
+      c.s = Math.min(365, c.s * (1 + Math.max(0.25, growth)));
+      c.d = Math.max(1, c.d - 0.3);
+    } else {
+      c.s = Math.max(0.5, Math.min(10, c.s * 0.2));  // 잊었으면 곧 다시 보도록
+      c.d = Math.min(10, c.d + 1.5);
+      c.lapses++;
+    }
+    c.reps++;
+    c.last = today;
+  }
+  c.due = addDays(today, Math.max(1, Math.round(c.s)));
+  return c;
+}
+
 /* ================= 언어 데이터 ================= */
-let languages = [], lang = null, words = [], units = [], lexicon = new Set();
+let languages = [], lang = null, words = [], units = [], lexicon = new Map();
+
+function parseCourse(text, level) {
+  const out = { units: [], words: [] };
+  let cur = null;
+  for (const raw of text.split('\n')) {
+    const line = raw.replace(/\r$/, '');
+    if (!line.trim()) continue;
+    if (line.startsWith('## ')) {
+      const parts = line.slice(3).trim().split(/\s+/);
+      const emoji = parts.length > 1 && !/[\p{L}\p{N}]/u.test(parts[parts.length - 1]) ? parts.pop() : '📘';
+      cur = { title: parts.join(' '), emoji, level, words: [] };
+      out.units.push(cur);
+      continue;
+    }
+    if (line.startsWith('#')) continue;
+    const [word, reading, meaning, ex, exReading, exMeaning] = line.split('\t');
+    const w = { id: word, word, reading, meaning, ex, exReading, exMeaning, level };
+    if (!cur) { cur = { title: level, emoji: '📘', level, words: [] }; out.units.push(cur); }
+    cur.words.push(w); out.words.push(w);
+  }
+  return out;
+}
 
 async function loadLanguage() {
   languages = await (await fetch('languages/index.json')).json();
   lang = languages.find(l => l.code === state.settings.lang) || languages[0];
   state.settings.lang = lang.code;
-  const tsv = await (await fetch(lang.words)).text();
-  words = tsv.split('\n').filter(l => l.trim() && !l.startsWith('#')).map(line => {
-    const [word, reading, meaning, ex, exReading, exMeaning] = line.split('\t');
-    return { id: word, word, reading, meaning, ex, exReading, exMeaning };
-  });
-  lexicon = new Set(words.map(w => w.word));
+  const parts = await Promise.all(lang.courses.map(async c => parseCourse(await (await fetch(c.file)).text(), c.level)));
+  words = parts.flatMap(p => p.words);
+  units = parts.flatMap(p => p.units).map((u, i) => ({ ...u, index: i }));
+  lexicon = new Map(words.map(w => [w.word, w]));
   if (lang.extraWords) {
-    try { (await (await fetch(lang.extraWords)).text()).split(/\s+/).filter(Boolean).forEach(w => lexicon.add(w)); } catch (e) {}
-  }
-  const per = lang.wordsPerUnit || 10;
-  units = [];
-  for (let i = 0; i * per < words.length; i++) {
-    const meta = (lang.units && lang.units[i]) || { title: `단원 ${i + 1}`, emoji: '📘' };
-    units.push({ index: i, ...meta, words: words.slice(i * per, (i + 1) * per) });
+    try { (await (await fetch(lang.extraWords)).text()).split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(w)) lexicon.set(w, null); }); } catch (e) {}
   }
 }
 const byId = id => words.find(w => w.id === id);
 
-/* 단원 하나 = 레슨 5개 */
+/* 단원 하나 = 레슨 6개 (쉬운 인식 → 떠올리기 → 직접 만들어 내기 순서) */
+const LESSON_KINDS = [
+  { kind: 'new', title: '새 단어 1', icon: '🌱', desc: '새 단어를 보고 바로 떠올려 보는 연습' },
+  { kind: 'new', title: '새 단어 2', icon: '🌿', desc: '새 단어를 보고 바로 떠올려 보는 연습' },
+  { kind: 'sound', title: '소리와 성조', icon: '🎧', desc: '여러 목소리로 듣고 성조와 발음을 구별하는 연습' },
+  { kind: 'skill', title: '쓰고 말하기', icon: '✍️', desc: '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습' },
+  { kind: 'sentence', title: '문장 만들기', icon: '🧩', desc: '배운 단어로 문장을 직접 조립하는 연습' },
+  { kind: 'checkpoint', title: '단원 마무리', icon: '🏆', desc: '단원 전체를 섞어서 풀어 보는 마무리' },
+];
 function lessonsOf(unit) {
   const ws = unit.words, half = Math.ceil(ws.length / 2);
-  return [
-    { kind: 'new', title: '새 단어 1', icon: '🌱', words: ws.slice(0, half) },
-    { kind: 'new', title: '새 단어 2', icon: '🌿', words: ws.slice(half) },
-    { kind: 'sound', title: lang.tones ? '소리와 성조' : '듣기', icon: '🎧', words: ws },
-    { kind: 'sentence', title: '문장 만들기', icon: '🧩', words: ws },
-    { kind: 'checkpoint', title: '단원 마무리', icon: '🏆', words: ws },
-  ].map((l, i) => ({ ...l, key: `${unit.index}-${i}`, unit: unit.index, idx: i }));
+  return LESSON_KINDS.map((k, i) => ({
+    ...k,
+    title: k.kind === 'sound' && !lang.tones ? '듣기' : k.title,
+    words: i === 0 ? ws.slice(0, half) : i === 1 ? ws.slice(half) : ws,
+    key: `${unit.index}-${i}`, unit: unit.index, idx: i,
+  }));
 }
 function allLessons() { return units.flatMap(lessonsOf); }
 function isDone(lesson) { return !!L().lessons[lesson.key]; }
@@ -87,27 +160,34 @@ function isUnlocked(lesson) {
   const all = allLessons(), i = all.findIndex(l => l.key === lesson.key);
   return i === 0 || isDone(all[i - 1]) || isDone(lesson);
 }
-function dueWords() {
+function dueWords(pool = words) {
   const t = dayKey(), p = L().words;
-  return words.filter(w => p[w.id] && p[w.id].due <= t).sort((a, b) => p[a.id].due.localeCompare(p[b.id].due));
+  return pool.filter(w => p[w.id] && p[w.id].due <= t).sort((a, b) => recall(p[a.id], t) - recall(p[b.id], t));
 }
 
 /* ================= 소리 ================= */
-let voice = null;
-function pickVoice() {
+let voices = [];
+function pickVoices() {
   if (!('speechSynthesis' in window) || !lang) return;
-  const vs = speechSynthesis.getVoices(), want = lang.speechLang.toLowerCase(), base = want.split('-')[0];
-  voice = vs.find(v => v.lang.replace('_', '-').toLowerCase() === want) || vs.find(v => v.lang.toLowerCase().startsWith(base)) || null;
+  const all = speechSynthesis.getVoices(), want = lang.speechLang.toLowerCase(), base = want.split('-')[0];
+  const exact = all.filter(v => v.lang.replace('_', '-').toLowerCase() === want);
+  voices = exact.length ? exact : all.filter(v => v.lang.toLowerCase().startsWith(base));
 }
-if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoice;
+if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoices;
 const canSpeak = () => 'speechSynthesis' in window;
-function speak(text, rate = 0.85) {
+// vary: 여러 목소리로 들려주기(고변이 음성 훈련)
+function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang.speechLang; if (voice) u.voice = voice; u.rate = rate;
+  u.lang = lang.speechLang;
+  if (voices.length) u.voice = vary ? pick(voices) : voices[0];
+  u.rate = rate;
   speechSynthesis.speak(u);
 }
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canListen = () => !!SR && state.settings.speaking;
+
 let actx = null;
 function sfx(kind) {
   if (!state.settings.sound) return;
@@ -131,12 +211,15 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 const pick = a => a[Math.floor(Math.random() * a.length)];
 function render(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
 function on(sel, ev, fn) { $app.querySelectorAll(sel).forEach(el => el.addEventListener(ev, fn)); }
-function bindSpeak(root = $app) { root.querySelectorAll('[data-say]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); speak(el.dataset.say); })); }
+function bindSpeak(root = $app) {
+  root.querySelectorAll('[data-say]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); speak(el.dataset.say); }));
+  root.querySelectorAll('[data-tok]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); showGloss(el); }));
+}
 
-/* 성조 표시 바꾸기: 'nǐ hǎo' → 성조 하나를 바꾼 헷갈리는 보기 */
+/* 병음: 성조 표시 다루기 */
 const TONES = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', ü: 'ǖǘǚǜ' };
 const MARKED = {};
-for (const [base, marks] of Object.entries(TONES)) [...marks].forEach((m, i) => { MARKED[m] = { base, tone: i }; });
+for (const [base, marks] of Object.entries(TONES)) [...marks].forEach((m, i) => { MARKED[m] = { base, tone: i + 1 }; });
 function toneVariants(reading) {
   const chars = [...reading];
   const pos = chars.map((c, i) => (MARKED[c.toLowerCase()] ? i : -1)).filter(i => i >= 0);
@@ -147,14 +230,33 @@ function toneVariants(reading) {
     const n = pos.length > 1 && Math.random() < 0.4 ? 2 : 1;
     shuffle(pos).slice(0, n).forEach(p => {
       const lower = c2[p].toLowerCase(), { base, tone } = MARKED[lower];
-      let t; do { t = Math.floor(Math.random() * 4); } while (t === tone);
-      const m = TONES[base][t];
+      let t; do { t = 1 + Math.floor(Math.random() * 4); } while (t === tone);
+      const m = TONES[base][t - 1];
       c2[p] = c2[p] === lower ? m : m.toUpperCase();
     });
     const v = c2.join('');
     if (v !== reading) out.add(v);
   }
   return [...out];
+}
+// "nǐ hǎo" → { letters: "nihao", tones: "33" }
+function pinyinParts(s) {
+  let letters = '', tones = '';
+  for (const ch of s.toLowerCase().normalize('NFC')) {
+    if (MARKED[ch]) { letters += MARKED[ch].base === 'ü' ? 'v' : MARKED[ch].base; tones += MARKED[ch].tone; }
+    else if (/[1-5]/.test(ch)) { if (ch !== '5') tones += ch; }
+    else if (ch === 'ü') letters += 'v';
+    else if (/[a-z]/.test(ch)) letters += ch;
+  }
+  return { letters, tones };
+}
+// 정답이면 'exact' / 성조 없이 철자만 맞으면 'toneless' / 틀리면 false
+function checkPinyin(input, answer) {
+  const a = pinyinParts(answer), b = pinyinParts(input);
+  const same = b.letters === a.letters || b.letters === a.letters.replace(/v/g, 'u');
+  if (!same) return false;
+  if (!b.tones) return 'toneless';
+  return b.tones === a.tones ? 'exact' : false;
 }
 
 /* 문장을 단어 타일로 나누기 (가장 긴 단어부터 맞추기) */
@@ -163,20 +265,54 @@ function tokenize(sentence) {
   const s = sentence.replace(/[，。！？、,.!?\s]/g, '');
   const out = []; let i = 0;
   while (i < s.length) {
-    let len = Math.min(4, s.length - i);
+    let len = Math.min(5, s.length - i);
     for (; len > 1; len--) if (lexicon.has(s.slice(i, i + len))) break;
     out.push(s.slice(i, i + len)); i += len;
   }
   return out;
 }
 const stripPunct = s => tokenize(s).join(lang.spaced ? ' ' : '');
+// 예문을 눌러 볼 수 있는 단어로 보여 주기 (미니 사전)
+function glossSentence(s) {
+  if (lang.spaced) return esc(s);
+  let out = '', i = 0;
+  const clean = [...s];
+  while (i < clean.length) {
+    let len = Math.min(5, clean.length - i), hit = null;
+    for (; len >= 1; len--) { const t = clean.slice(i, i + len).join(''); if (lexicon.get(t)) { hit = t; break; } }
+    if (hit) { out += `<span class="tok" data-tok="${esc(hit)}">${esc(hit)}</span>`; i += hit.length; }
+    else { out += esc(clean[i]); i++; }
+  }
+  return out;
+}
+function showGloss(el) {
+  document.querySelectorAll('.gloss').forEach(g => g.remove());
+  const w = lexicon.get(el.dataset.tok);
+  if (!w) return;
+  speak(w.word);
+  const g = document.createElement('span');
+  g.className = 'gloss';
+  g.innerHTML = `<b>${esc(w.word)}</b> <span class="py">${esc(w.reading)}</span> ${esc(w.meaning)}`;
+  el.appendChild(g);
+  setTimeout(() => g.remove(), 2600);
+}
 
 /* ================= 문제 만들기 ================= */
+// 헷갈리는 보기: 같은 단원, 같은 글자, 비슷한 소리를 우선 (LibreLingo의 "비슷한 타일" 아이디어)
 function distractors(w, n, key) {
-  return shuffle(words.filter(x => x.id !== w.id && x[key] !== w[key])).slice(0, n);
+  const pw = pinyinParts(w.reading).letters;
+  const scored = words.filter(x => x.id !== w.id && x[key] !== w[key]).map(x => {
+    let sc = Math.random() * 2;
+    if (x.level === w.level) sc += 1;
+    if ([...x.word].some(c => w.word.includes(c))) sc += 2;
+    if (pinyinParts(x.reading).letters === pw) sc += 3;
+    if (L().words[x.id]) sc += 1;
+    return { x, sc };
+  }).sort((a, b) => b.sc - a.sc);
+  return shuffle(scored.slice(0, n * 3)).slice(0, n).map(o => o.x);
 }
 function exChoice(w, mode) {
-  // mode: meaning(한자→뜻), word(뜻→한자), listen(소리→한자), tone(성조 고르기)
+  // meaning(한자→뜻), word(뜻→한자), listen(소리→한자), tone(성조 고르기)
   if (mode === 'tone') {
     const vs = toneVariants(w.reading);
     if (vs.length < 2) mode = 'listen';
@@ -187,51 +323,66 @@ function exChoice(w, mode) {
   const opts = shuffle([w, ...distractors(w, 3, key)]);
   return { type: 'choice', mode, w, options: opts.map(o => o[key]), answer: w[key] };
 }
-function exMatch(ws) {
-  const set = shuffle(ws).slice(0, 5);
-  return { type: 'match', words: set };
-}
+function exMatch(ws) { return { type: 'match', words: shuffle(ws).slice(0, 5) }; }
 function exBuild(w, listen = false) {
   const tiles = tokenize(w.ex);
-  const extra = shuffle(words.filter(x => !tiles.includes(x.word) && x.word.length <= 2)).slice(0, Math.min(3, Math.max(2, 7 - tiles.length))).map(x => x.word);
+  const extra = distractors(w, 6, 'word').map(x => x.word).filter(x => x.length <= 2 && !tiles.includes(x)).slice(0, Math.min(3, Math.max(2, 7 - tiles.length)));
   return { type: 'build', w, listen: listen && canSpeak(), answer: tiles, tiles: shuffle([...tiles, ...extra]) };
 }
-function exIntro(w) { return { type: 'intro', w }; }
+const exIntro = w => ({ type: 'intro', w });
+const exType = w => ({ type: 'type', w });
+const exSpeak = w => ({ type: 'speak', w });
+const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', w } : exType(w));
 
 function buildLesson(lesson) {
   const ws = lesson.words, ex = [];
-  if (lesson.kind === 'new') {
-    // 새 단어: 소개 → 바로 떠올리기(인출) → 섞어서 다시
+  const k = lesson.kind;
+  if (k === 'new') {
+    // 소개 → 바로 떠올리기(인출) → 섞어서 다시
     ws.forEach(w => { ex.push(exIntro(w)); ex.push(exChoice(w, 'meaning')); });
-    const learned = words.filter(w => L().words[w.id]);
     shuffle(ws).forEach(w => ex.push(exChoice(w, pick(['word', 'listen']))));
+    const learned = words.filter(w => L().words[w.id] && !ws.includes(w));
     ex.push(exMatch(ws.length >= 4 ? ws : ws.concat(shuffle(learned).slice(0, 5 - ws.length))));
-  } else if (lesson.kind === 'sound') {
+  } else if (k === 'sound') {
     shuffle(ws).slice(0, 6).forEach(w => ex.push(exChoice(w, lang.tones ? 'tone' : 'listen')));
     shuffle(ws).slice(0, 4).forEach(w => ex.push(exChoice(w, 'listen')));
     ex.splice(5, 0, exMatch(ws));
-  } else if (lesson.kind === 'sentence') {
+  } else if (k === 'skill') {
+    const short = shuffle(ws.filter(w => w.word.length <= 2));
+    short.slice(0, 3).forEach(w => ex.push(exWrite(w)));
+    shuffle(ws).slice(0, 4).forEach(w => ex.push(exType(w)));
+    if (canListen()) shuffle(ws).slice(0, 3).forEach(w => ex.push(exSpeak(w)));
+    else shuffle(ws).slice(0, 3).forEach(w => ex.push(exChoice(w, 'word')));
+    return shuffle(ex);
+  } else if (k === 'sentence') {
     shuffle(ws).slice(0, 6).forEach((w, i) => ex.push(exBuild(w, i % 3 === 2)));
     ex.splice(3, 0, exMatch(ws));
   } else {
     // 단원 마무리: 모든 유형을 섞어서(교차 연습)
     shuffle(ws).forEach((w, i) => {
-      if (i % 3 === 2) ex.push(exBuild(w, i % 2 === 0));
+      if (i % 4 === 3) ex.push(exBuild(w, i % 2 === 0));
+      else if (i % 4 === 2) ex.push(i % 8 === 2 && canListen() ? exSpeak(w) : exType(w));
       else ex.push(exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'meaning'])));
     });
     ex.splice(6, 0, exMatch(ws));
   }
   return ex;
 }
-function buildReview(limit = 12) {
-  const ws = dueWords().slice(0, limit);
-  const ex = ws.map(w => (Math.random() < 0.25 && w.ex ? exBuild(w) : exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'word']))));
+function reviewExercise(w) {
+  const r = Math.random();
+  if (r < 0.2 && w.ex) return exBuild(w);
+  if (r < 0.45) return exType(w);  // 알아보기보다 떠올리기가 기억에 더 좋다
+  return exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'word']));
+}
+function buildReview(pool, limit = 12) {
+  const ws = dueWords(pool).slice(0, limit);
+  const ex = ws.map(reviewExercise);
   if (ws.length >= 4) ex.splice(Math.min(4, ex.length), 0, exMatch(ws));
   return { ex, words: ws };
 }
 function buildPractice() {
   const known = shuffle(words.filter(w => L().words[w.id])).slice(0, 10);
-  const ex = known.map(w => exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'word'])));
+  const ex = known.map(reviewExercise);
   if (known.length >= 4) ex.splice(3, 0, exMatch(known));
   return { ex, words: known };
 }
@@ -244,9 +395,11 @@ function navBar() {
 }
 function topStats() {
   const goal = state.settings.dailyGoal, xp = todayXp(), pct = Math.min(100, Math.round(xp / goal * 100));
+  const cur = currentLesson();
+  const lv = cur ? units[cur.unit].level : (units[units.length - 1] || {}).level;
   return `
     <header class="top-stats">
-      <span class="pill">${lang.flag} ${esc(lang.level)}</span>
+      <span class="pill">${lang.flag} ${esc(lv || '')}</span>
       <span class="pill ${state.streak.last === dayKey() ? 'lit' : ''}" title="연속 학습">🔥 ${currentStreak()}</span>
       <span class="pill goal" title="오늘 목표"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
     </header>`;
@@ -259,15 +412,22 @@ function home() {
   const due = dueWords();
   const cur = currentLesson();
   const zig = [0, 1, 2, 1, 0, -1, -2, -1];
-  let n = 0;
-  const path = units.map(u => {
+  let n = 0, lastLevel = null;
+  // 지금 단원 주변만 그려서 가볍게 (앞뒤로 더 보기 가능)
+  const curUnit = cur ? cur.unit : units.length - 1;
+  const from = Math.max(0, curUnit - (homeExpand.before ? 999 : 2));
+  const to = Math.min(units.length, curUnit + (homeExpand.after ? 999 : 4));
+  const path = units.slice(from, to).map(u => {
     const ls = lessonsOf(u);
     const doneCount = ls.filter(isDone).length;
-    return `
+    const stale = doneCount ? dueWords(u.words).length : 0;
+    const levelHead = u.level !== lastLevel ? `<div class="level-head"><span>${esc(u.level)}</span></div>` : '';
+    lastLevel = u.level;
+    return `${levelHead}
       <section class="unit ${doneCount === ls.length ? 'complete' : ''}">
         <div class="unit-head">
-          <div><p class="small">단원 ${u.index + 1}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
-          <span class="small">${doneCount}/${ls.length}</span>
+          <div><p class="small">${esc(u.level)} · 단원 ${u.index + 1}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
+          ${stale ? `<button class="stale" data-unit-review="${u.index}" title="잊어 가는 단어 복습">🔁 ${stale}</button>` : `<span class="small">${doneCount}/${ls.length}</span>`}
         </div>
         <div class="path">
           ${ls.map(l => {
@@ -294,15 +454,21 @@ function home() {
         <span class="go">›</span>
       </button>` : ''}
     ${cur ? '' : `<section class="card center"><h2>모든 레슨 완료! 🎉</h2><p class="muted">복습과 자유 연습으로 실력을 유지하세요.</p></section>`}
+    ${from > 0 ? '<button class="btn-ghost" id="more-before">↑ 지난 단원 보기</button>' : ''}
     <div class="path-wrap">${path}</div>
+    ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ 다음 단원 미리 보기 (${units.length - to}개 더)</button>` : ''}
     ${navBar()}
   `);
   bindNav();
   on('#review', 'click', () => startSession('review'));
+  on('[data-unit-review]', 'click', e => startSession('review', null, units[Number(e.currentTarget.dataset.unitReview)].words));
   on('[data-lesson]', 'click', e => openLesson(e.currentTarget.dataset.lesson));
+  on('#more-before', 'click', () => { homeExpand.before = true; home(); });
+  on('#more-after', 'click', () => { homeExpand.after = true; home(); });
   const curEl = $app.querySelector('.node.current');
-  if (curEl) setTimeout(() => curEl.scrollIntoView({ block: 'center' }), 0);
+  if (curEl && !homeExpand.before) setTimeout(() => curEl.scrollIntoView({ block: 'center' }), 0);
 }
+const homeExpand = { before: false, after: false };
 
 function openLesson(key) {
   const l = allLessons().find(x => x.key === key);
@@ -312,14 +478,9 @@ function openLesson(key) {
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `
     <div class="sheet">
-      <p class="small muted">단원 ${u.index + 1} · ${esc(u.title)}</p>
+      <p class="small muted">${esc(u.level)} · 단원 ${u.index + 1} · ${esc(u.title)}</p>
       <h2>${l.icon} ${esc(l.title)}</h2>
-      <p class="muted small">${{
-        new: '새 단어를 배우고 바로 떠올려 보는 연습',
-        sound: '귀로 듣고 성조와 발음을 구별하는 연습',
-        sentence: '배운 단어로 문장을 직접 조립하는 연습',
-        checkpoint: '단원 전체를 섞어서 풀어 보는 마무리',
-      }[l.kind]}</p>
+      <p class="muted small">${esc(l.desc)}</p>
       <div class="chips">${l.words.map(w => `<span class="chip zh">${esc(w.word)}</span>`).join('')}</div>
       <button class="btn-block" id="go">${done ? '다시 하기 (+5 XP)' : '시작하기 (+10 XP)'}</button>
     </div>`;
@@ -330,13 +491,13 @@ function openLesson(key) {
 
 /* ================= 세션 ================= */
 let S = null;
-function startSession(kind, lesson) {
+function startSession(kind, lesson, pool) {
   let ex, ws;
   if (kind === 'lesson') { ex = buildLesson(lesson); ws = lesson.words; }
-  else if (kind === 'review') ({ ex, words: ws } = buildReview());
+  else if (kind === 'review') ({ ex, words: ws } = buildReview(pool || words));
   else ({ ex, words: ws } = buildPractice());
   if (!ex.length) return home();
-  S = { kind, lesson, ex, i: 0, base: ex.length, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
+  S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
   step();
 }
 function header() {
@@ -356,7 +517,7 @@ function bindQuit() {
 function step() {
   if (S.i >= S.ex.length) return finish();
   const e = S.ex[S.i];
-  ({ intro: showIntro, choice: showChoice, match: showMatch, build: showBuild })[e.type](e);
+  ({ intro: showIntro, choice: showChoice, match: showMatch, build: showBuild, type: showType, speak: showSpeak, write: showWrite })[e.type](e);
 }
 function next() { S.i++; step(); }
 
@@ -369,7 +530,7 @@ function wordBlock(w, withExample = true) {
       <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 단어</button>
       ${withExample ? `<button class="btn-icon speak" data-say="${esc(w.ex)}">🔊 예문</button>` : ''}
     </div>
-    ${withExample ? `<div class="example"><span class="zh">${esc(w.ex)}</span><span class="muted small">${esc(w.exReading)}</span><span>${esc(w.exMeaning)}</span></div>` : ''}`;
+    ${withExample ? `<div class="example"><span class="zh">${glossSentence(w.ex)}</span><span class="muted small">${esc(w.exReading)}</span><span>${esc(w.exMeaning)}</span><span class="hint left">단어를 누르면 뜻이 보여요</span></div>` : ''}`;
 }
 
 function showIntro(e) {
@@ -406,9 +567,9 @@ function showChoice(e) {
   `);
   bindQuit(); bindSpeak();
   if (e.mode === 'listen' || e.mode === 'tone') {
-    setTimeout(() => speak(w.word), 250);
-    on('#play', 'click', () => speak(w.word));
-    on('#slow', 'click', () => speak(w.word, 0.45));
+    setTimeout(() => speak(w.word, 0.85, true), 250);
+    on('#play', 'click', () => speak(w.word, 0.85, true));
+    on('#slow', 'click', () => speak(w.word, 0.45, true));
   }
   on('.option', 'click', ev => {
     const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
@@ -499,46 +660,168 @@ function showBuild(e) {
     const ok = got === stripPunct(w.ex);
     bank.querySelectorAll('.tile').forEach(t => { t.disabled = true; });
     check.remove();
-    result(ok, w, true);
+    result(ok, w, { sentence: true });
   });
 }
 
-function result(ok, w, sentence = false) {
+/* 병음 직접 입력하기: 고르기보다 떠올리기가 더 오래 남는다 */
+function showType(e) {
+  const w = e.w;
+  render(`
+    ${header()}
+    <p class="q">병음을 입력해 보세요</p>
+    <section class="card word-card">
+      <div class="hanzi">${esc(w.word)}</div>
+      <div class="meaning">${esc(w.meaning)}</div>
+    </section>
+    <input class="type-input" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="예: ni3 hao3 또는 nihao">
+    <p class="hint">성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.</p>
+    <div class="row center-row"><button class="btn-icon" id="idk">모르겠어요</button></div>
+    <div class="spacer"></div>
+    <button class="btn-block" id="check" disabled>확인</button>
+  `);
+  bindQuit();
+  const input = document.getElementById('ans'), check = document.getElementById('check');
+  setTimeout(() => input.focus(), 50);
+  input.addEventListener('input', () => { check.disabled = !input.value.trim(); });
+  const submit = giveUp => {
+    if (check.dataset.locked) return;
+    check.dataset.locked = '1';
+    input.disabled = true; check.remove();
+    const r = giveUp ? false : checkPinyin(input.value, w.reading);
+    input.classList.add(r ? 'correct' : 'wrong');
+    result(!!r, w, { note: r === 'toneless' ? '철자는 맞아요! 성조까지 쓰면 더 좋아요.' : '' });
+  };
+  check.addEventListener('click', () => submit(false));
+  input.addEventListener('keydown', ev => { if (ev.key === 'Enter' && input.value.trim()) submit(false); });
+  on('#idk', 'click', () => submit(true));
+}
+
+/* 소리 내어 말하기: 말로 해 본 것은 더 잘 기억된다(생성 효과) */
+function showSpeak(e) {
+  const w = e.w;
+  render(`
+    ${header()}
+    <p class="q">소리 내어 말해 보세요</p>
+    <section class="card word-card">
+      <div class="hanzi">${esc(w.word)}</div>
+      <div class="pinyin">${esc(w.reading)}</div>
+      <div class="meaning">${esc(w.meaning)}</div>
+      <button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊 먼저 듣기</button>
+    </section>
+    <div class="row center-row"><button class="mic" id="mic">🎤</button></div>
+    <p class="hint" id="heard">버튼을 누르고 말하세요</p>
+    <div class="spacer"></div>
+    <button class="btn-ghost btn-block" id="skip">지금은 말할 수 없어요</button>
+  `);
+  bindQuit(); bindSpeak();
+  const heard = document.getElementById('heard'), mic = document.getElementById('mic');
+  const sameSound = new Set(words.filter(x => pinyinParts(x.reading).letters === pinyinParts(w.reading).letters).map(x => x.word));
+  let tries = 0, rec = null, done = false;
+  const finishSpeak = ok => {
+    if (done) return; done = true;
+    try { rec && rec.abort(); } catch (er) {}
+    mic.disabled = true; document.getElementById('skip').remove();
+    result(ok, w, { note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
+  };
+  mic.addEventListener('click', () => {
+    if (done) return;
+    try {
+      rec = new SR(); rec.lang = lang.speechLang; rec.interimResults = false; rec.maxAlternatives = 5;
+      mic.classList.add('on'); heard.textContent = '듣고 있어요…';
+      rec.onresult = ev => {
+        const alts = [...ev.results[0]].map(a => a.transcript.replace(/[，。！？、,.!?\s]/g, ''));
+        const ok = alts.some(t => t.includes(w.word) || [...sameSound].some(s => t.includes(s)));
+        heard.textContent = `들린 말: ${alts[0] || '(없음)'}`;
+        tries++;
+        if (ok) finishSpeak(true);
+        else if (tries >= 2) finishSpeak(false);
+        else { heard.textContent += ' · 한 번 더 해 볼까요?'; sfx('bad'); }
+      };
+      rec.onerror = () => { heard.textContent = '마이크를 쓸 수 없어요. 아래 버튼으로 넘어가세요.'; };
+      rec.onend = () => mic.classList.remove('on');
+      rec.start();
+    } catch (er) { heard.textContent = '이 기기에서는 음성 인식을 쓸 수 없어요.'; }
+  });
+  // 건너뛰기는 틀린 것으로 치지 않아요
+  on('#skip', 'click', () => { done = true; try { rec && rec.abort(); } catch (er) {} next(); });
+}
+
+/* 한자 직접 쓰기 (Hanzi Writer) */
+function showWrite(e) {
+  const w = e.w, chars = [...w.word];
+  let ci = 0, mistakes = 0;
+  render(`
+    ${header()}
+    <p class="q">획순대로 써 보세요</p>
+    <section class="card word-card">
+      <div class="pinyin">${esc(w.reading)}</div>
+      <div class="meaning">${esc(w.meaning)}</div>
+      <div class="row center-row" id="pads">${chars.map((c, i) => `<div class="pad ${i === 0 ? 'on' : ''}" id="pad${i}"></div>`).join('')}</div>
+      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ 획순 보기</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
+    </section>
+    <p class="hint" id="whint">칸 안에 손가락으로 한 획씩 그어 보세요</p>
+    <div class="spacer"></div>
+  `);
+  bindQuit(); bindSpeak();
+  const size = Math.min(150, Math.floor((Math.min(window.innerWidth, 520) - 80) / chars.length));
+  const writers = chars.map((c, i) => HanziWriter.create(`pad${i}`, c, {
+    width: size, height: size, padding: 6, showOutline: true, showCharacter: false,
+    strokeColor: getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#333',
+    outlineColor: getComputedStyle(document.documentElement).getPropertyValue('--line').trim() || '#ddd',
+    drawingColor: getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#c8442f',
+    highlightColor: getComputedStyle(document.documentElement).getPropertyValue('--good').trim() || '#2f8f5b',
+    charDataLoader: (ch, ok, fail) => fetch(`vendor/hanzi-data/${ch}.json`).then(r => r.json()).then(ok).catch(fail),
+  }));
+  on('#demo', 'click', () => writers[ci].animateCharacter());
+  const startQuiz = () => {
+    writers[ci].quiz({
+      showHintAfterMisses: 2,
+      onMistake: () => { mistakes++; },
+      onComplete: () => {
+        document.getElementById(`pad${ci}`).classList.remove('on');
+        ci++;
+        if (ci < chars.length) { document.getElementById(`pad${ci}`).classList.add('on'); startQuiz(); }
+        else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : '획순을 한 번 더 보고 다시 써 보세요.' }); }
+      },
+    });
+  };
+  startQuiz();
+}
+
+function result(ok, w, opt = {}) {
   S.total++;
   if (ok) { S.right++; S.combo++; S.bestCombo = Math.max(S.bestCombo, S.combo); sfx('good'); }
   else {
     S.combo = 0; sfx('bad'); S.missed.add(w.id);
-    // 틀린 문제는 레슨 끝에 다시 나옵니다.
-    const again = sentence ? exBuild(w) : exChoice(w, pick(['meaning', 'word']));
-    S.ex.push(again);
+    // 틀린 문제는 레슨 끝에 다른 형태로 다시 나옵니다.
+    S.ex.push(opt.sentence ? exBuild(w) : exChoice(w, pick(['meaning', 'word'])));
   }
-  if (state.settings.autoSpeak) speak(sentence ? w.ex : w.word);
+  if (state.settings.autoSpeak) speak(opt.sentence ? w.ex : w.word);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
     <div class="result-inner">
       <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${S.combo}연속!` : ''}` : '❌ 정답은'}</p>
-      ${sentence
+      ${opt.sentence
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="small">${esc(w.exMeaning)}</p>`
         : `<p><span class="zh result-zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> · ${esc(w.meaning)} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>`}
-      ${ok ? '' : '<p class="small">이 문제는 끝에 한 번 더 나와요.</p>'}
+      ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
+      ${ok ? '' : '<p class="small">이 단어는 끝에 한 번 더 나와요.</p>'}
       <button class="btn-block" id="cont">계속</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
-  panel.querySelector('#cont').addEventListener('click', () => { panel.remove(); next(); });
+  const cont = panel.querySelector('#cont');
+  cont.addEventListener('click', () => { panel.remove(); next(); });
+  setTimeout(() => cont.focus(), 50);
 }
 
-/* 간격 반복 기록: 레슨 한 번에 단어당 한 번만 반영 */
+/* 기억 기록: 세션 한 번에 단어당 한 번만 반영 */
 function gradeWords(s) {
   const p = L().words, t = dayKey();
-  s.words.forEach(w => {
-    const c = p[w.id] || (p[w.id] = { box: 0, due: t, right: 0, wrong: 0, added: t });
-    if (s.missed.has(w.id)) { c.wrong++; c.box = 1; }
-    else { c.right++; c.box = Math.min(c.box + 1, INTERVALS.length - 1); }
-    c.due = addDays(t, INTERVALS[c.box]);
-  });
+  s.words.forEach(w => { p[w.id] = updateMemory(p[w.id], !s.missed.has(w.id), t); });
 }
 
 function finish() {
@@ -549,12 +832,10 @@ function finish() {
   let xp = 10;
   if (s.kind === 'lesson') {
     const prev = L().lessons[s.lesson.key];
-    xp = prev ? 5 : 10;
+    xp = prev ? 5 : 10;  // 이미 끝낸 레슨 반복으로 XP를 쌓기만 하는 걸 막기 위해 절반
     L().lessons[s.lesson.key] = { stars: Math.max(stars, prev ? prev.stars : 0), plays: (prev ? prev.plays : 0) + 1 };
   } else if (s.kind === 'practice') xp = 5;
-  const bonus = stars === 3 ? 5 : 0;
-  const comboBonus = s.bestCombo >= 10 ? 3 : 0;
-  const gain = xp + bonus + comboBonus;
+  const gain = xp + (stars === 3 ? 5 : 0) + (s.bestCombo >= 10 ? 3 : 0);
   const before = todayXp();
   state.xp.total += gain;
   state.xp.days[dayKey()] = before + gain;
@@ -593,15 +874,26 @@ function finish() {
 }
 
 /* ================= 단어장 ================= */
+let wordFilter = 'all';
 function wordList() {
   tab = 'words';
-  const p = L().words;
-  const badge = w => { const c = p[w.id]; return !c ? '<span class="badge">아직</span>' : c.box >= KNOWN_BOX ? '<span class="badge known">외움</span>' : '<span class="badge learning">학습 중</span>'; };
+  const p = L().words, t = dayKey();
+  const badge = w => {
+    const c = p[w.id];
+    if (!c) return '<span class="badge">아직</span>';
+    const r = Math.round(recall(c, t) * 100);
+    if (c.s >= KNOWN_STABILITY) return `<span class="badge known">외움 ${r}%</span>`;
+    return `<span class="badge learning">기억 ${r}%</span>`;
+  };
+  const levels = [...new Set(units.map(u => u.level))];
+  const shown = units.filter(u => wordFilter === 'all' || u.level === wordFilter);
   render(`
     ${topStats()}
     <h1>단어장</h1>
-    ${units.map(u => `
-      <h2 class="section-title">${u.emoji} ${esc(u.title)}</h2>
+    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? '전체' : esc(l)}</button>`).join('')}</div>
+    <p class="small muted">기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.</p>
+    ${shown.map(u => `
+      <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
       <div class="list">${u.words.map(w => `
         <button class="card list-item" data-say="${esc(w.word)}">
           <span class="zh">${esc(w.word)}</span>
@@ -611,17 +903,20 @@ function wordList() {
     ${navBar()}
   `);
   bindNav(); bindSpeak();
+  on('[data-filter]', 'click', e => { wordFilter = e.currentTarget.dataset.filter; wordList(); });
 }
 
 /* ================= 기록 ================= */
 function profile() {
   tab = 'me';
-  const p = L().words, learned = Object.keys(p).length, known = Object.values(p).filter(c => c.box >= KNOWN_BOX).length;
+  const p = L().words, learned = Object.keys(p).length, known = Object.values(p).filter(c => c.s >= KNOWN_STABILITY).length;
   const days = Array.from({ length: 7 }, (_, i) => addDays(dayKey(), i - 6));
   const max = Math.max(state.settings.dailyGoal, ...days.map(d => state.xp.days[d] || 0));
   const wd = ['일', '월', '화', '수', '목', '금', '토'];
   const level = Math.floor(Math.sqrt(state.xp.total / 25)) + 1;
   const nextAt = 25 * level * level, prevAt = 25 * (level - 1) * (level - 1);
+  const t = dayKey();
+  const avgR = learned ? Math.round(Object.values(p).reduce((a, c) => a + recall(c, t), 0) / learned * 100) : 0;
   render(`
     ${topStats()}
     <h1>기록</h1>
@@ -631,9 +926,11 @@ function profile() {
     </section>
     <section class="stats">
       <div class="card stat"><b>🔥 ${currentStreak()}</b><span>연속 (최고 ${state.streak.best || 0})</span></div>
-      <div class="card stat"><b>${learned}</b><span>배운 단어</span></div>
+      <div class="card stat"><b>${learned}</b><span>배운 단어 / ${words.length}</span></div>
       <div class="card stat"><b>${known}</b><span>외운 단어</span></div>
     </section>
+    <section class="card"><div class="row spread"><b>지금 기억하고 있을 확률</b><b>${avgR}%</b></div>
+      <p class="small muted">배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.</p></section>
     <section class="card">
       <h2>이번 주 XP</h2>
       <div class="chart">${days.map(d => {
@@ -664,8 +961,10 @@ function settings() {
     <section class="card stack"><h2>소리</h2>
       <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
       <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
-      ${canSpeak() ? '<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (你好)</button>' : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
-      ${canSpeak() && !voice ? '<p class="small muted">중국어 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 중국어 음성을 받아 주세요.</p>' : ''}
+      <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
+      ${SR ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
+      ${canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (你好) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
+      ${canSpeak() && !voices.length ? '<p class="small muted">중국어 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 중국어 음성을 받아 주세요.</p>' : ''}
     </section>
     <section class="card stack"><h2>기록 백업</h2>
       <p class="small muted">학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.</p>
@@ -676,11 +975,12 @@ function settings() {
     ${navBar()}
   `);
   bindNav();
-  on('[data-lang]', 'click', async e => { state.settings.lang = e.currentTarget.dataset.lang; save(); await loadLanguage(); pickVoice(); settings(); });
+  on('[data-lang]', 'click', async e => { state.settings.lang = e.currentTarget.dataset.lang; save(); await loadLanguage(); pickVoices(); settings(); });
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
   on('[data-auto]', 'click', e => { st.autoSpeak = e.currentTarget.dataset.auto === '1'; save(); settings(); });
-  on('#testvoice', 'click', () => speak('你好'));
+  on('[data-speaking]', 'click', e => { st.speaking = e.currentTarget.dataset.speaking === '1'; save(); settings(); });
+  on('#testvoice', 'click', () => speak('你好', 0.85, true));
   on('#export', 'click', exportData);
   on('#import', 'click', () => document.getElementById('file').click());
   on('#file', 'change', importData);
@@ -701,7 +1001,7 @@ function importData(e) {
   f.text().then(t => {
     const d = JSON.parse(t);
     if (!d.langs || !d.settings) throw new Error('bad');
-    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); alert('가져왔어요!'); home();
+    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); save(); alert('가져왔어요!'); home();
   }).catch(() => alert('백업 파일을 읽지 못했어요.'));
 }
 
@@ -709,7 +1009,8 @@ function importData(e) {
 async function boot() {
   try { await loadLanguage(); }
   catch (e) { render('<div class="spacer"></div><p class="center">단어를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p><div class="spacer"></div>'); return; }
-  pickVoice();
+  save();
+  pickVoices();
   home();
 }
 boot();

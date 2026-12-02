@@ -5,27 +5,13 @@
     "nativeName": "中文",
     "flag": "🇨🇳",
     "speechLang": "zh-CN",
-    "level": "HSK 1",
-    "words": "languages/zh/words.tsv",
-    "extraWords": "languages/zh/extra.txt",
     "tones": true,
-    "wordsPerUnit": 10,
-    "units": [
-      { "title": "첫 인사", "emoji": "👋" },
-      { "title": "이름과 나라", "emoji": "🌏" },
-      { "title": "숫자 1~10", "emoji": "🔢" },
-      { "title": "몇 개? 얼마?", "emoji": "💰" },
-      { "title": "가족과 사람들", "emoji": "👪" },
-      { "title": "장소", "emoji": "🏫" },
-      { "title": "위치", "emoji": "📍" },
-      { "title": "움직임", "emoji": "🏃" },
-      { "title": "일상 생활", "emoji": "🍚" },
-      { "title": "마음과 능력", "emoji": "💗" },
-      { "title": "시간", "emoji": "⏰" },
-      { "title": "날씨와 하루", "emoji": "☀️" },
-      { "title": "음식과 물건", "emoji": "🍎" },
-      { "title": "탈것과 동물", "emoji": "🚕" },
-      { "title": "꾸미는 말", "emoji": "✨" }
-    ]
+    "writing": true,
+    "courses": [
+      { "level": "HSK 1", "file": "languages/zh/hsk1.tsv" },
+      { "level": "HSK 2", "file": "languages/zh/hsk2.tsv" },
+      { "level": "HSK 3", "file": "languages/zh/hsk3.tsv" }
+    ],
+    "extraWords": "languages/zh/extra.txt"
   }
 ]
