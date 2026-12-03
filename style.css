@@ -213,3 +213,23 @@ button:disabled { opacity: .45; cursor: default; }
 .pad.on { border-color: var(--accent); border-style: solid; }
 .update-banner { border-color: var(--accent); background: var(--accent-soft); }
 .update-banner .go { color: var(--accent); }
+
+/* 문제 방향 표시와 새 문제 유형 */
+.mode-tag { align-self: center; font-size: 12px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 2px 10px; margin-top: -4px; }
+.pinyin.big-py { font-size: 34px; font-weight: 700; }
+.hanzi.md { font-size: 40px; }
+.cloze { font-size: 26px; text-align: center; line-height: 1.6; padding: 4px 0; }
+.cloze.zh, .option.zh { font-family: var(--zh); }
+.option.sent { text-align: left; font-size: 16px; line-height: 1.45; }
+.option.zh.sent { font-size: 19px; }
+.option.tone-opt { font-size: 18px; }
+.option.ox { font-size: 20px; padding: 18px 8px; }
+.option.py { font-size: 20px; }
+/* 스피드 퀴즈 */
+.sq-score { font-size: 18px; } .sq-score b { font-size: 24px; color: var(--accent); }
+.sq-clock { --p: 1; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 18px;
+  background: conic-gradient(var(--gold) calc(var(--p) * 360deg), var(--line) 0); position: relative; }
+.sq-clock span { width: 42px; height: 42px; border-radius: 50%; background: var(--bg); display: grid; place-items: center; }
+.sq-clock.hurry { background: conic-gradient(var(--bad) calc(var(--p) * 360deg), var(--line) 0); }
+.sq-clock.hurry span { color: var(--bad); }
+.speed-banner { border-color: var(--gold); }

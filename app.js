@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.4.0';
+const APP_VERSION = '0.5.0';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -146,9 +146,11 @@ async function getContent(path, fresh) {
     if (fresh) {
       try {
         const t = await withTimeout(fetchText(RAW_BASE + path + '?t=' + Date.now()), 6000);
-        cache.files[path] = t; cache.at = new Date().toISOString();
-        try { localStorage.setItem(CONTENT_KEY, JSON.stringify(cache)); } catch (e) {}
-        contentInfo = { source: 'github', at: cache.at };
+        // 여러 파일을 동시에 받으니, 저장 직전에 다시 읽어서 다른 파일을 덮어쓰지 않게
+        const latest = contentCache();
+        latest.files[path] = t; latest.at = new Date().toISOString();
+        try { localStorage.setItem(CONTENT_KEY, JSON.stringify(latest)); } catch (e) {}
+        contentInfo = { source: 'github', at: latest.at };
         return t;
       } catch (e) { /* 인터넷이 없거나 GitHub가 느리면 아래로 */ }
     }
@@ -353,82 +355,150 @@ function showGloss(el) {
   setTimeout(() => g.remove(), 2600);
 }
 
-/* ================= 문제 만들기 ================= */
+/* ================= 문제 만들기 =================
+   같은 단어를 여러 방향으로 묻습니다: 중→한, 한→중, 소리→중, 소리→뜻, 병음→한자, 문장 속 빈칸 등.
+   방향을 바꿔 가며 떠올리면 한쪽으로만 외울 때보다 실제로 쓸 수 있는 지식이 됩니다. */
 // 헷갈리는 보기: 같은 단원, 같은 글자, 비슷한 소리를 우선 (LibreLingo의 "비슷한 타일" 아이디어)
 function distractors(w, n, key) {
   const pw = pinyinParts(w.reading).letters;
-  const scored = words.filter(x => x.id !== w.id && x[key] !== w[key]).map(x => {
+  const scored = words.filter(x => x.id !== w.id && x[key] && x[key] !== w[key]).map(x => {
     let sc = Math.random() * 2;
     if (x.level === w.level) sc += 1;
     if ([...x.word].some(c => w.word.includes(c))) sc += 2;
     if (pinyinParts(x.reading).letters === pw) sc += 3;
+    if (x.word.length === w.word.length) sc += 0.5;
     if (L().words[x.id]) sc += 1;
     return { x, sc };
   }).sort((a, b) => b.sc - a.sc);
-  return shuffle(scored.slice(0, n * 3)).slice(0, n).map(o => o.x);
+  const seen = new Set([w[key]]), out = [];
+  for (const { x } of shuffle(scored.slice(0, n * 4))) { if (!seen.has(x[key])) { seen.add(x[key]); out.push(x); } if (out.length >= n) break; }
+  return out;
 }
+// 문제 방향 이름 (화면 위쪽에 작게 표시)
+const MODE_LABEL = {
+  meaning: '중국어 → 한국어', word: '한국어 → 중국어', listen: '듣기 → 중국어', listenMeaning: '듣기 → 한국어',
+  tone: '성조', toneNumber: '성조 듣기', pinyinWord: '병음 → 한자', wordPinyin: '한국어 → 병음', truefalse: 'O / X',
+  cloze: '빈칸 채우기', sentenceMeaning: '문장 → 한국어', listenSentence: '문장 듣기 → 한국어', koSentence: '한국어 → 중국어 문장',
+  type: '한자 → 병음 쓰기', dictation: '받아쓰기', koType: '한국어 → 병음 쓰기', build: '문장 만들기', buildListen: '듣고 문장 만들기',
+  speak: '말하기', speakSentence: '따라 말하기', write: '한자 쓰기', match: '짝 맞추기', intro: '새 단어',
+};
+const TONE_NAME = { 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
+const toneLabel = digits => [...digits].map(d => TONE_NAME[d]).join(' · ');
+const clozeOf = w => (w.ex && w.ex.includes(w.word) ? w.ex.replace(w.word, '＿＿') : null);
+const hasTonePattern = w => lang.tones && pinyinParts(w.reading).tones.length === [...w.word].length;
+
 function exChoice(w, mode) {
-  // meaning(한자→뜻), word(뜻→한자), listen(소리→한자), tone(성조 고르기)
+  const opt = (v, label = v, cls = '') => ({ v, label, cls });
+  if (mode === 'listen' || mode === 'listenMeaning' || mode === 'listenSentence') if (!canSpeak()) mode = mode === 'listenMeaning' ? 'meaning' : mode === 'listenSentence' ? 'sentenceMeaning' : 'word';
   if (mode === 'tone') {
     const vs = toneVariants(w.reading);
-    if (vs.length < 2) mode = 'listen';
-    else return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 3)]), answer: w.reading };
+    if (vs.length >= 2) return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 3)]).map(v => opt(v, v, 'py')), answer: w.reading };
+    mode = 'listen';
   }
-  if (mode === 'listen' && !canSpeak()) mode = 'word';
-  const key = mode === 'meaning' ? 'meaning' : 'word';
-  const opts = shuffle([w, ...distractors(w, 3, key)]);
-  return { type: 'choice', mode, w, options: opts.map(o => o[key]), answer: w[key] };
+  if (mode === 'toneNumber') {
+    if (hasTonePattern(w)) {
+      const t = pinyinParts(w.reading).tones, out = new Set([t]);
+      for (let i = 0; i < 30 && out.size < 4; i++) {
+        const a = [...t]; const k = Math.floor(Math.random() * a.length);
+        a[k] = String(1 + Math.floor(Math.random() * 4)); if (a.length > 1 && Math.random() < 0.3) { const k2 = (k + 1) % a.length; a[k2] = String(1 + Math.floor(Math.random() * 4)); }
+        out.add(a.join(''));
+      }
+      if (out.size >= 3) return { type: 'choice', mode, w, options: shuffle([...out]).map(v => opt(v, toneLabel(v), 'tone-opt')), answer: t };
+    }
+    mode = 'tone';
+    return exChoice(w, 'tone');
+  }
+  if (mode === 'truefalse') {
+    const right = Math.random() < 0.5, other = distractors(w, 1, 'meaning')[0];
+    return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', '⭕ 맞아요', 'ox'), opt('X', '❌ 아니에요', 'ox')], answer: right || !other ? 'O' : 'X' };
+  }
+  if (mode === 'cloze') {
+    const c = clozeOf(w);
+    if (c) return { type: 'choice', mode, w, sentence: c, options: shuffle([w, ...distractors(w, 3, 'word')]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
+    mode = 'word';
+  }
+  if (mode === 'sentenceMeaning' || mode === 'listenSentence' || mode === 'koSentence') {
+    if (w.ex) {
+      const key = mode === 'koSentence' ? 'ex' : 'exMeaning';
+      const ds = distractors(w, 3, key);
+      if (ds.length === 3) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => opt(x[key], x[key], mode === 'koSentence' ? 'zh sent' : 'sent')), answer: w[key] };
+    }
+    mode = 'meaning';
+  }
+  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'word')]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
+  if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'reading')]).map(x => opt(x.reading, x.reading, 'py')), answer: w.reading };
+  // meaning(중→한), word(한→중), listen(소리→중), listenMeaning(소리→한)
+  const key = mode === 'meaning' || mode === 'listenMeaning' ? 'meaning' : 'word';
+  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, key)]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
 }
-function exMatch(ws) { return { type: 'match', words: shuffle(ws).slice(0, 5) }; }
+function exMatch(ws) { return { type: 'match', mode: 'match', words: shuffle(ws).slice(0, 5) }; }
 function exBuild(w, listen = false) {
   const tiles = tokenize(w.ex);
   const extra = distractors(w, 6, 'word').map(x => x.word).filter(x => x.length <= 2 && !tiles.includes(x)).slice(0, Math.min(3, Math.max(2, 7 - tiles.length)));
-  return { type: 'build', w, listen: listen && canSpeak(), answer: tiles, tiles: shuffle([...tiles, ...extra]) };
+  listen = listen && canSpeak();
+  return { type: 'build', mode: listen ? 'buildListen' : 'build', w, listen, answer: tiles, tiles: shuffle([...tiles, ...extra]) };
 }
-const exIntro = w => ({ type: 'intro', w });
-const exType = w => ({ type: 'type', w });
-const exSpeak = w => ({ type: 'speak', w });
-const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', w } : exType(w));
+const exIntro = w => ({ type: 'intro', mode: 'intro', w });
+// 직접 써서 답하기: type(한자→병음), dictation(소리→병음), koType(한국어→병음)
+function exType(w, mode = 'type') {
+  if (mode === 'dictation' && !canSpeak()) mode = 'type';
+  return { type: 'type', mode, w };
+}
+const exSpeak = (w, sentence = false) => (canListen() ? { type: 'speak', mode: sentence && w.ex ? 'speakSentence' : 'speak', w } : exChoice(w, sentence ? 'listenSentence' : 'word'));
+const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', mode: 'write', w } : exType(w, 'koType'));
+// 문제 하나 만들기: 이름표로 고르면 그 형태로 만들어 줍니다
+function makeEx(w, kind) {
+  switch (kind) {
+    case 'build': return exBuild(w, false);
+    case 'buildListen': return exBuild(w, true);
+    case 'type': case 'dictation': case 'koType': return exType(w, kind);
+    case 'speak': return exSpeak(w, false);
+    case 'speakSentence': return exSpeak(w, true);
+    case 'write': return exWrite(w);
+    default: return exChoice(w, kind);
+  }
+}
+// 같은 단어가 연달아 같은 방향으로 나오지 않게 돌려 가며 배정
+function spread(ws, kinds) { return shuffle(ws).map((w, i) => makeEx(w, kinds[i % kinds.length])); }
 
 function buildLesson(lesson) {
   const ws = lesson.words, ex = [];
   const k = lesson.kind;
+  const T = lang.tones;
   if (k === 'new') {
-    // 소개 → 바로 떠올리기(인출) → 섞어서 다시
+    // 소개 → 바로 떠올리기(중→한) → 방향을 바꿔 다시(한→중, 듣기, 병음, O/X)
     ws.forEach(w => { ex.push(exIntro(w)); ex.push(exChoice(w, 'meaning')); });
-    shuffle(ws).forEach(w => ex.push(exChoice(w, pick(['word', 'listen']))));
+    ex.push(...spread(ws, ['word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord']));
     const learned = words.filter(w => L().words[w.id] && !ws.includes(w));
     ex.push(exMatch(ws.length >= 4 ? ws : ws.concat(shuffle(learned).slice(0, 5 - ws.length))));
+    ex.push(...spread(ws, ['word', 'listen']).slice(0, 3));
   } else if (k === 'sound') {
-    shuffle(ws).slice(0, 6).forEach(w => ex.push(exChoice(w, lang.tones ? 'tone' : 'listen')));
-    shuffle(ws).slice(0, 4).forEach(w => ex.push(exChoice(w, 'listen')));
+    ex.push(...spread(ws, T ? ['tone', 'listen', 'toneNumber', 'listenMeaning', 'dictation'] : ['listen', 'listenMeaning', 'dictation']));
     ex.splice(5, 0, exMatch(ws));
+    ex.push(...spread(ws, ['listen', T ? 'wordPinyin' : 'listenMeaning']).slice(0, 3));
   } else if (k === 'skill') {
     const short = shuffle(ws.filter(w => w.word.length <= 2));
     short.slice(0, 3).forEach(w => ex.push(exWrite(w)));
-    shuffle(ws).slice(0, 4).forEach(w => ex.push(exType(w)));
-    if (canListen()) shuffle(ws).slice(0, 3).forEach(w => ex.push(exSpeak(w)));
-    else shuffle(ws).slice(0, 3).forEach(w => ex.push(exChoice(w, 'word')));
+    ex.push(...spread(ws, ['type', 'koType', 'speak', 'dictation', 'word']).slice(0, 8));
     return shuffle(ex);
   } else if (k === 'sentence') {
-    shuffle(ws).slice(0, 6).forEach((w, i) => ex.push(exBuild(w, i % 3 === 2)));
-    ex.splice(3, 0, exMatch(ws));
+    ex.push(...spread(ws, ['build', 'cloze', 'sentenceMeaning', 'buildListen', 'koSentence', 'listenSentence', 'speakSentence']));
+    ex.splice(4, 0, exMatch(ws));
   } else {
-    // 단원 마무리: 모든 유형을 섞어서(교차 연습)
-    shuffle(ws).forEach((w, i) => {
-      if (i % 4 === 3) ex.push(exBuild(w, i % 2 === 0));
-      else if (i % 4 === 2) ex.push(i % 8 === 2 && canListen() ? exSpeak(w) : exType(w));
-      else ex.push(exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'meaning'])));
-    });
+    // 단원 마무리: 모든 방향을 섞어서(교차 연습)
+    ex.push(...spread(ws, ['word', 'cloze', 'listen', 'koType', 'build', 'listenMeaning', T ? 'toneNumber' : 'dictation', 'sentenceMeaning', 'pinyinWord', 'speak']));
     ex.splice(6, 0, exMatch(ws));
   }
   return ex;
 }
+// 복습: 기억이 약한 단어일수록 쉬운 방향, 강한 단어일수록 어려운 방향(직접 쓰기·문장)
+const EASY = ['meaning', 'word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord'];
+const HARD = ['koType', 'dictation', 'cloze', 'build', 'koSentence', 'listenSentence', 'type'];
 function reviewExercise(w) {
-  const r = Math.random();
-  if (r < 0.2 && w.ex) return exBuild(w);
-  if (r < 0.45) return exType(w);  // 알아보기보다 떠올리기가 기억에 더 좋다
-  return exChoice(w, pick(['meaning', 'word', 'listen', lang.tones ? 'tone' : 'word']));
+  const c = L().words[w.id];
+  const pool = c && c.s >= 7 ? HARD.concat(['word', 'listen']) : EASY.concat(['type', 'cloze']);
+  if (lang.tones && Math.random() < 0.15) return makeEx(w, pick(['tone', 'toneNumber']));
+  return makeEx(w, pick(pool));
 }
 function buildReview(pool, limit = 12) {
   const ws = dueWords(pool).slice(0, limit);
@@ -540,6 +610,12 @@ function home() {
         <span class="grow"><b>복습할 단어 ${due.length}개</b><br><span class="small muted">잊어버리기 직전에 복습하면 오래 기억돼요</span></span>
         <span class="go">›</span>
       </button>` : ''}
+    ${speedPool().length >= SPEED_MIN_WORDS ? `
+      <button class="card review-banner speed-banner" id="speed">
+        <span class="big">⏱️</span>
+        <span class="grow"><b>60초 스피드 퀴즈</b><br><span class="small muted">${L().speedBest ? `최고 기록 ${L().speedBest}점 · 깨 볼까요?` : '배운 단어를 얼마나 빨리 떠올릴 수 있을까요?'}</span></span>
+        <span class="go">›</span>
+      </button>` : ''}
     ${cur ? '' : `<section class="card center"><h2>모든 레슨 완료! 🎉</h2><p class="muted">복습과 자유 연습으로 실력을 유지하세요.</p></section>`}
     ${from > 0 ? '<button class="btn-ghost" id="more-before">↑ 지난 단원 보기</button>' : ''}
     <div class="path-wrap">${path}</div>
@@ -548,6 +624,7 @@ function home() {
   `);
   bindNav();
   on('#review', 'click', () => startSession('review'));
+  on('#speed', 'click', startSpeed);
   on('#update', 'click', () => openExternal(upd.url));
   on('[data-unit-review]', 'click', e => startSession('review', null, units[Number(e.currentTarget.dataset.unitReview)].words));
   on('[data-lesson]', 'click', e => openLesson(e.currentTarget.dataset.lesson));
@@ -588,14 +665,16 @@ function startSession(kind, lesson, pool) {
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
   step();
 }
-function header() {
+function header(e = S.ex[S.i]) {
   const pct = Math.round(S.i / S.ex.length * 100);
+  const label = e && MODE_LABEL[e.mode];
   return `
     <div class="topbar">
       <button class="btn-icon" id="quit" aria-label="그만하기">✕</button>
       <div class="grow progress"><i style="width:${pct}%"></i></div>
       ${S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
-    </div>`;
+    </div>
+    ${label ? `<span class="mode-tag">${esc(label)}</span>` : ''}`;
 }
 function bindQuit() {
   on('#quit', 'click', () => {
@@ -636,34 +715,51 @@ function showIntro(e) {
 
 function showChoice(e) {
   const w = e.w;
+  const audio = (text, big = true) => big
+    ? `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`
+    : `<div class="row center-row"><button class="btn-icon speak" id="play">🔊 듣기</button><button class="btn-icon speak" id="slow">🐢 천천히</button></div>`;
   const prompts = {
     meaning: `<p class="q">무슨 뜻일까요?</p><div class="hanzi">${esc(w.word)}</div><button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊</button>`,
     word: `<p class="q">중국어로 뭘까요?</p><div class="meaning big">${esc(w.meaning)}</div>`,
-    listen: `<p class="q">듣고 맞는 단어를 고르세요</p>
-      <div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`,
-    tone: `<p class="q">성조가 맞는 발음을 고르세요</p><div class="hanzi">${esc(w.word)}</div>
-      <div class="row center-row"><button class="btn-icon speak" id="play">🔊 듣기</button><button class="btn-icon speak" id="slow">🐢 천천히</button></div>`,
+    listen: `<p class="q">듣고 맞는 단어를 고르세요</p>${audio()}`,
+    listenMeaning: `<p class="q">듣고 뜻을 고르세요</p>${audio()}`,
+    tone: `<p class="q">성조가 맞는 발음을 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    toneNumber: `<p class="q">몇 성일까요? 잘 듣고 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    pinyinWord: `<p class="q">이 발음의 한자는?</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
+    wordPinyin: `<p class="q">어떻게 읽을까요?</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
+    truefalse: `<p class="q">뜻이 맞을까요?</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
+    cloze: `<p class="q">빈칸에 들어갈 단어는?</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
+    sentenceMeaning: `<p class="q">이 문장은 무슨 뜻일까요?</p><div class="cloze zh">${glossSentence(w.ex)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
+    listenSentence: `<p class="q">문장을 듣고 뜻을 고르세요</p>${audio()}`,
+    koSentence: `<p class="q">중국어로 맞게 옮긴 문장은?</p><div class="meaning big">${esc(w.exMeaning)}</div>`,
   };
-  const zh = e.mode === 'word' || e.mode === 'listen';
+  const sentenceAudio = e.mode === 'listenSentence';
+  const sayText = sentenceAudio ? w.ex : w.word;
+  const grid = e.options.every(o => o.cls.includes('zh') && !o.cls.includes('sent') && o.label.length <= 4) || e.mode === 'truefalse';
   render(`
-    ${header()}
+    ${header(e)}
     <section class="card word-card">${prompts[e.mode]}</section>
-    <div class="options ${zh ? 'grid2' : ''}">
-      ${e.options.map(o => `<button class="option ${zh ? 'zh' : ''} ${e.mode === 'tone' ? 'py' : ''}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}
+    <div class="options ${grid ? 'grid2' : ''}">
+      ${e.options.map(o => `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}</button>`).join('')}
     </div>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
-  if (e.mode === 'listen' || e.mode === 'tone') {
-    setTimeout(() => speak(w.word, 0.85, true), 250);
-    on('#play', 'click', () => speak(w.word, 0.85, true));
-    on('#slow', 'click', () => speak(w.word, 0.45, true));
+  if (['listen', 'listenMeaning', 'tone', 'toneNumber', 'listenSentence'].includes(e.mode)) {
+    const vary = !sentenceAudio;
+    setTimeout(() => speak(sayText, 0.85, vary), 250);
+    on('#play', 'click', () => speak(sayText, 0.85, vary));
+    on('#slow', 'click', () => speak(sayText, 0.45, vary));
   }
   on('.option', 'click', ev => {
     const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
     $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
     if (!ok) btn.classList.add('wrong');
-    result(ok, w);
+    const sentence = ['cloze', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
+    let note = '';
+    if (e.mode === 'toneNumber') note = `성조: ${toneLabel(e.answer)}`;
+    if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}의 뜻은 "${w.meaning}"이에요.`;
+    result(ok, w, { sentence, note });
   });
 }
 
@@ -755,13 +851,16 @@ function showBuild(e) {
 /* 병음 직접 입력하기: 고르기보다 떠올리기가 더 오래 남는다 */
 function showType(e) {
   const w = e.w;
+  const prompt = {
+    type: `<div class="hanzi">${esc(w.word)}</div><div class="meaning">${esc(w.meaning)}</div>`,
+    dictation: `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`,
+    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${[...w.word].map(() => '□').join(' ')} (${[...w.word].length}글자)</p>`,
+  }[e.mode];
+  const q = { type: '병음을 입력해 보세요', dictation: '듣고 병음으로 받아쓰세요', koType: '중국어로 어떻게 말할까요? 병음으로 써 보세요' }[e.mode];
   render(`
     ${header()}
-    <p class="q">병음을 입력해 보세요</p>
-    <section class="card word-card">
-      <div class="hanzi">${esc(w.word)}</div>
-      <div class="meaning">${esc(w.meaning)}</div>
-    </section>
+    <p class="q">${q}</p>
+    <section class="card word-card">${prompt}</section>
     <input class="type-input" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="예: ni3 hao3 또는 nihao">
     <p class="hint">성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.</p>
     <div class="row center-row"><button class="btn-icon" id="idk">모르겠어요</button></div>
@@ -769,6 +868,11 @@ function showType(e) {
     <button class="btn-block" id="check" disabled>확인</button>
   `);
   bindQuit();
+  if (e.mode === 'dictation') {
+    setTimeout(() => speak(w.word, 0.8, true), 250);
+    on('#play', 'click', () => speak(w.word, 0.8, true));
+    on('#slow', 'click', () => speak(w.word, 0.45, true));
+  }
   const input = document.getElementById('ans'), check = document.getElementById('check');
   setTimeout(() => input.focus(), 50);
   input.addEventListener('input', () => { check.disabled = !input.value.trim(); });
@@ -787,15 +891,16 @@ function showType(e) {
 
 /* 소리 내어 말하기: 말로 해 본 것은 더 잘 기억된다(생성 효과) */
 function showSpeak(e) {
-  const w = e.w;
+  const w = e.w, sent = e.mode === 'speakSentence';
+  const target = sent ? stripPunct(w.ex).replace(/\s/g, '') : w.word;
   render(`
     ${header()}
-    <p class="q">소리 내어 말해 보세요</p>
+    <p class="q">${sent ? '문장을 듣고 따라 말해 보세요' : '소리 내어 말해 보세요'}</p>
     <section class="card word-card">
-      <div class="hanzi">${esc(w.word)}</div>
-      <div class="pinyin">${esc(w.reading)}</div>
-      <div class="meaning">${esc(w.meaning)}</div>
-      <button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊 먼저 듣기</button>
+      ${sent
+        ? `<div class="cloze zh">${esc(w.ex)}</div><div class="pinyin">${esc(w.exReading)}</div><div class="meaning">${esc(w.exMeaning)}</div>`
+        : `<div class="hanzi">${esc(w.word)}</div><div class="pinyin">${esc(w.reading)}</div><div class="meaning">${esc(w.meaning)}</div>`}
+      <button class="btn-icon speak center-self" data-say="${esc(sent ? w.ex : w.word)}">🔊 먼저 듣기</button>
     </section>
     <div class="row center-row"><button class="mic" id="mic">🎤</button></div>
     <p class="hint" id="heard">버튼을 누르고 말하세요</p>
@@ -810,15 +915,19 @@ function showSpeak(e) {
     if (done) return; done = true;
     stopListening();
     mic.disabled = true; document.getElementById('skip').remove();
-    result(ok, w, { note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
+    result(ok, w, { sentence: sent, note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
   };
+  if (sent) setTimeout(() => speak(w.ex, 0.8), 250);
   mic.addEventListener('click', async () => {
     if (done || busy) return;
     busy = true;
     try {
       const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = '듣고 있어요…'; });
       const alts = raw.map(t => t.replace(/[，。！？、,.!?\s]/g, ''));
-      const ok = alts.some(t => t.includes(w.word) || [...sameSound].some(x => t.includes(x)));
+      // 문장: 글자의 70% 이상이 들렸으면 정답 / 단어: 같은 소리 단어가 들렸으면 정답
+      const ok = sent
+        ? alts.some(t => [...target].filter(ch => t.includes(ch)).length >= Math.ceil([...target].length * 0.7))
+        : alts.some(t => t.includes(w.word) || [...sameSound].some(x => t.includes(x)));
       heard.textContent = `들린 말: ${alts[0] || '(없음)'}`;
       tries++;
       if (ok) finishSpeak(true);
@@ -886,7 +995,10 @@ function result(ok, w, opt = {}) {
   else {
     S.combo = 0; sfx('bad'); S.missed.add(w.id);
     // 틀린 문제는 레슨 끝에 다른 형태로 다시 나옵니다.
-    S.ex.push(opt.sentence ? exBuild(w) : exChoice(w, pick(['meaning', 'word'])));
+    // 틀린 단어는 끝에 한 번 더, 이번엔 다른 방향으로 묻습니다
+    const cur = S.ex[S.i] && S.ex[S.i].mode;
+    const again = (opt.sentence ? ['build', 'cloze', 'sentenceMeaning'] : ['meaning', 'word', 'listen', 'listenMeaning', 'pinyinWord']).filter(m => m !== cur);
+    S.ex.push(makeEx(w, pick(again)));
   }
   if (state.settings.autoSpeak) speak(opt.sentence ? w.ex : w.word);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
@@ -964,6 +1076,101 @@ function finish() {
   on('#home', 'click', home);
 }
 
+/* ================= 스피드 퀴즈 =================
+   60초 동안 배운 단어를 여러 방향(O/X, 중→한, 한→중, 듣기)으로 빠르게 맞히는 게임.
+   빠르게 떠올리는 연습은 단어를 "알아보는" 수준에서 "바로 꺼내 쓰는" 수준으로 올려 줍니다. */
+const SPEED_SECONDS = 60, SPEED_MIN_WORDS = 8;
+let SQ = null;
+function speedPool() { return words.filter(w => L().words[w.id]); }
+function speedQuestion() {
+  const pool = speedPool();
+  let w;
+  do { w = pick(pool); } while (pool.length > 1 && SQ.last === w.id);
+  SQ.last = w.id;
+  const modes = ['truefalse', 'truefalse', 'meaning', 'word'].concat(canSpeak() ? ['listen'] : []);
+  return exChoice(w, pick(modes));
+}
+function startSpeed() {
+  if (speedPool().length < SPEED_MIN_WORDS) return;
+  SQ = { score: 0, wrong: 0, combo: 0, best: 0, end: Date.now() + SPEED_SECONDS * 1000, missed: new Set(), last: null };
+  SQ.timer = setInterval(() => {
+    const left = Math.max(0, Math.ceil((SQ.end - Date.now()) / 1000));
+    const el = document.getElementById('sq-time');
+    if (el) { el.textContent = left; el.parentElement.style.setProperty('--p', left / SPEED_SECONDS); el.parentElement.classList.toggle('hurry', left <= 10); }
+    if (left <= 0) speedEnd();
+  }, 200);
+  speedStep();
+}
+function speedStep() {
+  if (!SQ) return;
+  const e = SQ.cur = speedQuestion(), w = e.w;
+  const prompt = {
+    truefalse: `<div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
+    meaning: `<div class="hanzi">${esc(w.word)}</div>`,
+    word: `<div class="meaning big">${esc(w.meaning)}</div>`,
+    listen: `<div class="row center-row"><button class="speaker" id="play">🔊</button></div>`,
+  }[e.mode];
+  render(`
+    <div class="topbar">
+      <button class="btn-icon" id="sq-quit" aria-label="그만하기">✕</button>
+      <div class="grow sq-score"><b>${SQ.score}</b> 점 ${SQ.combo >= 3 ? `<span class="combo">🔥${SQ.combo}</span>` : ''}</div>
+      <div class="sq-clock" style="--p:${Math.max(0, (SQ.end - Date.now()) / 1000 / SPEED_SECONDS)}"><span id="sq-time">${Math.max(0, Math.ceil((SQ.end - Date.now()) / 1000))}</span></div>
+    </div>
+    <span class="mode-tag">${esc(MODE_LABEL[e.mode])}</span>
+    <section class="card word-card">${prompt}</section>
+    <div class="options ${e.mode === 'truefalse' || e.mode === 'word' || e.mode === 'listen' ? 'grid2' : ''}">
+      ${e.options.map(o => `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}</button>`).join('')}
+    </div>
+    <div class="spacer"></div>
+  `);
+  on('#sq-quit', 'click', () => { clearInterval(SQ.timer); SQ = null; profile(); });
+  if (e.mode === 'listen') { setTimeout(() => speak(w.word, 0.9, true), 100); on('#play', 'click', () => speak(w.word, 0.9, true)); }
+  on('.option', 'click', ev => {
+    if (!SQ) return;
+    const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
+    $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
+    if (ok) { SQ.score++; SQ.combo++; SQ.best = Math.max(SQ.best, SQ.combo); sfx('good'); }
+    else { btn.classList.add('wrong'); SQ.wrong++; SQ.combo = 0; SQ.missed.add(w.id); SQ.end -= 3000; sfx('bad'); }
+    setTimeout(speedStep, ok ? 250 : 900);
+  });
+}
+function speedEnd() {
+  if (!SQ) return;
+  clearInterval(SQ.timer);
+  const q = SQ; SQ = null;
+  const lang0 = L();
+  const prevBest = lang0.speedBest || 0, record = q.score > prevBest;
+  if (record) lang0.speedBest = q.score;
+  const gain = Math.min(15, Math.ceil(q.score / 2));
+  const before = todayXp();
+  state.xp.total += gain; state.xp.days[dayKey()] = before + gain;
+  const t = dayKey();
+  if (q.score > 0 && state.streak.last !== t) {
+    state.streak.count = state.streak.last === addDays(t, -1) ? state.streak.count + 1 : 1;
+    state.streak.last = t; state.streak.best = Math.max(state.streak.best || 0, state.streak.count);
+  }
+  save(); sfx('done');
+  render(`
+    <div class="spacer"></div>
+    <div class="big-emoji pop">${record ? '🏆' : '⏱️'}</div>
+    <h1 class="center">${record ? '최고 기록!' : '시간 끝!'}</h1>
+    <section class="stats">
+      <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
+      <div class="card stat"><b>${q.score}</b><span>맞힌 수</span></div>
+      <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>최고 기록</span></div>
+    </section>
+    ${q.missed.size ? `<section class="card"><h2>틀린 단어</h2><div class="list">
+      ${[...q.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span><span class="py">${esc(w.reading)}</span><span class="grow">${esc(w.meaning)}</span></button>`).join('')}
+    </div></section>` : ''}
+    <div class="spacer"></div>
+    <button class="btn-block" id="again">한 판 더</button>
+    <button class="btn-block btn-ghost" id="home">그만하기</button>
+  `);
+  bindSpeak();
+  on('#again', 'click', startSpeed);
+  on('#home', 'click', home);
+}
+
 /* ================= 단어장 ================= */
 let wordFilter = 'all';
 function wordList() {
@@ -1030,10 +1237,12 @@ function profile() {
       }).join('')}</div>
     </section>
     <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 배운 단어로 자유 연습 (+5 XP)</button>
+    <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ 60초 스피드 퀴즈 ${L().speedBest ? `(최고 ${L().speedBest}점)` : learned < SPEED_MIN_WORDS ? `(단어 ${SPEED_MIN_WORDS}개부터)` : ''}</button>
     ${navBar()}
   `);
   bindNav();
   on('#practice', 'click', () => startSession('practice'));
+  on('#speed', 'click', startSpeed);
 }
 
 /* ================= 설정 ================= */

@@ -8,9 +8,22 @@
     "tones": true,
     "writing": true,
     "courses": [
-      { "level": "HSK 1", "file": "languages/zh/hsk1.tsv" },
-      { "level": "HSK 2", "file": "languages/zh/hsk2.tsv" },
-      { "level": "HSK 3", "file": "languages/zh/hsk3.tsv" }
+      {
+        "level": "HSK 1",
+        "file": "languages/zh/hsk1.tsv"
+      },
+      {
+        "level": "HSK 2",
+        "file": "languages/zh/hsk2.tsv"
+      },
+      {
+        "level": "HSK 3",
+        "file": "languages/zh/hsk3.tsv"
+      },
+      {
+        "level": "HSK 4",
+        "file": "languages/zh/hsk4.tsv"
+      }
     ],
     "extraWords": "languages/zh/extra.txt"
   }

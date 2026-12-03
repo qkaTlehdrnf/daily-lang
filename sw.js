@@ -1,6 +1,6 @@
 /* 오프라인에서도 열리고, 온라인이면 항상 최신 버전을 받는 서비스 워커 */
-const CACHE = 'daily-lang-v4';
-const CORE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'languages/index.json', 'languages/zh/hsk1.tsv', 'languages/zh/hsk2.tsv', 'languages/zh/hsk3.tsv', 'vendor/hanzi-writer.min.js', 'native.js', 'languages/zh/extra.txt', 'icons/icon-192.png'];
+const CACHE = 'daily-lang-v5';
+const CORE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'languages/index.json', 'languages/zh/hsk1.tsv', 'languages/zh/hsk2.tsv', 'languages/zh/hsk3.tsv', 'languages/zh/hsk4.tsv', 'vendor/hanzi-writer.min.js', 'native.js', 'languages/zh/extra.txt', 'icons/icon-192.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

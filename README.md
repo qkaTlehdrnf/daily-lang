@@ -1,6 +1,6 @@
 # 하루한입 (daily-lang)
 
-매일 5분, 게임처럼 조금씩 새 언어를 배우는 설치형 웹앱입니다. 첫 언어는 중국어이고, HSK 1~3급 단어 594개를 59개 단원으로 나눠 담았습니다. 다른 언어도 데이터 파일만 추가하면 붙일 수 있게 만들었습니다.
+매일 5분, 게임처럼 조금씩 새 언어를 배우는 설치형 웹앱입니다. 첫 언어는 중국어이고, HSK 1~4급 단어 1,192개를 116개 단원으로 나눠 담았습니다. 다른 언어도 데이터 파일만 추가하면 붙일 수 있게 만들었습니다.
 
 **바로 쓰기:** https://qkatlehdrnf.github.io/daily-lang/
 
@@ -40,8 +40,14 @@
 ## 앱 구성
 
 - **학습 경로:** 단원마다 레슨 6개. 새 단어 1·2 → 소리와 성조 → 쓰고 말하기 → 문장 만들기 → 단원 마무리. 앞 레슨을 끝내야 다음이 열립니다.
-- **문제 유형 10가지:** 새 단어 소개, 뜻 고르기, 단어 고르기, 듣고 고르기, 성조 고르기, 짝 맞추기, 병음 입력, 한자 획순 쓰기, 소리 내어 말하기(음성 인식), 단어 타일로 문장 조립.
+- **문제 유형 22가지:** 같은 단어를 여러 방향으로 묻습니다. 문제 위쪽에 어느 방향인지(예: "한국어 → 중국어") 작게 표시됩니다.
+  - 고르기: 중국어 → 뜻, 한국어 → 중국어, 듣고 중국어 고르기, 듣고 뜻 고르기, 병음 → 한자, 한국어 → 병음, 성조가 맞는 병음 고르기, 듣고 몇 성인지 고르기, O/X(뜻이 맞나요?)
+  - 문장: 빈칸 채우기, 문장 → 뜻, 문장 듣고 뜻 고르기, 한국어 → 중국어 문장 고르기, 단어 타일로 문장 조립, 듣고 문장 조립
+  - 직접 만들어 내기: 한자 보고 병음 쓰기, 듣고 병음 받아쓰기, 한국어 보고 중국어(병음) 쓰기, 한자 획순 쓰기, 소리 내어 말하기, 문장 따라 말하기(음성 인식)
+  - 그 밖에: 새 단어 소개, 짝 맞추기
+- **60초 스피드 퀴즈:** 배운 단어가 8개를 넘으면 홈과 기록 탭에 나타납니다. 60초 동안 O/X, 뜻, 단어, 듣기 문제를 빠르게 풉니다. 틀리면 3초가 줄고, 최고 기록이 남습니다.
 - **복습:** 단어마다 "지금 기억하고 있을 확률"을 계산해서, 90% 아래로 떨어질 즈음 복습에 올립니다. 이미 끝낸 단원도 잊어 가는 단어가 생기면 🔁 표시가 붙습니다.
+- **틀린 문제 다시 풀기:** 틀린 단어는 레슨 끝에 다른 방향의 문제로 한 번 더 나옵니다.
 - **게임 요소:** XP, 하루 목표, 🔥 연속 학습일, 별점, 레벨, 연속 정답 콤보, 효과음과 진동.
 - **미니 사전:** 예문의 단어를 누르면 병음과 뜻이 뜹니다.
 
@@ -58,7 +64,9 @@
 | **소리 내어 말하기(산출 효과):** 소리 내어 말한 단어가 더 잘 기억된다 | MacLeod et al. (2010) | 음성 인식으로 확인하는 말하기 문제. 말할 수 없을 때는 감점 없이 건너뛴다 |
 | **성조 지각 훈련, 여러 목소리로 듣기** | Wang, Spence, Jongman & Sereno (1999) | "소리와 성조" 레슨에서 성조가 다른 병음 중 맞는 것 고르기. 기기에 중국어 목소리가 여러 개 있으면 매번 다른 목소리로 들려준다 |
 | **한자 직접 쓰기:** 손으로 써 본 한자가 읽기와 기억에 더 도움이 된다 | Guan, Liu, Chan, Ye & Perfetti (2011) | 획순 쓰기 문제(Hanzi Writer). 두 번 틀리면 다음 획을 힌트로 보여 준다 |
-| **고빈도 어휘 먼저** | Nation (2006) | HSK 1 → 2 → 3 순서, 급수 안에서는 주제별 단원 |
+| **고빈도 어휘 먼저** | Nation (2006) | HSK 1 → 2 → 3 → 4 순서, 급수 안에서는 주제별 단원 |
+| **양방향 학습:** 외국어 → 모국어로만 익히면 알아보기만 늘고, 모국어 → 외국어로 떠올려야 말하고 쓸 수 있게 된다 | Griffin & Harley (1996); Webb (2009) | 같은 단어를 중→한, 한→중, 소리→글자, 소리→뜻, 한국어→병음 쓰기 등 여러 방향으로 번갈아 묻는다 |
+| **유창성 연습:** 이미 아는 것을 시간 압박 속에서 빠르게 꺼내 보는 연습이 따로 필요하다 | Nation (2007) | 배운 단어만으로 하는 60초 스피드 퀴즈 |
 | **교차 연습:** 문제 유형과 단어를 섞어 풀면 구별 능력이 좋아진다 | Brunmair & Richter (2019) | 단원 마무리와 복습은 모든 유형을 섞어 낸다 |
 | **즉각적이고 자세한 피드백** | Hattie & Timperley (2007) | 답하자마자 정답, 병음, 뜻, 발음을 보여 주고, 틀린 단어는 다른 형태의 문제로 레슨 끝에 다시 낸다 |
 | **게임화는 효과가 있지만 설계가 중요하다** | Sailer & Homner (2020); Hosseini Mogavi et al. (2022) | XP·연속 학습·별점은 유지하되, 끝낸 레슨 반복은 XP 절반, 하트 같은 처벌 없음. 점수 쌓기보다 학습이 앞서게 했다 |
@@ -67,6 +75,7 @@
 
 - Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. *Psychological Bulletin, 145*(11), 1029–1052.
 - Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380.
+- Griffin, G., & Harley, T. A. (1996). List learning of second language vocabulary. *Applied Psycholinguistics, 17*(4), 443–460.
 - Guan, C. Q., Liu, Y., Chan, D. H. L., Ye, F., & Perfetti, C. A. (2011). Writing strengthens orthography and alphabetic-coding strengthens phonology in learning to read Chinese. *Journal of Educational Psychology, 103*(3), 509–522.
 - Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research, 77*(1), 81–112.
 - Hosseini Mogavi, R., Guo, B., Zhang, Y., Haq, E.-U., Hui, P., & Ma, X. (2022). When gamification spoils your learning: A qualitative case study of gamification misuse in a language-learning app. *Proceedings of ACM Learning @ Scale 2022*. arXiv:2203.16175.
@@ -74,11 +83,13 @@
 - Kim, S. K., & Webb, S. (2022). The effects of spaced practice on second language learning: A meta-analysis. *Language Learning, 72*(1), 269–319.
 - MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R., & Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 36*(3), 671–685.
 - Nation, I. S. P. (2006). How large a vocabulary is needed for reading and listening? *Canadian Modern Language Review, 63*(1), 59–82.
+- Nation, I. S. P. (2007). The four strands. *Innovation in Language Learning and Teaching, 1*(1), 2–13.
 - Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.
 - Sailer, M., & Homner, L. (2020). The gamification of learning: A meta-analysis. *Educational Psychology Review, 32*, 77–112. https://doi.org/10.1007/s10648-019-09498-w
 - Settles, B., & Meeder, B. (2016). A trainable spaced repetition model for language learning. *Proceedings of ACL 2016*, 1848–1858. https://aclanthology.org/P16-1174/
 - Slamecka, N. J., & Graf, P. (1978). The generation effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Human Learning and Memory, 4*(6), 592–604.
 - Wang, Y., Spence, M. M., Jongman, A., & Sereno, J. A. (1999). Training American listeners to perceive Mandarin tones. *Journal of the Acoustical Society of America, 106*(6), 3649–3658.
+- Webb, S. (2009). The effects of receptive and productive learning of word pairs on vocabulary knowledge. *RELC Journal, 40*(3), 360–376.
 - Ye, J., Su, J., & Cao, Y. (2022). A stochastic shortest path algorithm for optimizing spaced repetition scheduling. *Proceedings of KDD 2022*. https://doi.org/10.1145/3534678.3539081
 
 ## LibreLingo에서 참고한 것
@@ -87,7 +98,7 @@
 
 | LibreLingo의 방식 | 하루한입에 적용한 것 |
 | --- | --- |
-| 코스를 코드와 분리된 YAML 데이터로 관리하고, 문제는 데이터에서 자동으로 만든다 | 단어·예문을 TSV 파일로 관리(`## 제목` 줄이 단원). 문제 10종은 앱이 자동으로 만든다 |
+| 코스를 코드와 분리된 YAML 데이터로 관리하고, 문제는 데이터에서 자동으로 만든다 | 단어·예문을 TSV 파일로 관리(`## 제목` 줄이 단원). 문제 22종은 앱이 자동으로 만든다 |
 | 같은 단어의 문제는 쉬운 것(그림 카드) → 어려운 것(직접 입력) 순서로 낸다 | 새 단어 레슨은 소개 → 뜻 고르기 → 단어 고르기/듣기 → 짝 맞추기, 이후 레슨에서 입력·쓰기·말하기로 난도를 올린다 |
 | 문장 조립 타일의 헷갈리는 보기를 정답과 비슷한 단어로 고른다 | 보기를 고를 때 같은 급수, 같은 글자를 쓰는 단어, 소리가 같은 단어를 우선한다 |
 | 오래 안 한 스킬은 "시든(stale)" 상태로 표시해 다시 연습하게 한다 | 끝낸 단원에 잊어 가는 단어가 생기면 🔁 개수를 띄우고, 누르면 그 단원만 복습한다 |
@@ -107,7 +118,7 @@ capacitor.config.json, scripts/build-web.mjs   앱에 넣을 웹 파일 준비
 sw.js                           오프라인 캐시
 manifest.webmanifest, icons/    설치용 정보
 languages/index.json            언어 목록과 급수별 파일
-languages/zh/hsk1.tsv ~ hsk3.tsv  중국어 단어 (한자 / 병음 / 뜻 / 예문 / 예문 병음 / 예문 뜻)
+languages/zh/hsk1.tsv ~ hsk4.tsv  중국어 단어 (한자 / 병음 / 뜻 / 예문 / 예문 병음 / 예문 뜻)
 languages/zh/extra.txt          문장 조립 타일을 나눌 때만 쓰는 보조 단어
 vendor/                         Hanzi Writer와 한자 획순 데이터
 ```
