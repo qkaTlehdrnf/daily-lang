@@ -1,7 +1,11 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.3.0';
+const APP_VERSION = '0.4.0';
+// 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
+const REPO = 'qkaTlehdrnf/daily-lang';
+const REPO_BRANCH = 'main';
+const NATIVE = !!(window.Native && window.Native.isNative);
 const STORE_KEY = 'daily-lang:v2';
 const SCHEMA = 3;
 const TARGET_RECALL = 0.9;   // 기억할 확률이 90%로 떨어질 즈음 복습
@@ -121,16 +125,48 @@ function parseCourse(text, level) {
   return out;
 }
 
-async function loadLanguage() {
-  languages = await (await fetch('languages/index.json')).json();
+/* ================= 콘텐츠 받아 오기 =================
+   앱(안드로이드)은 GitHub 저장소의 최신 데이터를 먼저 받아 오고, 실패하면 마지막으로 받은 것,
+   그것도 없으면 앱에 들어 있는 데이터를 씁니다. 웹 버전은 GitHub Pages가 곧 저장소라 그대로 읽습니다.
+   그래서 누군가 저장소에 단어나 언어를 추가하면 앱을 새로 설치하지 않아도 반영됩니다. */
+const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/${REPO_BRANCH}/`;
+const CONTENT_KEY = 'daily-lang:content';
+let contentInfo = { source: 'bundled', at: null };
+function contentCache() { try { return JSON.parse(localStorage.getItem(CONTENT_KEY)) || { files: {}, at: null }; } catch (e) { return { files: {}, at: null }; } }
+function withTimeout(promise, ms) { return Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]); }
+async function fetchText(url) {
+  const r = await fetch(url, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(r.status);
+  return r.text();
+}
+// path: 'languages/index.json' 같은 저장소 안의 경로
+async function getContent(path, fresh) {
+  if (NATIVE && state.settings.remoteContent !== false) {
+    const cache = contentCache();
+    if (fresh) {
+      try {
+        const t = await withTimeout(fetchText(RAW_BASE + path + '?t=' + Date.now()), 6000);
+        cache.files[path] = t; cache.at = new Date().toISOString();
+        try { localStorage.setItem(CONTENT_KEY, JSON.stringify(cache)); } catch (e) {}
+        contentInfo = { source: 'github', at: cache.at };
+        return t;
+      } catch (e) { /* 인터넷이 없거나 GitHub가 느리면 아래로 */ }
+    }
+    if (cache.files[path]) { if (contentInfo.source !== 'github') contentInfo = { source: 'cache', at: cache.at }; return cache.files[path]; }
+  }
+  return fetchText(path);
+}
+
+async function loadLanguage(fresh = true) {
+  languages = JSON.parse(await getContent('languages/index.json', fresh));
   lang = languages.find(l => l.code === state.settings.lang) || languages[0];
   state.settings.lang = lang.code;
-  const parts = await Promise.all(lang.courses.map(async c => parseCourse(await (await fetch(c.file)).text(), c.level)));
+  const parts = await Promise.all(lang.courses.map(async c => parseCourse(await getContent(c.file, fresh), c.level)));
   words = parts.flatMap(p => p.words);
   units = parts.flatMap(p => p.units).map((u, i) => ({ ...u, index: i }));
   lexicon = new Map(words.map(w => [w.word, w]));
   if (lang.extraWords) {
-    try { (await (await fetch(lang.extraWords)).text()).split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(w)) lexicon.set(w, null); }); } catch (e) {}
+    try { (await getContent(lang.extraWords, fresh)).split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(w)) lexicon.set(w, null); }); } catch (e) {}
   }
 }
 const byId = id => words.find(w => w.id === id);
@@ -168,16 +204,18 @@ function dueWords(pool = words) {
 /* ================= 소리 ================= */
 let voices = [];
 function pickVoices() {
+  if (NATIVE && window.Native.hasTTS) { if (lang) window.Native.loadVoices(lang.speechLang).then(v => { voices = v; }); return; }
   if (!('speechSynthesis' in window) || !lang) return;
   const all = speechSynthesis.getVoices(), want = lang.speechLang.toLowerCase(), base = want.split('-')[0];
   const exact = all.filter(v => v.lang.replace('_', '-').toLowerCase() === want);
   voices = exact.length ? exact : all.filter(v => v.lang.toLowerCase().startsWith(base));
 }
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoices;
-const canSpeak = () => 'speechSynthesis' in window;
+const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in window);
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
+  if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = lang.speechLang;
@@ -186,7 +224,25 @@ function speak(text, rate = 0.85, vary = false) {
   speechSynthesis.speak(u);
 }
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-const canListen = () => !!SR && state.settings.speaking;
+const hasListen = () => (NATIVE ? window.Native.hasSTT : !!SR);
+const canListen = () => hasListen() && state.settings.speaking;
+// 음성 인식 한 번: 들린 말 후보 목록을 돌려줍니다
+function listenOnce(onStart) {
+  if (NATIVE) { onStart(); return window.Native.listen(lang.speechLang); }
+  return new Promise((resolve, reject) => {
+    const rec = new SR(); rec.lang = lang.speechLang; rec.interimResults = false; rec.maxAlternatives = 5;
+    let got = false;
+    rec.onresult = ev => { got = true; resolve([...ev.results[0]].map(a => a.transcript)); };
+    rec.onerror = ev => reject(new Error(ev.error || 'error'));
+    rec.onend = () => { if (!got) resolve([]); };
+    listenOnce.current = rec;
+    rec.start(); onStart();
+  });
+}
+function stopListening() {
+  if (NATIVE) window.Native.stopListening();
+  else try { listenOnce.current && listenOnce.current.abort(); } catch (e) {}
+}
 
 let actx = null;
 function sfx(kind) {
@@ -387,6 +443,30 @@ function buildPractice() {
   return { ex, words: known };
 }
 
+/* ================= 앱 새 버전 확인 (GitHub Releases) ================= */
+let updateInfo = null;
+function newerThan(a, b) {
+  const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
+  for (let i = 0; i < 3; i++) { if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) > (pb[i] || 0); }
+  return false;
+}
+async function checkAppUpdate(force = false) {
+  if (!NATIVE && !force) return null;
+  try {
+    const last = Number(localStorage.getItem('daily-lang:update-checked') || 0);
+    if (!force && Date.now() - last < 6 * 3600e3 && updateInfo) return updateInfo;
+    const r = await withTimeout(fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } }), 6000);
+    if (!r.ok) return null;
+    const rel = await r.json();
+    const version = String(rel.tag_name || '').replace(/^v/, '');
+    const apk = (rel.assets || []).find(a => a.name.endsWith('.apk'));
+    updateInfo = { version, newer: !!version && newerThan(version, APP_VERSION), url: apk ? apk.browser_download_url : rel.html_url, page: rel.html_url, notes: rel.body || '' };
+    localStorage.setItem('daily-lang:update-checked', String(Date.now()));
+    return updateInfo;
+  } catch (e) { return null; }
+}
+function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
+
 /* ================= 홈: 학습 경로 ================= */
 let tab = 'learn';
 function navBar() {
@@ -445,8 +525,15 @@ function home() {
       </section>`;
   }).join('');
 
+  const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
   render(`
     ${topStats()}
+    ${upd ? `
+      <button class="card review-banner update-banner" id="update">
+        <span class="big">⬇️</span>
+        <span class="grow"><b>새 버전 v${esc(upd.version)}이 나왔어요</b><br><span class="small muted">눌러서 받은 뒤 설치하면 기록은 그대로 유지돼요</span></span>
+        <span class="go">›</span>
+      </button>` : ''}
     ${due.length ? `
       <button class="card review-banner" id="review">
         <span class="big">🔁</span>
@@ -461,6 +548,7 @@ function home() {
   `);
   bindNav();
   on('#review', 'click', () => startSession('review'));
+  on('#update', 'click', () => openExternal(upd.url));
   on('[data-unit-review]', 'click', e => startSession('review', null, units[Number(e.currentTarget.dataset.unitReview)].words));
   on('[data-lesson]', 'click', e => openLesson(e.currentTarget.dataset.lesson));
   on('#more-before', 'click', () => { homeExpand.before = true; home(); });
@@ -717,37 +805,40 @@ function showSpeak(e) {
   bindQuit(); bindSpeak();
   const heard = document.getElementById('heard'), mic = document.getElementById('mic');
   const sameSound = new Set(words.filter(x => pinyinParts(x.reading).letters === pinyinParts(w.reading).letters).map(x => x.word));
-  let tries = 0, rec = null, done = false;
+  let tries = 0, done = false, busy = false;
   const finishSpeak = ok => {
     if (done) return; done = true;
-    try { rec && rec.abort(); } catch (er) {}
+    stopListening();
     mic.disabled = true; document.getElementById('skip').remove();
     result(ok, w, { note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
   };
-  mic.addEventListener('click', () => {
-    if (done) return;
+  mic.addEventListener('click', async () => {
+    if (done || busy) return;
+    busy = true;
     try {
-      rec = new SR(); rec.lang = lang.speechLang; rec.interimResults = false; rec.maxAlternatives = 5;
-      mic.classList.add('on'); heard.textContent = '듣고 있어요…';
-      rec.onresult = ev => {
-        const alts = [...ev.results[0]].map(a => a.transcript.replace(/[，。！？、,.!?\s]/g, ''));
-        const ok = alts.some(t => t.includes(w.word) || [...sameSound].some(s => t.includes(s)));
-        heard.textContent = `들린 말: ${alts[0] || '(없음)'}`;
-        tries++;
-        if (ok) finishSpeak(true);
-        else if (tries >= 2) finishSpeak(false);
-        else { heard.textContent += ' · 한 번 더 해 볼까요?'; sfx('bad'); }
-      };
-      rec.onerror = () => { heard.textContent = '마이크를 쓸 수 없어요. 아래 버튼으로 넘어가세요.'; };
-      rec.onend = () => mic.classList.remove('on');
-      rec.start();
-    } catch (er) { heard.textContent = '이 기기에서는 음성 인식을 쓸 수 없어요.'; }
+      const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = '듣고 있어요…'; });
+      const alts = raw.map(t => t.replace(/[，。！？、,.!?\s]/g, ''));
+      const ok = alts.some(t => t.includes(w.word) || [...sameSound].some(x => t.includes(x)));
+      heard.textContent = `들린 말: ${alts[0] || '(없음)'}`;
+      tries++;
+      if (ok) finishSpeak(true);
+      else if (tries >= 2) finishSpeak(false);
+      else { heard.textContent += ' · 한 번 더 해 볼까요?'; sfx('bad'); }
+    } catch (er) {
+      heard.textContent = er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.';
+    } finally { busy = false; mic.classList.remove('on'); }
   });
   // 건너뛰기는 틀린 것으로 치지 않아요
-  on('#skip', 'click', () => { done = true; try { rec && rec.abort(); } catch (er) {} next(); });
+  on('#skip', 'click', () => { done = true; stopListening(); next(); });
 }
 
-/* 한자 직접 쓰기 (Hanzi Writer) */
+/* 한자 직접 쓰기 (Hanzi Writer)
+   획순 데이터: 앱에 든 것 → 저장소 → hanzi-writer-data CDN 순서로 찾습니다(새로 추가된 글자 대비). */
+async function loadCharData(ch) {
+  const urls = [`vendor/hanzi-data/${ch}.json`, `${RAW_BASE}vendor/hanzi-data/${encodeURIComponent(ch)}.json`, `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(ch)}.json`];
+  for (const u of urls) { try { const r = await fetch(u); if (r.ok) return await r.json(); } catch (e) {} }
+  throw new Error('no stroke data');
+}
 function showWrite(e) {
   const w = e.w, chars = [...w.word];
   let ci = 0, mistakes = 0;
@@ -771,7 +862,7 @@ function showWrite(e) {
     outlineColor: getComputedStyle(document.documentElement).getPropertyValue('--line').trim() || '#ddd',
     drawingColor: getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#c8442f',
     highlightColor: getComputedStyle(document.documentElement).getPropertyValue('--good').trim() || '#2f8f5b',
-    charDataLoader: (ch, ok, fail) => fetch(`vendor/hanzi-data/${ch}.json`).then(r => r.json()).then(ok).catch(fail),
+    charDataLoader: (ch, ok, fail) => loadCharData(ch).then(ok).catch(fail),
   }));
   on('#demo', 'click', () => writers[ci].animateCharacter());
   const startQuiz = () => {
@@ -962,9 +1053,16 @@ function settings() {
       <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
       <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
       <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
-      ${SR ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
+      ${hasListen() ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
       ${canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (你好) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
       ${canSpeak() && !voices.length ? '<p class="small muted">중국어 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 중국어 음성을 받아 주세요.</p>' : ''}
+    </section>
+    <section class="card stack"><h2>콘텐츠와 업데이트</h2>
+      <p class="small muted">단어와 언어는 오픈소스 저장소 <a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.</p>
+      <p class="small">${NATIVE ? `지금 쓰는 데이터: ${contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터'}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString('ko-KR')})` : ''}` : '웹 버전은 항상 GitHub Pages의 최신 내용이에요.'}</p>
+      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}</p>
+      <button class="btn-ghost" id="checkupdate">🔄 지금 업데이트 확인</button>
+      <p class="small muted" id="updmsg"></p>
     </section>
     <section class="card stack"><h2>기록 백업</h2>
       <p class="small muted">학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.</p>
@@ -981,6 +1079,17 @@ function settings() {
   on('[data-auto]', 'click', e => { st.autoSpeak = e.currentTarget.dataset.auto === '1'; save(); settings(); });
   on('[data-speaking]', 'click', e => { st.speaking = e.currentTarget.dataset.speaking === '1'; save(); settings(); });
   on('#testvoice', 'click', () => speak('你好', 0.85, true));
+  on('[data-ext]', 'click', e => { e.preventDefault(); openExternal(e.currentTarget.href); });
+  on('#checkupdate', 'click', async () => {
+    const msg = document.getElementById('updmsg');
+    msg.textContent = '확인하는 중…';
+    try {
+      await loadLanguage(true); pickVoices();
+      const u = await checkAppUpdate(true);
+      msg.textContent = `단어 ${words.length}개를 ${contentInfo.source === 'github' || !NATIVE ? '최신으로 받았어요' : '불러왔어요(GitHub에 연결하지 못함)'}. ` + (u && u.newer ? `새 앱 버전 v${u.version}이 있어요.` : '앱은 최신 버전이에요.');
+      if (u && u.newer) setTimeout(() => settings(), 1500);
+    } catch (er) { msg.textContent = '확인하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
+  });
   on('#export', 'click', exportData);
   on('#import', 'click', () => document.getElementById('file').click());
   on('#file', 'change', importData);
@@ -1007,14 +1116,27 @@ function importData(e) {
 
 /* ================= 시작 ================= */
 async function boot() {
-  try { await loadLanguage(); }
+  try { await loadLanguage(false); }
   catch (e) { render('<div class="spacer"></div><p class="center">단어를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p><div class="spacer"></div>'); return; }
   save();
   pickVoices();
   home();
+  if (NATIVE) {
+    // 화면은 바로 띄우고, 뒤에서 GitHub 최신 데이터와 새 버전을 확인합니다
+    const before = words.length;
+    loadLanguage(true).then(() => { if (!S && tab === 'learn' && words.length !== before) home(); }).catch(() => {});
+    checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
+    window.Native.onBack(() => {
+      const sheet = document.querySelector('.sheet-bg');
+      if (sheet) return sheet.remove();
+      if (S) return document.getElementById('quit') && document.getElementById('quit').click();
+      if (tab !== 'learn') return go('learn');
+      window.Native.exit();
+    });
+  }
 }
 boot();
 
-if ('serviceWorker' in navigator) {
+if ('serviceWorker' in navigator && !NATIVE) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }

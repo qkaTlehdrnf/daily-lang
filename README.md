@@ -6,15 +6,36 @@
 
 ## 핸드폰에 설치하기
 
-- **아이폰 (Safari):** 위 주소를 Safari로 연다 → 공유 버튼 → "홈 화면에 추가"
-- **안드로이드 (Chrome):** 위 주소를 Chrome으로 연다 → 메뉴(⋮) → "앱 설치" 또는 "홈 화면에 추가"
+### 안드로이드 앱 (APK)
 
-설치하면 일반 앱처럼 전체 화면으로 열리고, 한 번 연 화면은 인터넷 없이도 동작합니다.
+1. 핸드폰으로 [최신 릴리스](https://github.com/qkaTlehdrnf/daily-lang/releases/latest)를 열고 `daily-lang-v….apk`를 내려받는다.
+2. 파일을 열면 "출처를 알 수 없는 앱" 설치 허용을 물어본다. 이번 한 번만 허용하고 설치한다.
+3. 앱 서랍에 생긴 **하루한입**을 연다.
+
+앱은 스토어를 거치지 않고 GitHub에서 바로 받습니다. 새 버전이 나오면 앱 첫 화면에 "새 버전이 나왔어요" 배너가 뜨고, 눌러서 받은 APK를 설치하면 기록을 유지한 채 덮어 설치됩니다.
+
+### 아이폰이나 다른 기기 (웹 앱)
+
+- **아이폰 (Safari):** https://qkatlehdrnf.github.io/daily-lang/ 을 Safari로 연다 → 공유 버튼 → "홈 화면에 추가"
+- **안드로이드 Chrome:** 같은 주소를 열고 메뉴(⋮) → "앱 설치"
+
 발음이 안 나오면 휴대폰 설정의 "텍스트 음성 변환(TTS)"에서 중국어 음성을 내려받아 주세요.
 
-## 업데이트하는 법
+## 업데이트되는 방식
 
-`main` 브랜치에 푸시하면 GitHub Pages가 1~2분 안에 다시 배포하고, 앱은 다음에 열 때 새 버전을 받습니다(서비스 워커가 네트워크 우선으로 동작). 앱스토어 심사는 필요 없습니다. 학습 기록은 브라우저에 저장되며 버전이 바뀌어도 자동으로 옮겨집니다.
+앱은 이 오픈소스 저장소를 직접 보고 스스로 업데이트합니다.
+
+| 무엇이 바뀌었나 | 어떻게 반영되나 |
+| --- | --- |
+| **단어·예문·단원·새 언어** (`languages/` 폴더) | `main`에 합쳐지면 앱이 다음에 열릴 때 GitHub에서 받아 온다. 앱을 다시 설치할 필요 없음. 인터넷이 없으면 마지막으로 받은 데이터를 쓴다 |
+| **앱 화면·기능** (`app.js` 등) | `app.js`의 `APP_VERSION`을 올리고 같은 이름의 태그(예: `v0.5.0`)를 푸시하면 GitHub Actions가 APK를 만들어 릴리스에 올린다. 앱은 GitHub Releases를 확인해 새 버전 배너를 띄운다 |
+| **웹 버전** | `main`에 푸시하면 GitHub Pages가 1~2분 안에 다시 배포한다 |
+
+설정 화면의 "지금 업데이트 확인" 버튼으로 바로 확인할 수도 있습니다.
+
+### APK 서명 키
+
+같은 키로 서명해야 덮어 설치가 됩니다. 기본으로는 저장소에 든 공개 키(`android/app/daily-lang-public.keystore`, 비밀번호 `daily-lang`)로 서명합니다. 누구나 같은 키로 서명할 수 있으니 **APK는 이 저장소의 Releases에서만 받으세요.** Play 스토어에 올리거나 키를 따로 관리하려면 저장소 Settings → Secrets에 `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`를 넣으면 그 키를 씁니다(키를 바꾸면 한 번은 지우고 새로 설치해야 함).
 
 ## 앱 구성
 
@@ -79,6 +100,10 @@ LibreLingo에 없거나 약했던 부분(중국어 성조 훈련, 한자 쓰기,
 
 ```
 index.html, style.css, app.js   앱 전체 (빌드 과정 없음, 순수 HTML/CSS/JS)
+native.js                       안드로이드 앱에서만 쓰는 기능(음성 읽기·인식, 외부 링크) 연결
+android/                        Capacitor 안드로이드 프로젝트
+capacitor.config.json, scripts/build-web.mjs   앱에 넣을 웹 파일 준비
+.github/workflows/android.yml   APK 자동 빌드와 릴리스
 sw.js                           오프라인 캐시
 manifest.webmanifest, icons/    설치용 정보
 languages/index.json            언어 목록과 급수별 파일
@@ -103,7 +128,12 @@ vendor/                         Hanzi Writer와 한자 획순 데이터
 
 ## 로컬에서 실행
 
+웹: `python3 -m http.server 8000` 후 http://localhost:8000 을 연다.
+
+안드로이드: Node 22, JDK 21, Android SDK가 있으면
+
 ```
-python3 -m http.server 8000
+npm ci
+npm run sync          # www/ 준비 + Capacitor 동기화
+cd android && ./gradlew assembleRelease
 ```
-그다음 http://localhost:8000 을 연다.
