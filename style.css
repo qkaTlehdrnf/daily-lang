@@ -150,7 +150,12 @@ button:disabled { opacity: .45; cursor: default; }
 .result.good .result-inner { background: var(--good-soft); color: var(--good); }
 .result.bad .result-inner { background: var(--bad-soft); color: var(--bad); }
 .result-title { font-size: 20px; font-weight: 800; }
-.result-zh { font-size: 24px; color: var(--ink); }
+.result-zh { font-size: 30px; color: var(--ink); }
+.result-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.result-head .py { font-size: 18px; font-weight: 700; }
+.result-mean { font-size: 18px; font-weight: 700; color: var(--ink); }
+.result-word { opacity: .85; }
+.result-word .zh { font-weight: 700; }
 .result .py { color: inherit; }
 .result.good .btn-block { background: var(--good); box-shadow: 0 4px 0 var(--good-dark); margin-top: 8px; }
 .result.bad .btn-block { background: var(--bad); box-shadow: 0 4px 0 #8e2a1f; margin-top: 8px; }

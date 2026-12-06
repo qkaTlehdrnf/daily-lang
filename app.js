@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.0';
+const APP_VERSION = '0.7.1';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -956,6 +956,7 @@ function showMatch(e) {
     if (sel.dataset.id === b.dataset.id) {
       [sel, b].forEach(x => { x.classList.remove('sel'); x.classList.add('correct', 'gone'); x.disabled = true; });
       matched++; sfx('good');
+      if (b.dataset.side === 'r') speak(byId(b.dataset.id).word);  // 짝을 맞히면 발음을 한 번 더
       if (matched === e.words.length) {
         const ok = mistakes === 0;
         S.total++; if (ok) { S.right++; S.combo++; S.bestCombo = Math.max(S.bestCombo, S.combo); } else S.combo = 0;
@@ -1180,7 +1181,9 @@ function result(ok, w, opt = {}) {
     // 끝까지 미루지 않고 3~5문제 뒤에 다시 (짧은 간격으로 한 번 더 떠올리기)
     S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, makeEx(w, pick(again)));
   }
-  if (state.settings.autoSpeak) speak(opt.sentence ? w.ex : w.word);
+  // 맞혔든 틀렸든 정답의 발음을 한 번 더 들려줍니다
+  const said = opt.sentence ? w.ex : w.word;
+  if (state.settings.autoSpeak) speak(said);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
   const auto = ok && state.settings.autoNext !== false;
   const panel = document.createElement('div');
@@ -1189,8 +1192,10 @@ function result(ok, w, opt = {}) {
     <div class="result-inner">
       <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${S.combo}연속!` : ''}` : '❌ 정답은'}</p>
       ${opt.sentence
-        ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="small">${esc(w.exMeaning)}</p>`
-        : `<p><span class="zh result-zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> · ${esc(w.meaning)} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>`}
+        ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
+           <p class="result-word small"><span class="zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> ${esc(w.meaning)}</p>`
+        : `<p class="result-head"><span class="zh result-zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
+           <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
       ${ok ? '' : '<p class="small">이 단어는 조금 뒤에 한 번 더 나와요.</p>'}
       <button class="btn-block" id="cont">계속${auto ? '<i class="auto-bar"></i>' : ''}</button>
@@ -1202,7 +1207,10 @@ function result(ok, w, opt = {}) {
   const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); next(); };
   cont.addEventListener('click', go);
   // 맞히면 1초 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
-  const timer = auto ? setTimeout(go, AUTO_NEXT_MS) : null;
+  // 발음이 끝나기 전에 넘어가지 않게, 긴 말(문장)일수록 조금 더 기다립니다
+  const wait = Math.max(AUTO_NEXT_MS, state.settings.autoSpeak && canSpeak() ? 500 + [...said].length * 300 : 0);
+  if (auto) panel.querySelector('.auto-bar').style.animationDuration = wait + 'ms';
+  const timer = auto ? setTimeout(go, wait) : null;
   setTimeout(() => cont.focus(), 50);
 }
 
@@ -1459,7 +1467,7 @@ function settings() {
     <section class="card stack"><h2>소리</h2>
       <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
       <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
-      <div class="row spread"><span>맞히면 1초 뒤 자동으로 넘어가기</span>${seg('autonext', [[1, '켜기'], [0, '끄기']], st.autoNext !== false ? 1 : 0)}</div>
+      <div class="row spread"><span>맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기</span>${seg('autonext', [[1, '켜기'], [0, '끄기']], st.autoNext !== false ? 1 : 0)}</div>
       <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
       ${hasListen() ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
       ${canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (你好) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
