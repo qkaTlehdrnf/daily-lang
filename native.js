@@ -46,8 +46,12 @@
   async function runningLive() {
     try { const [{ path }, lp] = await Promise.all([WV.getServerBasePath(), livePath()]); return !!path && path.replace(/\/$/, '') === lp.replace(/\/$/, ''); } catch (e) { return false; }
   }
-  let prepared = null;
-  async function liveUpdate(repo, onProgress = () => {}) {
+  let prepared = null, running = null;
+  function liveUpdate(repo, onProgress) {
+    if (!running) running = doLiveUpdate(repo, onProgress || (() => {})).finally(() => { running = null; });
+    return running;
+  }
+  async function doLiveUpdate(repo, onProgress) {
     if (!FS || !WV) return { status: 'unsupported' };
     if (prepared) return prepared;
     let local;
@@ -74,17 +78,24 @@
       if (!r.ok) throw new Error(`download ${p}`);
       const buf = await r.arrayBuffer();
       if (await blobSha(buf) !== remote[p]) throw new Error(`hash ${p}`);
-      got[p] = buf; onProgress(++n, fetchList.length);
+      got[p] = buf; n++;
     }
     // 2) 처음이면 지금 쓰는(APK에 든) 파일을 web/live 로 한 번 옮겨 둡니다
     if (!(await runningLive())) {
       try { await FS.rmdir({ path: LIVE, directory: 'DATA', recursive: true }); } catch (e) {}
-      for (const p of Object.keys(remote)) {
-        if (got[p]) continue;
-        const r = await fetch(p);
-        if (!r.ok) throw new Error(`local ${p}`);
-        await write(p, await r.arrayBuffer());
-      }
+      // 파일이 1,000개가 넘어서(한자 획순 데이터) 여러 개를 동시에 옮깁니다
+      const todo = Object.keys(remote).filter(p => !got[p]);
+      let k = 0, done = 0;
+      const worker = async () => {
+        while (k < todo.length) {
+          const p = todo[k++];
+          const r = await fetch(p);
+          if (!r.ok) throw new Error(`local ${p}`);
+          await write(p, await r.arrayBuffer());
+          if (++done % 25 === 0) onProgress(done, todo.length);
+        }
+      };
+      await Promise.all(Array.from({ length: 8 }, worker));
     }
     // 3) 바뀐 파일과 새 목록(bundle.json)을 씁니다. bundle.json 이 맨 마지막이에요.
     for (const p of fetchList) await write(p, got[p]);
@@ -140,6 +151,7 @@
     stopListening() { try { STT && STT.stop(); } catch (e) {} },
     openUrl(url) { if (Browser) Browser.open({ url }); else window.open(url, '_blank'); },
     onBack(fn) { if (App) App.addListener('backButton', fn); },
+    onResume(fn) { if (App) App.addListener('resume', fn); },
     exit() { if (App) App.exitApp(); },
     canLiveUpdate: !!(FS && WV),
     liveUpdate,

@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.1';
+const APP_VERSION = '0.7.2';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -619,7 +619,7 @@ async function checkAppUpdate(force = false) {
     // 1) 바뀐 파일만 받아 바로 업데이트 (APK를 다시 설치할 필요 없음)
     if (NATIVE && window.Native.canLiveUpdate) {
       try {
-        const r = await window.Native.liveUpdate(REPO);
+        const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t));
         if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
         else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
         if (updateInfo && updateInfo.live) { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
@@ -635,6 +635,18 @@ async function checkAppUpdate(force = false) {
     localStorage.setItem('daily-lang:update-checked', String(Date.now()));
     return updateInfo;
   } catch (e) { return null; }
+}
+// 처음 받을 때는 1분쯤 걸릴 수 있어서 홈 화면 위에 진행 상황을 보여 줍니다
+function showUpdateProgress(d, t) {
+  let el = document.getElementById('updprog');
+  if (!el) {
+    if (S || tab !== 'learn') return;
+    const top = document.querySelector('.top-stats');
+    if (!top) return;
+    top.insertAdjacentHTML('afterend', '<div class="card review-banner update-banner" id="updprog"><span class="big">⏳</span><span class="grow"><b>새 버전을 받는 중…</b><br><span class="small muted" id="updpct"></span></span></div>');
+    el = document.getElementById('updprog');
+  }
+  document.getElementById('updpct').textContent = `처음 한 번만 앱 파일을 옮겨요 · ${Math.round(d / t * 100)}%`;
 }
 async function applyLiveUpdate(btn) {
   if (btn) btn.innerHTML = '<span class="big">⏳</span><span class="grow"><b>새 버전으로 바꾸는 중…</b></span>';
@@ -1476,7 +1488,7 @@ function settings() {
     <section class="card stack"><h2>콘텐츠와 업데이트</h2>
       <p class="small muted">단어와 언어는 오픈소스 저장소 <a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.</p>
       <p class="small">${NATIVE ? `지금 쓰는 데이터: ${contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터'}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString('ko-KR')})` : ''}` : '웹 버전은 항상 GitHub Pages의 최신 내용이에요.'}</p>
-      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? ` · 설치 파일 v${esc(apkVer)}` : ''}</p>
+      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? `<br><span class="muted">앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v${esc(apkVer)}, 다시 설치할 필요 없어요)</span>` : ''}</p>
       ${NATIVE ? '<p class="small muted">새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.</p>' : ''}
       <button class="btn-ghost" id="checkupdate">🔄 지금 업데이트 확인</button>
       <p class="small muted" id="updmsg"></p>
@@ -1544,7 +1556,10 @@ async function boot() {
     const before = words.length;
     loadLanguage(true).then(() => { if (!S && tab === 'learn' && words.length !== before) home(); }).catch(() => {});
     window.Native.apkVersion().then(v => { apkVer = v; });
-    checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
+    const check = () => checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
+    check();
+    // 앱을 닫지 않고 다시 열었을 때도(뒤에서 깨어남) 확인합니다
+    window.Native.onResume(() => { if (Date.now() - Number(localStorage.getItem('daily-lang:update-checked') || 0) > 15 * 60e3) { updateInfo = null; check(); } });
     window.Native.onBack(() => {
       const sheet = document.querySelector('.sheet-bg');
       if (sheet) return sheet.remove();
