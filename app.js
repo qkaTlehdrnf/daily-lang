@@ -1,7 +1,15 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.3';
+const APP_VERSION = '0.7.4';
+// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
+const CHANGES = [
+  ['0.7.4', '업데이트가 끝나면 이렇게 알려 드려요'],
+  ['0.7.3', '60초 퀴즈에서도 답한 뒤 정답(한자·병음·뜻)과 발음을 보여 줘요'],
+  ['0.7.2', '새 버전을 받는 동안 진행률이 보여요'],
+  ['0.7.1', '맞혀도 정답 정보를 크게 보여 주고 발음을 끝까지 들려줘요'],
+  ['0.7.0', '앱 안에서 바로 업데이트, 레슨마다 전에 배운 단어(틀린 단어 먼저) 섞기'],
+];
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -1421,6 +1429,27 @@ function wordList() {
   on('[data-word]', 'click', e => showWordSheet(byId(e.currentTarget.dataset.word)));
 }
 // 단어장에서 단어를 누르면: 발음, 뜻, 예문 여러 개
+// 업데이트가 적용된 뒤 처음 켜졌을 때 "업데이트 완료" 팝업
+function showUpdatedPopup() {
+  const KEY = 'daily-lang:seen-version';
+  let prev = null;
+  try { prev = localStorage.getItem(KEY); localStorage.setItem(KEY, APP_VERSION); } catch (e) { return; }
+  if (!prev || prev === APP_VERSION || !newerThan(APP_VERSION, prev)) return;
+  const notes = CHANGES.filter(([v]) => newerThan(v, prev) && !newerThan(v, APP_VERSION));
+  const sheet = document.createElement('div');
+  sheet.className = 'sheet-bg';
+  sheet.innerHTML = `<div class="sheet updated-sheet">
+      <div class="center big-emoji">🎉</div>
+      <h2 class="center">업데이트 완료!</h2>
+      <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
+      ${notes.length ? `<ul class="changes">${notes.map(([v, t]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(t)}</li>`).join('')}</ul>` : ''}
+      <button class="btn-block" id="upd-ok">확인</button>
+    </div>`;
+  document.body.appendChild(sheet);
+  const close = () => sheet.remove();
+  sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
+  sheet.querySelector('#upd-ok').addEventListener('click', close);
+}
 function showWordSheet(w) {
   speak(w.word);
   const sheet = document.createElement('div');
@@ -1562,6 +1591,7 @@ async function boot() {
   save();
   pickVoices();
   home();
+  showUpdatedPopup();
   if (NATIVE) {
     // 화면은 바로 띄우고, 뒤에서 GitHub 최신 데이터와 새 버전을 확인합니다
     const before = words.length;
