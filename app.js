@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.4';
+const APP_VERSION = '0.7.5';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
 const CHANGES = [
+  ['0.7.5', '복습·60초 퀴즈 버튼이 화면 아래에 늘 떠 있어요'],
   ['0.7.4', '업데이트가 끝나면 이렇게 알려 드려요'],
   ['0.7.3', '60초 퀴즈에서도 답한 뒤 정답(한자·병음·뜻)과 발음을 보여 줘요'],
   ['0.7.2', '새 버전을 받는 동안 진행률이 보여요'],
@@ -649,16 +650,16 @@ function showUpdateProgress(d, t) {
   let el = document.getElementById('updprog');
   if (!el) {
     if (S || tab !== 'learn') return;
-    const top = document.querySelector('.top-stats');
-    if (!top) return;
-    top.insertAdjacentHTML('afterend', '<div class="card review-banner update-banner" id="updprog"><span class="big">⏳</span><span class="grow"><b>새 버전을 받는 중…</b><br><span class="small muted" id="updpct"></span></span></div>');
+    const dock = document.querySelector('.dock');
+    if (!dock) return;
+    dock.insertAdjacentHTML('afterbegin', '<span class="dock-btn upd" id="updprog">⏳ 새 버전 받는 중 <span id="updpct"></span></span>');
     el = document.getElementById('updprog');
   }
-  document.getElementById('updpct').textContent = `처음 한 번만 앱 파일을 옮겨요 · ${Math.round(d / t * 100)}%`;
+  document.getElementById('updpct').textContent = `${Math.round(d / t * 100)}%`;
 }
 async function applyLiveUpdate(btn) {
-  if (btn) btn.innerHTML = '<span class="big">⏳</span><span class="grow"><b>새 버전으로 바꾸는 중…</b></span>';
-  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.innerHTML = '<span class="grow">바꾸지 못했어요. 앱을 다시 켜 보세요.</span>'; }
+  if (btn) btn.textContent = '⏳ 바꾸는 중…';
+  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = '앱을 다시 켜 주세요'; }
 }
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
@@ -723,28 +724,16 @@ function home() {
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
   render(`
     ${topStats()}
-    ${upd ? `
-      <button class="card review-banner update-banner" id="update">
-        <span class="big">${upd.live ? '✨' : '⬇️'}</span>
-        <span class="grow"><b>새 버전 v${esc(upd.version)}${upd.live ? ' 준비 완료' : '이 나왔어요'}</b><br><span class="small muted">${upd.live ? '눌러서 바로 적용해요. 다음에 앱을 켤 때도 적용돼요.' : '이번엔 설치 파일이 필요해요. 받은 뒤 설치해도 기록은 그대로예요.'}</span></span>
-        <span class="go">›</span>
-      </button>` : ''}
-    ${due.length ? `
-      <button class="card review-banner" id="review">
-        <span class="big">🔁</span>
-        <span class="grow"><b>복습할 단어 ${due.length}개</b><br><span class="small muted">잊어버리기 직전에 복습하면 오래 기억돼요</span></span>
-        <span class="go">›</span>
-      </button>` : ''}
-    ${speedPool().length >= SPEED_MIN_WORDS ? `
-      <button class="card review-banner speed-banner" id="speed">
-        <span class="big">⏱️</span>
-        <span class="grow"><b>60초 스피드 퀴즈</b><br><span class="small muted">${L().speedBest ? `최고 기록 ${L().speedBest}점 · 깨 볼까요?` : '배운 단어를 얼마나 빨리 떠올릴 수 있을까요?'}</span></span>
-        <span class="go">›</span>
-      </button>` : ''}
     ${cur ? '' : `<section class="card center"><h2>모든 레슨 완료! 🎉</h2><p class="muted">복습과 자유 연습으로 실력을 유지하세요.</p></section>`}
     ${from > 0 ? '<button class="btn-ghost" id="more-before">↑ 지난 단원 보기</button>' : ''}
     <div class="path-wrap">${path}</div>
     ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ 다음 단원 미리 보기 (${units.length - to}개 더)</button>` : ''}
+    <div class="dock-space"></div>
+    <div class="dock">
+      ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ v${esc(upd.version)} 적용` : '⬇️ 새 버전'}</button>` : ''}
+      ${due.length ? `<button class="dock-btn" id="review">🔁 복습 <b>${due.length}</b></button>` : ''}
+      ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ 60초${L().speedBest ? ` <span class="small">최고 ${L().speedBest}</span>` : ''}</button>` : ''}
+    </div>
     ${navBar()}
   `);
   bindNav();

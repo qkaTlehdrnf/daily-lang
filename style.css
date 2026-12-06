@@ -261,3 +261,10 @@ button:disabled { opacity: .45; cursor: default; }
 
 .updated-sheet .big-emoji { font-size: 48px; }
 .updated-sheet .changes { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 6px; text-align: left; }
+
+/* 홈: 진도가 길어져도 바로 누를 수 있게 아래 탭 위에 떠 있는 버튼 */
+.dock { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 9; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 0 12px; pointer-events: none; max-width: 520px; margin: 0 auto; }
+.dock-btn { pointer-events: auto; border: 2px solid var(--gold); background: var(--card); color: var(--ink); border-radius: 999px; padding: 10px 16px; font-weight: 800; font-size: 15px; box-shadow: 0 4px 14px rgba(0,0,0,.15); cursor: pointer; }
+.dock-btn b { color: var(--accent); }
+.dock-btn.upd { border-color: var(--accent); background: var(--accent-soft); }
+.dock-space { height: 64px; }
