@@ -12,6 +12,93 @@
   const STT = plugin('SpeechRecognition');
   const Browser = plugin('Browser');
   const App = plugin('App');
+  const FS = plugin('Filesystem');
+  const WV = plugin('WebView');
+
+  /* ---------- 앱 안에서 바로 업데이트 ----------
+     설치 파일(APK)을 다시 받지 않고, GitHub main 브랜치에서 바뀐 파일만 내려받아
+     앱 저장공간의 web/live 폴더에 넣은 뒤 그 폴더로 화면을 띄웁니다.
+     - 무엇이 바뀌었는지는 git 파일 해시(blob sha)로 비교합니다. 앱에 들어 있는 bundle.json 에 각 파일의 해시가 있어요.
+     - 내려받은 파일은 해시를 다시 계산해 확인한 뒤에만 씁니다.
+     - 새 기능이 새 네이티브 플러그인을 필요로 하면 package.json 의 nativeMin 을 올립니다.
+       설치된 APK가 그보다 낮으면 바로 업데이트하지 않고 APK를 받으라고 알려 줍니다.
+     - 새 APK를 설치하면 Capacitor가 저장해 둔 폴더를 무시하고 APK에 든 파일로 시작합니다. */
+  const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'languages/', 'vendor/'];
+  const isWeb = p => WEB_ROOTS.some(r => (r.endsWith('/') ? p.startsWith(r) : p === r));
+  const isCode = p => isWeb(p) && !p.startsWith('languages/');  // 단어 데이터는 이미 따로 최신으로 받습니다
+  const LIVE = 'web/live';
+  const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
+  async function getJson(url) { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) throw new Error(`${r.status} ${url}`); return r.json(); }
+  async function blobSha(buf) {
+    const head = new TextEncoder().encode(`blob ${buf.byteLength}\0`);
+    const all = new Uint8Array(head.length + buf.byteLength); all.set(head); all.set(new Uint8Array(buf), head.length);
+    const h = await crypto.subtle.digest('SHA-1', all);
+    return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+  function b64(buf) {
+    const a = new Uint8Array(buf); let s = '';
+    for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000));
+    return btoa(s);
+  }
+  const rawUrl = (repo, commit, p) => `https://raw.githubusercontent.com/${repo}/${commit}/${p.split('/').map(encodeURIComponent).join('/')}`;
+  const write = (p, buf) => FS.writeFile({ path: `${LIVE}/${p}`, data: b64(buf), directory: 'DATA', recursive: true });
+  async function livePath() { const { uri } = await FS.getUri({ path: LIVE, directory: 'DATA' }); return decodeURIComponent(uri.replace(/^file:\/\//, '')); }
+  async function runningLive() {
+    try { const [{ path }, lp] = await Promise.all([WV.getServerBasePath(), livePath()]); return !!path && path.replace(/\/$/, '') === lp.replace(/\/$/, ''); } catch (e) { return false; }
+  }
+  let prepared = null;
+  async function liveUpdate(repo, onProgress = () => {}) {
+    if (!FS || !WV) return { status: 'unsupported' };
+    if (prepared) return prepared;
+    let local;
+    try { local = await getJson('bundle.json'); } catch (e) { return { status: 'unsupported' }; }
+    const br = await getJson(`https://api.github.com/repos/${repo}/branches/main`);
+    const commit = br.commit.sha;
+    if (commit === local.commit) return { status: 'none' };
+    const tree = await getJson(`https://api.github.com/repos/${repo}/git/trees/${br.commit.commit.tree.sha}?recursive=1`);
+    const remote = {};
+    tree.tree.forEach(x => { if (x.type === 'blob' && isWeb(x.path)) remote[x.path] = x.sha; });
+    const changed = Object.keys(remote).filter(p => remote[p] !== (local.files || {})[p]);
+    if (!changed.some(isCode)) return { status: 'none' };
+    const pkg = await getJson(rawUrl(repo, commit, 'package.json'));
+    let apk = '';
+    try { apk = (await App.getInfo()).version; } catch (e) {}
+    if (pkg.nativeMin && (!apk || newer(pkg.nativeMin, apk))) return { status: 'apk', version: pkg.version };
+    // 1) 바뀐 파일을 먼저 모두 받아 확인해 둡니다 (중간에 끊겨도 앱이 반쯤 바뀌지 않게)
+    const got = {};
+    let n = 0;
+    // index.html 은 늘 원본을 받습니다 (지금 화면의 것은 앱이 스크립트를 끼워 넣은 상태일 수 있어서)
+    const fetchList = changed.includes('index.html') ? changed : changed.concat('index.html');
+    for (const p of fetchList) {
+      const r = await fetch(rawUrl(repo, commit, p), { cache: 'no-store' });
+      if (!r.ok) throw new Error(`download ${p}`);
+      const buf = await r.arrayBuffer();
+      if (await blobSha(buf) !== remote[p]) throw new Error(`hash ${p}`);
+      got[p] = buf; onProgress(++n, fetchList.length);
+    }
+    // 2) 처음이면 지금 쓰는(APK에 든) 파일을 web/live 로 한 번 옮겨 둡니다
+    if (!(await runningLive())) {
+      try { await FS.rmdir({ path: LIVE, directory: 'DATA', recursive: true }); } catch (e) {}
+      for (const p of Object.keys(remote)) {
+        if (got[p]) continue;
+        const r = await fetch(p);
+        if (!r.ok) throw new Error(`local ${p}`);
+        await write(p, await r.arrayBuffer());
+      }
+    }
+    // 3) 바뀐 파일과 새 목록(bundle.json)을 씁니다. bundle.json 이 맨 마지막이에요.
+    for (const p of fetchList) await write(p, got[p]);
+    await write('bundle.json', new TextEncoder().encode(JSON.stringify({ commit, files: remote })).buffer);
+    prepared = { status: 'ready', version: pkg.version, changed: changed.length };
+    return prepared;
+  }
+  // 준비된 새 버전으로 바로 바꾸기 (다시 켤 때도 그 폴더로 시작합니다)
+  async function applyUpdate() {
+    if (await runningLive()) { location.reload(); return; }
+    await WV.setServerBasePath({ path: await livePath() });
+  }
+  // web/live 로 떠 있으면 다음에 켤 때도 그 폴더를 쓰도록 저장
+  if (FS && WV) runningLive().then(on => { if (on) WV.persistServerBasePath().catch(() => {}); });
 
   let nativeVoices = [];
   async function loadVoices(lang) {
@@ -54,5 +141,9 @@
     openUrl(url) { if (Browser) Browser.open({ url }); else window.open(url, '_blank'); },
     onBack(fn) { if (App) App.addListener('backButton', fn); },
     exit() { if (App) App.exitApp(); },
+    canLiveUpdate: !!(FS && WV),
+    liveUpdate,
+    applyUpdate,
+    async apkVersion() { try { return (await App.getInfo()).version; } catch (e) { return ''; } },
   };
 })();

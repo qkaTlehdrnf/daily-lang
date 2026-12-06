@@ -1,5 +1,5 @@
 /* 오프라인에서도 열리고, 온라인이면 항상 최신 버전을 받는 서비스 워커 */
-const CACHE = 'daily-lang-v9';
+const CACHE = 'daily-lang-v10';
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'languages/index.json', 'languages/zh/hsk1.tsv', 'languages/zh/hsk2.tsv', 'languages/zh/hsk3.tsv', 'languages/zh/hsk4.tsv', 'vendor/hanzi-writer.min.js', 'native.js', 'languages/zh/extra.txt', 'languages/zh/sentences/hsk1.tsv', 'languages/zh/sentences/hsk2.tsv', 'languages/zh/sentences/hsk3.tsv', 'languages/zh/sentences/hsk4.tsv', 'icons/icon-192.png'];
 
 self.addEventListener('install', e => {

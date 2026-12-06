@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.6.1';
+const APP_VERSION = '0.7.0';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -82,6 +82,7 @@ function updateMemory(c, ok, today) {
   if (!c) {
     // 처음 배운 날: 한 번에 맞혔으면 2일, 헷갈렸으면 내일 다시
     c = { s: ok ? 2 : 0.6, d: ok ? 5 : 6.5, last: today, reps: 1, lapses: ok ? 0 : 1 };
+    if (!ok) c.miss = today;
   } else {
     const R = recall(c, today);
     if (ok) {
@@ -92,6 +93,7 @@ function updateMemory(c, ok, today) {
       c.s = Math.max(0.5, Math.min(10, c.s * 0.2));  // 잊었으면 곧 다시 보도록
       c.d = Math.min(10, c.d + 1.5);
       c.lapses++;
+      c.miss = today;  // 마지막으로 틀린 날: 레슨마다 섞어 낼 때 우선
     }
     c.reps++;
     c.last = today;
@@ -547,7 +549,7 @@ function buildLesson(lesson) {
     const short = shuffle(ws.filter(w => w.word.length <= 2));
     short.slice(0, 3).forEach(w => ex.push(exWrite(w)));
     ex.push(...spread(ws, ['type', 'koType', 'speak', 'dictation', 'word']).slice(0, 8));
-    return shuffle(ex);
+    ex.splice(0, ex.length, ...shuffle(ex));
   } else if (k === 'sentence') {
     ex.push(...spread(ws, ['build', 'contextMeaning', 'cloze', 'sentenceMeaning', 'buildListen', 'koSentence', 'listenSentence', 'speakSentence']));
     ex.splice(4, 0, exMatch(ws));
@@ -557,6 +559,28 @@ function buildLesson(lesson) {
     ex.splice(6, 0, exMatch(ws));
   }
   return ex;
+}
+/* 레슨마다 전에 배운 단어를 반드시 섞습니다(교차 연습·인출 연습).
+   틀린 적 있는 단어, 최근에 틀린 단어, 잊어 가는 단어일수록 더 자주 뽑힙니다. */
+const MIX_COUNT = { new: 5, sound: 4, skill: 4, sentence: 4, checkpoint: 4 };
+function mixScore(c, t) {
+  const R = recall(c, t);
+  const recent = c.miss ? Math.max(0, 14 - daysBetween(c.miss, t)) / 14 : 0;  // 최근 2주 안에 틀렸으면 가산
+  return 2 * (1 - R) + 0.7 * Math.min(c.lapses || 0, 5) / (1 + c.s / 10) + 2 * recent + (c.due <= t ? 0.8 : 0) + (c.d || 5) / 10;
+}
+function pickMixWords(exclude, n) {
+  const p = L().words, t = dayKey(), skip = new Set(exclude.map(w => w.id));
+  return words.filter(w => p[w.id] && !skip.has(w.id))
+    .map(w => ({ w, k: mixScore(p[w.id], t) * (0.6 + 0.8 * Math.random()) }))
+    .sort((a, b) => b.k - a.k).slice(0, n).map(x => x.w);
+}
+function mixReview(ex, lesson) {
+  const old = pickMixWords(lesson.words, MIX_COUNT[lesson.kind] || 4);
+  if (!old.length) return { ex, mixed: [] };
+  // 처음 두 문제(첫 단어 소개) 다음부터 고르게 끼워 넣습니다
+  const start = Math.min(2, ex.length), gap = (ex.length - start) / old.length;
+  old.map(reviewExercise).forEach((e, i) => { e.mixed = true; ex.splice(Math.round(start + gap * i) + i, 0, e); });
+  return { ex, mixed: old };
 }
 // 복습: 기억이 약한 단어일수록 쉬운 방향, 강한 단어일수록 어려운 방향(직접 쓰기·문장)
 const EASY = ['meaning', 'word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord', 'contextMeaning'];
@@ -581,7 +605,7 @@ function buildPractice() {
 }
 
 /* ================= 앱 새 버전 확인 (GitHub Releases) ================= */
-let updateInfo = null;
+let updateInfo = null, apkVer = '';
 function newerThan(a, b) {
   const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
   for (let i = 0; i < 3; i++) { if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) > (pb[i] || 0); }
@@ -591,7 +615,17 @@ async function checkAppUpdate(force = false) {
   if (!NATIVE && !force) return null;
   try {
     const last = Number(localStorage.getItem('daily-lang:update-checked') || 0);
-    if (!force && Date.now() - last < 6 * 3600e3 && updateInfo) return updateInfo;
+    if (!force && Date.now() - last < 3600e3 && updateInfo) return updateInfo;
+    // 1) 바뀐 파일만 받아 바로 업데이트 (APK를 다시 설치할 필요 없음)
+    if (NATIVE && window.Native.canLiveUpdate) {
+      try {
+        const r = await window.Native.liveUpdate(REPO);
+        if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
+        else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
+        if (updateInfo && updateInfo.live) { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
+      } catch (e) { /* 실패하면 아래 APK 확인으로 */ }
+    }
+    // 2) 새 APK가 꼭 필요한 경우(새 네이티브 기능) 또는 바로 업데이트를 못 하는 옛 앱
     const r = await withTimeout(fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } }), 6000);
     if (!r.ok) return null;
     const rel = await r.json();
@@ -601,6 +635,10 @@ async function checkAppUpdate(force = false) {
     localStorage.setItem('daily-lang:update-checked', String(Date.now()));
     return updateInfo;
   } catch (e) { return null; }
+}
+async function applyLiveUpdate(btn) {
+  if (btn) btn.innerHTML = '<span class="big">⏳</span><span class="grow"><b>새 버전으로 바꾸는 중…</b></span>';
+  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.innerHTML = '<span class="grow">바꾸지 못했어요. 앱을 다시 켜 보세요.</span>'; }
 }
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
@@ -667,8 +705,8 @@ function home() {
     ${topStats()}
     ${upd ? `
       <button class="card review-banner update-banner" id="update">
-        <span class="big">⬇️</span>
-        <span class="grow"><b>새 버전 v${esc(upd.version)}이 나왔어요</b><br><span class="small muted">눌러서 받은 뒤 설치하면 기록은 그대로 유지돼요</span></span>
+        <span class="big">${upd.live ? '✨' : '⬇️'}</span>
+        <span class="grow"><b>새 버전 v${esc(upd.version)}${upd.live ? ' 준비 완료' : '이 나왔어요'}</b><br><span class="small muted">${upd.live ? '눌러서 바로 적용해요. 다음에 앱을 켤 때도 적용돼요.' : '이번엔 설치 파일이 필요해요. 받은 뒤 설치해도 기록은 그대로예요.'}</span></span>
         <span class="go">›</span>
       </button>` : ''}
     ${due.length ? `
@@ -692,7 +730,7 @@ function home() {
   bindNav();
   on('#review', 'click', () => startSession('review'));
   on('#speed', 'click', startSpeed);
-  on('#update', 'click', () => openExternal(upd.url));
+  on('#update', 'click', e => (upd.live ? applyLiveUpdate(e.currentTarget) : openExternal(upd.url)));
   on('[data-unit-review]', 'click', e => startSession('review', null, units[Number(e.currentTarget.dataset.unitReview)].words));
   on('[data-lesson]', 'click', e => openLesson(e.currentTarget.dataset.lesson));
   on('#more-before', 'click', () => { homeExpand.before = true; home(); });
@@ -725,7 +763,7 @@ function openLesson(key) {
 let S = null;
 function startSession(kind, lesson, pool) {
   let ex, ws;
-  if (kind === 'lesson') { ex = buildLesson(lesson); ws = lesson.words; }
+  if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); ex = m.ex; ws = lesson.words.concat(m.mixed); }
   else if (kind === 'review') ({ ex, words: ws } = buildReview(pool || words));
   else ({ ex, words: ws } = buildPractice());
   if (!ex.length) return home();
@@ -742,7 +780,7 @@ function header(e = S.ex[S.i]) {
       ${S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
       ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="앞에서 본 단어 다시 보기">📖</button>` : ''}
     </div>
-    ${label ? `<span class="mode-tag">${esc(label)}</span>` : ''}`;
+    ${label ? `<span class="mode-tag">${e.mixed ? '🔁 복습 · ' : ''}${esc(label)}</span>` : ''}`;
 }
 // 이번 세션에서 앞서 나온 단어들 (지금 문제의 단어는 답이 보이지 않게 뺍니다)
 function seenWords() {
@@ -1136,11 +1174,11 @@ function result(ok, w, opt = {}) {
   if (ok) { S.right++; S.combo++; S.bestCombo = Math.max(S.bestCombo, S.combo); sfx('good'); }
   else {
     S.combo = 0; sfx('bad'); S.missed.add(w.id);
-    // 틀린 문제는 레슨 끝에 다른 형태로 다시 나옵니다.
-    // 틀린 단어는 끝에 한 번 더, 이번엔 다른 방향으로 묻습니다
+    // 틀린 단어는 다른 방향으로 한 번 더 묻습니다.
     const cur = S.ex[S.i] && S.ex[S.i].mode;
     const again = (opt.sentence ? ['build', 'cloze', 'sentenceMeaning'] : ['meaning', 'word', 'listen', 'listenMeaning', 'pinyinWord']).filter(m => m !== cur);
-    S.ex.push(makeEx(w, pick(again)));
+    // 끝까지 미루지 않고 3~5문제 뒤에 다시 (짧은 간격으로 한 번 더 떠올리기)
+    S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, makeEx(w, pick(again)));
   }
   if (state.settings.autoSpeak) speak(opt.sentence ? w.ex : w.word);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
@@ -1154,7 +1192,7 @@ function result(ok, w, opt = {}) {
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="small">${esc(w.exMeaning)}</p>`
         : `<p><span class="zh result-zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> · ${esc(w.meaning)} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
-      ${ok ? '' : '<p class="small">이 단어는 끝에 한 번 더 나와요.</p>'}
+      ${ok ? '' : '<p class="small">이 단어는 조금 뒤에 한 번 더 나와요.</p>'}
       <button class="btn-block" id="cont">계속${auto ? '<i class="auto-bar"></i>' : ''}</button>
     </div>`;
   document.body.appendChild(panel);
@@ -1430,7 +1468,8 @@ function settings() {
     <section class="card stack"><h2>콘텐츠와 업데이트</h2>
       <p class="small muted">단어와 언어는 오픈소스 저장소 <a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.</p>
       <p class="small">${NATIVE ? `지금 쓰는 데이터: ${contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터'}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString('ko-KR')})` : ''}` : '웹 버전은 항상 GitHub Pages의 최신 내용이에요.'}</p>
-      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}</p>
+      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? ` · 설치 파일 v${esc(apkVer)}` : ''}</p>
+      ${NATIVE ? '<p class="small muted">새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.</p>' : ''}
       <button class="btn-ghost" id="checkupdate">🔄 지금 업데이트 확인</button>
       <p class="small muted" id="updmsg"></p>
     </section>
@@ -1457,8 +1496,8 @@ function settings() {
     try {
       await loadLanguage(true); pickVoices();
       const u = await checkAppUpdate(true);
-      msg.textContent = `단어 ${words.length}개를 ${contentInfo.source === 'github' || !NATIVE ? '최신으로 받았어요' : '불러왔어요(GitHub에 연결하지 못함)'}. ` + (u && u.newer ? `새 앱 버전 v${u.version}이 있어요.` : '앱은 최신 버전이에요.');
-      if (u && u.newer) setTimeout(() => settings(), 1500);
+      msg.textContent = `단어 ${words.length}개를 ${contentInfo.source === 'github' || !NATIVE ? '최신으로 받았어요' : '불러왔어요(GitHub에 연결하지 못함)'}. ` + (u && u.newer ? (u.live ? `새 버전 v${u.version}을 받았어요(바뀐 파일 ${u.changed}개). 바로 적용할게요…` : `새 앱 버전 v${u.version}이 있어요. 이번엔 설치 파일이 필요해요.`) : '앱은 최신 버전이에요.');
+      if (u && u.newer) setTimeout(() => (u.live ? applyLiveUpdate() : settings()), 1500);
     } catch (er) { msg.textContent = '확인하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
   });
   on('#export', 'click', exportData);
@@ -1496,6 +1535,7 @@ async function boot() {
     // 화면은 바로 띄우고, 뒤에서 GitHub 최신 데이터와 새 버전을 확인합니다
     const before = words.length;
     loadLanguage(true).then(() => { if (!S && tab === 'learn' && words.length !== before) home(); }).catch(() => {});
+    window.Native.apkVersion().then(v => { apkVer = v; });
     checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
     window.Native.onBack(() => {
       const sheet = document.querySelector('.sheet-bg');
