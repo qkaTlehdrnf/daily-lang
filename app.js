@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.2';
+const APP_VERSION = '0.7.3';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -1298,7 +1298,11 @@ function speedQuestion() {
 function startSpeed() {
   if (speedPool().length < SPEED_MIN_WORDS) return;
   SQ = { score: 0, wrong: 0, combo: 0, best: 0, end: Date.now() + SPEED_SECONDS * 1000, missed: new Set(), last: null };
+  let tick = Date.now();
   SQ.timer = setInterval(() => {
+    const now = Date.now();
+    if (SQ.paused) SQ.end += now - tick;  // 정답을 보여 주는 동안은 시계를 멈춥니다
+    tick = now;
     const left = Math.max(0, Math.ceil((SQ.end - Date.now()) / 1000));
     const el = document.getElementById('sq-time');
     if (el) { el.textContent = left; el.parentElement.style.setProperty('--p', left / SPEED_SECONDS); el.parentElement.classList.toggle('hurry', left <= 10); }
@@ -1336,7 +1340,14 @@ function speedStep() {
     $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
     if (ok) { SQ.score++; SQ.combo++; SQ.best = Math.max(SQ.best, SQ.combo); sfx('good'); }
     else { btn.classList.add('wrong'); SQ.wrong++; SQ.combo = 0; SQ.missed.add(w.id); SQ.end -= 3000; sfx('bad'); }
-    setTimeout(speedStep, ok ? 250 : 900);
+    // 맞혀도 틀려도 정답을 잠깐 보여 주고 발음을 들려줍니다. 이 시간은 60초에서 빼지 않아요.
+    const card = $app.querySelector('.word-card');
+    card.innerHTML = `<div class="hanzi">${esc(w.word)}</div><div class="py big">${esc(w.reading)}</div><div class="meaning big">${esc(w.meaning)}</div>`;
+    card.classList.add(ok ? 'sq-good' : 'sq-bad');
+    if (state.settings.autoSpeak) speak(w.word, 0.9);
+    const pause = ok ? 1000 : 1600;
+    SQ.paused = true;
+    setTimeout(() => { if (SQ) SQ.paused = false; speedStep(); }, pause);
   });
 }
 function speedEnd() {

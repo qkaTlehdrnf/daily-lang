@@ -254,3 +254,7 @@ button:disabled { opacity: .45; cursor: default; }
 .tok[data-me] { color: var(--accent); font-weight: 700; }
 .cloze mark { background: var(--gold-soft); color: var(--accent); border-radius: 6px; padding: 0 3px; font-weight: 700; }
 .word-sheet { max-height: 85vh; overflow-y: auto; }
+
+.word-card.sq-good { box-shadow: 0 0 0 3px var(--good) inset; }
+.word-card.sq-bad { box-shadow: 0 0 0 3px var(--bad) inset; }
+.word-card .py.big { font-size: 20px; font-weight: 700; text-align: center; }
