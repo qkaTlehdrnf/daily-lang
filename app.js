@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.5.2';
+const APP_VERSION = '0.6.0';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -170,6 +170,47 @@ async function loadLanguage(fresh = true) {
   if (lang.extraWords) {
     try { (await getContent(lang.extraWords, fresh)).split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(w)) lexicon.set(w, null); }); } catch (e) {}
   }
+  const extraSentences = await Promise.all((lang.sentences || []).map(f => getContent(f, fresh).catch(() => '')));
+  attachExamples(extraSentences.join('\n'));
+}
+/* 단어마다 예문 여러 개: ① 단어 파일의 대표 예문 ② sentences/*.tsv의 추가 예문 ③ 다른 단어의 예문 중 이 단어가 들어간 것.
+   같은 단어를 여러 문장 속에서 만나야 뜻의 폭과 쓰임새가 잡힙니다(문맥 속 어휘 학습). */
+const MAX_EXAMPLES = 8;
+function attachExamples(tsv) {
+  const lv = l => Number(String(l).replace(/\D/g, '')) || 0;
+  const extra = new Map();
+  for (const raw of tsv.split('\n')) {
+    const line = raw.replace(/\r$/, '');
+    if (!line.trim() || line.startsWith('#')) continue;
+    const [word, zh, py, ko] = line.split('\t');
+    if (!zh || !ko) continue;
+    if (!extra.has(word)) extra.set(word, []);
+    extra.get(word).push({ zh, py: py || '', ko });
+  }
+  const corpus = new Map();
+  for (const s of words) {
+    if (!s.ex) continue;
+    for (const t of new Set(tokenize(s.ex))) {
+      const w = lexicon.get(t);
+      if (!w || w.id === s.id) continue;
+      if (!corpus.has(w.id)) corpus.set(w.id, []);
+      corpus.get(w.id).push({ zh: s.ex, py: s.exReading, ko: s.exMeaning, lv: lv(s.level) });
+    }
+  }
+  for (const w of words) {
+    const list = [{ zh: w.ex, py: w.exReading, ko: w.exMeaning }, ...(extra.get(w.word) || [])];
+    // 다른 단어의 예문은 쉬운 급수 것부터
+    const more = (corpus.get(w.id) || []).sort((a, b) => a.lv - b.lv || a.zh.length - b.zh.length);
+    const seen = new Set();
+    w.examples = list.concat(more).filter(e => e.zh && !seen.has(e.zh) && seen.add(e.zh)).slice(0, MAX_EXAMPLES);
+  }
+}
+// 문제에 쓸 예문 하나 고르기: 단어 정보는 그대로, 예문만 바꾼 사본을 돌려줍니다
+function withExample(w, needWord = false) {
+  const pool = (w.examples || []).filter(e => !needWord || tokenize(e.zh).includes(w.word));
+  if (pool.length < 2) return w;
+  const e = pick(pool);
+  return { ...w, ex: e.zh, exReading: e.py, exMeaning: e.ko };
 }
 const byId = id => words.find(w => w.id === id);
 
@@ -308,6 +349,25 @@ function pinyinParts(s) {
   }
   return { letters, tones };
 }
+// 음절 뒤 숫자(1~4)를 성조 기호로, 5와 0은 경성이라 숫자만 지웁니다. v는 ü로.
+// 기호 위치: a나 e가 있으면 거기, ou면 o, 아니면 마지막 모음
+function numberToMarks(text) {
+  return text.replace(/([a-zA-ZüÜ:]*?)([aeiouvüAEIOUVÜ][a-zA-ZüÜ:]*)([0-5])/g, (m, head, rest, d) => {
+    let syl = (head + rest).replace(/v|u:/g, 'ü').replace(/V|U:/g, 'Ü');
+    const tone = Number(d);
+    if (tone === 0 || tone === 5) return syl;
+    const low = syl.toLowerCase();
+    let at = low.search(/[ae]/);
+    if (at < 0) at = low.indexOf('ou');
+    if (at < 0) { for (let i = low.length - 1; i >= 0; i--) if ('iouü'.includes(low[i])) { at = i; break; } }
+    if (at < 0) return m;
+    const ch = syl[at], base = ch.toLowerCase(), marks = TONES[base];
+    if (!marks) return m;
+    let mk = marks[tone - 1];
+    if (ch !== base) mk = mk.toUpperCase();
+    return syl.slice(0, at) + mk + syl.slice(at + 1);
+  });
+}
 // 정답이면 'exact' / 성조 없이 철자만 맞으면 'toneless' / 틀리면 false
 function checkPinyin(input, answer) {
   const a = pinyinParts(answer), b = pinyinParts(input);
@@ -378,7 +438,7 @@ function distractors(w, n, key) {
 const MODE_LABEL = {
   meaning: '중국어 → 한국어', word: '한국어 → 중국어', listen: '듣기 → 중국어', listenMeaning: '듣기 → 한국어',
   tone: '성조', toneNumber: '성조 듣기', pinyinWord: '병음 → 한자', wordPinyin: '한국어 → 병음', truefalse: 'O / X',
-  cloze: '빈칸 채우기', sentenceMeaning: '문장 → 한국어', listenSentence: '문장 듣기 → 한국어', koSentence: '한국어 → 중국어 문장',
+  contextMeaning: '문장 속 단어 뜻', cloze: '빈칸 채우기', sentenceMeaning: '문장 → 한국어', listenSentence: '문장 듣기 → 한국어', koSentence: '한국어 → 중국어 문장',
   type: '한자 → 병음 쓰기', dictation: '받아쓰기', koType: '한국어 → 병음 쓰기', build: '문장 만들기', buildListen: '듣고 문장 만들기',
   speak: '말하기', speakSentence: '따라 말하기', write: '한자 쓰기', match: '짝 맞추기', intro: '새 단어',
 };
@@ -411,6 +471,11 @@ function exChoice(w, mode) {
   if (mode === 'truefalse') {
     const right = Math.random() < 0.5, other = distractors(w, 1, 'meaning')[0];
     return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', '⭕ 맞아요', 'ox'), opt('X', '❌ 아니에요', 'ox')], answer: right || !other ? 'O' : 'X' };
+  }
+  if (mode === 'contextMeaning') {
+    // 문장 속에 표시된 단어의 뜻 고르기 (문장을 보고 뜻을 짐작)
+    if (w.ex && tokenize(w.ex).includes(w.word)) return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'meaning')]).map(x => opt(x.meaning)), answer: w.meaning };
+    mode = 'meaning';
   }
   if (mode === 'cloze') {
     const c = clozeOf(w);
@@ -447,7 +512,9 @@ function exType(w, mode = 'type') {
 const exSpeak = (w, sentence = false) => (canListen() ? { type: 'speak', mode: sentence && w.ex ? 'speakSentence' : 'speak', w } : exChoice(w, sentence ? 'listenSentence' : 'word'));
 const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', mode: 'write', w } : exType(w, 'koType'));
 // 문제 하나 만들기: 이름표로 고르면 그 형태로 만들어 줍니다
+const SENTENCE_KINDS = new Set(['build', 'buildListen', 'speakSentence', 'cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence']);
 function makeEx(w, kind) {
+  if (SENTENCE_KINDS.has(kind)) w = withExample(w, kind === 'cloze' || kind === 'contextMeaning');
   switch (kind) {
     case 'build': return exBuild(w, false);
     case 'buildListen': return exBuild(w, true);
@@ -468,7 +535,7 @@ function buildLesson(lesson) {
   if (k === 'new') {
     // 소개 → 바로 떠올리기(중→한) → 방향을 바꿔 다시(한→중, 듣기, 병음, O/X)
     ws.forEach(w => { ex.push(exIntro(w)); ex.push(exChoice(w, 'meaning')); });
-    ex.push(...spread(ws, ['word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord']));
+    ex.push(...spread(ws, ['word', 'contextMeaning', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord']));
     const learned = words.filter(w => L().words[w.id] && !ws.includes(w));
     ex.push(exMatch(ws.length >= 4 ? ws : ws.concat(shuffle(learned).slice(0, 5 - ws.length))));
     ex.push(...spread(ws, ['word', 'listen']).slice(0, 3));
@@ -482,17 +549,17 @@ function buildLesson(lesson) {
     ex.push(...spread(ws, ['type', 'koType', 'speak', 'dictation', 'word']).slice(0, 8));
     return shuffle(ex);
   } else if (k === 'sentence') {
-    ex.push(...spread(ws, ['build', 'cloze', 'sentenceMeaning', 'buildListen', 'koSentence', 'listenSentence', 'speakSentence']));
+    ex.push(...spread(ws, ['build', 'contextMeaning', 'cloze', 'sentenceMeaning', 'buildListen', 'koSentence', 'listenSentence', 'speakSentence']));
     ex.splice(4, 0, exMatch(ws));
   } else {
     // 단원 마무리: 모든 방향을 섞어서(교차 연습)
-    ex.push(...spread(ws, ['word', 'cloze', 'listen', 'koType', 'build', 'listenMeaning', T ? 'toneNumber' : 'dictation', 'sentenceMeaning', 'pinyinWord', 'speak']));
+    ex.push(...spread(ws, ['word', 'contextMeaning', 'cloze', 'listen', 'koType', 'build', 'listenMeaning', T ? 'toneNumber' : 'dictation', 'sentenceMeaning', 'pinyinWord', 'speak']));
     ex.splice(6, 0, exMatch(ws));
   }
   return ex;
 }
 // 복습: 기억이 약한 단어일수록 쉬운 방향, 강한 단어일수록 어려운 방향(직접 쓰기·문장)
-const EASY = ['meaning', 'word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord'];
+const EASY = ['meaning', 'word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord', 'contextMeaning'];
 const HARD = ['koType', 'dictation', 'cloze', 'build', 'koSentence', 'listenSentence', 'type'];
 function reviewExercise(w) {
   const c = L().words[w.id];
@@ -720,10 +787,36 @@ function wordBlock(w, withExample = true) {
     <div class="meaning">${esc(w.meaning)}</div>
     <div class="row center-row">
       <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 단어</button>
-      ${withExample ? `<button class="btn-icon speak" data-say="${esc(w.ex)}">🔊 예문</button>` : ''}
+      ${withExample ? `<button class="btn-icon speak" data-say-ex="1" data-say="${esc(w.ex)}">🔊 예문</button>` : ''}
     </div>
-    ${withExample ? `<div class="example"><span class="zh">${glossSentence(w.ex)}</span><span class="muted small">${esc(w.exReading)}</span><span>${esc(w.exMeaning)}</span><span class="hint left">단어를 누르면 뜻이 보여요</span></div>` : ''}`;
+    ${withExample ? exampleBox(w, 0) : ''}`;
 }
+// 예문 상자: 여러 예문을 ‹ › 로 넘겨 봅니다
+function exampleBox(w, i) {
+  const list = w.examples && w.examples.length ? w.examples : [{ zh: w.ex, py: w.exReading, ko: w.exMeaning }];
+  const e = list[i];
+  return `<div class="example" data-exw="${esc(w.id)}" data-exi="${i}">
+      <span class="zh">${glossSentence(e.zh).split(`data-tok="${esc(w.word)}">`).join(`data-tok="${esc(w.word)}" data-me="1">`)}</span>
+      <span class="muted small">${esc(e.py)}</span><span>${esc(e.ko)}</span>
+      <div class="row ex-nav">
+        <span class="hint left grow">단어를 누르면 뜻이 보여요</span>
+        ${list.length > 1 ? `<button class="btn-icon ex-prev" ${i ? '' : 'disabled'} aria-label="이전 예문">‹</button><span class="small muted">예문 ${i + 1}/${list.length}</span><button class="btn-icon ex-next" ${i < list.length - 1 ? '' : 'disabled'} aria-label="다음 예문">›</button>` : ''}
+      </div>
+    </div>`;
+}
+// 화면 어디서든 예문 상자의 ‹ › 와 🔊 예문 버튼이 동작하게
+document.addEventListener('click', ev => {
+  const btn = ev.target.closest('.ex-prev, .ex-next');
+  if (!btn) return;
+  const box = btn.closest('.example'), w = byId(box.dataset.exw);
+  const i = Number(box.dataset.exi) + (btn.classList.contains('ex-next') ? 1 : -1);
+  const tmp = document.createElement('div'); tmp.innerHTML = exampleBox(w, i);
+  const nb = tmp.firstElementChild; box.replaceWith(nb);
+  const say = nb.parentElement && nb.parentElement.querySelector('[data-say-ex]');
+  if (say) say.dataset.say = w.examples[i].zh;
+  bindSpeak(nb);
+  if (state.settings.autoSpeak) speak(w.examples[i].zh);
+});
 
 // 새 단어 카드: ‹ 이전 단어 › 로 이번 레슨에서 소개한 단어를 다시 넘겨 볼 수 있어요
 function showIntro(e, pos) {
@@ -765,6 +858,7 @@ function showChoice(e) {
     pinyinWord: `<p class="q">이 발음의 한자는?</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
     wordPinyin: `<p class="q">어떻게 읽을까요?</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
     truefalse: `<p class="q">뜻이 맞을까요?</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
+    contextMeaning: `<p class="q">표시한 단어는 무슨 뜻일까요?</p><div class="cloze zh">${esc(w.ex).replace(esc(w.word), `<mark>${esc(w.word)}</mark>`)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
     cloze: `<p class="q">빈칸에 들어갈 단어는?</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
     sentenceMeaning: `<p class="q">이 문장은 무슨 뜻일까요?</p><div class="cloze zh">${glossSentence(w.ex)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
     listenSentence: `<p class="q">문장을 듣고 뜻을 고르세요</p>${audio()}`,
@@ -792,7 +886,7 @@ function showChoice(e) {
     const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
     $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
     if (!ok) btn.classList.add('wrong');
-    const sentence = ['cloze', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
+    const sentence = ['cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
     let note = '';
     if (e.mode === 'toneNumber') note = `성조: ${toneLabel(e.answer)}`;
     if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}의 뜻은 "${w.meaning}"이에요.`;
@@ -898,7 +992,7 @@ function showType(e) {
     ${header()}
     <p class="q">${q}</p>
     <section class="card word-card">${prompt}</section>
-    <input class="type-input" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="예: ni3 hao3 또는 nihao">
+    <input class="type-input" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="예: ni3 hao3 → nǐ hǎo, 또는 nihao">
     <p class="hint">성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.</p>
     <div class="row center-row"><button class="btn-icon" id="idk">모르겠어요</button></div>
     <div class="spacer"></div>
@@ -912,7 +1006,17 @@ function showType(e) {
   }
   const input = document.getElementById('ans'), check = document.getElementById('check');
   setTimeout(() => input.focus(), 50);
-  input.addEventListener('input', () => { check.disabled = !input.value.trim(); });
+  input.addEventListener('input', () => {
+    // ni3 → nǐ : 숫자로 친 성조를 바로 기호로 바꿔 줍니다
+    const before = input.value, pos = input.selectionStart;
+    const after = numberToMarks(before);
+    if (after !== before) {
+      input.value = after;
+      const p2 = numberToMarks(before.slice(0, pos)).length;
+      try { input.setSelectionRange(p2, p2); } catch (e) {}
+    }
+    check.disabled = !input.value.trim();
+  });
   const submit = giveUp => {
     if (check.dataset.locked) return;
     check.dataset.locked = '1';
@@ -1236,7 +1340,7 @@ function wordList() {
     ${shown.map(u => `
       <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
       <div class="list">${u.words.map(w => `
-        <button class="card list-item" data-say="${esc(w.word)}">
+        <button class="card list-item" data-word="${esc(w.id)}">
           <span class="zh">${esc(w.word)}</span>
           <span class="grow"><span class="py">${esc(w.reading)}</span><br><span class="small">${esc(w.meaning)}</span></span>
           ${badge(w)}
@@ -1245,6 +1349,19 @@ function wordList() {
   `);
   bindNav(); bindSpeak();
   on('[data-filter]', 'click', e => { wordFilter = e.currentTarget.dataset.filter; wordList(); });
+  on('[data-word]', 'click', e => showWordSheet(byId(e.currentTarget.dataset.word)));
+}
+// 단어장에서 단어를 누르면: 발음, 뜻, 예문 여러 개
+function showWordSheet(w) {
+  speak(w.word);
+  const sheet = document.createElement('div');
+  sheet.className = 'sheet-bg';
+  sheet.innerHTML = `<div class="sheet word-sheet">${wordBlock(w)}<button class="btn-block" id="ws-close">닫기</button></div>`;
+  document.body.appendChild(sheet);
+  bindSpeak(sheet);
+  const close = () => sheet.remove();
+  sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
+  sheet.querySelector('#ws-close').addEventListener('click', close);
 }
 
 /* ================= 기록 ================= */

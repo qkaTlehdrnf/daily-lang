@@ -43,7 +43,7 @@ a { color: inherit; }
 
 /* 버튼: 아래쪽 두께로 눌리는 느낌 */
 button { font: inherit; cursor: pointer; color: inherit; }
-.btn-block, #app > button:not(.card):not(.btn-ghost), .sheet button, .result button.btn-block {
+.btn-block, #app > button:not(.card):not(.btn-ghost), .sheet button:not(.btn-icon), .result button.btn-block {
   border: none; border-radius: 16px; padding: 14px 18px; font-size: 17px; font-weight: 700;
   background: var(--accent); color: #fff; min-height: 54px; width: 100%;
   box-shadow: 0 4px 0 var(--accent-dark); transition: transform .06s, box-shadow .06s;
@@ -242,3 +242,10 @@ button:disabled { opacity: .45; cursor: default; }
 .result #cont { position: relative; overflow: hidden; }
 .auto-bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: rgba(255,255,255,.7); transform-origin: left; animation: autobar 1s linear forwards; }
 @keyframes autobar { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+/* 예문 여러 개 넘겨 보기 */
+.ex-nav { align-items: center; gap: 6px; margin-top: 4px; }
+.ex-nav .btn-icon { min-width: 36px; padding: 2px 10px; font-size: 18px; }
+.ex-nav .btn-icon:disabled { opacity: .3; }
+.tok[data-me] { color: var(--accent); font-weight: 700; }
+.cloze mark { background: var(--gold-soft); color: var(--accent); border-radius: 6px; padding: 0 3px; font-weight: 700; }
+.word-sheet { max-height: 85vh; overflow-y: auto; }

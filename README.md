@@ -40,10 +40,11 @@
 ## 앱 구성
 
 - **학습 경로:** 단원마다 레슨 6개. 새 단어 1·2 → 소리와 성조 → 쓰고 말하기 → 문장 만들기 → 단원 마무리. 앞 레슨을 끝내야 다음이 열립니다.
-- **문제 유형 22가지:** 같은 단어를 여러 방향으로 묻습니다. 문제 위쪽에 어느 방향인지(예: "한국어 → 중국어") 작게 표시됩니다.
+- **단어마다 예문 여러 개:** 단어 파일의 대표 예문에 더해 `languages/zh/sentences/`의 추가 예문(단어당 2개씩), 다른 단어 예문 중 그 단어가 쓰인 문장까지 모아 단어당 최대 8개를 보여 줍니다. 새 단어 카드와 단어장에서 ‹ › 로 넘겨 보고, 문장 문제는 매번 다른 예문으로 나옵니다.
+- **문제 유형 23가지:** 같은 단어를 여러 방향으로 묻습니다. 문제 위쪽에 어느 방향인지(예: "한국어 → 중국어") 작게 표시됩니다.
   - 고르기: 중국어 → 뜻, 한국어 → 중국어, 듣고 중국어 고르기, 듣고 뜻 고르기, 병음 → 한자, 한국어 → 병음, 성조가 맞는 병음 고르기, 듣고 몇 성인지 고르기, O/X(뜻이 맞나요?)
-  - 문장: 빈칸 채우기, 문장 → 뜻, 문장 듣고 뜻 고르기, 한국어 → 중국어 문장 고르기, 단어 타일로 문장 조립, 듣고 문장 조립
-  - 직접 만들어 내기: 한자 보고 병음 쓰기, 듣고 병음 받아쓰기, 한국어 보고 중국어(병음) 쓰기, 한자 획순 쓰기, 소리 내어 말하기, 문장 따라 말하기(음성 인식)
+  - 문장: 문장 속 단어 뜻(문장에 표시한 단어의 뜻 고르기), 빈칸 채우기, 문장 → 뜻, 문장 듣고 뜻 고르기, 한국어 → 중국어 문장 고르기, 단어 타일로 문장 조립, 듣고 문장 조립
+  - 직접 만들어 내기(병음은 ni3처럼 숫자로 쳐도 바로 nǐ로 바뀝니다): 한자 보고 병음 쓰기, 듣고 병음 받아쓰기, 한국어 보고 중국어(병음) 쓰기, 한자 획순 쓰기, 소리 내어 말하기, 문장 따라 말하기(음성 인식)
   - 그 밖에: 새 단어 소개, 짝 맞추기
 - **60초 스피드 퀴즈:** 배운 단어가 8개를 넘으면 홈과 기록 탭에 나타납니다. 60초 동안 O/X, 뜻, 단어, 듣기 문제를 빠르게 풉니다. 틀리면 3초가 줄고, 최고 기록이 남습니다.
 - **복습:** 단어마다 "지금 기억하고 있을 확률"을 계산해서, 90% 아래로 떨어질 즈음 복습에 올립니다. 이미 끝낸 단원도 잊어 가는 단어가 생기면 🔁 표시가 붙습니다.
@@ -67,6 +68,7 @@
 | **고빈도 어휘 먼저** | Nation (2006) | HSK 1 → 2 → 3 → 4 순서, 급수 안에서는 주제별 단원 |
 | **양방향 학습:** 외국어 → 모국어로만 익히면 알아보기만 늘고, 모국어 → 외국어로 떠올려야 말하고 쓸 수 있게 된다 | Griffin & Harley (1996); Webb (2009) | 같은 단어를 중→한, 한→중, 소리→글자, 소리→뜻, 한국어→병음 쓰기 등 여러 방향으로 번갈아 묻는다 |
 | **유창성 연습:** 이미 아는 것을 시간 압박 속에서 빠르게 꺼내 보는 연습이 따로 필요하다 | Nation (2007) | 배운 단어만으로 하는 60초 스피드 퀴즈 |
+| **여러 문맥에서 만나기:** 같은 단어를 서로 다른 문장에서 여러 번 만날수록 뜻과 쓰임을 더 정확히 익힌다 | Webb (2007); Nagy, Herman & Anderson (1985) | 단어마다 예문 여러 개, "문장 속 단어 뜻" 문제, 문장 문제마다 다른 예문 |
 | **교차 연습:** 문제 유형과 단어를 섞어 풀면 구별 능력이 좋아진다 | Brunmair & Richter (2019) | 단원 마무리와 복습은 모든 유형을 섞어 낸다 |
 | **즉각적이고 자세한 피드백** | Hattie & Timperley (2007) | 답하자마자 정답, 병음, 뜻, 발음을 보여 주고, 틀린 단어는 다른 형태의 문제로 레슨 끝에 다시 낸다 |
 | **게임화는 효과가 있지만 설계가 중요하다** | Sailer & Homner (2020); Hosseini Mogavi et al. (2022) | XP·연속 학습·별점은 유지하되, 끝낸 레슨 반복은 XP 절반, 하트 같은 처벌 없음. 점수 쌓기보다 학습이 앞서게 했다 |
@@ -82,6 +84,7 @@
 - Karpicke, J. D., & Roediger, H. L. (2008). The critical importance of retrieval for learning. *Science, 319*(5865), 966–968.
 - Kim, S. K., & Webb, S. (2022). The effects of spaced practice on second language learning: A meta-analysis. *Language Learning, 72*(1), 269–319.
 - MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R., & Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 36*(3), 671–685.
+- Nagy, W. E., Herman, P. A., & Anderson, R. C. (1985). Learning words from context. *Reading Research Quarterly, 20*(2), 233–253.
 - Nation, I. S. P. (2006). How large a vocabulary is needed for reading and listening? *Canadian Modern Language Review, 63*(1), 59–82.
 - Nation, I. S. P. (2007). The four strands. *Innovation in Language Learning and Teaching, 1*(1), 2–13.
 - Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.
@@ -89,6 +92,7 @@
 - Settles, B., & Meeder, B. (2016). A trainable spaced repetition model for language learning. *Proceedings of ACL 2016*, 1848–1858. https://aclanthology.org/P16-1174/
 - Slamecka, N. J., & Graf, P. (1978). The generation effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Human Learning and Memory, 4*(6), 592–604.
 - Wang, Y., Spence, M. M., Jongman, A., & Sereno, J. A. (1999). Training American listeners to perceive Mandarin tones. *Journal of the Acoustical Society of America, 106*(6), 3649–3658.
+- Webb, S. (2007). The effects of repetition on vocabulary knowledge. *Applied Linguistics, 28*(1), 46–65.
 - Webb, S. (2009). The effects of receptive and productive learning of word pairs on vocabulary knowledge. *RELC Journal, 40*(3), 360–376.
 - Ye, J., Su, J., & Cao, Y. (2022). A stochastic shortest path algorithm for optimizing spaced repetition scheduling. *Proceedings of KDD 2022*. https://doi.org/10.1145/3534678.3539081
 
@@ -98,7 +102,7 @@
 
 | LibreLingo의 방식 | 하루한입에 적용한 것 |
 | --- | --- |
-| 코스를 코드와 분리된 YAML 데이터로 관리하고, 문제는 데이터에서 자동으로 만든다 | 단어·예문을 TSV 파일로 관리(`## 제목` 줄이 단원). 문제 22종은 앱이 자동으로 만든다 |
+| 코스를 코드와 분리된 YAML 데이터로 관리하고, 문제는 데이터에서 자동으로 만든다 | 단어·예문을 TSV 파일로 관리(`## 제목` 줄이 단원). 문제 23종은 앱이 자동으로 만든다 |
 | 같은 단어의 문제는 쉬운 것(그림 카드) → 어려운 것(직접 입력) 순서로 낸다 | 새 단어 레슨은 소개 → 뜻 고르기 → 단어 고르기/듣기 → 짝 맞추기, 이후 레슨에서 입력·쓰기·말하기로 난도를 올린다 |
 | 문장 조립 타일의 헷갈리는 보기를 정답과 비슷한 단어로 고른다 | 보기를 고를 때 같은 급수, 같은 글자를 쓰는 단어, 소리가 같은 단어를 우선한다 |
 | 오래 안 한 스킬은 "시든(stale)" 상태로 표시해 다시 연습하게 한다 | 끝낸 단원에 잊어 가는 단어가 생기면 🔁 개수를 띄우고, 누르면 그 단원만 복습한다 |
@@ -119,6 +123,7 @@ sw.js                           오프라인 캐시
 manifest.webmanifest, icons/    설치용 정보
 languages/index.json            언어 목록과 급수별 파일
 languages/zh/hsk1.tsv ~ hsk4.tsv  중국어 단어 (한자 / 병음 / 뜻 / 예문 / 예문 병음 / 예문 뜻)
+languages/zh/sentences/          단어별 추가 예문 (단어 / 예문 / 예문 병음 / 예문 뜻)
 languages/zh/extra.txt          문장 조립 타일을 나눌 때만 쓰는 보조 단어
 vendor/                         Hanzi Writer와 한자 획순 데이터
 ```

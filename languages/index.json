@@ -25,6 +25,11 @@
         "file": "languages/zh/hsk4.tsv"
       }
     ],
-    "extraWords": "languages/zh/extra.txt"
+    "extraWords": "languages/zh/extra.txt",
+    "sentences": [
+      "languages/zh/sentences/hsk1.tsv",
+      "languages/zh/sentences/hsk2.tsv",
+      "languages/zh/sentences/hsk3.tsv"
+    ]
   }
 ]
