@@ -268,3 +268,6 @@ button:disabled { opacity: .45; cursor: default; }
 .dock-btn b { color: var(--accent); }
 .dock-btn.upd { border-color: var(--accent); background: var(--accent-soft); }
 .dock-space { height: 64px; }
+
+.pad.hidden { display: none; }
+.word-card.write-big { padding-left: 8px; padding-right: 8px; }

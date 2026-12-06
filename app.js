@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.7.5';
+const APP_VERSION = '0.7.6';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
 const CHANGES = [
+  ['0.7.6', '한자 쓰기에서 🔍 크게 버튼으로 쓰는 칸을 크게 키울 수 있어요'],
   ['0.7.5', '복습·60초 퀴즈 버튼이 화면 아래에 늘 떠 있어요'],
   ['0.7.4', '업데이트가 끝나면 이렇게 알려 드려요'],
   ['0.7.3', '60초 퀴즈에서도 답한 뒤 정답(한자·병음·뜻)과 발음을 보여 줘요'],
@@ -1147,13 +1148,16 @@ function showWrite(e) {
       <div class="pinyin">${esc(w.reading)}</div>
       <div class="meaning">${esc(w.meaning)}</div>
       <div class="row center-row" id="pads">${chars.map((c, i) => `<div class="pad ${i === 0 ? 'on' : ''}" id="pad${i}"></div>`).join('')}</div>
-      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ 획순 보기</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
+      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ 획순 보기</button><button class="btn-icon speak" id="bigw">${state.settings.bigWrite ? '🔎 작게' : '🔍 크게'}</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
     </section>
     <p class="hint" id="whint">칸 안에 손가락으로 한 획씩 그어 보세요</p>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
-  const size = Math.min(150, Math.floor((Math.min(window.innerWidth, 520) - 80) / chars.length));
+  // 보통: 글자 칸을 나란히 / 크게: 지금 쓸 글자 하나만 화면 가득
+  const smallSize = Math.min(150, Math.floor((Math.min(window.innerWidth, 520) - 80) / chars.length));
+  const bigSize = Math.max(smallSize, Math.min(Math.min(window.innerWidth, 520) - 56, Math.floor(window.innerHeight * 0.55), 440));
+  const size = state.settings.bigWrite ? bigSize : smallSize;
   const writers = chars.map((c, i) => HanziWriter.create(`pad${i}`, c, {
     width: size, height: size, padding: 6, showOutline: true, showCharacter: false,
     strokeColor: getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#333',
@@ -1163,6 +1167,18 @@ function showWrite(e) {
     charDataLoader: (ch, ok, fail) => loadCharData(ch).then(ok).catch(fail),
   }));
   on('#demo', 'click', () => writers[ci].animateCharacter());
+  const layout = () => {
+    const big = !!state.settings.bigWrite, sz = big ? bigSize : smallSize;
+    writers.forEach((wr, i) => {
+      const el = document.getElementById(`pad${i}`);
+      el.classList.toggle('hidden', big && i !== ci);
+      wr.updateDimensions({ width: sz, height: sz, padding: big ? 10 : 6 });
+    });
+    document.getElementById('bigw').textContent = big ? '🔎 작게' : '🔍 크게';
+    $app.querySelector('.word-card').classList.toggle('write-big', big);
+  };
+  on('#bigw', 'click', () => { state.settings.bigWrite = !state.settings.bigWrite; save(); layout(); });
+  layout();
   const startQuiz = () => {
     writers[ci].quiz({
       showHintAfterMisses: 2,
@@ -1170,7 +1186,7 @@ function showWrite(e) {
       onComplete: () => {
         document.getElementById(`pad${ci}`).classList.remove('on');
         ci++;
-        if (ci < chars.length) { document.getElementById(`pad${ci}`).classList.add('on'); startQuiz(); }
+        if (ci < chars.length) { document.getElementById(`pad${ci}`).classList.add('on'); layout(); startQuiz(); }
         else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : '획순을 한 번 더 보고 다시 써 보세요.' }); }
       },
     });
