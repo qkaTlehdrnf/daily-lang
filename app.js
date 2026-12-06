@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.5.1';
+const APP_VERSION = '0.5.2';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -16,7 +16,7 @@ const $app = document.getElementById('app');
 /* ================= 저장 ================= */
 const defaultState = () => ({
   schema: SCHEMA,
-  settings: { lang: 'zh', dailyGoal: 20, sound: true, autoSpeak: true, speaking: true },
+  settings: { lang: 'zh', dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true },
   langs: {},           // { [lang]: { words: {id: memory}, lessons: {key: {stars, plays}} } }
   streak: { count: 0, last: null, best: 0 },
   xp: { total: 0, days: {} },
@@ -1026,6 +1026,7 @@ function showWrite(e) {
   startQuiz();
 }
 
+const AUTO_NEXT_MS = 1000;
 function result(ok, w, opt = {}) {
   S.total++;
   if (ok) { S.right++; S.combo++; S.bestCombo = Math.max(S.bestCombo, S.combo); sfx('good'); }
@@ -1039,6 +1040,7 @@ function result(ok, w, opt = {}) {
   }
   if (state.settings.autoSpeak) speak(opt.sentence ? w.ex : w.word);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
+  const auto = ok && state.settings.autoNext !== false;
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
@@ -1049,12 +1051,16 @@ function result(ok, w, opt = {}) {
         : `<p><span class="zh result-zh">${esc(w.word)}</span> <span class="py">${esc(w.reading)}</span> · ${esc(w.meaning)} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
       ${ok ? '' : '<p class="small">이 단어는 끝에 한 번 더 나와요.</p>'}
-      <button class="btn-block" id="cont">계속</button>
+      <button class="btn-block" id="cont">계속${auto ? '<i class="auto-bar"></i>' : ''}</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
   const cont = panel.querySelector('#cont');
-  cont.addEventListener('click', () => { panel.remove(); next(); });
+  let gone = false;
+  const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); next(); };
+  cont.addEventListener('click', go);
+  // 맞히면 1초 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
+  const timer = auto ? setTimeout(go, AUTO_NEXT_MS) : null;
   setTimeout(() => cont.focus(), 50);
 }
 
@@ -1298,6 +1304,7 @@ function settings() {
     <section class="card stack"><h2>소리</h2>
       <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
       <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
+      <div class="row spread"><span>맞히면 1초 뒤 자동으로 넘어가기</span>${seg('autonext', [[1, '켜기'], [0, '끄기']], st.autoNext !== false ? 1 : 0)}</div>
       <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
       ${hasListen() ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
       ${canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (你好) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
@@ -1322,6 +1329,7 @@ function settings() {
   on('[data-lang]', 'click', async e => { state.settings.lang = e.currentTarget.dataset.lang; save(); await loadLanguage(); pickVoices(); settings(); });
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
+  on('[data-autonext]', 'click', e => { st.autoNext = e.currentTarget.dataset.autonext === '1'; save(); settings(); });
   on('[data-auto]', 'click', e => { st.autoSpeak = e.currentTarget.dataset.auto === '1'; save(); settings(); });
   on('[data-speaking]', 'click', e => { st.speaking = e.currentTarget.dataset.speaking === '1'; save(); settings(); });
   on('#testvoice', 'click', () => speak('你好', 0.85, true));
