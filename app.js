@@ -1,7 +1,7 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.5.0';
+const APP_VERSION = '0.5.1';
 // 오픈소스 저장소: 앱은 여기서 단어·언어 데이터와 새 버전 정보를 읽어 옵니다.
 const REPO = 'qkaTlehdrnf/daily-lang';
 const REPO_BRANCH = 'main';
@@ -673,10 +673,35 @@ function header(e = S.ex[S.i]) {
       <button class="btn-icon" id="quit" aria-label="그만하기">✕</button>
       <div class="grow progress"><i style="width:${pct}%"></i></div>
       ${S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
+      ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="앞에서 본 단어 다시 보기">📖</button>` : ''}
     </div>
     ${label ? `<span class="mode-tag">${esc(label)}</span>` : ''}`;
 }
+// 이번 세션에서 앞서 나온 단어들 (지금 문제의 단어는 답이 보이지 않게 뺍니다)
+function seenWords() {
+  const cur = S.ex[S.i], hide = new Set(cur ? (cur.words || [cur.w]).filter(Boolean).map(w => w.id) : []);
+  const out = new Map();
+  S.ex.slice(0, S.i).forEach(e => (e.words || [e.w]).filter(Boolean).forEach(w => { if (!hide.has(w.id)) out.set(w.id, w); }));
+  return [...out.values()];
+}
+function showSeen() {
+  const ws = seenWords();
+  const sheet = document.createElement('div');
+  sheet.className = 'sheet-bg';
+  sheet.innerHTML = `<div class="sheet seen-sheet">
+      <h2>앞에서 본 단어</h2>
+      <p class="small muted">눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.</p>
+      <div class="list">${ws.map(w => `<div class="list-item plain" role="button" tabindex="0" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span><span class="py">${esc(w.reading)}</span><span class="grow">${esc(w.meaning)}</span></div>`).join('')}</div>
+      <button class="btn-block" id="seen-close">문제로 돌아가기</button>
+    </div>`;
+  document.body.appendChild(sheet);
+  sheet.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speak(b.dataset.say)));
+  const close = () => sheet.remove();
+  sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
+  sheet.querySelector('#seen-close').addEventListener('click', close);
+}
 function bindQuit() {
+  on('#peek', 'click', showSeen);
   on('#quit', 'click', () => {
     if (S.i === 0 || confirm('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?')) { S = null; home(); }
   });
@@ -700,17 +725,29 @@ function wordBlock(w, withExample = true) {
     ${withExample ? `<div class="example"><span class="zh">${glossSentence(w.ex)}</span><span class="muted small">${esc(w.exReading)}</span><span>${esc(w.exMeaning)}</span><span class="hint left">단어를 누르면 뜻이 보여요</span></div>` : ''}`;
 }
 
-function showIntro(e) {
+// 새 단어 카드: ‹ 이전 단어 › 로 이번 레슨에서 소개한 단어를 다시 넘겨 볼 수 있어요
+function showIntro(e, pos) {
+  const list = [];
+  S.ex.slice(0, S.i + 1).forEach(x => { if (x.type === 'intro' && !list.includes(x.w)) list.push(x.w); });
+  const last = list.length - 1;
+  if (pos == null || pos > last) pos = last;
+  const w = list[pos], back = pos < last;
   render(`
     ${header()}
-    <p class="tag">✨ 새 단어</p>
-    <section class="card word-card pop">${wordBlock(e.w)}</section>
+    <p class="tag">${back ? `📖 앞에서 본 단어 (${pos + 1}/${list.length})` : '✨ 새 단어'}</p>
+    <section class="card word-card ${back ? '' : 'pop'}">${wordBlock(w)}</section>
+    <div class="row intro-nav">
+      <button class="btn-ghost" id="prev" ${pos > 0 ? '' : 'disabled'}>‹ 이전 단어</button>
+      ${back ? `<button class="btn-ghost" id="fwd">다음 단어 ›</button>` : ''}
+    </div>
     <div class="spacer"></div>
-    <button class="btn-block" id="next">알겠어요</button>
+    <button class="btn-block" id="next">${back ? '지금 단어로 돌아가기' : '알겠어요'}</button>
   `);
   bindQuit(); bindSpeak();
-  if (state.settings.autoSpeak) setTimeout(() => speak(e.w.word), 200);
-  on('#next', 'click', next);
+  if (state.settings.autoSpeak) setTimeout(() => speak(w.word), 200);
+  on('#prev', 'click', () => showIntro(e, pos - 1));
+  on('#fwd', 'click', () => showIntro(e, pos + 1));
+  on('#next', 'click', () => (back ? showIntro(e) : next()));
 }
 
 function showChoice(e) {

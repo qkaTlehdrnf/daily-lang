@@ -233,3 +233,8 @@ button:disabled { opacity: .45; cursor: default; }
 .sq-clock.hurry { background: conic-gradient(var(--bad) calc(var(--p) * 360deg), var(--line) 0); }
 .sq-clock.hurry span { color: var(--bad); }
 .speed-banner { border-color: var(--gold); }
+/* 앞에서 본 단어 다시 보기 */
+.intro-nav { justify-content: space-between; }
+.intro-nav .btn-ghost { flex: 1; }
+.intro-nav .btn-ghost:disabled { opacity: .35; }
+.seen-sheet { max-height: 80vh; overflow-y: auto; }
