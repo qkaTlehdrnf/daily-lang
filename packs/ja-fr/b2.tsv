@@ -1,0 +1,397 @@
+# B2 · フランス語 (ja) — scripts/build-pairs.mjs 가 packs/ko-fr/b2.tsv + trans/fr/ja/b2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 経済 💹
+l'économie	/e.kɔ.nɔ.mi/	経済	L'économie va mieux.		経済がよくなってきています。
+la croissance	/kʁwa.sɑ̃s/	成長	La croissance est faible.		成長が弱いです。
+la crise	/kʁiz/	危機	La crise économique dure.		経済危機が続いています。
+le bénéfice	/be.ne.fis/	利益	L'entreprise fait des bénéfices.		会社は利益を出しています。
+la dette	/dɛt/	借金	J'ai une dette.		借金があります。
+investir	/ɛ̃.vɛs.tiʁ/	投資する	Il investit dans l'immobilier.		彼は不動産に投資しています。
+le budget	/byd.ʒɛ/	予算	Quel est ton budget ?		予算はいくら？
+la consommation	/kɔ̃.sɔ.ma.sjɔ̃/	消費	La consommation d'eau augmente.		水の消費が増えています。
+## 社会 2 🧑‍🤝‍🧑
+la société	/sɔ.sje.te/	社会、会社	La société change vite.		社会は急速に変わります。
+le citoyen	/si.twa.jɛ̃/	市民	Chaque citoyen peut voter.		市民は誰でも投票できます。
+voter	/vɔ.te/	投票する	Je vais voter dimanche.		日曜日に投票に行きます。
+l'élection	/e.lɛk.sjɔ̃/	選挙	L'élection a lieu en mai.		選挙は五月にあります。
+le droit	/dʁwa/	権利、法学	C'est mon droit.		それは私の権利です。
+la liberté	/li.bɛʁ.te/	自由	La liberté est précieuse.		自由は貴重です。
+l'égalité	/e.ɡa.li.te/	平等	Nous voulons l'égalité.		私たちは平等を望みます。
+la pauvreté	/po.vʁə.te/	貧困	La pauvreté existe partout.		貧困はどこにでもあります。
+la manifestation	/ma.ni.fɛs.ta.sjɔ̃/	デモ	Il y a une manifestation aujourd'hui.		今日デモがあります。
+la grève	/ɡʁɛv/	ストライキ	Les trains sont en grève.		電車がストライキ中です。
+## 科学 🔬
+la recherche	/ʁə.ʃɛʁʃ/	研究、探索	Il fait de la recherche.		彼は研究をしています。
+le chercheur	/ʃɛʁ.ʃœʁ/	研究者	Le chercheur travaille au laboratoire.		研究者が実験室で働いています。
+découvrir	/de.ku.vʁiʁ/	発見する	J'ai découvert un bon restaurant.		いいレストランを見つけました。
+la théorie	/te.ɔ.ʁi/	理論	C'est une théorie intéressante.		おもしろい理論です。
+le résultat	/ʁe.zyl.ta/	結果	Le résultat est bon.		結果はいいです。
+la planète	/pla.nɛt/	惑星	Il faut protéger la planète.		地球を守らなければなりません。
+l'espace	/ɛs.pas/	宇宙、空間	Il rêve d'aller dans l'espace.		彼は宇宙に行くことを夢見ています。
+la technologie	/tɛk.nɔ.lɔ.ʒi/	技術	La technologie avance vite.		技術は急速に進歩しています。
+l'invention	/ɛ̃.vɑ̃.sjɔ̃/	発明	Le téléphone est une grande invention.		電話は偉大な発明です。
+## 環境 2 🌱
+le climat	/kli.ma/	気候	Le climat change.		気候が変わっています。
+le réchauffement	/ʁe.ʃof.mɑ̃/	温暖化	Le réchauffement climatique est un problème.		地球温暖化は問題です。
+l'énergie	/e.nɛʁ.ʒi/	エネルギー	Il faut économiser l'énergie.		エネルギーを節約しなければなりません。
+les déchets	/de.ʃɛ/	ごみ	On trie les déchets.		ごみを分別します。
+protéger	/pʁɔ.te.ʒe/	守る、保護する	Il faut protéger les animaux.		動物を守らなければなりません。
+la catastrophe	/ka.tas.tʁɔf/	災害、大惨事	C'est une catastrophe !		大変だ！
+l'inondation	/i.nɔ̃.da.sjɔ̃/	洪水	L'inondation a touché le village.		洪水が村を襲いました。
+la sécheresse	/se.ʃʁɛs/	干ばつ	La sécheresse dure depuis des mois.		干ばつが何か月も続いています。
+l'espèce	/ɛs.pɛs/	種	Cette espèce est menacée.		この種は絶滅の危機にあります。
+durable	/dy.ʁabl/	持続可能な	C'est un projet durable.		持続可能なプロジェクトです。
+## 抽象的な動詞 🧩
+améliorer	/a.me.ljɔ.ʁe/	改善する	Je veux améliorer mon français.		フランス語を上達させたいです。
+augmenter	/oɡ.mɑ̃.te/	増える、上げる	Les prix augmentent.		物価が上がっています。
+diminuer	/di.mi.nɥe/	減る、減らす	Le bruit diminue.		騒音が小さくなります。
+développer	/dev.lɔ.pe/	開発する、発展させる	On développe une application.		アプリを開発しています。
+créer	/kʁe.e/	作る、創造する	Il a créé une entreprise.		彼は会社を立ち上げました。
+produire	/pʁɔ.dɥiʁ/	生産する	La France produit du vin.		フランスはワインを生産しています。
+fournir	/fuʁ.niʁ/	提供する	On fournit les repas.		食事を提供します。
+résoudre	/ʁe.zudʁ/	解決する	On va résoudre le problème.		問題を解決しましょう。
+comparer	/kɔ̃.pa.ʁe/	比べる	Je compare les prix.		値段を比べます。
+éviter	/e.vi.te/	避ける	J'évite le sucre.		砂糖を控えています。
+## 抽象的な動詞 2 🧩
+dépendre	/de.pɑ̃dʁ/	～次第である	Ça dépend.		場合によります。
+considérer	/kɔ̃.si.de.ʁe/	考慮する	Je considère cette idée.		この考えを検討しています。
+gérer	/ʒe.ʁe/	管理する	Elle gère une équipe.		彼女はチームを管理しています。
+atteindre	/a.tɛ̃dʁ/	達する	J'ai atteint mon but.		目標を達成しました。
+influencer	/ɛ̃.fly.ɑ̃.se/	影響を与える	La météo influence mon humeur.		天気が気分に影響します。
+provoquer	/pʁɔ.vɔ.ke/	引き起こす	La pluie provoque des accidents.		雨は事故を引き起こします。
+empêcher	/ɑ̃.pɛ.ʃe/	妨げる	Le bruit m'empêche de dormir.		騒音で眠れません。
+exiger	/ɛɡ.zi.ʒe/	要求する	Le travail exige de la patience.		この仕事には忍耐が必要です。
+impliquer	/ɛ̃.pli.ke/	伴う、巻き込む	Ce travail implique des voyages.		この仕事には出張が伴います。
+## 認識の動詞 🧠
+reconnaître	/ʁə.kɔ.nɛtʁ/	見分ける、認める	Je ne t'ai pas reconnu.		君だとわからなかったよ。
+remarquer	/ʁə.maʁ.ke/	気づく	Tu as remarqué ?		気づいた？
+admettre	/ad.mɛtʁ/	認める	J'admets que j'ai tort.		私が間違っていると認めます。
+nier	/nje/	否定する	Il nie tout.		彼はすべてを否定します。
+refuser	/ʁə.fy.ze/	断る	Il refuse de venir.		彼は来るのを断ります。
+supposer	/sy.po.ze/	推測する、仮定する	Je suppose que oui.		そうだと思います。
+deviner	/də.vi.ne/	当てる	Devine qui est là !		誰が来たか当ててみて！
+imaginer	/i.ma.ʒi.ne/	想像する	Imagine une maison sur la plage.		浜辺の家を想像してみて。
+douter	/du.te/	疑う	Je doute qu'il vienne.		彼が来るか疑わしいです。
+## 感情 3 😮
+la colère	/kɔ.lɛʁ/	怒り	Il est rouge de colère.		彼は怒りで顔が真っ赤です。
+la surprise	/syʁ.pʁiz/	驚き、サプライズ	Quelle surprise !		びっくり！
+l'angoisse	/ɑ̃.ɡwas/	不安	Il ressent de l'angoisse.		彼は不安を感じています。
+la fierté	/fjɛʁ.te/	誇り	Il parle avec fierté.		彼は誇らしげに話します。
+la jalousie	/ʒa.lu.zi/	嫉妬	La jalousie est un défaut.		嫉妬は欠点です。
+la reconnaissance	/ʁə.kɔ.nɛ.sɑ̃s/	感謝、評価	Je vous exprime ma reconnaissance.		感謝の気持ちをお伝えします。
+l'ennui	/ɑ̃.nɥi/	退屈	Je meurs d'ennui.		退屈で死にそうです。
+le regret	/ʁə.ɡʁɛ/	後悔	Je n'ai aucun regret.		後悔はまったくありません。
+la solitude	/sɔ.li.tyd/	孤独	J'aime la solitude.		一人でいるのが好きです。
+l'émotion	/e.mo.sjɔ̃/	感情、感動	J'ai pleuré d'émotion.		感動して泣きました。
+## 法と秩序 ⚖️
+le tribunal	/tʁi.by.nal/	裁判所	Il va au tribunal.		彼は裁判所に行きます。
+le juge	/ʒyʒ/	裁判官	Le juge est sévère.		裁判官は厳しいです。
+le crime	/kʁim/	犯罪	Le crime est puni.		犯罪は罰せられます。
+le témoin	/te.mwɛ̃/	証人、目撃者	Il est témoin de l'accident.		彼は事故の目撃者です。
+la preuve	/pʁœv/	証拠	Il n'y a pas de preuve.		証拠がありません。
+coupable	/ku.pabl/	有罪の	Il est coupable.		彼は有罪です。
+innocent	/i.nɔ.sɑ̃/	無罪の、無邪気な	Il est innocent.		彼は無実です。
+la prison	/pʁi.zɔ̃/	刑務所	Il est en prison.		彼は刑務所にいます。
+punir	/py.niʁ/	罰する	On doit punir les voleurs.		泥棒は罰しなければなりません。
+## 政治 🏛️
+la politique	/pɔ.li.tik/	政治	Je m'intéresse à la politique.		政治に興味があります。
+le président	/pʁe.zi.dɑ̃/	大統領	Le président parle à la télé.		大統領がテレビで演説します。
+le ministre	/mi.nistʁ/	大臣	Le ministre arrive.		大臣が到着します。
+le parti	/paʁ.ti/	政党	Il est membre d'un parti.		彼は政党に所属しています。
+l'état	/e.ta/	国家、状態	L'état aide les familles.		国が家庭を支援します。
+la nation	/na.sjɔ̃/	国家、国民	C'est une grande nation.		偉大な国です。
+la réforme	/ʁe.fɔʁm/	改革	La réforme est importante.		改革は重要です。
+le débat	/de.ba/	討論	Le débat est à la télévision.		討論がテレビで放送されています。
+la décision	/de.si.zjɔ̃/	決定	C'est une bonne décision.		いい決断です。
+le pouvoir	/pu.vwaʁ/	権力、力	Il a beaucoup de pouvoir.		彼は大きな権力を持っています。
+## メディア 2 📰
+la presse	/pʁɛs/	報道、新聞	La presse parle de l'accident.		報道は事故について伝えています。
+l'actualité	/ak.tɥa.li.te/	時事、ニュース	Je suis l'actualité.		ニュースをチェックしています。
+le titre	/titʁ/	題名、見出し	Quel est le titre du livre ?		本のタイトルは何ですか？
+annoncer	/a.nɔ̃.se/	発表する、知らせる	Il annonce une bonne nouvelle.		彼はいい知らせを発表します。
+informer	/ɛ̃.fɔʁ.me/	知らせる	Je vous informe du changement.		変更をお知らせします。
+l'interview	/ɛ̃.tɛʁ.vju/	インタビュー	J'ai lu son interview.		彼のインタビューを読みました。
+la chaîne	/ʃɛn/	チャンネル、チェーン	Change de chaîne.		チャンネルを変えて。
+l'abonnement	/a.bɔn.mɑ̃/	定期購読、定期券	J'ai un abonnement au journal.		新聞を定期購読しています。
+la rumeur	/ʁy.mœʁ/	うわさ	C'est juste une rumeur.		ただのうわさです。
+## 技術 2 🤖
+le logiciel	/lɔ.ʒi.sjɛl/	ソフトウェア	Installe ce logiciel.		このソフトをインストールして。
+les données	/dɔ.ne/	データ	Les données sont sauvegardées.		データは保存されました。
+le robot	/ʁɔ.bo/	ロボット	Le robot nettoie la maison.		ロボットが家を掃除します。
+l'intelligence artificielle	/ɛ̃.te.li.ʒɑ̃s aʁ.ti.fi.sjɛl/	人工知能	L'intelligence artificielle progresse.		人工知能が進歩しています。
+numérique	/ny.me.ʁik/	デジタルの	C'est un appareil numérique.		デジタル機器です。
+l'appareil	/a.pa.ʁɛj/	機器	Éteignez vos appareils.		機器の電源をお切りください。
+sauvegarder	/sov.ɡaʁ.de/	保存する	N'oublie pas de sauvegarder.		保存するのを忘れないで。
+le fichier	/fi.ʃje/	ファイル	Envoie-moi le fichier.		ファイルを送って。
+le réseau	/ʁe.zo/	ネットワーク、電波	Il n'y a pas de réseau.		電波が入りません。
+## 職場 3 🏢
+le directeur	/di.ʁɛk.tœʁ/	部長、社長	Le directeur est en réunion.		部長は会議中です。
+l'employé	/ɑ̃.plwa.je/	従業員、社員	L'employé est poli.		店員さんは親切です。
+le produit	/pʁɔ.dɥi/	製品	Ce produit est nouveau.		この製品は新商品です。
+le service	/sɛʁ.vis/	サービス、部署	Le service est rapide.		サービスが早いです。
+l'industrie	/ɛ̃.dys.tʁi/	産業	L'industrie automobile est forte.		自動車産業が強いです。
+le document	/dɔ.ky.mɑ̃/	書類、文書	Signe ce document.		この書類にサインして。
+responsable	/ʁɛs.pɔ̃.sabl/	責任のある、責任者	Je suis responsable de l'équipe.		私がチームの責任者です。
+la promotion	/pʁɔ.mo.sjɔ̃/	昇進、特売	Il a eu une promotion.		彼は昇進しました。
+postuler	/pɔs.ty.le/	応募する	Je postule pour ce poste.		このポストに応募します。
+la retraite	/ʁə.tʁɛt/	退職、年金	Mon père est à la retraite.		父は定年退職しています。
+## つなぎの言葉 2 🔗
+cependant	/sə.pɑ̃.dɑ̃/	しかしながら	Il est riche, cependant il est seul.		彼はお金持ちですが、孤独です。
+bien que	/bjɛ̃ kə/	～にもかかわらず	Bien que fatigué, il travaille.		疲れているのに、彼は働きます。
+malgré	/mal.ɡʁe/	～にもかかわらず	Malgré la pluie, on sort.		雨にもかかわらず出かけます。
+grâce à	/ɡʁɑs a/	～のおかげで	Grâce à toi, j'ai réussi.		君のおかげで成功したよ。
+à cause de	/a koz də/	～のせいで	Le match est annulé à cause de la pluie.		雨のせいで試合が中止になりました。
+au lieu de	/o ljø də/	～の代わりに	Prends du thé au lieu de café.		コーヒーの代わりにお茶にして。
+par contre	/paʁ kɔ̃tʁ/	その一方で	Il est gentil, par contre il est lent.		彼は優しいけど、その一方でのんびりしています。
+en effet	/ɑ̃ ne.fɛ/	実際、確かに	En effet, tu as raison.		確かに君の言うとおりだ。
+de plus	/də plys/	さらに	De plus, c'est gratuit.		さらに、無料です。
+## 時間と頻度 ⏱️
+fréquemment	/fʁe.ka.mɑ̃/	頻繁に	Il voyage fréquemment.		彼は頻繁に旅行します。
+rarement	/ʁaʁ.mɑ̃/	めったに～ない	Je sors rarement.		めったに出かけません。
+soudain	/su.dɛ̃/	突然	Soudain, la lumière s'éteint.		突然、明かりが消えます。
+immédiatement	/i.me.djat.mɑ̃/	ただちに	Appelle immédiatement le médecin.		すぐに医者を呼んで。
+finalement	/fi.nal.mɑ̃/	結局	Finalement, je reste.		結局、残ります。
+actuellement	/ak.tɥɛl.mɑ̃/	現在	Actuellement, je travaille à Paris.		現在パリで働いています。
+auparavant	/o.pa.ʁa.vɑ̃/	以前は、前もって	Auparavant, il habitait à Nice.		以前、彼はニースに住んでいました。
+temporaire	/tɑ̃.pɔ.ʁɛʁ/	一時的な	C'est un travail temporaire.		臨時の仕事です。
+permanent	/pɛʁ.ma.nɑ̃/	永続的な、常設の	C'est un contrat permanent.		正社員の契約です。
+la durée	/dy.ʁe/	期間	Quelle est la durée du film ?		映画の上映時間はどれくらいですか？
+## 程度 📏
+environ	/ɑ̃.vi.ʁɔ̃/	約	Il y a environ cent personnes.		約百人います。
+plutôt	/ply.to/	むしろ、かなり	C'est plutôt bien.		なかなかいいですね。
+tellement	/tɛl.mɑ̃/	とても	Je suis tellement fatigué.		すごく疲れています。
+complètement	/kɔ̃.plɛt.mɑ̃/	完全に	J'ai complètement oublié.		すっかり忘れていました。
+à peine	/a pɛn/	ほとんど～ない、やっと	Je l'entends à peine.		ほとんど聞こえません。
+largement	/laʁ.ʒə.mɑ̃/	十分に	On a largement le temps.		時間は十分あります。
+la quantité	/kɑ̃.ti.te/	量	Une grande quantité de neige.		大量の雪。
+la qualité	/ka.li.te/	品質	La qualité est excellente.		品質はすばらしいです。
+suffisant	/sy.fi.zɑ̃/	十分な	C'est suffisant.		十分です。
+excessif	/ɛk.se.sif/	過度の	Le prix est excessif.		値段が高すぎます。
+## 教育 2 🎓
+la conférence	/kɔ̃.fe.ʁɑ̃s/	講演、学会	J'assiste à une conférence.		講演会に出席します。
+la bourse	/buʁs/	奨学金、証券取引所	Elle a obtenu une bourse.		彼女は奨学金をもらいました。
+la connaissance	/kɔ.nɛ.sɑ̃s/	知識、知り合い	Il a de bonnes connaissances en histoire.		彼は歴史に詳しいです。
+la thèse	/tɛz/	論文	Il écrit sa thèse.		彼は論文を書いています。
+le cours	/kuʁ/	授業、講座	J'ai un cours de piano.		ピアノのレッスンがあります。
+s'inscrire	/sɛ̃s.kʁiʁ/	登録する	Je m'inscris à l'université.		大学に入学手続きをします。
+le semestre	/sə.mɛstʁ/	学期	Le semestre commence en septembre.		学期は九月に始まります。
+## 健康 3 🏥
+le symptôme	/sɛ̃p.tom/	症状	Quels sont vos symptômes ?		どんな症状ですか？
+le traitement	/tʁɛt.mɑ̃/	治療	Le traitement est long.		治療は長いです。
+l'opération	/ɔ.pe.ʁa.sjɔ̃/	手術	L'opération s'est bien passée.		手術はうまくいきました。
+la maladie	/ma.la.di/	病気	C'est une maladie grave.		重い病気です。
+la guérison	/ɡe.ʁi.zɔ̃/	回復、完治	La guérison prend du temps.		回復には時間がかかります。
+le vaccin	/vak.sɛ̃/	ワクチン	J'ai fait le vaccin.		ワクチンを打ちました。
+l'urgence	/yʁ.ʒɑ̃s/	緊急、救急外来	C'est une urgence !		緊急事態です！
+l'ambulance	/ɑ̃.by.lɑ̃s/	救急車	Appelle une ambulance !		救急車を呼んで！
+la pilule	/pi.lyl/	錠剤	Prends une pilule le matin.		朝に一錠飲んで。
+mental	/mɑ̃.tal/	精神の	C'est un effort mental.		精神的な努力です。
+## 人間関係 2 🤝
+la relation	/ʁə.la.sjɔ̃/	関係	Nous avons une bonne relation.		私たちは仲がいいです。
+la confiance	/kɔ̃.fjɑ̃s/	信頼	La confiance est importante.		信頼は大切です。
+le respect	/ʁɛs.pɛ/	尊重	Le respect est essentiel.		尊重は欠かせません。
+soutenir	/sut.niʁ/	支える、応援する	Je te soutiens.		応援してるよ。
+la dispute	/dis.pyt/	口げんか	C'était une petite dispute.		ちょっとした口げんかでした。
+le divorce	/di.vɔʁs/	離婚	Le divorce est difficile.		離婚はつらいです。
+l'inconnu	/ɛ̃.kɔ.ny/	見知らぬ人	Ne parle pas à un inconnu.		知らない人と話さないで。
+la génération	/ʒe.ne.ʁa.sjɔ̃/	世代	Ma génération utilise internet.		私の世代はインターネットを使います。
+les personnes âgées	/pɛʁ.sɔn a.ʒe/	お年寄り	On aide les personnes âgées.		お年寄りを手伝います。
+le bénévole	/be.ne.vɔl/	ボランティア	Je suis bénévole.		私はボランティアです。
+## 形容詞 6 🔆
+énorme	/e.nɔʁm/	巨大な	La maison est énorme.		家はとても大きいです。
+minuscule	/mi.nys.kyl/	とても小さい	La chambre est minuscule.		部屋はとても狭いです。
+large	/laʁʒ/	幅の広い	La rue est large.		通りは広いです。
+étroit	/e.tʁwa/	狭い	Le couloir est étroit.		廊下が狭いです。
+profond	/pʁɔ.fɔ̃/	深い	Le lac est profond.		湖は深いです。
+épais	/e.pɛ/	厚い、濃い	Ce livre est épais.		この本は分厚いです。
+lisse	/lis/	なめらかな	La surface est lisse.		表面がなめらかです。
+brillant	/bʁi.jɑ̃/	輝く、優秀な	C'est un élève brillant.		優秀な生徒です。
+sombre	/sɔ̃bʁ/	暗い	La pièce est sombre.		部屋が暗いです。
+## 形容詞 7 🌗
+évident	/e.vi.dɑ̃/	明らかな	C'est évident.		当然です。
+grave	/ɡʁav/	深刻な	Ce n'est pas grave.		大丈夫です。
+précis	/pʁe.si/	正確な	Il est très précis.		彼はとても正確です。
+exact	/ɛɡ.zakt/	正確な	C'est exact.		そのとおりです。
+faux	/fo/	間違った、偽の	C'est faux.		間違いです。
+vrai	/vʁɛ/	本当の	C'est vrai ?		本当？
+réel	/ʁe.ɛl/	現実の	C'est un problème réel.		現実の問題です。
+indépendant	/ɛ̃.de.pɑ̃.dɑ̃/	独立した	Elle est très indépendante, et lui aussi est indépendant.		彼女も彼もとても自立しています。
+fiable	/fjabl/	信頼できる	Cette voiture est fiable.		この車は信頼できます。
+efficace	/e.fi.kas/	効果的な	Ce médicament est efficace.		この薬はよく効きます。
+## 旅行 3 🗺️
+la destination	/dɛs.ti.na.sjɔ̃/	目的地	Quelle est ta destination ?		目的地はどこ？
+l'hébergement	/e.bɛʁʒ.mɑ̃/	宿泊施設	L'hébergement est cher.		宿泊費が高いです。
+le départ	/de.paʁ/	出発	Le départ est à huit heures.		出発は八時です。
+l'arrivée	/a.ʁi.ve/	到着	L'arrivée est prévue à midi.		到着は正午の予定です。
+le séjour	/se.ʒuʁ/	滞在	Bon séjour !		よい滞在を！
+le monument	/mɔ.ny.mɑ̃/	記念建造物	Ce monument est célèbre.		この建造物は有名です。
+l'itinéraire	/i.ti.ne.ʁɛʁ/	旅程、ルート	Voici notre itinéraire.		これが私たちの旅程です。
+le sac à dos	/sak a do/	リュック	Mon sac à dos est lourd.		リュックが重いです。
+la devise	/də.viz/	通貨、標語	Quelle est la devise locale ?		現地の通貨は何ですか？
+l'excursion	/ɛks.kyʁ.sjɔ̃/	遠足、小旅行	On fait une excursion en montagne.		山へ小旅行に行きます。
+## 芸術 2 🎭
+la représentation	/ʁə.pʁe.zɑ̃.ta.sjɔ̃/	上演	La représentation commence.		公演が始まります。
+la scène	/sɛn/	舞台、場面	Elle chante sur scène.		彼女は舞台で歌います。
+le réalisateur	/ʁe.a.li.za.tœʁ/	映画監督	Le réalisateur est français.		監督はフランス人です。
+le poème	/pɔ.ɛm/	詩	J'écris un poème.		詩を書いています。
+l'auteur	/o.tœʁ/	作者	Qui est l'auteur ?		作者は誰ですか？
+le personnage	/pɛʁ.sɔ.naʒ/	登場人物	Le personnage principal est une femme.		主人公は女性です。
+l'instrument	/ɛ̃s.tʁy.mɑ̃/	楽器、道具	Tu joues d'un instrument ?		楽器を弾く？
+la sculpture	/skyl.tyʁ/	彫刻	Cette sculpture est en marbre.		この彫刻は大理石でできています。
+l'œuvre	/œvʁ/	作品	C'est une œuvre d'art.		芸術作品です。
+## 家事 🧺
+repasser	/ʁə.pa.se/	アイロンをかける	Je repasse mes chemises.		シャツにアイロンをかけます。
+plier	/pli.je/	たたむ、折る	Plie les vêtements.		服をたたんで。
+la vaisselle	/vɛ.sɛl/	皿洗い、食器	Je fais la vaisselle.		皿洗いをします。
+la lessive	/le.siv/	洗濯	Je fais la lessive.		洗濯をします。
+l'aspirateur	/as.pi.ʁa.tœʁ/	掃除機	Je passe l'aspirateur.		掃除機をかけます。
+le désordre	/de.zɔʁdʁ/	散らかり	Quel désordre !		なんて散らかってるんだ！
+remplacer	/ʁɑ̃.pla.se/	取り替える、代わる	Je remplace l'ampoule.		電球を取り替えます。
+stocker	/stɔ.ke/	保管する	On stocke le vin à la cave.		ワインを地下室に保管します。
+défaire	/de.fɛʁ/	(荷物を) ほどく	Je défais ma valise.		スーツケースの荷物をほどきます。
+## 料理 2 🍳
+bouillir	/bu.jiʁ/	沸く、ゆでる	L'eau commence à bouillir.		お湯が沸き始めます。
+frire	/fʁiʁ/	揚げる	On fait frire les pommes de terre.		じゃがいもを揚げます。
+cuire	/kɥiʁ/	加熱する、焼く	Je fais cuire le poisson.		魚に火を通します。
+griller	/ɡʁi.je/	焼く、あぶる	On grille de la viande.		肉を焼きます。
+mélanger	/me.lɑ̃.ʒe/	混ぜる	Mélange la farine et le sucre.		小麦粉と砂糖を混ぜて。
+la tranche	/tʁɑ̃ʃ/	一切れ	Une tranche de pain, s'il vous plaît.		パンを一切れください。
+l'ingrédient	/ɛ̃.ɡʁe.djɑ̃/	材料	Quels sont les ingrédients ?		材料は何ですか？
+la farine	/fa.ʁin/	小麦粉	Il faut de la farine.		小麦粉が必要です。
+la sauce	/sos/	ソース	Cette sauce est délicieuse.		このソースはおいしいです。
+le four	/fuʁ/	オーブン	Mets le gâteau au four.		ケーキをオーブンに入れて。
+## 体と動作 🤸
+s'étirer	/se.ti.ʁe/	ストレッチする	Je m'étire le matin.		朝ストレッチをします。
+secouer	/sə.kwe/	振る	Secoue la bouteille.		瓶を振って。
+se pencher	/sə pɑ̃.ʃe/	身をかがめる	Ne te penche pas par la fenêtre.		窓から身を乗り出さないで。
+soulever	/sul.ve/	持ち上げる	Je ne peux pas soulever ce carton.		この箱は持ち上げられません。
+lâcher	/lɑ.ʃe/	放す	Ne lâche pas ma main.		手を放さないで。
+pousser	/pu.se/	押す、育つ	Pousse la porte.		ドアを押して。
+tirer	/ti.ʁe/	引く	Tire la corde.		ロープを引いて。
+sauter	/so.te/	跳ぶ	Le chat saute sur la table.		猫がテーブルに飛び乗ります。
+grimper	/ɡʁɛ̃.pe/	よじ登る	Il grimpe à l'arbre.		彼は木に登ります。
+## 感覚 👀
+le bruit	/bʁɥi/	音、騒音	Quel est ce bruit ?		この音は何？
+le silence	/si.lɑ̃s/	静けさ、沈黙	Silence, s'il vous plaît.		静かにしてください。
+le parfum	/paʁ.fœ̃/	香水、香り	J'aime ton parfum.		君の香水、いい香りだね。
+toucher	/tu.ʃe/	触る	Ne touche pas !		触らないで！
+sentir	/sɑ̃.tiʁ/	においがする、感じる	Ça sent bon.		いいにおい。
+apercevoir	/a.pɛʁ.sə.vwaʁ/	ちらりと見る	J'aperçois la mer.		海が見えます。
+entendre	/ɑ̃.tɑ̃dʁ/	聞こえる	Tu m'entends ?		聞こえる？
+regarder	/ʁə.ɡaʁ.de/	見る	Regarde ça !		これ見て！
+la vue	/vy/	視力、眺め	La vue est magnifique.		眺めがすばらしいです。
+aveugle	/a.vœɡl/	目の見えない	Il est aveugle.		彼は目が見えません。
+## 社会 3 🏘️
+l'immigré	/i.mi.ɡʁe/	移民	C'est un immigré italien.		イタリア系の移民です。
+la religion	/ʁə.li.ʒjɔ̃/	宗教	Quelle est ta religion ?		あなたの宗教は？
+la foule	/ful/	群衆	Il y a une foule énorme.		すごい人混みです。
+la communauté	/kɔ.my.no.te/	共同体、コミュニティ	La communauté est solidaire.		コミュニティは団結しています。
+l'association	/a.sɔ.sja.sjɔ̃/	協会、団体	Je suis membre d'une association.		ある団体の会員です。
+le don	/dɔ̃/	寄付、才能	Merci pour votre don.		ご寄付ありがとうございます。
+la solidarité	/sɔ.li.da.ʁi.te/	連帯	La solidarité est importante.		連帯は大切です。
+le chômeur	/ʃo.mœʁ/	失業者	Il y a beaucoup de chômeurs, et ce chômeur cherche du travail.		失業者が多く、この人は仕事を探しています。
+la jeunesse	/ʒœ.nɛs/	若さ、青春	La jeunesse passe vite.		青春はあっという間に過ぎます。
+la vieillesse	/vjɛ.jɛs/	老年	La vieillesse n'est pas facile.		老後は楽ではありません。
+## 締めくくりの表現 🏁
+en fait	/ɑ̃ fɛt/	実は	En fait, je ne sais pas.		実はわかりません。
+bien sûr	/bjɛ̃ syʁ/	もちろん	Bien sûr, tu peux venir.		もちろん来ていいよ。
+exprès	/ɛks.pʁɛ/	わざと	Il l'a fait exprès.		彼はわざとやりました。
+par hasard	/paʁ a.zaʁ/	偶然	Je l'ai vu par hasard.		偶然彼を見かけました。
+au moins	/o mwɛ̃/	少なくとも	Au moins, on a essayé.		少なくとも挑戦はしました。
+par exemple	/paʁ ɛɡ.zɑ̃pl/	たとえば	Par exemple, le français.		たとえばフランス語。
+en général	/ɑ̃ ʒe.ne.ʁal/	一般に、たいてい	En général, je me lève tôt.		たいてい早起きします。
+à l'heure	/a lœʁ/	時間どおりに	Le train est à l'heure.		電車は時間どおりです。
+à propos	/a pʁɔ.po/	ところで	À propos, tu as vu Paul ?		ところで、ポールに会った？
+après tout	/a.pʁɛ tu/	結局、どうせ	Après tout, c'est ton choix.		結局、君が決めることだよ。
+## 物 🧰
+l'outil	/u.ti/	道具	J'ai besoin d'un outil.		道具が必要です。
+le bois	/bwa/	木、森	La table est en bois.		テーブルは木製です。
+le verre	/vɛʁ/	ガラス、グラス	Un verre d'eau, s'il vous plaît.		水を一杯ください。
+le métal	/me.tal/	金属	C'est en métal.		金属製です。
+le plastique	/plas.tik/	プラスチック	Évite le plastique.		プラスチックは避けて。
+l'or	/ɔʁ/	金	Une bague en or.		金の指輪。
+la bougie	/bu.ʒi/	ろうそく	J'allume une bougie.		ろうそくをつけます。
+le jouet	/ʒwɛ/	おもちゃ	L'enfant joue avec un jouet.		子どもがおもちゃで遊んでいます。
+la serviette	/sɛʁ.vjɛt/	タオル、ナプキン	Prends une serviette.		タオルを持っていって。
+le savon	/sa.vɔ̃/	せっけん	Lave-toi avec du savon.		せっけんで洗って。
+## 出来事 🚨
+l'événement	/e.vɛn.mɑ̃/	出来事、イベント	C'est un grand événement.		大きなイベントです。
+l'incendie	/ɛ̃.sɑ̃.di/	火事	Il y a un incendie.		火事です。
+le pompier	/pɔ̃.pje/	消防士	Le pompier est courageux.		消防士は勇敢です。
+la situation	/si.tɥa.sjɔ̃/	状況	La situation est grave.		状況は深刻です。
+le danger	/dɑ̃.ʒe/	危険	Attention, danger !		気をつけて、危ない！
+le sauvetage	/sov.taʒ/	救助	Le sauvetage a réussi.		救助は成功しました。
+sauver	/so.ve/	救う	Il a sauvé un enfant.		彼は子どもを救いました。
+## ビジネスの表現 📈
+le succès	/syk.sɛ/	成功	Le film est un succès.		映画はヒットしました。
+l'échec	/e.ʃɛk/	失敗	L'échec fait partie de la vie.		失敗は人生の一部です。
+l'effort	/e.fɔʁ/	努力	Merci pour ton effort.		がんばってくれてありがとう。
+le progrès	/pʁɔ.ɡʁɛ/	進歩	Tu fais des progrès.		上達してるね。
+la tâche	/tɑʃ/	仕事、任務	J'ai une tâche difficile.		難しい任務があります。
+le devoir	/də.vwaʁ/	義務	C'est mon devoir.		それは私の義務です。
+le défi	/de.fi/	挑戦	C'est un grand défi.		大きな挑戦です。
+l'occasion	/ɔ.ka.zjɔ̃/	機会	C'est une belle occasion.		いい機会です。
+la pression	/pʁɛ.sjɔ̃/	プレッシャー	Je travaille sous pression.		プレッシャーの中で働いています。
+la réussite	/ʁe.y.sit/	成功	Félicitations pour ta réussite !		成功おめでとう！
+## 抽象名詞 💭
+la vérité	/ve.ʁi.te/	真実	Dis-moi la vérité.		本当のことを言って。
+la réalité	/ʁe.a.li.te/	現実	C'est la réalité.		それが現実です。
+la possibilité	/pɔ.si.bi.li.te/	可能性	Il y a une possibilité.		可能性があります。
+la différence	/di.fe.ʁɑ̃s/	違い	Quelle est la différence ?		違いは何ですか？
+la cause	/koz/	原因	Quelle est la cause du problème ?		問題の原因は何ですか？
+la conséquence	/kɔ̃.se.kɑ̃s/	結果	Pense aux conséquences.		結果を考えて。
+l'influence	/ɛ̃.fly.ɑ̃s/	影響	Il a une grande influence.		彼は大きな影響力を持っています。
+le moyen	/mwa.jɛ̃/	手段、方法	C'est le meilleur moyen.		それが一番いい方法です。
+la méthode	/me.tɔd/	方法	C'est une bonne méthode.		いい方法です。
+## 意見 2 💬
+l'opinion	/ɔ.pi.njɔ̃/	意見	J'ai une autre opinion.		別の意見があります。
+le point de vue	/pwɛ̃ də vy/	観点	De mon point de vue, c'est bien.		私の観点からはいいと思います。
+l'argument	/aʁ.ɡy.mɑ̃/	論拠	C'est un bon argument.		いい論拠です。
+la critique	/kʁi.tik/	批判、批評	J'accepte la critique.		批判を受け入れます。
+critiquer	/kʁi.ti.ke/	批判する	Il critique tout.		彼は何でも批判します。
+convaincre	/kɔ̃.vɛ̃kʁ/	説得する	Tu m'as convaincu.		君に説得されたよ。
+persuader	/pɛʁ.sɥa.de/	確信させる、説得する	Je suis persuadé qu'il viendra.		彼はきっと来ると確信しています。
+avertir	/a.vɛʁ.tiʁ/	警告する	Je t'avais averti !		警告したでしょ！
+mentionner	/mɑ̃.sjɔ.ne/	言及する	Il a mentionné ton nom.		彼が君の名前を口にしたよ。
+insister	/ɛ̃.sis.te/	強く求める、強調する	J'insiste !		ぜひ！
+## 買い物と消費 🛍️
+la marque	/maʁk/	ブランド	Quelle marque préfères-tu ?		どのブランドが好き？
+la garantie	/ɡa.ʁɑ̃.ti/	保証	La garantie dure deux ans.		保証期間は二年です。
+l'achat	/a.ʃa/	購入	Merci pour votre achat.		お買い上げありがとうございます。
+la livraison	/li.vʁɛ.zɔ̃/	配送	La livraison est gratuite.		配送は無料です。
+le luxe	/lyks/	ぜいたく、高級	C'est un hôtel de luxe.		高級ホテルです。
+la bonne affaire	/bɔn a.fɛʁ/	掘り出し物	C'est une bonne affaire !		お買い得だ！
+le rayon	/ʁɛ.jɔ̃/	売り場	Le rayon des fruits est ici.		果物売り場はここです。
+la caisse	/kɛs/	レジ	Payez à la caisse.		レジでお支払いください。
+gratuit	/ɡʁa.tɥi/	無料の	L'entrée est gratuite, le café est gratuit.		入場も無料で、コーヒーも無料です。
+## 未来と変化 🔮
+l'évolution	/e.vɔ.ly.sjɔ̃/	変化、進化	L'évolution est rapide.		変化が速いです。
+la tendance	/tɑ̃.dɑ̃s/	傾向、流行	C'est la nouvelle tendance.		新しい流行です。
+le changement	/ʃɑ̃ʒ.mɑ̃/	変化	Le changement fait peur.		変化は怖いものです。
+prévoir	/pʁe.vwaʁ/	予想する、予定する	On prévoit de la pluie.		雨が予想されています。
+l'objectif	/ɔb.ʒɛk.tif/	目標	Mon objectif est clair.		私の目標ははっきりしています。
+la prévision	/pʁe.vi.zjɔ̃/	予測	Les prévisions sont bonnes.		予測はいいです。
+progresser	/pʁɔ.ɡʁɛ.se/	進歩する	Tu progresses vite.		上達が早いね。
+transformer	/tʁɑ̃s.fɔʁ.me/	変える	On transforme la cuisine.		台所をリフォームします。
+s'adapter	/sa.dap.te/	適応する	Il s'adapte vite.		彼はすぐに慣れます。
+le futur	/fy.tyʁ/	未来	Le futur est incertain.		未来は不確かです。
+## 感情表現 2 😢
+les larmes	/laʁm/	涙	Elle a les larmes aux yeux.		彼女の目に涙が浮かんでいます。
+soupirer	/su.pi.ʁe/	ため息をつく	Il soupire.		彼はため息をつきます。
+admirer	/ad.mi.ʁe/	感心する、尊敬する	J'admire ton courage.		君の勇気に感心するよ。
+envier	/ɑ̃.vje/	うらやむ	Je t'envie.		君がうらやましい。
+reprocher	/ʁə.pʁɔ.ʃe/	責める	Je ne te reproche rien.		君を責めてはいないよ。
+apprécier	/a.pʁe.sje/	ありがたく思う、好む	J'apprécie ton aide.		手伝ってくれてありがとう。
+paniquer	/pa.ni.ke/	パニックになる	Ne panique pas !		慌てないで！
+l'humeur	/y.mœʁ/	機嫌	Je suis de bonne humeur.		機嫌がいいです。
+le choc	/ʃɔk/	ショック	C'était un choc.		ショックでした。
+s'énerver	/se.nɛʁ.ve/	いらいらする	Ne t'énerve pas.		いらいらしないで。
+## 自然 3 🌋
+le tremblement de terre	/tʁɑ̃.blə.mɑ̃ də tɛʁ/	地震	Il y a eu un tremblement de terre.		地震がありました。
+le volcan	/vɔl.kɑ̃/	火山	Le volcan est actif.		火山は活動中です。
+le tonnerre	/tɔ.nɛʁ/	雷	J'entends le tonnerre.		雷の音が聞こえます。
+l'éclair	/e.klɛʁ/	稲妻	Un éclair dans le ciel.		空に稲妻が光ります。
+la vague	/vaɡ/	波	Les vagues sont hautes.		波が高いです。
+la colline	/kɔ.lin/	丘	La maison est sur la colline.		家は丘の上にあります。
+la vallée	/va.le/	谷	La vallée est verte.		谷は緑豊かです。
+la côte	/kot/	海岸	On roule le long de la côte.		海岸沿いを走ります。
+la glace	/ɡlas/	氷、アイスクリーム	Il y a de la glace sur la route.		道に氷が張っています。
