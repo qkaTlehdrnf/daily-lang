@@ -324,7 +324,7 @@
    "speechLang": "de-DE",
    "script": "latin",
    "hello": "Hallo",
-   "levels": "A1 기초",
+   "levels": "A1~B2",
    "articles": [
     "der",
     "die",
@@ -336,25 +336,64 @@
     {
      "level": "A1",
      "file": "packs/ko-de/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/ko-de/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/ko-de/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/ko-de/b2.tsv"
     }
    ],
    "sentences": [
-    "packs/ko-de/sentences/a1.tsv"
+    "packs/ko-de/sentences/a1.tsv",
+    "packs/ko-de/sentences/a2.tsv",
+    "packs/ko-de/sentences/b1.tsv",
+    "packs/ko-de/sentences/b2.tsv"
    ],
    "files": {
     "packs/ko-de/a1.tsv": {
      "sha": "4dac0c22577497b3df6a165584e70c8b18a70383",
      "size": 13136
     },
+    "packs/ko-de/a2.tsv": {
+     "sha": "cf1216c5f8ef0a8732a69007ceb51b8523849d65",
+     "size": 28723
+    },
+    "packs/ko-de/b1.tsv": {
+     "sha": "c5f62c1a2045621f649ab038414e165c30462536",
+     "size": 32843
+    },
+    "packs/ko-de/b2.tsv": {
+     "sha": "7a242363c68f5f1de1da69aa2e7b344e4ce837ae",
+     "size": 36604
+    },
     "packs/ko-de/sentences/a1.tsv": {
      "sha": "427ca67a1c85ca67716e38611cd0a12f86b686ac",
      "size": 9551
+    },
+    "packs/ko-de/sentences/a2.tsv": {
+     "sha": "398884002e98e97dd65ed1506cb8e3e1b696a6cd",
+     "size": 20942
+    },
+    "packs/ko-de/sentences/b1.tsv": {
+     "sha": "acc6a6b90515198393e8fdbaab5cea39d1489329",
+     "size": 23623
+    },
+    "packs/ko-de/sentences/b2.tsv": {
+     "sha": "a6e97ee78e996ff63b638f05590a3cae4673dc3a",
+     "size": 25937
     }
    },
-   "words": 150,
-   "units": 15,
-   "sentenceCount": 300,
-   "size": 22687
+   "words": 1184,
+   "units": 120,
+   "sentenceCount": 2368,
+   "size": 191359
   },
   {
    "id": "ko-es",
