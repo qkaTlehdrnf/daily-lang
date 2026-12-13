@@ -1,0 +1,361 @@
+# A2 · German (en) — scripts/build-pairs.mjs 가 packs/ko-de/a2.tsv + trans/de/en/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Days of the week 📅
+der Montag	/ˈmoːntaːk/	Monday	Am Montag arbeite ich.		I work on Monday.
+der Dienstag	/ˈdiːnstaːk/	Tuesday	Am Dienstag habe ich Deutsch.		On Tuesday I have German.
+der Mittwoch	/ˈmɪtvɔx/	Wednesday	Am Mittwoch gehe ich schwimmen.		On Wednesday I go swimming.
+der Donnerstag	/ˈdɔnɐstaːk/	Thursday	Am Donnerstag treffe ich Anna.		On Thursday I'm meeting Anna.
+der Freitag	/ˈfʁaɪ̯taːk/	Friday	Am Freitag gehen wir aus.		On Friday we go out.
+der Samstag	/ˈzamstaːk/	Saturday	Am Samstag putze ich.		On Saturday I clean.
+der Sonntag	/ˈzɔntaːk/	Sunday	Am Sonntag schlafe ich lange.		On Sunday I sleep in.
+der Vormittag	/ˈfoːɐ̯mɪtaːk/	morning (before noon)	Am Vormittag lerne ich.		I study in the morning.
+der Nachmittag	/ˈnaːxmɪtaːk/	afternoon	Am Nachmittag trinke ich Kaffee.		I drink coffee in the afternoon.
+der Mittag	/ˈmɪtaːk/	noon, midday	Zu Mittag esse ich Suppe.		At lunchtime I eat soup.
+## Months 🗓️
+der Januar	/ˈjanuaːɐ̯/	January	Im Januar ist es kalt.		It's cold in January.
+der Februar	/ˈfeːbʁuaːɐ̯/	February	Der Februar ist kurz.		February is short.
+der März	/mɛʁts/	March	Im März beginnt der Frühling.		Spring starts in March.
+der April	/aˈpʁɪl/	April	Im April regnet es viel.		It rains a lot in April.
+der Mai	/maɪ̯/	May	Im Mai blühen die Blumen.		Flowers bloom in May.
+der Juni	/ˈjuːni/	June	Im Juni ist es warm.		It's warm in June.
+der Juli	/ˈjuːli/	July	Im Juli mache ich Urlaub.		I go on vacation in July.
+der August	/aʊ̯ˈɡʊst/	August	Im August fahren wir ans Meer.		In August we go to the sea.
+der September	/zɛpˈtɛmbɐ/	September	Im September beginnt die Schule.		School starts in September.
+der Dezember	/deˈtsɛmbɐ/	December	Weihnachten ist im Dezember.		Christmas is in December.
+## Colors 🎨
+die Farbe	/ˈfaʁbə/	color	Was ist deine Lieblingsfarbe? Diese Farbe ist schön.		What's your favorite color? This color is pretty.
+rot	/ʁoːt/	red	Der Apfel ist rot.		The apple is red.
+blau	/blaʊ̯/	blue	Der Himmel ist blau.		The sky is blue.
+gelb	/ɡɛlp/	yellow	Die Banane ist gelb.		Bananas are yellow.
+grün	/ɡʁyːn/	green	Das Gras ist grün.		The grass is green.
+schwarz	/ʃvaʁts/	black	Die Katze ist schwarz.		The cat is black.
+weiß	/vaɪ̯s/	white	Der Schnee ist weiß.		Snow is white.
+grau	/ɡʁaʊ̯/	gray	Der Himmel ist grau.		The sky is gray.
+braun	/bʁaʊ̯n/	brown	Der Hund ist braun.		The dog is brown.
+rosa	/ˈʁoːza/	pink	Das Kleid ist rosa.		The dress is pink.
+## Clothes 👕
+die Kleidung	/ˈklaɪ̯dʊŋ/	clothes	Ich kaufe neue Kleidung.		I'm buying new clothes.
+das Hemd	/hɛmt/	shirt	Das Hemd ist weiß.		The shirt is white.
+die Hose	/ˈhoːzə/	trousers, pants	Die Hose ist zu lang.		The trousers are too long.
+das Kleid	/klaɪ̯t/	dress	Das Kleid ist schön.		The dress is pretty.
+der Rock	/ʁɔk/	skirt	Der Rock ist kurz.		The skirt is short.
+die Schuhe	/ˈʃuːə/	shoes	Die Schuhe sind neu.		The shoes are new.
+der Hut	/huːt/	hat	Der Hut ist schön.		The hat is nice.
+der Mantel	/ˈmantl̩/	coat	Nimm den Mantel mit.		Take your coat.
+der Pullover	/pʊˈloːvɐ/	sweater	Der Pullover ist weich.		The sweater is soft.
+die Socken	/ˈzɔkn̩/	socks	Wo sind meine Socken?		Where are my socks?
+## Home 🏠
+das Zimmer	/ˈtsɪmɐ/	room	Mein Zimmer ist klein.		My room is small.
+die Küche	/ˈkʏçə/	kitchen	Mama ist in der Küche.		Mom is in the kitchen.
+das Bad	/baːt/	bathroom	Das Bad ist links.		The bathroom is on the left.
+das Wohnzimmer	/ˈvoːnˌtsɪmɐ/	living room	Wir sehen im Wohnzimmer fern.		We watch TV in the living room.
+die Tür	/tyːɐ̯/	door	Mach die Tür zu.		Close the door.
+das Fenster	/ˈfɛnstɐ/	window	Mach das Fenster auf.		Open the window.
+der Tisch	/tɪʃ/	table	Das Essen steht auf dem Tisch.		The food is on the table.
+der Stuhl	/ʃtuːl/	chair	Nimm einen Stuhl.		Take a chair.
+das Bett	/bɛt/	bed	Ich gehe ins Bett.		I'm going to bed.
+der Garten	/ˈɡaʁtn̩/	garden	Im Garten sind Blumen.		There are flowers in the garden.
+## Food 2 🥨
+der Käse	/ˈkɛːzə/	cheese	Ich esse gern Käse.		I like eating cheese.
+die Butter	/ˈbʊtɐ/	butter	Brot mit Butter.		Bread with butter.
+das Ei	/aɪ̯/	egg	Ich esse ein Ei zum Frühstück.		I eat an egg for breakfast.
+die Milch	/mɪlç/	milk	Ich trinke Milch.		I drink milk.
+der Zucker	/ˈtsʊkɐ/	sugar	Möchtest du Zucker?		Would you like sugar?
+das Salz	/zalts/	salt	Gib mir das Salz.		Pass me the salt.
+das Hähnchen	/ˈhɛːnçən/	chicken	Heute gibt es Hähnchen.		We're having chicken today.
+das Gemüse	/ɡəˈmyːzə/	vegetables	Iss dein Gemüse!		Eat your vegetables!
+das Obst	/oːpst/	fruit	Ich esse jeden Tag Obst.		I eat fruit every day.
+die Suppe	/ˈzʊpə/	soup	Die Suppe ist heiß.		The soup is hot.
+## Meals 🍽️
+das Frühstück	/ˈfʁyːʃtʏk/	breakfast	Das Frühstück ist fertig.		Breakfast is ready.
+das Mittagessen	/ˈmɪtaːkˌʔɛsn̩/	lunch	Das Mittagessen ist um zwölf.		Lunch is at twelve.
+das Abendessen	/ˈaːbn̩tˌʔɛsn̩/	dinner	Das Abendessen ist lecker.		Dinner is delicious.
+lecker	/ˈlɛkɐ/	delicious	Der Kuchen ist lecker.		The cake is delicious.
+der Hunger	/ˈhʊŋɐ/	hunger	Ich habe Hunger.		I'm hungry.
+der Durst	/dʊʁst/	thirst	Ich habe Durst.		I'm thirsty.
+kochen	/ˈkɔxn̩/	to cook	Ich koche gern.		I like cooking.
+die Mahlzeit	/ˈmaːlˌtsaɪ̯t/	meal	Guten Appetit! Die Mahlzeit ist fertig.		Enjoy your meal! The meal is ready.
+die Rechnung	/ˈʁɛçnʊŋ/	the check, bill	Die Rechnung, bitte.		The check, please.
+der Kuchen	/ˈkuːxn̩/	cake	Das ist mein Geburtstagskuchen. Der Kuchen ist süß.		This is my birthday cake. The cake is sweet.
+## Animals 🐾
+der Hund	/hʊnt/	dog	Mein Hund heißt Max.		My dog's name is Max.
+die Katze	/ˈkatsə/	cat	Die Katze schläft.		The cat is sleeping.
+der Vogel	/ˈfoːɡl̩/	bird	Der Vogel singt.		The bird is singing.
+das Pferd	/pfeːɐ̯t/	horse	Das Pferd läuft schnell.		The horse runs fast.
+die Kuh	/kuː/	cow	Die Kuh gibt Milch.		Cows give milk.
+das Schwein	/ʃvaɪ̯n/	pig	Das Schwein ist rosa.		The pig is pink.
+der Hase	/ˈhaːzə/	hare, rabbit	Der Hase frisst eine Karotte.		The rabbit is eating a carrot.
+die Maus	/maʊ̯s/	mouse	Die Katze fängt die Maus.		The cat catches the mouse.
+das Tier	/tiːɐ̯/	animal	Was ist dein Lieblingstier? Das Tier hier ist süß.		What's your favorite animal? This animal here is cute.
+der Bär	/bɛːɐ̯/	bear	Der Bär ist groß.		The bear is big.
+## Nature 🌳
+der Baum	/baʊ̯m/	tree	Der Baum ist sehr alt.		The tree is very old.
+die Blume	/ˈbluːmə/	flower	Ich schenke dir eine Blume.		I'm giving you a flower.
+der Berg	/bɛʁk/	mountain	Wir fahren in die Berge. Der Berg ist hoch.		We're going to the mountains. The mountain is high.
+das Meer	/meːɐ̯/	sea	Ich schwimme gern im Meer.		I like swimming in the sea.
+der Fluss	/flʊs/	river	Der Fluss ist kalt.		The river is cold.
+der See	/zeː/	lake	Der See ist groß.		The lake is big.
+der Strand	/ʃtʁant/	beach	Wir gehen an den Strand.		We're going to the beach.
+der Himmel	/ˈhɪml̩/	sky	Der Himmel ist klar.		The sky is clear.
+der Stern	/ʃtɛʁn/	star	Ich sehe einen Stern.		I see a star.
+der Mond	/moːnt/	moon	Der Mond ist heute voll.		There's a full moon today.
+## City 🏙️
+die Straße	/ˈʃtʁaːsə/	street	Ich wohne in dieser Straße.		I live on this street.
+die Brücke	/ˈbʁʏkə/	bridge	Wir gehen über die Brücke.		We walk over the bridge.
+der Park	/paʁk/	park	Ich laufe im Park.		I run in the park.
+die Bank	/baŋk/	bank, bench	Die Bank öffnet um neun.		The bank opens at nine.
+die Bibliothek	/biblioˈteːk/	library	Ich lerne in der Bibliothek.		I study at the library.
+das Museum	/muˈzeːʊm/	museum	Das Museum ist am Montag zu.		The museum is closed on Mondays.
+die Kirche	/ˈkɪʁçə/	church	Die Kirche ist sehr alt.		The church is very old.
+die Post	/pɔst/	post office	Ich gehe zur Post.		I'm going to the post office.
+die Apotheke	/apoˈteːkə/	pharmacy	Wo ist die Apotheke?		Where's the pharmacy?
+der Markt	/maʁkt/	market	Ich kaufe Obst auf dem Markt.		I buy fruit at the market.
+## Location 📍
+neben	/ˈneːbn̩/	next to	Die Bank ist neben der Post.		The bank is next to the post office.
+vor	/foːɐ̯/	in front of	Ich warte vor dem Kino.		I'll wait in front of the cinema.
+hinter	/ˈhɪntɐ/	behind	Der Garten ist hinter dem Haus.		The garden is behind the house.
+auf	/aʊ̯f/	on	Das Buch liegt auf dem Tisch.		The book is on the table.
+unter	/ˈʊntɐ/	under	Der Hund liegt unter dem Tisch.		The dog is lying under the table.
+in	/ɪn/	in	Die Schlüssel sind in der Tasche.		The keys are in the bag.
+zwischen	/ˈtsvɪʃn̩/	between	Die Apotheke ist zwischen der Bank und dem Café.		The pharmacy is between the bank and the café.
+gegenüber	/ɡeːɡn̩ˈʔyːbɐ/	opposite	Der Bahnhof ist gegenüber dem Hotel.		The station is opposite the hotel.
+geradeaus	/ɡəˈʁaːdəˌʔaʊ̯s/	straight ahead	Gehen Sie geradeaus.		Go straight ahead.
+nah	/naː/	near	Der Bahnhof ist nah.		The station is near.
+## Transportation 🚆
+die U-Bahn	/ˈuːbaːn/	subway	Ich fahre mit der U-Bahn.		I take the subway.
+das Fahrrad	/ˈfaːɐ̯ʁaːt/	bicycle	Ich fahre mit dem Fahrrad zur Arbeit.		I ride my bike to work.
+das Taxi	/ˈtaksi/	taxi	Nehmen wir ein Taxi?		Shall we take a taxi?
+das Schiff	/ʃɪf/	ship, boat	Wir fahren mit dem Schiff.		We're going by ship.
+die Haltestelle	/ˈhaltəˌʃtɛlə/	(bus/tram) stop	Wo ist die Haltestelle?		Where's the stop?
+der Flughafen	/ˈfluːkˌhaːfn̩/	airport	Ich fahre zum Flughafen.		I'm going to the airport.
+fahren	/ˈfaːʁən/	to go (by vehicle), to drive	Ich fahre nach Berlin.		I'm going to Berlin.
+nehmen	/ˈneːmən/	to take	Ich nehme den Bus.		I take the bus.
+die Verspätung	/fɛɐ̯ˈʃpɛːtʊŋ/	delay	Der Zug hat Verspätung.		The train is delayed.
+der Koffer	/ˈkɔfɐ/	suitcase	Mein Koffer ist schwer.		My suitcase is heavy.
+## Travel ✈️
+die Reise	/ˈʁaɪ̯zə/	trip, journey	Gute Reise!		Have a good trip!
+der Urlaub	/ˈuːɐ̯laʊ̯p/	vacation	Ich bin im Urlaub.		I'm on vacation.
+der Pass	/pas/	passport	Ich habe meinen Pass vergessen.		I forgot my passport.
+die Karte	/ˈkaʁtə/	map, card	Schau auf die Karte.		Look at the map.
+die Reservierung	/ʁezɛʁˈviːʁʊŋ/	reservation	Ich habe eine Reservierung.		I have a reservation.
+der Tourist	/tuˈʁɪst/	tourist	Hier sind viele Touristen. Der Tourist ist verloren.		There are lots of tourists here. The tourist is lost.
+besuchen	/bəˈzuːxn̩/	to visit	Ich besuche meine Oma.		I'm visiting my grandma.
+das Ausland	/ˈaʊ̯sˌlant/	abroad, foreign countries	Ich arbeite im Ausland.		I work abroad.
+das Andenken	/ˈanˌdɛŋkn̩/	souvenir	Ich kaufe ein Andenken.		I'm buying a souvenir.
+die Sehenswürdigkeit	/ˈzeːənsˌvʏʁdɪçkaɪ̯t/	sight, attraction	Das Brandenburger Tor ist eine Sehenswürdigkeit.		The Brandenburg Gate is a famous sight.
+## Body 🧍
+der Körper	/ˈkœʁpɐ/	body	Sport ist gut für den Körper.		Sport is good for the body.
+das Gesicht	/ɡəˈzɪçt/	face	Sie hat ein schönes Gesicht.		She has a beautiful face.
+die Nase	/ˈnaːzə/	nose	Meine Nase läuft.		My nose is running.
+der Mund	/mʊnt/	mouth	Mach den Mund auf.		Open your mouth.
+das Ohr	/oːɐ̯/	ear	Mein Ohr tut weh.		My ear hurts.
+die Haare	/ˈhaːʁə/	hair	Sie hat lange Haare.		She has long hair.
+der Arm	/aʁm/	arm	Mein Arm tut weh.		My arm hurts.
+das Bein	/baɪ̯n/	leg	Mein Bein tut weh.		My leg hurts.
+der Rücken	/ˈʁʏkn̩/	back	Ich habe Rückenschmerzen. Mein Rücken tut weh.		I have back pain. My back hurts.
+der Bauch	/baʊ̯x/	stomach, belly	Mein Bauch tut weh.		My stomach hurts.
+## Health 🩺
+das Fieber	/ˈfiːbɐ/	fever	Ich habe Fieber.		I have a fever.
+die Erkältung	/ɛɐ̯ˈkɛltʊŋ/	cold	Ich habe eine Erkältung.		I have a cold.
+wehtun	/ˈveːtuːn/	to hurt	Was tut dir weh? Es kann wehtun.		Where does it hurt? It may hurt.
+die Schmerzen	/ˈʃmɛʁtsn̩/	pain	Ich habe Schmerzen.		I'm in pain.
+der Zahnarzt	/ˈtsaːnˌʔaːɐ̯tst/	dentist	Ich gehe zum Zahnarzt.		I'm going to the dentist.
+der Husten	/ˈhuːstn̩/	cough	Ich habe Husten.		I have a cough.
+sich ausruhen	/zɪç ˈaʊ̯sˌʁuːən/	to rest	Du musst dich ausruhen.		You need to rest.
+die Tablette	/taˈblɛtə/	pill, tablet	Nimm eine Tablette.		Take a pill.
+das Rezept	/ʁeˈtsɛpt/	prescription, recipe	Hier ist Ihr Rezept.		Here's your prescription.
+die Gesundheit	/ɡəˈzʊntˌhaɪ̯t/	health	Gesundheit ist wichtig.		Health is important.
+## Jobs 👩‍⚕️
+der Beruf	/bəˈʁuːf/	job, profession	Was ist dein Beruf?		What's your job?
+die Krankenschwester	/ˈkʁaŋkn̩ˌʃvɛstɐ/	nurse	Meine Schwester ist Krankenschwester.		My sister is a nurse.
+der Koch	/kɔx/	cook, chef	Der Koch kocht gut.		The chef cooks well.
+der Polizist	/poliˈtsɪst/	police officer	Der Polizist hilft uns.		The police officer helps us.
+der Fahrer	/ˈfaːʁɐ/	driver	Der Fahrer ist freundlich.		The driver is friendly.
+der Ingenieur	/ɪnʒeˈni̯øːɐ̯/	engineer	Mein Bruder ist Ingenieur.		My brother is an engineer.
+der Anwalt	/ˈanvalt/	lawyer	Ich brauche einen Anwalt.		I need a lawyer.
+der Verkäufer	/fɛɐ̯ˈkɔɪ̯fɐ/	salesperson	Der Verkäufer ist freundlich.		The salesperson is friendly.
+der Kellner	/ˈkɛlnɐ/	waiter	Der Kellner bringt die Karte.		The waiter brings the menu.
+der Bauer	/ˈbaʊ̯ɐ/	farmer	Der Bauer arbeitet auf dem Feld.		The farmer works in the field.
+## School 📚
+die Klasse	/ˈklasə/	class	In der Klasse sind zwanzig Schüler.		There are twenty pupils in the class.
+der Schüler	/ˈʃyːlɐ/	pupil, student	Der Schüler ist fleißig.		The pupil is hardworking.
+die Hausaufgaben	/ˈhaʊ̯sˌʔaʊ̯fɡaːbn̩/	homework	Ich habe viele Hausaufgaben.		I have a lot of homework.
+die Prüfung	/ˈpʁyːfʊŋ/	exam	Die Prüfung ist morgen.		The exam is tomorrow.
+die Frage	/ˈfʁaːɡə/	question	Ich habe eine Frage.		I have a question.
+die Antwort	/ˈantvɔʁt/	answer	Was ist die Antwort?		What's the answer?
+das Wort	/vɔʁt/	word	Ich kenne das Wort nicht.		I don't know the word.
+der Satz	/zats/	sentence	Lies den Satz.		Read the sentence.
+die Sprache	/ˈʃpʁaːxə/	language	Ich spreche drei Sprachen. Deutsch ist eine schöne Sprache.		I speak three languages. German is a beautiful language.
+die Universität	/univɛʁziˈtɛːt/	university	Ich studiere an der Universität.		I study at the university.
+## Verbs 1 🏃
+öffnen	/ˈœfnən/	to open	Kannst du das Fenster öffnen?		Can you open the window?
+schließen	/ˈʃliːsn̩/	to close	Vergiss nicht, die Tür zu schließen.		Don't forget to close the door.
+sitzen	/ˈzɪtsn̩/	to sit	Ich sitze im Garten.		I'm sitting in the garden.
+laufen	/ˈlaʊ̯fn̩/	to run, to walk	Ich laufe jeden Morgen.		I run every morning.
+warten	/ˈvaʁtn̩/	to wait	Ich warte auf den Bus.		I'm waiting for the bus.
+helfen	/ˈhɛlfn̩/	to help	Kann ich Ihnen helfen?		Can I help you?
+geben	/ˈɡeːbn̩/	to give	Gib mir deine Nummer.		Give me your number.
+wissen	/ˈvɪsn̩/	to know (facts)	Ich weiß es nicht.		I don't know.
+kennen	/ˈkɛnən/	to know (people, places)	Ich kenne dieses Restaurant.		I know this restaurant.
+denken	/ˈdɛŋkn̩/	to think	Ich denke an dich.		I'm thinking of you.
+## Verbs 2 🧠
+verstehen	/fɛɐ̯ˈʃteːən/	to understand	Ich verstehe das nicht.		I don't understand that.
+sich erinnern	/zɪç ɛɐ̯ˈʔɪnɐn/	to remember	Ich kann mich nicht erinnern.		I can't remember.
+vergessen	/fɛɐ̯ˈɡɛsn̩/	to forget	Ich habe meine Schlüssel vergessen.		I forgot my keys.
+unterrichten	/ʊntɐˈʁɪçtn̩/	to teach	Sie unterrichtet Englisch.		She teaches English.
+fragen	/ˈfʁaːɡn̩/	to ask	Ich frage nach dem Weg.		I ask for directions.
+antworten	/ˈantvɔʁtn̩/	to answer	Antworte mir bitte.		Please answer me.
+sagen	/ˈzaːɡn̩/	to say	Was sagst du?		What are you saying?
+erklären	/ɛɐ̯ˈklɛːʁən/	to explain	Kannst du das erklären?		Can you explain that?
+zeigen	/ˈtsaɪ̯ɡn̩/	to show	Zeig mir deine Fotos.		Show me your photos.
+erzählen	/ɛɐ̯ˈtsɛːlən/	to tell	Erzähl mir von deiner Reise.		Tell me about your trip.
+## Verbs 3 🛍️
+verkaufen	/fɛɐ̯ˈkaʊ̯fn̩/	to sell	Ich verkaufe mein Fahrrad.		I'm selling my bike.
+bezahlen	/bəˈtsaːlən/	to pay	Ich möchte bezahlen.		I'd like to pay.
+suchen	/ˈzuːxn̩/	to look for	Ich suche meine Brille.		I'm looking for my glasses.
+finden	/ˈfɪndn̩/	to find, to think	Ich kann meine Brille nicht finden.		I can't find my glasses.
+verlieren	/fɛɐ̯ˈliːʁən/	to lose	Ich habe mein Portemonnaie verloren. Ich will nichts verlieren.		I lost my wallet. I don't want to lose anything.
+tragen	/ˈtʁaːɡn̩/	to carry, to wear	Sie trägt ein blaues Kleid.		She's wearing a blue dress.
+legen	/ˈleːɡn̩/	to lay, to put	Leg das Buch auf den Tisch.		Put the book on the table.
+waschen	/ˈvaʃn̩/	to wash	Ich wasche das Auto.		I wash the car.
+schicken	/ˈʃɪkn̩/	to send	Ich schicke eine Nachricht.		I'm sending a message.
+bekommen	/bəˈkɔmən/	to get, to receive	Ich habe deinen Brief bekommen.		I got your letter.
+## Verbs 4 ⏰
+anfangen	/ˈanˌfaŋən/	to begin	Der Film fängt an. Wann kann ich anfangen?		The movie is starting. When can I start?
+aufhören	/ˈaʊ̯fˌhøːʁən/	to stop	Hör auf zu reden! Ich will aufhören.		Stop talking! I want to stop.
+ankommen	/ˈanˌkɔmən/	to arrive	Ich komme um fünf an. Wann wirst du ankommen?		I arrive at five. When will you arrive?
+abfahren	/ˈapˌfaːʁən/	to depart	Der Bus fährt um acht ab. Wann soll er abfahren?		The bus leaves at eight. When should it leave?
+zurückkommen	/tsuˈʁʏkˌkɔmən/	to come back	Ich komme bald zurück. Wann wirst du zurückkommen?		I'll be back soon. When will you come back?
+bleiben	/ˈblaɪ̯bn̩/	to stay	Ich bleibe zu Hause.		I'm staying at home.
+aufstehen	/ˈaʊ̯fˌʃteːən/	to get up	Ich stehe um sieben auf. Ich will nicht aufstehen.		I get up at seven. I don't want to get up.
+duschen	/ˈduːʃn̩/	to shower	Ich dusche am Morgen.		I shower in the morning.
+anziehen	/ˈanˌtsiːən/	to put on (clothes)	Zieh dich an! Was soll ich anziehen?		Get dressed! What should I wear?
+## Feelings 😊
+traurig	/ˈtʁaʊ̯ʁɪç/	sad	Ich bin heute traurig.		I'm sad today.
+froh	/fʁoː/	glad	Ich bin froh, dich zu sehen.		I'm glad to see you.
+wütend	/ˈvyːtn̩t/	angry	Mein Vater ist wütend.		My father is angry.
+die Angst	/aŋst/	fear	Ich habe Angst im Dunkeln.		I'm afraid of the dark.
+besorgt	/bəˈzɔʁkt/	worried	Ich bin besorgt um dich.		I'm worried about you.
+überrascht	/yːbɐˈʁaʃt/	surprised	Ich bin überrascht!		I'm surprised!
+stolz	/ʃtɔlts/	proud	Ich bin stolz auf dich.		I'm proud of you.
+allein	/aˈlaɪ̯n/	alone	Ich bin heute allein.		I'm alone today.
+verliebt	/fɛɐ̯ˈliːpt/	in love	Er ist verliebt in Anna.		He's in love with Anna.
+ruhig	/ˈʁuːɪç/	quiet, calm	Bleib ruhig.		Stay calm.
+## Describing people 🙂
+schön	/ʃøːn/	beautiful, nice	Das Wetter ist schön.		The weather is nice.
+hübsch	/hʏpʃ/	pretty	Was für ein hübscher Garten! Er ist hübsch.		What a pretty garden! It's pretty.
+nett	/nɛt/	nice, kind	Du bist sehr nett.		You're very nice.
+jung	/jʊŋ/	young	Sie ist jung.		She's young.
+schlank	/ʃlaŋk/	slim	Sie ist groß und schlank.		She's tall and slim.
+dick	/dɪk/	fat, thick	Die Katze ist dick.		The cat is fat.
+lustig	/ˈlʊstɪç/	funny	Der Film ist lustig.		The movie is funny.
+klug	/kluːk/	clever, smart	Sie ist sehr klug.		She's very smart.
+schüchtern	/ˈʃʏçtɐn/	shy	Mein Sohn ist schüchtern.		My son is shy.
+freundlich	/ˈfʁɔɪ̯ntlɪç/	friendly	Die Leute hier sind freundlich.		The people here are friendly.
+## Adjectives 2 📏
+lang	/laŋ/	long	Der Weg ist lang.		The way is long.
+kurz	/kʊʁts/	short	Der Film ist kurz.		The movie is short.
+schwer	/ʃveːɐ̯/	heavy, difficult	Die Tasche ist schwer.		The bag is heavy.
+leicht	/laɪ̯çt/	light, easy	Der Mantel ist leicht.		The coat is light.
+einfach	/ˈaɪ̯nfax/	simple, easy	Das ist ganz einfach.		That's really simple.
+schwierig	/ˈʃviːʁɪç/	difficult	Die Prüfung war schwierig.		The exam was difficult.
+schnell	/ʃnɛl/	fast, quick	Der Zug ist schnell.		The train is fast.
+langsam	/ˈlaŋzaːm/	slow	Das Internet ist langsam.		The internet is slow.
+voll	/fɔl/	full	Das Glas ist voll.		The glass is full.
+leer	/leːɐ̯/	empty	Die Flasche ist leer.		The bottle is empty.
+## Adjectives 3 🧹
+sauber	/ˈzaʊ̯bɐ/	clean	Das Zimmer ist sauber.		The room is clean.
+schmutzig	/ˈʃmʊtsɪç/	dirty	Dein Hemd ist schmutzig.		Your shirt is dirty.
+offen	/ˈɔfn̩/	open	Der Laden ist offen.		The shop is open.
+geschlossen	/ɡəˈʃlɔsn̩/	closed	Das Museum ist geschlossen.		The museum is closed.
+frei	/fʁaɪ̯/	free	Bist du heute Abend frei?		Are you free tonight?
+beschäftigt	/bəˈʃɛftɪçt/	busy	Ich bin beschäftigt.		I'm busy.
+wichtig	/ˈvɪçtɪç/	important	Das ist sehr wichtig.		That's very important.
+möglich	/ˈmøːklɪç/	possible	Ist das möglich?		Is that possible?
+fertig	/ˈfɛʁtɪç/	ready, finished	Ich bin fertig.		I'm done.
+gleich	/ɡlaɪ̯ç/	same, right away	Wir sind gleich alt.		We're the same age.
+## Time expressions ⏳
+immer	/ˈɪmɐ/	always	Er ist immer zu spät.		He's always late.
+oft	/ɔft/	often	Ich gehe oft ins Kino.		I often go to the movies.
+manchmal	/ˈmançmaːl/	sometimes	Manchmal koche ich.		Sometimes I cook.
+nie	/niː/	never	Ich trinke nie Kaffee.		I never drink coffee.
+schon	/ʃoːn/	already	Ich habe schon gegessen.		I've already eaten.
+noch	/nɔx/	still, more	Ich bin noch müde.		I'm still tired.
+bald	/balt/	soon	Bis bald!		See you soon!
+früh	/fʁyː/	early	Ich stehe früh auf.		I get up early.
+spät	/ʃpɛːt/	late	Es ist spät.		It's late.
+später	/ˈʃpɛːtɐ/	later	Bis später!		See you later!
+## Time 2 🕐
+vorher	/ˈfoːɐ̯heːɐ̯/	before, beforehand	Wasch dir vorher die Hände.		Wash your hands first.
+während	/ˈvɛːʁənt/	during	Ich habe während des Films geschlafen.		I slept during the movie.
+die Stunde	/ˈʃtʊndə/	hour	Der Film dauert zwei Stunden. Eine Stunde ist lang.		The movie lasts two hours. An hour is long.
+die Minute	/miˈnuːtə/	minute	Warte eine Minute.		Wait a minute.
+die Uhr	/uːɐ̯/	clock, watch, o'clock	Wie viel Uhr ist es?		What time is it?
+die Mitternacht	/ˈmɪtɐˌnaxt/	midnight	Es ist Mitternacht.		It's midnight.
+das Datum	/ˈdaːtʊm/	date	Was ist das Datum heute?		What's the date today?
+der Geburtstag	/ɡəˈbuːɐ̯tstaːk/	birthday	Alles Gute zum Geburtstag!		Happy birthday!
+der Feiertag	/ˈfaɪ̯ɐtaːk/	public holiday	Morgen ist ein Feiertag.		Tomorrow is a holiday.
+die Zeit	/tsaɪ̯t/	time	Ich habe keine Zeit.		I don't have time.
+## Numbers 2 🔢
+elf	/ɛlf/	eleven	Ich bin elf Jahre alt.		I'm eleven years old.
+zwölf	/tsvœlf/	twelve	Es ist zwölf Uhr.		It's twelve o'clock.
+zwanzig	/ˈtsvantsɪç/	twenty	Ich bin zwanzig.		I'm twenty.
+dreißig	/ˈdʁaɪ̯sɪç/	thirty	Es sind dreißig Grad.		It's thirty degrees.
+hundert	/ˈhʊndɐt/	hundred	Hier sind hundert Leute.		There are a hundred people here.
+tausend	/ˈtaʊ̯zn̩t/	thousand	Tausend Dank!		Thanks a million!
+erste	/ˈeːɐ̯stə/	first	Das ist mein erster Tag. Der erste Tag ist schwer.		It's my first day. The first day is hard.
+letzte	/ˈlɛtstə/	last	Das ist der letzte Bus.		That's the last bus.
+die Hälfte	/ˈhɛlftə/	half	Ich esse die Hälfte.		I'll eat half.
+der Euro	/ˈɔɪ̯ʁo/	euro	Das macht fünf Euro.		That's five euros.
+## Shopping 🛒
+der Preis	/pʁaɪ̯s/	price	Was ist der Preis?		What's the price?
+die Größe	/ˈɡʁøːsə/	size	Welche Größe haben Sie?		What size are you?
+der Kunde	/ˈkʊndə/	customer	Der Kunde ist zufrieden.		The customer is satisfied.
+der Schlussverkauf	/ˈʃlʊsfɛɐ̯ˌkaʊ̯f/	clearance sale	Der Schlussverkauf beginnt morgen.		The sale starts tomorrow.
+die Tasche	/ˈtaʃə/	bag	Meine Tasche ist schwer.		My bag is heavy.
+das Geschenk	/ɡəˈʃɛŋk/	gift	Das ist ein Geschenk für dich.		It's a gift for you.
+das Kleingeld	/ˈklaɪ̯nˌɡɛlt/	change (coins)	Haben Sie Kleingeld?		Do you have change?
+der Kassenbon	/ˈkasn̩ˌbɔŋ/	receipt	Hier ist Ihr Kassenbon.		Here's your receipt.
+anprobieren	/ˈanpʁoˌbiːʁən/	to try on	Kann ich das Kleid anprobieren?		Can I try on the dress?
+kosten	/ˈkɔstn̩/	to cost	Was kostet das?		How much is that?
+## Hobbies 🎸
+das Hobby	/ˈhɔbi/	hobby	Was ist dein Hobby?		What's your hobby?
+schwimmen	/ˈʃvɪmən/	to swim	Ich schwimme gern.		I like swimming.
+tanzen	/ˈtantsn̩/	to dance	Wir gehen heute tanzen.		We're going dancing today.
+singen	/ˈzɪŋən/	to sing	Ich singe gern.		I like singing.
+das Lied	/liːt/	song	Das ist mein Lieblingslied. Das Lied ist schön.		This is my favorite song. The song is beautiful.
+malen	/ˈmaːlən/	to paint, to draw	Mein Sohn malt gern.		My son likes drawing.
+das Foto	/ˈfoːto/	photo	Ich mache ein Foto.		I take a photo.
+das Spiel	/ʃpiːl/	game, match	Das Spiel macht Spaß.		The game is fun.
+der Fußball	/ˈfuːsbal/	soccer, football	Ich spiele Fußball.		I play soccer.
+## Daily life 🧺
+die Arbeit	/ˈaʁbaɪ̯t/	work	Ich gehe zur Arbeit.		I'm going to work.
+das Büro	/byˈʁoː/	office	Ich bin im Büro.		I'm at the office.
+die Besprechung	/bəˈʃpʁɛçʊŋ/	meeting	Ich habe um zehn eine Besprechung.		I have a meeting at ten.
+putzen	/ˈpʊtsn̩/	to clean	Ich putze die Wohnung.		I clean the apartment.
+die Dusche	/ˈduːʃə/	shower	Die Dusche ist kalt.		The shower is cold.
+einkaufen	/ˈaɪ̯nˌkaʊ̯fn̩/	to go shopping	Ich gehe einkaufen.		I'm going shopping.
+der Schlüssel	/ˈʃlʏsl̩/	key	Wo ist der Schlüssel?		Where's the key?
+der Regenschirm	/ˈʁeːɡn̩ˌʃɪʁm/	umbrella	Nimm einen Regenschirm mit.		Take an umbrella.
+die Brille	/ˈbʁɪlə/	glasses	Ich trage eine Brille.		I wear glasses.
+das Portemonnaie	/pɔʁtmɔˈneː/	wallet	Mein Portemonnaie ist leer.		My wallet is empty.
+## Communication 💬
+die Nachricht	/ˈnaːxʁɪçt/	message, news	Ich habe deine Nachricht bekommen.		I got your message.
+der Brief	/bʁiːf/	letter	Ich schreibe einen Brief.		I'm writing a letter.
+die Nummer	/ˈnʊmɐ/	number	Was ist deine Nummer?		What's your number?
+die Adresse	/aˈdʁɛsə/	address	Was ist deine Adresse?		What's your address?
+anrufen	/ˈanˌʁuːfn̩/	to call (on the phone)	Ich rufe dich heute Abend an. Kann ich dich anrufen?		I'll call you tonight. Can I call you?
+die Nachrichten	/ˈnaːxʁɪçtn̩/	the news	Ich sehe die Nachrichten.		I watch the news.
+die Geschichte	/ɡəˈʃɪçtə/	story, history	Erzähl mir eine Geschichte.		Tell me a story.
+die Idee	/iˈdeː/	idea	Das ist eine gute Idee.		That's a good idea.
+das Problem	/pʁoˈbleːm/	problem	Kein Problem!		No problem!
+der Fehler	/ˈfeːlɐ/	mistake	Das ist ein Fehler.		That's a mistake.
+## Weekend activities 🎉
+die Party	/ˈpaːɐ̯ti/	party	Wir machen am Samstag eine Party.		We're having a party on Saturday.
+einladen	/ˈaɪ̯nˌlaːdn̩/	to invite	Ich lade dich zum Essen ein. Ich will dich einladen.		I'm taking you out to eat. I want to invite you.
+der Termin	/tɛʁˈmiːn/	appointment	Ich habe einen Termin beim Arzt.		I have a doctor's appointment.
+das Kino	/ˈkiːno/	cinema	Gehen wir ins Kino?		Shall we go to the movies?
+das Konzert	/kɔnˈtsɛʁt/	concert	Das Konzert beginnt um acht.		The concert starts at eight.
+der Spaziergang	/ʃpaˈtsiːɐ̯ˌɡaŋ/	walk	Machen wir einen Spaziergang?		Shall we go for a walk?
+das Picknick	/ˈpɪknɪk/	picnic	Wir machen ein Picknick im Park.		We're having a picnic in the park.
+der Zoo	/tsoː/	zoo	Die Kinder lieben den Zoo.		Children love the zoo.
+das Theater	/teˈaːtɐ/	theater	Wir gehen ins Theater.		We're going to the theater.

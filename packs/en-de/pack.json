@@ -1,0 +1,35 @@
+{
+  "id": "en-de",
+  "from": "en",
+  "to": "de",
+  "order": 5,
+  "name": "German",
+  "nativeName": "Deutsch",
+  "flag": "🇩🇪",
+  "speechLang": "de-DE",
+  "script": "latin",
+  "hello": "Hallo",
+  "levels": "A1~B2",
+  "articles": [
+    "der",
+    "die",
+    "das",
+    "ein",
+    "eine"
+  ],
+  "courses": [
+    {
+      "level": "A1",
+      "file": "a1.tsv"
+    },
+    {
+      "level": "A2",
+      "file": "a2.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/a1.tsv",
+    "sentences/a2.tsv"
+  ],
+  "generated": true
+}
