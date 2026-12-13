@@ -1,0 +1,16 @@
+{
+  "id": "ko-de",
+  "from": "ko",
+  "to": "de",
+  "order": 5,
+  "name": "독일어",
+  "nativeName": "Deutsch",
+  "flag": "🇩🇪",
+  "speechLang": "de-DE",
+  "script": "latin",
+  "hello": "Hallo",
+  "levels": "A1 기초",
+  "articles": ["der", "die", "das", "ein", "eine"],
+  "courses": [{ "level": "A1", "file": "a1.tsv" }],
+  "sentences": ["sentences/a1.tsv"]
+}

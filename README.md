@@ -1,6 +1,17 @@
 # 하루한입 (daily-lang)
 
-매일 5분, 게임처럼 조금씩 새 언어를 배우는 설치형 웹앱입니다. 첫 언어는 중국어이고, HSK 1~4급 단어 1,192개를 116개 단원으로 나눠 담았습니다. 다른 언어도 데이터 파일만 추가하면 붙일 수 있게 만들었습니다.
+매일 5분, 게임처럼 조금씩 새 언어를 배우는 설치형 웹앱입니다. 지금은 한국어 화자를 위한 6개 언어가 있습니다.
+
+| 언어팩 | 범위 | 단어 | 크기 |
+| --- | --- | --- | --- |
+| 🇨🇳 중국어 (`ko-zh`) | HSK 1~4급, 116단원 | 1,192 | 2.9MB (한자 획순 2.6MB 포함) |
+| 🇺🇸 영어 (`ko-en`) | A1 기초, 15단원 | 150 | 20KB |
+| 🇯🇵 일본어 (`ko-ja`) | JLPT N5 기초, 15단원 | 150 | 35KB |
+| 🇫🇷 프랑스어 (`ko-fr`) | A1 기초, 15단원 | 150 | 22KB |
+| 🇩🇪 독일어 (`ko-de`) | A1 기초, 15단원 | 150 | 22KB |
+| 🇪🇸 스페인어 (`ko-es`) | A1 기초, 15단원 | 150 | 22KB |
+
+**앱에는 언어 데이터가 들어 있지 않습니다.** 처음 켜면 "무엇을 배울까요?"에서 배우고 싶은 언어만 골라 내려받고, 나중에 설정 → 배울 언어에서 더 받거나 지울 수 있습니다(지워도 학습 기록은 남아서 다시 받으면 이어집니다). 받아 둔 언어끼리는 홈 왼쪽 위 국기를 눌러 바로 바꿉니다. 새 언어나 급수는 데이터 파일만 추가하면 붙습니다.
 
 **바로 쓰기:** https://qkatlehdrnf.github.io/daily-lang/
 
@@ -19,7 +30,7 @@
 - **아이폰 (Safari):** https://qkatlehdrnf.github.io/daily-lang/ 을 Safari로 연다 → 공유 버튼 → "홈 화면에 추가"
 - **안드로이드 Chrome:** 같은 주소를 열고 메뉴(⋮) → "앱 설치"
 
-발음이 안 나오면 휴대폰 설정의 "텍스트 음성 변환(TTS)"에서 중국어 음성을 내려받아 주세요.
+발음이 안 나오면 휴대폰 설정의 "텍스트 음성 변환(TTS)"에서 배우는 언어의 음성을 내려받아 주세요.
 
 ## 업데이트되는 방식
 
@@ -27,7 +38,7 @@
 
 | 무엇이 바뀌었나 | 어떻게 반영되나 |
 | --- | --- |
-| **단어·예문·단원·새 언어** (`languages/` 폴더) | `main`에 합쳐지면 앱이 다음에 열릴 때 GitHub에서 받아 온다. 앱을 다시 설치할 필요 없음. 인터넷이 없으면 마지막으로 받은 데이터를 쓴다 |
+| **단어·예문·단원·새 언어** (`packs/` 폴더) | `main`에 합쳐지면 앱이 다음에 열릴 때 언어팩 목록(`packs/index.json`)을 받아, 사용자가 받아 둔 언어팩 중 **git 해시가 바뀐 파일만** 다시 받는다. 받지 않은 언어는 건드리지 않는다. 인터넷이 없으면 기기에 저장해 둔 데이터를 쓴다 |
 | **앱 화면·기능** (`app.js` 등) | `main`에 푸시하면 앱이 GitHub의 파일 목록(git 해시)을 자기 `bundle.json`과 비교해 **바뀐 파일만** 내려받는다. 해시를 확인한 뒤 앱 저장공간에 넣고 배너를 눌러 바로 적용한다(다음에 켤 때도 적용). APK를 다시 설치할 필요 없음 |
 | **새 기기 기능** (Capacitor 플러그인 추가 등) | `package.json`의 `nativeMin`을 그 버전으로 올린다. 설치된 APK가 그보다 낮으면 바로 업데이트하지 않고, GitHub Actions가 만든 `v버전` 릴리스의 APK를 받으라는 배너를 띄운다. 새 APK를 설치하면 APK에 든 파일로 다시 시작한다 |
 | **웹 버전** | `main`에 푸시하면 GitHub Pages가 1~2분 안에 다시 배포한다 |
@@ -38,10 +49,29 @@
 
 같은 키로 서명해야 덮어 설치가 됩니다. 기본으로는 저장소에 든 공개 키(`android/app/daily-lang-public.keystore`, 비밀번호 `daily-lang`)로 서명합니다. 누구나 같은 키로 서명할 수 있으니 **APK는 이 저장소의 Releases에서만 받으세요.** Play 스토어에 올리거나 키를 따로 관리하려면 저장소 Settings → Secrets에 `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`를 넣으면 그 키를 씁니다(키를 바꾸면 한 번은 지우고 새로 설치해야 함).
 
+## 언어팩 구조
+
+언어팩은 **"학습자 언어 → 배우는 언어"** 한 쌍입니다. 폴더 이름이 `<학습자>-<배우는 언어>` 이고(예: `ko-ja` = 한국어 화자가 배우는 일본어), 나중에 `ja-ko`(일본어 화자가 배우는 한국어)처럼 반대 방향도 같은 방식으로 추가합니다. 지금 앱 화면은 한국어라 `from`이 `ko`인 팩만 보여 줍니다.
+
+- 앱 본체(APK, 웹)에는 언어팩 목록 `packs/index.json`만 들어 있습니다. 이번 정리로 APK에 들어가는 웹 파일이 약 5MB에서 270KB로 줄었습니다.
+- 고른 언어팩은 GitHub(앱) 또는 GitHub Pages(웹)에서 받아 기기의 IndexedDB에 저장합니다. 받는 동안 진행률이 보입니다.
+- 학습 기록은 언어팩마다 따로 저장됩니다(`langs['ko-zh']` 등). 연속 학습일과 XP는 모든 언어 합산입니다.
+- v0.7까지의 중국어 기록은 처음 켤 때 자동으로 `ko-zh`로 옮겨지고, 중국어 언어팩도 자동으로 받습니다. 인터넷이 없으면 예전에 받아 둔 중국어 데이터로 이어서 쓰다가, 연결되면 언어팩으로 바꿉니다.
+
+문자 체계(`script`)마다 문제가 조금씩 다르게 만들어집니다.
+
+| script | 언어 | 읽기 열 | 직접 쓰기 문제 | 문장 조립 타일 |
+| --- | --- | --- | --- | --- |
+| `hanzi` | 중국어 | 병음 | 병음 입력(ni3 → nǐ 자동 변환), 한자 획순 쓰기, 성조 문제 | 아는 단어 중 가장 긴 것부터 |
+| `kana` | 일본어 | 히라가나 | 히라가나 입력. 로마자로 치면 바로 가나로 바뀜(taberu → たべる, kitte → きって, nn → ん). 가타카나 단어도 히라가나로 쳐도 정답 | 예문에서 띄어 쓴 곳(화면에는 붙여서 보여 줌) |
+| `latin` | 영어·프랑스어·독일어·스페인어 | 발음기호(IPA) | 철자 입력. 대소문자 무시, 악센트를 빼도 정답(악센트까지 알려 줌), 독일어는 ae·oe·ue·ss도 정답, 관사 없이 써도 정답(관사까지 알려 줌) | 띄어쓰기 |
+
+명사는 관사와 함께 외우도록 단어에 관사를 붙였습니다(`der Bahnhof`, `la gare`, `el tren`). 문장 속에서 단어를 찾을 때(빈칸, 문장 속 뜻)는 관사를 뗀 형태로 찾습니다.
+
 ## 앱 구성
 
 - **학습 경로:** 단원마다 레슨 6개. 새 단어 1·2 → 소리와 성조 → 쓰고 말하기 → 문장 만들기 → 단원 마무리. 앞 레슨을 끝내야 다음이 열립니다.
-- **단어마다 예문 여러 개:** 단어 파일의 대표 예문에 더해 `languages/zh/sentences/`의 추가 예문(단어당 2개씩), 다른 단어 예문 중 그 단어가 쓰인 문장까지 모아 단어당 최대 8개를 보여 줍니다. 새 단어 카드와 단어장에서 ‹ › 로 넘겨 보고, 문장 문제는 매번 다른 예문으로 나옵니다.
+- **단어마다 예문 여러 개:** 단어 파일의 대표 예문에 더해 `packs/<팩>/sentences/`의 추가 예문(중국어는 단어당 2개, 다른 언어는 1개), 다른 단어 예문 중 그 단어가 쓰인 문장까지 모아 단어당 최대 8개를 보여 줍니다. 새 단어 카드와 단어장에서 ‹ › 로 넘겨 보고, 문장 문제는 매번 다른 예문으로 나옵니다.
 - **문제 유형 23가지:** 같은 단어를 여러 방향으로 묻습니다. 문제 위쪽에 어느 방향인지(예: "한국어 → 중국어") 작게 표시됩니다.
   - 고르기: 중국어 → 뜻, 한국어 → 중국어, 듣고 중국어 고르기, 듣고 뜻 고르기, 병음 → 한자, 한국어 → 병음, 성조가 맞는 병음 고르기, 듣고 몇 성인지 고르기, O/X(뜻이 맞나요?)
   - 문장: 문장 속 단어 뜻(문장에 표시한 단어의 뜻 고르기), 빈칸 채우기, 문장 → 뜻, 문장 듣고 뜻 고르기, 한국어 → 중국어 문장 고르기, 단어 타일로 문장 조립, 듣고 문장 조립
@@ -116,32 +146,45 @@ LibreLingo에 없거나 약했던 부분(중국어 성조 훈련, 한자 쓰기,
 
 ```
 index.html, style.css, app.js   앱 전체 (빌드 과정 없음, 순수 HTML/CSS/JS)
-native.js                       안드로이드 앱에서만 쓰는 기능(음성 읽기·인식, 외부 링크) 연결
+native.js                       안드로이드 앱에서만 쓰는 기능(음성 읽기·인식, 외부 링크, 앱 안 업데이트) 연결
 android/                        Capacitor 안드로이드 프로젝트
-capacitor.config.json, scripts/build-web.mjs   앱에 넣을 웹 파일 준비
+capacitor.config.json, scripts/build-web.mjs   앱에 넣을 웹 파일 준비 (언어팩은 넣지 않음)
+scripts/build-packs.mjs         언어팩 목록 packs/index.json 만들기
 .github/workflows/android.yml   APK 자동 빌드와 릴리스
+.github/workflows/packs.yml     언어팩 목록이 최신인지 확인
 sw.js                           오프라인 캐시
 manifest.webmanifest, icons/    설치용 정보
-languages/index.json            언어 목록과 급수별 파일
-languages/zh/hsk1.tsv ~ hsk4.tsv  중국어 단어 (한자 / 병음 / 뜻 / 예문 / 예문 병음 / 예문 뜻)
-languages/zh/sentences/          단어별 추가 예문 (단어 / 예문 / 예문 병음 / 예문 뜻)
-languages/zh/extra.txt          문장 조립 타일을 나눌 때만 쓰는 보조 단어
-vendor/                         Hanzi Writer와 한자 획순 데이터
+vendor/                         Hanzi Writer
+packs/index.json                언어팩 목록 (자동 생성: 파일·크기·git 해시·단어 수)
+packs/ko-zh/                    한국어 → 중국어
+  pack.json                       팩 설명 (이름, 국기, 음성 코드, 문자 체계, 급수별 파일)
+  hsk1.tsv ~ hsk4.tsv             단어 (한자 / 병음 / 뜻 / 예문 / 예문 병음 / 예문 뜻)
+  sentences/hsk1.tsv ~ hsk4.tsv   단어별 추가 예문 (단어 / 예문 / 예문 병음 / 예문 뜻)
+  extra.txt                       문장 조립 타일을 나눌 때만 쓰는 보조 단어
+  strokes.json                    한자 획순 데이터 (hanzi-writer-data에서 이 팩의 글자만)
+packs/ko-en, ko-ja, ko-fr, ko-de, ko-es/
+  pack.json, a1.tsv (일본어 n5.tsv), sentences/   같은 6열 / 4열 형식
 ```
 
 단어 파일에서 `## 단원 제목 😀` 줄이 새 단원을 시작하고, `#`으로 시작하는 줄은 주석입니다. 단원마다 레슨 6개가 자동으로 만들어집니다.
 
-## 언어 추가하기
+## 언어팩 추가하기 (기여 방법)
 
-1. `languages/<코드>/` 폴더에 같은 6열 형식의 TSV 파일을 만든다(급수별로 나눠도 된다).
-2. `languages/index.json`에 항목을 추가한다. `speechLang`은 `ja-JP`, `es-ES`처럼 브라우저 음성 코드. 성조 언어가 아니면 `"tones": false`, 한자 쓰기가 없으면 `"writing": false`.
-3. 영어·스페인어처럼 띄어쓰기가 있는 언어는 `"spaced": true`를 넣으면 문장 조립 타일이 띄어쓰기 단위로 나뉜다.
+1. `packs/<학습자>-<배우는 언어>/` 폴더를 만든다(예: `ko-it`, 나중에 `ja-ko`).
+2. 단어 파일(6열 TSV)과 추가 예문(4열 TSV)을 만든다. `## 단원 제목 😀` 줄이 단원, `#` 줄은 주석. 급수별로 파일을 나눠도 된다.
+   - 빈칸·문장 속 뜻 문제가 나오려면 예문에 단어가 그대로 들어가야 한다(알파벳 언어는 관사를 뗀 형태).
+   - 일본어처럼 띄어쓰지 않는 언어는 예문에서 타일로 나눌 곳을 띄어 쓴다. 화면에는 붙여서 나온다.
+3. `pack.json`을 쓴다. 다른 팩을 복사해서 고치면 된다.
+   - `script`: `hanzi` / `kana` / `latin`, `speechLang`: `it-IT`처럼 음성 코드, `hello`: 발음 테스트 문장, `articles`: 관사 목록(알파벳 언어)
+   - 중국어만: `"tones": true`, `"writing": true`, `"strokes": "strokes.json"`, `"extraWords": "extra.txt"`
+4. `node scripts/build-packs.mjs` 를 실행해 `packs/index.json`을 다시 만들고 함께 커밋한다(잊으면 CI가 알려 준다).
 
 ## 데이터 출처와 라이선스
 
 - 앱 코드: MIT
 - HSK 단어 목록 대조: [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT). 한국어 뜻과 예문은 이 프로젝트에서 새로 썼습니다.
-- 한자 쓰기: [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT), 획순 데이터 [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) (Make Me a Hanzi 기반, Arphic Public License, `vendor/hanzi-data/ARPHICPL.TXT`)
+- 한자 쓰기: [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT), 획순 데이터 [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) 2.0.1 (Make Me a Hanzi 기반, Arphic Public License, `packs/ko-zh/STROKES-LICENSE-ARPHICPL.TXT`). 중국어 팩에 든 1,104자만 `strokes.json` 한 파일로 묶었습니다.
+- 영어·일본어·프랑스어·독일어·스페인어 기초 단어(각 150개)와 예문(각 300개), 한국어 뜻은 이 프로젝트에서 새로 썼습니다(MIT). 단어는 각 언어 입문 교재·시험(CEFR A1, JLPT N5)에서 공통으로 다루는 주제(인사, 숫자, 가족, 음식, 시간, 장소, 날씨, 교통, 몸, 취미 등)로 골랐습니다.
 
 ## 로컬에서 실행
 

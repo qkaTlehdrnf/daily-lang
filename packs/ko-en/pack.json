@@ -1,0 +1,16 @@
+{
+  "id": "ko-en",
+  "from": "ko",
+  "to": "en",
+  "order": 2,
+  "name": "영어",
+  "nativeName": "English",
+  "flag": "🇺🇸",
+  "speechLang": "en-US",
+  "script": "latin",
+  "hello": "Hello",
+  "levels": "A1 기초",
+  "articles": ["the", "a", "an"],
+  "courses": [{ "level": "A1", "file": "a1.tsv" }],
+  "sentences": ["sentences/a1.tsv"]
+}

@@ -1,0 +1,19 @@
+# 언어팩 목록(packs/index.json)이 packs/ 폴더의 실제 파일과 맞는지 확인합니다.
+# 단어 파일을 고치고 node scripts/build-packs.mjs 를 잊으면 여기서 실패합니다.
+name: 언어팩 확인
+
+on:
+  push:
+    paths: ['packs/**', 'scripts/build-packs.mjs']
+  pull_request:
+    paths: ['packs/**', 'scripts/build-packs.mjs']
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build-packs.mjs --check

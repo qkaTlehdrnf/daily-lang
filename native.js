@@ -23,9 +23,10 @@
      - 새 기능이 새 네이티브 플러그인을 필요로 하면 package.json 의 nativeMin 을 올립니다.
        설치된 APK가 그보다 낮으면 바로 업데이트하지 않고 APK를 받으라고 알려 줍니다.
      - 새 APK를 설치하면 Capacitor가 저장해 둔 폴더를 무시하고 APK에 든 파일로 시작합니다. */
-  const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'languages/', 'vendor/'];
+  // 언어팩(packs/의 단어·예문)은 앱 본체가 아니라 사용자가 고른 것만 app.js 가 따로 받습니다. 목록(packs/index.json)만 앱에 들어 있어요.
+  const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'vendor/', 'packs/index.json'];
   const isWeb = p => WEB_ROOTS.some(r => (r.endsWith('/') ? p.startsWith(r) : p === r));
-  const isCode = p => isWeb(p) && !p.startsWith('languages/');  // 단어 데이터는 이미 따로 최신으로 받습니다
+  const isCode = p => isWeb(p) && !p.startsWith('packs/');  // 언어팩 목록은 app.js 가 따로 최신으로 받습니다
   const LIVE = 'web/live';
   const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
   async function getJson(url) { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) throw new Error(`${r.status} ${url}`); return r.json(); }

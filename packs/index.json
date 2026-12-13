@@ -1,0 +1,300 @@
+{
+ "schema": 1,
+ "packs": [
+  {
+   "id": "ko-zh",
+   "from": "ko",
+   "to": "zh",
+   "order": 1,
+   "name": "중국어",
+   "nativeName": "中文",
+   "flag": "🇨🇳",
+   "speechLang": "zh-CN",
+   "script": "hanzi",
+   "tones": true,
+   "writing": true,
+   "hello": "你好",
+   "levels": "HSK 1~4",
+   "courses": [
+    {
+     "level": "HSK 1",
+     "file": "packs/ko-zh/hsk1.tsv"
+    },
+    {
+     "level": "HSK 2",
+     "file": "packs/ko-zh/hsk2.tsv"
+    },
+    {
+     "level": "HSK 3",
+     "file": "packs/ko-zh/hsk3.tsv"
+    },
+    {
+     "level": "HSK 4",
+     "file": "packs/ko-zh/hsk4.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-zh/sentences/hsk1.tsv",
+    "packs/ko-zh/sentences/hsk2.tsv",
+    "packs/ko-zh/sentences/hsk3.tsv",
+    "packs/ko-zh/sentences/hsk4.tsv"
+   ],
+   "extraWords": "packs/ko-zh/extra.txt",
+   "strokes": "packs/ko-zh/strokes.json",
+   "files": {
+    "packs/ko-zh/hsk1.tsv": {
+     "sha": "baed0361d2ab65b86083e758a3dc113ff4003bda",
+     "size": 14190
+    },
+    "packs/ko-zh/hsk2.tsv": {
+     "sha": "81011e4141fa09af407810e88f0c5acfd138eaeb",
+     "size": 15760
+    },
+    "packs/ko-zh/hsk3.tsv": {
+     "sha": "98678a8f140361872d57e40bc2a7e0269d8b8229",
+     "size": 34883
+    },
+    "packs/ko-zh/hsk4.tsv": {
+     "sha": "0e1a3b0952c68bbc69b3301247378b26924cab9d",
+     "size": 71840
+    },
+    "packs/ko-zh/sentences/hsk1.tsv": {
+     "sha": "30738a37368ee7e8c39dd361367437747935bd28",
+     "size": 24943
+    },
+    "packs/ko-zh/sentences/hsk2.tsv": {
+     "sha": "cae8f264b4189f1fa9e2c593e7bf71a06b95326d",
+     "size": 25768
+    },
+    "packs/ko-zh/sentences/hsk3.tsv": {
+     "sha": "344249483ef0389a11f9b97d12c6bfada98efd46",
+     "size": 57117
+    },
+    "packs/ko-zh/sentences/hsk4.tsv": {
+     "sha": "77ebbf547d63cf0ba0c4ff4e2dee3c2e2636ce01",
+     "size": 131766
+    },
+    "packs/ko-zh/extra.txt": {
+     "sha": "fd1ac4ef5a77b6f15b18faf046d7231d656bc76c",
+     "size": 1713
+    },
+    "packs/ko-zh/strokes.json": {
+     "sha": "0e6f7f9b9f68df9eecf1a330e34e80a9197f9dce",
+     "size": 2618019
+    }
+   },
+   "words": 1192,
+   "units": 116,
+   "sentenceCount": 3576,
+   "size": 2995999
+  },
+  {
+   "id": "ko-en",
+   "from": "ko",
+   "to": "en",
+   "order": 2,
+   "name": "영어",
+   "nativeName": "English",
+   "flag": "🇺🇸",
+   "speechLang": "en-US",
+   "script": "latin",
+   "hello": "Hello",
+   "levels": "A1 기초",
+   "articles": [
+    "the",
+    "a",
+    "an"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ko-en/a1.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-en/sentences/a1.tsv"
+   ],
+   "files": {
+    "packs/ko-en/a1.tsv": {
+     "sha": "05398850ee25eb69d69d876f69e5bd28c1f0c86c",
+     "size": 12138
+    },
+    "packs/ko-en/sentences/a1.tsv": {
+     "sha": "d547986028c5a993c570c1a785372e3d505f4b98",
+     "size": 8827
+    }
+   },
+   "words": 150,
+   "units": 15,
+   "sentenceCount": 300,
+   "size": 20965
+  },
+  {
+   "id": "ko-ja",
+   "from": "ko",
+   "to": "ja",
+   "order": 3,
+   "name": "일본어",
+   "nativeName": "日本語",
+   "flag": "🇯🇵",
+   "speechLang": "ja-JP",
+   "script": "kana",
+   "hello": "こんにちは",
+   "levels": "JLPT N5 기초",
+   "courses": [
+    {
+     "level": "N5",
+     "file": "packs/ko-ja/n5.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-ja/sentences/n5.tsv"
+   ],
+   "files": {
+    "packs/ko-ja/n5.tsv": {
+     "sha": "139a2b661cee4f9d117aeb63d46b67eb97c68404",
+     "size": 19230
+    },
+    "packs/ko-ja/sentences/n5.tsv": {
+     "sha": "4e2c63c9c148aaf10259774c0757dd605b4542be",
+     "size": 16153
+    }
+   },
+   "words": 150,
+   "units": 15,
+   "sentenceCount": 300,
+   "size": 35383
+  },
+  {
+   "id": "ko-fr",
+   "from": "ko",
+   "to": "fr",
+   "order": 4,
+   "name": "프랑스어",
+   "nativeName": "Français",
+   "flag": "🇫🇷",
+   "speechLang": "fr-FR",
+   "script": "latin",
+   "hello": "Bonjour",
+   "levels": "A1 기초",
+   "articles": [
+    "le",
+    "la",
+    "les",
+    "l'",
+    "un",
+    "une"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ko-fr/a1.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-fr/sentences/a1.tsv"
+   ],
+   "files": {
+    "packs/ko-fr/a1.tsv": {
+     "sha": "cca0b5ff6d34abde572d0967fbcb3c9b21ac5f09",
+     "size": 12606
+    },
+    "packs/ko-fr/sentences/a1.tsv": {
+     "sha": "b5e4b79c5bf741ff1cac47a884f46bc9de5f848d",
+     "size": 9599
+    }
+   },
+   "words": 150,
+   "units": 15,
+   "sentenceCount": 300,
+   "size": 22205
+  },
+  {
+   "id": "ko-de",
+   "from": "ko",
+   "to": "de",
+   "order": 5,
+   "name": "독일어",
+   "nativeName": "Deutsch",
+   "flag": "🇩🇪",
+   "speechLang": "de-DE",
+   "script": "latin",
+   "hello": "Hallo",
+   "levels": "A1 기초",
+   "articles": [
+    "der",
+    "die",
+    "das",
+    "ein",
+    "eine"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ko-de/a1.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-de/sentences/a1.tsv"
+   ],
+   "files": {
+    "packs/ko-de/a1.tsv": {
+     "sha": "4dac0c22577497b3df6a165584e70c8b18a70383",
+     "size": 13136
+    },
+    "packs/ko-de/sentences/a1.tsv": {
+     "sha": "427ca67a1c85ca67716e38611cd0a12f86b686ac",
+     "size": 9551
+    }
+   },
+   "words": 150,
+   "units": 15,
+   "sentenceCount": 300,
+   "size": 22687
+  },
+  {
+   "id": "ko-es",
+   "from": "ko",
+   "to": "es",
+   "order": 6,
+   "name": "스페인어",
+   "nativeName": "Español",
+   "flag": "🇪🇸",
+   "speechLang": "es-ES",
+   "script": "latin",
+   "hello": "Hola",
+   "levels": "A1 기초",
+   "articles": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ko-es/a1.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ko-es/sentences/a1.tsv"
+   ],
+   "files": {
+    "packs/ko-es/a1.tsv": {
+     "sha": "748582603a33336e939b3b5e3b1fce801520ce9e",
+     "size": 12717
+    },
+    "packs/ko-es/sentences/a1.tsv": {
+     "sha": "67ed4a7d6a5bb3ef9758d124a4ee2db61b1d82a4",
+     "size": 9374
+    }
+   },
+   "words": 150,
+   "units": 15,
+   "sentenceCount": 300,
+   "size": 22091
+  }
+ ]
+}

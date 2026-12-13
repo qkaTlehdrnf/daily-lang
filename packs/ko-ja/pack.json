@@ -1,0 +1,15 @@
+{
+  "id": "ko-ja",
+  "from": "ko",
+  "to": "ja",
+  "order": 3,
+  "name": "일본어",
+  "nativeName": "日本語",
+  "flag": "🇯🇵",
+  "speechLang": "ja-JP",
+  "script": "kana",
+  "hello": "こんにちは",
+  "levels": "JLPT N5 기초",
+  "courses": [{ "level": "N5", "file": "n5.tsv" }],
+  "sentences": ["sentences/n5.tsv"]
+}

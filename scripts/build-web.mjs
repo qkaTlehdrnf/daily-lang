@@ -5,9 +5,10 @@ import { cpSync, rmSync, mkdirSync, readdirSync, readFileSync, statSync, writeFi
 import { createHash } from 'node:crypto';
 import { execSync } from 'node:child_process';
 
-const files = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons', 'languages', 'vendor'];
+// 언어팩(packs/의 단어·예문·획순)은 넣지 않습니다. 사용자가 앱에서 고른 언어만 내려받아요. 목록만 넣어 둡니다.
+const files = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons', 'vendor', 'packs/index.json'];
 rmSync('www', { recursive: true, force: true });
-mkdirSync('www');
+mkdirSync('www/packs', { recursive: true });
 for (const f of files) cpSync(f, `www/${f}`, { recursive: true });
 
 const blobSha = buf => createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
