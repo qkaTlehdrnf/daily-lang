@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.8.2';
-// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
+const APP_VERSION = '0.9.0';
+// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어])
 const CHANGES = [
+  ['0.9.0', '영어를 쓰는 사람도 배울 수 있어요: 영어로 배우는 중국어·일본어·프랑스어·독일어·스페인어 과정과 영어 화면', 'English speakers can now learn too: Chinese, Japanese, French, German and Spanish courses in English, with the app in English'],
   ['0.8.2', '처음 켤 때 내가 쓰는 언어를 먼저 고르고, 그 다음 배울 언어를 골라요 (설정 → 내가 쓰는 언어에서 바꿀 수 있어요)'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
@@ -25,6 +26,293 @@ const TARGET_RECALL = 0.9;   // 기억할 확률이 90%로 떨어질 즈음 복�
 const KNOWN_STABILITY = 21;  // 기억 안정도가 3주를 넘으면 "외움"
 
 const $app = document.getElementById('app');
+
+/* ================= 화면 글자 번역 =================
+   앱 화면의 글자는 한국어 원문을 열쇠로 삼아, 내가 쓰는 언어(설정 → 내가 쓰는 언어)의 번역을 찾아 씁니다.
+   - 한국어 화자: 원문 그대로
+   - 번역이 있는 언어: 그 번역 (지금은 영어)
+   - 번역이 아직 없는 언어: 영어 (한국어보다 읽을 수 있는 사람이 많아서)
+   (따로 파일로 두지 않는 까닭: 이미 설치된 앱의 바로 업데이트는 정해진 파일만 받아서, 새 파일은 못 받아요)
+   새 문구를 넣을 때는 tr('한국어 문구')로 감싸고, 아래 표에 같은 열쇠로 번역을 추가하세요.
+   {n} 처럼 중괄호로 쓴 곳은 tr('…', { n: 3 }) 으로 채워집니다. */
+const UI_TEXT = {
+  en: {
+    '병음': 'Pinyin',
+    '한자': 'Hanzi',
+    '히라가나': 'Hiragana',
+    '단어': 'Word',
+    '발음기호': 'IPA',
+    '새 단어 1': 'New words 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': 'See new words and practice recalling them right away',
+    '새 단어 2': 'New words 2',
+    '소리와 성조': 'Sounds & tones',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'Listen to different voices and tell tones and sounds apart',
+    '쓰고 말하기': 'Write & speak',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': 'Write characters, type pinyin and say words out loud',
+    '문장 만들기': 'Build sentences',
+    '배운 단어로 문장을 직접 조립하는 연습': 'Put sentences together from the words you learned',
+    '단원 마무리': 'Unit review',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'A mixed review of the whole unit',
+    '듣기': 'Listen',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'Listen to different voices and tell sounds apart',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Type in hiragana (romaji works too) and say words out loud',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'Spell words yourself and say them out loud',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': 'Spelling is right! Even better with the tones.',
+    '철자는 맞아요! 악센트까지: {w}': 'Spelling is right! With accents: {w}',
+    '관사까지 같이 외우면 좋아요: {w}': 'Try to learn it with the article: {w}',
+    '한국어': 'English',
+    '문장': 'Sentence',
+    '성조': 'Tone',
+    '성조 듣기': 'Hear the tone',
+    '문장 속 단어 뜻': 'Word in context',
+    '빈칸 채우기': 'Fill in the blank',
+    '문장 듣기': 'Sentence audio',
+    '{L} 문장': '{L} sentence',
+    '{R} 쓰기': 'Write {R}',
+    '받아쓰기': 'Dictation',
+    '듣고 문장 만들기': 'Listen & build',
+    '말하기': 'Speak',
+    '따라 말하기': 'Repeat after me',
+    '한자 쓰기': 'Write hanzi',
+    '짝 맞추기': 'Match pairs',
+    '새 단어': 'New word',
+    '1성 ¯': '1st tone ¯',
+    '2성 ˊ': '2nd tone ˊ',
+    '3성 ˇ': '3rd tone ˇ',
+    '4성 ˋ': '4th tone ˋ',
+    '맞아요': 'True',
+    '아니에요': 'False',
+    '새 버전 받는 중': 'Downloading update',
+    '바꾸는 중…': 'Updating…',
+    '앱을 다시 켜 주세요': 'Please restart the app',
+    '학습': 'Learn',
+    '단어장': 'Words',
+    '기록': 'Stats',
+    '설정': 'Settings',
+    '배울 언어 바꾸기': 'Change course',
+    '연속 학습': 'Streak',
+    '오늘 목표': 'Daily goal',
+    '단원 {n}': 'Unit {n}',
+    '잊어 가는 단어 복습': 'Review fading words',
+    '시작!': 'Start!',
+    '모든 레슨 완료!': 'All lessons done!',
+    '복습과 자유 연습으로 실력을 유지하세요.': 'Keep your skills fresh with reviews and free practice.',
+    '지난 단원 보기': 'Show earlier units',
+    '다음 단원 미리 보기 ({n}개 더)': 'Preview next units ({n} more)',
+    'v{v} 적용': 'Apply v{v}',
+    '새 버전': 'Update',
+    '복습': 'Review',
+    '60초': '60s',
+    '최고 {n}': 'best {n}',
+    '다시 하기 (+5 XP)': 'Practice again (+5 XP)',
+    '시작하기 (+10 XP)': 'Start (+10 XP)',
+    '단어 {n}개': '{n} words',
+    '배우는 중': 'Learning',
+    '배우기': 'Learn',
+    '받기': 'Download',
+    '배운 단어 {n}개': '{n} words learned',
+    '다시 받으면 이어서 해요': 'download again to pick up where you left off',
+    '지우기': 'Delete',
+    '받는 중…': 'Downloading…',
+    '다시 시도': 'Try again',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'Couldn\'t download. Check your internet connection and tap again.',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': 'Delete the {L} course? ({size})\nYour progress is kept, so you can continue if you download it again.',
+    '무엇을 배울까요?': 'What do you want to learn?',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': 'Download only the languages you want. You can add or remove more later in Settings.',
+    '{L}로 배우는 과정': 'Courses for {L} speakers',
+    '쓰는 언어 바꾸기': 'Change my language',
+    '{L} 계속 배우기': 'Continue {L}',
+    '다른 언어 받기': 'Get another language',
+    '{L} 언어팩 받는 중…': 'Downloading {L}…',
+    '처음 한 번만 받아요 ({size})': 'Only needed the first time ({size})',
+    '그만하기': 'Quit',
+    '앞에서 본 단어 다시 보기': 'Look back at earlier words',
+    '앞에서 본 단어': 'Earlier words',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Tap to hear the pronunciation. The word in the current question isn\'t shown.',
+    '문제로 돌아가기': 'Back to the question',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'If you quit now, this lesson\'s progress will be lost. Quit?',
+    '예문': 'Example',
+    '단어를 누르면 뜻이 보여요': 'Tap a word to see its meaning',
+    '이전 예문': 'Previous example',
+    '다음 예문': 'Next example',
+    '이전 단어': 'Previous word',
+    '다음 단어': 'Next word',
+    '지금 단어로 돌아가기': 'Back to the current word',
+    '알겠어요': 'Got it',
+    '천천히': 'Slow',
+    '무슨 뜻일까요?': 'What does it mean?',
+    '{L}로 뭘까요?': 'How do you say it in {L}?',
+    '듣고 맞는 단어를 고르세요': 'Listen and pick the word',
+    '듣고 뜻을 고르세요': 'Listen and pick the meaning',
+    '성조가 맞는 발음을 고르세요': 'Pick the pronunciation with the right tones',
+    '몇 성일까요? 잘 듣고 고르세요': 'Which tone is it? Listen carefully',
+    '이 발음의 한자는?': 'Which characters are pronounced like this?',
+    '이렇게 읽는 단어는?': 'Which word is read like this?',
+    '어떻게 읽을까요?': 'How is it read?',
+    '뜻이 맞을까요?': 'Is this the right meaning?',
+    '표시한 단어는 무슨 뜻일까요?': 'What does the highlighted word mean?',
+    '빈칸에 들어갈 단어는?': 'Which word fills the blank?',
+    '이 문장은 무슨 뜻일까요?': 'What does this sentence mean?',
+    '문장을 듣고 뜻을 고르세요': 'Listen to the sentence and pick the meaning',
+    '{L}로 맞게 옮긴 문장은?': 'Which is the correct {L} sentence?',
+    '짝을 맞춰 보세요': 'Match the pairs',
+    '듣고 문장을 만들어 보세요': 'Listen and build the sentence',
+    '{L}로 옮겨 보세요': 'Translate into {L}',
+    '확인': 'Check',
+    '{n}글자': '{n} letters',
+    '병음을 입력해 보세요': 'Type the pinyin',
+    '어떻게 읽는지 히라가나로 써 보세요': 'Write how it is read in hiragana',
+    '듣고 받아쓰세요': 'Listen and write what you hear',
+    '듣고 {R}로 받아쓰세요': 'Listen and write it in {R}',
+    '{L}로 써 보세요': 'Write it in {L}',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': 'How do you say it in {L}? Write it in {R}',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': 'e.g. ni3 hao3 → nǐ hǎo, or nihao',
+    '예: taberu → たべる': 'e.g. taberu → たべる',
+    '철자를 입력하세요': 'Type the spelling',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': 'Type tones as numbers (1–4). Correct spelling without tones also counts.',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'Romaji turns into hiragana. ん is nn, small っ is a double consonant (kitte), long ー is -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'You can type ae·oe·ue·ss instead of ä·ö·ü·ß. Capitalization doesn\'t matter.',
+    '대소문자는 상관없어요.': 'Capitalization doesn\'t matter.',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'Correct spelling without accents (é, ñ…) also counts.',
+    '모르겠어요': 'I don\'t know',
+    '문장을 듣고 따라 말해 보세요': 'Listen and repeat the sentence',
+    '소리 내어 말해 보세요': 'Say it out loud',
+    '먼저 듣기': 'Listen first',
+    '버튼을 누르고 말하세요': 'Tap the button and speak',
+    '지금은 말할 수 없어요': 'I can\'t speak right now',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'That\'s okay. Listen to the pronunciation and try once more.',
+    '듣고 있어요…': 'Listening…',
+    '들린 말': 'Heard',
+    '(없음)': '(nothing)',
+    '한 번 더 해 볼까요?': 'Try once more?',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Microphone permission is needed. You can skip with the button below.',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'Speech recognition isn\'t available. Skip with the button below.',
+    '획순대로 써 보세요': 'Write it in stroke order',
+    '획순 보기': 'Show strokes',
+    '작게': 'Smaller',
+    '크게': 'Bigger',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': 'Draw one stroke at a time inside the box',
+    '획순을 한 번 더 보고 다시 써 보세요.': 'Watch the stroke order again and try once more.',
+    '좋아요!': 'Nice!',
+    '정확해요!': 'Correct!',
+    '완벽해요!': 'Perfect!',
+    '잘했어요!': 'Well done!',
+    '훌륭해요!': 'Great!',
+    '{n}연속!': '{n} in a row!',
+    '정답은': 'The answer is',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'You\'ll see this word again in a moment.',
+    '계속': 'Continue',
+    '레슨 완료!': 'Lesson complete!',
+    '복습 완료!': 'Review complete!',
+    '연습 완료!': 'Practice complete!',
+    '정답률': 'Accuracy',
+    '걸린 시간': 'Time',
+    '{n}일 연속 학습!': '{n}-day streak!',
+    '내일도 한입만 하면 이어져요': 'Just one bite tomorrow keeps it going',
+    '오늘 목표 달성!': 'Daily goal reached!',
+    '헷갈린 단어': 'Tricky words',
+    '이 단어들은 내일 복습에 나와요.': 'These words will come up in tomorrow\'s review.',
+    '계속하기': 'Continue',
+    '점': 'pts',
+    '최고 기록!': 'New record!',
+    '시간 끝!': 'Time\'s up!',
+    '맞힌 수': 'Correct',
+    '최고 기록': 'Best',
+    '틀린 단어': 'Missed words',
+    '한 판 더': 'Play again',
+    '아직': 'New',
+    '외움': 'Known',
+    '기억': 'Recall',
+    '전체': 'All',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': 'Recall % is the estimated chance you can remember the word right now.',
+    '업데이트 완료!': 'Update complete!',
+    '닫기': 'Close',
+    '일': 'Sun',
+    '월': 'Mon',
+    '화': 'Tue',
+    '수': 'Wed',
+    '목': 'Thu',
+    '금': 'Fri',
+    '토': 'Sat',
+    '레벨 {n}': 'Level {n}',
+    '연속 (최고 {n})': 'Streak (best {n})',
+    '배운 단어': 'Words learned',
+    '외운 단어': 'Words known',
+    '지금 기억하고 있을 확률': 'Chance you remember right now',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': 'The average over all learned words. It goes up as you review and drops if you don\'t.',
+    '이번 주 XP': 'XP this week',
+    '배운 단어로 자유 연습 (+5 XP)': 'Free practice with learned words (+5 XP)',
+    '60초 스피드 퀴즈': '60-second speed quiz',
+    '최고 {n}점': 'best {n}',
+    '단어 {n}개부터': 'needs {n} words',
+    '내가 쓰는 언어': 'My language',
+    '바꾸기': 'Change',
+    '배울 언어': 'Courses',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': 'Courses for {L} speakers. Download only what you need to keep the app small. Your progress stays even if you delete a course.',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'Courses for this language aren\'t ready yet.',
+    '하루 목표': 'Daily goal',
+    '가볍게 10': 'Casual 10',
+    '보통 20': 'Regular 20',
+    '열심히 30': 'Serious 30',
+    '집중 50': 'Intense 50',
+    '레슨 하나에 10~15 XP예요.': 'A lesson is worth 10–15 XP.',
+    '소리': 'Sound',
+    '효과음': 'Sound effects',
+    '켜기': 'On',
+    '끄기': 'Off',
+    '자동 발음': 'Auto pronunciation',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'When correct, show the answer briefly and move on automatically',
+    '말하기 문제': 'Speaking exercises',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'This browser doesn\'t support speech recognition, so other exercises replace speaking.',
+    '발음 테스트': 'Test voice',
+    '목소리 {n}개': '{n} voices',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'This browser doesn\'t support text-to-speech.',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': 'Your device may not have a {L} voice. Install one in phone Settings → Text-to-speech.',
+    '콘텐츠와 업데이트': 'Content & updates',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': 'Words and languages come from the open-source repository {link}. When someone adds words or languages there, the app picks them up without reinstalling.',
+    '지금 쓰는 데이터': 'Data in use',
+    'GitHub 최신': 'latest from GitHub',
+    '마지막으로 받은 GitHub 데이터': 'last download from GitHub',
+    '앱에 들어 있는 데이터': 'built into the app',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'The web version always uses the latest from GitHub Pages.',
+    '앱 버전': 'App version',
+    '최신': 'latest',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'Updated inside the app (installed file is v{v}; no need to reinstall)',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': 'Updates download only the changed files and apply inside the app. A new install file is only needed for new device features.',
+    '지금 업데이트 확인': 'Check for updates',
+    '기록 백업': 'Backup',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': 'Your progress is stored only on this device. Export it before switching devices.',
+    '내보내기': 'Export',
+    '가져오기': 'Import',
+    '학습 기록 초기화': 'Reset progress',
+    '하루한입': 'Daily Bite',
+    '확인하는 중…': 'Checking…',
+    '단어 {n}개를 최신으로 받았어요.': 'Loaded the latest {n} words.',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': 'Loaded {n} words (couldn\'t reach GitHub).',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'Downloaded v{v} ({n} files changed). Applying now…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'App v{v} is available. This one needs a new install file.',
+    '앱은 최신 버전이에요.': 'The app is up to date.',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Couldn\'t check. Please check your internet connection.',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Really delete all progress? This cannot be undone.',
+    '가져왔어요!': 'Imported!',
+    '백업 파일을 읽지 못했어요.': 'Couldn\'t read the backup file.',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': 'Couldn\'t load the language list. Check your internet connection and reopen the app.',
+  },
+};
+const UI_LOCALE = { ko: 'ko-KR', en: 'en-US' };
+let uiLang = 'ko';
+function setUiLang(code) {
+  if (!code) code = String((navigator.languages && navigator.languages[0]) || navigator.language || 'ko').slice(0, 2);
+  uiLang = code === 'ko' ? 'ko' : UI_TEXT[code] ? code : 'en';
+  document.documentElement.lang = uiLang;
+}
+function tr(s, vars) {
+  const table = UI_TEXT[uiLang];
+  let out = (table && table[s]) || s;
+  if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  return out;
+}
+const uiLocale = () => UI_LOCALE[uiLang] || 'en-US';
 
 /* ================= 저장 ================= */
 const defaultState = () => ({
@@ -77,6 +365,7 @@ function migrateBoxes(st) {
   }
 }
 let state = load();
+setUiLang(state.settings.native);
 function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
 function L() {
   const c = state.settings.lang || '_';
@@ -300,8 +589,11 @@ async function installPack(id, onProgress = () => {}, only = null) {
 }
 async function removePack(id) {
   const all = installedPacks(), rec = all[id];
-  if (rec) await Promise.all(Object.keys(rec.files || {}).map(f => idb.del(f)));
-  delete all[id]; setInstalled(all);
+  delete all[id];
+  // 다른 팩과 같이 쓰는 파일(예: 영어 화자용 중국어 팩이 쓰는 ko-zh 획순)은 남겨 둡니다
+  const keep = new Set(Object.values(all).flatMap(r => Object.keys(r.files || {})));
+  if (rec) await Promise.all(Object.keys(rec.files || {}).filter(f => !keep.has(f)).map(f => idb.del(f)));
+  setInstalled(all);
 }
 // 저장소에서 바뀐 파일만 다시 받기 (설치된 팩 전부, 조용히 뒤에서)
 async function refreshPacks() {
@@ -381,6 +673,7 @@ async function loadLanguage(fresh = true) {
     try { await installPack(id, (d, t) => showBootProgress(p, d, t)); return loadLanguage(false); } catch (e2) { lang = null; return false; }
   }
   lang = { spaced: false, segmented: false, ...SCRIPTS[p.script || 'hanzi'], ...p };
+  lang.readingName = tr(lang.readingName); lang.wordName = tr(lang.wordName);
   document.body.dataset.script = lang.script || 'hanzi';
   segMap = new Map(); strokeMap = null;
   const parts = p.courses.map((c, i) => parseCourse(files[i], c.level));
@@ -462,10 +755,10 @@ function lessonsOf(unit) {
   const ws = unit.words, half = Math.ceil(ws.length / 2);
   return LESSON_KINDS.map((k, i) => ({
     ...k,
-    title: k.kind === 'sound' && !lang.tones ? '듣기' : k.title,
-    desc: k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
+    title: tr(k.kind === 'sound' && !lang.tones ? '듣기' : k.title),
+    desc: tr(k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
       : k.kind === 'skill' && lang.typing === 'kana' ? '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
-      : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc,
+      : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc),
     words: i === 0 ? ws.slice(0, half) : i === 1 ? ws.slice(half) : ws,
     key: `${unit.index}-${i}`, unit: unit.index, idx: i,
   }));
@@ -660,7 +953,7 @@ const typedTarget = w => (lang.typing === 'spelling' ? w.word : w.reading);
 function checkTyped(input, w) {
   if (lang.typing === 'pinyin') {
     const r = checkPinyin(input, w.reading);
-    return { ok: !!r, note: r === 'toneless' ? '철자는 맞아요! 성조까지 쓰면 더 좋아요.' : '' };
+    return { ok: !!r, note: r === 'toneless' ? tr('철자는 맞아요! 성조까지 쓰면 더 좋아요.') : '' };
   }
   if (lang.typing === 'kana') {
     const clean = t => toHira(t).replace(/[\s。、！？!?.,]/g, '');
@@ -674,8 +967,8 @@ function checkTyped(input, w) {
   if (!a) return { ok: false, note: '' };
   if (a === clean(w.word)) return { ok: true, note: '' };
   if (umlaut(w.word) === a) return { ok: true, note: '' };
-  if (fold(w.word) === fold(input)) return { ok: true, note: `철자는 맞아요! 악센트까지: ${w.word}` };
-  if (w.core !== w.word && (a === clean(w.core) || fold(w.core) === fold(input) || umlaut(w.core) === a)) return { ok: true, note: `관사까지 같이 외우면 좋아요: ${w.word}` };
+  if (fold(w.word) === fold(input)) return { ok: true, note: tr('철자는 맞아요! 악센트까지: {w}', { w: w.word }) };
+  if (w.core !== w.word && (a === clean(w.core) || fold(w.core) === fold(input) || umlaut(w.core) === a)) return { ok: true, note: tr('관사까지 같이 외우면 좋아요: {w}', { w: w.word }) };
   return { ok: false, note: '' };
 }
 // 알파벳 언어의 "한국어 → 쓰기" 힌트: 단어마다 첫 글자만 (der Hund → d__ H___)
@@ -753,17 +1046,17 @@ function distractors(w, n, key) {
 }
 // 문제 방향 이름 (화면 위쪽에 작게 표시)
 function modeLabel(mode) {
-  const T = lang.name, R = lang.readingName;
+  const T = lang.name, R = lang.readingName, N = tr('한국어'), H = lang.script === 'hanzi' ? tr('한자') : T, L_ = tr('듣기'), S_ = tr('문장');
   return {
-    meaning: `${T} → 한국어`, word: `한국어 → ${T}`, listen: `듣기 → ${T}`, listenMeaning: '듣기 → 한국어',
-    tone: '성조', toneNumber: '성조 듣기', pinyinWord: `${R} → ${lang.script === 'hanzi' ? '한자' : T}`, wordPinyin: `한국어 → ${R}`, truefalse: 'O / X',
-    contextMeaning: '문장 속 단어 뜻', cloze: '빈칸 채우기', sentenceMeaning: '문장 → 한국어', listenSentence: '문장 듣기 → 한국어', koSentence: `한국어 → ${T} 문장`,
-    type: `${lang.script === 'hanzi' ? '한자' : T} → ${R} 쓰기`, dictation: '받아쓰기', koType: lang.typing === 'spelling' ? `한국어 → ${T} 쓰기` : `한국어 → ${R} 쓰기`, build: '문장 만들기', buildListen: '듣고 문장 만들기',
-    speak: '말하기', speakSentence: '따라 말하기', write: '한자 쓰기', match: '짝 맞추기', intro: '새 단어',
+    meaning: `${T} → ${N}`, word: `${N} → ${T}`, listen: `${L_} → ${T}`, listenMeaning: `${L_} → ${N}`,
+    tone: tr('성조'), toneNumber: tr('성조 듣기'), pinyinWord: `${R} → ${H}`, wordPinyin: `${N} → ${R}`, truefalse: 'O / X',
+    contextMeaning: tr('문장 속 단어 뜻'), cloze: tr('빈칸 채우기'), sentenceMeaning: `${S_} → ${N}`, listenSentence: `${tr('문장 듣기')} → ${N}`, koSentence: `${N} → ${tr('{L} 문장', { L: T })}`,
+    type: `${H} → ${tr('{R} 쓰기', { R })}`, dictation: tr('받아쓰기'), koType: `${N} → ${tr('{R} 쓰기', { R: lang.typing === 'spelling' ? T : R })}`, build: tr('문장 만들기'), buildListen: tr('듣고 문장 만들기'),
+    speak: tr('말하기'), speakSentence: tr('따라 말하기'), write: tr('한자 쓰기'), match: tr('짝 맞추기'), intro: tr('새 단어'),
   }[mode];
 }
 const TONE_NAME = { 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
-const toneLabel = digits => [...digits].map(d => TONE_NAME[d]).join(' · ');
+const toneLabel = digits => [...digits].map(d => tr(TONE_NAME[d])).join(' · ');
 function clozeOf(w) {
   const f = findWord(w.ex, w);
   return f ? w.ex.slice(0, f.i) + '＿＿' + w.ex.slice(f.i + f.len) : null;
@@ -801,7 +1094,7 @@ function exChoice(w, mode) {
   }
   if (mode === 'truefalse') {
     const right = Math.random() < 0.5, other = distractors(w, 1, 'meaning')[0];
-    return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', '⭕ 맞아요', 'ox'), opt('X', '❌ 아니에요', 'ox')], answer: right || !other ? 'O' : 'X' };
+    return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', `⭕ ${tr('맞아요')}`, 'ox'), opt('X', `❌ ${tr('아니에요')}`, 'ox')], answer: right || !other ? 'O' : 'X' };
   }
   if (mode === 'contextMeaning') {
     // 문장 속에 표시된 단어의 뜻 고르기 (문장을 보고 뜻을 짐작)
@@ -975,14 +1268,14 @@ function showUpdateProgress(d, t) {
     if (S || tab !== 'learn') return;
     const dock = document.querySelector('.dock');
     if (!dock) return;
-    dock.insertAdjacentHTML('afterbegin', '<span class="dock-btn upd" id="updprog">⏳ 새 버전 받는 중 <span id="updpct"></span></span>');
+    dock.insertAdjacentHTML('afterbegin', `<span class="dock-btn upd" id="updprog">⏳ ${tr('새 버전 받는 중')} <span id="updpct"></span></span>`);
     el = document.getElementById('updprog');
   }
   document.getElementById('updpct').textContent = `${Math.round(d / t * 100)}%`;
 }
 async function applyLiveUpdate(btn) {
-  if (btn) btn.textContent = '⏳ 바꾸는 중…';
-  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = '앱을 다시 켜 주세요'; }
+  if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
+  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = tr('앱을 다시 켜 주세요'); }
 }
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
@@ -990,7 +1283,7 @@ function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window
 let tab = 'learn';
 function navBar() {
   const t = (id, icon, label) => `<button class="${tab === id ? 'on' : ''}" data-tab="${id}"><span>${icon}</span>${label}</button>`;
-  return `<nav class="bottom-nav">${t('learn', '🗺️', '학습')}${t('words', '📖', '단어장')}${t('me', '📊', '기록')}${t('settings', '⚙️', '설정')}</nav>`;
+  return `<nav class="bottom-nav">${t('learn', '🗺️', tr('학습'))}${t('words', '📖', tr('단어장'))}${t('me', '📊', tr('기록'))}${t('settings', '⚙️', tr('설정'))}</nav>`;
 }
 function topStats() {
   const goal = state.settings.dailyGoal, xp = todayXp(), pct = Math.min(100, Math.round(xp / goal * 100));
@@ -998,9 +1291,9 @@ function topStats() {
   const lv = cur ? units[cur.unit].level : (units[units.length - 1] || {}).level;
   return `
     <header class="top-stats">
-      <button class="pill course-pill" id="course" aria-label="배울 언어 바꾸기">${lang.flag} ${esc(lv || '')} ▾</button>
-      <span class="pill ${state.streak.last === dayKey() ? 'lit' : ''}" title="연속 학습">🔥 ${currentStreak()}</span>
-      <span class="pill goal" title="오늘 목표"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
+      <button class="pill course-pill" id="course" aria-label="${tr('배울 언어 바꾸기')}">${lang.flag} ${esc(lv || '')} ▾</button>
+      <span class="pill ${state.streak.last === dayKey() ? 'lit' : ''}" title="${tr('연속 학습')}">🔥 ${currentStreak()}</span>
+      <span class="pill goal" title="${tr('오늘 목표')}"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
     </header>`;
 }
 function go(t) { tab = t; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, me: profile, settings })[t](); }
@@ -1026,15 +1319,15 @@ function home() {
     return `${levelHead}
       <section class="unit ${doneCount === ls.length ? 'complete' : ''}">
         <div class="unit-head">
-          <div><p class="small">${esc(u.level)} · 단원 ${u.index + 1}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
-          ${stale ? `<button class="stale" data-unit-review="${u.index}" title="잊어 가는 단어 복습">🔁 ${stale}</button>` : `<span class="small">${doneCount}/${ls.length}</span>`}
+          <div><p class="small">${esc(u.level)} · ${tr('단원 {n}', { n: u.index + 1 })}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
+          ${stale ? `<button class="stale" data-unit-review="${u.index}" title="${tr('잊어 가는 단어 복습')}">🔁 ${stale}</button>` : `<span class="small">${doneCount}/${ls.length}</span>`}
         </div>
         <div class="path">
           ${ls.map(l => {
             const done = isDone(l), open = isUnlocked(l), isCur = cur && cur.key === l.key;
             const stars = done ? L().lessons[l.key].stars : 0;
             return `<div class="node-wrap" style="--x:${zig[(n++) % zig.length]}">
-              ${isCur ? '<span class="bubble">시작!</span>' : ''}
+              ${isCur ? `<span class="bubble">${tr('시작!')}</span>` : ''}
               <button class="node ${done ? 'done' : ''} ${isCur ? 'current' : ''} ${l.kind === 'checkpoint' ? 'chest' : ''}" data-lesson="${l.key}" ${open ? '' : 'disabled'} aria-label="${esc(l.title)}">
                 ${open ? l.icon : '🔒'}
               </button>
@@ -1048,15 +1341,15 @@ function home() {
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
   render(`
     ${topStats()}
-    ${cur ? '' : `<section class="card center"><h2>모든 레슨 완료! 🎉</h2><p class="muted">복습과 자유 연습으로 실력을 유지하세요.</p></section>`}
-    ${from > 0 ? '<button class="btn-ghost" id="more-before">↑ 지난 단원 보기</button>' : ''}
+    ${cur ? '' : `<section class="card center"><h2>${tr('모든 레슨 완료!')} 🎉</h2><p class="muted">${tr('복습과 자유 연습으로 실력을 유지하세요.')}</p></section>`}
+    ${from > 0 ? `<button class="btn-ghost" id="more-before">↑ ${tr('지난 단원 보기')}</button>` : ''}
     <div class="path-wrap">${path}</div>
-    ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ 다음 단원 미리 보기 (${units.length - to}개 더)</button>` : ''}
+    ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ ${tr('다음 단원 미리 보기 ({n}개 더)', { n: units.length - to })}</button>` : ''}
     <div class="dock-space"></div>
     <div class="dock">
-      ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ v${esc(upd.version)} 적용` : '⬇️ 새 버전'}</button>` : ''}
-      ${due.length ? `<button class="dock-btn" id="review">🔁 복습 <b>${due.length}</b></button>` : ''}
-      ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ 60초${L().speedBest ? ` <span class="small">최고 ${L().speedBest}</span>` : ''}</button>` : ''}
+      ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
+      ${due.length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')} <b>${due.length}</b></button>` : ''}
+      ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
   `);
@@ -1081,11 +1374,11 @@ function openLesson(key) {
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `
     <div class="sheet">
-      <p class="small muted">${esc(u.level)} · 단원 ${u.index + 1} · ${esc(u.title)}</p>
+      <p class="small muted">${esc(u.level)} · ${tr('단원 {n}', { n: u.index + 1 })} · ${esc(u.title)}</p>
       <h2>${l.icon} ${esc(l.title)}</h2>
       <p class="muted small">${esc(l.desc)}</p>
       <div class="chips">${l.words.map(w => `<span class="chip zh">${esc(w.word)}</span>`).join('')}</div>
-      <button class="btn-block" id="go">${done ? '다시 하기 (+5 XP)' : '시작하기 (+10 XP)'}</button>
+      <button class="btn-block" id="go">${done ? tr('다시 하기 (+5 XP)') : tr('시작하기 (+10 XP)')}</button>
     </div>`;
   document.body.appendChild(sheet);
   sheet.addEventListener('click', e => { if (e.target === sheet) sheet.remove(); });
@@ -1095,21 +1388,21 @@ function openLesson(key) {
 /* ================= 언어팩 고르기 =================
    처음 켜면 배울 언어를 고르고, 고른 것만 내려받습니다. 설정에서 더 받거나 지울 수 있어요. */
 function packMeta(p) {
-  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · 단어 ${Number(p.words || 0).toLocaleString('ko-KR')}개 · ${fmtSize(p.size || 0)}`;
+  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · ${tr('단어 {n}개', { n: Number(p.words || 0).toLocaleString(uiLocale()) })} · ${fmtSize(p.size || 0)}`;
 }
 function packRow(p) {
   const inst = isInstalled(p.id), cur = lang && lang.id === p.id;
   const learned = state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0;
-  const action = cur ? '<span class="badge known">배우는 중</span>'
-    : inst ? `<button class="btn-small" data-use="${esc(p.id)}">배우기</button>`
-    : `<button class="btn-small" data-get="${esc(p.id)}">⬇️ 받기</button>`;
+  const action = cur ? `<span class="badge known">${tr('배우는 중')}</span>`
+    : inst ? `<button class="btn-small" data-use="${esc(p.id)}">${tr('배우기')}</button>`
+    : `<button class="btn-small" data-get="${esc(p.id)}">⬇️ ${tr('받기')}</button>`;
   return `<div class="card pack-row" data-pack="${esc(p.id)}">
       <span class="pack-flag">${p.flag}</span>
       <div class="grow"><b>${esc(p.name)}</b> <span class="small muted">${esc(p.nativeName || '')}</span>
         <div class="small muted">${packMeta(p)}</div>
-        ${learned ? `<div class="small">배운 단어 ${learned}개${inst ? '' : ' · 다시 받으면 이어서 해요'}</div>` : ''}
+        ${learned ? `<div class="small">${tr('배운 단어 {n}개', { n: learned })}${inst ? '' : ` · ${tr('다시 받으면 이어서 해요')}`}</div>` : ''}
         <div class="pack-prog hidden"><i></i></div></div>
-      <div class="pack-act">${action}${inst && !cur ? `<button class="btn-small ghost" data-del="${esc(p.id)}" aria-label="지우기">🗑</button>` : ''}</div>
+      <div class="pack-act">${action}${inst && !cur ? `<button class="btn-small ghost" data-del="${esc(p.id)}" aria-label="${tr('지우기')}">🗑</button>` : ''}</div>
     </div>`;
 }
 // 받기·배우기·지우기 버튼 연결. after: 끝나고 다시 그릴 화면
@@ -1119,20 +1412,20 @@ function bindPackRows(after) {
     $app.querySelectorAll('[data-get],[data-use],[data-del]').forEach(b => { b.disabled = true; });
     const btn = e.currentTarget, bar = row.querySelector('.pack-prog');
     bar.classList.remove('hidden');
-    btn.textContent = '받는 중…';
+    btn.textContent = tr('받는 중…');
     try {
       await installPack(id, (d, t) => { const pct = Math.round(d / t * 100); btn.textContent = `${pct}%`; bar.firstElementChild.style.width = pct + '%'; });
       await useCourse(id);
     } catch (er) {
-      btn.textContent = '다시 시도';
-      alert('내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.');
+      btn.textContent = tr('다시 시도');
+      alert(tr('내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.'));
       after();
     }
   });
   on('[data-use]', 'click', e => useCourse(e.currentTarget.dataset.use));
   on('[data-del]', 'click', async e => {
     const p = packById(e.currentTarget.dataset.del);
-    if (!confirm(`${p.name} 언어팩을 지울까요? (${fmtSize(p.size || 0)})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.`)) return;
+    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(p.size || 0) }))) return;
     await removePack(p.id);
     after();
   });
@@ -1166,10 +1459,10 @@ function coursePicker() {
   render(`
     <div class="picker-head">
       <div class="big-emoji">🌏</div>
-      <h1>무엇을 배울까요?</h1>
-      <p class="muted">배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.</p>
+      <h1>${tr('무엇을 배울까요?')}</h1>
+      <p class="muted">${tr('배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.')}</p>
     </div>
-    <div class="row spread native-now"><span class="small muted">${me.flag} ${esc(me.name)}로 배우는 과정</span><button class="btn-small ghost" id="change-native">쓰는 언어 바꾸기</button></div>
+    <div class="row spread native-now"><span class="small muted">${me.flag} ${tr('{L}로 배우는 과정', { L: esc(me.name) })}</span><button class="btn-small ghost" id="change-native">${tr('쓰는 언어 바꾸기')}</button></div>
     <div class="list packs">${languages.map(packRow).join('')}</div>
     ${backHome()}
   `);
@@ -1190,7 +1483,7 @@ const NATIVE_TEXT = {
   es: { soon: '¡Próximamente!', back: 'Elegir otro idioma' },
 };
 // 이미 배우던 언어가 있으면 고르기 화면에서 그냥 돌아갈 수 있게
-const backHome = () => (lang ? `<button class="btn-ghost" id="back-home">${esc(lang.flag)} ${esc(lang.name)} 계속 배우기</button>` : '');
+const backHome = () => (lang ? `<button class="btn-ghost" id="back-home">${esc(lang.flag)} ${tr('{L} 계속 배우기', { L: esc(lang.name) })}</button>` : '');
 function nativeById(code) {
   const p = allPacks.find(x => x.to === code);
   const t = NATIVE_TEXT[code] || {};
@@ -1221,6 +1514,7 @@ function nativePicker() {
   on('#back-home', 'click', () => go('learn'));
   on('[data-native]', 'click', e => {
     state.settings.native = e.currentTarget.dataset.native; save();
+    setUiLang(state.settings.native);
     filterLanguages();
     coursePicker();
   });
@@ -1231,10 +1525,10 @@ function showCourseSheet() {
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet">
-      <h2>배울 언어 바꾸기</h2>
+      <h2>${tr('배울 언어 바꾸기')}</h2>
       <div class="list">${mine.map(p => `<div class="list-item plain course-item ${p.id === lang.id ? 'on' : ''}" role="button" tabindex="0" data-course="${esc(p.id)}">
-        <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">배운 단어 ${state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0}개</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
-        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">다른 언어 받기</span></div>
+        <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">${tr('배운 단어 {n}개', { n: state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0 })}</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
+        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>
       </div>
     </div>`;
   document.body.appendChild(sheet);
@@ -1250,9 +1544,9 @@ function showBootProgress(p, d, t) {
   const el = document.getElementById('bootpct');
   if (el) { el.textContent = `${pct}%`; document.getElementById('bootbar').style.width = pct + '%'; return; }
   render(`<div class="spacer"></div><div class="center big-emoji">${p.flag}</div>
-    <h2 class="center">${esc(p.name)} 언어팩 받는 중… <span id="bootpct">${pct}%</span></h2>
+    <h2 class="center">${tr('{L} 언어팩 받는 중…', { L: esc(p.name) })} <span id="bootpct">${pct}%</span></h2>
     <div class="progress"><i id="bootbar" style="width:${pct}%"></i></div>
-    <p class="center small muted">처음 한 번만 받아요 (${fmtSize(p.size || 0)})</p><div class="spacer"></div>`);
+    <p class="center small muted">${tr('처음 한 번만 받아요 ({size})', { size: fmtSize(p.size || 0) })}</p><div class="spacer"></div>`);
 }
 
 /* ================= 세션 ================= */
@@ -1271,12 +1565,12 @@ function header(e = S.ex[S.i]) {
   const label = e && modeLabel(e.mode);
   return `
     <div class="topbar">
-      <button class="btn-icon" id="quit" aria-label="그만하기">✕</button>
+      <button class="btn-icon" id="quit" aria-label="${tr('그만하기')}">✕</button>
       <div class="grow progress"><i style="width:${pct}%"></i></div>
       ${S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
-      ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="앞에서 본 단어 다시 보기">📖</button>` : ''}
+      ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="${tr('앞에서 본 단어 다시 보기')}">📖</button>` : ''}
     </div>
-    ${label ? `<span class="mode-tag">${e.mixed ? '🔁 복습 · ' : ''}${esc(label)}</span>` : ''}`;
+    ${label ? `<span class="mode-tag">${e.mixed ? `🔁 ${tr('복습')} · ` : ''}${esc(label)}</span>` : ''}`;
 }
 // 이번 세션에서 앞서 나온 단어들 (지금 문제의 단어는 답이 보이지 않게 뺍니다)
 function seenWords() {
@@ -1290,10 +1584,10 @@ function showSeen() {
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet seen-sheet">
-      <h2>앞에서 본 단어</h2>
-      <p class="small muted">눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.</p>
+      <h2>${tr('앞에서 본 단어')}</h2>
+      <p class="small muted">${tr('눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.')}</p>
       <div class="list">${ws.map(w => `<div class="list-item plain" role="button" tabindex="0" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></div>`).join('')}</div>
-      <button class="btn-block" id="seen-close">문제로 돌아가기</button>
+      <button class="btn-block" id="seen-close">${tr('문제로 돌아가기')}</button>
     </div>`;
   document.body.appendChild(sheet);
   sheet.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speak(b.dataset.say)));
@@ -1304,7 +1598,7 @@ function showSeen() {
 function bindQuit() {
   on('#peek', 'click', showSeen);
   on('#quit', 'click', () => {
-    if (S.i === 0 || confirm('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?')) { S = null; home(); }
+    if (S.i === 0 || confirm(tr('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?'))) { S = null; home(); }
   });
 }
 function step() {
@@ -1320,8 +1614,8 @@ function wordBlock(w, withExample = true) {
     ${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}
     <div class="meaning">${esc(w.meaning)}</div>
     <div class="row center-row">
-      <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 단어</button>
-      ${withExample ? `<button class="btn-icon speak" data-say-ex="1" data-say="${esc(w.ex)}">🔊 예문</button>` : ''}
+      <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 ${tr('단어')}</button>
+      ${withExample ? `<button class="btn-icon speak" data-say-ex="1" data-say="${esc(w.ex)}">🔊 ${tr('예문')}</button>` : ''}
     </div>
     ${withExample ? exampleBox(w, 0) : ''}`;
 }
@@ -1333,8 +1627,8 @@ function exampleBox(w, i) {
       <span class="zh">${glossSentence(e.zh, w)}</span>
       ${e.py ? `<span class="muted small">${esc(e.py)}</span>` : ''}<span>${esc(e.ko)}</span>
       <div class="row ex-nav">
-        <span class="hint left grow">단어를 누르면 뜻이 보여요</span>
-        ${list.length > 1 ? `<button class="btn-icon ex-prev" ${i ? '' : 'disabled'} aria-label="이전 예문">‹</button><span class="small muted">예문 ${i + 1}/${list.length}</span><button class="btn-icon ex-next" ${i < list.length - 1 ? '' : 'disabled'} aria-label="다음 예문">›</button>` : ''}
+        <span class="hint left grow">${tr('단어를 누르면 뜻이 보여요')}</span>
+        ${list.length > 1 ? `<button class="btn-icon ex-prev" ${i ? '' : 'disabled'} aria-label="${tr('이전 예문')}">‹</button><span class="small muted">${tr('예문')} ${i + 1}/${list.length}</span><button class="btn-icon ex-next" ${i < list.length - 1 ? '' : 'disabled'} aria-label="${tr('다음 예문')}">›</button>` : ''}
       </div>
     </div>`;
 }
@@ -1361,14 +1655,14 @@ function showIntro(e, pos) {
   const w = list[pos], back = pos < last;
   render(`
     ${header()}
-    <p class="tag">${back ? `📖 앞에서 본 단어 (${pos + 1}/${list.length})` : '✨ 새 단어'}</p>
+    <p class="tag">${back ? `📖 ${tr('앞에서 본 단어')} (${pos + 1}/${list.length})` : `✨ ${tr('새 단어')}`}</p>
     <section class="card word-card ${back ? '' : 'pop'}">${wordBlock(w)}</section>
     <div class="row intro-nav">
-      <button class="btn-ghost" id="prev" ${pos > 0 ? '' : 'disabled'}>‹ 이전 단어</button>
-      ${back ? `<button class="btn-ghost" id="fwd">다음 단어 ›</button>` : ''}
+      <button class="btn-ghost" id="prev" ${pos > 0 ? '' : 'disabled'}>‹ ${tr('이전 단어')}</button>
+      ${back ? `<button class="btn-ghost" id="fwd">${tr('다음 단어')} ›</button>` : ''}
     </div>
     <div class="spacer"></div>
-    <button class="btn-block" id="next">${back ? '지금 단어로 돌아가기' : '알겠어요'}</button>
+    <button class="btn-block" id="next">${back ? tr('지금 단어로 돌아가기') : tr('알겠어요')}</button>
   `);
   bindQuit(); bindSpeak();
   if (state.settings.autoSpeak) setTimeout(() => speak(w.word), 200);
@@ -1381,22 +1675,22 @@ function showChoice(e) {
   const w = e.w;
   const audio = (text, big = true) => big
     ? `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`
-    : `<div class="row center-row"><button class="btn-icon speak" id="play">🔊 듣기</button><button class="btn-icon speak" id="slow">🐢 천천히</button></div>`;
+    : `<div class="row center-row"><button class="btn-icon speak" id="play">🔊 ${tr('듣기')}</button><button class="btn-icon speak" id="slow">🐢 ${tr('천천히')}</button></div>`;
   const prompts = {
-    meaning: `<p class="q">무슨 뜻일까요?</p><div class="hanzi">${esc(w.word)}</div><button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊</button>`,
-    word: `<p class="q">${esc(lang.name)}로 뭘까요?</p><div class="meaning big">${esc(w.meaning)}</div>`,
-    listen: `<p class="q">듣고 맞는 단어를 고르세요</p>${audio()}`,
-    listenMeaning: `<p class="q">듣고 뜻을 고르세요</p>${audio()}`,
-    tone: `<p class="q">성조가 맞는 발음을 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
-    toneNumber: `<p class="q">몇 성일까요? 잘 듣고 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
-    pinyinWord: `<p class="q">${lang.script === 'hanzi' ? '이 발음의 한자는?' : '이렇게 읽는 단어는?'}</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
-    wordPinyin: `<p class="q">어떻게 읽을까요?</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
-    truefalse: `<p class="q">뜻이 맞을까요?</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
-    contextMeaning: `<p class="q">표시한 단어는 무슨 뜻일까요?</p><div class="cloze zh">${markWord(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
-    cloze: `<p class="q">빈칸에 들어갈 단어는?</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
-    sentenceMeaning: `<p class="q">이 문장은 무슨 뜻일까요?</p><div class="cloze zh">${glossSentence(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
-    listenSentence: `<p class="q">문장을 듣고 뜻을 고르세요</p>${audio()}`,
-    koSentence: `<p class="q">${esc(lang.name)}로 맞게 옮긴 문장은?</p><div class="meaning big">${esc(w.exMeaning)}</div>`,
+    meaning: `<p class="q">${tr('무슨 뜻일까요?')}</p><div class="hanzi">${esc(w.word)}</div><button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊</button>`,
+    word: `<p class="q">${tr('{L}로 뭘까요?', { L: esc(lang.name) })}</p><div class="meaning big">${esc(w.meaning)}</div>`,
+    listen: `<p class="q">${tr('듣고 맞는 단어를 고르세요')}</p>${audio()}`,
+    listenMeaning: `<p class="q">${tr('듣고 뜻을 고르세요')}</p>${audio()}`,
+    tone: `<p class="q">${tr('성조가 맞는 발음을 고르세요')}</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    toneNumber: `<p class="q">${tr('몇 성일까요? 잘 듣고 고르세요')}</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    pinyinWord: `<p class="q">${tr(lang.script === 'hanzi' ? '이 발음의 한자는?' : '이렇게 읽는 단어는?')}</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
+    wordPinyin: `<p class="q">${tr('어떻게 읽을까요?')}</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
+    truefalse: `<p class="q">${tr('뜻이 맞을까요?')}</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
+    contextMeaning: `<p class="q">${tr('표시한 단어는 무슨 뜻일까요?')}</p><div class="cloze zh">${markWord(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
+    cloze: `<p class="q">${tr('빈칸에 들어갈 단어는?')}</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
+    sentenceMeaning: `<p class="q">${tr('이 문장은 무슨 뜻일까요?')}</p><div class="cloze zh">${glossSentence(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
+    listenSentence: `<p class="q">${tr('문장을 듣고 뜻을 고르세요')}</p>${audio()}`,
+    koSentence: `<p class="q">${tr('{L}로 맞게 옮긴 문장은?', { L: esc(lang.name) })}</p><div class="meaning big">${esc(w.exMeaning)}</div>`,
   };
   const sentenceAudio = e.mode === 'listenSentence';
   const sayText = sentenceAudio ? w.ex : w.word;
@@ -1422,7 +1716,7 @@ function showChoice(e) {
     if (!ok) btn.classList.add('wrong');
     const sentence = ['cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
     let note = '';
-    if (e.mode === 'toneNumber') note = `성조: ${toneLabel(e.answer)}`;
+    if (e.mode === 'toneNumber') note = `${tr('성조')}: ${toneLabel(e.answer)}`;
     if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}: ${w.meaning}`;
     result(ok, w, { sentence, note });
   });
@@ -1432,7 +1726,7 @@ function showMatch(e) {
   const left = shuffle(e.words), right = shuffle(e.words);
   render(`
     ${header()}
-    <p class="q">짝을 맞춰 보세요</p>
+    <p class="q">${tr('짝을 맞춰 보세요')}</p>
     <div class="match">
       <div class="col">${left.map(w => `<button class="option zh" data-side="l" data-id="${esc(w.id)}">${esc(w.word)}</button>`).join('')}</div>
       <div class="col">${right.map(w => `<button class="option" data-side="r" data-id="${esc(w.id)}">${esc(w.meaning)}</button>`).join('')}</div>
@@ -1471,7 +1765,7 @@ function showBuild(e) {
   const w = e.w;
   render(`
     ${header()}
-    <p class="q">${e.listen ? '듣고 문장을 만들어 보세요' : `${esc(lang.name)}로 옮겨 보세요`}</p>
+    <p class="q">${e.listen ? tr('듣고 문장을 만들어 보세요') : tr('{L}로 옮겨 보세요', { L: esc(lang.name) })}</p>
     <section class="card build-prompt">
       ${e.listen
         ? `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`
@@ -1480,7 +1774,7 @@ function showBuild(e) {
     <div class="answer-line" id="line"></div>
     <div class="bank" id="bank">${e.tiles.map((t, i) => `<button class="tile zh" data-i="${i}">${esc(t)}</button>`).join('')}</div>
     <div class="spacer"></div>
-    <button class="btn-block" id="check" disabled>확인</button>
+    <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
   bindQuit();
   if (e.listen) {
@@ -1520,18 +1814,18 @@ function showType(e) {
   const prompt = {
     type: `<div class="hanzi">${esc(w.word)}</div><div class="meaning">${esc(w.meaning)}</div>`,
     dictation: `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`,
-    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${[...(ty === 'kana' ? w.reading : w.word)].length}글자)`}</p>`,
+    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${tr('{n}글자', { n: [...(ty === 'kana' ? w.reading : w.word)].length })})`}</p>`,
   }[e.mode];
   const q = {
-    type: ty === 'pinyin' ? '병음을 입력해 보세요' : '어떻게 읽는지 히라가나로 써 보세요',
-    dictation: ty === 'spelling' ? '듣고 받아쓰세요' : `듣고 ${R}로 받아쓰세요`,
-    koType: ty === 'spelling' ? `${esc(lang.name)}로 써 보세요` : `${esc(lang.name)}로 어떻게 말할까요? ${R}로 써 보세요`,
+    type: tr(ty === 'pinyin' ? '병음을 입력해 보세요' : '어떻게 읽는지 히라가나로 써 보세요'),
+    dictation: ty === 'spelling' ? tr('듣고 받아쓰세요') : tr('듣고 {R}로 받아쓰세요', { R }),
+    koType: ty === 'spelling' ? tr('{L}로 써 보세요', { L: esc(lang.name) }) : tr('{L}로 어떻게 말할까요? {R}로 써 보세요', { L: esc(lang.name), R }),
   }[e.mode];
-  const placeholder = { pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요' }[ty];
+  const placeholder = tr({ pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요' }[ty]);
   const hint = {
-    pinyin: '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.',
-    kana: '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -',
-    spelling: lang.to === 'de' ? 'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.' : lang.to === 'en' ? '대소문자는 상관없어요.' : '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.',
+    pinyin: tr('성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.'),
+    kana: tr('로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -'),
+    spelling: tr(lang.to === 'de' ? 'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.' : lang.to === 'en' ? '대소문자는 상관없어요.' : '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.'),
   }[ty];
   render(`
     ${header()}
@@ -1539,9 +1833,9 @@ function showType(e) {
     <section class="card word-card">${prompt}</section>
     <input class="type-input ${ty === 'kana' ? 'zh' : ''}" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="${esc(placeholder)}">
     <p class="hint">${esc(hint)}</p>
-    <div class="row center-row"><button class="btn-icon" id="idk">모르겠어요</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
-    <button class="btn-block" id="check" disabled>확인</button>
+    <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
   bindQuit();
   if (e.mode === 'dictation') {
@@ -1602,17 +1896,17 @@ function showSpeak(e) {
   const target = sent ? stripPunct(w.ex).replace(/\s/g, '') : w.word;
   render(`
     ${header()}
-    <p class="q">${sent ? '문장을 듣고 따라 말해 보세요' : '소리 내어 말해 보세요'}</p>
+    <p class="q">${tr(sent ? '문장을 듣고 따라 말해 보세요' : '소리 내어 말해 보세요')}</p>
     <section class="card word-card">
       ${sent
         ? `<div class="cloze zh">${esc(w.ex)}</div><div class="pinyin">${esc(w.exReading)}</div><div class="meaning">${esc(w.exMeaning)}</div>`
         : `<div class="hanzi">${esc(w.word)}</div>${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}<div class="meaning">${esc(w.meaning)}</div>`}
-      <button class="btn-icon speak center-self" data-say="${esc(sent ? w.ex : w.word)}">🔊 먼저 듣기</button>
+      <button class="btn-icon speak center-self" data-say="${esc(sent ? w.ex : w.word)}">🔊 ${tr('먼저 듣기')}</button>
     </section>
     <div class="row center-row"><button class="mic" id="mic">🎤</button></div>
-    <p class="hint" id="heard">버튼을 누르고 말하세요</p>
+    <p class="hint" id="heard">${tr('버튼을 누르고 말하세요')}</p>
     <div class="spacer"></div>
-    <button class="btn-ghost btn-block" id="skip">지금은 말할 수 없어요</button>
+    <button class="btn-ghost btn-block" id="skip">${tr('지금은 말할 수 없어요')}</button>
   `);
   bindQuit(); bindSpeak();
   const heard = document.getElementById('heard'), mic = document.getElementById('mic');
@@ -1622,22 +1916,22 @@ function showSpeak(e) {
     if (done) return; done = true;
     stopListening();
     mic.disabled = true; document.getElementById('skip').remove();
-    result(ok, w, { sentence: sent, note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
+    result(ok, w, { sentence: sent, note: ok ? '' : tr('괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.') });
   };
   if (sent) setTimeout(() => speak(w.ex, 0.8), 250);
   mic.addEventListener('click', async () => {
     if (done || busy) return;
     busy = true;
     try {
-      const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = '듣고 있어요…'; });
+      const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = tr('듣고 있어요…'); });
       const ok = heardRight(raw, w, sent, target, sameSound);
-      heard.textContent = `들린 말: ${raw[0] || '(없음)'}`;
+      heard.textContent = `${tr('들린 말')}: ${raw[0] || tr('(없음)')}`;
       tries++;
       if (ok) finishSpeak(true);
       else if (tries >= 2) finishSpeak(false);
-      else { heard.textContent += ' · 한 번 더 해 볼까요?'; sfx('bad'); }
+      else { heard.textContent += ` · ${tr('한 번 더 해 볼까요?')}`; sfx('bad'); }
     } catch (er) {
-      heard.textContent = er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.';
+      heard.textContent = tr(er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.');
     } finally { busy = false; mic.classList.remove('on'); }
   });
   // 건너뛰기는 틀린 것으로 치지 않아요
@@ -1662,14 +1956,14 @@ function showWrite(e) {
   let ci = 0, mistakes = 0;
   render(`
     ${header()}
-    <p class="q">획순대로 써 보세요</p>
+    <p class="q">${tr('획순대로 써 보세요')}</p>
     <section class="card word-card">
       ${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}
       <div class="meaning">${esc(w.meaning)}</div>
       <div class="row center-row" id="pads">${chars.map((c, i) => `<div class="pad ${i === 0 ? 'on' : ''}" id="pad${i}"></div>`).join('')}</div>
-      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ 획순 보기</button><button class="btn-icon speak" id="bigw">${state.settings.bigWrite ? '🔎 작게' : '🔍 크게'}</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
+      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ ${tr('획순 보기')}</button><button class="btn-icon speak" id="bigw">${state.settings.bigWrite ? `🔎 ${tr('작게')}` : `🔍 ${tr('크게')}`}</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
     </section>
-    <p class="hint" id="whint">칸 안에 손가락으로 한 획씩 그어 보세요</p>
+    <p class="hint" id="whint">${tr('칸 안에 손가락으로 한 획씩 그어 보세요')}</p>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
@@ -1693,7 +1987,7 @@ function showWrite(e) {
       el.classList.toggle('hidden', big && i !== ci);
       wr.updateDimensions({ width: sz, height: sz, padding: big ? 10 : 6 });
     });
-    document.getElementById('bigw').textContent = big ? '🔎 작게' : '🔍 크게';
+    document.getElementById('bigw').textContent = big ? `🔎 ${tr('작게')}` : `🔍 ${tr('크게')}`;
     $app.querySelector('.word-card').classList.toggle('write-big', big);
   };
   on('#bigw', 'click', () => { state.settings.bigWrite = !state.settings.bigWrite; save(); layout(); });
@@ -1706,7 +2000,7 @@ function showWrite(e) {
         document.getElementById(`pad${ci}`).classList.remove('on');
         ci++;
         if (ci < chars.length) { document.getElementById(`pad${ci}`).classList.add('on'); layout(); startQuiz(); }
-        else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : '획순을 한 번 더 보고 다시 써 보세요.' }); }
+        else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : tr('획순을 한 번 더 보고 다시 써 보세요.') }); }
       },
     });
   };
@@ -1728,21 +2022,21 @@ function result(ok, w, opt = {}) {
   // 맞혔든 틀렸든 정답의 발음을 한 번 더 들려줍니다
   const said = opt.sentence ? w.ex : w.word;
   if (state.settings.autoSpeak) speak(said);
-  const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
+  const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'].map(x => tr(x));
   const auto = ok && state.settings.autoNext !== false;
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
     <div class="result-inner">
-      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${S.combo}연속!` : ''}` : '❌ 정답은'}</p>
+      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `❌ ${tr('정답은')}`}</p>
       ${opt.sentence
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
            <p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`
         : `<p class="result-head"><span class="zh result-zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
-      ${ok ? '' : '<p class="small">이 단어는 조금 뒤에 한 번 더 나와요.</p>'}
-      <button class="btn-block" id="cont">계속${auto ? '<i class="auto-bar"></i>' : ''}</button>
+      ${ok ? '' : `<p class="small">${tr('이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
+      <button class="btn-block" id="cont">${tr('계속')}${auto ? '<i class="auto-bar"></i>' : ''}</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
@@ -1794,20 +2088,20 @@ function finish() {
     <div class="spacer"></div>
     <div class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div>
     <div class="big-emoji pop">${stars === 3 ? '🏆' : stars === 2 ? '🎉' : '💪'}</div>
-    <h1 class="center">${s.kind === 'lesson' ? '레슨 완료!' : s.kind === 'review' ? '복습 완료!' : '연습 완료!'}</h1>
+    <h1 class="center">${tr(s.kind === 'lesson' ? '레슨 완료!' : s.kind === 'review' ? '복습 완료!' : '연습 완료!')}</h1>
     ${s.kind === 'lesson' ? `<p class="center stars big-stars">${'★'.repeat(stars)}${'☆'.repeat(3 - stars)}</p>` : ''}
     <section class="stats">
       <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
-      <div class="card stat"><b>${Math.round(acc * 100)}%</b><span>정답률</span></div>
-      <div class="card stat"><b>${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}</b><span>걸린 시간</span></div>
+      <div class="card stat"><b>${Math.round(acc * 100)}%</b><span>${tr('정답률')}</span></div>
+      <div class="card stat"><b>${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}</b><span>${tr('걸린 시간')}</span></div>
     </section>
-    ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${state.streak.count}일 연속 학습!</b><p class="small muted">내일도 한입만 하면 이어져요</p></section>` : ''}
-    ${goalHit ? `<section class="card center pop"><b>⚡ 오늘 목표 달성!</b></section>` : ''}
-    ${s.missed.size ? `<section class="card"><h2>헷갈린 단어</h2><div class="list">
+    ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b><p class="small muted">${tr('내일도 한입만 하면 이어져요')}</p></section>` : ''}
+    ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
+    ${s.missed.size ? `<section class="card"><h2>${tr('헷갈린 단어')}</h2><div class="list">
       ${[...s.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
-    </div><p class="small muted">이 단어들은 내일 복습에 나와요.</p></section>` : ''}
+    </div><p class="small muted">${tr('이 단어들은 내일 복습에 나와요.')}</p></section>` : ''}
     <div class="spacer"></div>
-    <button class="btn-block" id="home">계속하기</button>
+    <button class="btn-block" id="home">${tr('계속하기')}</button>
   `);
   bindSpeak();
   on('#home', 'click', home);
@@ -1853,8 +2147,8 @@ function speedStep() {
   }[e.mode];
   render(`
     <div class="topbar">
-      <button class="btn-icon" id="sq-quit" aria-label="그만하기">✕</button>
-      <div class="grow sq-score"><b>${SQ.score}</b> 점 ${SQ.combo >= 3 ? `<span class="combo">🔥${SQ.combo}</span>` : ''}</div>
+      <button class="btn-icon" id="sq-quit" aria-label="${tr('그만하기')}">✕</button>
+      <div class="grow sq-score"><b>${SQ.score}</b> ${tr('점')} ${SQ.combo >= 3 ? `<span class="combo">🔥${SQ.combo}</span>` : ''}</div>
       <div class="sq-clock" style="--p:${Math.max(0, (SQ.end - Date.now()) / 1000 / SPEED_SECONDS)}"><span id="sq-time">${Math.max(0, Math.ceil((SQ.end - Date.now()) / 1000))}</span></div>
     </div>
     <span class="mode-tag">${esc(modeLabel(e.mode))}</span>
@@ -1901,18 +2195,18 @@ function speedEnd() {
   render(`
     <div class="spacer"></div>
     <div class="big-emoji pop">${record ? '🏆' : '⏱️'}</div>
-    <h1 class="center">${record ? '최고 기록!' : '시간 끝!'}</h1>
+    <h1 class="center">${tr(record ? '최고 기록!' : '시간 끝!')}</h1>
     <section class="stats">
       <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
-      <div class="card stat"><b>${q.score}</b><span>맞힌 수</span></div>
-      <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>최고 기록</span></div>
+      <div class="card stat"><b>${q.score}</b><span>${tr('맞힌 수')}</span></div>
+      <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>${tr('최고 기록')}</span></div>
     </section>
-    ${q.missed.size ? `<section class="card"><h2>틀린 단어</h2><div class="list">
+    ${q.missed.size ? `<section class="card"><h2>${tr('틀린 단어')}</h2><div class="list">
       ${[...q.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div></section>` : ''}
     <div class="spacer"></div>
-    <button class="btn-block" id="again">한 판 더</button>
-    <button class="btn-block btn-ghost" id="home">그만하기</button>
+    <button class="btn-block" id="again">${tr('한 판 더')}</button>
+    <button class="btn-block btn-ghost" id="home">${tr('그만하기')}</button>
   `);
   bindSpeak();
   on('#again', 'click', startSpeed);
@@ -1926,18 +2220,18 @@ function wordList() {
   const p = L().words, t = dayKey();
   const badge = w => {
     const c = p[w.id];
-    if (!c) return '<span class="badge">아직</span>';
+    if (!c) return `<span class="badge">${tr('아직')}</span>`;
     const r = Math.round(recall(c, t) * 100);
-    if (c.s >= KNOWN_STABILITY) return `<span class="badge known">외움 ${r}%</span>`;
-    return `<span class="badge learning">기억 ${r}%</span>`;
+    if (c.s >= KNOWN_STABILITY) return `<span class="badge known">${tr('외움')} ${r}%</span>`;
+    return `<span class="badge learning">${tr('기억')} ${r}%</span>`;
   };
   const levels = [...new Set(units.map(u => u.level))];
   const shown = units.filter(u => wordFilter === 'all' || u.level === wordFilter);
   render(`
     ${topStats()}
-    <h1>단어장</h1>
-    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? '전체' : esc(l)}</button>`).join('')}</div>
-    <p class="small muted">기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.</p>
+    <h1>${tr('단어장')}</h1>
+    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? tr('전체') : esc(l)}</button>`).join('')}</div>
+    <p class="small muted">${tr('기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.')}</p>
     ${shown.map(u => `
       <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
       <div class="list">${u.words.map(w => `
@@ -1964,10 +2258,10 @@ function showUpdatedPopup() {
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet updated-sheet">
       <div class="center big-emoji">🎉</div>
-      <h2 class="center">업데이트 완료!</h2>
+      <h2 class="center">${tr('업데이트 완료!')}</h2>
       <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
-      ${notes.length ? `<ul class="changes">${notes.map(([v, t]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(t)}</li>`).join('')}</ul>` : ''}
-      <button class="btn-block" id="upd-ok">확인</button>
+      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : en || t)}</li>`).join('')}</ul>` : ''}
+      <button class="btn-block" id="upd-ok">${tr('알겠어요')}</button>
     </div>`;
   document.body.appendChild(sheet);
   const close = () => sheet.remove();
@@ -1978,7 +2272,7 @@ function showWordSheet(w) {
   speak(w.word);
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
-  sheet.innerHTML = `<div class="sheet word-sheet">${wordBlock(w)}<button class="btn-block" id="ws-close">닫기</button></div>`;
+  sheet.innerHTML = `<div class="sheet word-sheet">${wordBlock(w)}<button class="btn-block" id="ws-close">${tr('닫기')}</button></div>`;
   document.body.appendChild(sheet);
   bindSpeak(sheet);
   const close = () => sheet.remove();
@@ -1992,34 +2286,34 @@ function profile() {
   const p = L().words, learned = Object.keys(p).length, known = Object.values(p).filter(c => c.s >= KNOWN_STABILITY).length;
   const days = Array.from({ length: 7 }, (_, i) => addDays(dayKey(), i - 6));
   const max = Math.max(state.settings.dailyGoal, ...days.map(d => state.xp.days[d] || 0));
-  const wd = ['일', '월', '화', '수', '목', '금', '토'];
+  const wd = ['일', '월', '화', '수', '목', '금', '토'].map(x => tr(x));
   const level = Math.floor(Math.sqrt(state.xp.total / 25)) + 1;
   const nextAt = 25 * level * level, prevAt = 25 * (level - 1) * (level - 1);
   const t = dayKey();
   const avgR = learned ? Math.round(Object.values(p).reduce((a, c) => a + recall(c, t), 0) / learned * 100) : 0;
   render(`
     ${topStats()}
-    <h1>기록</h1>
+    <h1>${tr('기록')}</h1>
     <section class="card level">
-      <div class="row spread"><b>레벨 ${level}</b><span class="small muted">${state.xp.total} / ${nextAt} XP</span></div>
+      <div class="row spread"><b>${tr('레벨 {n}', { n: level })}</b><span class="small muted">${state.xp.total} / ${nextAt} XP</span></div>
       <div class="progress"><i style="width:${Math.round((state.xp.total - prevAt) / (nextAt - prevAt) * 100)}%"></i></div>
     </section>
     <section class="stats">
-      <div class="card stat"><b>🔥 ${currentStreak()}</b><span>연속 (최고 ${state.streak.best || 0})</span></div>
-      <div class="card stat"><b>${learned}</b><span>배운 단어 / ${words.length}</span></div>
-      <div class="card stat"><b>${known}</b><span>외운 단어</span></div>
+      <div class="card stat"><b>🔥 ${currentStreak()}</b><span>${tr('연속 (최고 {n})', { n: state.streak.best || 0 })}</span></div>
+      <div class="card stat"><b>${learned}</b><span>${tr('배운 단어')} / ${words.length}</span></div>
+      <div class="card stat"><b>${known}</b><span>${tr('외운 단어')}</span></div>
     </section>
-    <section class="card"><div class="row spread"><b>지금 기억하고 있을 확률</b><b>${avgR}%</b></div>
-      <p class="small muted">배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.</p></section>
+    <section class="card"><div class="row spread"><b>${tr('지금 기억하고 있을 확률')}</b><b>${avgR}%</b></div>
+      <p class="small muted">${tr('배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.')}</p></section>
     <section class="card">
-      <h2>이번 주 XP</h2>
+      <h2>${tr('이번 주 XP')}</h2>
       <div class="chart">${days.map(d => {
         const v = state.xp.days[d] || 0, [y, m, dd] = d.split('-').map(Number);
         return `<div class="bar-col"><span class="small">${v || ''}</span><div class="bar ${v >= state.settings.dailyGoal ? 'hit' : ''}" style="height:${Math.round(v / max * 100)}%"></div><span class="small muted">${wd[new Date(y, m - 1, dd).getDay()]}</span></div>`;
       }).join('')}</div>
     </section>
-    <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 배운 단어로 자유 연습 (+5 XP)</button>
-    <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ 60초 스피드 퀴즈 ${L().speedBest ? `(최고 ${L().speedBest}점)` : learned < SPEED_MIN_WORDS ? `(단어 ${SPEED_MIN_WORDS}개부터)` : ''}</button>
+    <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 ${tr('배운 단어로 자유 연습 (+5 XP)')}</button>
+    <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ ${tr('60초 스피드 퀴즈')} ${L().speedBest ? `(${tr('최고 {n}점', { n: L().speedBest })})` : learned < SPEED_MIN_WORDS ? `(${tr('단어 {n}개부터', { n: SPEED_MIN_WORDS })})` : ''}</button>
     ${navBar()}
   `);
   bindNav();
@@ -2033,38 +2327,38 @@ function settings() {
   const st = state.settings;
   const seg = (attr, items, cur) => `<div class="seg">${items.map(([v, label]) => `<button data-${attr}="${v}" class="${String(v) === String(cur) ? 'on' : ''}">${label}</button>`).join('')}</div>`;
   render(`
-    <h1>설정</h1>
-    <section class="card stack"><h2>내가 쓰는 언어</h2>
-      <div class="row spread"><span>${nativeById(st.native || 'ko').flag} ${esc(nativeById(st.native || 'ko').name)}</span><button class="btn-small ghost" id="change-native">바꾸기</button></div></section>
-    <section class="card stack"><h2>배울 언어</h2>
-      <p class="small muted">${esc(nativeById(st.native || 'ko').name)}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.</p>
-      ${languages.length ? `<div class="list packs">${languages.map(packRow).join('')}</div>` : '<p class="small muted">이 언어로 배우는 과정은 아직 준비 중이에요.</p>'}</section>
-    <section class="card stack"><h2>하루 목표</h2>
-      ${seg('goal', [[10, '가볍게 10'], [20, '보통 20'], [30, '열심히 30'], [50, '집중 50']], st.dailyGoal)}
-      <p class="small muted">레슨 하나에 10~15 XP예요.</p></section>
-    <section class="card stack"><h2>소리</h2>
-      <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
-      <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
-      <div class="row spread"><span>맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기</span>${seg('autonext', [[1, '켜기'], [0, '끄기']], st.autoNext !== false ? 1 : 0)}</div>
-      <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
-      ${hasListen() ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
-      ${!lang ? '' : canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (${esc(lang.hello)}) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
-      ${lang && canSpeak() && !voices.length ? `<p class="small muted">${esc(lang.name)} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 ${esc(lang.name)} 음성을 받아 주세요.</p>` : ''}
+    <h1>${tr('설정')}</h1>
+    <section class="card stack"><h2>${tr('내가 쓰는 언어')}</h2>
+      <div class="row spread"><span>${nativeById(st.native || 'ko').flag} ${esc(nativeById(st.native || 'ko').name)}</span><button class="btn-small ghost" id="change-native">${tr('바꾸기')}</button></div></section>
+    <section class="card stack"><h2>${tr('배울 언어')}</h2>
+      <p class="small muted">${tr('{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.', { L: esc(nativeById(st.native || 'ko').name) })}</p>
+      ${languages.length ? `<div class="list packs">${languages.map(packRow).join('')}</div>` : `<p class="small muted">${tr('이 언어로 배우는 과정은 아직 준비 중이에요.')}</p>`}</section>
+    <section class="card stack"><h2>${tr('하루 목표')}</h2>
+      ${seg('goal', [[10, tr('가볍게 10')], [20, tr('보통 20')], [30, tr('열심히 30')], [50, tr('집중 50')]], st.dailyGoal)}
+      <p class="small muted">${tr('레슨 하나에 10~15 XP예요.')}</p></section>
+    <section class="card stack"><h2>${tr('소리')}</h2>
+      <div class="row spread"><span>${tr('효과음')}</span>${seg('sound', [[1, tr('켜기')], [0, tr('끄기')]], st.sound ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('자동 발음')}</span>${seg('auto', [[1, tr('켜기')], [0, tr('끄기')]], st.autoSpeak ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기')}</span>${seg('autonext', [[1, tr('켜기')], [0, tr('끄기')]], st.autoNext !== false ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('말하기 문제')}</span>${seg('speaking', [[1, tr('켜기')], [0, tr('끄기')]], st.speaking ? 1 : 0)}</div>
+      ${hasListen() ? '' : `<p class="small muted">${tr('이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.')}</p>`}
+      ${!lang ? '' : canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 ${tr('발음 테스트')} (${esc(lang.hello)}) · ${tr('목소리 {n}개', { n: voices.length })}</button>` : `<p class="small muted">${tr('이 브라우저는 음성 읽기를 지원하지 않아요.')}</p>`}
+      ${lang && canSpeak() && !voices.length ? `<p class="small muted">${tr('{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.', { L: esc(lang.name) })}</p>` : ''}
     </section>
-    <section class="card stack"><h2>콘텐츠와 업데이트</h2>
-      <p class="small muted">단어와 언어는 오픈소스 저장소 <a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.</p>
-      <p class="small">${NATIVE ? `지금 쓰는 데이터: ${contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터'}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString('ko-KR')})` : ''}` : '웹 버전은 항상 GitHub Pages의 최신 내용이에요.'}</p>
-      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? `<br><span class="muted">앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v${esc(apkVer)}, 다시 설치할 필요 없어요)</span>` : ''}</p>
-      ${NATIVE ? '<p class="small muted">새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.</p>' : ''}
-      <button class="btn-ghost" id="checkupdate">🔄 지금 업데이트 확인</button>
+    <section class="card stack"><h2>${tr('콘텐츠와 업데이트')}</h2>
+      <p class="small muted">${tr('단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.', { link: `<a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>` })}</p>
+      <p class="small">${NATIVE ? `${tr('지금 쓰는 데이터')}: ${tr(contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터')}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString(uiLocale())})` : ''}` : tr('웹 버전은 항상 GitHub Pages의 최신 내용이에요.')}</p>
+      <p class="small">${tr('앱 버전')} v${APP_VERSION}${updateInfo ? ` · ${tr('최신')} v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? `<br><span class="muted">${tr('앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)', { v: esc(apkVer) })}</span>` : ''}</p>
+      ${NATIVE ? `<p class="small muted">${tr('새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.')}</p>` : ''}
+      <button class="btn-ghost" id="checkupdate">🔄 ${tr('지금 업데이트 확인')}</button>
       <p class="small muted" id="updmsg"></p>
     </section>
-    <section class="card stack"><h2>기록 백업</h2>
-      <p class="small muted">학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.</p>
-      <div class="row"><button class="btn-ghost grow" id="export">내보내기</button><button class="btn-ghost grow" id="import">가져오기</button></div>
+    <section class="card stack"><h2>${tr('기록 백업')}</h2>
+      <p class="small muted">${tr('학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.')}</p>
+      <div class="row"><button class="btn-ghost grow" id="export">${tr('내보내기')}</button><button class="btn-ghost grow" id="import">${tr('가져오기')}</button></div>
       <input type="file" id="file" accept="application/json,.json" hidden></section>
-    <section class="card stack"><button class="btn-ghost danger" id="reset">학습 기록 초기화</button></section>
-    <p class="hint">하루한입 v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
+    <section class="card stack"><button class="btn-ghost danger" id="reset">${tr('학습 기록 초기화')}</button></section>
+    <p class="hint">${tr('하루한입')} v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
     ${navBar()}
   `);
   bindNav();
@@ -2079,18 +2373,18 @@ function settings() {
   on('[data-ext]', 'click', e => { e.preventDefault(); openExternal(e.currentTarget.href); });
   on('#checkupdate', 'click', async () => {
     const msg = document.getElementById('updmsg');
-    msg.textContent = '확인하는 중…';
+    msg.textContent = tr('확인하는 중…');
     try {
       await loadCatalog(true); await refreshPacks(); if (lang) await loadLanguage(false); pickVoices();
       const u = await checkAppUpdate(true);
-      msg.textContent = `단어 ${words.length}개를 ${contentInfo.source === 'github' || !NATIVE ? '최신으로 받았어요' : '불러왔어요(GitHub에 연결하지 못함)'}. ` + (u && u.newer ? (u.live ? `새 버전 v${u.version}을 받았어요(바뀐 파일 ${u.changed}개). 바로 적용할게요…` : `새 앱 버전 v${u.version}이 있어요. 이번엔 설치 파일이 필요해요.`) : '앱은 최신 버전이에요.');
+      msg.textContent = tr(contentInfo.source === 'github' || !NATIVE ? '단어 {n}개를 최신으로 받았어요.' : '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).', { n: words.length }) + ' ' + (u && u.newer ? (u.live ? tr('새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…', { v: u.version, n: u.changed }) : tr('새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.', { v: u.version })) : tr('앱은 최신 버전이에요.'));
       if (u && u.newer) setTimeout(() => (u.live ? applyLiveUpdate() : settings()), 1500);
-    } catch (er) { msg.textContent = '확인하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
+    } catch (er) { msg.textContent = tr('확인하지 못했어요. 인터넷 연결을 확인해 주세요.'); }
   });
   on('#export', 'click', exportData);
   on('#import', 'click', () => document.getElementById('file').click());
   on('#file', 'change', importData);
-  on('#reset', 'click', () => { if (confirm('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.')) { state = defaultState(); save(); home(); } });
+  on('#reset', 'click', () => { if (confirm(tr('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.'))) { state = defaultState(); save(); home(); } });
 }
 async function exportData() {
   const name = `daily-lang-backup-${dayKey()}.json`;
@@ -2107,15 +2401,15 @@ function importData(e) {
   f.text().then(t => {
     const d = JSON.parse(t);
     if (!d.langs || !d.settings) throw new Error('bad');
-    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); save(); alert('가져왔어요!'); home();
-  }).catch(() => alert('백업 파일을 읽지 못했어요.'));
+    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); save(); alert(tr('가져왔어요!')); home();
+  }).catch(() => alert(tr('백업 파일을 읽지 못했어요.')));
 }
 
 /* ================= 시작 ================= */
 async function boot() {
   let ok = false;
   try { ok = await loadLanguage(false); }
-  catch (e) { render('<div class="spacer"></div><p class="center">언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p><div class="spacer"></div>'); return; }
+  catch (e) { render(`<div class="spacer"></div><p class="center">${tr('언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.')}</p><div class="spacer"></div>`); return; }
   save();
   pickVoices();
   if (!state.settings.native) nativePicker(); else if (ok) home(); else coursePicker();
