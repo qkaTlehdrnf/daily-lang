@@ -19,10 +19,15 @@
     {
       "level": "A1",
       "file": "a1.tsv"
+    },
+    {
+      "level": "A2",
+      "file": "a2.tsv"
     }
   ],
   "sentences": [
-    "sentences/a1.tsv"
+    "sentences/a1.tsv",
+    "sentences/a2.tsv"
   ],
   "generated": true
 }

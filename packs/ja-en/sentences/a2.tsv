@@ -1,0 +1,343 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+Monday	Monday is a busy day.		月曜日は忙しい日です。
+Tuesday	See you on Tuesday.		火曜日に会いましょう。
+Wednesday	Today is Wednesday.		今日は水曜日です。
+Thursday	Thursday is my favorite day.		木曜日は一番好きな曜日です。
+Friday	I am happy on Friday.		金曜日は気分がいいです。
+Saturday	Are you free on Saturday?		土曜日はひまですか？
+Sunday	The bank is closed on Sunday.		銀行は日曜日休みです。
+birthday	Happy birthday to you!		誕生日おめでとう！
+date	We have a date tonight.		今夜はデートです。
+holiday	We go to the beach on holiday.		休暇には海に行きます。
+January	The new year starts in January.		新しい年は一月に始まります。
+February	My sister was born in February.		妹は二月に生まれました。
+March	It gets warm in March.		三月になると暖かくなります。
+April	I visit Japan in April.		四月に日本へ行きます。
+May	May is a good month for travel.		五月は旅行にいい月です。
+June	The wedding is in June.		結婚式は六月です。
+July	We go to the sea in July.		七月に海へ行きます。
+August	August is the hottest month.		八月が一番暑い月です。
+September	School starts again in September.		九月にまた学校が始まります。
+October	We moved here in October.		私たちは十月にここへ引っ越してきました。
+November	My exam is in November.		試験は十一月です。
+December	Christmas is in December.		クリスマスは十二月です。
+color	This color is pretty.		この色はきれいです。
+red	The apple is red.		りんごは赤いです。
+blue	I like blue shirts.		青いシャツが好きです。
+yellow	She wears a yellow dress.		彼女は黄色いワンピースを着ています。
+green	I drink green tea.		緑茶を飲みます。
+black	He likes black coffee.		彼はブラックコーヒーが好きです。
+white	I need a white shirt.		白いシャツが必要です。
+brown	She has brown eyes.		彼女は茶色い目をしています。
+pink	My daughter loves pink.		娘はピンクが大好きです。
+gray	He wears a gray coat.		彼はグレーのコートを着ています。
+clothes	Her clothes are beautiful.		彼女の服はすてきです。
+shirt	He wears a white shirt.		彼は白いシャツを着ています。
+pants	I bought black pants.		黒いズボンを買いました。
+dress	That dress is expensive.		あのドレスは高いです。
+skirt	I like this blue skirt.		この青いスカートが好きです。
+shoes	My shoes are new.		私の靴は新しいです。
+hat	This hat is cute.		この帽子はかわいいです。
+coat	My coat is in the car.		コートは車の中です。
+jacket	This jacket is warm.		このジャケットは暖かいです。
+socks	These socks are too small.		この靴下は小さすぎます。
+room	This hotel room is clean.		このホテルの部屋はきれいです。
+kitchen	The kitchen is big.		台所が広いです。
+bathroom	The bathroom is upstairs.		お風呂は二階です。
+bedroom	My bedroom is quiet.		私の寝室は静かです。
+door	Someone is at the door.		だれかがドアのところに来ています。
+window	The window is dirty.		窓が汚れています。
+table	We eat at this table.		このテーブルで食べます。
+chair	The chair is broken.		いすが壊れています。
+bed	This bed is soft.		このベッドはやわらかいです。
+sofa	We bought a new sofa.		新しいソファーを買いました。
+banana	Monkeys like bananas.		猿はバナナが好きです。
+orange	This orange is sweet.		このオレンジは甘いです。
+grape	I like grape juice.		ぶどうジュースが好きです。
+strawberry	Strawberries are red.		いちごは赤いです。
+watermelon	This watermelon is big.		このすいかは大きいです。
+tomato	Tomatoes are good for you.		トマトは体にいいです。
+potato	Cut the potato, please.		じゃがいもを切ってください。
+carrot	My son does not like carrots.		息子はにんじんが嫌いです。
+onion	Onions make me cry.		玉ねぎで涙が出ます。
+vegetable	I buy vegetables at the market.		市場で野菜を買います。
+breakfast	Breakfast is ready.		朝ごはんができました。
+lunch	What did you eat for lunch?		お昼に何を食べましたか？
+dinner	My father cooks dinner.		父が夕ごはんを作ります。
+egg	This egg is fresh.		この卵は新鮮です。
+milk	I put milk in my coffee.		コーヒーに牛乳を入れます。
+cheese	This cheese is from France.		このチーズはフランス産です。
+salt	Too much salt is bad.		塩のとりすぎはよくありません。
+sugar	Do you take sugar in your tea?		紅茶に砂糖を入れますか？
+soup	I made chicken soup.		チキンスープを作りました。
+cake	This cake is too sweet.		このケーキは甘すぎます。
+delicious	Thank you for the delicious dinner.		おいしい夕ごはんをありがとう。
+sweet	I do not like sweet drinks.		甘い飲み物は好きではありません。
+salty	I like salty snacks.		しょっぱいお菓子が好きです。
+spicy	Is this spicy?		これは辛いですか？
+cook	Can you cook rice?		ごはんを炊けますか？
+hungry	Are you hungry?		おなかすいた？
+thirsty	The dog is thirsty.		犬がのどをかわかせています。
+menu	The menu is in English.		メニューは英語で書いてあります。
+order	I want to order a pizza.		ピザを注文したいです。
+taste	I like the taste of coffee.		コーヒーの味が好きです。
+dog	The dog is very big.		その犬はとても大きいです。
+cat	Do you like cats?		猫は好きですか？
+bird	The bird can fly.		鳥は飛べます。
+horse	I want to ride a horse.		馬に乗ってみたいです。
+cow	There are cows on the farm.		農場に牛がいます。
+pig	Pigs like mud.		豚は泥が好きです。
+chicken	The chicken is in the garden.		鶏が庭にいます。
+rabbit	My sister has a rabbit.		妹はうさぎを飼っています。
+mouse	My computer mouse is broken.		パソコンのマウスが壊れました。
+animal	Many animals live in the forest.		森にはたくさんの動物がすんでいます。
+tree	Birds live in the tree.		鳥が木にすんでいます。
+flower	These flowers smell nice.		この花はいい香りがします。
+mountain	The mountain is very high.		その山はとても高いです。
+river	We walk by the river.		川沿いを歩きます。
+sea	The sea is blue today.		今日は海が青いです。
+lake	We have a picnic by the lake.		湖のそばでピクニックをします。
+sky	The sky is clear today.		今日は空が晴れています。
+star	The star is very bright.		その星はとても明るいです。
+moon	There is a full moon.		満月です。
+beach	The beach is crowded in summer.		夏のビーチは混んでいます。
+street	The street is busy.		通りがにぎやかです。
+road	This road goes to the sea.		この道は海に続いています。
+bridge	The bridge is very long.		その橋はとても長いです。
+park	You can park here.		ここに駐車できます。
+building	My office is in this building.		私の事務所はこのビルにあります。
+market	The market opens early.		市場は朝早く開きます。
+bank	I need to go to the bank.		銀行に行かなくちゃ。
+library	The library is quiet.		図書館は静かです。
+museum	The museum is free on Sunday.		博物館は日曜日無料です。
+airport	I will pick you up at the airport.		空港まで迎えに行きます。
+near	Is there a bank near here?		この近くに銀行はありますか？
+under	I found my phone under the bed.		ベッドの下で携帯を見つけました。
+on	Put the cup on the table.		カップをテーブルの上に置いて。
+in	I live in Seoul.		私はソウルに住んでいます。
+next to	Sit next to me.		私の隣に座って。
+behind	Who is behind you?		あなたの後ろにいるのはだれ？
+in front of	There is a car in front of my house.		家の前に車があります。
+between	Sit between us.		私たちの間に座って。
+inside	Let's go inside.		中に入りましょう。
+outside	It is cold outside.		外は寒いです。
+job	What is your job?		お仕事は何ですか？
+nurse	The nurse is very kind.		看護師さんがとても親切です。
+police officer	My uncle is a police officer.		おじは警察官です。
+chef	I want to be a chef.		料理人になりたいです。
+driver	My father is a good driver.		父は運転が上手です。
+farmer	My grandfather was a farmer.		祖父は農家でした。
+engineer	My brother is an engineer.		兄はエンジニアです。
+lawyer	Her father is a lawyer.		彼女のお父さんは弁護士です。
+artist	The artist paints every day.		その画家は毎日絵を描きます。
+singer	The singer has a beautiful voice.		その歌手は声がきれいです。
+class	There are twenty students in my class.		私のクラスには生徒が二十人います。
+classroom	Please come to the classroom.		教室に来てください。
+homework	Did you finish your homework?		宿題は終わりましたか？
+test	The test was easy.		テストは簡単でした。
+question	That is a good question.		いい質問ですね。
+answer	Please answer the phone.		電話に出てください。
+word	What does this word mean?		この単語はどういう意味ですか？
+sentence	The sentence is too long.		文が長すぎます。
+language	How many languages do you speak?		何か国語話せますか？
+university	The university is very big.		その大学はとても大きいです。
+open	The shop is open now.		お店は今開いています。
+close	The bank closes at four.		銀行は四時に閉まります。
+sit	Can I sit next to you?		隣に座ってもいいですか？
+stand	We stand in line.		私たちは列に並びます。
+walk	Let's walk together.		一緒に歩きましょう。
+run	Don't run in the classroom.		教室で走らないで。
+wait	I am waiting for the bus.		バスを待っています。
+help	Thank you for your help.		手伝ってくれてありがとう。
+give	I give my mother flowers.		母に花をあげます。
+take	I take the bus to work.		バスで通勤します。
+know	Do you know the way?		道を知っていますか？
+think	What do you think?		どう思いますか？
+understand	Do you understand English?		英語がわかりますか？
+remember	Remember to call me.		忘れずに電話してね。
+forget	I always forget his name.		いつも彼の名前を忘れてしまいます。
+learn	Children learn fast.		子どもは覚えるのが早いです。
+teach	Can you teach me?		教えてくれますか？
+ask	Ask the teacher.		先生に聞いてみて。
+tell	Please tell me the truth.		本当のことを言ってください。
+say	Say it again, please.		もう一度言ってください。
+start	Let's start the class.		授業を始めましょう。
+finish	Did you finish your dinner?		夕ごはんは食べ終わりましたか？
+stop	The rain stopped.		雨がやみました。
+try	I will try again.		もう一度やってみます。
+use	I use a computer at work.		職場でパソコンを使います。
+need	Do you need anything?		何か必要ですか？
+find	Did you find your bag?		かばんは見つかりましたか？
+lose	Our team did not lose.		私たちのチームは負けませんでした。
+make	Let's make a cake.		ケーキを作りましょう。
+put	I put milk in my tea.		紅茶に牛乳を入れます。
+sad	This movie is very sad.		この映画はとても悲しいです。
+angry	Don't be angry.		怒らないで。
+afraid	Don't be afraid.		怖がらないで。
+excited	I am excited about the trip.		旅行が楽しみです。
+bored	Are you bored?		退屈ですか？
+worried	Don't be worried.		心配しないで。
+surprised	She looks surprised.		彼女は驚いているようです。
+proud	My parents are proud of me.		両親は私を誇りに思っています。
+lonely	He lives alone, but he is not lonely.		彼は一人暮らしですが、さびしくはありません。
+glad	I'm glad you came.		来てくれてうれしいです。
+tall	That building is tall.		あの建物は高いです。
+short	The movie was short.		映画は短かったです。
+young	He looks young.		彼は若く見えます。
+beautiful	She has a beautiful smile.		彼女の笑顔は美しいです。
+kind	What kind of music do you like?		どんな種類の音楽が好きですか？
+funny	That is a funny story.		それは面白い話ですね。
+smart	Dogs are smart animals.		犬は頭のいい動物です。
+quiet	He is a quiet person.		彼は物静かな人です。
+strong	This coffee is strong.		このコーヒーは濃いです。
+friendly	He has a friendly face.		彼は親しみやすい顔をしています。
+fast	Don't drive so fast.		そんなに速く運転しないで。
+slow	Please speak slowly.		ゆっくり話してください。
+easy	English is not easy.		英語は簡単ではありません。
+difficult	It is difficult to say.		何とも言えません。
+long	It was a long day.		長い一日でした。
+high	Prices are high here.		ここは物価が高いです。
+low	He has a low voice.		彼は声が低いです。
+heavy	There was heavy rain yesterday.		昨日は大雨でした。
+light	Turn on the light.		電気をつけてください。
+empty	The street is empty at night.		夜は通りががらんとしています。
+full	I am full, thank you.		おなかいっぱいです、ありがとう。
+clean	I clean the kitchen every day.		毎日台所を掃除します。
+dirty	Wash your dirty hands.		汚れた手を洗って。
+early	You are early today.		今日は早いですね。
+late	I went to bed late.		遅く寝ました。
+rich	I want to be rich.		お金持ちになりたいです。
+poor	Poor dog! It is cold.		かわいそうな犬！寒そう。
+busy	The road is busy.		道路が混んでいます。
+free	The museum is free.		博物館は無料です。
+different	Try a different color.		違う色にしてみて。
+hour	The train leaves in an hour.		電車は一時間後に出ます。
+minute	The bus comes in five minutes.		バスは五分後に来ます。
+always	He is always late.		彼はいつも遅刻します。
+usually	What do you usually eat?		ふだん何を食べますか？
+often	Do you often cook?		よく料理しますか？
+sometimes	Sometimes I feel tired.		ときどき疲れを感じます。
+never	I have never been to Paris.		パリには一度も行ったことがありません。
+soon	The rain will stop soon.		雨はもうすぐやむでしょう。
+again	Come again!		また来てね！
+already	It is already ten o'clock.		もう十時です。
+price	The price is too high.		値段が高すぎます。
+sell	I want to sell my car.		車を売りたいです。
+pay	I will pay for lunch.		お昼は私が払います。
+cash	Do you take cash?		現金は使えますか？
+card	Here is my card.		これが私のカードです。
+customer	There are many customers today.		今日はお客さんが多いです。
+size	Do you have a bigger size?		もっと大きいサイズはありますか？
+bag	My bag is very heavy.		私のかばんはとても重いです。
+gift	I bought a gift for my mother.		母へのプレゼントを買いました。
+sale	The house is for sale.		その家は売りに出ています。
+face	She has a round face.		彼女は丸い顔をしています。
+nose	The dog has a black nose.		その犬は鼻が黒いです。
+mouth	Don't talk with your mouth full.		口にものを入れたまま話さないで。
+ear	Rabbits have long ears.		うさぎは耳が長いです。
+hair	I cut my hair.		髪を切りました。
+arm	He has strong arms.		彼は腕が太くてたくましいです。
+leg	A dog has four legs.		犬は足が四本あります。
+back	I'll be back soon.		すぐ戻ります。
+tooth	Brush your teeth.		歯をみがいて。
+heart	She has a kind heart.		彼女は心が優しいです。
+headache	Do you have medicine for a headache?		頭痛薬はありますか？
+fever	My fever is gone.		熱が下がりました。
+cough	He coughs at night.		彼は夜にせきをします。
+pain	The pain is getting worse.		痛みがひどくなっています。
+hurt	Did you hurt your hand?		手をけがしたんですか？
+rest	Let's rest here.		ここで休みましょう。
+dentist	The dentist checked my teeth.		歯医者さんが歯を診てくれました。
+stomach	Don't swim on a full stomach.		満腹のときに泳がないで。
+better	This is better than that.		こっちのほうがあれよりいいです。
+cold medicine	Take this cold medicine.		この風邪薬を飲んで。
+game	Did you watch the game?		試合を見ましたか？
+soccer	Soccer is popular in Korea.		韓国ではサッカーが人気です。
+swim	I swim in the sea in summer.		夏は海で泳ぎます。
+dance	She dances very well.		彼女はダンスがとても上手です。
+sing	Can you sing this song?		この歌を歌えますか？
+song	Let's sing a song together.		一緒に歌を歌いましょう。
+draw	Can you draw a cat?		猫を描けますか？
+picture	This picture is beautiful.		この絵は美しいです。
+hobby	What is your hobby?		趣味は何ですか？
+party	Thank you for the party.		パーティーをありがとう。
+wash	Wash your hands first.		まず手を洗って。
+dish	This dish is from Italy.		この料理はイタリア料理です。
+laundry	The laundry is dry now.		洗濯物がもう乾きました。
+trash	Don't throw trash on the street.		道にごみを捨てないで。
+garden	We grow tomatoes in the garden.		庭でトマトを育てています。
+key	I lost my car key.		車の鍵をなくしました。
+box	This box is heavy.		この箱は重いです。
+cup	This cup is dirty.		このカップは汚れています。
+bottle	The bottle is empty.		瓶が空です。
+umbrella	I forgot my umbrella.		傘を忘れました。
+get up	What time do you get up?		何時に起きますか？
+wake up	Wake up! It's late.		起きて！遅いよ。
+shower	The shower is cold.		シャワーの水が冷たいです。
+brush	Brush your hair.		髪をとかして。
+wear	What should I wear today?		今日は何を着よう？
+leave	Don't leave your bag here.		かばんをここに置いていかないで。
+arrive	When did you arrive?		いつ着きましたか？
+return	Please return the book.		本を返してください。
+call	Call a doctor!		医者を呼んで！
+send	Please send me the photo.		その写真を送ってください。
+eleven	My son is eleven.		息子は十一歳です。
+twelve	We eat lunch at twelve.		十二時にお昼を食べます。
+twenty	It costs twenty dollars.		二十ドルです。
+thirty	My mother is fifty, not thirty.		母は三十ではなく五十歳です。
+hundred	It costs one hundred dollars.		百ドルです。
+thousand	This bag is a thousand dollars.		このかばんは千ドルです。
+first	Turn left at the first street.		最初の通りを左に曲がって。
+last	I saw him last week.		先週彼に会いました。
+half	It is half past three.		三時半です。
+many	How many people are coming?		何人来ますか？
+much	Thank you so much.		本当にありがとう。
+a lot	She studies a lot.		彼女はたくさん勉強します。
+little	My little sister is five.		妹は五歳です。
+some	Some people like rain.		雨が好きな人もいます。
+every	Every student has a book.		どの生徒も本を持っています。
+all	I ate it all.		全部食べました。
+only	It is only five dollars.		たった五ドルです。
+too	I like it too.		私も好きです。
+enough	Is that enough?		それで足りますか？
+more	Please speak more slowly.		もう少しゆっくり話してください。
+message	Can I leave a message?		伝言を残してもいいですか？
+email	Check your email.		メールを確認して。
+letter	The letter A is the first letter.		Aは最初の文字です。
+number	Seven is my lucky number.		七は私のラッキーナンバーです。
+address	I wrote the address on the box.		箱に住所を書きました。
+news	I have good news.		いい知らせがあります。
+story	It is a true story.		実話です。
+idea	I have no idea.		まったくわかりません。
+problem	We have a big problem.		大きな問題があります。
+mistake	Everyone makes mistakes.		だれでも間違えます。
+trip	We are planning a trip to Jeju.		済州島への旅行を計画しています。
+passport	Can I see your passport?		パスポートを見せていただけますか？
+map	I need a map of the city.		町の地図が必要です。
+suitcase	Pack your suitcase tonight.		今夜荷造りをして。
+visit	Visit us again!		また遊びに来てね！
+stay	How long will you stay?		どのくらい滞在しますか？
+reservation	Can I make a reservation?		予約できますか？
+foreign	Many foreign people visit Seoul.		たくさんの外国人がソウルを訪れます。
+abroad	She lives abroad.		彼女は海外に住んでいます。
+tourist	I am a tourist.		私は観光客です。
+bicycle	My bicycle is red.		私の自転車は赤です。
+taxi	The taxi is waiting.		タクシーが待っています。
+subway	The subway is fast.		地下鉄は速いです。
+ship	The ship is very big.		その船はとても大きいです。
+drive	I drive to work.		車で通勤します。
+ride	Can I ride with you?		一緒に乗ってもいいですか？
+stop sign	There is a stop sign on the corner.		角に一時停止の標識があります。
+corner	The cafe is on the corner.		カフェは角にあります。
+straight	She has straight hair.		彼女はストレートヘアです。
+traffic	The traffic light is red.		信号は赤です。
+look	You look tired.		疲れているようですね。
+watch	My watch is new.		私の腕時計は新しいです。
+listen	I listen to music every day.		毎日音楽を聴きます。
+feel	How do you feel?		気分はどうですか？
+smell	I smell coffee.		コーヒーのにおいがします。
+touch	Can I touch your dog?		犬に触ってもいいですか？
+smile	Smile for the camera!		カメラに向かって笑って！
+laugh	Don't laugh at me.		私を笑わないで。
+cry	Don't cry.		泣かないで。
+sleepy	The baby looks sleepy.		赤ちゃんが眠そうです。
