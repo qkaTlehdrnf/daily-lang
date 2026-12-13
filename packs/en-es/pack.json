@@ -1,0 +1,31 @@
+{
+  "id": "en-es",
+  "from": "en",
+  "to": "es",
+  "order": 6,
+  "name": "Spanish",
+  "nativeName": "Español",
+  "flag": "🇪🇸",
+  "speechLang": "es-ES",
+  "script": "latin",
+  "hello": "Hola",
+  "levels": "A1~B2",
+  "articles": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+  ],
+  "courses": [
+    {
+      "level": "A1",
+      "file": "a1.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/a1.tsv"
+  ],
+  "generated": true
+}
