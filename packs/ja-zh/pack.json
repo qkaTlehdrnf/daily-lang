@@ -24,12 +24,17 @@
     {
       "level": "HSK 3",
       "file": "hsk3.tsv"
+    },
+    {
+      "level": "HSK 4",
+      "file": "hsk4.tsv"
     }
   ],
   "sentences": [
     "sentences/hsk1.tsv",
     "sentences/hsk2.tsv",
-    "sentences/hsk3.tsv"
+    "sentences/hsk3.tsv",
+    "sentences/hsk4.tsv"
   ],
   "extraWords": "../ko-zh/extra.txt",
   "strokes": "../ko-zh/strokes.json",

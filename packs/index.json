@@ -90,6 +90,94 @@
    "size": 2977525
   },
   {
+   "id": "ja-zh",
+   "from": "ja",
+   "to": "zh",
+   "order": 1,
+   "name": "中国語",
+   "nativeName": "中文",
+   "flag": "🇨🇳",
+   "speechLang": "zh-CN",
+   "script": "hanzi",
+   "tones": true,
+   "writing": true,
+   "hello": "你好",
+   "levels": "HSK 1~4",
+   "courses": [
+    {
+     "level": "HSK 1",
+     "file": "packs/ja-zh/hsk1.tsv"
+    },
+    {
+     "level": "HSK 2",
+     "file": "packs/ja-zh/hsk2.tsv"
+    },
+    {
+     "level": "HSK 3",
+     "file": "packs/ja-zh/hsk3.tsv"
+    },
+    {
+     "level": "HSK 4",
+     "file": "packs/ja-zh/hsk4.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ja-zh/sentences/hsk1.tsv",
+    "packs/ja-zh/sentences/hsk2.tsv",
+    "packs/ja-zh/sentences/hsk3.tsv",
+    "packs/ja-zh/sentences/hsk4.tsv"
+   ],
+   "extraWords": "packs/ko-zh/extra.txt",
+   "strokes": "packs/ko-zh/strokes.json",
+   "generated": true,
+   "files": {
+    "packs/ja-zh/hsk1.tsv": {
+     "sha": "58b23ddc382c59e4c83916afd35c4d8ecf7a7fe3",
+     "size": 15087
+    },
+    "packs/ja-zh/hsk2.tsv": {
+     "sha": "4db519d9271707d673f830de51024b90241c2798",
+     "size": 16539
+    },
+    "packs/ja-zh/hsk3.tsv": {
+     "sha": "705e871a83d55fb352fdb613ae1733426cbfd096",
+     "size": 37035
+    },
+    "packs/ja-zh/hsk4.tsv": {
+     "sha": "3e170c3be8e2921fb0d6db593d24c42f641d719f",
+     "size": 76437
+    },
+    "packs/ja-zh/sentences/hsk1.tsv": {
+     "sha": "69197ec02e4dc2848b7681e34b8b9d990bbfab21",
+     "size": 26327
+    },
+    "packs/ja-zh/sentences/hsk2.tsv": {
+     "sha": "4742009a31ad10e89c9536f8d4c5997cf8a65d60",
+     "size": 27537
+    },
+    "packs/ja-zh/sentences/hsk3.tsv": {
+     "sha": "9eed5c62891c81cc88cd531c30a9d92a8d9d9eb8",
+     "size": 61002
+    },
+    "packs/ja-zh/sentences/hsk4.tsv": {
+     "sha": "6870c784f5f76707fc8158eee756285edd47c350",
+     "size": 140456
+    },
+    "packs/ko-zh/extra.txt": {
+     "sha": "fd1ac4ef5a77b6f15b18faf046d7231d656bc76c",
+     "size": 1713
+    },
+    "packs/ko-zh/strokes.json": {
+     "sha": "0e6f7f9b9f68df9eecf1a330e34e80a9197f9dce",
+     "size": 2618019
+    }
+   },
+   "words": 1192,
+   "units": 116,
+   "sentenceCount": 3576,
+   "size": 3020152
+  },
+  {
    "id": "ko-zh",
    "from": "ko",
    "to": "zh",
@@ -175,6 +263,87 @@
    "units": 116,
    "sentenceCount": 3576,
    "size": 2995999
+  },
+  {
+   "id": "ja-en",
+   "from": "ja",
+   "to": "en",
+   "order": 2,
+   "name": "英語",
+   "nativeName": "English",
+   "flag": "🇺🇸",
+   "speechLang": "en-US",
+   "script": "latin",
+   "hello": "Hello",
+   "levels": "A1~B2",
+   "articles": [
+    "the",
+    "a",
+    "an"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ja-en/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/ja-en/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/ja-en/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/ja-en/b2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ja-en/sentences/a1.tsv",
+    "packs/ja-en/sentences/a2.tsv",
+    "packs/ja-en/sentences/b1.tsv",
+    "packs/ja-en/sentences/b2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/ja-en/a1.tsv": {
+     "sha": "50bdd8283ea832039f3b47e9ccfe5fb0ac869e2c",
+     "size": 12860
+    },
+    "packs/ja-en/a2.tsv": {
+     "sha": "fbd6db36db77d49615a37ae63f148601bdf44f3c",
+     "size": 31313
+    },
+    "packs/ja-en/b1.tsv": {
+     "sha": "f2fc20d2139f7d9cced8931b5735e155b43035e2",
+     "size": 34195
+    },
+    "packs/ja-en/b2.tsv": {
+     "sha": "a8c9ce5e2c73c2a29eb22b823737e7e599ca2cac",
+     "size": 36943
+    },
+    "packs/ja-en/sentences/a1.tsv": {
+     "sha": "4f9febe3437e67fbeb52f60e3390b9945f8b1040",
+     "size": 9325
+    },
+    "packs/ja-en/sentences/a2.tsv": {
+     "sha": "8a6b9733b2e4a8868a1c909dbc1697196ba53c92",
+     "size": 22592
+    },
+    "packs/ja-en/sentences/b1.tsv": {
+     "sha": "73eea65417694d9ab85c67e6d8ecd29b7fcbf4eb",
+     "size": 24092
+    },
+    "packs/ja-en/sentences/b2.tsv": {
+     "sha": "aaf02106115dcf83108c931f629e4f9fee7a7766",
+     "size": 25590
+    }
+   },
+   "words": 1190,
+   "units": 122,
+   "sentenceCount": 2380,
+   "size": 196910
   },
   {
    "id": "ko-en",
