@@ -1134,6 +1134,90 @@
    "size": 176717
   },
   {
+   "id": "ja-es",
+   "from": "ja",
+   "to": "es",
+   "order": 6,
+   "name": "スペイン語",
+   "nativeName": "Español",
+   "flag": "🇪🇸",
+   "speechLang": "es-ES",
+   "script": "latin",
+   "hello": "Hola",
+   "levels": "A1~B2",
+   "articles": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/ja-es/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/ja-es/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/ja-es/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/ja-es/b2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/ja-es/sentences/a1.tsv",
+    "packs/ja-es/sentences/a2.tsv",
+    "packs/ja-es/sentences/b1.tsv",
+    "packs/ja-es/sentences/b2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/ja-es/a1.tsv": {
+     "sha": "1410aab5bbf4ee711b7f0b46db996f4582430606",
+     "size": 12904
+    },
+    "packs/ja-es/a2.tsv": {
+     "sha": "258d66bdfad7830c3c1773ad55dba593eda92441",
+     "size": 31149
+    },
+    "packs/ja-es/b1.tsv": {
+     "sha": "27937d36947ae522f6278fcddb4a837f035cf1a8",
+     "size": 35536
+    },
+    "packs/ja-es/b2.tsv": {
+     "sha": "6623c1332c44609ec84fdaf3da4adb2605a48af3",
+     "size": 36228
+    },
+    "packs/ja-es/sentences/a1.tsv": {
+     "sha": "7a731141cf5d187ee21e5f6066b6a0fa2ece8196",
+     "size": 9728
+    },
+    "packs/ja-es/sentences/a2.tsv": {
+     "sha": "7e8757bf94d1103447d2f3d81018c05a158c32bd",
+     "size": 23001
+    },
+    "packs/ja-es/sentences/b1.tsv": {
+     "sha": "c91fad172f54d31b8a75986ba2e84c154f665339",
+     "size": 25407
+    },
+    "packs/ja-es/sentences/b2.tsv": {
+     "sha": "db14a1b43609110f2e03bce53e3c00da5b587466",
+     "size": 25911
+    }
+   },
+   "words": 1185,
+   "units": 119,
+   "sentenceCount": 2370,
+   "size": 199864
+  },
+  {
    "id": "ko-es",
    "from": "ko",
    "to": "es",
