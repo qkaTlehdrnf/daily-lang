@@ -1,0 +1,343 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+Monday	Monday is a busy day.		Le lundi est une journée chargée.
+Tuesday	See you on Tuesday.		À mardi.
+Wednesday	Today is Wednesday.		Aujourd'hui, c'est mercredi.
+Thursday	Thursday is my favorite day.		Le jeudi est mon jour préféré.
+Friday	I am happy on Friday.		Je suis content le vendredi.
+Saturday	Are you free on Saturday?		Tu es libre samedi ?
+Sunday	The bank is closed on Sunday.		La banque est fermée le dimanche.
+birthday	Happy birthday to you!		Joyeux anniversaire !
+date	We have a date tonight.		Nous avons un rendez-vous ce soir.
+holiday	We go to the beach on holiday.		Nous allons à la plage en vacances.
+January	The new year starts in January.		La nouvelle année commence en janvier.
+February	My sister was born in February.		Ma petite sœur est née en février.
+March	It gets warm in March.		Il commence à faire doux en mars.
+April	I visit Japan in April.		Je vais au Japon en avril.
+May	May is a good month for travel.		Mai est un bon mois pour voyager.
+June	The wedding is in June.		Le mariage est en juin.
+July	We go to the sea in July.		Nous allons à la mer en juillet.
+August	August is the hottest month.		Août est le mois le plus chaud.
+September	School starts again in September.		L'école reprend en septembre.
+October	We moved here in October.		Nous avons emménagé ici en octobre.
+November	My exam is in November.		Mon examen est en novembre.
+December	Christmas is in December.		Noël est en décembre.
+color	This color is pretty.		Cette couleur est jolie.
+red	The apple is red.		La pomme est rouge.
+blue	I like blue shirts.		J'aime les chemises bleues.
+yellow	She wears a yellow dress.		Elle porte une robe jaune.
+green	I drink green tea.		Je bois du thé vert.
+black	He likes black coffee.		Il aime le café noir.
+white	I need a white shirt.		J'ai besoin d'une chemise blanche.
+brown	She has brown eyes.		Elle a les yeux marron.
+pink	My daughter loves pink.		Ma fille adore le rose.
+gray	He wears a gray coat.		Il porte un manteau gris.
+clothes	Her clothes are beautiful.		Ses vêtements sont beaux.
+shirt	He wears a white shirt.		Il porte une chemise blanche.
+pants	I bought black pants.		J'ai acheté un pantalon noir.
+dress	That dress is expensive.		Cette robe est chère.
+skirt	I like this blue skirt.		J'aime cette jupe bleue.
+shoes	My shoes are new.		Mes chaussures sont neuves.
+hat	This hat is cute.		Ce chapeau est mignon.
+coat	My coat is in the car.		Mon manteau est dans la voiture.
+jacket	This jacket is warm.		Cette veste est chaude.
+socks	These socks are too small.		Ces chaussettes sont trop petites.
+room	This hotel room is clean.		Cette chambre d'hôtel est propre.
+kitchen	The kitchen is big.		La cuisine est grande.
+bathroom	The bathroom is upstairs.		La salle de bain est à l'étage.
+bedroom	My bedroom is quiet.		Ma chambre est calme.
+door	Someone is at the door.		Quelqu'un est à la porte.
+window	The window is dirty.		La fenêtre est sale.
+table	We eat at this table.		Nous mangeons à cette table.
+chair	The chair is broken.		La chaise est cassée.
+bed	This bed is soft.		Ce lit est moelleux.
+sofa	We bought a new sofa.		Nous avons acheté un nouveau canapé.
+banana	Monkeys like bananas.		Les singes aiment les bananes.
+orange	This orange is sweet.		Cette orange est sucrée.
+grape	I like grape juice.		J'aime le jus de raisin.
+strawberry	Strawberries are red.		Les fraises sont rouges.
+watermelon	This watermelon is big.		Cette pastèque est grosse.
+tomato	Tomatoes are good for you.		Les tomates sont bonnes pour la santé.
+potato	Cut the potato, please.		Coupe la pomme de terre, s'il te plaît.
+carrot	My son does not like carrots.		Mon fils n'aime pas les carottes.
+onion	Onions make me cry.		Les oignons me font pleurer.
+vegetable	I buy vegetables at the market.		J'achète des légumes au marché.
+breakfast	Breakfast is ready.		Le petit-déjeuner est prêt.
+lunch	What did you eat for lunch?		Qu'est-ce que tu as mangé à midi ?
+dinner	My father cooks dinner.		Mon père prépare le dîner.
+egg	This egg is fresh.		Cet œuf est frais.
+milk	I put milk in my coffee.		Je mets du lait dans mon café.
+cheese	This cheese is from France.		Ce fromage vient de France.
+salt	Too much salt is bad.		Trop de sel, c'est mauvais.
+sugar	Do you take sugar in your tea?		Tu mets du sucre dans ton thé ?
+soup	I made chicken soup.		J'ai fait une soupe au poulet.
+cake	This cake is too sweet.		Ce gâteau est trop sucré.
+delicious	Thank you for the delicious dinner.		Merci pour ce délicieux dîner.
+sweet	I do not like sweet drinks.		Je n'aime pas les boissons sucrées.
+salty	I like salty snacks.		J'aime les snacks salés.
+spicy	Is this spicy?		C'est épicé ?
+cook	Can you cook rice?		Tu sais faire cuire du riz ?
+hungry	Are you hungry?		Tu as faim ?
+thirsty	The dog is thirsty.		Le chien a soif.
+menu	The menu is in English.		La carte est en anglais.
+order	I want to order a pizza.		Je veux commander une pizza.
+taste	I like the taste of coffee.		J'aime le goût du café.
+dog	The dog is very big.		Le chien est très grand.
+cat	Do you like cats?		Tu aimes les chats ?
+bird	The bird can fly.		L'oiseau sait voler.
+horse	I want to ride a horse.		Je veux monter à cheval.
+cow	There are cows on the farm.		Il y a des vaches à la ferme.
+pig	Pigs like mud.		Les cochons aiment la boue.
+chicken	The chicken is in the garden.		La poule est dans le jardin.
+rabbit	My sister has a rabbit.		Ma petite sœur a un lapin.
+mouse	My computer mouse is broken.		La souris de mon ordinateur est cassée.
+animal	Many animals live in the forest.		Beaucoup d'animaux vivent dans la forêt.
+tree	Birds live in the tree.		Des oiseaux vivent dans l'arbre.
+flower	These flowers smell nice.		Ces fleurs sentent bon.
+mountain	The mountain is very high.		La montagne est très haute.
+river	We walk by the river.		Nous marchons au bord de la rivière.
+sea	The sea is blue today.		La mer est bleue aujourd'hui.
+lake	We have a picnic by the lake.		Nous pique-niquons au bord du lac.
+sky	The sky is clear today.		Le ciel est dégagé aujourd'hui.
+star	The star is very bright.		L'étoile est très brillante.
+moon	There is a full moon.		C'est la pleine lune.
+beach	The beach is crowded in summer.		La plage est bondée en été.
+street	The street is busy.		La rue est animée.
+road	This road goes to the sea.		Cette route va jusqu'à la mer.
+bridge	The bridge is very long.		Le pont est très long.
+park	You can park here.		Vous pouvez vous garer ici.
+building	My office is in this building.		Mon bureau est dans ce bâtiment.
+market	The market opens early.		Le marché ouvre tôt.
+bank	I need to go to the bank.		Je dois aller à la banque.
+library	The library is quiet.		La bibliothèque est calme.
+museum	The museum is free on Sunday.		Le musée est gratuit le dimanche.
+airport	I will pick you up at the airport.		Je viendrai te chercher à l'aéroport.
+near	Is there a bank near here?		Il y a une banque près d'ici ?
+under	I found my phone under the bed.		J'ai trouvé mon téléphone sous le lit.
+on	Put the cup on the table.		Pose la tasse sur la table.
+in	I live in Seoul.		J'habite à Séoul.
+next to	Sit next to me.		Assieds-toi à côté de moi.
+behind	Who is behind you?		Qui est derrière toi ?
+in front of	There is a car in front of my house.		Il y a une voiture devant ma maison.
+between	Sit between us.		Assieds-toi entre nous.
+inside	Let's go inside.		Entrons.
+outside	It is cold outside.		Il fait froid dehors.
+job	What is your job?		Quel est ton métier ?
+nurse	The nurse is very kind.		L'infirmière est très gentille.
+police officer	My uncle is a police officer.		Mon oncle est policier.
+chef	I want to be a chef.		Je veux devenir chef.
+driver	My father is a good driver.		Mon père conduit bien.
+farmer	My grandfather was a farmer.		Mon grand-père était agriculteur.
+engineer	My brother is an engineer.		Mon frère est ingénieur.
+lawyer	Her father is a lawyer.		Son père est avocat.
+artist	The artist paints every day.		Le peintre peint tous les jours.
+singer	The singer has a beautiful voice.		Le chanteur a une belle voix.
+class	There are twenty students in my class.		Il y a vingt élèves dans ma classe.
+classroom	Please come to the classroom.		Venez dans la salle de classe, s'il vous plaît.
+homework	Did you finish your homework?		Tu as fini tes devoirs ?
+test	The test was easy.		Le contrôle était facile.
+question	That is a good question.		C'est une bonne question.
+answer	Please answer the phone.		Réponds au téléphone, s'il te plaît.
+word	What does this word mean?		Que veut dire ce mot ?
+sentence	The sentence is too long.		La phrase est trop longue.
+language	How many languages do you speak?		Combien de langues tu parles ?
+university	The university is very big.		L'université est très grande.
+open	The shop is open now.		Le magasin est ouvert maintenant.
+close	The bank closes at four.		La banque ferme à quatre heures.
+sit	Can I sit next to you?		Je peux m'asseoir à côté de toi ?
+stand	We stand in line.		Nous faisons la queue.
+walk	Let's walk together.		Marchons ensemble.
+run	Don't run in the classroom.		Ne courez pas dans la salle de classe.
+wait	I am waiting for the bus.		J'attends le bus.
+help	Thank you for your help.		Merci pour ton aide.
+give	I give my mother flowers.		J'offre des fleurs à ma mère.
+take	I take the bus to work.		Je prends le bus pour aller au travail.
+know	Do you know the way?		Tu connais le chemin ?
+think	What do you think?		Qu'est-ce que tu en penses ?
+understand	Do you understand English?		Tu comprends l'anglais ?
+remember	Remember to call me.		N'oublie pas de m'appeler.
+forget	I always forget his name.		J'oublie toujours son nom.
+learn	Children learn fast.		Les enfants apprennent vite.
+teach	Can you teach me?		Tu peux m'apprendre ?
+ask	Ask the teacher.		Demande au professeur.
+tell	Please tell me the truth.		Dis-moi la vérité, s'il te plaît.
+say	Say it again, please.		Répète, s'il te plaît.
+start	Let's start the class.		Commençons le cours.
+finish	Did you finish your dinner?		Tu as fini ton dîner ?
+stop	The rain stopped.		La pluie s'est arrêtée.
+try	I will try again.		Je vais réessayer.
+use	I use a computer at work.		J'utilise un ordinateur au travail.
+need	Do you need anything?		Tu as besoin de quelque chose ?
+find	Did you find your bag?		Tu as retrouvé ton sac ?
+lose	Our team did not lose.		Notre équipe n'a pas perdu.
+make	Let's make a cake.		Faisons un gâteau.
+put	I put milk in my tea.		Je mets du lait dans mon thé.
+sad	This movie is very sad.		Ce film est très triste.
+angry	Don't be angry.		Ne te fâche pas.
+afraid	Don't be afraid.		N'aie pas peur.
+excited	I am excited about the trip.		J'ai hâte de partir en voyage.
+bored	Are you bored?		Tu t'ennuies ?
+worried	Don't be worried.		Ne t'inquiète pas.
+surprised	She looks surprised.		Elle a l'air surprise.
+proud	My parents are proud of me.		Mes parents sont fiers de moi.
+lonely	He lives alone, but he is not lonely.		Il vit seul, mais il ne se sent pas seul.
+glad	I'm glad you came.		Je suis content que tu sois venu.
+tall	That building is tall.		Ce bâtiment est haut.
+short	The movie was short.		Le film était court.
+young	He looks young.		Il fait jeune.
+beautiful	She has a beautiful smile.		Elle a un beau sourire.
+kind	What kind of music do you like?		Quel genre de musique tu aimes ?
+funny	That is a funny story.		C'est une histoire drôle.
+smart	Dogs are smart animals.		Les chiens sont des animaux intelligents.
+quiet	He is a quiet person.		C'est quelqu'un de calme.
+strong	This coffee is strong.		Ce café est fort.
+friendly	He has a friendly face.		Il a un visage avenant.
+fast	Don't drive so fast.		Ne conduis pas si vite.
+slow	Please speak slowly.		Parlez lentement, s'il vous plaît.
+easy	English is not easy.		L'anglais, ce n'est pas facile.
+difficult	It is difficult to say.		C'est difficile à dire.
+long	It was a long day.		C'était une longue journée.
+high	Prices are high here.		Les prix sont élevés ici.
+low	He has a low voice.		Il a une voix grave.
+heavy	There was heavy rain yesterday.		Il a beaucoup plu hier.
+light	Turn on the light.		Allume la lumière.
+empty	The street is empty at night.		La rue est vide la nuit.
+full	I am full, thank you.		Je n'ai plus faim, merci.
+clean	I clean the kitchen every day.		Je nettoie la cuisine tous les jours.
+dirty	Wash your dirty hands.		Lave tes mains sales.
+early	You are early today.		Tu es en avance aujourd'hui.
+late	I went to bed late.		Je me suis couché tard.
+rich	I want to be rich.		Je veux être riche.
+poor	Poor dog! It is cold.		Pauvre chien ! Il fait froid.
+busy	The road is busy.		La route est très fréquentée.
+free	The museum is free.		Le musée est gratuit.
+different	Try a different color.		Essaie une autre couleur.
+hour	The train leaves in an hour.		Le train part dans une heure.
+minute	The bus comes in five minutes.		Le bus arrive dans cinq minutes.
+always	He is always late.		Il est toujours en retard.
+usually	What do you usually eat?		Qu'est-ce que tu manges d'habitude ?
+often	Do you often cook?		Tu cuisines souvent ?
+sometimes	Sometimes I feel tired.		Parfois, je suis fatigué.
+never	I have never been to Paris.		Je ne suis jamais allé à Paris.
+soon	The rain will stop soon.		La pluie va bientôt s'arrêter.
+again	Come again!		Revenez nous voir !
+already	It is already ten o'clock.		Il est déjà dix heures.
+price	The price is too high.		Le prix est trop élevé.
+sell	I want to sell my car.		Je veux vendre ma voiture.
+pay	I will pay for lunch.		Je vais payer le déjeuner.
+cash	Do you take cash?		Vous acceptez les espèces ?
+card	Here is my card.		Voici ma carte.
+customer	There are many customers today.		Il y a beaucoup de clients aujourd'hui.
+size	Do you have a bigger size?		Vous avez une taille au-dessus ?
+bag	My bag is very heavy.		Mon sac est très lourd.
+gift	I bought a gift for my mother.		J'ai acheté un cadeau pour ma mère.
+sale	The house is for sale.		La maison est à vendre.
+face	She has a round face.		Elle a un visage rond.
+nose	The dog has a black nose.		Le chien a le nez noir.
+mouth	Don't talk with your mouth full.		Ne parle pas la bouche pleine.
+ear	Rabbits have long ears.		Les lapins ont de longues oreilles.
+hair	I cut my hair.		Je me suis coupé les cheveux.
+arm	He has strong arms.		Il a des bras musclés.
+leg	A dog has four legs.		Un chien a quatre pattes.
+back	I'll be back soon.		Je reviens bientôt.
+tooth	Brush your teeth.		Brosse-toi les dents.
+heart	She has a kind heart.		Elle a bon cœur.
+headache	Do you have medicine for a headache?		Vous avez un médicament contre le mal de tête ?
+fever	My fever is gone.		Ma fièvre est tombée.
+cough	He coughs at night.		Il tousse la nuit.
+pain	The pain is getting worse.		La douleur empire.
+hurt	Did you hurt your hand?		Tu t'es fait mal à la main ?
+rest	Let's rest here.		Reposons-nous ici.
+dentist	The dentist checked my teeth.		Le dentiste a examiné mes dents.
+stomach	Don't swim on a full stomach.		Ne nage pas le ventre plein.
+better	This is better than that.		Celui-ci est mieux que celui-là.
+cold medicine	Take this cold medicine.		Prends ce médicament contre le rhume.
+game	Did you watch the game?		Tu as regardé le match ?
+soccer	Soccer is popular in Korea.		Le football est populaire en Corée.
+swim	I swim in the sea in summer.		Je nage dans la mer en été.
+dance	She dances very well.		Elle danse très bien.
+sing	Can you sing this song?		Tu sais chanter cette chanson ?
+song	Let's sing a song together.		Chantons une chanson ensemble.
+draw	Can you draw a cat?		Tu sais dessiner un chat ?
+picture	This picture is beautiful.		Ce tableau est beau.
+hobby	What is your hobby?		Quel est ton passe-temps ?
+party	Thank you for the party.		Merci pour la fête.
+wash	Wash your hands first.		Lave-toi d'abord les mains.
+dish	This dish is from Italy.		Ce plat vient d'Italie.
+laundry	The laundry is dry now.		Le linge est sec maintenant.
+trash	Don't throw trash on the street.		Ne jette pas de déchets dans la rue.
+garden	We grow tomatoes in the garden.		Nous cultivons des tomates dans le jardin.
+key	I lost my car key.		J'ai perdu la clé de ma voiture.
+box	This box is heavy.		Cette boîte est lourde.
+cup	This cup is dirty.		Cette tasse est sale.
+bottle	The bottle is empty.		La bouteille est vide.
+umbrella	I forgot my umbrella.		J'ai oublié mon parapluie.
+get up	What time do you get up?		Tu te lèves à quelle heure ?
+wake up	Wake up! It's late.		Réveille-toi ! Il est tard.
+shower	The shower is cold.		La douche est froide.
+brush	Brush your hair.		Brosse-toi les cheveux.
+wear	What should I wear today?		Qu'est-ce que je mets aujourd'hui ?
+leave	Don't leave your bag here.		Ne laisse pas ton sac ici.
+arrive	When did you arrive?		Tu es arrivé quand ?
+return	Please return the book.		Rends le livre, s'il te plaît.
+call	Call a doctor!		Appelez un médecin !
+send	Please send me the photo.		Envoie-moi la photo, s'il te plaît.
+eleven	My son is eleven.		Mon fils a onze ans.
+twelve	We eat lunch at twelve.		Nous déjeunons à midi.
+twenty	It costs twenty dollars.		Ça coûte vingt dollars.
+thirty	My mother is fifty, not thirty.		Ma mère a cinquante ans, pas trente.
+hundred	It costs one hundred dollars.		Ça coûte cent dollars.
+thousand	This bag is a thousand dollars.		Ce sac coûte mille dollars.
+first	Turn left at the first street.		Tournez à gauche à la première rue.
+last	I saw him last week.		Je l'ai vu la semaine dernière.
+half	It is half past three.		Il est trois heures et demie.
+many	How many people are coming?		Combien de personnes viennent ?
+much	Thank you so much.		Merci beaucoup.
+a lot	She studies a lot.		Elle étudie beaucoup.
+little	My little sister is five.		Ma petite sœur a cinq ans.
+some	Some people like rain.		Certaines personnes aiment la pluie.
+every	Every student has a book.		Chaque élève a un livre.
+all	I ate it all.		J'ai tout mangé.
+only	It is only five dollars.		Ça coûte seulement cinq dollars.
+too	I like it too.		Moi aussi, j'aime ça.
+enough	Is that enough?		Ça suffit ?
+more	Please speak more slowly.		Parlez plus lentement, s'il vous plaît.
+message	Can I leave a message?		Je peux laisser un message ?
+email	Check your email.		Vérifie tes e-mails.
+letter	The letter A is the first letter.		La lettre A est la première lettre.
+number	Seven is my lucky number.		Sept est mon chiffre porte-bonheur.
+address	I wrote the address on the box.		J'ai écrit l'adresse sur la boîte.
+news	I have good news.		J'ai une bonne nouvelle.
+story	It is a true story.		C'est une histoire vraie.
+idea	I have no idea.		Je n'en ai aucune idée.
+problem	We have a big problem.		Nous avons un gros problème.
+mistake	Everyone makes mistakes.		Tout le monde fait des erreurs.
+trip	We are planning a trip to Jeju.		Nous préparons un voyage à Jeju.
+passport	Can I see your passport?		Je peux voir votre passeport ?
+map	I need a map of the city.		J'ai besoin d'un plan de la ville.
+suitcase	Pack your suitcase tonight.		Fais ta valise ce soir.
+visit	Visit us again!		Revenez nous voir !
+stay	How long will you stay?		Combien de temps tu vas rester ?
+reservation	Can I make a reservation?		Je peux faire une réservation ?
+foreign	Many foreign people visit Seoul.		Beaucoup d'étrangers visitent Séoul.
+abroad	She lives abroad.		Elle vit à l'étranger.
+tourist	I am a tourist.		Je suis touriste.
+bicycle	My bicycle is red.		Mon vélo est rouge.
+taxi	The taxi is waiting.		Le taxi attend.
+subway	The subway is fast.		Le métro est rapide.
+ship	The ship is very big.		Le navire est très grand.
+drive	I drive to work.		Je vais au travail en voiture.
+ride	Can I ride with you?		Je peux monter avec toi ?
+stop sign	There is a stop sign on the corner.		Il y a un panneau stop au coin.
+corner	The cafe is on the corner.		Le café est au coin de la rue.
+straight	She has straight hair.		Elle a les cheveux raides.
+traffic	The traffic light is red.		Le feu est rouge.
+look	You look tired.		Tu as l'air fatigué.
+watch	My watch is new.		Ma montre est neuve.
+listen	I listen to music every day.		J'écoute de la musique tous les jours.
+feel	How do you feel?		Comment tu te sens ?
+smell	I smell coffee.		Ça sent le café.
+touch	Can I touch your dog?		Je peux caresser ton chien ?
+smile	Smile for the camera!		Souriez pour la photo !
+laugh	Don't laugh at me.		Ne te moque pas de moi.
+cry	Don't cry.		Ne pleure pas.
+sleepy	The baby looks sleepy.		Le bébé a l'air d'avoir sommeil.
