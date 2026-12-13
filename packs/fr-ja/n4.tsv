@@ -1,0 +1,568 @@
+# N4 · japonais (fr) — scripts/build-pairs.mjs 가 packs/ko-ja/n4.tsv + trans/ja/fr/n4.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Jours et moments 📅
+月曜日	げつようび	lundi	月曜日 に 会議 が あります。	げつようび に かいぎ が あります。	J'ai une réunion lundi.
+火曜日	かようび	mardi	火曜日 は 休み です。	かようび は やすみ です。	Le mardi, c'est mon jour de repos.
+水曜日	すいようび	mercredi	水曜日 に テスト が あります。	すいようび に テスト が あります。	J'ai un examen mercredi.
+木曜日	もくようび	jeudi	木曜日 に 友達 と 会います。	もくようび に ともだち と あいます。	Je vois un ami jeudi.
+金曜日	きんようび	vendredi	金曜日 の 夜 は 楽しい です。	きんようび の よる は たのしい です。	Le vendredi soir, c'est sympa.
+土曜日	どようび	samedi	土曜日 は 家 に います。	どようび は いえ に います。	Le samedi, je reste à la maison.
+日曜日	にちようび	dimanche	日曜日 は 何 を します か。	にちようび は なに を します か。	Qu'est-ce que tu fais dimanche ?
+先週	せんしゅう	la semaine dernière	先週 京都 へ 行きました。	せんしゅう きょうと へ いきました。	La semaine dernière, je suis allé à Kyoto.
+今週	こんしゅう	cette semaine	今週 は 忙しい です。	こんしゅう は いそがしい です。	Je suis occupé cette semaine.
+来週	らいしゅう	la semaine prochaine	来週 テスト が あります。	らいしゅう テスト が あります。	J'ai un examen la semaine prochaine.
+## Le temps 2 🕰️
+先月	せんげつ	le mois dernier	先月 引っ越しました。	せんげつ ひっこしました。	J'ai déménagé le mois dernier.
+今月	こんげつ	ce mois-ci	今月 は お金 が ありません。	こんげつ は おかね が ありません。	Je n'ai pas d'argent ce mois-ci.
+来月	らいげつ	le mois prochain	来月 日本 へ 行きます。	らいげつ にほん へ いきます。	Je vais au Japon le mois prochain.
+去年	きょねん	l'année dernière	去年 結婚しました。	きょねん けっこんしました。	Je me suis marié l'année dernière.
+今年	ことし	cette année	今年 二十 歳 に なります。	ことし はたち に なります。	J'aurai vingt ans cette année.
+午前	ごぜん	matin (a.m.)	午前 九時 に 始まります。	ごぜん くじ に はじまります。	Ça commence à neuf heures du matin.
+午後	ごご	après-midi (p.m.)	午後 は 暇 です。	ごご は ひま です。	Je suis libre l'après-midi.
+昼	ひる	midi, journée	昼 に 何 を 食べました か。	ひる に なに を たべました か。	Qu'as-tu mangé à midi ?
+晩	ばん	soir	晩 ご飯 を 作ります。	ばん ごはん を つくります。	Je prépare le dîner.
+半	はん	demi	三時 半 に 会いましょう。	さんじ はん に あいましょう。	Retrouvons-nous à trois heures et demie.
+## Nombres et compter 🔢
+百	ひゃく	cent	百 円 です。	ひゃく えん です。	Ça fait cent yens.
+千	せん	mille	千 円 で 買いました。	せん えん で かいました。	Je l'ai acheté mille yens.
+万	まん	dix mille	一 万 円 です。	いち まん えん です。	Ça fait dix mille yens.
+円	えん	yen	この 本 は 五百 円 です。	この ほん は ごひゃく えん です。	Ce livre coûte cinq cents yens.
+一つ	ひとつ	un (objet)	りんご を 一つ ください。	りんご を ひとつ ください。	Une pomme, s'il vous plaît.
+二つ	ふたつ	deux (objets)	ケーキ を 二つ 買いました。	ケーキ を ふたつ かいました。	J'ai acheté deux gâteaux.
+三つ	みっつ	trois (objets)	卵 を 三つ 使います。	たまご を みっつ つかいます。	J'utilise trois œufs.
+一人	ひとり	une personne, seul	一人 で 旅行 します。	ひとり で りょこう します。	Je voyage seul.
+二人	ふたり	deux personnes	二人 で 映画 を 見ました。	ふたり で えいが を みました。	Nous avons vu un film à deux.
+全部	ぜんぶ	tout	全部 で いくら です か。	ぜんぶ で いくら です か。	Ça fait combien en tout ?
+## Nourriture 2 🍱
+卵	たまご	œuf	卵 を 二つ 食べます。	たまご を ふたつ たべます。	Je mange deux œufs.
+野菜	やさい	légumes	野菜 を たくさん 食べて ください。	やさい を たくさん たべて ください。	Mangez beaucoup de légumes, s'il vous plaît.
+果物	くだもの	fruit	果物 が 好き です。	くだもの が すき です。	J'aime les fruits.
+牛乳	ぎゅうにゅう	lait	牛乳 を 飲みます。	ぎゅうにゅう を のみます。	Je bois du lait.
+お酒	おさけ	alcool, saké	お酒 は 飲みません。	おさけ は のみません。	Je ne bois pas d'alcool.
+ビール	ビール	bière	ビール を 一つ ください。	ビール を ひとつ ください。	Une bière, s'il vous plaît.
+砂糖	さとう	sucre	砂糖 を 入れます か。	さとう を いれます か。	Vous mettez du sucre ?
+塩	しお	sel	塩 を 取って ください。	しお を とって ください。	Passe-moi le sel, s'il te plaît.
+お弁当	おべんとう	bento, panier-repas	母 が お弁当 を 作りました。	はは が おべんとう を つくりました。	Ma mère m'a préparé un bento.
+朝ご飯	あさごはん	petit-déjeuner	朝ご飯 を 食べました か。	あさごはん を たべました か。	Tu as pris ton petit-déjeuner ?
+## Nourriture 3 🍜
+昼ご飯	ひるごはん	déjeuner	昼ご飯 を 一緒に 食べましょう。	ひるごはん を いっしょに たべましょう。	Déjeunons ensemble.
+晩ご飯	ばんごはん	dîner	晩ご飯 は 七時 です。	ばんごはん は しちじ です。	Le dîner est à sept heures.
+ラーメン	ラーメン	ramen	ラーメン が 大好き です。	ラーメン が だいすき です。	J'adore les ramen.
+寿司	すし	sushi	寿司 を 食べに 行きましょう。	すし を たべに いきましょう。	Allons manger des sushis.
+おいしい	おいしい	délicieux	この ケーキ は おいしい です。	この ケーキ は おいしい です。	Ce gâteau est délicieux.
+まずい	まずい	mauvais (goût)	この コーヒー は まずい です。	この コーヒー は まずい です。	Ce café est mauvais.
+甘い	あまい	sucré	この お菓子 は 甘い です。	この おかし は あまい です。	Ce gâteau est sucré.
+辛い	からい	épicé	キムチ は 辛い です。	キムチ は からい です。	Le kimchi est épicé.
+お菓子	おかし	friandises, gâteaux	子ども は お菓子 が 好き です。	こども は おかし が すき です。	Les enfants aiment les friandises.
+作る	つくる	faire, fabriquer	料理 を 作る の が 好き です。	りょうり を つくる の が すき です。	J'aime faire la cuisine.
+## La maison 2 🏠
+部屋	へや	chambre, pièce	私 の 部屋 は 小さい です。	わたし の へや は ちいさい です。	Ma chambre est petite.
+台所	だいどころ	cuisine (pièce)	母 は 台所 に います。	はは は だいどころ に います。	Ma mère est dans la cuisine.
+お風呂	おふろ	bain	お風呂 に 入ります。	おふろ に はいります。	Je prends un bain.
+トイレ	トイレ	toilettes	トイレ は どこ です か。	トイレ は どこ です か。	Où sont les toilettes ?
+窓	まど	fenêtre	窓 を 開けて ください。	まど を あけて ください。	Ouvrez la fenêtre, s'il vous plaît.
+ドア	ドア	porte	ドア を 閉めて ください。	ドア を しめて ください。	Fermez la porte, s'il vous plaît.
+机	つくえ	bureau (meuble)	机 の 上 に 本 が あります。	つくえ の うえ に ほん が あります。	Il y a un livre sur le bureau.
+椅子	いす	chaise	椅子 に 座って ください。	いす に すわって ください。	Asseyez-vous sur la chaise, s'il vous plaît.
+ベッド	ベッド	lit	ベッド で 寝ます。	ベッド で ねます。	Je dors dans un lit.
+冷蔵庫	れいぞうこ	réfrigérateur	冷蔵庫 に 牛乳 が あります。	れいぞうこ に ぎゅうにゅう が あります。	Il y a du lait dans le frigo.
+## La maison 3 🛋️
+テレビ	テレビ	télévision	テレビ を 見ます。	テレビ を みます。	Je regarde la télé.
+時計	とけい	montre, horloge	時計 を 見て ください。	とけい を みて ください。	Regardez l'horloge, s'il vous plaît.
+鍵	かぎ	clé	鍵 を なくしました。	かぎ を なくしました。	J'ai perdu ma clé.
+庭	にわ	jardin	庭 に 花 が あります。	にわ に はな が あります。	Il y a des fleurs dans le jardin.
+階段	かいだん	escalier	階段 で 上がります。	かいだん で あがります。	Je monte par l'escalier.
+電気	でんき	lumière, électricité	電気 を つけて ください。	でんき を つけて ください。	Allumez la lumière, s'il vous plaît.
+壁	かべ	mur	壁 に 絵 が あります。	かべ に え が あります。	Il y a un tableau au mur.
+床	ゆか	sol, plancher	床 に 座ります。	ゆか に すわります。	Je m'assois par terre.
+棚	たな	étagère	本 は 棚 に あります。	ほん は たな に あります。	Les livres sont sur l'étagère.
+箱	はこ	boîte	箱 の 中 に 何 が あります か。	はこ の なか に なに が あります か。	Qu'y a-t-il dans la boîte ?
+## Position 📍
+上	うえ	dessus, en haut	机 の 上 に ペン が あります。	つくえ の うえ に ペン が あります。	Il y a un stylo sur le bureau.
+下	した	dessous, en bas	椅子 の 下 に 猫 が います。	いす の した に ねこ が います。	Il y a un chat sous la chaise.
+中	なか	dedans, intérieur	かばん の 中 に 財布 が あります。	かばん の なか に さいふ が あります。	Il y a un portefeuille dans le sac.
+外	そと	dehors, extérieur	外 は 寒い です。	そと は さむい です。	Il fait froid dehors.
+前	まえ	devant, avant	駅 の 前 で 会いましょう。	えき の まえ で あいましょう。	Retrouvons-nous devant la gare.
+後ろ	うしろ	derrière	後ろ に 誰 か います。	うしろ に だれ か います。	Il y a quelqu'un derrière.
+隣	となり	à côté, voisin	隣 の 人 は 親切 です。	となり の ひと は しんせつ です。	Mon voisin est gentil.
+近く	ちかく	près, environs	近く に コンビニ が あります。	ちかく に コンビニ が あります。	Il y a une supérette tout près.
+間	あいだ	entre, pendant	銀行 と 郵便局 の 間 に あります。	ぎんこう と ゆうびんきょく の あいだ に あります。	C'est entre la banque et la poste.
+向こう	むこう	de l'autre côté, là-bas	向こう に 公園 が あります。	むこう に こうえん が あります。	Il y a un parc là-bas.
+## Lieux 2 🏙️
+銀行	ぎんこう	banque	銀行 は 三時 まで です。	ぎんこう は さんじ まで です。	La banque ferme à trois heures.
+郵便局	ゆうびんきょく	poste	郵便局 で 切手 を 買います。	ゆうびんきょく で きって を かいます。	J'achète des timbres à la poste.
+図書館	としょかん	bibliothèque	図書館 で 勉強 します。	としょかん で べんきょう します。	J'étudie à la bibliothèque.
+公園	こうえん	parc	公園 を 散歩 します。	こうえん を さんぽ します。	Je me promène dans le parc.
+デパート	デパート	grand magasin	デパート で 服 を 買いました。	デパート で ふく を かいました。	J'ai acheté des vêtements au grand magasin.
+コンビニ	コンビニ	supérette	コンビニ は 二十四 時間 です。	コンビニ は にじゅうよ じかん です。	La supérette est ouverte 24 heures sur 24.
+空港	くうこう	aéroport	空港 まで バス で 行きます。	くうこう まで バス で いきます。	Je vais à l'aéroport en bus.
+大学	だいがく	université	兄 は 大学 の 学生 です。	あに は だいがく の がくせい です。	Mon grand frère est étudiant à l'université.
+教室	きょうしつ	salle de classe	教室 に 学生 が います。	きょうしつ に がくせい が います。	Il y a des élèves dans la classe.
+喫茶店	きっさてん	café (établissement)	喫茶店 で コーヒー を 飲みます。	きっさてん で コーヒー を のみます。	Je bois un café au café.
+## Lieux 3 🗺️
+道	みち	chemin, rue	道 を 教えて ください。	みち を おしえて ください。	Indiquez-moi le chemin, s'il vous plaît.
+橋	はし	pont	橋 を 渡ります。	はし を わたります。	Je traverse le pont.
+交差点	こうさてん	carrefour	次 の 交差点 を 右 です。	つぎ の こうさてん を みぎ です。	C'est à droite au prochain carrefour.
+入口	いりぐち	entrée	入口 は あちら です。	いりぐち は あちら です。	L'entrée est par là.
+出口	でぐち	sortie	出口 は どこ です か。	でぐち は どこ です か。	Où est la sortie ?
+建物	たてもの	bâtiment	あの 建物 は 新しい です。	あの たてもの は あたらしい です。	Ce bâtiment est neuf.
+海	うみ	mer	夏 に 海 へ 行きます。	なつ に うみ へ いきます。	En été, je vais à la mer.
+山	やま	montagne	山 に 登ります。	やま に のぼります。	Je fais de la montagne.
+川	かわ	rivière	川 で 泳ぎます。	かわ で およぎます。	Je nage dans la rivière.
+池	いけ	étang	池 に 魚 が います。	いけ に さかな が います。	Il y a des poissons dans l'étang.
+## Verbes de base 2 🏃
+起きる	おきる	se lever	毎朝 六時 に 起きる。	まいあさ ろくじ に おきる。	Je me lève à six heures tous les matins.
+帰る	かえる	rentrer	もう 家 に 帰る。	もう いえ に かえる。	Je rentre à la maison.
+待つ	まつ	attendre	ここ で 待つ よ。	ここ で まつ よ。	Je t'attends ici.
+入る	はいる	entrer	部屋 に 入る。	へや に はいる。	J'entre dans la pièce.
+出る	でる	sortir, partir	家 を 出る 時間 です。	いえ を でる じかん です。	C'est l'heure de sortir de la maison.
+乗る	のる	monter (dans un véhicule)	バス に 乗る。	バス に のる。	Je prends le bus.
+降りる	おりる	descendre (d'un véhicule)	次 の 駅 で 降りる。	つぎ の えき で おりる。	Je descends à la prochaine gare.
+歩く	あるく	marcher	駅 まで 歩く。	えき まで あるく。	Je marche jusqu'à la gare.
+走る	はしる	courir	公園 を 走る。	こうえん を はしる。	Je cours dans le parc.
+泳ぐ	およぐ	nager	海 で 泳ぐ の が 好き です。	うみ で およぐ の が すき です。	J'aime nager dans la mer.
+## Verbes de base 3 ✋
+座る	すわる	s'asseoir	ここ に 座る。	ここ に すわる。	Je m'assois ici.
+立つ	たつ	se lever, être debout	立つ の が つらい です。	たつ の が つらい です。	J'ai du mal à rester debout.
+開ける	あける	ouvrir	窓 を 開ける。	まど を あける。	J'ouvre la fenêtre.
+閉める	しめる	fermer	ドア を 閉める。	ドア を しめる。	Je ferme la porte.
+つける	つける	allumer	電気 を つける。	でんき を つける。	J'allume la lumière.
+消す	けす	éteindre, effacer	テレビ を 消す。	テレビ を けす。	J'éteins la télé.
+貸す	かす	prêter	ペン を 貸す よ。	ペン を かす よ。	Je te prête un stylo.
+借りる	かりる	emprunter	本 を 借りる。	ほん を かりる。	J'emprunte un livre.
+教える	おしえる	enseigner, indiquer	英語 を 教える。	えいご を おしえる。	J'enseigne l'anglais.
+習う	ならう	apprendre (avec quelqu'un)	ピアノ を 習う。	ピアノ を ならう。	J'apprends le piano.
+## Verbes de base 4 🗝️
+覚える	おぼえる	retenir, apprendre par cœur	言葉 を 覚える。	ことば を おぼえる。	J'apprends des mots par cœur.
+忘れる	わすれる	oublier	宿題 を 忘れる な。	しゅくだい を わすれる な。	N'oublie pas tes devoirs.
+分かる	わかる	comprendre	日本語 が 分かる。	にほんご が わかる。	Je comprends le japonais.
+知る	しる	connaître, savoir	その 人 を 知る 人 は いません。	その ひと を しる ひと は いません。	Personne ne connaît cette personne.
+思う	おもう	penser	いい と 思う。	いい と おもう。	Je pense que c'est bien.
+言う	いう	dire	本当 の こと を 言う。	ほんとう の こと を いう。	Je dis la vérité.
+始める	はじめる	commencer	仕事 を 始める。	しごと を はじめる。	Je commence le travail.
+終わる	おわる	finir	授業 が 終わる。	じゅぎょう が おわる。	Le cours se termine.
+使う	つかう	utiliser	パソコン を 使う。	パソコン を つかう。	J'utilise l'ordinateur.
+住む	すむ	habiter	東京 に 住む。	とうきょう に すむ。	J'habite à Tokyo.
+## Verbes de base 5 📦
+持つ	もつ	tenir, avoir	かばん を 持つ。	かばん を もつ。	Je porte un sac.
+取る	とる	prendre	塩 を 取る。	しお を とる。	Je prends le sel.
+置く	おく	poser, mettre	ここ に 置く。	ここ に おく。	Je le pose ici.
+売る	うる	vendre	古い 車 を 売る。	ふるい くるま を うる。	Je vends ma vieille voiture.
+払う	はらう	payer	お金 を 払う。	おかね を はらう。	Je paie.
+送る	おくる	envoyer	手紙 を 送る。	てがみ を おくる。	J'envoie une lettre.
+もらう	もらう	recevoir	プレゼント を もらう。	プレゼント を もらう。	Je reçois un cadeau.
+あげる	あげる	donner	花 を あげる。	はな を あげる。	Je donne des fleurs.
+洗う	あらう	laver	手 を 洗う。	て を あらう。	Je me lave les mains.
+着る	きる	mettre (un vêtement)	コート を 着る。	コート を きる。	Je mets mon manteau.
+## Verbes de base 6 🎒
+脱ぐ	ぬぐ	enlever (un vêtement)	靴 を 脱ぐ。	くつ を ぬぐ。	J'enlève mes chaussures.
+履く	はく	mettre (chaussures, pantalon)	靴 を 履く。	くつ を はく。	Je mets mes chaussures.
+かぶる	かぶる	mettre (sur la tête)	帽子 を かぶる。	ぼうし を かぶる。	Je mets un chapeau.
+呼ぶ	よぶ	appeler	タクシー を 呼ぶ。	タクシー を よぶ。	J'appelle un taxi.
+答える	こたえる	répondre	質問 に 答える。	しつもん に こたえる。	Je réponds à la question.
+聞こえる	きこえる	s'entendre	音 が 聞こえる。	おと が きこえる。	J'entends un bruit.
+見える	みえる	se voir, être visible	山 が 見える。	やま が みえる。	On voit la montagne.
+並ぶ	ならぶ	faire la queue	店 の 前 に 並ぶ。	みせ の まえ に ならぶ。	Je fais la queue devant le magasin.
+曲がる	まがる	tourner	右 に 曲がる。	みぎ に まがる。	Je tourne à droite.
+渡る	わたる	traverser	道 を 渡る。	みち を わたる。	Je traverse la rue.
+## Verbes de base 7 🌙
+休む	やすむ	se reposer, s'absenter	少し 休む。	すこし やすむ。	Je me repose un peu.
+働く	はたらく	travailler	銀行 で 働く。	ぎんこう で はたらく。	Je travaille dans une banque.
+死ぬ	しぬ	mourir	花 が 死ぬ。	はな が しぬ。	La fleur meurt.
+生まれる	うまれる	naître	赤ちゃん が 生まれる。	あかちゃん が うまれる。	Un bébé naît.
+結婚する	けっこんする	se marier	来年 結婚する。	らいねん けっこんする。	Je me marie l'année prochaine.
+散歩する	さんぽする	se promener	犬 と 散歩する。	いぬ と さんぽする。	Je me promène avec le chien.
+掃除する	そうじする	faire le ménage	部屋 を 掃除する。	へや を そうじする。	Je fais le ménage dans la chambre.
+洗濯する	せんたくする	faire la lessive	服 を 洗濯する。	ふく を せんたくする。	Je lave les vêtements.
+練習する	れんしゅうする	s'entraîner	ピアノ を 練習する。	ピアノ を れんしゅうする。	Je m'entraîne au piano.
+質問する	しつもんする	poser une question	先生 に 質問する。	せんせい に しつもんする。	Je pose une question au professeur.
+## Adjectifs 2 🌈
+広い	ひろい	spacieux, large	この 部屋 は 広い です。	この へや は ひろい です。	Cette pièce est spacieuse.
+狭い	せまい	étroit, petit	私 の 部屋 は 狭い です。	わたし の へや は せまい です。	Ma chambre est petite.
+長い	ながい	long	髪 が 長い です。	かみ が ながい です。	Elle a les cheveux longs.
+短い	みじかい	court	夏休み は 短い です。	なつやすみ は みじかい です。	Les vacances d'été sont courtes.
+重い	おもい	lourd	この かばん は 重い です。	この かばん は おもい です。	Ce sac est lourd.
+軽い	かるい	léger	この パソコン は 軽い です。	この パソコン は かるい です。	Cet ordinateur est léger.
+近い	ちかい	proche	駅 は 近い です。	えき は ちかい です。	La gare est proche.
+早い	はやい	tôt	朝 が 早い です。	あさ が はやい です。	Je me lève tôt le matin.
+遅い	おそい	tard, lent	もう 遅い です。	もう おそい です。	Il est déjà tard.
+## Adjectifs 3 ☀️
+明るい	あかるい	clair, gai	部屋 が 明るい です。	へや が あかるい です。	La pièce est claire.
+暗い	くらい	sombre	外 は もう 暗い です。	そと は もう くらい です。	Il fait déjà nuit dehors.
+強い	つよい	fort	風 が 強い です。	かぜ が つよい です。	Le vent est fort.
+弱い	よわい	faible	私 は お酒 に 弱い です。	わたし は おさけ に よわい です。	Je ne tiens pas l'alcool.
+多い	おおい	nombreux, beaucoup	人 が 多い です。	ひと が おおい です。	Il y a beaucoup de monde.
+少ない	すくない	peu nombreux	お金 が 少ない です。	おかね が すくない です。	J'ai peu d'argent.
+冷たい	つめたい	froid (au toucher)	水 が 冷たい です。	みず が つめたい です。	L'eau est froide.
+熱い	あつい	chaud, brûlant	お茶 が 熱い です。	おちゃ が あつい です。	Le thé est brûlant.
+涼しい	すずしい	frais	今日 は 涼しい です。	きょう は すずしい です。	Il fait frais aujourd'hui.
+難しい	むずかしい	difficile	漢字 は 難しい です。	かんじ は むずかしい です。	Les kanji sont difficiles.
+## Adjectifs 4 😊
+優しい	やさしい	gentil, doux	母 は 優しい です。	はは は やさしい です。	Ma mère est gentille.
+忙しい	いそがしい	occupé	今日 は 忙しい です。	きょう は いそがしい です。	Je suis occupé aujourd'hui.
+面白い	おもしろい	intéressant, drôle	この 本 は 面白い です。	この ほん は おもしろい です。	Ce livre est intéressant.
+つまらない	つまらない	ennuyeux	授業 が つまらない です。	じゅぎょう が つまらない です。	Le cours est ennuyeux.
+若い	わかい	jeune	先生 は 若い です。	せんせい は わかい です。	Le professeur est jeune.
+可愛い	かわいい	mignon	この 猫 は 可愛い です。	この ねこ は かわいい です。	Ce chat est mignon.
+危ない	あぶない	dangereux	ここ は 危ない です。	ここ は あぶない です。	C'est dangereux ici.
+汚い	きたない	sale	部屋 が 汚い です。	へや が きたない です。	La chambre est sale.
+うるさい	うるさい	bruyant	隣 の 部屋 が うるさい です。	となり の へや が うるさい です。	La chambre d'à côté est bruyante.
+## Adjectifs en -na 🌸
+静か	しずか	calme	図書館 は 静か です。	としょかん は しずか です。	La bibliothèque est calme.
+にぎやか	にぎやか	animé	駅 の 前 は にぎやか です。	えき の まえ は にぎやか です。	C'est animé devant la gare.
+きれい	きれい	joli, propre	この 花 は きれい です。	この はな は きれい です。	Cette fleur est jolie.
+有名	ゆうめい	célèbre	この 店 は 有名 です。	この みせ は ゆうめい です。	Ce magasin est célèbre.
+親切	しんせつ	aimable	駅員 さん は 親切 です。	えきいん さん は しんせつ です。	L'employé de la gare est aimable.
+便利	べんり	pratique	スマホ は 便利 です。	スマホ は べんり です。	Le smartphone, c'est pratique.
+暇	ひま	libre (sans occupation)	今日 は 暇 です。	きょう は ひま です。	Je suis libre aujourd'hui.
+大切	たいせつ	précieux, important	家族 は 大切 です。	かぞく は たいせつ です。	La famille, c'est important.
+上手	じょうず	doué	彼女 は 歌 が 上手 です。	かのじょ は うた が じょうず です。	Elle chante bien.
+下手	へた	maladroit, pas doué	私 は 料理 が 下手 です。	わたし は りょうり が へた です。	Je ne suis pas doué en cuisine.
+## Adjectifs en -na 2 💫
+嫌い	きらい	détester	私 は 虫 が 嫌い です。	わたし は むし が きらい です。	Je déteste les insectes.
+大好き	だいすき	adorer	猫 が 大好き です。	ねこ が だいすき です。	J'adore les chats.
+簡単	かんたん	facile, simple	この 問題 は 簡単 です。	この もんだい は かんたん です。	Cette question est facile.
+大丈夫	だいじょうぶ	ça va, pas de problème	私 は 大丈夫 です。	わたし は だいじょうぶ です。	Je vais bien.
+大変	たいへん	dur, terrible	仕事 が 大変 です。	しごと が たいへん です。	Le travail est dur.
+同じ	おなじ	même, identique	私 たち は 同じ 年 です。	わたし たち は おなじ とし です。	Nous avons le même âge.
+色々	いろいろ	divers	色々 な 国 へ 行きました。	いろいろ な くに へ いきました。	Je suis allé dans divers pays.
+特別	とくべつ	spécial	今日 は 特別 な 日 です。	きょう は とくべつ な ひ です。	Aujourd'hui est un jour spécial.
+丈夫	じょうぶ	solide, robuste	この かばん は 丈夫 です。	この かばん は じょうぶ です。	Ce sac est solide.
+残念	ざんねん	dommage	それ は 残念 です。	それ は ざんねん です。	C'est dommage.
+## Le corps 2 🧍
+体	からだ	corps	体 に いい です。	からだ に いい です。	C'est bon pour la santé.
+顔	かお	visage	顔 を 洗います。	かお を あらいます。	Je me lave le visage.
+口	くち	bouche	口 を 開けて ください。	くち を あけて ください。	Ouvrez la bouche, s'il vous plaît.
+耳	みみ	oreille	耳 が 痛い です。	みみ が いたい です。	J'ai mal à l'oreille.
+鼻	はな	nez	鼻 が 高い です。	はな が たかい です。	Il a le nez long.
+歯	は	dent	歯 を 磨きます。	は を みがきます。	Je me brosse les dents.
+髪	かみ	cheveux	髪 を 切りました。	かみ を きりました。	Je me suis fait couper les cheveux.
+お腹	おなか	ventre	お腹 が 空きました。	おなか が すきました。	J'ai faim.
+背	せ	taille, dos	兄 は 背 が 高い です。	あに は せ が たかい です。	Mon grand frère est grand.
+声	こえ	voix	声 が 大きい です。	こえ が おおきい です。	Il a une voix forte.
+## Santé 🏥
+病気	びょうき	maladie	母 が 病気 です。	はは が びょうき です。	Ma mère est malade.
+風邪	かぜ	rhume	風邪 を ひきました。	かぜ を ひきました。	J'ai attrapé un rhume.
+熱	ねつ	fièvre	熱 が あります。	ねつ が あります。	J'ai de la fièvre.
+咳	せき	toux	咳 が 出ます。	せき が でます。	Je tousse.
+けが	けが	blessure	足 に けが を しました。	あし に けが を しました。	Je me suis blessé au pied.
+看護師	かんごし	infirmier	姉 は 看護師 です。	あね は かんごし です。	Ma grande sœur est infirmière.
+治る	なおる	guérir	風邪 が 治る。	かぜ が なおる。	Le rhume guérit.
+入院する	にゅういんする	être hospitalisé	祖父 が 入院する。	そふ が にゅういんする。	Mon grand-père est hospitalisé.
+気分	きぶん	humeur, état	気分 が 悪い です。	きぶん が わるい です。	Je ne me sens pas bien.
+具合	ぐあい	état (de santé)	具合 は どう です か。	ぐあい は どう です か。	Comment vous sentez-vous ?
+## Vêtements 👕
+服	ふく	vêtements	新しい 服 を 買いました。	あたらしい ふく を かいました。	J'ai acheté de nouveaux vêtements.
+靴	くつ	chaussures	靴 を 脱いで ください。	くつ を ぬいで ください。	Enlevez vos chaussures, s'il vous plaît.
+帽子	ぼうし	chapeau	帽子 を かぶります。	ぼうし を かぶります。	Je mets un chapeau.
+シャツ	シャツ	chemise	白い シャツ を 着ます。	しろい シャツ を きます。	Je mets une chemise blanche.
+ズボン	ズボン	pantalon	ズボン が 長い です。	ズボン が ながい です。	Le pantalon est long.
+スカート	スカート	jupe	スカート を 買いました。	スカート を かいました。	J'ai acheté une jupe.
+コート	コート	manteau	寒い から コート を 着ます。	さむい から コート を きます。	Il fait froid, je mets un manteau.
+眼鏡	めがね	lunettes	眼鏡 を かけて います。	めがね を かけて います。	Je porte des lunettes.
+傘	かさ	parapluie	傘 を 持って 行きます。	かさ を もって いきます。	J'emporte un parapluie.
+かばん	かばん	sac	かばん が 重い です。	かばん が おもい です。	Mon sac est lourd.
+## Couleurs 🎨
+色	いろ	couleur	何 色 が 好き です か。	なに いろ が すき です か。	Quelle couleur aimes-tu ?
+赤い	あかい	rouge	赤い 花 が 咲いて います。	あかい はな が さいて います。	Des fleurs rouges sont écloses.
+青い	あおい	bleu	空 が 青い です。	そら が あおい です。	Le ciel est bleu.
+白い	しろい	blanc	白い 猫 が います。	しろい ねこ が います。	Il y a un chat blanc.
+黒い	くろい	noir	黒い 車 です。	くろい くるま です。	C'est une voiture noire.
+黄色い	きいろい	jaune	黄色い 花 です。	きいろい はな です。	Ce sont des fleurs jaunes.
+茶色	ちゃいろ	marron	茶色 の 靴 です。	ちゃいろ の くつ です。	Ce sont des chaussures marron.
+緑	みどり	vert	緑 が 多い 町 です。	みどり が おおい まち です。	C'est une ville pleine de verdure.
+ピンク	ピンク	rose	ピンク の 服 です。	ピンク の ふく です。	Ce sont des vêtements roses.
+灰色	はいいろ	gris	空 が 灰色 です。	そら が はいいろ です。	Le ciel est gris.
+## Animaux 🐾
+犬	いぬ	chien	犬 を 飼って います。	いぬ を かって います。	J'ai un chien.
+猫	ねこ	chat	猫 が 寝て います。	ねこ が ねて います。	Le chat dort.
+鳥	とり	oiseau	鳥 が 飛んで います。	とり が とんで います。	Un oiseau vole.
+馬	うま	cheval	馬 に 乗りました。	うま に のりました。	Je suis monté à cheval.
+牛	うし	vache	牛 が 草 を 食べて います。	うし が くさ を たべて います。	La vache mange de l'herbe.
+豚	ぶた	cochon	豚 は 頭 が いい です。	ぶた は あたま が いい です。	Les cochons sont intelligents.
+動物	どうぶつ	animal	動物 が 好き です。	どうぶつ が すき です。	J'aime les animaux.
+虫	むし	insecte	虫 が 嫌い です。	むし が きらい です。	Je déteste les insectes.
+ペット	ペット	animal de compagnie	ペット を 飼って います か。	ペット を かって います か。	Tu as un animal de compagnie ?
+飼う	かう	élever (un animal)	猫 を 飼う。	ねこ を かう。	J'ai un chat.
+## Nature 🌳
+花	はな	fleur	花 が 咲きました。	はな が さきました。	Les fleurs sont écloses.
+木	き	arbre	大きい 木 が あります。	おおきい き が あります。	Il y a un grand arbre.
+空	そら	ciel	空 が きれい です。	そら が きれい です。	Le ciel est beau.
+星	ほし	étoile	星 が たくさん 見えます。	ほし が たくさん みえます。	On voit beaucoup d'étoiles.
+月	つき	lune	月 が 明るい です。	つき が あかるい です。	La lune est brillante.
+太陽	たいよう	soleil	太陽 が 出ました。	たいよう が でました。	Le soleil s'est levé.
+草	くさ	herbe	草 の 上 に 座ります。	くさ の うえ に すわります。	Je m'assois sur l'herbe.
+石	いし	pierre	石 を 投げないで。	いし を なげないで。	Ne lance pas de pierres.
+島	しま	île	島 に 行きました。	しま に いきました。	Je suis allé sur une île.
+森	もり	forêt	森 を 歩きます。	もり を あるきます。	Je marche dans la forêt.
+## Météo 2 🌦️
+曇り	くもり	nuageux	今日 は 曇り です。	きょう は くもり です。	C'est nuageux aujourd'hui.
+台風	たいふう	typhon	台風 が 来ます。	たいふう が きます。	Un typhon arrive.
+降る	ふる	tomber (pluie, neige)	雨 が 降る。	あめ が ふる。	Il pleut.
+止む	やむ	cesser	雨 が 止む まで 待ちます。	あめ が やむ まで まちます。	J'attends que la pluie cesse.
+吹く	ふく	souffler	風 が 吹く。	かぜ が ふく。	Le vent souffle.
+晴れる	はれる	s'éclaircir	明日 は 晴れる でしょう。	あした は はれる でしょう。	Il fera sans doute beau demain.
+天気予報	てんきよほう	prévisions météo	天気予報 を 見ます。	てんきよほう を みます。	Je regarde la météo.
+気温	きおん	température	今日 の 気温 は 三十 度 です。	きょう の きおん は さんじゅう ど です。	Il fait trente degrés aujourd'hui.
+季節	きせつ	saison	どの 季節 が 好き です か。	どの きせつ が すき です か。	Quelle saison préfères-tu ?
+蒸し暑い	むしあつい	lourd, chaud et humide	夏 は 蒸し暑い です。	なつ は むしあつい です。	L'été est lourd et humide.
+## Transports 🚃
+地下鉄	ちかてつ	métro	地下鉄 で 会社 へ 行きます。	ちかてつ で かいしゃ へ いきます。	Je vais au travail en métro.
+新幹線	しんかんせん	shinkansen (TGV japonais)	新幹線 で 大阪 へ 行きます。	しんかんせん で おおさか へ いきます。	Je vais à Osaka en shinkansen.
+タクシー	タクシー	taxi	タクシー で 帰ります。	タクシー で かえります。	Je rentre en taxi.
+自転車	じてんしゃ	vélo	自転車 で 学校 へ 行きます。	じてんしゃ で がっこう へ いきます。	Je vais à l'école à vélo.
+船	ふね	bateau	船 で 島 へ 行きます。	ふね で しま へ いきます。	Je vais sur l'île en bateau.
+運転する	うんてんする	conduire	車 を 運転する。	くるま を うんてんする。	Je conduis une voiture.
+道路	どうろ	route	道路 が 込んで います。	どうろ が こんで います。	La route est encombrée.
+信号	しんごう	feu (de signalisation)	信号 が 赤 です。	しんごう が あか です。	Le feu est rouge.
+駐車場	ちゅうしゃじょう	parking	駐車場 は どこ です か。	ちゅうしゃじょう は どこ です か。	Où est le parking ?
+乗り換える	のりかえる	changer (de train)	次 の 駅 で 乗り換える。	つぎ の えき で のりかえる。	Je change à la prochaine gare.
+## Voyages 2 ✈️
+旅館	りょかん	ryokan (auberge japonaise)	旅館 に 泊まります。	りょかん に とまります。	Je loge dans un ryokan.
+泊まる	とまる	loger	ホテル に 泊まる。	ホテル に とまる。	Je loge à l'hôtel.
+予約	よやく	réservation	レストラン を 予約 しました。	レストラン を よやく しました。	J'ai réservé au restaurant.
+地図	ちず	carte, plan	地図 を 見ます。	ちず を みます。	Je regarde la carte.
+荷物	にもつ	bagages	荷物 が 多い です。	にもつ が おおい です。	J'ai beaucoup de bagages.
+お土産	おみやげ	souvenir (cadeau)	お土産 を 買いました。	おみやげ を かいました。	J'ai acheté des souvenirs.
+外国	がいこく	pays étranger	外国 に 行きたい です。	がいこく に いきたい です。	Je voudrais aller à l'étranger.
+観光	かんこう	tourisme	京都 を 観光 します。	きょうと を かんこう します。	Je visite Kyoto.
+パスポート	パスポート	passeport	パスポート を 見せて ください。	パスポート を みせて ください。	Montrez votre passeport, s'il vous plaît.
+景色	けしき	paysage	ここ の 景色 は きれい です。	ここ の けしき は きれい です。	Le paysage ici est beau.
+## École 📚
+授業	じゅぎょう	cours	授業 は 九時 から です。	じゅぎょう は くじ から です。	Le cours commence à neuf heures.
+宿題	しゅくだい	devoirs	宿題 が 多い です。	しゅくだい が おおい です。	J'ai beaucoup de devoirs.
+試験	しけん	examen	明日 は 試験 です。	あした は しけん です。	J'ai un examen demain.
+問題	もんだい	question, problème	この 問題 は 難しい です。	この もんだい は むずかしい です。	Cette question est difficile.
+答え	こたえ	réponse	答え を 書いて ください。	こたえ を かいて ください。	Écrivez la réponse, s'il vous plaît.
+漢字	かんじ	kanji	漢字 を 覚えます。	かんじ を おぼえます。	J'apprends des kanji.
+言葉	ことば	mot, langue	新しい 言葉 を 習いました。	あたらしい ことば を ならいました。	J'ai appris de nouveaux mots.
+意味	いみ	sens, signification	この 言葉 の 意味 は 何 です か。	この ことば の いみ は なん です か。	Que signifie ce mot ?
+辞書	じしょ	dictionnaire	辞書 で 調べます。	じしょ で しらべます。	Je cherche dans le dictionnaire.
+ノート	ノート	cahier	ノート に 書きます。	ノート に かきます。	J'écris dans mon cahier.
+## École 2 ✏️
+鉛筆	えんぴつ	crayon	鉛筆 で 書いて ください。	えんぴつ で かいて ください。	Écrivez au crayon, s'il vous plaît.
+消しゴム	けしゴム	gomme	消しゴム を 貸して ください。	けしゴム を かして ください。	Prêtez-moi une gomme, s'il vous plaît.
+紙	かみ	papier	紙 に 名前 を 書きます。	かみ に なまえ を かきます。	J'écris mon nom sur le papier.
+作文	さくぶん	rédaction	作文 を 書きました。	さくぶん を かきました。	J'ai écrit une rédaction.
+留学生	りゅうがくせい	étudiant étranger	彼 は 留学生 です。	かれ は りゅうがくせい です。	Il est étudiant étranger.
+クラス	クラス	classe	クラス に 二十 人 います。	クラス に にじゅう にん います。	Il y a vingt élèves dans la classe.
+夏休み	なつやすみ	vacances d'été	夏休み に 海 へ 行きます。	なつやすみ に うみ へ いきます。	Je vais à la mer pendant les vacances d'été.
+説明する	せつめいする	expliquer	先生 が 説明する。	せんせい が せつめいする。	Le professeur explique.
+調べる	しらべる	chercher, se renseigner	辞書 で 調べる。	じしょ で しらべる。	Je cherche dans le dictionnaire.
+合格する	ごうかくする	réussir (un examen)	試験 に 合格する。	しけん に ごうかくする。	Je réussis l'examen.
+## Travail 💼
+会議	かいぎ	réunion	三時 から 会議 が あります。	さんじ から かいぎ が あります。	J'ai une réunion à partir de trois heures.
+社長	しゃちょう	PDG, patron	社長 は 優しい です。	しゃちょう は やさしい です。	Le patron est gentil.
+会社員	かいしゃいん	employé de bureau	父 は 会社員 です。	ちち は かいしゃいん です。	Mon père est employé de bureau.
+給料	きゅうりょう	salaire	給料 は 毎月 二十五日 です。	きゅうりょう は まいつき にじゅうごにち です。	Le salaire est versé le 25 de chaque mois.
+事務所	じむしょ	bureau (lieu)	事務所 は 三階 です。	じむしょ は さんがい です。	Le bureau est au deuxième étage.
+残業	ざんぎょう	heures supplémentaires	今日 も 残業 です。	きょう も ざんぎょう です。	Encore des heures sup aujourd'hui.
+出張	しゅっちょう	voyage d'affaires	来週 大阪 に 出張 します。	らいしゅう おおさか に しゅっちょう します。	Je pars en déplacement à Osaka la semaine prochaine.
+書類	しょるい	documents	書類 を 出して ください。	しょるい を だして ください。	Remettez les documents, s'il vous plaît.
+アルバイト	アルバイト	petit boulot	コンビニ で アルバイト を します。	コンビニ で アルバイト を します。	Je fais un petit boulot dans une supérette.
+休み	やすみ	congé, repos	明日 は 休み です。	あした は やすみ です。	Demain, c'est mon jour de repos.
+## Métiers 👩‍🍳
+警察官	けいさつかん	policier	警察官 に 道 を 聞きました。	けいさつかん に みち を ききました。	J'ai demandé mon chemin à un policier.
+歌手	かしゅ	chanteur	好き な 歌手 は 誰 です か。	すき な かしゅ は だれ です か。	Quel est ton chanteur préféré ?
+運転手	うんてんしゅ	chauffeur	バス の 運転手 です。	バス の うんてんしゅ です。	C'est le chauffeur du bus.
+店員	てんいん	vendeur	店員 さん を 呼びます。	てんいん さん を よびます。	J'appelle le vendeur.
+エンジニア	エンジニア	ingénieur	兄 は エンジニア です。	あに は エンジニア です。	Mon grand frère est ingénieur.
+弁護士	べんごし	avocat	弁護士 に 相談 します。	べんごし に そうだん します。	Je consulte un avocat.
+主婦	しゅふ	femme au foyer	母 は 主婦 です。	はは は しゅふ です。	Ma mère est femme au foyer.
+画家	がか	peintre	有名 な 画家 の 絵 です。	ゆうめい な がか の え です。	C'est le tableau d'un peintre célèbre.
+農家	のうか	agriculteur, ferme	祖父 は 農家 です。	そふ は のうか です。	Mon grand-père est agriculteur.
+職業	しょくぎょう	profession	ご 職業 は 何 です か。	ご しょくぎょう は なん です か。	Quelle est votre profession ?
+## Famille 2 👪
+両親	りょうしん	parents	両親 は 元気 です。	りょうしん は げんき です。	Mes parents vont bien.
+祖父	そふ	grand-père	祖父 は 八十 歳 です。	そふ は はちじゅっ さい です。	Mon grand-père a quatre-vingts ans.
+祖母	そぼ	grand-mère	祖母 は 料理 が 上手 です。	そぼ は りょうり が じょうず です。	Ma grand-mère cuisine bien.
+兄弟	きょうだい	frères et sœurs	兄弟 は います か。	きょうだい は います か。	Tu as des frères et sœurs ?
+息子	むすこ	fils	息子 は 十 歳 です。	むすこ は じゅっ さい です。	Mon fils a dix ans.
+娘	むすめ	fille	娘 は 大学生 です。	むすめ は だいがくせい です。	Ma fille est étudiante.
+赤ちゃん	あかちゃん	bébé	赤ちゃん が 泣いて います。	あかちゃん が ないて います。	Le bébé pleure.
+親	おや	parent	親 に 話しました。	おや に はなしました。	J'en ai parlé à mes parents.
+おじ	おじ	oncle	おじ は 大阪 に います。	おじ は おおさか に います。	Mon oncle est à Osaka.
+おば	おば	tante	おば は 先生 です。	おば は せんせい です。	Ma tante est professeure.
+## Personnes et relations 🤝
+男	おとこ	homme	男 の 人 が 来ました。	おとこ の ひと が きました。	Un homme est venu.
+女	おんな	femme	女 の 子 が 歌って います。	おんな の こ が うたって います。	Une fille chante.
+大人	おとな	adulte	大人 は 千 円 です。	おとな は せん えん です。	C'est mille yens pour les adultes.
+みんな	みんな	tout le monde	みんな で 歌いましょう。	みんな で うたいましょう。	Chantons tous ensemble.
+彼氏	かれし	petit ami	彼氏 が います か。	かれし が います か。	Tu as un petit ami ?
+恋人	こいびと	amoureux	恋人 と 旅行 しました。	こいびと と りょこう しました。	J'ai voyagé avec mon amoureux.
+客	きゃく	client, invité	店 に 客 が 多い です。	みせ に きゃく が おおい です。	Il y a beaucoup de clients dans le magasin.
+自分	じぶん	soi-même	自分 で 作りました。	じぶん で つくりました。	Je l'ai fait moi-même.
+皆さん	みなさん	vous tous, tout le monde	皆さん、 おはよう ございます。	みなさん、 おはよう ございます。	Bonjour à tous.
+## Émotions 💗
+嬉しい	うれしい	heureux, content	とても 嬉しい です。	とても うれしい です。	Je suis très content.
+悲しい	かなしい	triste	悲しい 映画 でした。	かなしい えいが でした。	C'était un film triste.
+寂しい	さびしい	seul, triste (solitude)	一人 で 寂しい です。	ひとり で さびしい です。	Je me sens seul.
+怖い	こわい	effrayant, avoir peur	犬 が 怖い です。	いぬ が こわい です。	J'ai peur des chiens.
+恥ずかしい	はずかしい	avoir honte, gêné	とても 恥ずかしい です。	とても はずかしい です。	J'ai très honte.
+心配	しんぱい	inquiétude	心配 しないで ください。	しんぱい しないで ください。	Ne t'inquiète pas.
+怒る	おこる	se fâcher	父 が 怒る。	ちち が おこる。	Mon père se fâche.
+泣く	なく	pleurer	赤ちゃん が 泣く。	あかちゃん が なく。	Le bébé pleure.
+笑う	わらう	rire	みんな が 笑う。	みんな が わらう。	Tout le monde rit.
+驚く	おどろく	être surpris	ニュース に 驚く。	ニュース に おどろく。	Je suis surpris par la nouvelle.
+## Vie quotidienne 🧼
+歯磨き	はみがき	brossage des dents	食べた 後 は 歯磨き を します。	たべた あと は はみがき を します。	Après manger, je me brosse les dents.
+シャワー	シャワー	douche	シャワー を 浴びます。	シャワー を あびます。	Je prends une douche.
+買い物	かいもの	courses, shopping	買い物 に 行きます。	かいもの に いきます。	Je vais faire les courses.
+ゴミ	ゴミ	ordures	ゴミ を 捨てます。	ゴミ を すてます。	Je sors les poubelles.
+捨てる	すてる	jeter	古い 服 を 捨てる。	ふるい ふく を すてる。	Je jette mes vieux vêtements.
+引っ越す	ひっこす	déménager	来月 引っ越す。	らいげつ ひっこす。	Je déménage le mois prochain.
+アパート	アパート	appartement	アパート に 住んで います。	アパート に すんで います。	J'habite dans un appartement.
+家賃	やちん	loyer	家賃 が 高い です。	やちん が たかい です。	Le loyer est cher.
+生活	せいかつ	vie	日本 の 生活 は 楽しい です。	にほん の せいかつ は たのしい です。	La vie au Japon est agréable.
+習慣	しゅうかん	habitude	いい 習慣 です ね。	いい しゅうかん です ね。	C'est une bonne habitude.
+## Loisirs 🎸
+趣味	しゅみ	loisir, passe-temps	趣味 は 何 です か。	しゅみ は なん です か。	Quels sont tes loisirs ?
+読書	どくしょ	lecture	読書 が 好き です。	どくしょ が すき です。	J'aime la lecture.
+ゲーム	ゲーム	jeu vidéo	ゲーム を します。	ゲーム を します。	Je joue aux jeux vidéo.
+釣り	つり	pêche	父 と 釣り に 行きます。	ちち と つり に いきます。	Je vais à la pêche avec mon père.
+ピアノ	ピアノ	piano	ピアノ を 弾きます。	ピアノ を ひきます。	Je joue du piano.
+ギター	ギター	guitare	ギター が 弾けます。	ギター が ひけます。	Je sais jouer de la guitare.
+弾く	ひく	jouer (d'un instrument)	ピアノ を 弾く。	ピアノ を ひく。	Je joue du piano.
+描く	かく	dessiner	絵 を 描く。	え を かく。	Je dessine.
+絵	え	dessin, tableau	絵 が 上手 です ね。	え が じょうず です ね。	Tu dessines bien !
+登山	とざん	alpinisme, randonnée en montagne	週末 に 登山 を します。	しゅうまつ に とざん を します。	Le week-end, je fais de la randonnée en montagne.
+## Sports ⚽
+サッカー	サッカー	football	サッカー を します。	サッカー を します。	Je joue au foot.
+野球	やきゅう	baseball	野球 が 好き です。	やきゅう が すき です。	J'aime le baseball.
+テニス	テニス	tennis	テニス を します。	テニス を します。	Je joue au tennis.
+水泳	すいえい	natation	水泳 が 得意 です。	すいえい が とくい です。	Je suis bon en natation.
+試合	しあい	match	明日 は 試合 です。	あした は しあい です。	Demain, c'est le match.
+勝つ	かつ	gagner	試合 に 勝つ。	しあい に かつ。	Je gagne le match.
+負ける	まける	perdre	試合 に 負ける。	しあい に まける。	Je perds le match.
+選手	せんしゅ	joueur, athlète	彼 は 野球 の 選手 です。	かれ は やきゅう の せんしゅ です。	C'est un joueur de baseball.
+運動	うんどう	exercice, sport	毎日 運動 します。	まいにち うんどう します。	Je fais du sport tous les jours.
+ボール	ボール	ballon, balle	ボール を 投げます。	ボール を なげます。	Je lance la balle.
+## Achats 🛒
+値段	ねだん	prix	値段 は いくら です か。	ねだん は いくら です か。	Quel est le prix ?
+財布	さいふ	portefeuille	財布 を 忘れました。	さいふ を わすれました。	J'ai oublié mon portefeuille.
+お釣り	おつり	monnaie (rendue)	お釣り を ください。	おつり を ください。	Ma monnaie, s'il vous plaît.
+レシート	レシート	ticket de caisse	レシート を ください。	レシート を ください。	Le ticket, s'il vous plaît.
+セール	セール	soldes	今 セール を して います。	いま セール を して います。	C'est les soldes en ce moment.
+品物	しなもの	article, marchandise	いい 品物 です ね。	いい しなもの です ね。	C'est un bon article.
+選ぶ	えらぶ	choisir	好き な 色 を 選ぶ。	すき な いろ を えらぶ。	Je choisis ma couleur préférée.
+試着する	しちゃくする	essayer (un vêtement)	この 服 を 試着する。	この ふく を しちゃくする。	J'essaie ce vêtement.
+袋	ふくろ	sac (plastique, papier)	袋 は 要りますか。	ふくろ は いりますか。	Vous voulez un sac ?
+足りる	たりる	suffire	お金 が 足りる。	おかね が たりる。	J'ai assez d'argent.
+## Communication 💬
+話	はなし	histoire, conversation	面白い 話 を 聞きました。	おもしろい はなし を ききました。	J'ai entendu une histoire drôle.
+手紙	てがみ	lettre	手紙 を 書きます。	てがみ を かきます。	J'écris une lettre.
+メール	メール	e-mail, message	メール を 送ります。	メール を おくります。	J'envoie un e-mail.
+返事	へんじ	réponse	返事 を 待って います。	へんじ を まって います。	J'attends ta réponse.
+番号	ばんごう	numéro	電話 番号 は 何 です か。	でんわ ばんごう は なん です か。	Quel est ton numéro de téléphone ?
+住所	じゅうしょ	adresse	住所 を 書いて ください。	じゅうしょ を かいて ください。	Écrivez votre adresse, s'il vous plaît.
+約束	やくそく	promesse, rendez-vous	約束 を 守ります。	やくそく を まもります。	Je tiens mes promesses.
+相談	そうだん	conseil, consultation	先生 に 相談 します。	せんせい に そうだん します。	Je demande conseil au professeur.
+連絡	れんらく	contact, nouvelles	後 で 連絡 します。	あと で れんらく します。	Je te recontacte plus tard.
+挨拶	あいさつ	salutation	挨拶 は 大切 です。	あいさつ は たいせつ です。	Saluer les gens, c'est important.
+## Questions et indications ❓
+どこか	どこか	quelque part	どこか へ 行きたい。	どこか へ いきたい。	J'ai envie d'aller quelque part.
+何か	なにか	quelque chose	何か 食べたい です。	なにか たべたい です。	J'ai envie de manger quelque chose.
+誰か	だれか	quelqu'un	誰か 来ました。	だれか きました。	Quelqu'un est venu.
+いつか	いつか	un jour	いつか 日本 に 行きたい。	いつか にほん に いきたい。	Un jour, je veux aller au Japon.
+あそこ	あそこ	là-bas	あそこ に 駅 が あります。	あそこ に えき が あります。	Il y a une gare là-bas.
+そこ	そこ	là	そこ に 置いて ください。	そこ に おいて ください。	Posez-le là, s'il vous plaît.
+こちら	こちら	par ici, ceci	こちら へ どうぞ。	こちら へ どうぞ。	Par ici, je vous prie.
+あちら	あちら	par là-bas	出口 は あちら です。	でぐち は あちら です。	La sortie est par là.
+この	この	ce, cette (ici)	この 本 は 面白い です。	この ほん は おもしろい です。	Ce livre est intéressant.
+あの	あの	ce, cette (là-bas)	あの 人 は 誰 です か。	あの ひと は だれ です か。	Qui est cette personne ?
+## Adverbes 1 🌀
+よく	よく	souvent, bien	よく 映画 を 見ます。	よく えいが を みます。	Je regarde souvent des films.
+時々	ときどき	parfois	時々 料理 を します。	ときどき りょうり を します。	Je cuisine parfois.
+いつも	いつも	toujours	いつも 七時 に 起きます。	いつも しちじ に おきます。	Je me lève toujours à sept heures.
+たくさん	たくさん	beaucoup	たくさん 食べました。	たくさん たべました。	J'ai beaucoup mangé.
+少し	すこし	un peu	少し 待って ください。	すこし まって ください。	Attendez un peu, s'il vous plaît.
+もう	もう	déjà, encore	もう 食べました。	もう たべました。	J'ai déjà mangé.
+まだ	まだ	pas encore, encore	まだ 来ません。	まだ きません。	Il n'est pas encore venu.
+すぐ	すぐ	tout de suite	すぐ 行きます。	すぐ いきます。	J'y vais tout de suite.
+ちょっと	ちょっと	un peu, un instant	ちょっと 待って。	ちょっと まって。	Attends un peu.
+ゆっくり	ゆっくり	lentement	ゆっくり 話して ください。	ゆっくり はなして ください。	Parlez lentement, s'il vous plaît.
+## Adverbes 2 🌀
+もっと	もっと	plus, davantage	もっと 食べたい です。	もっと たべたい です。	Je veux en manger plus.
+一番	いちばん	le plus	これ が 一番 好き です。	これ が いちばん すき です。	C'est celui-ci que je préfère.
+本当に	ほんとうに	vraiment	本当に ありがとう。	ほんとうに ありがとう。	Merci vraiment.
+たぶん	たぶん	probablement	たぶん 雨 です。	たぶん あめ です。	Il va probablement pleuvoir.
+きっと	きっと	sûrement	きっと 大丈夫 です。	きっと だいじょうぶ です。	Ça ira sûrement.
+初めて	はじめて	pour la première fois	初めて 日本 に 来ました。	はじめて にほん に きました。	Je suis venu au Japon pour la première fois.
+また	また	encore, de nouveau	また 来て ください。	また きて ください。	Revenez, s'il vous plaît.
+まず	まず	d'abord	まず 手 を 洗います。	まず て を あらいます。	D'abord, je me lave les mains.
+だんだん	だんだん	peu à peu	だんだん 寒く なります。	だんだん さむく なります。	Il fait de plus en plus froid.
+ずっと	ずっと	tout le temps, bien plus	ずっと 待って いました。	ずっと まって いました。	J'ai attendu tout ce temps.
+## Adverbes 3 🌀
+全然	ぜんぜん	pas du tout	全然 分かりません。	ぜんぜん わかりません。	Je ne comprends pas du tout.
+あまり	あまり	pas très	あまり 好き じゃ ない です。	あまり すき じゃ ない です。	Je n'aime pas trop ça.
+大体	だいたい	en gros, environ	大体 分かりました。	だいたい わかりました。	J'ai à peu près compris.
+必ず	かならず	sans faute	必ず 来て ください。	かならず きて ください。	Venez sans faute, s'il vous plaît.
+特に	とくに	surtout, particulièrement	特に 夏 が 好き です。	とくに なつ が すき です。	J'aime surtout l'été.
+急に	きゅうに	soudain	急に 雨 が 降りました。	きゅうに あめ が ふりました。	Il s'est soudain mis à pleuvoir.
+やっと	やっと	enfin	やっと 終わりました。	やっと おわりました。	C'est enfin fini.
+さっき	さっき	tout à l'heure	さっき 電話 が ありました。	さっき でんわ が ありました。	Il y a eu un appel tout à l'heure.
+これから	これから	à partir de maintenant	これから 出かけます。	これから でかけます。	Je sors maintenant.
+今度	こんど	la prochaine fois	今度 一緒に 行きましょう。	こんど いっしょに いきましょう。	Allons-y ensemble la prochaine fois.
+## Liaisons et expressions 🔗
+だから	だから	c'est pourquoi	雨 です。 だから 行きません。	あめ です。 だから いきません。	Il pleut. Donc je n'y vais pas.
+それから	それから	ensuite	ご飯 を 食べて、 それから 寝ます。	ごはん を たべて、 それから ねます。	Je mange, puis je me couche.
+しかし	しかし	cependant	高い です。 しかし おいしい です。	たかい です。 しかし おいしい です。	C'est cher. Mais c'est bon.
+それでは	それでは	bon, alors	それでは 始めましょう。	それでは はじめましょう。	Bon, commençons.
+例えば	たとえば	par exemple	例えば 寿司 が 好き です。	たとえば すし が すき です。	Par exemple, j'aime les sushis.
+ところで	ところで	au fait	ところで、 明日 は 暇 です か。	ところで、 あした は ひま です か。	Au fait, tu es libre demain ?
+または	または	ou bien	ペン または 鉛筆 で 書いて ください。	ペン または えんぴつ で かいて ください。	Écrivez au stylo ou au crayon, s'il vous plaît.
+すると	すると	alors, à ce moment-là	ドア を 開けた。 すると 猫 が いた。	ドア を あけた。 すると ねこ が いた。	J'ai ouvert la porte. Il y avait un chat.
+もし	もし	si	もし 雨 なら 行きません。	もし あめ なら いきません。	S'il pleut, je n'y vais pas.
+けれども	けれども	mais, bien que	行きたい けれども 時間 が ない。	いきたい けれども じかん が ない。	Je veux y aller, mais je n'ai pas le temps.
+## Verbes 8 🔄
+なる	なる	devenir	先生 に なる。	せんせい に なる。	Je deviens professeur.
+できる	できる	pouvoir, être fait	日本語 が できる。	にほんご が できる。	Je parle japonais.
+かかる	かかる	prendre (temps, argent)	一 時間 かかる。	いち じかん かかる。	Ça prend une heure.
+始まる	はじまる	commencer	映画 が 始まる。	えいが が はじまる。	Le film commence.
+変わる	かわる	changer	信号 が 変わる。	しんごう が かわる。	Le feu change.
+変える	かえる	changer (qqch)	髪型 を 変える。	かみがた を かえる。	Je change de coiffure.
+決める	きめる	décider	日 を 決める。	ひ を きめる。	Je fixe la date.
+続ける	つづける	continuer	勉強 を 続ける。	べんきょう を つづける。	Je continue mes études.
+止まる	とまる	s'arrêter	車 が 止まる。	くるま が とまる。	La voiture s'arrête.
+止める	とめる	arrêter (qqch)	車 を 止める。	くるま を とめる。	J'arrête la voiture.
+## Verbes 9 🔄
+探す	さがす	chercher	鍵 を 探す。	かぎ を さがす。	Je cherche ma clé.
+見つける	みつける	trouver	いい 店 を 見つける。	いい みせ を みつける。	Je trouve un bon magasin.
+なくす	なくす	perdre	切符 を なくす。	きっぷ を なくす。	Je perds mon billet.
+落とす	おとす	faire tomber	財布 を 落とす。	さいふ を おとす。	Je fais tomber mon portefeuille.
+拾う	ひろう	ramasser	ゴミ を 拾う。	ゴミ を ひろう。	Je ramasse les déchets.
+押す	おす	appuyer, pousser	ボタン を 押す。	ボタン を おす。	J'appuie sur le bouton.
+引く	ひく	tirer	ドア を 引く。	ドア を ひく。	Je tire la porte.
+投げる	なげる	lancer	ボール を 投げる。	ボール を なげる。	Je lance la balle.
+切る	きる	couper	紙 を 切る。	かみ を きる。	Je coupe du papier.
+運ぶ	はこぶ	transporter	荷物 を 運ぶ。	にもつ を はこぶ。	Je porte les bagages.
+## Verbes 10 🔄
+手伝う	てつだう	aider	母 を 手伝う。	はは を てつだう。	J'aide ma mère.
+助ける	たすける	secourir, aider	人 を 助ける。	ひと を たすける。	J'aide les gens.
+困る	こまる	être embêté	とても 困る。	とても こまる。	Je suis bien embêté.
+急ぐ	いそぐ	se dépêcher	駅 まで 急ぐ。	えき まで いそぐ。	Je me dépêche d'aller à la gare.
+遅れる	おくれる	être en retard	会議 に 遅れる。	かいぎ に おくれる。	Je suis en retard à la réunion.
+間に合う	まにあう	être à temps	電車 に 間に合う。	でんしゃ に まにあう。	J'attrape le train à temps.
+慣れる	なれる	s'habituer	仕事 に 慣れる。	しごと に なれる。	Je m'habitue au travail.
+頑張る	がんばる	faire de son mieux	試験 を 頑張る。	しけん を がんばる。	Je fais de mon mieux pour l'examen.
+楽しむ	たのしむ	profiter	旅行 を 楽しむ。	りょこう を たのしむ。	Je profite du voyage.
+## Verbes 11 🔄
+貯める	ためる	économiser	お金 を 貯める。	おかね を ためる。	J'économise de l'argent.
+集める	あつめる	collectionner, rassembler	切手 を 集める。	きって を あつめる。	Je collectionne les timbres.
+比べる	くらべる	comparer	値段 を 比べる。	ねだん を くらべる。	Je compare les prix.
+数える	かぞえる	compter	お金 を 数える。	おかね を かぞえる。	Je compte l'argent.
+迎える	むかえる	accueillir	駅 で 友達 を 迎える。	えき で ともだち を むかえる。	J'accueille un ami à la gare.
+届く	とどく	arriver, parvenir	荷物 が 届く。	にもつ が とどく。	Le colis arrive.
+届ける	とどける	livrer, apporter	書類 を 届ける。	しょるい を とどける。	Je livre les documents.
+片付ける	かたづける	ranger	部屋 を 片付ける。	へや を かたづける。	Je range ma chambre.
+汚れる	よごれる	se salir	服 が 汚れる。	ふく が よごれる。	Les vêtements se salissent.
+## Verbes 12 🔄
+壊れる	こわれる	se casser, tomber en panne	時計 が 壊れる。	とけい が こわれる。	La montre se casse.
+壊す	こわす	casser	おもちゃ を 壊す。	おもちゃ を こわす。	Je casse un jouet.
+直す	なおす	réparer, corriger	自転車 を 直す。	じてんしゃ を なおす。	Je répare le vélo.
+間違える	まちがえる	se tromper	答え を 間違える。	こたえ を まちがえる。	Je me trompe de réponse.
+割れる	われる	se briser	コップ が 割れる。	コップ が われる。	Le verre se brise.
+落ちる	おちる	tomber	葉 が 落ちる。	は が おちる。	Les feuilles tombent.
+上がる	あがる	monter	値段 が 上がる。	ねだん が あがる。	Les prix montent.
+下がる	さがる	baisser	熱 が 下がる。	ねつ が さがる。	La fièvre baisse.
+増える	ふえる	augmenter	人 が 増える。	ひと が ふえる。	Le nombre de gens augmente.
+減る	へる	diminuer	お金 が 減る。	おかね が へる。	L'argent diminue.

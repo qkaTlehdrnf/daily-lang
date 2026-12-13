@@ -1,0 +1,33 @@
+{
+  "id": "fr-ja",
+  "from": "fr",
+  "to": "ja",
+  "order": 3,
+  "name": "japonais",
+  "nativeName": "日本語",
+  "flag": "🇯🇵",
+  "speechLang": "ja-JP",
+  "script": "kana",
+  "hello": "こんにちは",
+  "levels": "JLPT N5~N3",
+  "courses": [
+    {
+      "level": "N5",
+      "file": "n5.tsv"
+    },
+    {
+      "level": "N4",
+      "file": "n4.tsv"
+    },
+    {
+      "level": "N3",
+      "file": "n3.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/n5.tsv",
+    "sentences/n4.tsv",
+    "sentences/n3.tsv"
+  ],
+  "generated": true
+}
