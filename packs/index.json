@@ -179,30 +179,56 @@
    "speechLang": "ja-JP",
    "script": "kana",
    "hello": "こんにちは",
-   "levels": "JLPT N5 기초",
+   "levels": "JLPT N5~N3",
    "courses": [
     {
      "level": "N5",
      "file": "packs/ko-ja/n5.tsv"
+    },
+    {
+     "level": "N4",
+     "file": "packs/ko-ja/n4.tsv"
+    },
+    {
+     "level": "N3",
+     "file": "packs/ko-ja/n3.tsv"
     }
    ],
    "sentences": [
-    "packs/ko-ja/sentences/n5.tsv"
+    "packs/ko-ja/sentences/n5.tsv",
+    "packs/ko-ja/sentences/n4.tsv",
+    "packs/ko-ja/sentences/n3.tsv"
    ],
    "files": {
     "packs/ko-ja/n5.tsv": {
      "sha": "139a2b661cee4f9d117aeb63d46b67eb97c68404",
      "size": 19230
     },
+    "packs/ko-ja/n4.tsv": {
+     "sha": "172eb068a2286915903da2b72ecd2f0bd78b4d37",
+     "size": 63309
+    },
+    "packs/ko-ja/n3.tsv": {
+     "sha": "a36b34be94e73ef8823d8a7dd293b251617fcff0",
+     "size": 66297
+    },
     "packs/ko-ja/sentences/n5.tsv": {
      "sha": "4e2c63c9c148aaf10259774c0757dd605b4542be",
      "size": 16153
+    },
+    "packs/ko-ja/sentences/n4.tsv": {
+     "sha": "caaab8b633d9f4153f4a331d7ed9a85e564a416a",
+     "size": 56784
+    },
+    "packs/ko-ja/sentences/n3.tsv": {
+     "sha": "a6788adf21332ce324d927ce2dabf44f0576101a",
+     "size": 57226
     }
    },
-   "words": 150,
-   "units": 15,
-   "sentenceCount": 300,
-   "size": 35383
+   "words": 1178,
+   "units": 119,
+   "sentenceCount": 2356,
+   "size": 278999
   },
   {
    "id": "ko-fr",
