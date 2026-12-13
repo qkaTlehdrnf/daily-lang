@@ -1,0 +1,27 @@
+{
+  "id": "en-zh",
+  "from": "en",
+  "to": "zh",
+  "order": 1,
+  "name": "Chinese",
+  "nativeName": "中文",
+  "flag": "🇨🇳",
+  "speechLang": "zh-CN",
+  "script": "hanzi",
+  "tones": true,
+  "writing": true,
+  "hello": "你好",
+  "levels": "HSK 1~4",
+  "courses": [
+    {
+      "level": "HSK 1",
+      "file": "hsk1.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/hsk1.tsv"
+  ],
+  "extraWords": "../ko-zh/extra.txt",
+  "strokes": "../ko-zh/strokes.json",
+  "generated": true
+}

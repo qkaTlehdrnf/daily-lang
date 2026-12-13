@@ -4,9 +4,9 @@ name: 언어팩 확인
 
 on:
   push:
-    paths: ['packs/**', 'scripts/build-packs.mjs']
+    paths: ['packs/**', 'trans/**', 'scripts/build-packs.mjs', 'scripts/build-pairs.mjs']
   pull_request:
-    paths: ['packs/**', 'scripts/build-packs.mjs']
+    paths: ['packs/**', 'trans/**', 'scripts/build-packs.mjs', 'scripts/build-pairs.mjs']
 
 jobs:
   check:
@@ -16,4 +16,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/build-pairs.mjs --check
       - run: node scripts/build-packs.mjs --check
