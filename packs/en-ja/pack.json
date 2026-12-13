@@ -18,11 +18,16 @@
     {
       "level": "N4",
       "file": "n4.tsv"
+    },
+    {
+      "level": "N3",
+      "file": "n3.tsv"
     }
   ],
   "sentences": [
     "sentences/n5.tsv",
-    "sentences/n4.tsv"
+    "sentences/n4.tsv",
+    "sentences/n3.tsv"
   ],
   "generated": true
 }
