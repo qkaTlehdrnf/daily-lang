@@ -16,10 +16,20 @@
     {
       "level": "HSK 1",
       "file": "hsk1.tsv"
+    },
+    {
+      "level": "HSK 2",
+      "file": "hsk2.tsv"
+    },
+    {
+      "level": "HSK 3",
+      "file": "hsk3.tsv"
     }
   ],
   "sentences": [
-    "sentences/hsk1.tsv"
+    "sentences/hsk1.tsv",
+    "sentences/hsk2.tsv",
+    "sentences/hsk3.tsv"
   ],
   "extraWords": "../ko-zh/extra.txt",
   "strokes": "../ko-zh/strokes.json",
