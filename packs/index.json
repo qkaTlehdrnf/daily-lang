@@ -406,7 +406,7 @@
    "speechLang": "es-ES",
    "script": "latin",
    "hello": "Hola",
-   "levels": "A1 기초",
+   "levels": "A1~B2",
    "articles": [
     "el",
     "la",
@@ -419,25 +419,64 @@
     {
      "level": "A1",
      "file": "packs/ko-es/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/ko-es/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/ko-es/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/ko-es/b2.tsv"
     }
    ],
    "sentences": [
-    "packs/ko-es/sentences/a1.tsv"
+    "packs/ko-es/sentences/a1.tsv",
+    "packs/ko-es/sentences/a2.tsv",
+    "packs/ko-es/sentences/b1.tsv",
+    "packs/ko-es/sentences/b2.tsv"
    ],
    "files": {
     "packs/ko-es/a1.tsv": {
      "sha": "748582603a33336e939b3b5e3b1fce801520ce9e",
      "size": 12717
     },
+    "packs/ko-es/a2.tsv": {
+     "sha": "b7cef250920c6483a3db76afbb631c59a6617316",
+     "size": 28838
+    },
+    "packs/ko-es/b1.tsv": {
+     "sha": "137f5270396c207dcc84d9c5775bd06599cd4bc8",
+     "size": 32968
+    },
+    "packs/ko-es/b2.tsv": {
+     "sha": "00021c15ccbb4eb6829ac5c2e4b029d4099993b4",
+     "size": 33901
+    },
     "packs/ko-es/sentences/a1.tsv": {
      "sha": "67ed4a7d6a5bb3ef9758d124a4ee2db61b1d82a4",
      "size": 9374
+    },
+    "packs/ko-es/sentences/a2.tsv": {
+     "sha": "53c21f701239ad1f2bc6fa8a4c350d86115b941f",
+     "size": 20974
+    },
+    "packs/ko-es/sentences/b1.tsv": {
+     "sha": "70fb6b173d829185a57d1c8537a2af0b8596b45c",
+     "size": 23060
+    },
+    "packs/ko-es/sentences/b2.tsv": {
+     "sha": "ef1f194f1498c21432917108f07858aff7fb5a2b",
+     "size": 23884
     }
    },
-   "words": 150,
-   "units": 15,
-   "sentenceCount": 300,
-   "size": 22091
+   "words": 1185,
+   "units": 119,
+   "sentenceCount": 2370,
+   "size": 185716
   }
  ]
 }
