@@ -1,0 +1,28 @@
+{
+  "id": "ja-en",
+  "from": "ja",
+  "to": "en",
+  "order": 2,
+  "name": "英語",
+  "nativeName": "English",
+  "flag": "🇺🇸",
+  "speechLang": "en-US",
+  "script": "latin",
+  "hello": "Hello",
+  "levels": "A1~B2",
+  "articles": [
+    "the",
+    "a",
+    "an"
+  ],
+  "courses": [
+    {
+      "level": "A1",
+      "file": "a1.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/a1.tsv"
+  ],
+  "generated": true
+}
