@@ -1,0 +1,364 @@
+# A2 · French (en) — scripts/build-pairs.mjs 가 packs/ko-fr/a2.tsv + trans/fr/en/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Days of the week 📅
+lundi	/lœ̃.di/	Monday	Je travaille lundi.		I work on Monday.
+mardi	/maʁ.di/	Tuesday	Le magasin est fermé mardi.		The shop is closed on Tuesday.
+mercredi	/mɛʁ.kʁə.di/	Wednesday	Mercredi, je vais à la piscine.		On Wednesday I go to the pool.
+jeudi	/ʒø.di/	Thursday	Le marché est jeudi.		The market is on Thursday.
+vendredi	/vɑ̃.dʁə.di/	Friday	Vendredi soir, on sort.		On Friday night we go out.
+samedi	/sam.di/	Saturday	Samedi, je fais le ménage.		On Saturday I do the cleaning.
+dimanche	/di.mɑ̃ʃ/	Sunday	Dimanche, je me repose.		On Sunday I rest.
+le lendemain	/lɑ̃d.mɛ̃/	the next day	Le lendemain, il est parti.		The next day, he left.
+la veille	/vɛj/	the day before	La veille, j'ai bien dormi.		The day before, I slept well.
+la fin	/fɛ̃/	end	C'est la fin du film.		It's the end of the movie.
+## Months 🗓️
+janvier	/ʒɑ̃.vje/	January	Il neige en janvier.		It snows in January.
+février	/fe.vʁi.je/	February	Février est court.		February is short.
+mars	/maʁs/	March	Le printemps commence en mars.		Spring starts in March.
+avril	/a.vʁil/	April	En avril, il pleut souvent.		In April it often rains.
+mai	/mɛ/	May	Le premier mai est férié.		May 1st is a public holiday.
+juin	/ʒɥɛ̃/	June	L'école finit en juin.		School ends in June.
+juillet	/ʒɥi.jɛ/	July	Je pars en vacances en juillet.		I go on vacation in July.
+août	/ut/	August	En août, Paris est calme.		In August, Paris is quiet.
+septembre	/sɛp.tɑ̃bʁ/	September	L'école recommence en septembre.		School starts again in September.
+décembre	/de.sɑ̃bʁ/	December	Noël est en décembre.		Christmas is in December.
+## Colors 🎨
+la couleur	/ku.lœʁ/	color	Quelle est ta couleur préférée ?		What's your favorite color?
+rouge	/ʁuʒ/	red	J'ai une voiture rouge.		I have a red car.
+bleu	/blø/	blue	Le ciel est bleu.		The sky is blue.
+jaune	/ʒon/	yellow	La banane est jaune.		Bananas are yellow.
+vert	/vɛʁ/	green	Le feu est vert.		The light is green.
+noir	/nwaʁ/	black	Le chat est noir.		The cat is black.
+blanc	/blɑ̃/	white	La neige est blanche, le mur est blanc.		The snow is white, the wall is white.
+gris	/ɡʁi/	gray	Le ciel est gris aujourd'hui.		The sky is gray today.
+rose	/ʁoz/	pink	Elle aime le rose.		She likes pink.
+marron	/ma.ʁɔ̃/	brown	J'ai les yeux marron.		I have brown eyes.
+## Clothes 👕
+les vêtements	/vɛt.mɑ̃/	clothes	J'achète des vêtements.		I'm buying clothes.
+la chemise	/ʃə.miz/	shirt	Cette chemise est belle.		This shirt is nice.
+le pantalon	/pɑ̃.ta.lɔ̃/	trousers, pants	Ce pantalon est trop long.		These trousers are too long.
+la robe	/ʁɔb/	dress	Elle porte une robe rouge.		She's wearing a red dress.
+la jupe	/ʒyp/	skirt	Sa jupe est courte.		Her skirt is short.
+les chaussures	/ʃo.syʁ/	shoes	J'ai de nouvelles chaussures.		I have new shoes.
+le chapeau	/ʃa.po/	hat	Il porte un chapeau.		He's wearing a hat.
+le manteau	/mɑ̃.to/	coat	Prends ton manteau, il fait froid.		Take your coat, it's cold.
+le pull	/pyl/	sweater	Ce pull est doux.		This sweater is soft.
+les chaussettes	/ʃo.sɛt/	socks	Où sont mes chaussettes ?		Where are my socks?
+## Home 🏠
+la chambre	/ʃɑ̃bʁ/	bedroom, room	Ma chambre est petite.		My room is small.
+la cuisine	/kɥi.zin/	kitchen, cooking	Maman est dans la cuisine.		Mom is in the kitchen.
+la salle de bains	/sal də bɛ̃/	bathroom	La salle de bains est à gauche.		The bathroom is on the left.
+le salon	/sa.lɔ̃/	living room	On regarde la télé dans le salon.		We watch TV in the living room.
+la porte	/pɔʁt/	door	Ferme la porte, s'il te plaît.		Close the door, please.
+la fenêtre	/fə.nɛtʁ/	window	Ouvre la fenêtre.		Open the window.
+la table	/tabl/	table	Le dîner est sur la table.		Dinner is on the table.
+la chaise	/ʃɛz/	chair	Prends une chaise.		Take a chair.
+le lit	/li/	bed	Je vais au lit.		I'm going to bed.
+le jardin	/ʒaʁ.dɛ̃/	garden	Il y a des fleurs dans le jardin.		There are flowers in the garden.
+## Food 2 🥖
+le fromage	/fʁɔ.maʒ/	cheese	J'adore le fromage.		I love cheese.
+le beurre	/bœʁ/	butter	Du pain avec du beurre.		Bread with butter.
+l'œuf	/œf/	egg	Je mange un œuf le matin.		I eat an egg in the morning.
+le lait	/lɛ/	milk	Je bois du lait.		I drink milk.
+le sucre	/sykʁ/	sugar	Tu veux du sucre ?		Do you want sugar?
+le sel	/sɛl/	salt	Passe-moi le sel.		Pass me the salt.
+le poulet	/pu.lɛ/	chicken	Je fais du poulet ce soir.		I'm making chicken tonight.
+les légumes	/le.ɡym/	vegetables	Mange tes légumes !		Eat your vegetables!
+le fruit	/fʁɥi/	fruit	Je mange un fruit après le repas.		I eat a piece of fruit after the meal.
+la soupe	/sup/	soup	La soupe est chaude.		The soup is hot.
+## Meals 🍽️
+le petit-déjeuner	/pə.ti de.ʒœ.ne/	breakfast	Le petit-déjeuner est prêt.		Breakfast is ready.
+le déjeuner	/de.ʒœ.ne/	lunch	Le déjeuner est à midi.		Lunch is at noon.
+le dîner	/di.ne/	dinner	Le dîner est servi.		Dinner is served.
+délicieux	/de.li.sjø/	delicious	Ce gâteau est délicieux.		This cake is delicious.
+la faim	/fɛ̃/	hunger	J'ai faim.		I'm hungry.
+la soif	/swaf/	thirst	J'ai soif.		I'm thirsty.
+cuisiner	/kɥi.zi.ne/	to cook	J'aime cuisiner.		I like cooking.
+le repas	/ʁə.pa/	meal	Bon repas !		Enjoy your meal!
+l'addition	/a.di.sjɔ̃/	the check, the bill	L'addition, s'il vous plaît.		The check, please.
+le gâteau	/ɡa.to/	cake	C'est mon gâteau d'anniversaire.		It's my birthday cake.
+## Animals 🐾
+le chien	/ʃjɛ̃/	dog	Mon chien s'appelle Max.		My dog's name is Max.
+le chat	/ʃa/	cat	Le chat dort sur le lit.		The cat is sleeping on the bed.
+l'oiseau	/wa.zo/	bird	L'oiseau chante.		The bird is singing.
+le cheval	/ʃə.val/	horse	Il monte à cheval.		He rides a horse.
+la vache	/vaʃ/	cow	La vache donne du lait.		Cows give milk.
+le cochon	/kɔ.ʃɔ̃/	pig	Le cochon est rose.		The pig is pink.
+le lapin	/la.pɛ̃/	rabbit	Le lapin mange une carotte.		The rabbit is eating a carrot.
+le poisson rouge	/pwa.sɔ̃ ʁuʒ/	goldfish	J'ai un poisson rouge.		I have a goldfish.
+l'animal	/a.ni.mal/	animal	Quel est ton animal préféré ?		What's your favorite animal?
+la souris	/su.ʁi/	mouse	Le chat attrape la souris.		The cat catches the mouse.
+## Nature 🌳
+l'arbre	/aʁbʁ/	tree	Cet arbre est très vieux.		This tree is very old.
+la fleur	/flœʁ/	flower	Je t'offre une fleur.		I'm giving you a flower.
+la montagne	/mɔ̃.taɲ/	mountain	On va à la montagne.		We're going to the mountains.
+la mer	/mɛʁ/	sea	J'aime nager dans la mer.		I like swimming in the sea.
+la rivière	/ʁi.vjɛʁ/	river	La rivière est froide.		The river is cold.
+le lac	/lak/	lake	Le lac est très grand.		The lake is very big.
+la plage	/plaʒ/	beach	On va à la plage cet été.		We're going to the beach this summer.
+le ciel	/sjɛl/	sky	Le ciel est clair.		The sky is clear.
+l'étoile	/e.twal/	star	Je vois une étoile.		I see a star.
+la lune	/lyn/	moon	La lune est pleine ce soir.		There's a full moon tonight.
+## City 🏙️
+la rue	/ʁy/	street	J'habite dans cette rue.		I live on this street.
+le pont	/pɔ̃/	bridge	On traverse le pont.		We cross the bridge.
+le parc	/paʁk/	park	Je cours dans le parc.		I run in the park.
+la banque	/bɑ̃k/	bank	La banque ouvre à neuf heures.		The bank opens at nine.
+la bibliothèque	/bi.bli.jɔ.tɛk/	library	J'étudie à la bibliothèque.		I study at the library.
+le musée	/my.ze/	museum	Le musée est gratuit le dimanche.		The museum is free on Sundays.
+l'église	/e.ɡliz/	church	L'église est très belle.		The church is very beautiful.
+la poste	/pɔst/	post office	Je vais à la poste.		I'm going to the post office.
+la pharmacie	/faʁ.ma.si/	pharmacy	Où est la pharmacie ?		Where's the pharmacy?
+le marché	/maʁ.ʃe/	market	J'achète des fruits au marché.		I buy fruit at the market.
+## Location 📍
+près de	/pʁɛ də/	near	J'habite près de la gare.		I live near the station.
+à côté de	/a ko.te də/	next to	La banque est à côté de la poste.		The bank is next to the post office.
+devant	/də.vɑ̃/	in front of	Je t'attends devant le cinéma.		I'll wait for you in front of the cinema.
+derrière	/dɛ.ʁjɛʁ/	behind	Le jardin est derrière la maison.		The garden is behind the house.
+sur	/syʁ/	on	Le livre est sur la table.		The book is on the table.
+sous	/su/	under	Le chien est sous la table.		The dog is under the table.
+dans	/dɑ̃/	in	Les clés sont dans mon sac.		The keys are in my bag.
+entre	/ɑ̃tʁ/	between	La pharmacie est entre la banque et le café.		The pharmacy is between the bank and the café.
+en face de	/ɑ̃ fas də/	opposite	La gare est en face de l'hôtel.		The station is opposite the hotel.
+tout droit	/tu dʁwa/	straight ahead	Allez tout droit.		Go straight ahead.
+## Transportation 🚆
+le métro	/me.tʁo/	subway, metro	Je prends le métro.		I take the metro.
+le vélo	/ve.lo/	bike	Je vais au travail à vélo.		I go to work by bike.
+le taxi	/tak.si/	taxi	On prend un taxi ?		Shall we take a taxi?
+le bateau	/ba.to/	boat	On va sur l'île en bateau.		We go to the island by boat.
+la station	/sta.sjɔ̃/	(metro) station	Où est la station de métro ?		Where's the metro station?
+l'aéroport	/a.e.ʁɔ.pɔʁ/	airport	Je vais à l'aéroport.		I'm going to the airport.
+conduire	/kɔ̃.dɥiʁ/	to drive	Je sais conduire.		I can drive.
+prendre	/pʁɑ̃dʁ/	to take	Je vais prendre le bus.		I'm going to take the bus.
+le retard	/ʁə.taʁ/	delay	Le train a du retard.		The train is delayed.
+la valise	/va.liz/	suitcase	Ma valise est lourde.		My suitcase is heavy.
+## Travel ✈️
+le voyage	/vwa.jaʒ/	trip, journey	Bon voyage !		Have a good trip!
+les vacances	/va.kɑ̃s/	vacation, holidays	Je suis en vacances.		I'm on vacation.
+le passeport	/pas.pɔʁ/	passport	J'ai oublié mon passeport.		I forgot my passport.
+la carte	/kaʁt/	map, card	Regarde la carte.		Look at the map.
+la réservation	/ʁe.zɛʁ.va.sjɔ̃/	reservation	J'ai une réservation.		I have a reservation.
+le touriste	/tu.ʁist/	tourist	Il y a beaucoup de touristes, et ce touriste est perdu.		There are many tourists, and this tourist is lost.
+visiter	/vi.zi.te/	to visit	Je veux visiter Paris.		I want to visit Paris.
+l'étranger	/e.tʁɑ̃.ʒe/	abroad, foreigner	Je travaille à l'étranger.		I work abroad.
+la chambre d'hôtel	/ʃɑ̃bʁ do.tɛl/	hotel room	La chambre d'hôtel est propre.		The hotel room is clean.
+le souvenir	/suv.niʁ/	souvenir, memory	J'achète un souvenir.		I'm buying a souvenir.
+## Body 🧍
+le corps	/kɔʁ/	body	Le sport est bon pour le corps.		Sport is good for the body.
+le visage	/vi.zaʒ/	face	Elle a un joli visage.		She has a pretty face.
+le nez	/ne/	nose	J'ai le nez qui coule.		I have a runny nose.
+la bouche	/buʃ/	mouth	Ouvre la bouche.		Open your mouth.
+l'oreille	/ɔ.ʁɛj/	ear	J'ai mal à l'oreille.		My ear hurts.
+les cheveux	/ʃə.vø/	hair	Elle a les cheveux longs.		She has long hair.
+le bras	/bʁa/	arm	J'ai mal au bras.		My arm hurts.
+la jambe	/ʒɑ̃b/	leg	Ma jambe me fait mal.		My leg hurts.
+le dos	/do/	back	J'ai mal au dos.		My back hurts.
+le ventre	/vɑ̃tʁ/	stomach, belly	J'ai mal au ventre.		I have a stomachache.
+## Health 🩺
+la fièvre	/fjɛvʁ/	fever	J'ai de la fièvre.		I have a fever.
+le rhume	/ʁym/	cold	J'ai un rhume.		I have a cold.
+avoir mal	/a.vwaʁ mal/	to hurt	J'ai mal à la tête.		I have a headache.
+la pharmacienne	/faʁ.ma.sjɛn/	pharmacist (female)	La pharmacienne est gentille.		The pharmacist is kind.
+le dentiste	/dɑ̃.tist/	dentist	Je vais chez le dentiste.		I'm going to the dentist.
+la douleur	/du.lœʁ/	pain	La douleur est forte.		The pain is strong.
+se reposer	/sə ʁə.po.ze/	to rest	Tu dois te reposer.		You need to rest.
+guérir	/ɡe.ʁiʁ/	to heal, to get better	Je vais vite guérir.		I'm going to get better quickly.
+l'ordonnance	/ɔʁ.dɔ.nɑ̃s/	prescription	Voici votre ordonnance.		Here's your prescription.
+la toux	/tu/	cough	J'ai une mauvaise toux.		I have a bad cough.
+## Jobs 👩‍⚕️
+le métier	/me.tje/	job, trade	Quel est ton métier ?		What do you do for a living?
+l'infirmière	/ɛ̃.fiʁ.mjɛʁ/	nurse (female)	Ma sœur est infirmière.		My sister is a nurse.
+le cuisinier	/kɥi.zi.nje/	cook	Le cuisinier prépare le repas.		The cook prepares the meal.
+le policier	/pɔ.li.sje/	police officer	Le policier aide les gens.		The police officer helps people.
+le chauffeur	/ʃo.fœʁ/	driver	Le chauffeur de bus est sympa.		The bus driver is nice.
+l'ingénieur	/ɛ̃.ʒe.njœʁ/	engineer	Mon frère est ingénieur.		My brother is an engineer.
+l'avocat	/a.vɔ.ka/	lawyer	J'ai besoin d'un avocat.		I need a lawyer.
+le vendeur	/vɑ̃.dœʁ/	salesperson	Le vendeur est aimable.		The salesman is friendly.
+le serveur	/sɛʁ.vœʁ/	waiter	Le serveur apporte le menu.		The waiter brings the menu.
+l'agriculteur	/a.ɡʁi.kyl.tœʁ/	farmer	L'agriculteur travaille dans les champs.		The farmer works in the fields.
+## School 📚
+la classe	/klas/	class, classroom	Il y a vingt élèves dans la classe.		There are twenty pupils in the class.
+l'élève	/e.lɛv/	pupil, student	Cet élève est très sérieux.		This pupil is very serious.
+les devoirs	/də.vwaʁ/	homework	J'ai beaucoup de devoirs.		I have a lot of homework.
+l'examen	/ɛɡ.za.mɛ̃/	exam	L'examen est demain.		The exam is tomorrow.
+la question	/kɛs.tjɔ̃/	question	J'ai une question.		I have a question.
+la réponse	/ʁe.pɔ̃s/	answer	Quelle est la réponse ?		What's the answer?
+le mot	/mo/	word	Je ne connais pas ce mot.		I don't know this word.
+la phrase	/fʁaz/	sentence	Lis cette phrase.		Read this sentence.
+la langue	/lɑ̃ɡ/	language, tongue	Je parle trois langues, et ma langue préférée est le français.		I speak three languages, and my favorite language is French.
+l'université	/y.ni.vɛʁ.si.te/	university	Je vais à l'université.		I go to university.
+## Verbs 1 🏃
+ouvrir	/u.vʁiʁ/	to open	Tu peux ouvrir la fenêtre ?		Can you open the window?
+fermer	/fɛʁ.me/	to close	N'oublie pas de fermer la porte.		Don't forget to close the door.
+s'asseoir	/sa.swaʁ/	to sit down	Vous pouvez vous asseoir.		You may sit down.
+marcher	/maʁ.ʃe/	to walk	J'aime marcher le soir.		I like walking in the evening.
+courir	/ku.ʁiʁ/	to run	Je cours tous les matins.		I run every morning.
+attendre	/a.tɑ̃dʁ/	to wait	J'attends le bus.		I'm waiting for the bus.
+aider	/e.de/	to help	Je peux vous aider ?		Can I help you?
+donner	/dɔ.ne/	to give	Donne-moi ton numéro.		Give me your number.
+savoir	/sa.vwaʁ/	to know (facts, how to)	Je ne sais pas.		I don't know.
+connaître	/kɔ.nɛtʁ/	to know (people, places)	Je connais ce restaurant.		I know this restaurant.
+## Verbs 2 🧠
+penser	/pɑ̃.se/	to think	Je pense à toi.		I'm thinking of you.
+comprendre	/kɔ̃.pʁɑ̃dʁ/	to understand	Je ne comprends pas.		I don't understand.
+se souvenir	/sə suv.niʁ/	to remember	Je me souviens de toi.		I remember you.
+oublier	/u.bli.je/	to forget	J'ai oublié mes clés.		I forgot my keys.
+apprendre	/a.pʁɑ̃dʁ/	to learn	J'apprends le français.		I'm learning French.
+enseigner	/ɑ̃.se.ɲe/	to teach	Elle enseigne l'anglais.		She teaches English.
+demander	/də.mɑ̃.de/	to ask	Je demande le chemin.		I ask for directions.
+répondre	/ʁe.pɔ̃dʁ/	to answer	Réponds à ma question.		Answer my question.
+dire	/diʁ/	to say	Qu'est-ce que tu dis ?		What are you saying?
+expliquer	/ɛks.pli.ke/	to explain	Peux-tu expliquer ?		Can you explain?
+## Verbs 3 🛍️
+vendre	/vɑ̃dʁ/	to sell	Je vends mon vélo.		I'm selling my bike.
+payer	/pe.je/	to pay	Je vais payer.		I'll pay.
+chercher	/ʃɛʁ.ʃe/	to look for	Je cherche mes lunettes.		I'm looking for my glasses.
+trouver	/tʁu.ve/	to find	J'ai trouvé mes clés.		I found my keys.
+perdre	/pɛʁdʁ/	to lose	J'ai perdu mon portefeuille.		I lost my wallet.
+porter	/pɔʁ.te/	to carry, to wear	Elle porte une robe bleue.		She's wearing a blue dress.
+mettre	/mɛtʁ/	to put, to put on	Mets ton manteau.		Put on your coat.
+laver	/la.ve/	to wash	Je lave la voiture.		I wash the car.
+envoyer	/ɑ̃.vwa.je/	to send	J'envoie un message.		I send a message.
+recevoir	/ʁə.sə.vwaʁ/	to receive	J'ai reçu ta lettre.		I got your letter.
+## Verbs 4 ⏰
+commencer	/kɔ.mɑ̃.se/	to begin	Le film va commencer.		The movie is about to start.
+finir	/fi.niʁ/	to finish	J'ai fini mes devoirs.		I've finished my homework.
+arriver	/a.ʁi.ve/	to arrive	J'arrive dans cinq minutes.		I'll be there in five minutes.
+partir	/paʁ.tiʁ/	to leave	Je pars demain.		I'm leaving tomorrow.
+rentrer	/ʁɑ̃.tʁe/	to go home	Je rentre à la maison.		I'm going home.
+sortir	/sɔʁ.tiʁ/	to go out	On sort ce soir ?		Shall we go out tonight?
+rester	/ʁɛs.te/	to stay	Je reste à la maison.		I'm staying at home.
+se lever	/sə lə.ve/	to get up	Je me lève à sept heures.		I get up at seven.
+se coucher	/sə ku.ʃe/	to go to bed	Je me couche à onze heures.		I go to bed at eleven.
+se laver	/sə la.ve/	to wash (oneself)	Je me lave le matin.		I wash in the morning.
+## Feelings 😊
+triste	/tʁist/	sad	Je suis triste aujourd'hui.		I'm sad today.
+content	/kɔ̃.tɑ̃/	glad, pleased	Je suis content de te voir.		I'm glad to see you.
+en colère	/ɑ̃ kɔ.lɛʁ/	angry	Mon père est en colère.		My father is angry.
+la peur	/pœʁ/	fear	J'ai peur du noir.		I'm afraid of the dark.
+inquiet	/ɛ̃.kjɛ/	worried	Je suis inquiet pour toi.		I'm worried about you.
+surpris	/syʁ.pʁi/	surprised	Je suis surpris !		I'm surprised!
+fier	/fjɛʁ/	proud	Je suis fier de toi.		I'm proud of you.
+seul	/sœl/	alone, lonely	Je suis seul ce soir.		I'm alone tonight.
+amoureux	/a.mu.ʁø/	in love	Il est amoureux de Marie.		He's in love with Marie.
+calme	/kalm/	calm	Reste calme.		Stay calm.
+## Describing people 🙂
+beau	/bo/	beautiful, handsome	Il fait beau aujourd'hui.		The weather is nice today.
+joli	/ʒɔ.li/	pretty	Quel joli jardin !		What a pretty garden!
+gentil	/ʒɑ̃.ti/	kind	Tu es très gentil.		You're very kind.
+jeune	/ʒœn/	young	Elle est jeune.		She's young.
+mince	/mɛ̃s/	slim	Elle est grande et mince.		She's tall and slim.
+gros	/ɡʁo/	fat, big	Le chat est gros.		The cat is fat.
+drôle	/dʁol/	funny	Ce film est drôle.		This movie is funny.
+intelligent	/ɛ̃.te.li.ʒɑ̃/	intelligent, smart	Elle est très intelligente, et son frère est intelligent aussi.		She's very smart, and her brother is smart too.
+timide	/ti.mid/	shy	Mon fils est timide.		My son is shy.
+sympa	/sɛ̃.pa/	nice	Ton ami est sympa.		Your friend is nice.
+## Adjectives 2 📏
+long	/lɔ̃/	long	Le chemin est long.		The way is long.
+court	/kuʁ/	short	Ce film est court.		This movie is short.
+lourd	/luʁ/	heavy	Ce sac est lourd.		This bag is heavy.
+léger	/le.ʒe/	light	Ce manteau est léger.		This coat is light.
+facile	/fa.sil/	easy	C'est facile !		It's easy!
+difficile	/di.fi.sil/	difficult	Le français est difficile.		French is difficult.
+rapide	/ʁa.pid/	fast, quick	Le TGV est rapide.		The TGV is fast.
+lent	/lɑ̃/	slow	Internet est lent.		The internet is slow.
+plein	/plɛ̃/	full	Le verre est plein.		The glass is full.
+vide	/vid/	empty	La bouteille est vide.		The bottle is empty.
+## Adjectives 3 🧹
+propre	/pʁɔpʁ/	clean	La chambre est propre.		The room is clean.
+sale	/sal/	dirty	Ta chemise est sale.		Your shirt is dirty.
+ouvert	/u.vɛʁ/	open	Le magasin est ouvert.		The shop is open.
+fermé	/fɛʁ.me/	closed	Le musée est fermé le lundi.		The museum is closed on Mondays.
+libre	/libʁ/	free	Tu es libre ce soir ?		Are you free tonight?
+occupé	/ɔ.ky.pe/	busy, occupied	Je suis occupé.		I'm busy.
+important	/ɛ̃.pɔʁ.tɑ̃/	important	C'est très important.		It's very important.
+possible	/pɔ.sibl/	possible	C'est possible ?		Is that possible?
+prêt	/pʁɛ/	ready	Je suis prêt.		I'm ready.
+même	/mɛm/	same	On a le même âge.		We're the same age.
+## Time expressions ⏳
+toujours	/tu.ʒuʁ/	always	Il est toujours en retard.		He's always late.
+souvent	/su.vɑ̃/	often	Je vais souvent au cinéma.		I often go to the movies.
+parfois	/paʁ.fwa/	sometimes	Parfois, je cuisine.		Sometimes I cook.
+jamais	/ʒa.mɛ/	never	Je ne bois jamais de café.		I never drink coffee.
+déjà	/de.ʒa/	already	J'ai déjà mangé.		I've already eaten.
+encore	/ɑ̃.kɔʁ/	still, again	Je suis encore fatigué.		I'm still tired.
+bientôt	/bjɛ̃.to/	soon	À bientôt !		See you soon!
+tôt	/to/	early	Je me lève tôt.		I get up early.
+tard	/taʁ/	late	Il est tard.		It's late.
+après	/a.pʁɛ/	after	Après le travail, je fais du sport.		After work, I exercise.
+## Time 2 🕐
+avant	/a.vɑ̃/	before	Lave-toi les mains avant le repas.		Wash your hands before the meal.
+pendant	/pɑ̃.dɑ̃/	during	J'ai dormi pendant le film.		I slept during the movie.
+l'heure	/œʁ/	hour, time (o'clock)	Quelle heure est-il ?		What time is it?
+la minute	/mi.nyt/	minute	Attends une minute.		Wait a minute.
+midi	/mi.di/	noon	On mange à midi.		We eat at noon.
+minuit	/mi.nɥi/	midnight	Il est minuit.		It's midnight.
+la nuit	/nɥi/	night	Bonne nuit !		Good night!
+l'après-midi	/a.pʁɛ mi.di/	afternoon	Je travaille l'après-midi.		I work in the afternoon.
+la date	/dat/	date	Quelle est la date aujourd'hui ?		What's the date today?
+l'anniversaire	/a.ni.vɛʁ.sɛʁ/	birthday	Joyeux anniversaire !		Happy birthday!
+## Numbers 2 🔢
+onze	/ɔ̃z/	eleven	J'ai onze ans.		I'm eleven years old.
+douze	/duz/	twelve	Il y a douze mois.		There are twelve months.
+vingt	/vɛ̃/	twenty	J'ai vingt ans.		I'm twenty years old.
+trente	/tʁɑ̃t/	thirty	Il fait trente degrés.		It's thirty degrees.
+cent	/sɑ̃/	hundred	Il y a cent personnes.		There are a hundred people.
+mille	/mil/	thousand	Mille mercis !		Thanks a million!
+premier	/pʁə.mje/	first	C'est mon premier jour.		It's my first day.
+dernier	/dɛʁ.nje/	last	C'est le dernier bus.		It's the last bus.
+la moitié	/mwa.tje/	half	Je mange la moitié.		I'll eat half.
+l'euro	/ø.ʁo/	euro	Ça fait cinq euros.		That's five euros.
+## Shopping 🛒
+le prix	/pʁi/	price	Quel est le prix ?		What's the price?
+la taille	/taj/	size, height	Quelle est votre taille ?		What's your size?
+le client	/kli.jɑ̃/	customer	Le client est content.		The customer is happy.
+les soldes	/sɔld/	sales	Les soldes commencent demain.		The sales start tomorrow.
+le sac	/sak/	bag	Mon sac est lourd.		My bag is heavy.
+le cadeau	/ka.do/	gift	C'est un cadeau pour toi.		It's a gift for you.
+la monnaie	/mɔ.nɛ/	change (coins)	Vous avez de la monnaie ?		Do you have change?
+le ticket de caisse	/ti.kɛ də kɛs/	receipt	Voici votre ticket de caisse.		Here's your receipt.
+essayer	/e.se.je/	to try (on)	Je peux essayer cette robe ?		Can I try on this dress?
+coûter	/ku.te/	to cost	Ça coûte combien ?		How much does it cost?
+## Hobbies 🎸
+le loisir	/lwa.ziʁ/	leisure, hobby	Quels sont tes loisirs ?		What are your hobbies?
+la lecture	/lɛk.tyʁ/	reading	J'aime la lecture.		I like reading.
+nager	/na.ʒe/	to swim	J'aime nager.		I like swimming.
+danser	/dɑ̃.se/	to dance	On va danser ce soir.		We're going dancing tonight.
+chanter	/ʃɑ̃.te/	to sing	J'aime chanter.		I like singing.
+la chanson	/ʃɑ̃.sɔ̃/	song	C'est ma chanson préférée.		It's my favorite song.
+dessiner	/de.si.ne/	to draw	Mon fils aime dessiner.		My son likes drawing.
+la photo	/fɔ.to/	photo	Je prends une photo.		I take a photo.
+le jeu	/ʒø/	game	C'est un jeu amusant.		It's a fun game.
+le football	/fut.bol/	soccer, football	Je joue au football.		I play soccer.
+## Daily life 🧺
+le travail	/tʁa.vaj/	work, job	Je vais au travail.		I'm going to work.
+le bureau	/by.ʁo/	office, desk	Je suis au bureau.		I'm at the office.
+la réunion	/ʁe.y.njɔ̃/	meeting	J'ai une réunion à dix heures.		I have a meeting at ten.
+le ménage	/me.naʒ/	housework, cleaning	Je fais le ménage.		I do the cleaning.
+la douche	/duʃ/	shower	Je prends une douche.		I take a shower.
+les courses	/kuʁs/	shopping, groceries	Je fais les courses.		I do the grocery shopping.
+la clé	/kle/	key	Où est la clé ?		Where's the key?
+le parapluie	/pa.ʁa.plɥi/	umbrella	Prends un parapluie.		Take an umbrella.
+les lunettes	/ly.nɛt/	glasses	Je porte des lunettes.		I wear glasses.
+le portefeuille	/pɔʁt.fœj/	wallet	Mon portefeuille est vide.		My wallet is empty.
+## Communication 💬
+le message	/me.saʒ/	message	J'ai reçu ton message.		I got your message.
+la lettre	/lɛtʁ/	letter	J'écris une lettre.		I'm writing a letter.
+le numéro	/ny.me.ʁo/	number	Quel est ton numéro ?		What's your number?
+l'adresse	/a.dʁɛs/	address	Quelle est ton adresse ?		What's your address?
+appeler	/a.pə.le/	to call	Je t'appelle ce soir.		I'll call you tonight.
+les nouvelles	/nu.vɛl/	news	J'ai de bonnes nouvelles.		I have good news.
+l'histoire	/is.twaʁ/	story, history	Raconte-moi une histoire.		Tell me a story.
+l'idée	/i.de/	idea	C'est une bonne idée.		That's a good idea.
+le problème	/pʁɔ.blɛm/	problem	Pas de problème !		No problem!
+l'erreur	/e.ʁœʁ/	mistake	C'est une erreur.		It's a mistake.
+## Weekend activities 🎉
+la fête	/fɛt/	party, festival	On fait une fête samedi.		We're having a party on Saturday.
+inviter	/ɛ̃.vi.te/	to invite	Je t'invite au restaurant.		I'm taking you out to a restaurant.
+le rendez-vous	/ʁɑ̃.de.vu/	appointment, date	J'ai un rendez-vous chez le médecin.		I have a doctor's appointment.
+le cinéma	/si.ne.ma/	cinema	On va au cinéma ?		Shall we go to the movies?
+le concert	/kɔ̃.sɛʁ/	concert	Le concert commence à vingt heures.		The concert starts at 8 p.m.
+la promenade	/pʁɔm.nad/	walk	On fait une promenade ?		Shall we go for a walk?
+s'amuser	/sa.my.ze/	to have fun	Amusez-vous bien !		Have fun!
+le pique-nique	/pik.nik/	picnic	On fait un pique-nique au parc.		We're having a picnic in the park.
+le cirque	/siʁk/	circus	Les enfants adorent le cirque.		Children love the circus.
+le spectacle	/spɛk.takl/	show	Le spectacle était magnifique.		The show was wonderful.

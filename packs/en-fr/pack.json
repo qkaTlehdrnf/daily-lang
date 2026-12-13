@@ -1,0 +1,36 @@
+{
+  "id": "en-fr",
+  "from": "en",
+  "to": "fr",
+  "order": 4,
+  "name": "French",
+  "nativeName": "Français",
+  "flag": "🇫🇷",
+  "speechLang": "fr-FR",
+  "script": "latin",
+  "hello": "Bonjour",
+  "levels": "A1~B2",
+  "articles": [
+    "le",
+    "la",
+    "les",
+    "l'",
+    "un",
+    "une"
+  ],
+  "courses": [
+    {
+      "level": "A1",
+      "file": "a1.tsv"
+    },
+    {
+      "level": "A2",
+      "file": "a2.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/a1.tsv",
+    "sentences/a2.tsv"
+  ],
+  "generated": true
+}
