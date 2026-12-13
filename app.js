@@ -4,8 +4,8 @@
 const APP_VERSION = '0.9.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어])
 const CHANGES = [
-  ['0.9.0', '영어를 쓰는 사람도 배울 수 있어요: 영어로 배우는 중국어·일본어·프랑스어·독일어·스페인어 과정과 영어 화면', 'English speakers can now learn too: Chinese, Japanese, French, German and Spanish courses in English, with the app in English'],
-  ['0.8.2', '처음 켤 때 내가 쓰는 언어를 먼저 고르고, 그 다음 배울 언어를 골라요 (설정 → 내가 쓰는 언어에서 바꿀 수 있어요)'],
+  ['0.9.0', '처음 켤 때 내가 쓰는 언어를 먼저 골라요(설정에서 바꿀 수 있어요). 영어를 쓰는 사람도 배울 수 있어요: 영어로 배우는 중국어·일본어·프랑스어·독일어·스페인어 과정과 영어 화면', 'English speakers can now learn too: Chinese, Japanese, French, German and Spanish courses in English, with the app in English. Pick your language in Settings'],
+  ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요', 'New logo with 가·A·あ·学 for many languages'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
   ['0.7.6', '한자 쓰기에서 🔍 크게 버튼으로 쓰는 칸을 크게 키울 수 있어요'],
