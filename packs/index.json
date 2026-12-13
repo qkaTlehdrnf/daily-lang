@@ -99,7 +99,7 @@
    "speechLang": "en-US",
    "script": "latin",
    "hello": "Hello",
-   "levels": "A1 기초",
+   "levels": "A1~B2",
    "articles": [
     "the",
     "a",
@@ -109,25 +109,64 @@
     {
      "level": "A1",
      "file": "packs/ko-en/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/ko-en/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/ko-en/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/ko-en/b2.tsv"
     }
    ],
    "sentences": [
-    "packs/ko-en/sentences/a1.tsv"
+    "packs/ko-en/sentences/a1.tsv",
+    "packs/ko-en/sentences/a2.tsv",
+    "packs/ko-en/sentences/b1.tsv",
+    "packs/ko-en/sentences/b2.tsv"
    ],
    "files": {
     "packs/ko-en/a1.tsv": {
      "sha": "05398850ee25eb69d69d876f69e5bd28c1f0c86c",
      "size": 12138
     },
+    "packs/ko-en/a2.tsv": {
+     "sha": "dfa266578af1ddc5cdb4fe7097deec61bda8f40c",
+     "size": 29303
+    },
+    "packs/ko-en/b1.tsv": {
+     "sha": "cf711145ef6ac2a4449db19caed01df7e864e111",
+     "size": 31672
+    },
+    "packs/ko-en/b2.tsv": {
+     "sha": "b2afb2b6ed7e4cf6b2becbbeca951c0287fa93e1",
+     "size": 33600
+    },
     "packs/ko-en/sentences/a1.tsv": {
      "sha": "d547986028c5a993c570c1a785372e3d505f4b98",
      "size": 8827
+    },
+    "packs/ko-en/sentences/a2.tsv": {
+     "sha": "e69ecb9bfef5ee41ab61232cfad7c570dad986a1",
+     "size": 21010
+    },
+    "packs/ko-en/sentences/b1.tsv": {
+     "sha": "b6cc85808fa27c25f6e872f1eb9488cf7f10ccbd",
+     "size": 22492
+    },
+    "packs/ko-en/sentences/b2.tsv": {
+     "sha": "41fb0100ea2f5f5bf6f54d9af16f8542b08969dc",
+     "size": 23540
     }
    },
-   "words": 150,
-   "units": 15,
-   "sentenceCount": 300,
-   "size": 20965
+   "words": 1190,
+   "units": 122,
+   "sentenceCount": 2380,
+   "size": 182582
   },
   {
    "id": "ko-ja",
