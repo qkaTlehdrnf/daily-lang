@@ -1,0 +1,377 @@
+# A2 · Englisch (de) — scripts/build-pairs.mjs 가 packs/ko-en/a2.tsv + trans/en/de/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Wochentage 📅
+Monday	/ˈmʌndeɪ/	der Montag	I start work on Monday.		Am Montag fange ich mit der Arbeit an.
+Tuesday	/ˈtuːzdeɪ/	der Dienstag	I have English class on Tuesday.		Am Dienstag habe ich Englischunterricht.
+Wednesday	/ˈwɛnzdeɪ/	der Mittwoch	The shop is closed on Wednesday.		Am Mittwoch ist der Laden geschlossen.
+Thursday	/ˈθɜːrzdeɪ/	der Donnerstag	We play tennis on Thursday.		Am Donnerstag spielen wir Tennis.
+Friday	/ˈfraɪdeɪ/	der Freitag	Let's meet on Friday night.		Treffen wir uns am Freitagabend.
+Saturday	/ˈsætərdeɪ/	der Samstag	I clean my room on Saturday.		Am Samstag räume ich mein Zimmer auf.
+Sunday	/ˈsʌndeɪ/	der Sonntag	I sleep late on Sunday.		Am Sonntag schlafe ich lange.
+birthday	/ˈbɜːrθdeɪ/	der Geburtstag	My birthday is in May.		Mein Geburtstag ist im Mai.
+date	/deɪt/	das Datum, das Date	What is the date today?		Welches Datum ist heute?
+holiday	/ˈhɑːlədeɪ/	der Feiertag, der Urlaub	Tomorrow is a holiday.		Morgen ist ein Feiertag.
+## Monate 🗓️
+January	/ˈdʒænjuɛri/	der Januar	It is cold in January.		Im Januar ist es kalt.
+February	/ˈfɛbruɛri/	der Februar	February is a short month.		Der Februar ist ein kurzer Monat.
+March	/mɑːrtʃ/	der März	School starts in March.		Die Schule beginnt im März.
+April	/ˈeɪprəl/	der April	Flowers come out in April.		Im April blühen die Blumen.
+May	/meɪ/	der Mai	My birthday is in May.		Mein Geburtstag ist im Mai.
+June	/dʒuːn/	der Juni	It rains a lot in June.		Im Juni regnet es viel.
+July	/dʒuˈlaɪ/	der Juli	July is very hot.		Der Juli ist sehr heiß.
+August	/ˈɔːɡəst/	der August	I take a vacation in August.		Im August mache ich Urlaub.
+September	/sɛpˈtɛmbər/	der September	The weather is nice in September.		Im September ist das Wetter schön.
+October	/ɑːkˈtoʊbər/	der Oktober	The leaves turn red in October.		Im Oktober werden die Blätter rot.
+November	/noʊˈvɛmbər/	der November	It gets cold in November.		Im November wird es kalt.
+December	/dɪˈsɛmbər/	der Dezember	It snows in December.		Im Dezember schneit es.
+## Farben 🎨
+color	/ˈkʌlər/	die Farbe	What color do you like?		Welche Farbe magst du?
+red	/rɛd/	rot	She has a red bag.		Sie hat eine rote Tasche.
+blue	/bluː/	blau	The sky is blue.		Der Himmel ist blau.
+yellow	/ˈjɛloʊ/	gelb	The banana is yellow.		Die Banane ist gelb.
+green	/ɡriːn/	grün	The grass is green.		Das Gras ist grün.
+black	/blæk/	schwarz	I have a black cat.		Ich habe eine schwarze Katze.
+white	/waɪt/	weiß	The snow is white.		Der Schnee ist weiß.
+brown	/braʊn/	braun	My dog is brown.		Mein Hund ist braun.
+pink	/pɪŋk/	rosa	The flowers are pink.		Die Blumen sind rosa.
+gray	/ɡreɪ/	grau	The sky is gray today.		Der Himmel ist heute grau.
+## Kleidung 👕
+clothes	/kloʊðz/	die Kleidung	I need new clothes.		Ich brauche neue Kleidung.
+shirt	/ʃɜːrt/	das Hemd	This shirt is too big.		Dieses Hemd ist zu groß.
+pants	/pænts/	die Hose	These pants are long.		Diese Hose ist lang.
+dress	/drɛs/	das Kleid	She has a long dress.		Sie hat ein langes Kleid.
+skirt	/skɜːrt/	der Rock	Her skirt is short.		Ihr Rock ist kurz.
+shoes	/ʃuːz/	die Schuhe	Take off your shoes, please.		Bitte zieh die Schuhe aus.
+hat	/hæt/	der Hut	He always wears a hat.		Er trägt immer einen Hut.
+coat	/koʊt/	der Mantel	Wear your coat. It is cold.		Zieh deinen Mantel an. Es ist kalt.
+jacket	/ˈdʒækɪt/	die Jacke	I left my jacket at school.		Ich habe meine Jacke in der Schule gelassen.
+socks	/sɑːks/	die Socken	I need clean socks.		Ich brauche saubere Socken.
+## Im Haus 🏠
+room	/ruːm/	das Zimmer	My room is small.		Mein Zimmer ist klein.
+kitchen	/ˈkɪtʃɪn/	die Küche	My mother is in the kitchen.		Meine Mutter ist in der Küche.
+bathroom	/ˈbæθruːm/	das Bad, die Toilette	Where is the bathroom?		Wo ist die Toilette?
+bedroom	/ˈbɛdruːm/	das Schlafzimmer	The house has two bedrooms.		Das Haus hat zwei Schlafzimmer.
+door	/dɔːr/	die Tür	Please close the door.		Bitte mach die Tür zu.
+window	/ˈwɪndoʊ/	das Fenster	Can I open the window?		Darf ich das Fenster aufmachen?
+table	/ˈteɪbəl/	der Tisch	The keys are on the table.		Die Schlüssel liegen auf dem Tisch.
+chair	/tʃɛr/	der Stuhl	Please sit on this chair.		Bitte setz dich auf diesen Stuhl.
+bed	/bɛd/	das Bett	I go to bed at eleven.		Ich gehe um elf ins Bett.
+sofa	/ˈsoʊfə/	das Sofa	The cat is sleeping on the sofa.		Die Katze schläft auf dem Sofa.
+## Obst und Gemüse 🥕
+banana	/bəˈnænə/	die Banane	I eat a banana every morning.		Ich esse jeden Morgen eine Banane.
+orange	/ˈɔːrɪndʒ/	die Orange, orange	I want an orange juice.		Ich möchte einen Orangensaft.
+grape	/ɡreɪp/	die Traube	These grapes are sweet.		Diese Trauben sind süß.
+strawberry	/ˈstrɔːbɛri/	die Erdbeere	I love strawberry cake.		Ich liebe Erdbeerkuchen.
+watermelon	/ˈwɔːtərmɛlən/	die Wassermelone	We eat watermelon in summer.		Im Sommer essen wir Wassermelone.
+tomato	/təˈmeɪtoʊ/	die Tomate	I put a tomato in the salad.		Ich tue eine Tomate in den Salat.
+potato	/pəˈteɪtoʊ/	die Kartoffel	I like potato soup.		Ich mag Kartoffelsuppe.
+carrot	/ˈkærət/	die Karotte	Rabbits eat carrots.		Kaninchen fressen Karotten.
+onion	/ˈʌnjən/	die Zwiebel	I need one onion.		Ich brauche eine Zwiebel.
+vegetable	/ˈvɛdʒtəbəl/	das Gemüse	Eat your vegetables.		Iss dein Gemüse.
+## Mahlzeiten 🍽️
+breakfast	/ˈbrɛkfəst/	das Frühstück	I have breakfast at seven.		Ich frühstücke um sieben.
+lunch	/lʌntʃ/	das Mittagessen	Let's have lunch together.		Lass uns zusammen zu Mittag essen.
+dinner	/ˈdɪnər/	das Abendessen	Dinner is at six.		Das Abendessen ist um sechs.
+egg	/ɛɡ/	das Ei	I eat two eggs for breakfast.		Zum Frühstück esse ich zwei Eier.
+milk	/mɪlk/	die Milch	Children drink milk.		Kinder trinken Milch.
+cheese	/tʃiːz/	der Käse	I like cheese on bread.		Ich mag Käse auf Brot.
+salt	/sɔːlt/	das Salz	Can you pass the salt?		Kannst du mir das Salz geben?
+sugar	/ˈʃʊɡər/	der Zucker	No sugar, please.		Ohne Zucker, bitte.
+soup	/suːp/	die Suppe	This soup is hot.		Diese Suppe ist heiß.
+cake	/keɪk/	der Kuchen	We have a birthday cake.		Wir haben eine Geburtstagstorte.
+## Geschmack und Kochen 🍳
+delicious	/dɪˈlɪʃəs/	lecker	This pizza is delicious.		Diese Pizza ist lecker.
+sweet	/swiːt/	süß	This cake is very sweet.		Dieser Kuchen ist sehr süß.
+salty	/ˈsɔːlti/	salzig	The soup is too salty.		Die Suppe ist zu salzig.
+spicy	/ˈspaɪsi/	scharf	Korean food is often spicy.		Koreanisches Essen ist oft scharf.
+cook	/kʊk/	kochen	I cook dinner every day.		Ich koche jeden Tag das Abendessen.
+hungry	/ˈhʌŋɡri/	hungrig	I am very hungry.		Ich habe großen Hunger.
+thirsty	/ˈθɜːrsti/	durstig	I am thirsty. I need water.		Ich habe Durst. Ich brauche Wasser.
+menu	/ˈmɛnjuː/	die Speisekarte	Can I see the menu?		Kann ich die Speisekarte sehen?
+order	/ˈɔːrdər/	bestellen, die Bestellung	Are you ready to order?		Möchten Sie bestellen?
+taste	/teɪst/	der Geschmack, probieren	Taste this soup.		Probier diese Suppe.
+## Tiere 🐶
+dog	/dɔːɡ/	der Hund	I walk my dog every day.		Ich gehe jeden Tag mit meinem Hund spazieren.
+cat	/kæt/	die Katze	My cat sleeps all day.		Meine Katze schläft den ganzen Tag.
+bird	/bɜːrd/	der Vogel	A bird is singing.		Ein Vogel singt.
+horse	/hɔːrs/	das Pferd	The horse runs fast.		Das Pferd läuft schnell.
+cow	/kaʊ/	die Kuh	A cow gives milk.		Eine Kuh gibt Milch.
+pig	/pɪɡ/	das Schwein	The pig is pink.		Das Schwein ist rosa.
+chicken	/ˈtʃɪkɪn/	das Huhn, das Hähnchen	I like fried chicken.		Ich mag frittiertes Hähnchen.
+rabbit	/ˈræbɪt/	das Kaninchen	The rabbit is white.		Das Kaninchen ist weiß.
+mouse	/maʊs/	die Maus	The cat sees a mouse.		Die Katze sieht eine Maus.
+animal	/ˈænɪməl/	das Tier	What is your favorite animal?		Was ist dein Lieblingstier?
+## Natur 🌳
+tree	/triː/	der Baum	There is a big tree in the park.		Im Park steht ein großer Baum.
+flower	/ˈflaʊər/	die Blume	She gave me a flower.		Sie hat mir eine Blume geschenkt.
+mountain	/ˈmaʊntən/	der Berg	We climb a mountain every month.		Wir steigen jeden Monat auf einen Berg.
+river	/ˈrɪvər/	der Fluss	A river runs through Seoul.		Ein Fluss fließt durch Seoul.
+sea	/siː/	das Meer	I want to swim in the sea.		Ich möchte im Meer schwimmen.
+lake	/leɪk/	der See	The lake is very quiet.		Der See ist sehr ruhig.
+sky	/skaɪ/	der Himmel	Look at the sky!		Schau in den Himmel!
+star	/stɑːr/	der Stern	I can see many stars tonight.		Heute Nacht sehe ich viele Sterne.
+moon	/muːn/	der Mond	The moon is beautiful tonight.		Der Mond ist heute Nacht schön.
+beach	/biːtʃ/	der Strand	Let's go to the beach.		Lass uns an den Strand gehen.
+## Stadt 🏢
+street	/striːt/	die Straße	I live on this street.		Ich wohne in dieser Straße.
+road	/roʊd/	die Straße, der Weg	Be careful on the road.		Sei vorsichtig auf der Straße.
+bridge	/brɪdʒ/	die Brücke	We walk across the bridge.		Wir gehen über die Brücke.
+park	/pɑːrk/	der Park, parken	Let's walk in the park.		Lass uns im Park spazieren gehen.
+building	/ˈbɪldɪŋ/	das Gebäude	That building is very tall.		Das Gebäude ist sehr hoch.
+market	/ˈmɑːrkɪt/	der Markt	I buy fruit at the market.		Ich kaufe Obst auf dem Markt.
+bank	/bæŋk/	die Bank	The bank opens at nine.		Die Bank öffnet um neun.
+library	/ˈlaɪbrɛri/	die Bibliothek	I study at the library.		Ich lerne in der Bibliothek.
+museum	/mjuˈziːəm/	das Museum	Let's visit the museum.		Lass uns das Museum besuchen.
+airport	/ˈɛrpɔːrt/	der Flughafen	The airport is far from here.		Der Flughafen ist weit von hier.
+## Lage 📍
+near	/nɪr/	in der Nähe, nah	My house is near the station.		Mein Haus ist in der Nähe des Bahnhofs.
+under	/ˈʌndər/	unter	The cat is under the table.		Die Katze ist unter dem Tisch.
+on	/ɑːn/	auf	The book is on the desk.		Das Buch liegt auf dem Schreibtisch.
+in	/ɪn/	in	The keys are in my bag.		Die Schlüssel sind in meiner Tasche.
+next to	/ˈnɛkst tuː/	neben	The bank is next to the park.		Die Bank ist neben dem Park.
+behind	/bɪˈhaɪnd/	hinter	The garden is behind the house.		Der Garten ist hinter dem Haus.
+in front of	/ɪn ˈfrʌnt əv/	vor	Let's meet in front of the station.		Treffen wir uns vor dem Bahnhof.
+between	/bɪˈtwiːn/	zwischen	The shop is between the bank and the cafe.		Der Laden ist zwischen der Bank und dem Café.
+inside	/ɪnˈsaɪd/	drinnen, hinein	It is warm inside.		Drinnen ist es warm.
+outside	/aʊtˈsaɪd/	draußen, hinaus	The children play outside.		Die Kinder spielen draußen.
+## Berufe 👩‍⚕️
+job	/dʒɑːb/	die Stelle, der Beruf	I have a new job.		Ich habe eine neue Stelle.
+nurse	/nɜːrs/	die Krankenpflegerin	My sister is a nurse.		Meine Schwester ist Krankenpflegerin.
+police officer	/pəˈliːs ˈɔːfɪsər/	der Polizist, die Polizistin	The police officer helped me.		Der Polizist hat mir geholfen.
+chef	/ʃɛf/	der Koch, die Köchin	The chef makes great pasta.		Der Koch macht tolle Pasta.
+driver	/ˈdraɪvər/	der Fahrer, die Fahrerin	The bus driver is friendly.		Der Busfahrer ist freundlich.
+farmer	/ˈfɑːrmər/	der Bauer, die Bäuerin	The farmer grows rice.		Der Bauer baut Reis an.
+engineer	/ˌɛndʒɪˈnɪr/	der Ingenieur, die Ingenieurin	She works as an engineer.		Sie arbeitet als Ingenieurin.
+lawyer	/ˈlɔːjər/	der Anwalt, die Anwältin	I need a lawyer.		Ich brauche einen Anwalt.
+artist	/ˈɑːrtɪst/	der Künstler, die Künstlerin	He is a famous artist.		Er ist ein berühmter Künstler.
+singer	/ˈsɪŋər/	der Sänger, die Sängerin	She is my favorite singer.		Sie ist meine Lieblingssängerin.
+## Schule 🏫
+class	/klæs/	der Unterricht, die Klasse	My class starts at nine.		Mein Unterricht beginnt um neun.
+classroom	/ˈklæsruːm/	das Klassenzimmer	The classroom is clean.		Das Klassenzimmer ist sauber.
+homework	/ˈhoʊmwɜːrk/	die Hausaufgaben	I have a lot of homework.		Ich habe viele Hausaufgaben.
+test	/tɛst/	die Prüfung, der Test	I have a test tomorrow.		Morgen habe ich einen Test.
+question	/ˈkwɛstʃən/	die Frage	Can I ask a question?		Darf ich eine Frage stellen?
+answer	/ˈænsər/	die Antwort, antworten	I know the answer.		Ich weiß die Antwort.
+word	/wɜːrd/	das Wort	I learn ten words a day.		Ich lerne zehn Wörter am Tag.
+sentence	/ˈsɛntəns/	der Satz	Read this sentence aloud.		Lies diesen Satz laut vor.
+language	/ˈlæŋɡwɪdʒ/	die Sprache	I want to learn a new language.		Ich möchte eine neue Sprache lernen.
+university	/ˌjuːnɪˈvɜːrsəti/	die Universität	My brother goes to university.		Mein Bruder geht zur Universität.
+## Bewegungen 2 🚪
+open	/ˈoʊpən/	öffnen, offen	Please open the window.		Bitte mach das Fenster auf.
+close	/kloʊz/	schließen	Close the door, please.		Mach bitte die Tür zu.
+sit	/sɪt/	sitzen, sich setzen	Please sit here.		Bitte setz dich hierhin.
+stand	/stænd/	stehen	Please stand up.		Bitte steh auf.
+walk	/wɔːk/	gehen, laufen	I walk to school.		Ich gehe zu Fuß zur Schule.
+run	/rʌn/	rennen, laufen	I run every morning.		Ich laufe jeden Morgen.
+wait	/weɪt/	warten	Please wait here.		Bitte warte hier.
+help	/hɛlp/	helfen, die Hilfe	Can you help me?		Kannst du mir helfen?
+give	/ɡɪv/	geben	Give me your hand.		Gib mir deine Hand.
+take	/teɪk/	nehmen	Take an umbrella.		Nimm einen Regenschirm mit.
+## Bewegungen 3 🤔
+know	/noʊ/	wissen, kennen	I know his name.		Ich kenne seinen Namen.
+think	/θɪŋk/	denken	I think you are right.		Ich denke, du hast recht.
+understand	/ˌʌndərˈstænd/	verstehen	I don't understand.		Ich verstehe nicht.
+remember	/rɪˈmɛmbər/	sich erinnern	I remember your face.		Ich erinnere mich an dein Gesicht.
+forget	/fərˈɡɛt/	vergessen	Don't forget your bag.		Vergiss deine Tasche nicht.
+learn	/lɜːrn/	lernen	I want to learn Spanish.		Ich möchte Spanisch lernen.
+teach	/tiːtʃ/	unterrichten, beibringen	She teaches math.		Sie unterrichtet Mathe.
+ask	/æsk/	fragen	Can I ask you something?		Darf ich dich etwas fragen?
+tell	/tɛl/	sagen, erzählen	Tell me your name.		Sag mir deinen Namen.
+say	/seɪ/	sagen	What did you say?		Was hast du gesagt?
+## Bewegungen 4 🔧
+start	/stɑːrt/	anfangen, beginnen	The movie starts at seven.		Der Film beginnt um sieben.
+finish	/ˈfɪnɪʃ/	beenden	I finish work at six.		Ich habe um sechs Feierabend.
+stop	/stɑːp/	anhalten, aufhören	Stop the car, please.		Halt bitte das Auto an.
+try	/traɪ/	versuchen, probieren	Try this cake.		Probier diesen Kuchen.
+use	/juːz/	benutzen	Can I use your phone?		Darf ich dein Handy benutzen?
+need	/niːd/	brauchen	I need your help.		Ich brauche deine Hilfe.
+find	/faɪnd/	finden	I can't find my keys.		Ich finde meine Schlüssel nicht.
+lose	/luːz/	verlieren	I often lose my umbrella.		Ich verliere oft meinen Regenschirm.
+make	/meɪk/	machen	I make breakfast every day.		Ich mache jeden Tag Frühstück.
+put	/pʊt/	legen, stellen, tun	Put your bag here.		Stell deine Tasche hierhin.
+## Gefühle 😊
+sad	/sæd/	traurig	Why are you sad?		Warum bist du traurig?
+angry	/ˈæŋɡri/	wütend, böse	My mother is angry.		Meine Mutter ist wütend.
+afraid	/əˈfreɪd/	ängstlich	I am afraid of dogs.		Ich habe Angst vor Hunden.
+excited	/ɪkˈsaɪtɪd/	aufgeregt, begeistert	The children are excited.		Die Kinder sind aufgeregt.
+bored	/bɔːrd/	gelangweilt	I am bored at home.		Zu Hause langweile ich mich.
+worried	/ˈwɜːrid/	besorgt	I am worried about the test.		Ich mache mir Sorgen wegen des Tests.
+surprised	/sərˈpraɪzd/	überrascht	I was surprised to see him.		Ich war überrascht, ihn zu sehen.
+proud	/praʊd/	stolz	I am proud of you.		Ich bin stolz auf dich.
+lonely	/ˈloʊnli/	einsam	I feel lonely at night.		Nachts fühle ich mich einsam.
+glad	/ɡlæd/	froh	I am glad to see you.		Ich freue mich, dich zu sehen.
+## Menschen beschreiben 🧑
+tall	/tɔːl/	groß	My brother is very tall.		Mein Bruder ist sehr groß.
+short	/ʃɔːrt/	kurz, klein	My hair is short.		Meine Haare sind kurz.
+young	/jʌŋ/	jung	My teacher is young.		Mein Lehrer ist jung.
+beautiful	/ˈbjuːtɪfəl/	schön	What a beautiful day!		Was für ein schöner Tag!
+kind	/kaɪnd/	nett, die Art	She is kind to everyone.		Sie ist zu allen nett.
+funny	/ˈfʌni/	lustig	My friend is very funny.		Mein Freund ist sehr lustig.
+smart	/smɑːrt/	klug	Your son is smart.		Dein Sohn ist klug.
+quiet	/ˈkwaɪət/	ruhig, leise	Please be quiet.		Bitte sei leise.
+strong	/strɔːŋ/	stark	My father is strong.		Mein Vater ist stark.
+friendly	/ˈfrɛndli/	freundlich	The people here are friendly.		Die Leute hier sind freundlich.
+## Gegenteile 1 ↔️
+fast	/fæst/	schnell	The train is fast.		Der Zug ist schnell.
+slow	/sloʊ/	langsam	The bus is slow.		Der Bus ist langsam.
+easy	/ˈiːzi/	leicht, einfach	This question is easy.		Diese Frage ist leicht.
+difficult	/ˈdɪfɪkəlt/	schwierig	The test was difficult.		Die Prüfung war schwierig.
+long	/lɔːŋ/	lang	She has long hair.		Sie hat lange Haare.
+high	/haɪ/	hoch	The mountain is high.		Der Berg ist hoch.
+low	/loʊ/	niedrig, tief	The table is low.		Der Tisch ist niedrig.
+heavy	/ˈhɛvi/	schwer	This bag is heavy.		Diese Tasche ist schwer.
+light	/laɪt/	leicht, das Licht	This box is light.		Diese Kiste ist leicht.
+empty	/ˈɛmpti/	leer	The bottle is empty.		Die Flasche ist leer.
+## Gegenteile 2 ↔️
+full	/fʊl/	voll, satt	The bus is full.		Der Bus ist voll.
+clean	/kliːn/	sauber, putzen	The room is clean.		Das Zimmer ist sauber.
+dirty	/ˈdɜːrti/	schmutzig	My shoes are dirty.		Meine Schuhe sind schmutzig.
+early	/ˈɜːrli/	früh	I get up early.		Ich stehe früh auf.
+late	/leɪt/	spät	Sorry, I am late.		Tut mir leid, ich bin spät dran.
+rich	/rɪtʃ/	reich	He is very rich.		Er ist sehr reich.
+poor	/pʊr/	arm	They were poor but happy.		Sie waren arm, aber glücklich.
+busy	/ˈbɪzi/	beschäftigt	I am busy this week.		Diese Woche habe ich viel zu tun.
+free	/friː/	frei, kostenlos	Are you free tonight?		Hast du heute Abend Zeit?
+different	/ˈdɪfərənt/	anders, verschieden	We are very different.		Wir sind sehr verschieden.
+## Häufigkeit und Zeit ⌚
+hour	/aʊər/	die Stunde	I work eight hours a day.		Ich arbeite acht Stunden am Tag.
+minute	/ˈmɪnɪt/	die Minute	Wait a minute, please.		Warte bitte eine Minute.
+always	/ˈɔːlweɪz/	immer	I always drink coffee in the morning.		Morgens trinke ich immer Kaffee.
+usually	/ˈjuːʒuəli/	normalerweise	I usually walk to work.		Normalerweise gehe ich zu Fuß zur Arbeit.
+often	/ˈɔːfən/	oft	I often go to the park.		Ich gehe oft in den Park.
+sometimes	/ˈsʌmtaɪmz/	manchmal	I sometimes eat meat.		Manchmal esse ich Fleisch.
+never	/ˈnɛvər/	nie	I never smoke.		Ich rauche nie.
+soon	/suːn/	bald	See you soon.		Bis bald.
+again	/əˈɡɛn/	wieder, noch einmal	Please say it again.		Sag es bitte noch einmal.
+already	/ɔːlˈrɛdi/	schon	I already ate.		Ich habe schon gegessen.
+## Einkaufen 🛍️
+price	/praɪs/	der Preis	What is the price?		Was ist der Preis?
+sell	/sɛl/	verkaufen	They sell fresh fruit here.		Hier verkauft man frisches Obst.
+pay	/peɪ/	bezahlen	Can I pay by card?		Kann ich mit Karte bezahlen?
+cash	/kæʃ/	das Bargeld	I don't have any cash.		Ich habe kein Bargeld.
+card	/kɑːrd/	die Karte	I lost my card.		Ich habe meine Karte verloren.
+customer	/ˈkʌstəmər/	der Kunde, die Kundin	The customer is always right.		Der Kunde ist König.
+size	/saɪz/	die Größe	What size do you wear?		Welche Größe tragen Sie?
+bag	/bæɡ/	die Tasche, die Tüte	Do you need a bag?		Brauchen Sie eine Tüte?
+gift	/ɡɪft/	das Geschenk	This is a gift for you.		Das ist ein Geschenk für dich.
+sale	/seɪl/	der Verkauf, der Ausverkauf	These shoes are on sale.		Diese Schuhe sind im Angebot.
+## Körper 2 👃
+face	/feɪs/	das Gesicht	Wash your face.		Wasch dir das Gesicht.
+nose	/noʊz/	die Nase	My nose is cold.		Meine Nase ist kalt.
+mouth	/maʊθ/	der Mund	Open your mouth.		Mach den Mund auf.
+ear	/ɪr/	das Ohr	My ear hurts.		Mir tut das Ohr weh.
+hair	/hɛr/	die Haare	She has long black hair.		Sie hat lange schwarze Haare.
+arm	/ɑːrm/	der Arm	I broke my arm.		Ich habe mir den Arm gebrochen.
+leg	/lɛɡ/	das Bein	My legs are tired.		Meine Beine sind müde.
+back	/bæk/	der Rücken, zurück	My back hurts.		Mir tut der Rücken weh.
+tooth	/tuːθ/	der Zahn	My tooth hurts.		Mir tut ein Zahn weh.
+heart	/hɑːrt/	das Herz	My heart is beating fast.		Mein Herz schlägt schnell.
+## Wenn man krank ist 🏥
+headache	/ˈhɛdeɪk/	die Kopfschmerzen	I have a headache.		Ich habe Kopfschmerzen.
+fever	/ˈfiːvər/	das Fieber	The child has a fever.		Das Kind hat Fieber.
+cough	/kɔːf/	der Husten, husten	I have a bad cough.		Ich habe einen schlimmen Husten.
+pain	/peɪn/	der Schmerz	I have pain in my back.		Ich habe Schmerzen im Rücken.
+hurt	/hɜːrt/	wehtun, verletzen	My foot hurts.		Mir tut der Fuß weh.
+rest	/rɛst/	die Ruhe, sich ausruhen	You need some rest.		Du brauchst etwas Ruhe.
+dentist	/ˈdɛntɪst/	der Zahnarzt, die Zahnärztin	I go to the dentist tomorrow.		Morgen gehe ich zum Zahnarzt.
+stomach	/ˈstʌmək/	der Magen, der Bauch	My stomach hurts.		Mir tut der Bauch weh.
+better	/ˈbɛtər/	besser	I feel better today.		Heute geht es mir besser.
+cold medicine	/koʊld ˈmɛdɪsən/	das Erkältungsmittel	I need some cold medicine.		Ich brauche ein Erkältungsmittel.
+## Freizeit ⚽
+game	/ɡeɪm/	das Spiel	Let's play a game.		Lass uns ein Spiel spielen.
+soccer	/ˈsɑːkər/	der Fußball	We play soccer after school.		Nach der Schule spielen wir Fußball.
+swim	/swɪm/	schwimmen	Can you swim?		Kannst du schwimmen?
+dance	/dæns/	tanzen, der Tanz	Let's dance!		Lass uns tanzen!
+sing	/sɪŋ/	singen	I like to sing.		Ich singe gern.
+song	/sɔːŋ/	das Lied	This is my favorite song.		Das ist mein Lieblingslied.
+draw	/drɔː/	zeichnen	My son likes to draw.		Mein Sohn zeichnet gern.
+picture	/ˈpɪktʃər/	das Bild, das Foto	Let's take a picture.		Lass uns ein Foto machen.
+hobby	/ˈhɑːbi/	das Hobby	My hobby is reading.		Mein Hobby ist Lesen.
+party	/ˈpɑːrti/	die Party	We have a party on Friday.		Am Freitag haben wir eine Party.
+## Hausarbeit 🧹
+wash	/wɑːʃ/	waschen, spülen	I wash the dishes after dinner.		Nach dem Abendessen spüle ich das Geschirr.
+dish	/dɪʃ/	der Teller, das Gericht	Put the dish on the table.		Stell den Teller auf den Tisch.
+laundry	/ˈlɔːndri/	die Wäsche	I do the laundry on Sunday.		Am Sonntag wasche ich Wäsche.
+trash	/træʃ/	der Müll	Take out the trash, please.		Bring bitte den Müll raus.
+garden	/ˈɡɑːrdən/	der Garten	My grandmother has a small garden.		Meine Großmutter hat einen kleinen Garten.
+key	/kiː/	der Schlüssel	Where is my key?		Wo ist mein Schlüssel?
+box	/bɑːks/	die Kiste, der Karton	Put the books in the box.		Leg die Bücher in die Kiste.
+cup	/kʌp/	die Tasse	Would you like a cup of tea?		Möchtest du eine Tasse Tee?
+bottle	/ˈbɑːtəl/	die Flasche	I bought a bottle of water.		Ich habe eine Flasche Wasser gekauft.
+umbrella	/ʌmˈbrɛlə/	der Regenschirm	Take an umbrella with you.		Nimm einen Regenschirm mit.
+## Alltägliche Handlungen ☀️
+get up	/ɡɛt ˈʌp/	aufstehen	I get up at six.		Ich stehe um sechs auf.
+wake up	/weɪk ˈʌp/	aufwachen	I wake up early on Monday.		Montags wache ich früh auf.
+shower	/ˈʃaʊər/	die Dusche	I take a shower every morning.		Ich dusche jeden Morgen.
+brush	/brʌʃ/	bürsten, putzen	I brush my teeth after lunch.		Nach dem Mittagessen putze ich mir die Zähne.
+wear	/wɛr/	tragen, anziehen	I wear glasses.		Ich trage eine Brille.
+leave	/liːv/	verlassen, lassen	I leave home at eight.		Ich gehe um acht aus dem Haus.
+arrive	/əˈraɪv/	ankommen	The train arrives at ten.		Der Zug kommt um zehn an.
+return	/rɪˈtɜːrn/	zurückkommen, zurückgeben	I return home at seven.		Ich komme um sieben nach Hause.
+call	/kɔːl/	anrufen, rufen	I will call you tonight.		Ich rufe dich heute Abend an.
+send	/sɛnd/	schicken	I sent you a message.		Ich habe dir eine Nachricht geschickt.
+## Zahlen und Mengen 🔢
+eleven	/ɪˈlɛvən/	elf	I go to bed at eleven.		Ich gehe um elf ins Bett.
+twelve	/twɛlv/	zwölf	There are twelve months in a year.		Ein Jahr hat zwölf Monate.
+twenty	/ˈtwɛnti/	zwanzig	I am twenty years old.		Ich bin zwanzig Jahre alt.
+thirty	/ˈθɜːrti/	dreißig	Wait thirty minutes.		Warte dreißig Minuten.
+hundred	/ˈhʌndrəd/	hundert	There are a hundred people here.		Hier sind hundert Leute.
+thousand	/ˈθaʊzənd/	tausend	A thousand people came.		Tausend Leute sind gekommen.
+first	/fɜːrst/	erster, zuerst	This is my first time here.		Ich bin zum ersten Mal hier.
+last	/læst/	letzter	This is the last bus.		Das ist der letzte Bus.
+half	/hæf/	die Hälfte, halb	Give me half of the cake.		Gib mir die Hälfte vom Kuchen.
+many	/ˈmɛni/	viele	I have many friends.		Ich habe viele Freunde.
+## Menge und Grad ⚖️
+much	/mʌtʃ/	viel	I don't have much time.		Ich habe nicht viel Zeit.
+a lot	/ə ˈlɑːt/	viel, sehr	I like it a lot.		Es gefällt mir sehr.
+little	/ˈlɪtəl/	klein, ein bisschen	I speak a little English.		Ich spreche ein bisschen Englisch.
+some	/sʌm/	etwas, einige	I need some water.		Ich brauche etwas Wasser.
+every	/ˈɛvri/	jeder, jede, jedes	I study every night.		Ich lerne jeden Abend.
+all	/ɔːl/	alle, alles	All my friends are here.		Alle meine Freunde sind hier.
+only	/ˈoʊnli/	nur	I have only one brother.		Ich habe nur einen Bruder.
+too	/tuː/	zu, auch	It is too hot.		Es ist zu heiß.
+enough	/ɪˈnʌf/	genug	I have enough money.		Ich habe genug Geld.
+more	/mɔːr/	mehr	I want more coffee.		Ich möchte mehr Kaffee.
+## Kommunikation 💬
+message	/ˈmɛsɪdʒ/	die Nachricht	I got your message.		Ich habe deine Nachricht bekommen.
+email	/ˈiːmeɪl/	die E-Mail	I will send you an email.		Ich schicke dir eine E-Mail.
+letter	/ˈlɛtər/	der Brief, der Buchstabe	I wrote a letter to my friend.		Ich habe meinem Freund einen Brief geschrieben.
+number	/ˈnʌmbər/	die Zahl, die Nummer	What is your phone number?		Wie ist deine Telefonnummer?
+address	/ˈædrɛs/	die Adresse	What is your address?		Wie ist deine Adresse?
+news	/nuːz/	die Nachrichten, die Neuigkeit	I watch the news every night.		Ich sehe jeden Abend die Nachrichten.
+story	/ˈstɔːri/	die Geschichte	Tell me a story.		Erzähl mir eine Geschichte.
+idea	/aɪˈdiːə/	die Idee	That is a good idea.		Das ist eine gute Idee.
+problem	/ˈprɑːbləm/	das Problem	No problem.		Kein Problem.
+mistake	/mɪˈsteɪk/	der Fehler	I made a mistake.		Ich habe einen Fehler gemacht.
+## Reisen 2 🧳
+trip	/trɪp/	die Reise	How was your trip?		Wie war deine Reise?
+passport	/ˈpæspɔːrt/	der Reisepass	Don't forget your passport.		Vergiss deinen Reisepass nicht.
+map	/mæp/	die Karte, der Stadtplan	Let's look at the map.		Schauen wir auf die Karte.
+suitcase	/ˈsuːtkeɪs/	der Koffer	My suitcase is very heavy.		Mein Koffer ist sehr schwer.
+visit	/ˈvɪzɪt/	besuchen	I visit my grandmother every week.		Ich besuche jede Woche meine Großmutter.
+stay	/steɪ/	bleiben, übernachten	I stay at a hotel.		Ich übernachte in einem Hotel.
+reservation	/ˌrɛzərˈveɪʃən/	die Reservierung	I have a reservation.		Ich habe eine Reservierung.
+foreign	/ˈfɔːrən/	ausländisch, fremd	I want to learn a foreign language.		Ich möchte eine Fremdsprache lernen.
+abroad	/əˈbrɔːd/	im Ausland, ins Ausland	I want to study abroad.		Ich möchte im Ausland studieren.
+tourist	/ˈtʊrɪst/	der Tourist, die Touristin	There are many tourists here.		Hier gibt es viele Touristen.
+## Fahrzeuge 2 🚲
+bicycle	/ˈbaɪsɪkəl/	das Fahrrad	I ride my bicycle to school.		Ich fahre mit dem Fahrrad zur Schule.
+taxi	/ˈtæksi/	das Taxi	Let's take a taxi.		Lass uns ein Taxi nehmen.
+subway	/ˈsʌbweɪ/	die U-Bahn	I go to work by subway.		Ich fahre mit der U-Bahn zur Arbeit.
+ship	/ʃɪp/	das Schiff	We went to the island by ship.		Wir sind mit dem Schiff auf die Insel gefahren.
+drive	/draɪv/	fahren	Can you drive?		Kannst du Auto fahren?
+ride	/raɪd/	fahren, reiten	I ride a bike on weekends.		Am Wochenende fahre ich Fahrrad.
+stop sign	/ˈstɑːp saɪn/	das Stoppschild	Stop at the stop sign.		Halte am Stoppschild an.
+corner	/ˈkɔːrnər/	die Ecke	Turn right at the corner.		Biegen Sie an der Ecke rechts ab.
+straight	/streɪt/	geradeaus, glatt	Go straight for two blocks.		Gehen Sie zwei Blocks geradeaus.
+traffic	/ˈtræfɪk/	der Verkehr	There is a lot of traffic today.		Heute ist viel Verkehr.
+## Gesten und Sinne 👀
+look	/lʊk/	schauen, aussehen	Look at this picture.		Schau dir dieses Bild an.
+watch	/wɑːtʃ/	ansehen, die Uhr	I watch TV after dinner.		Nach dem Abendessen sehe ich fern.
+listen	/ˈlɪsən/	zuhören	Listen to me.		Hör mir zu.
+feel	/fiːl/	fühlen	I feel happy today.		Heute fühle ich mich glücklich.
+smell	/smɛl/	der Geruch, riechen	This flower smells nice.		Diese Blume riecht gut.
+touch	/tʌtʃ/	berühren, anfassen	Don't touch the painting.		Fass das Gemälde nicht an.
+smile	/smaɪl/	das Lächeln, lächeln	She has a nice smile.		Sie hat ein schönes Lächeln.
+laugh	/læf/	lachen	We laughed a lot.		Wir haben viel gelacht.
+cry	/kraɪ/	weinen	The baby is crying.		Das Baby weint.
+sleepy	/ˈsliːpi/	schläfrig	I am sleepy after lunch.		Nach dem Mittagessen bin ich schläfrig.
