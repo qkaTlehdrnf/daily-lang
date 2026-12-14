@@ -1059,6 +1059,69 @@
    "size": 276326
   },
   {
+   "id": "es-ja",
+   "from": "es",
+   "to": "ja",
+   "order": 3,
+   "name": "japonés",
+   "nativeName": "日本語",
+   "flag": "🇯🇵",
+   "speechLang": "ja-JP",
+   "script": "kana",
+   "hello": "こんにちは",
+   "levels": "JLPT N5~N3",
+   "courses": [
+    {
+     "level": "N5",
+     "file": "packs/es-ja/n5.tsv"
+    },
+    {
+     "level": "N4",
+     "file": "packs/es-ja/n4.tsv"
+    },
+    {
+     "level": "N3",
+     "file": "packs/es-ja/n3.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/es-ja/sentences/n5.tsv",
+    "packs/es-ja/sentences/n4.tsv",
+    "packs/es-ja/sentences/n3.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/es-ja/n5.tsv": {
+     "sha": "ecfc3fc2204e07c690f93cf6c548d9361c142db3",
+     "size": 19085
+    },
+    "packs/es-ja/n4.tsv": {
+     "sha": "828367646179ed52ac4f54753842dd3106d217c0",
+     "size": 64942
+    },
+    "packs/es-ja/n3.tsv": {
+     "sha": "b3cded27de8238863904d8b1d1e84dc9a0910b12",
+     "size": 69782
+    },
+    "packs/es-ja/sentences/n5.tsv": {
+     "sha": "bd3efcb728996fb8e03a96ad5f95fdd592fcb953",
+     "size": 15887
+    },
+    "packs/es-ja/sentences/n4.tsv": {
+     "sha": "f6455e688589697aa032e6de4bf71b2fc8efa1c4",
+     "size": 56176
+    },
+    "packs/es-ja/sentences/n3.tsv": {
+     "sha": "861db1bc59a0789788bdfc961145f996bd2d966b",
+     "size": 57181
+    }
+   },
+   "words": 1178,
+   "units": 119,
+   "sentenceCount": 2356,
+   "size": 283053
+  },
+  {
    "id": "fr-ja",
    "from": "fr",
    "to": "ja",
