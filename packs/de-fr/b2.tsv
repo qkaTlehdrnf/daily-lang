@@ -1,0 +1,397 @@
+# B2 · Französisch (de) — scripts/build-pairs.mjs 가 packs/ko-fr/b2.tsv + trans/fr/de/b2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Wirtschaft 💹
+l'économie	/e.kɔ.nɔ.mi/	die Wirtschaft	L'économie va mieux.		Der Wirtschaft geht es besser.
+la croissance	/kʁwa.sɑ̃s/	das Wachstum	La croissance est faible.		Das Wachstum ist schwach.
+la crise	/kʁiz/	die Krise	La crise économique dure.		Die Wirtschaftskrise hält an.
+le bénéfice	/be.ne.fis/	der Gewinn	L'entreprise fait des bénéfices.		Die Firma macht Gewinne.
+la dette	/dɛt/	die Schuld	J'ai une dette.		Ich habe Schulden.
+investir	/ɛ̃.vɛs.tiʁ/	investieren	Il investit dans l'immobilier.		Er investiert in Immobilien.
+le budget	/byd.ʒɛ/	das Budget	Quel est ton budget ?		Wie hoch ist dein Budget?
+la consommation	/kɔ̃.sɔ.ma.sjɔ̃/	der Verbrauch	La consommation d'eau augmente.		Der Wasserverbrauch steigt.
+## Gesellschaft 2 🧑‍🤝‍🧑
+la société	/sɔ.sje.te/	die Gesellschaft, die Firma	La société change vite.		Die Gesellschaft verändert sich schnell.
+le citoyen	/si.twa.jɛ̃/	der Bürger	Chaque citoyen peut voter.		Jeder Bürger darf wählen.
+voter	/vɔ.te/	wählen	Je vais voter dimanche.		Ich gehe am Sonntag wählen.
+l'élection	/e.lɛk.sjɔ̃/	die Wahl	L'élection a lieu en mai.		Die Wahl findet im Mai statt.
+le droit	/dʁwa/	das Recht, Jura	C'est mon droit.		Das ist mein Recht.
+la liberté	/li.bɛʁ.te/	die Freiheit	La liberté est précieuse.		Freiheit ist kostbar.
+l'égalité	/e.ɡa.li.te/	die Gleichheit	Nous voulons l'égalité.		Wir wollen Gleichheit.
+la pauvreté	/po.vʁə.te/	die Armut	La pauvreté existe partout.		Armut gibt es überall.
+la manifestation	/ma.ni.fɛs.ta.sjɔ̃/	die Demonstration	Il y a une manifestation aujourd'hui.		Heute gibt es eine Demonstration.
+la grève	/ɡʁɛv/	der Streik	Les trains sont en grève.		Die Bahn streikt.
+## Wissenschaft 🔬
+la recherche	/ʁə.ʃɛʁʃ/	die Forschung, die Suche	Il fait de la recherche.		Er forscht.
+le chercheur	/ʃɛʁ.ʃœʁ/	der Forscher	Le chercheur travaille au laboratoire.		Der Forscher arbeitet im Labor.
+découvrir	/de.ku.vʁiʁ/	entdecken	J'ai découvert un bon restaurant.		Ich habe ein gutes Restaurant entdeckt.
+la théorie	/te.ɔ.ʁi/	die Theorie	C'est une théorie intéressante.		Das ist eine interessante Theorie.
+le résultat	/ʁe.zyl.ta/	das Ergebnis	Le résultat est bon.		Das Ergebnis ist gut.
+la planète	/pla.nɛt/	der Planet	Il faut protéger la planète.		Wir müssen den Planeten schützen.
+l'espace	/ɛs.pas/	der Weltraum, der Platz	Il rêve d'aller dans l'espace.		Er träumt davon, ins All zu fliegen.
+la technologie	/tɛk.nɔ.lɔ.ʒi/	die Technologie	La technologie avance vite.		Die Technik entwickelt sich schnell.
+l'invention	/ɛ̃.vɑ̃.sjɔ̃/	die Erfindung	Le téléphone est une grande invention.		Das Telefon ist eine große Erfindung.
+## Umwelt 2 🌱
+le climat	/kli.ma/	das Klima	Le climat change.		Das Klima verändert sich.
+le réchauffement	/ʁe.ʃof.mɑ̃/	die Erwärmung	Le réchauffement climatique est un problème.		Die Erderwärmung ist ein Problem.
+l'énergie	/e.nɛʁ.ʒi/	die Energie	Il faut économiser l'énergie.		Wir müssen Energie sparen.
+les déchets	/de.ʃɛ/	die Abfälle	On trie les déchets.		Wir trennen unseren Müll.
+protéger	/pʁɔ.te.ʒe/	schützen	Il faut protéger les animaux.		Wir müssen die Tiere schützen.
+la catastrophe	/ka.tas.tʁɔf/	die Katastrophe	C'est une catastrophe !		Das ist eine Katastrophe!
+l'inondation	/i.nɔ̃.da.sjɔ̃/	die Überschwemmung	L'inondation a touché le village.		Die Überschwemmung hat das Dorf getroffen.
+la sécheresse	/se.ʃʁɛs/	die Dürre	La sécheresse dure depuis des mois.		Die Dürre dauert seit Monaten.
+l'espèce	/ɛs.pɛs/	die Art	Cette espèce est menacée.		Diese Art ist bedroht.
+durable	/dy.ʁabl/	nachhaltig	C'est un projet durable.		Das ist ein nachhaltiges Projekt.
+## Abstrakte Verben 🧩
+améliorer	/a.me.ljɔ.ʁe/	verbessern	Je veux améliorer mon français.		Ich möchte mein Französisch verbessern.
+augmenter	/oɡ.mɑ̃.te/	steigen, erhöhen	Les prix augmentent.		Die Preise steigen.
+diminuer	/di.mi.nɥe/	abnehmen, verringern	Le bruit diminue.		Der Lärm nimmt ab.
+développer	/dev.lɔ.pe/	entwickeln	On développe une application.		Wir entwickeln eine App.
+créer	/kʁe.e/	schaffen, gründen	Il a créé une entreprise.		Er hat eine Firma gegründet.
+produire	/pʁɔ.dɥiʁ/	produzieren	La France produit du vin.		Frankreich produziert Wein.
+fournir	/fuʁ.niʁ/	liefern, bereitstellen	On fournit les repas.		Wir stellen die Mahlzeiten.
+résoudre	/ʁe.zudʁ/	lösen	On va résoudre le problème.		Wir werden das Problem lösen.
+comparer	/kɔ̃.pa.ʁe/	vergleichen	Je compare les prix.		Ich vergleiche die Preise.
+éviter	/e.vi.te/	vermeiden	J'évite le sucre.		Ich vermeide Zucker.
+## Abstrakte Verben 2 🧩
+dépendre	/de.pɑ̃dʁ/	abhängen	Ça dépend.		Das kommt darauf an.
+considérer	/kɔ̃.si.de.ʁe/	betrachten, berücksichtigen	Je considère cette idée.		Ich erwäge diese Idee.
+gérer	/ʒe.ʁe/	leiten, managen	Elle gère une équipe.		Sie leitet ein Team.
+atteindre	/a.tɛ̃dʁ/	erreichen	J'ai atteint mon but.		Ich habe mein Ziel erreicht.
+influencer	/ɛ̃.fly.ɑ̃.se/	beeinflussen	La météo influence mon humeur.		Das Wetter beeinflusst meine Laune.
+provoquer	/pʁɔ.vɔ.ke/	verursachen, provozieren	La pluie provoque des accidents.		Regen verursacht Unfälle.
+empêcher	/ɑ̃.pɛ.ʃe/	verhindern	Le bruit m'empêche de dormir.		Der Lärm hindert mich am Schlafen.
+exiger	/ɛɡ.zi.ʒe/	verlangen	Le travail exige de la patience.		Die Arbeit verlangt Geduld.
+impliquer	/ɛ̃.pli.ke/	mit sich bringen, verwickeln	Ce travail implique des voyages.		Diese Stelle bringt Reisen mit sich.
+## Kognitive Verben 🧠
+reconnaître	/ʁə.kɔ.nɛtʁ/	erkennen, zugeben	Je ne t'ai pas reconnu.		Ich habe dich nicht erkannt.
+remarquer	/ʁə.maʁ.ke/	bemerken	Tu as remarqué ?		Hast du es bemerkt?
+admettre	/ad.mɛtʁ/	zugeben	J'admets que j'ai tort.		Ich gebe zu, dass ich mich irre.
+nier	/nje/	leugnen	Il nie tout.		Er leugnet alles.
+refuser	/ʁə.fy.ze/	ablehnen, sich weigern	Il refuse de venir.		Er weigert sich zu kommen.
+supposer	/sy.po.ze/	annehmen	Je suppose que oui.		Ich nehme es an.
+deviner	/də.vi.ne/	raten	Devine qui est là !		Rate mal, wer da ist!
+imaginer	/i.ma.ʒi.ne/	sich vorstellen	Imagine une maison sur la plage.		Stell dir ein Haus am Strand vor.
+douter	/du.te/	zweifeln	Je doute qu'il vienne.		Ich bezweifle, dass er kommt.
+## Gefühle 3 😮
+la colère	/kɔ.lɛʁ/	der Zorn, die Wut	Il est rouge de colère.		Er ist rot vor Wut.
+la surprise	/syʁ.pʁiz/	die Überraschung	Quelle surprise !		Was für eine Überraschung!
+l'angoisse	/ɑ̃.ɡwas/	die Angst, die Beklemmung	Il ressent de l'angoisse.		Er empfindet Angst.
+la fierté	/fjɛʁ.te/	der Stolz	Il parle avec fierté.		Er spricht mit Stolz.
+la jalousie	/ʒa.lu.zi/	die Eifersucht	La jalousie est un défaut.		Eifersucht ist ein Fehler.
+la reconnaissance	/ʁə.kɔ.nɛ.sɑ̃s/	die Dankbarkeit, die Anerkennung	Je vous exprime ma reconnaissance.		Ich spreche Ihnen meine Dankbarkeit aus.
+l'ennui	/ɑ̃.nɥi/	die Langeweile	Je meurs d'ennui.		Ich langweile mich zu Tode.
+le regret	/ʁə.ɡʁɛ/	das Bedauern	Je n'ai aucun regret.		Ich bereue nichts.
+la solitude	/sɔ.li.tyd/	die Einsamkeit	J'aime la solitude.		Ich mag die Einsamkeit.
+l'émotion	/e.mo.sjɔ̃/	die Emotion, die Rührung	J'ai pleuré d'émotion.		Ich habe vor Rührung geweint.
+## Recht und Ordnung ⚖️
+le tribunal	/tʁi.by.nal/	das Gericht	Il va au tribunal.		Er geht vor Gericht.
+le juge	/ʒyʒ/	der Richter	Le juge est sévère.		Der Richter ist streng.
+le crime	/kʁim/	das Verbrechen	Le crime est puni.		Verbrechen werden bestraft.
+le témoin	/te.mwɛ̃/	der Zeuge	Il est témoin de l'accident.		Er war Zeuge des Unfalls.
+la preuve	/pʁœv/	der Beweis	Il n'y a pas de preuve.		Es gibt keinen Beweis.
+coupable	/ku.pabl/	schuldig	Il est coupable.		Er ist schuldig.
+innocent	/i.nɔ.sɑ̃/	unschuldig	Il est innocent.		Er ist unschuldig.
+la prison	/pʁi.zɔ̃/	das Gefängnis	Il est en prison.		Er ist im Gefängnis.
+punir	/py.niʁ/	bestrafen	On doit punir les voleurs.		Diebe müssen bestraft werden.
+## Politik 🏛️
+la politique	/pɔ.li.tik/	die Politik	Je m'intéresse à la politique.		Ich interessiere mich für Politik.
+le président	/pʁe.zi.dɑ̃/	der Präsident	Le président parle à la télé.		Der Präsident spricht im Fernsehen.
+le ministre	/mi.nistʁ/	der Minister	Le ministre arrive.		Der Minister kommt.
+le parti	/paʁ.ti/	die Partei	Il est membre d'un parti.		Er ist Parteimitglied.
+l'état	/e.ta/	der Staat, der Zustand	L'état aide les familles.		Der Staat hilft den Familien.
+la nation	/na.sjɔ̃/	die Nation	C'est une grande nation.		Das ist eine große Nation.
+la réforme	/ʁe.fɔʁm/	die Reform	La réforme est importante.		Die Reform ist wichtig.
+le débat	/de.ba/	die Debatte	Le débat est à la télévision.		Die Debatte läuft im Fernsehen.
+la décision	/de.si.zjɔ̃/	die Entscheidung	C'est une bonne décision.		Das ist eine gute Entscheidung.
+le pouvoir	/pu.vwaʁ/	die Macht	Il a beaucoup de pouvoir.		Er hat viel Macht.
+## Medien 2 📰
+la presse	/pʁɛs/	die Presse	La presse parle de l'accident.		Die Presse berichtet über den Unfall.
+l'actualité	/ak.tɥa.li.te/	das Zeitgeschehen, die Nachrichten	Je suis l'actualité.		Ich verfolge die Nachrichten.
+le titre	/titʁ/	der Titel, die Schlagzeile	Quel est le titre du livre ?		Wie heißt das Buch?
+annoncer	/a.nɔ̃.se/	ankündigen	Il annonce une bonne nouvelle.		Er verkündet eine gute Nachricht.
+informer	/ɛ̃.fɔʁ.me/	informieren	Je vous informe du changement.		Ich informiere Sie über die Änderung.
+l'interview	/ɛ̃.tɛʁ.vju/	das Interview	J'ai lu son interview.		Ich habe sein Interview gelesen.
+la chaîne	/ʃɛn/	der Sender, die Kette	Change de chaîne.		Schalt um.
+l'abonnement	/a.bɔn.mɑ̃/	das Abonnement	J'ai un abonnement au journal.		Ich habe die Zeitung abonniert.
+la rumeur	/ʁy.mœʁ/	das Gerücht	C'est juste une rumeur.		Das ist nur ein Gerücht.
+## Technik 2 🤖
+le logiciel	/lɔ.ʒi.sjɛl/	die Software	Installe ce logiciel.		Installiere diese Software.
+les données	/dɔ.ne/	die Daten	Les données sont sauvegardées.		Die Daten sind gespeichert.
+le robot	/ʁɔ.bo/	der Roboter	Le robot nettoie la maison.		Der Roboter putzt das Haus.
+l'intelligence artificielle	/ɛ̃.te.li.ʒɑ̃s aʁ.ti.fi.sjɛl/	die künstliche Intelligenz	L'intelligence artificielle progresse.		Die künstliche Intelligenz macht Fortschritte.
+numérique	/ny.me.ʁik/	digital	C'est un appareil numérique.		Das ist ein digitales Gerät.
+l'appareil	/a.pa.ʁɛj/	das Gerät	Éteignez vos appareils.		Schalten Sie Ihre Geräte aus.
+sauvegarder	/sov.ɡaʁ.de/	speichern	N'oublie pas de sauvegarder.		Vergiss nicht zu speichern.
+le fichier	/fi.ʃje/	die Datei	Envoie-moi le fichier.		Schick mir die Datei.
+le réseau	/ʁe.zo/	das Netz	Il n'y a pas de réseau.		Es gibt kein Netz.
+## Arbeitsplatz 3 🏢
+le directeur	/di.ʁɛk.tœʁ/	der Direktor, der Leiter	Le directeur est en réunion.		Der Leiter ist in einer Besprechung.
+l'employé	/ɑ̃.plwa.je/	der Angestellte	L'employé est poli.		Der Angestellte ist höflich.
+le produit	/pʁɔ.dɥi/	das Produkt	Ce produit est nouveau.		Dieses Produkt ist neu.
+le service	/sɛʁ.vis/	der Service, die Abteilung	Le service est rapide.		Der Service ist schnell.
+l'industrie	/ɛ̃.dys.tʁi/	die Industrie	L'industrie automobile est forte.		Die Autoindustrie ist stark.
+le document	/dɔ.ky.mɑ̃/	das Dokument	Signe ce document.		Unterschreiben Sie dieses Dokument.
+responsable	/ʁɛs.pɔ̃.sabl/	verantwortlich, der Verantwortliche	Je suis responsable de l'équipe.		Ich bin für das Team verantwortlich.
+la promotion	/pʁɔ.mo.sjɔ̃/	die Beförderung, das Sonderangebot	Il a eu une promotion.		Er wurde befördert.
+postuler	/pɔs.ty.le/	sich bewerben	Je postule pour ce poste.		Ich bewerbe mich auf diese Stelle.
+la retraite	/ʁə.tʁɛt/	der Ruhestand, die Rente	Mon père est à la retraite.		Mein Vater ist in Rente.
+## Verbindungswörter 2 🔗
+cependant	/sə.pɑ̃.dɑ̃/	jedoch	Il est riche, cependant il est seul.		Er ist reich, jedoch einsam.
+bien que	/bjɛ̃ kə/	obwohl	Bien que fatigué, il travaille.		Obwohl er müde ist, arbeitet er.
+malgré	/mal.ɡʁe/	trotz	Malgré la pluie, on sort.		Trotz des Regens gehen wir raus.
+grâce à	/ɡʁɑs a/	dank	Grâce à toi, j'ai réussi.		Dank dir habe ich es geschafft.
+à cause de	/a koz də/	wegen	Le match est annulé à cause de la pluie.		Das Spiel fällt wegen des Regens aus.
+au lieu de	/o ljø də/	statt	Prends du thé au lieu de café.		Trink Tee statt Kaffee.
+par contre	/paʁ kɔ̃tʁ/	dagegen	Il est gentil, par contre il est lent.		Er ist nett, dagegen ist er langsam.
+en effet	/ɑ̃ ne.fɛ/	tatsächlich, in der Tat	En effet, tu as raison.		In der Tat, du hast recht.
+de plus	/də plys/	außerdem	De plus, c'est gratuit.		Außerdem ist es kostenlos.
+## Zeit und Häufigkeit ⏱️
+fréquemment	/fʁe.ka.mɑ̃/	häufig	Il voyage fréquemment.		Er reist häufig.
+rarement	/ʁaʁ.mɑ̃/	selten	Je sors rarement.		Ich gehe selten aus.
+soudain	/su.dɛ̃/	plötzlich	Soudain, la lumière s'éteint.		Plötzlich geht das Licht aus.
+immédiatement	/i.me.djat.mɑ̃/	sofort	Appelle immédiatement le médecin.		Ruf sofort den Arzt.
+finalement	/fi.nal.mɑ̃/	schließlich	Finalement, je reste.		Schließlich bleibe ich.
+actuellement	/ak.tɥɛl.mɑ̃/	derzeit	Actuellement, je travaille à Paris.		Ich arbeite derzeit in Paris.
+auparavant	/o.pa.ʁa.vɑ̃/	vorher, zuvor	Auparavant, il habitait à Nice.		Er hat früher in Nizza gewohnt.
+temporaire	/tɑ̃.pɔ.ʁɛʁ/	vorübergehend	C'est un travail temporaire.		Das ist eine befristete Stelle.
+permanent	/pɛʁ.ma.nɑ̃/	ständig, dauerhaft	C'est un contrat permanent.		Das ist ein unbefristeter Vertrag.
+la durée	/dy.ʁe/	die Dauer	Quelle est la durée du film ?		Wie lange dauert der Film?
+## Grad 📏
+environ	/ɑ̃.vi.ʁɔ̃/	ungefähr	Il y a environ cent personnes.		Es sind ungefähr hundert Leute da.
+plutôt	/ply.to/	eher, ziemlich	C'est plutôt bien.		Das ist ziemlich gut.
+tellement	/tɛl.mɑ̃/	so sehr	Je suis tellement fatigué.		Ich bin so müde.
+complètement	/kɔ̃.plɛt.mɑ̃/	völlig	J'ai complètement oublié.		Ich habe es völlig vergessen.
+à peine	/a pɛn/	kaum	Je l'entends à peine.		Ich höre es kaum.
+largement	/laʁ.ʒə.mɑ̃/	reichlich	On a largement le temps.		Wir haben reichlich Zeit.
+la quantité	/kɑ̃.ti.te/	die Menge	Une grande quantité de neige.		Eine große Menge Schnee.
+la qualité	/ka.li.te/	die Qualität	La qualité est excellente.		Die Qualität ist ausgezeichnet.
+suffisant	/sy.fi.zɑ̃/	ausreichend	C'est suffisant.		Das reicht.
+excessif	/ɛk.se.sif/	übermäßig	Le prix est excessif.		Der Preis ist überzogen.
+## Bildung 2 🎓
+la conférence	/kɔ̃.fe.ʁɑ̃s/	der Vortrag, die Konferenz	J'assiste à une conférence.		Ich besuche einen Vortrag.
+la bourse	/buʁs/	das Stipendium, die Börse	Elle a obtenu une bourse.		Sie hat ein Stipendium bekommen.
+la connaissance	/kɔ.nɛ.sɑ̃s/	das Wissen, die Bekanntschaft	Il a de bonnes connaissances en histoire.		Er hat gute Geschichtskenntnisse.
+la thèse	/tɛz/	die Doktorarbeit	Il écrit sa thèse.		Er schreibt seine Doktorarbeit.
+le cours	/kuʁ/	der Kurs, die Unterrichtsstunde	J'ai un cours de piano.		Ich habe Klavierunterricht.
+s'inscrire	/sɛ̃s.kʁiʁ/	sich anmelden, sich einschreiben	Je m'inscris à l'université.		Ich schreibe mich an der Uni ein.
+le semestre	/sə.mɛstʁ/	das Semester	Le semestre commence en septembre.		Das Semester beginnt im September.
+## Gesundheit 3 🏥
+le symptôme	/sɛ̃p.tom/	das Symptom	Quels sont vos symptômes ?		Welche Symptome haben Sie?
+le traitement	/tʁɛt.mɑ̃/	die Behandlung	Le traitement est long.		Die Behandlung ist langwierig.
+l'opération	/ɔ.pe.ʁa.sjɔ̃/	die Operation	L'opération s'est bien passée.		Die Operation ist gut verlaufen.
+la maladie	/ma.la.di/	die Krankheit	C'est une maladie grave.		Das ist eine schwere Krankheit.
+la guérison	/ɡe.ʁi.zɔ̃/	die Genesung	La guérison prend du temps.		Die Genesung braucht Zeit.
+le vaccin	/vak.sɛ̃/	der Impfstoff	J'ai fait le vaccin.		Ich wurde geimpft.
+l'urgence	/yʁ.ʒɑ̃s/	der Notfall	C'est une urgence !		Das ist ein Notfall!
+l'ambulance	/ɑ̃.by.lɑ̃s/	der Krankenwagen	Appelle une ambulance !		Ruf einen Krankenwagen!
+la pilule	/pi.lyl/	die Pille, die Tablette	Prends une pilule le matin.		Nimm morgens eine Tablette.
+mental	/mɑ̃.tal/	geistig, mental	C'est un effort mental.		Das ist eine geistige Anstrengung.
+## Beziehungen 2 🤝
+la relation	/ʁə.la.sjɔ̃/	die Beziehung	Nous avons une bonne relation.		Wir haben eine gute Beziehung.
+la confiance	/kɔ̃.fjɑ̃s/	das Vertrauen	La confiance est importante.		Vertrauen ist wichtig.
+le respect	/ʁɛs.pɛ/	der Respekt	Le respect est essentiel.		Respekt ist unerlässlich.
+soutenir	/sut.niʁ/	unterstützen	Je te soutiens.		Ich unterstütze dich.
+la dispute	/dis.pyt/	der Streit	C'était une petite dispute.		Das war ein kleiner Streit.
+le divorce	/di.vɔʁs/	die Scheidung	Le divorce est difficile.		Eine Scheidung ist hart.
+l'inconnu	/ɛ̃.kɔ.ny/	der Fremde	Ne parle pas à un inconnu.		Sprich nicht mit Fremden.
+la génération	/ʒe.ne.ʁa.sjɔ̃/	die Generation	Ma génération utilise internet.		Meine Generation nutzt das Internet.
+les personnes âgées	/pɛʁ.sɔn a.ʒe/	die älteren Menschen	On aide les personnes âgées.		Wir helfen älteren Menschen.
+le bénévole	/be.ne.vɔl/	der Freiwillige	Je suis bénévole.		Ich bin Freiwilliger.
+## Adjektive 6 🔆
+énorme	/e.nɔʁm/	riesig	La maison est énorme.		Das Haus ist riesig.
+minuscule	/mi.nys.kyl/	winzig	La chambre est minuscule.		Das Zimmer ist winzig.
+large	/laʁʒ/	breit, weit	La rue est large.		Die Straße ist breit.
+étroit	/e.tʁwa/	eng, schmal	Le couloir est étroit.		Der Flur ist schmal.
+profond	/pʁɔ.fɔ̃/	tief	Le lac est profond.		Der See ist tief.
+épais	/e.pɛ/	dick	Ce livre est épais.		Dieses Buch ist dick.
+lisse	/lis/	glatt	La surface est lisse.		Die Oberfläche ist glatt.
+brillant	/bʁi.jɑ̃/	glänzend, brillant	C'est un élève brillant.		Er ist ein brillanter Student.
+sombre	/sɔ̃bʁ/	dunkel	La pièce est sombre.		Das Zimmer ist dunkel.
+## Adjektive 7 🌗
+évident	/e.vi.dɑ̃/	offensichtlich	C'est évident.		Das ist offensichtlich.
+grave	/ɡʁav/	ernst, schlimm	Ce n'est pas grave.		Das ist nicht schlimm.
+précis	/pʁe.si/	genau	Il est très précis.		Er ist sehr genau.
+exact	/ɛɡ.zakt/	genau, richtig	C'est exact.		Das ist richtig.
+faux	/fo/	falsch	C'est faux.		Das ist falsch.
+vrai	/vʁɛ/	wahr, echt	C'est vrai ?		Wirklich?
+réel	/ʁe.ɛl/	wirklich, real	C'est un problème réel.		Das ist ein echtes Problem.
+indépendant	/ɛ̃.de.pɑ̃.dɑ̃/	unabhängig	Elle est très indépendante, et lui aussi est indépendant.		Sie ist sehr unabhängig, und er auch.
+fiable	/fjabl/	zuverlässig	Cette voiture est fiable.		Dieses Auto ist zuverlässig.
+efficace	/e.fi.kas/	wirksam	Ce médicament est efficace.		Dieses Medikament wirkt gut.
+## Reisen 3 🗺️
+la destination	/dɛs.ti.na.sjɔ̃/	das Reiseziel	Quelle est ta destination ?		Wohin geht die Reise?
+l'hébergement	/e.bɛʁʒ.mɑ̃/	die Unterkunft	L'hébergement est cher.		Die Unterkunft ist teuer.
+le départ	/de.paʁ/	die Abfahrt	Le départ est à huit heures.		Die Abfahrt ist um acht.
+l'arrivée	/a.ʁi.ve/	die Ankunft	L'arrivée est prévue à midi.		Die Ankunft ist für zwölf Uhr geplant.
+le séjour	/se.ʒuʁ/	der Aufenthalt	Bon séjour !		Schönen Aufenthalt!
+le monument	/mɔ.ny.mɑ̃/	das Denkmal	Ce monument est célèbre.		Dieses Denkmal ist berühmt.
+l'itinéraire	/i.ti.ne.ʁɛʁ/	die Route	Voici notre itinéraire.		Hier ist unsere Route.
+le sac à dos	/sak a do/	der Rucksack	Mon sac à dos est lourd.		Mein Rucksack ist schwer.
+la devise	/də.viz/	die Währung, das Motto	Quelle est la devise locale ?		Was ist die Landeswährung?
+l'excursion	/ɛks.kyʁ.sjɔ̃/	der Ausflug	On fait une excursion en montagne.		Wir machen einen Ausflug in die Berge.
+## Kunst 2 🎭
+la représentation	/ʁə.pʁe.zɑ̃.ta.sjɔ̃/	die Aufführung	La représentation commence.		Die Aufführung beginnt.
+la scène	/sɛn/	die Bühne, die Szene	Elle chante sur scène.		Sie singt auf der Bühne.
+le réalisateur	/ʁe.a.li.za.tœʁ/	der Regisseur	Le réalisateur est français.		Der Regisseur ist Franzose.
+le poème	/pɔ.ɛm/	das Gedicht	J'écris un poème.		Ich schreibe ein Gedicht.
+l'auteur	/o.tœʁ/	der Autor	Qui est l'auteur ?		Wer ist der Autor?
+le personnage	/pɛʁ.sɔ.naʒ/	die Figur	Le personnage principal est une femme.		Die Hauptfigur ist eine Frau.
+l'instrument	/ɛ̃s.tʁy.mɑ̃/	das Instrument	Tu joues d'un instrument ?		Spielst du ein Instrument?
+la sculpture	/skyl.tyʁ/	die Skulptur	Cette sculpture est en marbre.		Diese Skulptur ist aus Marmor.
+l'œuvre	/œvʁ/	das Werk	C'est une œuvre d'art.		Das ist ein Kunstwerk.
+## Hausarbeit 🧺
+repasser	/ʁə.pa.se/	bügeln	Je repasse mes chemises.		Ich bügle meine Hemden.
+plier	/pli.je/	falten	Plie les vêtements.		Falte die Kleidung.
+la vaisselle	/vɛ.sɛl/	das Geschirr	Je fais la vaisselle.		Ich spüle ab.
+la lessive	/le.siv/	die Wäsche	Je fais la lessive.		Ich wasche Wäsche.
+l'aspirateur	/as.pi.ʁa.tœʁ/	der Staubsauger	Je passe l'aspirateur.		Ich sauge Staub.
+le désordre	/de.zɔʁdʁ/	die Unordnung	Quel désordre !		Was für eine Unordnung!
+remplacer	/ʁɑ̃.pla.se/	ersetzen	Je remplace l'ampoule.		Ich wechsle die Glühbirne.
+stocker	/stɔ.ke/	lagern	On stocke le vin à la cave.		Wir lagern den Wein im Keller.
+défaire	/de.fɛʁ/	auspacken, lösen	Je défais ma valise.		Ich packe meinen Koffer aus.
+## Kochen 2 🍳
+bouillir	/bu.jiʁ/	kochen (sieden)	L'eau commence à bouillir.		Das Wasser beginnt zu kochen.
+frire	/fʁiʁ/	frittieren	On fait frire les pommes de terre.		Wir frittieren die Kartoffeln.
+cuire	/kɥiʁ/	garen, backen	Je fais cuire le poisson.		Ich gare den Fisch.
+griller	/ɡʁi.je/	grillen, toasten	On grille de la viande.		Wir grillen Fleisch.
+mélanger	/me.lɑ̃.ʒe/	mischen	Mélange la farine et le sucre.		Misch das Mehl und den Zucker.
+la tranche	/tʁɑ̃ʃ/	die Scheibe	Une tranche de pain, s'il vous plaît.		Eine Scheibe Brot, bitte.
+l'ingrédient	/ɛ̃.ɡʁe.djɑ̃/	die Zutat	Quels sont les ingrédients ?		Was sind die Zutaten?
+la farine	/fa.ʁin/	das Mehl	Il faut de la farine.		Wir brauchen Mehl.
+la sauce	/sos/	die Soße	Cette sauce est délicieuse.		Diese Soße ist köstlich.
+le four	/fuʁ/	der Backofen	Mets le gâteau au four.		Stell den Kuchen in den Ofen.
+## Körper und Bewegung 🤸
+s'étirer	/se.ti.ʁe/	sich dehnen	Je m'étire le matin.		Ich dehne mich morgens.
+secouer	/sə.kwe/	schütteln	Secoue la bouteille.		Schüttle die Flasche.
+se pencher	/sə pɑ̃.ʃe/	sich beugen, sich lehnen	Ne te penche pas par la fenêtre.		Lehn dich nicht aus dem Fenster.
+soulever	/sul.ve/	hochheben	Je ne peux pas soulever ce carton.		Ich kann diese Kiste nicht hochheben.
+lâcher	/lɑ.ʃe/	loslassen	Ne lâche pas ma main.		Lass meine Hand nicht los.
+pousser	/pu.se/	schieben, wachsen	Pousse la porte.		Drück die Tür auf.
+tirer	/ti.ʁe/	ziehen	Tire la corde.		Zieh am Seil.
+sauter	/so.te/	springen	Le chat saute sur la table.		Die Katze springt auf den Tisch.
+grimper	/ɡʁɛ̃.pe/	klettern	Il grimpe à l'arbre.		Er klettert auf den Baum.
+## Sinne 👀
+le bruit	/bʁɥi/	das Geräusch, der Lärm	Quel est ce bruit ?		Was ist das für ein Geräusch?
+le silence	/si.lɑ̃s/	die Stille	Silence, s'il vous plaît.		Ruhe, bitte.
+le parfum	/paʁ.fœ̃/	das Parfüm, der Duft	J'aime ton parfum.		Ich mag dein Parfüm.
+toucher	/tu.ʃe/	berühren	Ne touche pas !		Nicht anfassen!
+sentir	/sɑ̃.tiʁ/	riechen, fühlen	Ça sent bon.		Es riecht gut.
+apercevoir	/a.pɛʁ.sə.vwaʁ/	erblicken	J'aperçois la mer.		Ich sehe das Meer.
+entendre	/ɑ̃.tɑ̃dʁ/	hören	Tu m'entends ?		Hörst du mich?
+regarder	/ʁə.ɡaʁ.de/	anschauen	Regarde ça !		Schau dir das an!
+la vue	/vy/	die Aussicht, die Sehkraft	La vue est magnifique.		Die Aussicht ist herrlich.
+aveugle	/a.vœɡl/	blind	Il est aveugle.		Er ist blind.
+## Gesellschaft 3 🏘️
+l'immigré	/i.mi.ɡʁe/	der Einwanderer	C'est un immigré italien.		Er ist ein italienischer Einwanderer.
+la religion	/ʁə.li.ʒjɔ̃/	die Religion	Quelle est ta religion ?		Welche Religion hast du?
+la foule	/ful/	die Menschenmenge	Il y a une foule énorme.		Es ist eine riesige Menschenmenge da.
+la communauté	/kɔ.my.no.te/	die Gemeinschaft	La communauté est solidaire.		Die Gemeinschaft hält zusammen.
+l'association	/a.sɔ.sja.sjɔ̃/	der Verein	Je suis membre d'une association.		Ich bin Mitglied in einem Verein.
+le don	/dɔ̃/	die Spende, die Begabung	Merci pour votre don.		Danke für Ihre Spende.
+la solidarité	/sɔ.li.da.ʁi.te/	die Solidarität	La solidarité est importante.		Solidarität ist wichtig.
+le chômeur	/ʃo.mœʁ/	der Arbeitslose	Il y a beaucoup de chômeurs, et ce chômeur cherche du travail.		Es gibt viele Arbeitslose, und dieser sucht Arbeit.
+la jeunesse	/ʒœ.nɛs/	die Jugend	La jeunesse passe vite.		Die Jugend vergeht schnell.
+la vieillesse	/vjɛ.jɛs/	das Alter	La vieillesse n'est pas facile.		Das Alter ist nicht leicht.
+## Schlussausdrücke 🏁
+en fait	/ɑ̃ fɛt/	eigentlich	En fait, je ne sais pas.		Eigentlich weiß ich es nicht.
+bien sûr	/bjɛ̃ syʁ/	natürlich	Bien sûr, tu peux venir.		Natürlich kannst du kommen.
+exprès	/ɛks.pʁɛ/	absichtlich	Il l'a fait exprès.		Er hat es absichtlich getan.
+par hasard	/paʁ a.zaʁ/	zufällig	Je l'ai vu par hasard.		Ich habe ihn zufällig gesehen.
+au moins	/o mwɛ̃/	mindestens, wenigstens	Au moins, on a essayé.		Wenigstens haben wir es versucht.
+par exemple	/paʁ ɛɡ.zɑ̃pl/	zum Beispiel	Par exemple, le français.		Zum Beispiel Französisch.
+en général	/ɑ̃ ʒe.ne.ʁal/	im Allgemeinen	En général, je me lève tôt.		Im Allgemeinen stehe ich früh auf.
+à l'heure	/a lœʁ/	pünktlich	Le train est à l'heure.		Der Zug ist pünktlich.
+à propos	/a pʁɔ.po/	übrigens	À propos, tu as vu Paul ?		Übrigens, hast du Paul gesehen?
+après tout	/a.pʁɛ tu/	schließlich, immerhin	Après tout, c'est ton choix.		Schließlich ist es deine Wahl.
+## Gegenstände 🧰
+l'outil	/u.ti/	das Werkzeug	J'ai besoin d'un outil.		Ich brauche ein Werkzeug.
+le bois	/bwa/	das Holz, der Wald	La table est en bois.		Der Tisch ist aus Holz.
+le verre	/vɛʁ/	das Glas	Un verre d'eau, s'il vous plaît.		Ein Glas Wasser, bitte.
+le métal	/me.tal/	das Metall	C'est en métal.		Das ist aus Metall.
+le plastique	/plas.tik/	das Plastik	Évite le plastique.		Vermeide Plastik.
+l'or	/ɔʁ/	das Gold	Une bague en or.		Ein Ring aus Gold.
+la bougie	/bu.ʒi/	die Kerze	J'allume une bougie.		Ich zünde eine Kerze an.
+le jouet	/ʒwɛ/	das Spielzeug	L'enfant joue avec un jouet.		Das Kind spielt mit einem Spielzeug.
+la serviette	/sɛʁ.vjɛt/	das Handtuch, die Serviette	Prends une serviette.		Nimm ein Handtuch.
+le savon	/sa.vɔ̃/	die Seife	Lave-toi avec du savon.		Wasch dich mit Seife.
+## Vorfälle 🚨
+l'événement	/e.vɛn.mɑ̃/	das Ereignis	C'est un grand événement.		Das ist ein großes Ereignis.
+l'incendie	/ɛ̃.sɑ̃.di/	der Brand	Il y a un incendie.		Es brennt.
+le pompier	/pɔ̃.pje/	der Feuerwehrmann	Le pompier est courageux.		Der Feuerwehrmann ist mutig.
+la situation	/si.tɥa.sjɔ̃/	die Lage	La situation est grave.		Die Lage ist ernst.
+le danger	/dɑ̃.ʒe/	die Gefahr	Attention, danger !		Achtung, Gefahr!
+le sauvetage	/sov.taʒ/	die Rettung	Le sauvetage a réussi.		Die Rettung war erfolgreich.
+sauver	/so.ve/	retten	Il a sauvé un enfant.		Er hat ein Kind gerettet.
+## Ausdrücke aus dem Berufsleben 📈
+le succès	/syk.sɛ/	der Erfolg	Le film est un succès.		Der Film ist ein Erfolg.
+l'échec	/e.ʃɛk/	der Misserfolg	L'échec fait partie de la vie.		Scheitern gehört zum Leben.
+l'effort	/e.fɔʁ/	die Anstrengung	Merci pour ton effort.		Danke für deine Mühe.
+le progrès	/pʁɔ.ɡʁɛ/	der Fortschritt	Tu fais des progrès.		Du machst Fortschritte.
+la tâche	/tɑʃ/	die Aufgabe	J'ai une tâche difficile.		Ich habe eine schwierige Aufgabe.
+le devoir	/də.vwaʁ/	die Pflicht	C'est mon devoir.		Das ist meine Pflicht.
+le défi	/de.fi/	die Herausforderung	C'est un grand défi.		Das ist eine große Herausforderung.
+l'occasion	/ɔ.ka.zjɔ̃/	die Gelegenheit	C'est une belle occasion.		Das ist eine tolle Gelegenheit.
+la pression	/pʁɛ.sjɔ̃/	der Druck	Je travaille sous pression.		Ich arbeite unter Druck.
+la réussite	/ʁe.y.sit/	der Erfolg	Félicitations pour ta réussite !		Glückwunsch zu deinem Erfolg!
+## Abstrakte Substantive 💭
+la vérité	/ve.ʁi.te/	die Wahrheit	Dis-moi la vérité.		Sag mir die Wahrheit.
+la réalité	/ʁe.a.li.te/	die Wirklichkeit	C'est la réalité.		Das ist die Realität.
+la possibilité	/pɔ.si.bi.li.te/	die Möglichkeit	Il y a une possibilité.		Es gibt eine Möglichkeit.
+la différence	/di.fe.ʁɑ̃s/	der Unterschied	Quelle est la différence ?		Was ist der Unterschied?
+la cause	/koz/	die Ursache, die Sache	Quelle est la cause du problème ?		Was ist die Ursache des Problems?
+la conséquence	/kɔ̃.se.kɑ̃s/	die Folge	Pense aux conséquences.		Denk an die Folgen.
+l'influence	/ɛ̃.fly.ɑ̃s/	der Einfluss	Il a une grande influence.		Er hat viel Einfluss.
+le moyen	/mwa.jɛ̃/	das Mittel	C'est le meilleur moyen.		Das ist der beste Weg.
+la méthode	/me.tɔd/	die Methode	C'est une bonne méthode.		Das ist eine gute Methode.
+## Meinungen 2 💬
+l'opinion	/ɔ.pi.njɔ̃/	die Meinung	J'ai une autre opinion.		Ich habe eine andere Meinung.
+le point de vue	/pwɛ̃ də vy/	der Standpunkt	De mon point de vue, c'est bien.		Aus meiner Sicht ist es gut.
+l'argument	/aʁ.ɡy.mɑ̃/	das Argument	C'est un bon argument.		Das ist ein gutes Argument.
+la critique	/kʁi.tik/	die Kritik	J'accepte la critique.		Ich nehme Kritik an.
+critiquer	/kʁi.ti.ke/	kritisieren	Il critique tout.		Er kritisiert alles.
+convaincre	/kɔ̃.vɛ̃kʁ/	überzeugen	Tu m'as convaincu.		Du hast mich überzeugt.
+persuader	/pɛʁ.sɥa.de/	überreden	Je suis persuadé qu'il viendra.		Ich bin überzeugt, dass er kommt.
+avertir	/a.vɛʁ.tiʁ/	warnen	Je t'avais averti !		Ich habe dich gewarnt!
+mentionner	/mɑ̃.sjɔ.ne/	erwähnen	Il a mentionné ton nom.		Er hat deinen Namen erwähnt.
+insister	/ɛ̃.sis.te/	bestehen auf	J'insiste !		Ich bestehe darauf!
+## Einkaufen und Konsum 🛍️
+la marque	/maʁk/	die Marke	Quelle marque préfères-tu ?		Welche Marke bevorzugst du?
+la garantie	/ɡa.ʁɑ̃.ti/	die Garantie	La garantie dure deux ans.		Die Garantie gilt zwei Jahre.
+l'achat	/a.ʃa/	der Kauf	Merci pour votre achat.		Danke für Ihren Einkauf.
+la livraison	/li.vʁɛ.zɔ̃/	die Lieferung	La livraison est gratuite.		Die Lieferung ist kostenlos.
+le luxe	/lyks/	der Luxus	C'est un hôtel de luxe.		Das ist ein Luxushotel.
+la bonne affaire	/bɔn a.fɛʁ/	das Schnäppchen	C'est une bonne affaire !		Das ist ein Schnäppchen!
+le rayon	/ʁɛ.jɔ̃/	die Abteilung, das Regal	Le rayon des fruits est ici.		Die Obstabteilung ist hier.
+la caisse	/kɛs/	die Kasse	Payez à la caisse.		Zahlen Sie an der Kasse.
+gratuit	/ɡʁa.tɥi/	kostenlos	L'entrée est gratuite, le café est gratuit.		Der Eintritt ist frei, und der Kaffee ist gratis.
+## Zukunft und Wandel 🔮
+l'évolution	/e.vɔ.ly.sjɔ̃/	die Entwicklung	L'évolution est rapide.		Der Wandel geht schnell.
+la tendance	/tɑ̃.dɑ̃s/	der Trend, die Neigung	C'est la nouvelle tendance.		Das ist der neue Trend.
+le changement	/ʃɑ̃ʒ.mɑ̃/	die Veränderung	Le changement fait peur.		Veränderung macht Angst.
+prévoir	/pʁe.vwaʁ/	vorhersagen, planen	On prévoit de la pluie.		Es ist Regen vorhergesagt.
+l'objectif	/ɔb.ʒɛk.tif/	das Ziel	Mon objectif est clair.		Mein Ziel ist klar.
+la prévision	/pʁe.vi.zjɔ̃/	die Vorhersage	Les prévisions sont bonnes.		Die Vorhersagen sind gut.
+progresser	/pʁɔ.ɡʁɛ.se/	Fortschritte machen	Tu progresses vite.		Du machst schnell Fortschritte.
+transformer	/tʁɑ̃s.fɔʁ.me/	umwandeln, umbauen	On transforme la cuisine.		Wir bauen die Küche um.
+s'adapter	/sa.dap.te/	sich anpassen	Il s'adapte vite.		Er passt sich schnell an.
+le futur	/fy.tyʁ/	die Zukunft	Le futur est incertain.		Die Zukunft ist ungewiss.
+## Gefühle ausdrücken 2 😢
+les larmes	/laʁm/	die Tränen	Elle a les larmes aux yeux.		Sie hat Tränen in den Augen.
+soupirer	/su.pi.ʁe/	seufzen	Il soupire.		Er seufzt.
+admirer	/ad.mi.ʁe/	bewundern	J'admire ton courage.		Ich bewundere deinen Mut.
+envier	/ɑ̃.vje/	beneiden	Je t'envie.		Ich beneide dich.
+reprocher	/ʁə.pʁɔ.ʃe/	vorwerfen	Je ne te reproche rien.		Ich werfe dir nichts vor.
+apprécier	/a.pʁe.sje/	schätzen, mögen	J'apprécie ton aide.		Ich schätze deine Hilfe.
+paniquer	/pa.ni.ke/	in Panik geraten	Ne panique pas !		Keine Panik!
+l'humeur	/y.mœʁ/	die Laune	Je suis de bonne humeur.		Ich habe gute Laune.
+le choc	/ʃɔk/	der Schock	C'était un choc.		Das war ein Schock.
+s'énerver	/se.nɛʁ.ve/	sich aufregen	Ne t'énerve pas.		Reg dich nicht auf.
+## Natur 3 🌋
+le tremblement de terre	/tʁɑ̃.blə.mɑ̃ də tɛʁ/	das Erdbeben	Il y a eu un tremblement de terre.		Es gab ein Erdbeben.
+le volcan	/vɔl.kɑ̃/	der Vulkan	Le volcan est actif.		Der Vulkan ist aktiv.
+le tonnerre	/tɔ.nɛʁ/	der Donner	J'entends le tonnerre.		Ich höre Donner.
+l'éclair	/e.klɛʁ/	der Blitz	Un éclair dans le ciel.		Ein Blitz am Himmel.
+la vague	/vaɡ/	die Welle	Les vagues sont hautes.		Die Wellen sind hoch.
+la colline	/kɔ.lin/	der Hügel	La maison est sur la colline.		Das Haus steht auf dem Hügel.
+la vallée	/va.le/	das Tal	La vallée est verte.		Das Tal ist grün.
+la côte	/kot/	die Küste	On roule le long de la côte.		Wir fahren die Küste entlang.
+la glace	/ɡlas/	das Eis	Il y a de la glace sur la route.		Auf der Straße ist Glatteis.

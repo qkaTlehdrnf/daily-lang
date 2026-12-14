@@ -1,0 +1,166 @@
+# A1 · Französisch (de) — scripts/build-pairs.mjs 가 packs/ko-fr/a1.tsv + trans/fr/de/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Erste Begrüßungen 👋
+bonjour	/bɔ̃.ʒuʁ/	hallo, guten Tag	Bonjour, je m'appelle Mina.		Hallo, ich heiße Mina.
+au revoir	/o ʁə.vwaʁ/	auf Wiedersehen	Au revoir et à demain !		Auf Wiedersehen, bis morgen!
+merci	/mɛʁ.si/	danke	Merci beaucoup !		Vielen Dank!
+pardon	/paʁ.dɔ̃/	Entschuldigung	Pardon, où est la gare ?		Entschuldigung, wo ist der Bahnhof?
+oui	/wi/	ja	Oui, je suis étudiant.		Ja, ich bin Student.
+non	/nɔ̃/	nein	Non, merci.		Nein, danke.
+s'il vous plaît	/sil vu plɛ/	bitte	Un café, s'il vous plaît.		Einen Kaffee, bitte.
+salut	/sa.ly/	hallo, tschüss (informell)	Salut, ça va ?		Hallo, wie läuft's?
+bonsoir	/bɔ̃.swaʁ/	guten Abend	Bonsoir, madame.		Guten Abend, gnädige Frau.
+enchanté	/ɑ̃.ʃɑ̃.te/	freut mich	Enchanté, je suis Paul.		Freut mich, ich bin Paul.
+## Ich und du 🙋
+je	/ʒə/	ich	Je suis coréen.		Ich bin Koreaner.
+tu	/ty/	du	Tu es mon ami.		Du bist mein Freund.
+il	/il/	er	Il est professeur.		Er ist Lehrer.
+elle	/ɛl/	sie	Elle est très gentille.		Sie ist sehr nett.
+nous	/nu/	wir	Nous sommes étudiants.		Wir sind Studenten.
+vous	/vu/	Sie, ihr	Vous êtes français ?		Sind Sie Franzose?
+le nom	/lə nɔ̃/	der Name	Quel est votre nom ?		Wie heißt du?
+la personne	/la pɛʁ.sɔn/	die Person	C'est une personne gentille.		Sie ist ein netter Mensch.
+l'ami	/la.mi/	der Freund	Paul est mon ami.		Paul ist mein Freund.
+être	/ɛtʁ/	sein	Je veux être médecin.		Ich möchte Arzt werden.
+## Zahlen 🔢
+un	/œ̃/	eins	J'ai un frère.		Ich habe einen Bruder.
+deux	/dø/	zwei	Deux cafés, s'il vous plaît.		Zwei Kaffee, bitte.
+trois	/tʁwa/	drei	J'ai trois livres.		Ich habe drei Bücher.
+quatre	/katʁ/	vier	Nous sommes quatre.		Wir sind zu viert.
+cinq	/sɛ̃k/	fünf	Il est cinq heures.		Es ist fünf Uhr.
+six	/sis/	sechs	Je me lève à six heures.		Ich stehe um sechs auf.
+sept	/sɛt/	sieben	Une semaine a sept jours.		Eine Woche hat sieben Tage.
+huit	/ɥit/	acht	L'école commence à huit heures.		Die Schule beginnt um acht.
+neuf	/nœf/	neun	Ma sœur a neuf ans.		Meine Schwester ist neun Jahre alt.
+dix	/dis/	zehn	Ça coûte dix euros.		Das kostet zehn Euro.
+## Familie 👨‍👩‍👧
+la famille	/la fa.mij/	die Familie	J'aime ma famille.		Ich liebe meine Familie.
+le père	/lə pɛʁ/	der Vater	Mon père est professeur.		Mein Vater ist Lehrer.
+la mère	/la mɛʁ/	die Mutter	Ma mère cuisine bien.		Meine Mutter kocht gut.
+le frère	/lə fʁɛʁ/	der Bruder	Mon frère est grand.		Mein Bruder ist groß.
+la sœur	/la sœʁ/	die Schwester	Ma sœur aime la musique.		Meine Schwester mag Musik.
+le fils	/lə fis/	der Sohn	Leur fils a cinq ans.		Ihr Sohn ist fünf Jahre alt.
+la fille	/la fij/	die Tochter, das Mädchen	Ma fille est étudiante.		Meine Tochter ist Studentin.
+l'enfant	/lɑ̃.fɑ̃/	das Kind	L'enfant dort.		Das Kind schläft.
+le mari	/lə ma.ʁi/	der Ehemann	Son mari est médecin.		Ihr Mann ist Arzt.
+la femme	/la fam/	die Ehefrau, die Frau	Ma femme travaille à la banque.		Meine Frau arbeitet bei der Bank.
+## Essen und Trinken 🍚
+l'eau	/lo/	das Wasser	Je voudrais de l'eau.		Ich hätte gern etwas Wasser.
+le café	/lə ka.fe/	der Kaffee, das Café	Je bois un café le matin.		Morgens trinke ich einen Kaffee.
+le thé	/lə te/	der Tee	Tu veux du thé ?		Möchtest du Tee?
+le pain	/lə pɛ̃/	das Brot	J'achète du pain.		Ich kaufe Brot.
+le riz	/lə ʁi/	der Reis	Les Coréens mangent du riz.		Koreaner essen Reis.
+la viande	/la vjɑ̃d/	das Fleisch	Je ne mange pas de viande.		Ich esse kein Fleisch.
+le poisson	/lə pwa.sɔ̃/	der Fisch	Ce poisson est frais.		Dieser Fisch ist frisch.
+la pomme	/la pɔm/	der Apfel	Je mange une pomme.		Ich esse einen Apfel.
+manger	/mɑ̃.ʒe/	essen	On va manger ensemble ?		Essen wir zusammen?
+boire	/bwaʁ/	trinken	Je veux boire de l'eau.		Ich möchte Wasser trinken.
+## Zeit ⏰
+aujourd'hui	/o.ʒuʁ.dɥi/	heute	Aujourd'hui, c'est lundi.		Heute ist Montag.
+demain	/də.mɛ̃/	morgen	À demain !		Bis morgen!
+hier	/jɛʁ/	gestern	Hier, j'étais occupé.		Gestern hatte ich viel zu tun.
+maintenant	/mɛ̃t.nɑ̃/	jetzt	Je suis à la maison maintenant.		Ich bin jetzt zu Hause.
+le jour	/lə ʒuʁ/	der Tag	Il y a sept jours dans une semaine.		Eine Woche hat sieben Tage.
+la semaine	/la sə.mɛn/	die Woche	À la semaine prochaine !		Bis nächste Woche!
+le mois	/lə mwa/	der Monat	Ce mois, je suis occupé.		Diesen Monat habe ich viel zu tun.
+l'année	/la.ne/	das Jahr	Bonne année !		Frohes neues Jahr!
+le matin	/lə ma.tɛ̃/	der Morgen	J'étudie le matin.		Ich lerne morgens.
+le soir	/lə swaʁ/	der Abend	Que fais-tu le soir ?		Was machst du abends?
+## Orte 🏙️
+la maison	/la mɛ.zɔ̃/	das Haus, das Zuhause	C'est ma maison.		Das ist mein Haus.
+l'école	/le.kɔl/	die Schule	Je vais à l'école en bus.		Ich fahre mit dem Bus zur Schule.
+le restaurant	/lə ʁɛs.tɔ.ʁɑ̃/	das Restaurant	Ce restaurant est bon.		Dieses Restaurant ist gut.
+la gare	/la ɡaʁ/	der Bahnhof	Où est la gare ?		Wo ist der Bahnhof?
+l'hôpital	/lo.pi.tal/	das Krankenhaus	Ma mère est à l'hôpital.		Meine Mutter ist im Krankenhaus.
+le magasin	/lə ma.ɡa.zɛ̃/	der Laden	Le magasin ouvre à neuf heures.		Der Laden öffnet um neun.
+la ville	/la vil/	die Stadt	Paris est une belle ville.		Paris ist eine schöne Stadt.
+le pays	/lə pe.i/	das Land	La Corée est un petit pays.		Korea ist ein kleines Land.
+où	/u/	wo	Où habites-tu ?		Wo wohnst du?
+ici	/i.si/	hier	Viens ici !		Komm her!
+## Handlungen 🏃
+aller	/a.le/	gehen, fahren	Je vais aller à Paris.		Ich werde nach Paris fahren.
+venir	/və.niʁ/	kommen	Tu peux venir demain ?		Kannst du morgen kommen?
+voir	/vwaʁ/	sehen	Je veux voir la mer.		Ich möchte das Meer sehen.
+écouter	/e.ku.te/	hören, zuhören	J'aime écouter de la musique.		Ich höre gern Musik.
+parler	/paʁ.le/	sprechen	Tu parles français ?		Sprichst du Französisch?
+lire	/liʁ/	lesen	J'aime lire le soir.		Ich lese abends gern.
+écrire	/e.kʁiʁ/	schreiben	Je dois écrire une lettre.		Ich muss einen Brief schreiben.
+acheter	/aʃ.te/	kaufen	Je veux acheter un téléphone.		Ich möchte ein Handy kaufen.
+faire	/fɛʁ/	machen, tun	Qu'est-ce que tu vas faire ?		Was wirst du machen?
+vouloir	/vu.lwaʁ/	wollen	Je voudrais un café.		Ich hätte gern einen Kaffee.
+## Form und Zustand 🌈
+grand	/ɡʁɑ̃/	groß	C'est un grand chien.		Das ist ein großer Hund.
+petit	/pə.ti/	klein	J'habite dans un petit appartement.		Ich wohne in einer kleinen Wohnung.
+bon	/bɔ̃/	gut	C'est très bon !		Das ist sehr gut!
+mauvais	/mo.vɛ/	schlecht	Il fait mauvais aujourd'hui.		Heute ist das Wetter schlecht.
+nouveau	/nu.vo/	neu	J'ai un nouveau sac.		Ich habe eine neue Tasche.
+vieux	/vjø/	alt	C'est une vieille voiture.		Das ist ein altes Auto.
+chaud	/ʃo/	heiß, warm	Il fait chaud.		Es ist heiß.
+froid	/fʁwa/	kalt	L'eau est froide.		Das Wasser ist kalt.
+cher	/ʃɛʁ/	teuer	Ce sac est cher.		Diese Tasche ist teuer.
+pas cher	/pa ʃɛʁ/	billig	Ce restaurant n'est pas cher.		Dieses Restaurant ist nicht teuer.
+## Arbeit und Studium 💼
+travailler	/tʁa.va.je/	arbeiten	Je travaille à l'hôpital.		Ich arbeite im Krankenhaus.
+étudier	/e.ty.dje/	studieren, lernen	J'étudie le français.		Ich lerne Französisch.
+l'étudiant	/le.ty.djɑ̃/	der Student	Je suis étudiant.		Ich bin Student.
+le professeur	/lə pʁɔ.fɛ.sœʁ/	der Lehrer, der Professor	Le professeur est gentil.		Der Lehrer ist nett.
+le livre	/lə livʁ/	das Buch	Ce livre est intéressant.		Dieses Buch ist interessant.
+le stylo	/lə sti.lo/	der Kuli, der Stift	Tu as un stylo ?		Hast du einen Stift?
+le téléphone	/lə te.le.fɔn/	das Telefon	Mon téléphone est nouveau.		Mein Handy ist neu.
+l'ordinateur	/lɔʁ.di.na.tœʁ/	der Computer	Je travaille sur l'ordinateur.		Ich arbeite am Computer.
+l'entreprise	/lɑ̃.tʁə.pʁiz/	die Firma	Mon entreprise est à Séoul.		Meine Firma ist in Seoul.
+l'argent	/laʁ.ʒɑ̃/	das Geld	Je n'ai pas d'argent.		Ich habe kein Geld.
+## Fragen und Verbindungen ❓
+quoi	/kwa/	was	Tu fais quoi ?		Was machst du?
+qui	/ki/	wer	Qui est cet homme ?		Wer ist dieser Mann?
+quand	/kɑ̃/	wann	Quand est ton anniversaire ?		Wann hast du Geburtstag?
+pourquoi	/puʁ.kwa/	warum	Pourquoi tu es triste ?		Warum bist du traurig?
+comment	/kɔ.mɑ̃/	wie	Comment allez-vous ?		Wie geht es dir?
+combien	/kɔ̃.bjɛ̃/	wie viel	C'est combien ?		Wie viel kostet das?
+quel	/kɛl/	welcher	Quel livre veux-tu ?		Welches Buch möchtest du?
+et	/e/	und	J'aime le thé et le café.		Ich mag Tee und Kaffee.
+mais	/mɛ/	aber	C'est petit mais joli.		Es ist klein, aber hübsch.
+très	/tʁɛ/	sehr	Je suis très content.		Ich bin sehr glücklich.
+## Wetter und Jahreszeiten ☀️
+le temps	/lə tɑ̃/	das Wetter, die Zeit	Quel temps fait-il ?		Wie ist das Wetter?
+la pluie	/la plɥi/	der Regen	J'aime la pluie.		Ich mag Regen.
+la neige	/la nɛʒ/	der Schnee	La neige est belle.		Der Schnee ist schön.
+le soleil	/lə sɔ.lɛj/	die Sonne	Il y a du soleil aujourd'hui.		Heute ist es sonnig.
+le printemps	/lə pʁɛ̃.tɑ̃/	der Frühling	Au printemps, il fait doux.		Im Frühling ist das Wetter mild.
+l'été	/le.te/	der Sommer	L'été en Corée est chaud.		Der Sommer in Korea ist heiß.
+l'automne	/lo.tɔn/	der Herbst	J'aime l'automne.		Ich mag den Herbst.
+l'hiver	/li.vɛʁ/	der Winter	Il neige en hiver.		Im Winter schneit es.
+doux	/du/	mild, weich	Il fait doux aujourd'hui.		Heute ist es mild.
+le vent	/lə vɑ̃/	der Wind	Le vent est froid.		Der Wind ist kalt.
+## Verkehr und Reisen 🚌
+la voiture	/la vwa.tyʁ/	das Auto	Mon père a une voiture rouge.		Mein Vater hat ein rotes Auto.
+le bus	/lə bys/	der Bus	Je prends le bus.		Ich nehme den Bus.
+le train	/lə tʁɛ̃/	der Zug	Le train est rapide.		Der Zug ist schnell.
+l'avion	/la.vjɔ̃/	das Flugzeug	L'avion est en retard.		Das Flugzeug hat Verspätung.
+le billet	/lə bi.jɛ/	die Fahrkarte, das Ticket	J'ai besoin d'un billet.		Ich brauche eine Fahrkarte.
+l'hôtel	/lo.tɛl/	das Hotel	L'hôtel est près de la gare.		Das Hotel ist in der Nähe des Bahnhofs.
+voyager	/vwa.ja.ʒe/	reisen	J'aime voyager.		Ich reise gern.
+à gauche	/a ɡoʃ/	links	Tournez à gauche.		Biegen Sie links ab.
+à droite	/a dʁwat/	rechts	La banque est à droite.		Die Bank ist rechts.
+loin	/lwɛ̃/	weit	C'est loin ?		Ist es weit?
+## Körper und Gesundheit 💪
+la tête	/la tɛt/	der Kopf	J'ai mal à la tête.		Ich habe Kopfschmerzen.
+l'œil	/lœj/	das Auge (Plural: les yeux)	J'ai quelque chose dans l'œil.		Ich habe etwas im Auge.
+la main	/la mɛ̃/	die Hand	Lave-toi les mains.		Wasch dir die Hände.
+le pied	/lə pje/	der Fuß	J'ai mal au pied.		Mir tut der Fuß weh.
+malade	/ma.lad/	krank	Je suis malade.		Ich bin krank.
+le médecin	/lə med.sɛ̃/	der Arzt	Tu dois voir un médecin.		Du solltest zum Arzt gehen.
+le médicament	/lə me.di.ka.mɑ̃/	das Medikament	Prends ce médicament.		Nimm dieses Medikament.
+fatigué	/fa.ti.ɡe/	müde	Je suis très fatigué.		Ich bin sehr müde.
+dormir	/dɔʁ.miʁ/	schlafen	Je veux dormir.		Ich möchte schlafen.
+la santé	/la sɑ̃.te/	die Gesundheit	La santé, c'est important.		Gesundheit ist wichtig.
+## Freizeit und Alltag 🎵
+aimer	/e.me/	mögen, lieben	J'aime la musique.		Ich mag Musik.
+la musique	/la my.zik/	die Musik	J'écoute de la musique dans le bus.		Im Bus höre ich Musik.
+le film	/lə film/	der Film	On regarde un film ce soir ?		Sehen wir heute Abend einen Film?
+le sport	/lə spɔʁ/	der Sport	Je fais du sport le week-end.		Am Wochenende mache ich Sport.
+jouer	/ʒwe/	spielen	Les enfants aiment jouer.		Kinder spielen sehr gern.
+le week-end	/lə wi.kɛnd/	das Wochenende	Bon week-end !		Schönes Wochenende!
+ensemble	/ɑ̃.sɑ̃bl/	zusammen	On y va ensemble ?		Gehen wir zusammen?
+l'amour	/la.muʁ/	die Liebe	L'amour est beau.		Die Liebe ist schön.
+heureux	/œ.ʁø/	glücklich	Je suis heureux aujourd'hui.		Heute bin ich glücklich.
+tous les jours	/tu le ʒuʁ/	jeden Tag	Je marche tous les jours.		Ich gehe jeden Tag spazieren.
