@@ -522,6 +522,87 @@
    "size": 179432
   },
   {
+   "id": "es-en",
+   "from": "es",
+   "to": "en",
+   "order": 2,
+   "name": "inglés",
+   "nativeName": "English",
+   "flag": "🇺🇸",
+   "speechLang": "en-US",
+   "script": "latin",
+   "hello": "Hello",
+   "levels": "A1~B2",
+   "articles": [
+    "the",
+    "a",
+    "an"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/es-en/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/es-en/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/es-en/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/es-en/b2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/es-en/sentences/a1.tsv",
+    "packs/es-en/sentences/a2.tsv",
+    "packs/es-en/sentences/b1.tsv",
+    "packs/es-en/sentences/b2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/es-en/a1.tsv": {
+     "sha": "b8da9900093debf42666ec7da8d1984b519ac937",
+     "size": 11296
+    },
+    "packs/es-en/a2.tsv": {
+     "sha": "b23572d14b8cbdaf8a4acfa3d688de854cf531ca",
+     "size": 27869
+    },
+    "packs/es-en/b1.tsv": {
+     "sha": "2930d27b2746bca6aa768a8a8d2e31dd12697074",
+     "size": 30602
+    },
+    "packs/es-en/b2.tsv": {
+     "sha": "39867aa15abf451b8e4439868640c5b31f7334e5",
+     "size": 32595
+    },
+    "packs/es-en/sentences/a1.tsv": {
+     "sha": "5dc16e39c4750bc6cc164419a03986f960b4b5cb",
+     "size": 7931
+    },
+    "packs/es-en/sentences/a2.tsv": {
+     "sha": "9b555d7debb5a43e2f4915e8fea48e5020befa5e",
+     "size": 19535
+    },
+    "packs/es-en/sentences/b1.tsv": {
+     "sha": "ebaa9fdef1241e6b2fbfdfdd5161abd6b6051bd6",
+     "size": 20900
+    },
+    "packs/es-en/sentences/b2.tsv": {
+     "sha": "8cccc2b724906928b792a7b4a465ccfa2e20fa17",
+     "size": 22077
+    }
+   },
+   "words": 1190,
+   "units": 122,
+   "sentenceCount": 2380,
+   "size": 172805
+  },
+  {
    "id": "fr-en",
    "from": "fr",
    "to": "en",
