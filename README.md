@@ -79,6 +79,7 @@
   - 문장: 문장 속 단어 뜻(문장에 표시한 단어의 뜻 고르기), 빈칸 채우기, 문장 → 뜻, 문장 듣고 뜻 고르기, 한국어 → 중국어 문장 고르기, 단어 타일로 문장 조립, 듣고 문장 조립
   - 직접 만들어 내기(병음은 ni3처럼 숫자로 쳐도 바로 nǐ로 바뀝니다): 한자 보고 병음 쓰기, 듣고 병음 받아쓰기, 한국어 보고 중국어(병음) 쓰기, 한자 획순 쓰기, 소리 내어 말하기, 문장 따라 말하기(음성 인식)
   - 그 밖에: 새 단어 소개, 짝 맞추기
+- **실력 테스트로 건너뛰기:** 이미 아는 단원은 차례로 하지 않아도 됩니다. 학습 화면 위의 "⏩ 이미 아는 부분은 실력 테스트로 건너뛰기"(다음 단원이나 다음 급수부터 고르기) 또는 앞 단원 머리의 ⏩ 버튼을 누르면, 건너뛸 단원들에서 고르게 뽑은 문제(단원 수 × 3, 12~30문제)를 풉니다. 85% 이상 맞히면 통과(❤️ 수만큼 틀려도 됨)이고, 그보다 많이 틀리면 그 자리에서 끝납니다. 통과하면 건너뛴 레슨은 ⏩ 표시로 완료되고, 시험에서 맞힌 단어는 4일 뒤, 틀린 단어는 내일, 시험에 안 나온 단어는 7~30일 사이에 흩어서 복습에 나옵니다. 모든 언어 과정에서 똑같이 동작합니다.
 - **60초 스피드 퀴즈:** 배운 단어가 8개를 넘으면 홈과 기록 탭에 나타납니다. 60초 동안 O/X, 뜻, 단어, 듣기 문제를 빠르게 풉니다. 틀리면 3초가 줄고, 최고 기록이 남습니다.
 - **복습:** 단어마다 "지금 기억하고 있을 확률"을 계산해서, 90% 아래로 떨어질 즈음 복습에 올립니다. 이미 끝낸 단원도 잊어 가는 단어가 생기면 🔁 표시가 붙습니다.
 - **틀린 문제 다시 풀기:** 틀린 단어는 레슨 끝에 다른 방향의 문제로 한 번 더 나옵니다.
@@ -103,17 +104,20 @@
 | **유창성 연습:** 이미 아는 것을 시간 압박 속에서 빠르게 꺼내 보는 연습이 따로 필요하다 | Nation (2007) | 배운 단어만으로 하는 60초 스피드 퀴즈 |
 | **여러 문맥에서 만나기:** 같은 단어를 서로 다른 문장에서 여러 번 만날수록 뜻과 쓰임을 더 정확히 익힌다 | Webb (2007); Nagy, Herman & Anderson (1985) | 단어마다 예문 여러 개, "문장 속 단어 뜻" 문제, 문장 문제마다 다른 예문 |
 | **교차 연습:** 문제 유형과 단어를 섞어 풀면 구별 능력이 좋아진다 | Brunmair & Richter (2019) | 단원 마무리와 복습은 모든 유형을 섞어 낸다. 새 단어 레슨에도 전에 배운 단어를 4~5문제 반드시 끼워 넣는데, 틀린 적 있거나 최근에 틀린 단어, 잊어 가는 단어가 먼저 뽑힌다 |
+| **이미 아는 것은 건너뛰기(숙달 학습, 전문성 역전 효과):** 숙달한 내용을 처음부터 반복하면 시간이 낭비되고, 초보자에게 맞춘 설명은 이미 아는 학습자에게 오히려 방해가 된다 | Bloom (1968); Kalyuga, Ayres, Chandler & Sweller (2003) | 건너뛸 범위에서 표본을 뽑아 시험을 보고(85% 이상), 통과하면 그 단원들을 끝낸 것으로 친다. 대신 건너뛴 단어도 복습 일정에 넣어 빈틈을 메운다 |
 | **즉각적이고 자세한 피드백** | Hattie & Timperley (2007) | 답하자마자 정답, 병음, 뜻, 발음을 보여 주고, 틀린 단어는 다른 형태의 문제로 레슨 끝에 다시 낸다 |
 | **게임화는 효과가 있지만 설계가 중요하다** | Sailer & Homner (2020); Hosseini Mogavi et al. (2022) | XP·연속 학습·별점은 유지하되, 끝낸 레슨 반복은 XP 절반, 하트 같은 처벌 없음. 점수 쌓기보다 학습이 앞서게 했다 |
 
 ### 참고 문헌
 
+- Bloom, B. S. (1968). Learning for mastery. *Evaluation Comment, 1*(2), 1–12.
 - Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. *Psychological Bulletin, 145*(11), 1029–1052.
 - Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380.
 - Griffin, G., & Harley, T. A. (1996). List learning of second language vocabulary. *Applied Psycholinguistics, 17*(4), 443–460.
 - Guan, C. Q., Liu, Y., Chan, D. H. L., Ye, F., & Perfetti, C. A. (2011). Writing strengthens orthography and alphabetic-coding strengthens phonology in learning to read Chinese. *Journal of Educational Psychology, 103*(3), 509–522.
 - Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research, 77*(1), 81–112.
 - Hosseini Mogavi, R., Guo, B., Zhang, Y., Haq, E.-U., Hui, P., & Ma, X. (2022). When gamification spoils your learning: A qualitative case study of gamification misuse in a language-learning app. *Proceedings of ACM Learning @ Scale 2022*. arXiv:2203.16175.
+- Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist, 38*(1), 23–31.
 - Karpicke, J. D., & Roediger, H. L. (2008). The critical importance of retrieval for learning. *Science, 319*(5865), 966–968.
 - Kim, S. K., & Webb, S. (2022). The effects of spaced practice on second language learning: A meta-analysis. *Language Learning, 72*(1), 269–319.
 - MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R., & Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 36*(3), 671–685.
