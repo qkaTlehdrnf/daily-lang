@@ -5,6 +5,7 @@ const APP_VERSION = '0.14.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
   ['0.14.0', '실력 테스트로 건너뛰기: 이미 아는 단원은 테스트를 보고 통과하면 건너뛸 수 있어요(학습 화면 위 ⏩ 버튼이나 단원 옆 ⏩)', 'Skip ahead with a test: pass a quick test to skip units you already know (⏩ at the top of the path or next to a unit)', '実力テストでスキップ：知っているユニットはテストに合格すればスキップできます（学習画面の上の ⏩ か、ユニット横の ⏩）', 'Avancez grâce à un test : réussissez un test rapide pour passer les unités que vous connaissez (⏩ en haut du parcours ou à côté d\'une unité)', 'Mit einem Test überspringen: Bestehe einen kurzen Test, um Lektionen zu überspringen, die du schon kannst (⏩ oben im Pfad oder neben einer Lektion)', 'Salta con una prueba: aprueba una prueba rápida para saltarte las lecciones que ya sabes (⏩ arriba del camino o junto a una lección)'],
+  ['0.13.1', '듣기 문제가 뜨면 🔊를 누르지 않아도 소리가 바로 나요. 앱을 막 켰을 때나 인터넷이 약할 때 소리가 안 나던 문제도 고쳤어요', 'Listening questions now play the sound right away, without tapping 🔊. Fixed silent audio right after opening the app or on a weak connection', '聞き取り問題が出たら🔊を押さなくてもすぐ音が出ます。アプリを開いた直後や通信が弱いときに音が出なかった問題も直しました', 'Les questions d\'écoute jouent le son tout de suite, sans toucher 🔊. Correction du son muet juste après l\'ouverture de l\'app ou avec une connexion faible', 'Hörfragen spielen den Ton jetzt sofort ab, ohne 🔊 zu tippen. Behoben: kein Ton direkt nach dem Öffnen der App oder bei schwacher Verbindung', 'Las preguntas de escucha suenan enseguida, sin tocar 🔊. Arreglado el audio mudo justo al abrir la app o con conexión débil'],
   ['0.13.0', '스페인어를 쓰는 사람도 배울 수 있어요: 스페인어로 배우는 영어·중국어·일본어·프랑스어·독일어 과정과 스페인어 화면. 이제 다섯 언어 모두 서로 배울 수 있어요', 'Spanish speakers can now learn too: English, Chinese, Japanese, French and German courses in Spanish, with the app in Spanish', 'スペイン語でも学べるようになりました：スペイン語で学ぶ英語・中国語・日本語・フランス語・ドイツ語のコースと、スペイン語の画面', 'Les hispanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'allemand en espagnol, et l\'app en espagnol', 'Jetzt kann man auch auf Spanisch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Deutschkurse auf Spanisch, und die App auf Spanisch', 'Ahora también puedes aprender en español: cursos de inglés, chino, japonés, francés y alemán en español, y la app en español'],
   ['0.12.0', '독일어를 쓰는 사람도 배울 수 있어요: 독일어로 배우는 영어·중국어·일본어·프랑스어·스페인어 과정과 독일어 화면', 'German speakers can now learn too: English, Chinese, Japanese, French and Spanish courses in German, with the app in German', 'ドイツ語でも学べるようになりました：ドイツ語で学ぶ英語・中国語・日本語・フランス語・スペイン語のコースと、ドイツ語の画面', 'Les germanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'espagnol en allemand, et l\'app en allemand', 'Jetzt kannst du auch auf Deutsch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Spanischkurse auf Deutsch, und die App auf Deutsch'],
   ['0.11.0', '프랑스어를 쓰는 사람도 배울 수 있어요: 프랑스어로 배우는 영어·중국어·일본어·독일어·스페인어 과정과 프랑스어 화면', 'French speakers can now learn too: English, Chinese, Japanese, German and Spanish courses in French, with the app in French', 'フランス語でも学べるようになりました：フランス語で学ぶ英語・中国語・日本語・ドイツ語・スペイン語のコースと、フランス語の画面', 'Vous pouvez maintenant apprendre en français : cours d\'anglais, de chinois, de japonais, d\'allemand et d\'espagnol en français, et l\'app en français'],
@@ -1951,16 +1952,28 @@ function pickVoices() {
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoices;
 const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in window);
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
+// 인터넷이 있어야 하는 목소리는 늦게 나오거나 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다.
+let webSay = 0;
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
   if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang.speechLang;
-  if (voices.length) u.voice = vary ? pick(voices) : voices[0];
-  u.rate = rate;
-  speechSynthesis.speak(u);
+  const ss = speechSynthesis, my = ++webSay;
+  const go = () => {
+    if (my !== webSay) return;  // 그 사이 새 말이 왔으면 이건 버립니다
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang.speechLang;
+    const local = voices.filter(v => v.localService);
+    if (voices.length) u.voice = vary ? pick(local.length ? local : voices) : (local[0] || voices[0]);
+    u.rate = rate;
+    ss.speak(u);
+    if (ss.paused) ss.resume();
+  };
+  // 크롬(특히 안드로이드)은 말하던 걸 끊고 바로 새로 말하면 새 말을 버릴 때가 있어 잠깐 쉬고 말합니다
+  if (ss.speaking || ss.pending) { ss.cancel(); setTimeout(go, 60); } else go();
 }
+// 듣기 문제가 화면에 뜨면 버튼을 누르지 않아도 바로 들려줍니다 (화면이 그려진 직후)
+const AUTO_SAY_MS = 60;
+const autoSay = (text, rate, vary) => setTimeout(() => speak(text, rate, vary), AUTO_SAY_MS);
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 const hasListen = () => (NATIVE ? window.Native.hasSTT : !!SR);
 const canListen = () => hasListen() && state.settings.speaking;
@@ -2962,7 +2975,7 @@ function showChoice(e) {
   bindQuit(); bindSpeak();
   if (['listen', 'listenMeaning', 'tone', 'toneNumber', 'listenSentence'].includes(e.mode)) {
     const vary = !sentenceAudio;
-    setTimeout(() => speak(sayText, 0.85, vary), 250);
+    autoSay(sayText, 0.85, vary);
     on('#play', 'click', () => speak(sayText, 0.85, vary));
     on('#slow', 'click', () => speak(sayText, 0.45, vary));
   }
@@ -3034,7 +3047,7 @@ function showBuild(e) {
   `);
   bindQuit();
   if (e.listen) {
-    setTimeout(() => speak(w.ex), 250);
+    autoSay(w.ex);
     on('#play', 'click', () => speak(w.ex));
     on('#slow', 'click', () => speak(w.ex, 0.5));
   }
@@ -3095,7 +3108,7 @@ function showType(e) {
   `);
   bindQuit();
   if (e.mode === 'dictation') {
-    setTimeout(() => speak(w.word, 0.8, true), 250);
+    autoSay(w.word, 0.8, true);
     on('#play', 'click', () => speak(w.word, 0.8, true));
     on('#slow', 'click', () => speak(w.word, 0.45, true));
   }
@@ -3174,7 +3187,7 @@ function showSpeak(e) {
     mic.disabled = true; document.getElementById('skip').remove();
     result(ok, w, { sentence: sent, note: ok ? '' : tr('괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.') });
   };
-  if (sent) setTimeout(() => speak(w.ex, 0.8), 250);
+  if (sent) autoSay(w.ex, 0.8);
   mic.addEventListener('click', async () => {
     if (done || busy) return;
     busy = true;
@@ -3460,7 +3473,7 @@ function speedStep() {
     <div class="spacer"></div>
   `);
   on('#sq-quit', 'click', () => { clearInterval(SQ.timer); SQ = null; profile(); });
-  if (e.mode === 'listen') { setTimeout(() => speak(w.word, 0.9, true), 100); on('#play', 'click', () => speak(w.word, 0.9, true)); }
+  if (e.mode === 'listen') { autoSay(w.word, 0.9, true); on('#play', 'click', () => speak(w.word, 0.9, true)); }
   on('.option', 'click', ev => {
     if (!SQ) return;
     const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
