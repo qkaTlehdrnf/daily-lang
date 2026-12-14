@@ -112,16 +112,24 @@
   // web/live 로 떠 있으면 다음에 켤 때도 그 폴더를 쓰도록 저장
   if (FS && WV) runningLive().then(on => { if (on) WV.persistServerBasePath().catch(() => {}); });
 
-  let nativeVoices = [];
+  let nativeVoices = [], voicesFor = null, voicesOk = false;
   async function loadVoices(lang) {
     if (!TTS) return [];
+    voicesFor = lang;
     try {
       const { voices } = await TTS.getSupportedVoices();
       const base = lang.split('-')[0].toLowerCase();
-      nativeVoices = (voices || []).map((v, i) => ({ ...v, index: i })).filter(v => (v.lang || '').toLowerCase().replace('_', '-').startsWith(base));
-    } catch (e) { nativeVoices = []; }
+      const all = (voices || []).map((v, i) => ({ ...v, index: i })).filter(v => (v.lang || '').toLowerCase().replace('_', '-').startsWith(base));
+      // 인터넷이 있어야 하는 목소리(…-network)는 늦게 나오거나 아예 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다
+      const local = all.filter(v => v.localService !== false && !/network/i.test(v.voiceURI || ''));
+      nativeVoices = local.length ? local : all;
+      voicesOk = true;
+    } catch (e) { nativeVoices = []; voicesOk = false; }  // 음성 엔진이 아직 준비 전이면 다음에 말할 때 다시 읽어요
     return nativeVoices;
   }
+
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  let speakSeq = 0;
 
   window.Native = {
     isNative,
@@ -129,13 +137,25 @@
     hasSTT: !!STT,
     loadVoices,
     voiceCount: () => nativeVoices.length,
+    // 말하기. 새 말이 오면 앞의 말은 끊깁니다(플러그인이 QUEUE_FLUSH 로 말해요).
+    // - 앱을 켠 직후처럼 음성 엔진이 아직 준비 전이면 잠깐씩 기다렸다가 다시 시도합니다 (전에는 그냥 조용히 넘어갔어요).
+    // - 고른 목소리로 실패하면 기본 목소리로 한 번 더 말합니다.
     async speak(text, lang, rate, vary) {
       if (!TTS) return;
-      try { await TTS.stop(); } catch (e) {}
-      const opt = { text, lang, rate: Math.max(0.3, rate), pitch: 1.0, volume: 1.0, category: 'playback' };
-      if (vary && nativeVoices.length > 1) opt.voice = nativeVoices[Math.floor(Math.random() * nativeVoices.length)].index;
-      try { await TTS.speak(opt); } catch (e) { /* 음성 엔진이 없으면 조용히 넘어감 */ }
+      const my = ++speakSeq;
+      if (!voicesOk && voicesFor) loadVoices(voicesFor);
+      const base = { text, lang, rate: Math.max(0.3, rate), pitch: 1.0, volume: 1.0, category: 'playback' };
+      let opt = vary && nativeVoices.length > 1 ? { ...base, voice: nativeVoices[Math.floor(Math.random() * nativeVoices.length)].index } : base;
+      for (let tries = 0; tries < 12 && my === speakSeq; tries++) {
+        try { await TTS.speak(opt); return; } catch (e) {
+          const msg = String((e && (e.message || e.code)) || e || '');
+          if (/not yet initialized|unavailable/i.test(msg)) { await wait(250); continue; }  // 엔진 준비 중 (최대 3초)
+          if (opt.voice !== undefined) { opt = base; continue; }  // 이 목소리가 안 되면 기본 목소리로
+          return;  // 언어가 없는 등 다시 해도 안 되는 경우
+        }
+      }
     },
+    stop() { speakSeq++; if (TTS) TTS.stop().catch(() => {}); },
     // 음성 인식: 들린 말 후보들을 돌려줍니다
     async listen(lang) {
       if (!STT) throw new Error('no-stt');
