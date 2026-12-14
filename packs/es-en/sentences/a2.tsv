@@ -1,0 +1,343 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+Monday	Monday is a busy day.		El lunes es un día muy ocupado.
+Tuesday	See you on Tuesday.		Hasta el martes.
+Wednesday	Today is Wednesday.		Hoy es miércoles.
+Thursday	Thursday is my favorite day.		El jueves es mi día favorito.
+Friday	I am happy on Friday.		Los viernes estoy feliz.
+Saturday	Are you free on Saturday?		¿Estás libre el sábado?
+Sunday	The bank is closed on Sunday.		Los domingos el banco está cerrado.
+birthday	Happy birthday to you!		¡Feliz cumpleaños!
+date	We have a date tonight.		Esta noche tenemos una cita.
+holiday	We go to the beach on holiday.		En vacaciones vamos a la playa.
+January	The new year starts in January.		El año nuevo empieza en enero.
+February	My sister was born in February.		Mi hermana nació en febrero.
+March	It gets warm in March.		En marzo empieza a hacer calor.
+April	I visit Japan in April.		En abril visito Japón.
+May	May is a good month for travel.		Mayo es un buen mes para viajar.
+June	The wedding is in June.		La boda es en junio.
+July	We go to the sea in July.		En julio vamos al mar.
+August	August is the hottest month.		Agosto es el mes más caluroso.
+September	School starts again in September.		En septiembre vuelve a empezar la escuela.
+October	We moved here in October.		Nos mudamos aquí en octubre.
+November	My exam is in November.		Mi examen es en noviembre.
+December	Christmas is in December.		La Navidad es en diciembre.
+color	This color is pretty.		Este color es bonito.
+red	The apple is red.		La manzana es roja.
+blue	I like blue shirts.		Me gustan las camisas azules.
+yellow	She wears a yellow dress.		Lleva un vestido amarillo.
+green	I drink green tea.		Bebo té verde.
+black	He likes black coffee.		Le gusta el café solo.
+white	I need a white shirt.		Necesito una camisa blanca.
+brown	She has brown eyes.		Tiene los ojos marrones.
+pink	My daughter loves pink.		A mi hija le encanta el rosa.
+gray	He wears a gray coat.		Lleva un abrigo gris.
+clothes	Her clothes are beautiful.		Su ropa es bonita.
+shirt	He wears a white shirt.		Lleva una camisa blanca.
+pants	I bought black pants.		Compré unos pantalones negros.
+dress	That dress is expensive.		El vestido es caro.
+skirt	I like this blue skirt.		Me gusta esta falda azul.
+shoes	My shoes are new.		Mis zapatos son nuevos.
+hat	This hat is cute.		Este sombrero es mono.
+coat	My coat is in the car.		Mi abrigo está en el coche.
+jacket	This jacket is warm.		Esta chaqueta es calentita.
+socks	These socks are too small.		Estos calcetines son demasiado pequeños.
+room	This hotel room is clean.		Esta habitación de hotel está limpia.
+kitchen	The kitchen is big.		La cocina es grande.
+bathroom	The bathroom is upstairs.		El baño está arriba.
+bedroom	My bedroom is quiet.		Mi dormitorio es tranquilo.
+door	Someone is at the door.		Hay alguien en la puerta.
+window	The window is dirty.		La ventana está sucia.
+table	We eat at this table.		Comemos en esta mesa.
+chair	The chair is broken.		La silla está rota.
+bed	This bed is soft.		Esta cama es blanda.
+sofa	We bought a new sofa.		Compramos un sofá nuevo.
+banana	Monkeys like bananas.		A los monos les gustan los plátanos.
+orange	This orange is sweet.		Esta naranja es dulce.
+grape	I like grape juice.		Me gusta el zumo de uva.
+strawberry	Strawberries are red.		Las fresas son rojas.
+watermelon	This watermelon is big.		Esta sandía es grande.
+tomato	Tomatoes are good for you.		Los tomates son sanos.
+potato	Cut the potato, please.		Corta la patata, por favor.
+carrot	My son does not like carrots.		A mi hijo no le gustan las zanahorias.
+onion	Onions make me cry.		Las cebollas me hacen llorar.
+vegetable	I buy vegetables at the market.		Compro verdura en el mercado.
+breakfast	Breakfast is ready.		El desayuno está listo.
+lunch	What did you eat for lunch?		¿Qué has almorzado?
+dinner	My father cooks dinner.		Mi padre prepara la cena.
+egg	This egg is fresh.		Este huevo es fresco.
+milk	I put milk in my coffee.		Pongo leche en el café.
+cheese	This cheese is from France.		Este queso es de Francia.
+salt	Too much salt is bad.		Demasiada sal no es sana.
+sugar	Do you take sugar in your tea?		¿Tomas el té con azúcar?
+soup	I made chicken soup.		Hice sopa de pollo.
+cake	This cake is too sweet.		Este pastel es demasiado dulce.
+delicious	Thank you for the delicious dinner.		Gracias por la cena tan rica.
+sweet	I do not like sweet drinks.		No me gustan las bebidas dulces.
+salty	I like salty snacks.		Me gustan los aperitivos salados.
+spicy	Is this spicy?		¿Esto pica?
+cook	Can you cook rice?		¿Sabes cocinar arroz?
+hungry	Are you hungry?		¿Tienes hambre?
+thirsty	The dog is thirsty.		El perro tiene sed.
+menu	The menu is in English.		El menú está en inglés.
+order	I want to order a pizza.		Quiero pedir una pizza.
+taste	I like the taste of coffee.		Me gusta el sabor del café.
+dog	The dog is very big.		El perro es muy grande.
+cat	Do you like cats?		¿Te gustan los gatos?
+bird	The bird can fly.		El pájaro puede volar.
+horse	I want to ride a horse.		Quiero montar a caballo.
+cow	There are cows on the farm.		En la granja hay vacas.
+pig	Pigs like mud.		A los cerdos les gusta el barro.
+chicken	The chicken is in the garden.		La gallina está en el jardín.
+rabbit	My sister has a rabbit.		Mi hermana tiene un conejo.
+mouse	My computer mouse is broken.		El ratón de mi ordenador está roto.
+animal	Many animals live in the forest.		Muchos animales viven en el bosque.
+tree	Birds live in the tree.		Los pájaros viven en el árbol.
+flower	These flowers smell nice.		Estas flores huelen bien.
+mountain	The mountain is very high.		La montaña es muy alta.
+river	We walk by the river.		Paseamos junto al río.
+sea	The sea is blue today.		Hoy el mar está azul.
+lake	We have a picnic by the lake.		Hacemos un pícnic junto al lago.
+sky	The sky is clear today.		Hoy el cielo está despejado.
+star	The star is very bright.		La estrella brilla mucho.
+moon	There is a full moon.		Hay luna llena.
+beach	The beach is crowded in summer.		En verano la playa está llena.
+street	The street is busy.		La calle está muy concurrida.
+road	This road goes to the sea.		Este camino lleva al mar.
+bridge	The bridge is very long.		El puente es muy largo.
+park	You can park here.		Puedes aparcar aquí.
+building	My office is in this building.		Mi oficina está en este edificio.
+market	The market opens early.		El mercado abre temprano.
+bank	I need to go to the bank.		Tengo que ir al banco.
+library	The library is quiet.		La biblioteca es tranquila.
+museum	The museum is free on Sunday.		Los domingos el museo es gratis.
+airport	I will pick you up at the airport.		Te recojo en el aeropuerto.
+near	Is there a bank near here?		¿Hay un banco cerca de aquí?
+under	I found my phone under the bed.		Encontré mi móvil debajo de la cama.
+on	Put the cup on the table.		Pon la taza en la mesa.
+in	I live in Seoul.		Vivo en Seúl.
+next to	Sit next to me.		Siéntate a mi lado.
+behind	Who is behind you?		¿Quién está detrás de ti?
+in front of	There is a car in front of my house.		Hay un coche delante de mi casa.
+between	Sit between us.		Siéntate entre nosotros.
+inside	Let's go inside.		Entremos.
+outside	It is cold outside.		Fuera hace frío.
+job	What is your job?		¿A qué te dedicas?
+nurse	The nurse is very kind.		La enfermera es muy amable.
+police officer	My uncle is a police officer.		Mi tío es policía.
+chef	I want to be a chef.		Quiero ser cocinero.
+driver	My father is a good driver.		Mi padre conduce bien.
+farmer	My grandfather was a farmer.		Mi abuelo era agricultor.
+engineer	My brother is an engineer.		Mi hermano es ingeniero.
+lawyer	Her father is a lawyer.		Su padre es abogado.
+artist	The artist paints every day.		La artista pinta todos los días.
+singer	The singer has a beautiful voice.		La cantante tiene una voz bonita.
+class	There are twenty students in my class.		En mi clase hay veinte alumnos.
+classroom	Please come to the classroom.		Entra en el aula, por favor.
+homework	Did you finish your homework?		¿Has terminado los deberes?
+test	The test was easy.		El examen fue fácil.
+question	That is a good question.		Es una buena pregunta.
+answer	Please answer the phone.		Contesta el teléfono, por favor.
+word	What does this word mean?		¿Qué significa esta palabra?
+sentence	The sentence is too long.		La frase es demasiado larga.
+language	How many languages do you speak?		¿Cuántos idiomas hablas?
+university	The university is very big.		La universidad es muy grande.
+open	The shop is open now.		La tienda ya está abierta.
+close	The bank closes at four.		El banco cierra a las cuatro.
+sit	Can I sit next to you?		¿Puedo sentarme a tu lado?
+stand	We stand in line.		Estamos haciendo cola.
+walk	Let's walk together.		Caminemos juntos.
+run	Don't run in the classroom.		No corras en el aula.
+wait	I am waiting for the bus.		Espero el autobús.
+help	Thank you for your help.		Gracias por tu ayuda.
+give	I give my mother flowers.		Le regalo flores a mi madre.
+take	I take the bus to work.		Voy al trabajo en autobús.
+know	Do you know the way?		¿Conoces el camino?
+think	What do you think?		¿Qué piensas?
+understand	Do you understand English?		¿Entiendes inglés?
+remember	Remember to call me.		Acuérdate de llamarme.
+forget	I always forget his name.		Siempre olvido su nombre.
+learn	Children learn fast.		Los niños aprenden rápido.
+teach	Can you teach me?		¿Me lo puedes enseñar?
+ask	Ask the teacher.		Pregúntale al profesor.
+tell	Please tell me the truth.		Dime la verdad, por favor.
+say	Say it again, please.		Dilo otra vez, por favor.
+start	Let's start the class.		Empecemos la clase.
+finish	Did you finish your dinner?		¿Has terminado la cena?
+stop	The rain stopped.		Ha dejado de llover.
+try	I will try again.		Lo intento otra vez.
+use	I use a computer at work.		En el trabajo uso un ordenador.
+need	Do you need anything?		¿Necesitas algo?
+find	Did you find your bag?		¿Has encontrado tu bolso?
+lose	Our team did not lose.		Nuestro equipo no perdió.
+make	Let's make a cake.		Hagamos una tarta.
+put	I put milk in my tea.		Pongo leche en el té.
+sad	This movie is very sad.		Esta película es muy triste.
+angry	Don't be angry.		No te enfades.
+afraid	Don't be afraid.		No tengas miedo.
+excited	I am excited about the trip.		Estoy muy ilusionado con el viaje.
+bored	Are you bored?		¿Te aburres?
+worried	Don't be worried.		No te preocupes.
+surprised	She looks surprised.		Parece sorprendida.
+proud	My parents are proud of me.		Mis padres están orgullosos de mí.
+lonely	He lives alone, but he is not lonely.		Vive solo, pero no se siente solo.
+glad	I'm glad you came.		Me alegro de que hayas venido.
+tall	That building is tall.		El edificio es alto.
+short	The movie was short.		La película fue corta.
+young	He looks young.		Parece joven.
+beautiful	She has a beautiful smile.		Tiene una sonrisa preciosa.
+kind	What kind of music do you like?		¿Qué tipo de música te gusta?
+funny	That is a funny story.		Es una historia graciosa.
+smart	Dogs are smart animals.		Los perros son animales inteligentes.
+quiet	He is a quiet person.		Es una persona tranquila.
+strong	This coffee is strong.		Este café está fuerte.
+friendly	He has a friendly face.		Tiene una cara simpática.
+fast	Don't drive so fast.		No conduzcas tan rápido.
+slow	Please speak slowly.		Hable despacio, por favor.
+easy	English is not easy.		El inglés no es fácil.
+difficult	It is difficult to say.		Es difícil de decir.
+long	It was a long day.		Ha sido un día largo.
+high	Prices are high here.		Aquí los precios son altos.
+low	He has a low voice.		Tiene la voz grave.
+heavy	There was heavy rain yesterday.		Ayer llovió mucho.
+light	Turn on the light.		Enciende la luz.
+empty	The street is empty at night.		Por la noche la calle está vacía.
+full	I am full, thank you.		Estoy lleno, gracias.
+clean	I clean the kitchen every day.		Limpio la cocina todos los días.
+dirty	Wash your dirty hands.		Lávate las manos sucias.
+early	You are early today.		Hoy llegas temprano.
+late	I went to bed late.		Anoche me acosté tarde.
+rich	I want to be rich.		Quiero ser rico.
+poor	Poor dog! It is cold.		¡Pobre perro! Hace frío.
+busy	The road is busy.		La calle está muy transitada.
+free	The museum is free.		El museo es gratis.
+different	Try a different color.		Prueba otro color.
+hour	The train leaves in an hour.		El tren sale dentro de una hora.
+minute	The bus comes in five minutes.		El autobús llega en cinco minutos.
+always	He is always late.		Siempre llega tarde.
+usually	What do you usually eat?		¿Qué sueles comer?
+often	Do you often cook?		¿Cocinas a menudo?
+sometimes	Sometimes I feel tired.		A veces estoy cansado.
+never	I have never been to Paris.		Nunca he estado en París.
+soon	The rain will stop soon.		Pronto dejará de llover.
+again	Come again!		¡Vuelve pronto!
+already	It is already ten o'clock.		Ya son las diez.
+price	The price is too high.		El precio es demasiado alto.
+sell	I want to sell my car.		Quiero vender mi coche.
+pay	I will pay for lunch.		Yo pago el almuerzo.
+cash	Do you take cash?		¿Aceptan efectivo?
+card	Here is my card.		Aquí tiene mi tarjeta.
+customer	There are many customers today.		Hoy hay muchos clientes.
+size	Do you have a bigger size?		¿Tiene una talla más grande?
+bag	My bag is very heavy.		Mi bolso pesa mucho.
+gift	I bought a gift for my mother.		Le compré un regalo a mi madre.
+sale	The house is for sale.		La casa está en venta.
+face	She has a round face.		Tiene la cara redonda.
+nose	The dog has a black nose.		El perro tiene la nariz negra.
+mouth	Don't talk with your mouth full.		No hables con la boca llena.
+ear	Rabbits have long ears.		Los conejos tienen orejas largas.
+hair	I cut my hair.		Me he cortado el pelo.
+arm	He has strong arms.		Tiene brazos fuertes.
+leg	A dog has four legs.		Un perro tiene cuatro patas.
+back	I'll be back soon.		Vuelvo pronto.
+tooth	Brush your teeth.		Lávate los dientes.
+heart	She has a kind heart.		Tiene buen corazón.
+headache	Do you have medicine for a headache?		¿Tienes algo para el dolor de cabeza?
+fever	My fever is gone.		Se me ha pasado la fiebre.
+cough	He coughs at night.		Tose por la noche.
+pain	The pain is getting worse.		El dolor empeora.
+hurt	Did you hurt your hand?		¿Te has hecho daño en la mano?
+rest	Let's rest here.		Descansemos aquí.
+dentist	The dentist checked my teeth.		El dentista me revisó los dientes.
+stomach	Don't swim on a full stomach.		No nades con el estómago lleno.
+better	This is better than that.		Esto es mejor que aquello.
+cold medicine	Take this cold medicine.		Tómate este antigripal.
+game	Did you watch the game?		¿Viste el partido?
+soccer	Soccer is popular in Korea.		El fútbol es popular en Corea.
+swim	I swim in the sea in summer.		En verano nado en el mar.
+dance	She dances very well.		Baila muy bien.
+sing	Can you sing this song?		¿Sabes cantar esta canción?
+song	Let's sing a song together.		Cantemos una canción juntos.
+draw	Can you draw a cat?		¿Sabes dibujar un gato?
+picture	This picture is beautiful.		Este cuadro es bonito.
+hobby	What is your hobby?		¿Cuál es tu afición?
+party	Thank you for the party.		Gracias por la fiesta.
+wash	Wash your hands first.		Primero lávate las manos.
+dish	This dish is from Italy.		Este plato es de Italia.
+laundry	The laundry is dry now.		La ropa ya está seca.
+trash	Don't throw trash on the street.		No tires basura a la calle.
+garden	We grow tomatoes in the garden.		Cultivamos tomates en el huerto.
+key	I lost my car key.		He perdido la llave del coche.
+box	This box is heavy.		Esta caja pesa mucho.
+cup	This cup is dirty.		Esta taza está sucia.
+bottle	The bottle is empty.		La botella está vacía.
+umbrella	I forgot my umbrella.		He olvidado el paraguas.
+get up	What time do you get up?		¿A qué hora te levantas?
+wake up	Wake up! It's late.		¡Despierta! Es tarde.
+shower	The shower is cold.		La ducha está fría.
+brush	Brush your hair.		Cepíllate el pelo.
+wear	What should I wear today?		¿Qué me pongo hoy?
+leave	Don't leave your bag here.		No dejes tu bolso aquí.
+arrive	When did you arrive?		¿Cuándo llegaste?
+return	Please return the book.		Devuelve el libro, por favor.
+call	Call a doctor!		¡Llama a un médico!
+send	Please send me the photo.		Mándame la foto, por favor.
+eleven	My son is eleven.		Mi hijo tiene once años.
+twelve	We eat lunch at twelve.		Almorzamos a las doce.
+twenty	It costs twenty dollars.		Cuesta veinte dólares.
+thirty	My mother is fifty, not thirty.		Mi madre tiene cincuenta, no treinta.
+hundred	It costs one hundred dollars.		Cuesta cien dólares.
+thousand	This bag is a thousand dollars.		Este bolso cuesta mil dólares.
+first	Turn left at the first street.		Gire a la izquierda en la primera calle.
+last	I saw him last week.		Lo vi la semana pasada.
+half	It is half past three.		Son las tres y media.
+many	How many people are coming?		¿Cuántas personas vienen?
+much	Thank you so much.		Muchas gracias.
+a lot	She studies a lot.		Estudia mucho.
+little	My little sister is five.		Mi hermana pequeña tiene cinco años.
+some	Some people like rain.		A algunas personas les gusta la lluvia.
+every	Every student has a book.		Cada alumno tiene un libro.
+all	I ate it all.		Me lo he comido todo.
+only	It is only five dollars.		Solo cuesta cinco dólares.
+too	I like it too.		A mí también me gusta.
+enough	Is that enough?		¿Es suficiente?
+more	Please speak more slowly.		Habla más despacio, por favor.
+message	Can I leave a message?		¿Puedo dejar un mensaje?
+email	Check your email.		Mira tu correo electrónico.
+letter	The letter A is the first letter.		La A es la primera letra.
+number	Seven is my lucky number.		El siete es mi número de la suerte.
+address	I wrote the address on the box.		Escribí la dirección en la caja.
+news	I have good news.		Tengo buenas noticias.
+story	It is a true story.		Es una historia real.
+idea	I have no idea.		No tengo ni idea.
+problem	We have a big problem.		Tenemos un gran problema.
+mistake	Everyone makes mistakes.		Todo el mundo comete errores.
+trip	We are planning a trip to Jeju.		Planeamos un viaje a Jeju.
+passport	Can I see your passport?		¿Puedo ver su pasaporte?
+map	I need a map of the city.		Necesito un plano de la ciudad.
+suitcase	Pack your suitcase tonight.		Haz la maleta esta noche.
+visit	Visit us again!		¡Vuelve a visitarnos!
+stay	How long will you stay?		¿Cuánto tiempo te quedas?
+reservation	Can I make a reservation?		¿Puedo hacer una reserva?
+foreign	Many foreign people visit Seoul.		Muchos extranjeros visitan Seúl.
+abroad	She lives abroad.		Vive en el extranjero.
+tourist	I am a tourist.		Soy turista.
+bicycle	My bicycle is red.		Mi bicicleta es roja.
+taxi	The taxi is waiting.		El taxi está esperando.
+subway	The subway is fast.		El metro es rápido.
+ship	The ship is very big.		El barco es muy grande.
+drive	I drive to work.		Voy al trabajo en coche.
+ride	Can I ride with you?		¿Me llevas en tu coche?
+stop sign	There is a stop sign on the corner.		En la esquina hay una señal de stop.
+corner	The cafe is on the corner.		La cafetería está en la esquina.
+straight	She has straight hair.		Tiene el pelo liso.
+traffic	The traffic light is red.		El semáforo está en rojo.
+look	You look tired.		Pareces cansado.
+watch	My watch is new.		Mi reloj es nuevo.
+listen	I listen to music every day.		Escucho música todos los días.
+feel	How do you feel?		¿Cómo te sientes?
+smell	I smell coffee.		Huele a café.
+touch	Can I touch your dog?		¿Puedo acariciar a tu perro?
+smile	Smile for the camera!		¡Sonríe para la foto!
+laugh	Don't laugh at me.		No te rías de mí.
+cry	Don't cry.		No llores.
+sleepy	The baby looks sleepy.		El bebé parece tener sueño.

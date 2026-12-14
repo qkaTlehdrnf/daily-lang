@@ -1,0 +1,166 @@
+# HSK 1 · 中国語 (ja) — scripts/build-pairs.mjs 가 packs/ko-zh/hsk1.tsv + trans/zh/ja/hsk1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## はじめのあいさつ 👋
+我	wǒ	私、僕	我是学生。	Wǒ shì xuésheng.	私は学生です。
+你	nǐ	あなた、君	你好！	Nǐ hǎo!	こんにちは！
+他	tā	彼	他是我朋友。	Tā shì wǒ péngyou.	彼は私の友達です。
+她	tā	彼女	她很漂亮。	Tā hěn piàoliang.	彼女はとてもきれいです。
+我们	wǒmen	私たち	我们去吃饭吧。	Wǒmen qù chī fàn ba.	ごはんを食べに行こう。
+好	hǎo	よい	今天天气很好。	Jīntiān tiānqì hěn hǎo.	今日はいい天気です。
+是	shì	～である	这是我的书。	Zhè shì wǒ de shū.	これは私の本です。
+不	bù	～ない、いいえ	我不是老师。	Wǒ bú shì lǎoshī.	私は先生ではありません。
+谢谢	xièxie	ありがとう	谢谢你！	Xièxie nǐ!	ありがとう！
+再见	zàijiàn	さようなら	明天见，再见！	Míngtiān jiàn, zàijiàn!	また明日、バイバイ！
+## 名前と国 🌏
+对不起	duìbuqǐ	ごめんなさい	对不起，我来晚了。	Duìbuqǐ, wǒ lái wǎn le.	ごめんなさい、遅れました。
+没关系	méi guānxi	大丈夫、気にしないで	没关系！	Méi guānxi!	大丈夫！
+请	qǐng	どうぞ (～してください)	请坐。	Qǐng zuò.	どうぞお座りください。
+叫	jiào	～という名前だ、呼ぶ	你叫什么名字？	Nǐ jiào shénme míngzi?	お名前は？
+名字	míngzi	名前	我的名字很好听。	Wǒ de míngzi hěn hǎotīng.	私の名前は響きがいいです。
+什么	shénme	何	这是什么？	Zhè shì shénme?	これは何ですか？
+谁	shéi	だれ	他是谁？	Tā shì shéi?	彼はだれですか？
+哪	nǎ	どの	你是哪国人？	Nǐ shì nǎ guó rén?	どこの国の人ですか？
+人	rén	人	我是韩国人。	Wǒ shì Hánguó rén.	私は韓国人です。
+中国	Zhōngguó	中国	我想去中国。	Wǒ xiǎng qù Zhōngguó.	中国に行きたいです。
+## 数字 1～10 🔢
+一	yī	1	我有一个女儿。	Wǒ yǒu yí ge nǚ'ér.	娘が一人います。
+二	èr	2	二月很冷。	Èr yuè hěn lěng.	二月は寒いです。
+三	sān	3	我有三本书。	Wǒ yǒu sān běn shū.	本が三冊あります。
+四	sì	4	现在四点。	Xiànzài sì diǎn.	今四時です。
+五	wǔ	5	五个苹果。	Wǔ ge píngguǒ.	りんご五個。
+六	liù	6	他六岁。	Tā liù suì.	彼は六歳です。
+七	qī	7	一个星期有七天。	Yí ge xīngqī yǒu qī tiān.	一週間は七日です。
+八	bā	8	八块钱。	Bā kuài qián.	八元です。
+九	jiǔ	9	现在九点。	Xiànzài jiǔ diǎn.	今九時です。
+十	shí	10	十个人。	Shí ge rén.	十人。
+## いくつ？いくら？ 💰
+几	jǐ	いくつ	你几岁？	Nǐ jǐ suì?	何歳ですか？
+岁	suì	～歳	我二十岁。	Wǒ èrshí suì.	私は二十歳です。
+个	gè	～個、～人 (量詞)	一个人。	Yí ge rén.	一人。
+多少	duōshao	いくら、どのくらい	这个多少钱？	Zhège duōshao qián?	これはいくらですか？
+钱	qián	お金	我没有钱。	Wǒ méiyǒu qián.	お金がありません。
+块	kuài	元 (お金の単位)	十块钱。	Shí kuài qián.	十元です。
+有	yǒu	ある、持っている	我有一只猫。	Wǒ yǒu yì zhī māo.	猫を一匹飼っています。
+没有	méiyǒu	ない	我没有时间。	Wǒ méiyǒu shíjiān.	時間がありません。
+和	hé	～と	我和你。	Wǒ hé nǐ.	私とあなた。
+都	dōu	みんな、全部	我们都是学生。	Wǒmen dōu shì xuésheng.	私たちはみんな学生です。
+## 家族と人々 👪
+爸爸	bàba	お父さん	我爸爸是医生。	Wǒ bàba shì yīshēng.	父は医者です。
+妈妈	māma	お母さん	妈妈在家。	Māma zài jiā.	母は家にいます。
+儿子	érzi	息子	他有一个儿子。	Tā yǒu yí ge érzi.	彼には息子が一人います。
+女儿	nǚ'ér	娘	我女儿五岁。	Wǒ nǚ'ér wǔ suì.	娘は五歳です。
+朋友	péngyou	友達	他是我的好朋友。	Tā shì wǒ de hǎo péngyou.	彼は私の親友です。
+老师	lǎoshī	先生	老师好！	Lǎoshī hǎo!	先生、こんにちは！
+学生	xuésheng	学生	我是大学生。	Wǒ shì dàxuéshēng.	私は大学生です。
+同学	tóngxué	クラスメート	他是我的同学。	Tā shì wǒ de tóngxué.	彼は私のクラスメートです。
+医生	yīshēng	医者	我想看医生。	Wǒ xiǎng kàn yīshēng.	医者に診てもらいたいです。
+先生	xiānsheng	～さん (男性の敬称)	王先生，你好！	Wáng xiānsheng, nǐ hǎo!	王さん、こんにちは！
+## 場所 🏫
+家	jiā	家、家庭	我在家。	Wǒ zài jiā.	私は家にいます。
+学校	xuéxiào	学校	我去学校。	Wǒ qù xuéxiào.	学校に行きます。
+饭店	fàndiàn	レストラン、ホテル	这个饭店很好。	Zhège fàndiàn hěn hǎo.	このレストランはいいです。
+商店	shāngdiàn	店	商店在哪儿？	Shāngdiàn zài nǎr?	店はどこですか？
+医院	yīyuàn	病院	他在医院工作。	Tā zài yīyuàn gōngzuò.	彼は病院で働いています。
+火车站	huǒchēzhàn	駅	火车站在那儿。	Huǒchēzhàn zài nàr.	駅はあそこです。
+北京	Běijīng	北京	我住在北京。	Wǒ zhù zài Běijīng.	北京に住んでいます。
+在	zài	～にいる、～で	你在哪儿？	Nǐ zài nǎr?	どこにいますか？
+哪儿	nǎr	どこ	你去哪儿？	Nǐ qù nǎr?	どこに行きますか？
+这儿	zhèr	ここ	我在这儿。	Wǒ zài zhèr.	私はここにいます。
+## 位置 📍
+那儿	nàr	あそこ、そこ	你的书在那儿。	Nǐ de shū zài nàr.	あなたの本はあそこにあるよ。
+这	zhè	この、これ	这是我妈妈。	Zhè shì wǒ māma.	こちらは私の母です。
+那	nà	あの、その、あれ	那是什么？	Nà shì shénme?	あれは何ですか？
+上	shàng	上	书在桌子上。	Shū zài zhuōzi shang.	本は机の上にあります。
+下	xià	下	猫在椅子下面。	Māo zài yǐzi xiàmiàn.	猫はいすの下にいます。
+前面	qiánmiàn	前	学校前面有一个商店。	Xuéxiào qiánmiàn yǒu yí ge shāngdiàn.	学校の前に店が一軒あります。
+后面	hòumiàn	後ろ	我家后面有一个饭店。	Wǒ jiā hòumiàn yǒu yí ge fàndiàn.	家の裏にレストランが一軒あります。
+里	lǐ	中	茶在杯子里。	Chá zài bēizi li.	お茶はコップの中にあります。
+桌子	zhuōzi	テーブル、机	桌子上有一本书。	Zhuōzi shang yǒu yì běn shū.	机の上に本が一冊あります。
+椅子	yǐzi	いす	这儿有一个椅子。	Zhèr yǒu yí ge yǐzi.	ここにいすが一つあります。
+## 動き 🏃
+去	qù	行く	我想去北京。	Wǒ xiǎng qù Běijīng.	北京に行きたいです。
+来	lái	来る	你什么时候来？	Nǐ shénme shíhou lái?	いつ来ますか？
+回	huí	帰る、戻る	我回家了。	Wǒ huí jiā le.	家に帰りました。
+看	kàn	見る、読む	我喜欢看电影。	Wǒ xǐhuan kàn diànyǐng.	映画を見るのが好きです。
+看见	kànjiàn	見える、見かける	我看见他了。	Wǒ kànjiàn tā le.	彼を見かけました。
+听	tīng	聞く	请听我说。	Qǐng tīng wǒ shuō.	私の話を聞いてください。
+说	shuō	話す、言う	你会说汉语吗？	Nǐ huì shuō Hànyǔ ma?	中国語が話せますか？
+读	dú	読む	我在读书。	Wǒ zài dú shū.	本を読んでいます。
+写	xiě	書く	我会写汉字。	Wǒ huì xiě Hànzì.	漢字が書けます。
+做	zuò	する、作る	你在做什么？	Nǐ zài zuò shénme?	何をしていますか？
+## 毎日の生活 🍚
+吃	chī	食べる	我想吃米饭。	Wǒ xiǎng chī mǐfàn.	ごはんが食べたいです。
+喝	hē	飲む	你喝茶吗？	Nǐ hē chá ma?	お茶を飲みますか？
+买	mǎi	買う	我去商店买水果。	Wǒ qù shāngdiàn mǎi shuǐguǒ.	店に果物を買いに行きます。
+开	kāi	開ける、運転する	他会开车。	Tā huì kāi chē.	彼は運転ができます。
+坐	zuò	座る、(乗り物に) 乗る	我坐出租车去。	Wǒ zuò chūzūchē qù.	タクシーで行きます。
+住	zhù	住む、泊まる	你住在哪儿？	Nǐ zhù zài nǎr?	どこに住んでいますか？
+睡觉	shuìjiào	寝る	我十一点睡觉。	Wǒ shíyī diǎn shuìjiào.	十一時に寝ます。
+工作	gōngzuò	働く、仕事	你在哪儿工作？	Nǐ zài nǎr gōngzuò?	どこで働いていますか？
+学习	xuéxí	勉強する	我在学习汉语。	Wǒ zài xuéxí Hànyǔ.	中国語を勉強しています。
+打电话	dǎ diànhuà	電話をかける	我给妈妈打电话。	Wǒ gěi māma dǎ diànhuà.	母に電話をかけます。
+## 気持ちと能力 💗
+喜欢	xǐhuan	好き	我喜欢你。	Wǒ xǐhuan nǐ.	あなたが好き。
+爱	ài	愛する	我爱我的家。	Wǒ ài wǒ de jiā.	家族を愛しています。
+想	xiǎng	～したい、思う	我想喝水。	Wǒ xiǎng hē shuǐ.	水が飲みたいです。
+会	huì	～できる (習得して)	我会说汉语。	Wǒ huì shuō Hànyǔ.	中国語が話せます。
+能	néng	～できる (可能)	你能来吗？	Nǐ néng lái ma?	来られますか？
+认识	rènshi	(人を) 知っている	认识你很高兴。	Rènshi nǐ hěn gāoxìng.	お会いできてうれしいです。
+高兴	gāoxìng	うれしい	我今天很高兴。	Wǒ jīntiān hěn gāoxìng.	今日はうれしいです。
+很	hěn	とても	我很好。	Wǒ hěn hǎo.	元気です。
+太	tài	～すぎる、とても	太好了！	Tài hǎo le!	よかった！
+吗	ma	～か？ (疑問)	你好吗？	Nǐ hǎo ma?	元気ですか？
+## 時間 ⏰
+今天	jīntiān	今日	今天星期几？	Jīntiān xīngqī jǐ?	今日は何曜日ですか？
+明天	míngtiān	明日	明天见！	Míngtiān jiàn!	また明日！
+昨天	zuótiān	昨日	昨天我去医院了。	Zuótiān wǒ qù yīyuàn le.	昨日病院に行きました。
+现在	xiànzài	今	现在几点？	Xiànzài jǐ diǎn?	今何時ですか？
+点	diǎn	～時	我八点去学校。	Wǒ bā diǎn qù xuéxiào.	八時に学校に行きます。
+分钟	fēnzhōng	～分 (間)	请等五分钟。	Qǐng děng wǔ fēnzhōng.	五分待ってください。
+时候	shíhou	とき	你什么时候回家？	Nǐ shénme shíhou huí jiā?	いつ家に帰りますか？
+年	nián	年	我学了一年汉语。	Wǒ xué le yì nián Hànyǔ.	中国語を一年勉強しました。
+月	yuè	月	一月很冷。	Yī yuè hěn lěng.	一月は寒いです。
+号	hào	～日 (日付)	今天几号？	Jīntiān jǐ hào?	今日は何日ですか？
+## 天気と一日 ☀️
+星期	xīngqī	曜日、週	今天星期一。	Jīntiān xīngqīyī.	今日は月曜日です。
+上午	shàngwǔ	午前	我上午工作。	Wǒ shàngwǔ gōngzuò.	午前中は仕事をします。
+中午	zhōngwǔ	正午、お昼	中午我们吃什么？	Zhōngwǔ wǒmen chī shénme?	お昼に何を食べる？
+下午	xiàwǔ	午後	下午三点见。	Xiàwǔ sān diǎn jiàn.	午後三時に会いましょう。
+天气	tiānqì	天気	明天天气怎么样？	Míngtiān tiānqì zěnmeyàng?	明日の天気はどうですか？
+冷	lěng	寒い	今天很冷。	Jīntiān hěn lěng.	今日は寒いです。
+热	rè	暑い、熱い	今天太热了。	Jīntiān tài rè le.	今日は暑すぎます。
+下雨	xià yǔ	雨が降る	外面下雨了。	Wàimiàn xià yǔ le.	外は雨が降っています。
+怎么样	zěnmeyàng	どうですか	这个怎么样？	Zhège zěnmeyàng?	これはどうですか？
+怎么	zěnme	どうやって、どうして	这个字怎么读？	Zhège zì zěnme dú?	この字はどう読みますか？
+## 食べ物と物 🍎
+米饭	mǐfàn	ごはん	我要一碗米饭。	Wǒ yào yì wǎn mǐfàn.	ごはんを一杯ください。
+菜	cài	料理、野菜	这个菜很好吃。	Zhège cài hěn hǎochī.	この料理はとてもおいしいです。
+水	shuǐ	水	这是水吗？	Zhè shì shuǐ ma?	これは水ですか？
+茶	chá	お茶	中国人喜欢喝茶。	Zhōngguó rén xǐhuan hē chá.	中国人はお茶を飲むのが好きです。
+水果	shuǐguǒ	果物	我喜欢吃水果。	Wǒ xǐhuan chī shuǐguǒ.	果物を食べるのが好きです。
+苹果	píngguǒ	りんご	这个苹果多少钱？	Zhège píngguǒ duōshao qián?	このりんごはいくらですか？
+杯子	bēizi	コップ	这是我的杯子。	Zhè shì wǒ de bēizi.	これは私のコップです。
+东西	dōngxi	物	你买什么东西？	Nǐ mǎi shénme dōngxi?	何を買いますか？
+衣服	yīfu	服	这件衣服很漂亮。	Zhè jiàn yīfu hěn piàoliang.	この服はきれいです。
+书	shū	本	我喜欢看书。	Wǒ xǐhuan kàn shū.	本を読むのが好きです。
+## 乗り物と動物 🚕
+电脑	diànnǎo	パソコン	我的电脑在桌子上。	Wǒ de diànnǎo zài zhuōzi shang.	私のパソコンは机の上にあります。
+电视	diànshì	テレビ	爸爸在看电视。	Bàba zài kàn diànshì.	父はテレビを見ています。
+电影	diànyǐng	映画	我们去看电影吧。	Wǒmen qù kàn diànyǐng ba.	映画を見に行こう。
+出租车	chūzūchē	タクシー	我们坐出租车吧。	Wǒmen zuò chūzūchē ba.	タクシーに乗ろう。
+飞机	fēijī	飛行機	我坐飞机去北京。	Wǒ zuò fēijī qù Běijīng.	飛行機で北京に行きます。
+猫	māo	猫	我喜欢猫。	Wǒ xǐhuan māo.	猫が好きです。
+狗	gǒu	犬	他家有一只狗。	Tā jiā yǒu yì zhī gǒu.	彼の家には犬が一匹います。
+汉语	Hànyǔ	中国語	汉语不太难。	Hànyǔ bú tài nán.	中国語はそんなに難しくありません。
+字	zì	字	我会写这个字。	Wǒ huì xiě zhège zì.	この字が書けます。
+本	běn	～冊	我买了三本书。	Wǒ mǎi le sān běn shū.	本を三冊買いました。
+## 様子を表す言葉 ✨
+大	dà	大きい	北京很大。	Běijīng hěn dà.	北京はとても大きいです。
+小	xiǎo	小さい	我的猫很小。	Wǒ de māo hěn xiǎo.	私の猫は小さいです。
+多	duō	多い	这儿人很多。	Zhèr rén hěn duō.	ここは人が多いです。
+少	shǎo	少ない	今天人很少。	Jīntiān rén hěn shǎo.	今日は人が少ないです。
+漂亮	piàoliang	きれい	你的衣服很漂亮。	Nǐ de yīfu hěn piàoliang.	服がきれいですね。
+些	xiē	いくらか、いくつか	我想买一些水果。	Wǒ xiǎng mǎi yìxiē shuǐguǒ.	果物を少し買いたいです。
+了	le	～した (完了・変化)	我吃饭了。	Wǒ chī fàn le.	ごはんを食べました。
+的	de	～の	这是我的电脑。	Zhè shì wǒ de diànnǎo.	これは私のパソコンです。
+呢	ne	～は？	我很好，你呢？	Wǒ hěn hǎo, nǐ ne?	元気です、あなたは？
+喂	wéi	もしもし	喂，你好！	Wéi, nǐ hǎo!	もしもし、こんにちは！

@@ -1,0 +1,328 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+der Montag	Der Montag ist immer lang.		El lunes siempre se hace largo.
+der Dienstag	Der Dienstag ist frei.		El martes estoy libre.
+der Mittwoch	Der Mittwoch ist die Mitte der Woche.		El miércoles es la mitad de la semana.
+der Donnerstag	Der Donnerstag ist mein Lieblingstag.		El jueves es mi día favorito.
+der Freitag	Endlich ist Freitag!		¡Por fin es viernes!
+der Samstag	Der Markt ist am Samstag.		El mercado es el sábado.
+der Sonntag	Am Sonntag sind die Läden zu, der Sonntag ist ruhig.		El domingo las tiendas están cerradas; el domingo es tranquilo.
+der Vormittag	Der Vormittag war ruhig.		La mañana fue tranquila.
+der Nachmittag	Der Nachmittag ist sonnig.		La tarde es soleada.
+der Mittag	Es ist schon Mittag.		Ya es mediodía.
+der Januar	Mein Geburtstag ist im Januar.		Mi cumpleaños es en enero.
+der Februar	Im Februar schneit es oft.		En febrero nieva a menudo.
+der März	Ich fahre im März nach Berlin.		En marzo voy a Berlín.
+der April	Der April ist launisch.		Abril es imprevisible.
+der Mai	Der erste Mai ist ein Feiertag.		El 1 de mayo es festivo.
+der Juni	Die Schule endet im Juni.		La escuela termina en junio.
+der Juli	Der Juli ist heiß.		Julio es caluroso.
+der August	Der August war sehr heiß.		Agosto fue muy caluroso.
+der September	Der September ist schön.		Septiembre es precioso.
+der Dezember	Im Dezember schneit es.		En diciembre nieva.
+die Farbe	Die Farbe gefällt mir.		Me gusta este color.
+rot	Ich mag rot.		Me gusta el rojo.
+blau	Mein Auto ist blau.		Mi coche es azul.
+gelb	Die Blume ist gelb.		La flor es amarilla.
+grün	Die Ampel ist grün.		El semáforo está en verde.
+schwarz	Ich trinke den Kaffee schwarz.		Tomo el café solo.
+weiß	Die Wand ist weiß.		La pared es blanca.
+grau	Mein Opa hat graue Haare, sein Bart ist grau.		Mi abuelo tiene el pelo gris; su barba es gris.
+braun	Meine Augen sind braun.		Tengo los ojos marrones.
+rosa	Sie mag rosa.		Le gusta el rosa.
+die Kleidung	Die Kleidung ist teuer.		La ropa es cara.
+das Hemd	Er bügelt sein Hemd.		Plancha su camisa.
+die Hose	Ich trage eine schwarze Hose.		Llevo un pantalón negro.
+das Kleid	Sie trägt ein rotes Kleid.		Lleva un vestido rojo.
+der Rock	Ich kaufe einen Rock.		Me compro una falda.
+die Schuhe	Zieh die Schuhe aus.		Quítate los zapatos.
+der Hut	Er trägt einen Hut.		Lleva sombrero.
+der Mantel	Der Mantel ist warm.		El abrigo es calentito.
+der Pullover	Ich ziehe einen Pullover an.		Me pongo un jersey.
+die Socken	Die Socken sind warm.		Los calcetines son calentitos.
+das Zimmer	Das Zimmer hat ein großes Fenster.		La habitación tiene una ventana grande.
+die Küche	Die Küche ist sauber.		La cocina está limpia.
+das Bad	Ich bin im Bad.		Estoy en el baño.
+das Wohnzimmer	Das Wohnzimmer ist groß.		El salón es grande.
+die Tür	Jemand klopft an die Tür.		Alguien llama a la puerta.
+das Fenster	Er schaut aus dem Fenster.		Mira por la ventana.
+der Tisch	Der Tisch ist rund.		La mesa es redonda.
+der Stuhl	Der Stuhl ist bequem.		La silla es cómoda.
+das Bett	Das Bett ist sehr groß.		La cama es muy grande.
+der Garten	Die Kinder spielen im Garten.		Los niños juegan en el jardín.
+der Käse	Der Käse ist alt.		El queso es curado.
+die Butter	Die Butter ist im Kühlschrank.		La mantequilla está en la nevera.
+das Ei	Das Ei ist frisch.		El huevo es fresco.
+die Milch	Die Milch ist kalt.		La leche está fría.
+der Zucker	Ohne Zucker, bitte.		Sin azúcar, por favor.
+das Salz	Es ist zu viel Salz drin.		Tiene demasiada sal.
+das Hähnchen	Das Hähnchen schmeckt gut.		El pollo está bueno.
+das Gemüse	Ich kaufe Gemüse auf dem Markt.		Compro verdura en el mercado.
+das Obst	Das Obst ist süß.		La fruta es dulce.
+die Suppe	Ich koche eine Suppe.		Hago sopa.
+das Frühstück	Zum Frühstück trinke ich Tee.		En el desayuno tomo té.
+das Mittagessen	Was gibt es zum Mittagessen?		¿Qué hay de comer?
+das Abendessen	Bleibst du zum Abendessen?		¿Te quedas a cenar?
+lecker	Das war sehr lecker!		¡Estaba buenísimo!
+der Hunger	Hast du Hunger?		¿Tienes hambre?
+der Durst	Es ist heiß, ich habe großen Durst.		Hace calor, tengo mucha sed.
+kochen	Er kocht für die Familie.		Cocina para la familia.
+die Mahlzeit	Ich esse drei Mahlzeiten am Tag, und jede Mahlzeit ist klein.		Hago tres comidas al día, y cada comida es pequeña.
+die Rechnung	Ich zahle die Rechnung.		Pago yo la cuenta.
+der Kuchen	Möchtest du Kuchen?		¿Quieres pastel?
+der Hund	Der Hund bellt.		El perro ladra.
+die Katze	Ich habe eine Katze.		Tengo un gato.
+der Vogel	Ein Vogel sitzt auf dem Baum.		Hay un pájaro en el árbol.
+das Pferd	Sie reitet ein Pferd.		Monta a caballo.
+die Kuh	Die Kuh steht auf der Wiese.		La vaca está en el prado.
+das Schwein	Der Bauer hat ein Schwein.		El granjero tiene un cerdo.
+der Hase	Der Hase ist schnell.		La liebre es rápida.
+die Maus	Eine Maus ist in der Küche.		Hay un ratón en la cocina.
+das Tier	Das Tier ist gefährlich.		El animal es peligroso.
+der Bär	Im Wald lebt ein Bär.		En el bosque vive un oso.
+der Baum	Wir sitzen unter dem Baum.		Nos sentamos bajo el árbol.
+die Blume	Die Blume riecht gut.		La flor huele bien.
+der Berg	Der Berg ist im Winter schön.		La montaña es bonita en invierno.
+das Meer	Das Meer ist ruhig.		El mar está tranquilo.
+der Fluss	Der Rhein ist ein langer Fluss.		El Rin es un río largo.
+der See	Wir schwimmen im See.		Nadamos en el lago.
+der Strand	Der Strand ist voll.		La playa está llena.
+der Himmel	Schau in den Himmel!		¡Mira el cielo!
+der Stern	Der Stern leuchtet.		La estrella brilla.
+der Mond	Wir schauen den Mond an.		Miramos la luna.
+die Straße	Die Straße ist ruhig.		La calle es tranquila.
+die Brücke	Die Brücke ist alt.		El puente es antiguo.
+der Park	Der Park ist schön.		El parque es bonito.
+die Bank	Wir sitzen auf einer Bank.		Nos sentamos en un banco.
+die Bibliothek	Die Bibliothek ist ruhig.		La biblioteca es tranquila.
+das Museum	Wir besuchen das Museum.		Visitamos el museo.
+die Kirche	Am Sonntag gehen wir in die Kirche.		Los domingos vamos a la iglesia.
+die Post	Die Post ist geschlossen.		Correos está cerrado.
+die Apotheke	Die Apotheke ist nebenan.		La farmacia está al lado.
+der Markt	Der Markt ist am Samstag.		El mercado es el sábado.
+neben	Setz dich neben mich.		Siéntate a mi lado.
+vor	Das Auto steht vor dem Haus.		El coche está delante de la casa.
+hinter	Er steht hinter der Tür.		Está detrás de la puerta.
+auf	Die Katze schläft auf dem Sofa.		El gato duerme en el sofá.
+unter	Unter dem Bett ist Staub.		Hay polvo debajo de la cama.
+in	Er ist in seinem Zimmer.		Está en su habitación.
+zwischen	Zwischen uns ist alles gut.		Entre nosotros todo va bien.
+gegenüber	Er wohnt gegenüber.		Vive enfrente.
+geradeaus	Fahr geradeaus und dann links.		Siga recto y luego a la izquierda.
+nah	Die Schule ist ganz nah.		La escuela está muy cerca.
+die U-Bahn	Die U-Bahn ist schnell.		El metro es rápido.
+das Fahrrad	Mein Fahrrad ist kaputt.		Mi bici está rota.
+das Taxi	Das Taxi ist teuer.		Los taxis son caros.
+das Schiff	Das Schiff ist groß.		El barco es grande.
+die Haltestelle	Ich steige an der nächsten Haltestelle aus.		Me bajo en la próxima parada.
+der Flughafen	Der Flughafen ist weit weg.		El aeropuerto está lejos.
+fahren	Er fährt zu schnell.		Conduce demasiado rápido.
+nehmen	Nimm meinen Schirm.		Coge mi paraguas.
+die Verspätung	Entschuldigung für die Verspätung.		Perdón por el retraso.
+der Koffer	Ich packe den Koffer.		Hago la maleta.
+die Reise	Die Reise war lang.		El viaje fue largo.
+der Urlaub	Wohin fährst du im Urlaub?		¿Adónde vas de vacaciones?
+der Pass	Zeigen Sie bitte Ihren Pass.		Enseñe su pasaporte, por favor.
+die Karte	Ich zahle mit Karte.		Pago con tarjeta.
+die Reservierung	Die Reservierung ist für zwei Personen.		La reserva es para dos personas.
+der Tourist	Ich bin Tourist.		Soy turista.
+besuchen	Wir besuchen Berlin.		Visitamos Berlín.
+das Ausland	Er fährt ins Ausland.		Se va al extranjero.
+das Andenken	Das Andenken ist aus Holz.		El recuerdo es de madera.
+die Sehenswürdigkeit	Wir sehen jede Sehenswürdigkeit.		Vemos cada lugar de interés.
+der Körper	Mein Körper ist müde.		Tengo el cuerpo cansado.
+das Gesicht	Wasch dir das Gesicht.		Lávate la cara.
+die Nase	Er hat eine große Nase.		Tiene la nariz grande.
+der Mund	Sprich nicht mit vollem Mund.		No hables con la boca llena.
+das Ohr	Er hat rote Ohren, ein Ohr ist kalt.		Tiene las orejas rojas; una oreja está fría.
+die Haare	Ich wasche mir die Haare.		Me lavo el pelo.
+der Arm	Er hat einen gebrochenen Arm.		Tiene un brazo roto.
+das Bein	Sie hat lange Beine, das linke Bein ist verletzt.		Tiene las piernas largas; se ha hecho daño en la pierna izquierda.
+der Rücken	Leg dich auf den Rücken.		Túmbate boca arriba.
+der Bauch	Der Bauch ist voll.		Tengo la barriga llena.
+das Fieber	Das Fieber ist weg.		Se me ha ido la fiebre.
+die Erkältung	Die Erkältung dauert lange.		El resfriado dura mucho.
+wehtun	Das wird nicht wehtun.		Esto no duele.
+die Schmerzen	Die Schmerzen sind stark.		El dolor es fuerte.
+der Zahnarzt	Der Zahnarzt ist nett.		El dentista es simpático.
+der Husten	Der Husten ist schlimm.		La tos es fuerte.
+sich ausruhen	Ich will mich ausruhen.		Quiero descansar.
+die Tablette	Die Tablette hilft.		La pastilla ayuda.
+das Rezept	Das Rezept ist von meiner Oma.		La receta es de mi abuela.
+die Gesundheit	Gesundheit! Die Gesundheit geht vor.		¡Salud! La salud es lo primero.
+der Beruf	Das ist ein schöner Beruf.		Es una profesión estupenda.
+die Krankenschwester	Die Krankenschwester ist nett.		La enfermera es simpática.
+der Koch	Mein Vater ist Koch.		Mi padre es cocinero.
+der Polizist	Frag den Polizisten. Der Polizist weiß es.		Pregunta al policía. Él lo sabe.
+der Fahrer	Er ist Busfahrer. Der Fahrer ist müde.		Es conductor de autobús. El conductor está cansado.
+der Ingenieur	Der Ingenieur baut eine Brücke.		El ingeniero construye un puente.
+der Anwalt	Der Anwalt spricht mit dem Richter.		El abogado habla con el juez.
+der Verkäufer	Ich frage den Verkäufer.		Pregunto al dependiente.
+der Kellner	Er arbeitet als Kellner.		Trabaja de camarero.
+der Bauer	Mein Opa war Bauer.		Mi abuelo era agricultor.
+die Klasse	Wir sind in derselben Klasse.		Estamos en la misma clase.
+der Schüler	Der Schüler hebt die Hand.		El alumno levanta la mano.
+die Hausaufgaben	Mach deine Hausaufgaben!		¡Haz los deberes!
+die Prüfung	Ich habe die Prüfung bestanden.		He aprobado el examen.
+die Frage	Das ist eine gute Frage.		Es una buena pregunta.
+die Antwort	Ich weiß die Antwort nicht.		No sé la respuesta.
+das Wort	Schreib ein Wort.		Escribe una palabra.
+der Satz	Der Satz ist zu lang.		La frase es demasiado larga.
+die Sprache	Welche Sprache sprichst du?		¿Qué idioma hablas?
+die Universität	Die Universität ist groß.		La universidad es grande.
+öffnen	Der Laden wird gleich öffnen.		La tienda abre enseguida.
+schließen	Die Bank wird bald schließen.		El banco cierra enseguida.
+sitzen	Wo sitzt du?		¿Dónde estás sentado?
+laufen	Wir laufen zum Bahnhof.		Vamos andando a la estación.
+warten	Warte auf mich!		¡Espérame!
+helfen	Er hilft seiner Mutter.		Ayuda a su madre.
+geben	Ich gebe dir das Buch.		Te doy el libro.
+wissen	Weißt du, wo er wohnt?		¿Sabes dónde vive?
+kennen	Kennst du Anna?		¿Conoces a Anna?
+denken	Was denkst du?		¿Qué piensas?
+verstehen	Verstehst du Deutsch?		¿Entiendes alemán?
+sich erinnern	Erinnerst du dich an mich?		¿Te acuerdas de mí?
+vergessen	Vergiss den Schirm nicht.		No te olvides el paraguas.
+unterrichten	Ich unterrichte gern.		Me gusta dar clase.
+fragen	Frag deinen Vater.		Pregúntale a tu padre.
+antworten	Er antwortet nicht.		No responde.
+sagen	Ich sage die Wahrheit.		Digo la verdad.
+erklären	Der Lehrer erklärt die Regel.		El profesor explica la regla.
+zeigen	Ich zeige dir den Weg.		Te enseño el camino.
+erzählen	Er erzählt einen Witz.		Cuenta un chiste.
+verkaufen	Sie verkaufen Obst.		Venden fruta.
+bezahlen	Kann ich mit Karte bezahlen?		¿Puedo pagar con tarjeta?
+suchen	Er sucht eine Arbeit.		Busca trabajo.
+finden	Wie findest du den Film?		¿Qué te parece la película?
+verlieren	Verlier dein Ticket nicht.		No pierdas el billete.
+tragen	Ich trage deine Tasche.		Te llevo el bolso.
+legen	Ich lege die Milch in den Kühlschrank.		Pongo la leche en la nevera.
+waschen	Wasch dir die Hände.		Lávate las manos.
+schicken	Schick mir ein Foto.		Envíame una foto.
+bekommen	Ich bekomme viele E-Mails.		Recibo muchos correos.
+anfangen	Ich fange um neun Uhr an.		Empiezo a las nueve.
+aufhören	Der Regen hört auf.		Deja de llover.
+ankommen	Der Zug kommt pünktlich an.		El tren llega puntual.
+abfahren	Wir fahren morgen ab.		Nos vamos mañana.
+zurückkommen	Er ist gestern zurückgekommen.		Volvió ayer.
+bleiben	Bleib hier!		¡Quédate aquí!
+aufstehen	Steh auf, es ist spät!		¡Levántate, que es tarde!
+duschen	Er duscht kalt.		Se ducha con agua fría.
+anziehen	Ich ziehe einen Mantel an.		Me pongo un abrigo.
+traurig	Das ist eine traurige Geschichte, sie ist traurig.		Es una historia triste; es triste.
+froh	Sie ist froh.		Está contenta.
+wütend	Sei nicht wütend.		No te enfades.
+die Angst	Hab keine Angst.		No tengas miedo.
+besorgt	Sei nicht besorgt.		No te preocupes.
+überrascht	Er sieht überrascht aus.		Parece sorprendido.
+stolz	Er ist stolz auf seinen Sohn.		Está orgulloso de su hijo.
+allein	Er wohnt allein.		Vive solo.
+verliebt	Ich bin verliebt.		Estoy enamorado.
+ruhig	Die Stadt ist nachts ruhig.		La ciudad está tranquila por la noche.
+schön	Sie ist sehr schön.		Es muy guapa.
+hübsch	Das Kleid ist hübsch.		El vestido es bonito.
+nett	Mein Nachbar ist nett.		Mi vecino es simpático.
+jung	Mein Lehrer ist jung.		Mi profesor es joven.
+schlank	Er ist schlank geworden.		Ha adelgazado.
+dick	Das Buch ist dick.		El libro es grueso.
+lustig	Du bist lustig!		¡Eres gracioso!
+klug	Das ist ein kluger Hund. Er ist klug.		Es un perro listo. Es inteligente.
+schüchtern	Sei nicht schüchtern.		No seas tímido.
+freundlich	Er ist immer freundlich.		Siempre es amable.
+lang	Das ist eine lange Reise, der Tag war lang.		Es un viaje largo; el día fue largo.
+kurz	Ich habe kurze Haare, der Rock ist kurz.		Tengo el pelo corto; la falda es corta.
+schwer	Deutsch ist schwer.		El alemán es difícil.
+leicht	Das ist leicht!		¡Es fácil!
+einfach	Eine einfache Frage, sie ist einfach.		Una pregunta sencilla; es sencillo.
+schwierig	Das ist schwierig.		Es difícil.
+schnell	Komm schnell!		¡Ven rápido!
+langsam	Sprich bitte langsam.		Hable despacio, por favor.
+voll	Der Bus ist voll.		El autobús está lleno.
+leer	Der Kühlschrank ist leer.		La nevera está vacía.
+sauber	Meine Hände sind sauber.		Tengo las manos limpias.
+schmutzig	Die Straße ist schmutzig.		La calle está sucia.
+offen	Die Tür ist offen.		La puerta está abierta.
+geschlossen	Die Bank ist heute geschlossen.		Hoy el banco está cerrado.
+frei	Ist der Platz frei?		¿Está libre este asiento?
+beschäftigt	Er ist immer beschäftigt.		Siempre está ocupado.
+wichtig	Ich habe einen wichtigen Termin, er ist wichtig.		Tengo una cita importante; es importante.
+möglich	Komm so schnell wie möglich.		Ven lo más rápido posible.
+fertig	Das Essen ist fertig.		La comida está lista.
+gleich	Ich komme gleich.		Voy enseguida.
+immer	Ich liebe dich für immer.		Te querré siempre.
+oft	Es regnet oft hier.		Aquí llueve a menudo.
+manchmal	Er ist manchmal traurig.		A veces está triste.
+nie	Er war nie hier.		Nunca ha estado aquí.
+schon	Gehst du schon?		¿Ya te vas?
+noch	Noch einmal, bitte!		¡Otra vez, por favor!
+bald	Er kommt bald.		Viene pronto.
+früh	Es ist noch früh.		Todavía es temprano.
+spät	Ich komme heute spät nach Hause.		Hoy vuelvo tarde a casa.
+später	Ich rufe dich später an.		Te llamo más tarde.
+vorher	Ich war vorher in Paris.		Antes estuve en París.
+während	Während des Urlaubs lese ich.		Durante las vacaciones leo.
+die Stunde	Ich warte seit einer Stunde.		Llevo una hora esperando.
+die Minute	Der Bus kommt in fünf Minuten, jede Minute zählt.		El autobús llega en cinco minutos; cada minuto cuenta.
+die Uhr	Meine Uhr ist kaputt.		Mi reloj está roto.
+die Mitternacht	Ich schlafe nach Mitternacht.		Me duermo después de medianoche.
+das Datum	Schreib das Datum auf.		Apunta la fecha.
+der Geburtstag	Mein Geburtstag ist morgen.		Mañana es mi cumpleaños.
+der Feiertag	Am Feiertag ist alles zu.		Los festivos está todo cerrado.
+die Zeit	Die Zeit vergeht schnell.		El tiempo vuela.
+elf	Der Bus elf kommt.		Llega el autobús número once.
+zwölf	Ein Jahr hat zwölf Monate.		Un año tiene doce meses.
+zwanzig	Das kostet zwanzig Euro.		Cuesta veinte euros.
+dreißig	Der Monat hat dreißig Tage.		El mes tiene treinta días.
+hundert	Das kostet hundert Euro.		Cuesta cien euros.
+tausend	Das Buch hat tausend Seiten.		El libro tiene mil páginas.
+erste	Der erste Zug fährt um sechs.		El primer tren sale a las seis.
+letzte	Letzte Woche war ich krank.		La semana pasada estuve enfermo.
+die Hälfte	Die Hälfte der Schüler fehlt.		Falta la mitad de los alumnos.
+der Euro	Ein Euro, bitte. Der Euro ist stark.		Un euro, por favor. El euro está fuerte.
+der Preis	Der Preis ist zu hoch.		El precio es demasiado alto.
+die Größe	Die Größe passt nicht.		La talla no me queda bien.
+der Kunde	Heute kommen viele Kunden, jeder Kunde ist wichtig.		Hoy vienen muchos clientes; cada cliente cuenta.
+der Schlussverkauf	Ich kaufe im Schlussverkauf.		Compro en rebajas.
+die Tasche	Brauchen Sie eine Tasche?		¿Necesita una bolsa?
+das Geschenk	Danke für das Geschenk.		Gracias por el regalo.
+das Kleingeld	Ich habe kein Kleingeld.		No tengo monedas.
+der Kassenbon	Behalte den Kassenbon.		Guarde el tique.
+anprobieren	Ich möchte die Schuhe anprobieren.		Quisiera probarme los zapatos.
+kosten	Das Buch kostet zehn Euro.		El libro cuesta diez euros.
+das Hobby	Lesen ist mein Hobby.		Leer es mi afición.
+schwimmen	Kannst du schwimmen?		¿Sabes nadar?
+tanzen	Sie tanzt sehr gut.		Baila muy bien.
+singen	Er singt unter der Dusche.		Canta en la ducha.
+das Lied	Das Lied ist traurig.		La canción es triste.
+malen	Ich male eine Katze.		Dibujo un gato.
+das Foto	Zeig mir das Foto.		Enséñame la foto.
+das Spiel	Das Spiel beginnt um acht.		El partido empieza a las ocho.
+der Fußball	Fußball ist in Deutschland beliebt. Der Fußball ist rund.		El fútbol es popular en Alemania. El balón es redondo.
+die Arbeit	Ich habe viel Arbeit.		Tengo mucho trabajo.
+das Büro	Das Büro ist groß.		La oficina es grande.
+die Besprechung	Die Besprechung ist vorbei.		La reunión ha terminado.
+putzen	Putz dir die Zähne!		¡Lávate los dientes!
+die Dusche	Ich gehe unter die Dusche.		Me meto en la ducha.
+einkaufen	Wir kaufen am Samstag ein. Wir müssen einkaufen.		Compramos el sábado. Tenemos que hacer la compra.
+der Schlüssel	Ich habe den Schlüssel verloren.		He perdido la llave.
+der Regenschirm	Ich habe den Regenschirm vergessen.		Me he olvidado el paraguas.
+die Brille	Wo ist meine Brille?		¿Dónde están mis gafas?
+das Portemonnaie	Ich habe ein Portemonnaie gefunden.		He encontrado una cartera.
+die Nachricht	Das ist eine gute Nachricht.		Es una buena noticia.
+der Brief	Der Brief ist angekommen.		Ha llegado la carta.
+die Nummer	Ich habe eine neue Nummer.		Tengo un número nuevo.
+die Adresse	Schreib die Adresse hier.		Escribe aquí la dirección.
+anrufen	Ruf ein Taxi an.		Llama a un taxi.
+die Nachrichten	Die Nachrichten sind schlecht.		Las noticias son malas.
+die Geschichte	Ich mag die deutsche Geschichte.		Me gusta la historia de Alemania.
+die Idee	Ich habe keine Idee.		No tengo ni idea.
+das Problem	Ich habe ein Problem mit dem Handy.		Tengo un problema con el móvil.
+der Fehler	Ich habe einen Fehler gemacht.		He cometido un error.
+die Party	Die Party war toll.		La fiesta fue genial.
+einladen	Sie lädt ihre Freunde ein.		Invita a sus amigos.
+der Termin	Der Termin ist um zwei.		La cita es a las dos.
+das Kino	Das Kino ist voll.		El cine está lleno.
+das Konzert	Ich habe Karten für das Konzert.		Tengo entradas para el concierto.
+der Spaziergang	Der Spaziergang war schön.		El paseo fue agradable.
+das Picknick	Das Picknick war super.		El pícnic fue genial.
+der Zoo	Wir gehen am Sonntag in den Zoo.		El domingo vamos al zoo.
+das Theater	Das Theater ist alt.		El teatro es antiguo.

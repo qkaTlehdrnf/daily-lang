@@ -1,0 +1,331 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+lundi	Lundi, j'ai un cours de français.		Montags habe ich Französischunterricht.
+mardi	On se voit mardi ?		Treffen wir uns am Dienstag?
+mercredi	Les enfants ne vont pas à l'école mercredi.		Mittwochs gehen die Kinder nicht zur Schule.
+jeudi	Jeudi, il fait beau.		Am Donnerstag ist das Wetter schön.
+vendredi	J'aime le vendredi.		Ich mag Freitage.
+samedi	On va au cinéma samedi.		Am Samstag gehen wir ins Kino.
+dimanche	Le dimanche, on mange en famille.		Sonntags essen wir mit der Familie.
+le lendemain	Je suis revenu le lendemain.		Ich bin am nächsten Tag zurückgekommen.
+la veille	Il est arrivé la veille de Noël.		Er ist an Heiligabend angekommen.
+la fin	À la fin, tout va bien.		Am Ende ist alles gut.
+janvier	Mon anniversaire est en janvier.		Mein Geburtstag ist im Januar.
+février	Il fait froid en février.		Im Februar ist es kalt.
+mars	Je pars en mars.		Ich reise im März ab.
+avril	Nous sommes en avril.		Es ist April.
+mai	Les fleurs sont belles en mai.		Im Mai sind die Blumen schön.
+juin	Il fait chaud en juin.		Im Juni ist es heiß.
+juillet	Le 14 juillet est la fête nationale.		Der 14. Juli ist der Nationalfeiertag.
+août	Il fait très chaud en août.		Im August ist es sehr heiß.
+septembre	Septembre est un beau mois.		Der September ist ein schöner Monat.
+décembre	Il neige en décembre.		Im Dezember schneit es.
+la couleur	J'aime cette couleur.		Ich mag diese Farbe.
+rouge	La pomme est rouge.		Der Apfel ist rot.
+bleu	Il porte un pull bleu.		Er trägt einen blauen Pullover.
+jaune	J'aime les fleurs jaunes.		Ich mag gelbe Blumen.
+vert	Je bois du thé vert.		Ich trinke grünen Tee.
+noir	Je bois mon café noir.		Ich trinke meinen Kaffee schwarz.
+blanc	Il a une chemise blanche et un pantalon blanc.		Er hat ein weißes Hemd und eine weiße Hose.
+gris	J'ai un chat gris.		Ich habe eine graue Katze.
+rose	Ma chambre est rose.		Mein Zimmer ist rosa.
+marron	Il porte des chaussures marron.		Er trägt braune Schuhe.
+les vêtements	Mes vêtements sont sales.		Meine Kleidung ist schmutzig.
+la chemise	Il repasse sa chemise.		Er bügelt sein Hemd.
+le pantalon	Je porte un pantalon noir.		Ich trage eine schwarze Hose.
+la robe	J'adore ta robe.		Ich liebe dein Kleid.
+la jupe	J'ai acheté une jupe.		Ich habe einen Rock gekauft.
+les chaussures	Enlève tes chaussures, s'il te plaît.		Zieh bitte deine Schuhe aus.
+le chapeau	Ce chapeau est joli.		Dieser Hut ist hübsch.
+le manteau	Mon manteau est chaud.		Mein Mantel ist warm.
+le pull	Je mets un pull.		Ich ziehe einen Pullover an.
+les chaussettes	J'ai des chaussettes rouges.		Ich habe rote Socken.
+la chambre	La chambre a une grande fenêtre.		Das Zimmer hat ein großes Fenster.
+la cuisine	J'aime la cuisine française.		Ich mag die französische Küche.
+la salle de bains	Je suis dans la salle de bains.		Ich bin im Bad.
+le salon	Le salon est grand.		Das Wohnzimmer ist groß.
+la porte	Quelqu'un frappe à la porte.		Jemand klopft an die Tür.
+la fenêtre	Il regarde par la fenêtre.		Er schaut aus dem Fenster.
+la table	On met la table.		Wir decken den Tisch.
+la chaise	Cette chaise est confortable.		Dieser Stuhl ist bequem.
+le lit	Le lit est très grand.		Das Bett ist sehr groß.
+le jardin	Les enfants jouent dans le jardin.		Die Kinder spielen im Garten.
+le fromage	La France a beaucoup de fromages, et ce fromage est bon.		Frankreich hat viele Käsesorten, und dieser Käse ist gut.
+le beurre	Il n'y a plus de beurre.		Es ist keine Butter mehr da.
+l'œuf	Cet œuf est frais.		Dieses Ei ist frisch.
+le lait	Le lait est dans le frigo.		Die Milch ist im Kühlschrank.
+le sucre	Sans sucre, merci.		Ohne Zucker, danke.
+le sel	Il y a trop de sel.		Da ist zu viel Salz drin.
+le poulet	Le poulet est délicieux.		Das Hähnchen ist köstlich.
+les légumes	J'achète des légumes au marché.		Ich kaufe Gemüse auf dem Markt.
+le fruit	Ce fruit est sucré.		Diese Frucht ist süß.
+la soupe	Je fais une soupe de légumes.		Ich mache Gemüsesuppe.
+le petit-déjeuner	Je prends un café au petit-déjeuner.		Zum Frühstück trinke ich einen Kaffee.
+le déjeuner	On prend le déjeuner ensemble ?		Essen wir zusammen zu Mittag?
+le dîner	Tu restes pour le dîner ?		Bleibst du zum Abendessen?
+délicieux	Merci, c'était délicieux.		Danke, es war köstlich.
+la faim	Tu as faim ?		Hast du Hunger?
+la soif	Il fait chaud, j'ai très soif.		Es ist heiß, ich habe großen Durst.
+cuisiner	Il cuisine pour sa famille.		Er kocht für seine Familie.
+le repas	Le repas est prêt.		Das Essen ist fertig.
+l'addition	Je paie l'addition.		Ich bezahle die Rechnung.
+le gâteau	Ce gâteau au chocolat est bon.		Dieser Schokoladenkuchen ist gut.
+le chien	Le chien aboie.		Der Hund bellt.
+le chat	J'ai deux chats, et ce chat est le plus petit.		Ich habe zwei Katzen, und diese Katze ist die kleinste.
+l'oiseau	Il y a un oiseau dans l'arbre.		Auf dem Baum sitzt ein Vogel.
+le cheval	Le cheval court vite.		Das Pferd läuft schnell.
+la vache	Il y a une vache dans le champ.		Auf der Wiese steht eine Kuh.
+le cochon	Le fermier a un cochon.		Der Bauer hat ein Schwein.
+le lapin	Ma fille a un lapin.		Meine Tochter hat ein Kaninchen.
+le poisson rouge	Le poisson rouge nage.		Der Goldfisch schwimmt.
+l'animal	Cet animal est dangereux.		Dieses Tier ist gefährlich.
+la souris	Il y a une souris dans la cuisine.		In der Küche ist eine Maus.
+l'arbre	On mange sous l'arbre.		Wir essen unter dem Baum.
+la fleur	Cette fleur sent bon.		Diese Blume riecht gut.
+la montagne	La montagne est belle en hiver.		Die Berge sind im Winter schön.
+la mer	La mer est calme aujourd'hui.		Das Meer ist heute ruhig.
+la rivière	On pêche dans la rivière.		Wir angeln im Fluss.
+le lac	On fait du bateau sur le lac.		Wir fahren Boot auf dem See.
+la plage	La plage est pleine de monde.		Der Strand ist voller Menschen.
+le ciel	Regarde le ciel !		Schau dir den Himmel an!
+l'étoile	Cette étoile brille.		Dieser Stern leuchtet.
+la lune	On regarde la lune.		Wir schauen den Mond an.
+la rue	La rue est calme.		Die Straße ist ruhig.
+le pont	Ce pont est très vieux.		Diese Brücke ist sehr alt.
+le parc	Le parc est fermé la nuit.		Der Park ist nachts geschlossen.
+la banque	Je vais à la banque.		Ich gehe zur Bank.
+la bibliothèque	La bibliothèque est silencieuse.		Die Bibliothek ist ruhig.
+le musée	On visite le musée du Louvre.		Wir besuchen den Louvre.
+l'église	Il y a une église sur la place.		Auf dem Platz steht eine Kirche.
+la poste	La poste est fermée.		Die Post ist geschlossen.
+la pharmacie	La pharmacie est à côté.		Die Apotheke ist nebenan.
+le marché	Le marché est très animé.		Der Markt ist sehr belebt.
+près de	Le café est près de l'école.		Das Café ist in der Nähe der Schule.
+à côté de	Assieds-toi à côté de moi.		Setz dich neben mich.
+devant	La voiture est devant la maison.		Das Auto steht vor dem Haus.
+derrière	Il se cache derrière la porte.		Er versteckt sich hinter der Tür.
+sur	Le chat dort sur le canapé.		Die Katze schläft auf dem Sofa.
+sous	On marche sous la pluie.		Wir gehen im Regen spazieren.
+dans	Il est dans sa chambre.		Er ist in seinem Zimmer.
+entre	Entre nous, c'est un secret.		Unter uns gesagt, das ist ein Geheimnis.
+en face de	Il habite en face de chez moi.		Er wohnt mir gegenüber.
+tout droit	C'est tout droit, puis à gauche.		Es ist geradeaus und dann links.
+le métro	Le métro est rapide.		Die U-Bahn ist schnell.
+le vélo	Mon vélo est cassé.		Mein Fahrrad ist kaputt.
+le taxi	Le taxi est cher.		Taxis sind teuer.
+le bateau	Le bateau part à midi.		Das Schiff fährt um zwölf ab.
+la station	Je descends à la prochaine station.		Ich steige an der nächsten Station aus.
+l'aéroport	L'aéroport est loin de la ville.		Der Flughafen ist weit von der Stadt entfernt.
+conduire	Il conduit trop vite.		Er fährt zu schnell.
+prendre	Tu peux prendre mon parapluie.		Du kannst meinen Regenschirm nehmen.
+le retard	Désolé pour le retard.		Entschuldigung für die Verspätung.
+la valise	Je fais ma valise.		Ich packe meinen Koffer.
+le voyage	Le voyage était long.		Die Reise war lang.
+les vacances	Où vas-tu pendant les vacances ?		Wohin fährst du in den Ferien?
+le passeport	Montrez votre passeport, s'il vous plaît.		Zeigen Sie bitte Ihren Pass.
+la carte	Je paie par carte.		Ich zahle mit Karte.
+la réservation	Je voudrais faire une réservation.		Ich möchte reservieren.
+le touriste	Je suis touriste ici.		Ich bin hier Tourist.
+visiter	On visite le château.		Wir besichtigen das Schloss.
+l'étranger	Il part à l'étranger.		Er geht ins Ausland.
+la chambre d'hôtel	J'ai réservé une chambre d'hôtel.		Ich habe ein Hotelzimmer gebucht.
+le souvenir	C'est un bon souvenir.		Das ist eine schöne Erinnerung.
+le corps	J'ai mal partout dans le corps.		Mir tut der ganze Körper weh.
+le visage	Lave-toi le visage.		Wasch dir das Gesicht.
+le nez	Il a un grand nez.		Er hat eine große Nase.
+la bouche	Ne parle pas la bouche pleine.		Sprich nicht mit vollem Mund.
+l'oreille	Il a une oreille rouge.		Er hat ein rotes Ohr.
+les cheveux	Je me lave les cheveux.		Ich wasche mir die Haare.
+le bras	Il a un bras cassé.		Er hat einen gebrochenen Arm.
+la jambe	Elle a de longues jambes, et sa jambe gauche est blessée.		Sie hat lange Beine, und ihr linkes Bein ist verletzt.
+le dos	Couche-toi sur le dos.		Leg dich auf den Rücken.
+le ventre	Mon ventre gargouille.		Mein Magen knurrt.
+la fièvre	La fièvre est tombée.		Das Fieber ist gesunken.
+le rhume	Ce rhume dure longtemps.		Diese Erkältung dauert lange.
+avoir mal	Tu as mal où ?		Wo tut es weh?
+la pharmacienne	Demande à la pharmacienne.		Frag die Apothekerin.
+le dentiste	Le dentiste est très doux.		Der Zahnarzt ist sehr sanft.
+la douleur	J'ai une douleur au genou.		Ich habe Schmerzen im Knie.
+se reposer	Je me repose le dimanche.		Sonntags ruhe ich mich aus.
+guérir	Ce médicament aide à guérir.		Dieses Medikament hilft beim Heilen.
+l'ordonnance	Il faut une ordonnance.		Man braucht ein Rezept.
+la toux	Ce sirop est pour la toux.		Dieser Sirup ist gegen Husten.
+le métier	C'est un beau métier.		Das ist ein toller Beruf.
+l'infirmière	L'infirmière est très gentille.		Die Krankenschwester ist sehr nett.
+le cuisinier	Mon père est cuisinier.		Mein Vater ist Koch.
+le policier	Demande au policier.		Frag den Polizisten.
+le chauffeur	Il est chauffeur de taxi.		Er ist Taxifahrer.
+l'ingénieur	L'ingénieur travaille sur un projet.		Der Ingenieur arbeitet an einem Projekt.
+l'avocat	L'avocat parle au juge.		Der Anwalt spricht mit dem Richter.
+le vendeur	Je demande au vendeur.		Ich frage den Verkäufer.
+le serveur	Il travaille comme serveur.		Er arbeitet als Kellner.
+l'agriculteur	Mon grand-père était agriculteur.		Mein Großvater war Landwirt.
+la classe	On est dans la même classe.		Wir sind in derselben Klasse.
+l'élève	L'élève lève la main.		Der Schüler hebt die Hand.
+les devoirs	Fais tes devoirs !		Mach deine Hausaufgaben!
+l'examen	J'ai réussi mon examen.		Ich habe meine Prüfung bestanden.
+la question	C'est une bonne question.		Das ist eine gute Frage.
+la réponse	Je n'ai pas de réponse.		Ich habe keine Antwort.
+le mot	Écris un mot.		Schreib ein Wort.
+la phrase	La phrase est trop longue.		Der Satz ist zu lang.
+la langue	Le français est une belle langue.		Französisch ist eine schöne Sprache.
+l'université	L'université est grande.		Die Universität ist groß.
+ouvrir	Le magasin va ouvrir.		Der Laden macht gleich auf.
+fermer	La banque va fermer.		Die Bank macht gleich zu.
+s'asseoir	Je veux m'asseoir.		Ich möchte mich setzen.
+marcher	On marche jusqu'à la gare.		Wir gehen zu Fuß zum Bahnhof.
+courir	Il faut courir pour le bus.		Man muss rennen, um den Bus zu erwischen.
+attendre	Attends-moi !		Warte auf mich!
+aider	Il aide sa mère.		Er hilft seiner Mutter.
+donner	Je donne un livre à mon ami.		Ich gebe meinem Freund ein Buch.
+savoir	Tu sais nager ?		Kannst du schwimmen?
+connaître	Tu connais Marie ?		Kennst du Marie?
+penser	Qu'est-ce que tu penses ?		Was denkst du?
+comprendre	Tu comprends le français ?		Verstehst du Französisch?
+se souvenir	Tu te souviens de son nom ?		Erinnerst du dich an seinen Namen?
+oublier	N'oublie pas ton parapluie.		Vergiss deinen Regenschirm nicht.
+apprendre	On apprend beaucoup ici.		Hier lernt man viel.
+enseigner	J'aime enseigner.		Ich unterrichte gern.
+demander	Demande à ton père.		Frag deinen Vater.
+répondre	Il ne répond pas au téléphone.		Er geht nicht ans Telefon.
+dire	Je vais te dire un secret.		Ich verrate dir ein Geheimnis.
+expliquer	Le professeur explique la leçon.		Der Lehrer erklärt die Lektion.
+vendre	Ils vendent des fruits.		Sie verkaufen Obst.
+payer	On peut payer par carte ?		Kann man mit Karte zahlen?
+chercher	Il cherche un travail.		Er sucht Arbeit.
+trouver	Je trouve ce film génial.		Ich finde diesen Film toll.
+perdre	Ne perds pas ton billet.		Verlier dein Ticket nicht.
+porter	Je porte ton sac.		Ich trage deine Tasche.
+mettre	Je mets le lait au frigo.		Ich stelle die Milch in den Kühlschrank.
+laver	Lave tes mains.		Wasch dir die Hände.
+envoyer	Envoie-moi une photo.		Schick mir ein Foto.
+recevoir	Je reçois beaucoup d'e-mails.		Ich bekomme viele E-Mails.
+commencer	Je commence le travail à neuf heures.		Ich fange um neun mit der Arbeit an.
+finir	Le cours finit à midi.		Der Unterricht endet um zwölf.
+arriver	Le train arrive à quai.		Der Zug fährt am Bahnsteig ein.
+partir	Le bus est déjà parti.		Der Bus ist schon weg.
+rentrer	À quelle heure tu rentres ?		Um wie viel Uhr kommst du nach Hause?
+sortir	Il sort de la maison.		Er kommt aus dem Haus.
+rester	Reste ici !		Bleib hier!
+se lever	Lève-toi, il est tard !		Steh auf, es ist spät!
+se coucher	Les enfants se couchent tôt.		Die Kinder gehen früh ins Bett.
+se laver	Va te laver les mains.		Geh dir die Hände waschen.
+triste	C'est une histoire triste.		Das ist eine traurige Geschichte.
+content	Il est content de son travail.		Er ist mit seiner Arbeit zufrieden.
+en colère	Ne sois pas en colère.		Sei nicht böse.
+la peur	N'aie pas peur.		Hab keine Angst.
+inquiet	Ne sois pas inquiet.		Mach dir keine Sorgen.
+surpris	Il a l'air surpris.		Er sieht überrascht aus.
+fier	Il est fier de son fils.		Er ist stolz auf seinen Sohn.
+seul	Il vit seul.		Er wohnt allein.
+amoureux	Je suis tombé amoureux.		Ich habe mich verliebt.
+calme	La ville est calme la nuit.		Die Stadt ist nachts ruhig.
+beau	C'est un beau garçon.		Er ist ein hübscher Junge.
+joli	C'est un joli nom.		Das ist ein hübscher Name.
+gentil	Mon voisin est gentil.		Mein Nachbar ist nett.
+jeune	Mon professeur est jeune.		Mein Lehrer ist jung.
+mince	Il est devenu mince.		Er ist schlank geworden.
+gros	J'ai un gros problème.		Ich habe ein großes Problem.
+drôle	Tu es drôle !		Du bist lustig!
+intelligent	C'est un chien intelligent.		Das ist ein kluger Hund.
+timide	Ne sois pas timide.		Sei nicht schüchtern.
+sympa	C'est un café sympa.		Das ist ein nettes Café.
+long	C'est un long voyage.		Das ist eine lange Reise.
+court	J'ai les cheveux courts, et un nom court.		Ich habe kurze Haare und einen kurzen Namen.
+lourd	Le repas était lourd.		Das Essen war schwer.
+léger	Je prends un repas léger.		Ich esse eine leichte Mahlzeit.
+facile	Ce n'est pas facile.		Das ist nicht einfach.
+difficile	C'est une question difficile.		Das ist eine schwierige Frage.
+rapide	C'est un repas rapide.		Das ist ein schnelles Essen.
+lent	La tortue est lente, le bus est lent.		Die Schildkröte ist langsam, der Bus ist langsam.
+plein	Le bus est plein.		Der Bus ist voll.
+vide	Le frigo est vide.		Der Kühlschrank ist leer.
+propre	J'ai les mains propres.		Meine Hände sind sauber.
+sale	La rue est sale.		Die Straße ist schmutzig.
+ouvert	La porte est ouverte, le café est ouvert.		Die Tür ist offen, das Café ist geöffnet.
+fermé	Le restaurant est fermé.		Das Restaurant ist geschlossen.
+libre	Cette place est libre ?		Ist dieser Platz frei?
+occupé	Les toilettes sont occupées, la ligne est occupée.		Die Toilette ist besetzt, die Leitung ist besetzt.
+important	J'ai un rendez-vous important.		Ich habe einen wichtigen Termin.
+possible	Viens dès que possible.		Komm so bald wie möglich.
+prêt	Le dîner est prêt.		Das Abendessen ist fertig.
+même	C'est la même chose.		Das ist dasselbe.
+toujours	Je t'aimerai toujours.		Ich werde dich immer lieben.
+souvent	Il pleut souvent ici.		Hier regnet es oft.
+parfois	Il est parfois triste.		Er ist manchmal traurig.
+jamais	Il n'est jamais venu.		Er ist nie gekommen.
+déjà	Tu pars déjà ?		Du gehst schon?
+encore	Encore une fois !		Noch einmal!
+bientôt	Il arrive bientôt.		Er kommt bald.
+tôt	Il est trop tôt.		Es ist zu früh.
+tard	Je rentre tard ce soir.		Heute Abend komme ich spät nach Hause.
+après	On se voit après ?		Bis später?
+avant	Je suis arrivé avant toi.		Ich war vor dir hier.
+pendant	Pendant les vacances, je lis.		In den Ferien lese ich.
+l'heure	Le film dure une heure.		Der Film dauert eine Stunde.
+la minute	Le bus arrive dans dix minutes, chaque minute compte.		Der Bus kommt in zehn Minuten, jede Minute zählt.
+midi	Il est midi.		Es ist Mittag.
+minuit	Je me couche après minuit.		Ich gehe nach Mitternacht ins Bett.
+la nuit	Il a plu toute la nuit.		Es hat die ganze Nacht geregnet.
+l'après-midi	Bon après-midi !		Schönen Nachmittag!
+la date	On fixe une date.		Wir legen einen Termin fest.
+l'anniversaire	C'est mon anniversaire demain.		Morgen ist mein Geburtstag.
+onze	Le bus onze arrive.		Der Bus Nummer elf kommt.
+douze	Douze œufs, s'il vous plaît.		Zwölf Eier, bitte.
+vingt	Ça coûte vingt euros.		Das kostet zwanzig Euro.
+trente	Le mois a trente jours.		Der Monat hat dreißig Tage.
+cent	Ça coûte cent euros.		Das kostet hundert Euro.
+mille	Il y a mille livres ici.		Hier gibt es tausend Bücher.
+premier	Le premier train part à six heures.		Der erste Zug fährt um sechs.
+dernier	Le mois dernier, j'étais malade.		Letzten Monat war ich krank.
+la moitié	La moitié des élèves est absente.		Die Hälfte der Schüler fehlt.
+l'euro	Un euro, s'il vous plaît.		Einen Euro, bitte.
+le prix	Le prix est trop élevé.		Der Preis ist zu hoch.
+la taille	Cette taille est trop petite.		Diese Größe ist zu klein.
+le client	Il y a beaucoup de clients.		Es gibt viele Kunden.
+les soldes	J'achète pendant les soldes.		Ich kaufe im Schlussverkauf ein.
+le sac	Tu veux un sac ?		Möchten Sie eine Tüte?
+le cadeau	Merci pour le cadeau.		Danke für das Geschenk.
+la monnaie	Gardez la monnaie.		Stimmt so.
+le ticket de caisse	Garde le ticket de caisse.		Heben Sie den Kassenbon auf.
+essayer	Essaie encore !		Versuch es noch einmal!
+coûter	Ce livre coûte dix euros.		Dieses Buch kostet zehn Euro.
+le loisir	La lecture est mon loisir préféré.		Lesen ist mein Lieblingshobby.
+la lecture	La lecture est importante.		Lesen ist wichtig.
+nager	Tu sais nager ?		Kannst du schwimmen?
+danser	Elle danse très bien.		Sie tanzt sehr gut.
+chanter	Il chante sous la douche.		Er singt unter der Dusche.
+la chanson	Cette chanson est triste.		Dieses Lied ist traurig.
+dessiner	Je dessine un chat.		Ich zeichne eine Katze.
+la photo	Montre-moi la photo.		Zeig mir das Foto.
+le jeu	On joue à un jeu ?		Spielen wir ein Spiel?
+le football	Le football est populaire en France.		Fußball ist in Frankreich beliebt.
+le travail	J'ai beaucoup de travail.		Ich habe viel Arbeit.
+le bureau	Mon bureau est en désordre.		Mein Schreibtisch ist unordentlich.
+la réunion	La réunion est finie.		Die Besprechung ist vorbei.
+le ménage	Le ménage prend du temps.		Putzen kostet Zeit.
+la douche	La douche est froide.		Die Dusche ist kalt.
+les courses	Les courses sont lourdes.		Die Einkäufe sind schwer.
+la clé	J'ai perdu ma clé.		Ich habe meinen Schlüssel verloren.
+le parapluie	J'ai oublié mon parapluie.		Ich habe meinen Regenschirm vergessen.
+les lunettes	Où sont mes lunettes ?		Wo ist meine Brille?
+le portefeuille	J'ai trouvé un portefeuille.		Ich habe einen Geldbeutel gefunden.
+le message	Laisse-moi un message.		Hinterlass mir eine Nachricht.
+la lettre	La lettre est arrivée.		Der Brief ist angekommen.
+le numéro	J'ai changé de numéro.		Ich habe meine Nummer geändert.
+l'adresse	Écris ton adresse ici.		Schreib deine Adresse hierhin.
+appeler	Appelle un taxi.		Ruf ein Taxi.
+les nouvelles	Tu as des nouvelles de Paul ?		Hast du von Paul gehört?
+l'histoire	J'aime l'histoire de France.		Ich mag die französische Geschichte.
+l'idée	Je n'ai aucune idée.		Ich habe keine Ahnung.
+le problème	J'ai un problème avec mon téléphone.		Ich habe ein Problem mit meinem Handy.
+l'erreur	J'ai fait une erreur.		Ich habe einen Fehler gemacht.
+la fête	C'est la fête de la musique.		Es ist das Musikfest.
+inviter	Elle invite ses amis.		Sie lädt ihre Freunde ein.
+le rendez-vous	On se donne rendez-vous à midi.		Treffen wir uns um zwölf.
+le cinéma	Le cinéma est plein.		Das Kino ist voll.
+le concert	J'ai des billets pour le concert.		Ich habe Karten für das Konzert.
+la promenade	La promenade au bord de la mer.		Ein Spaziergang am Meer.
+s'amuser	Les enfants s'amusent dans le parc.		Die Kinder haben Spaß im Park.
+le pique-nique	Le pique-nique était super.		Das Picknick war toll.
+le cirque	On va au cirque dimanche.		Am Sonntag gehen wir in den Zirkus.
+le spectacle	Le spectacle commence bientôt.		Die Show beginnt gleich.

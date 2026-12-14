@@ -1,0 +1,166 @@
+# A1 · Englisch (de) — scripts/build-pairs.mjs 가 packs/ko-en/a1.tsv + trans/en/de/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Erste Begrüßungen 👋
+hello	/həˈloʊ/	hallo, guten Tag	Hello, my name is Mina.		Hallo, ich heiße Mina.
+goodbye	/ɡʊdˈbaɪ/	auf Wiedersehen, tschüss	Goodbye, see you tomorrow.		Tschüss, bis morgen.
+thank you	/ˈθæŋk juː/	danke	Thank you for the coffee.		Danke für den Kaffee.
+sorry	/ˈsɑːri/	Entschuldigung, tut mir leid	I am sorry, I am late.		Tut mir leid, ich bin spät dran.
+yes	/jɛs/	ja	Yes, I am a student.		Ja, ich bin Student.
+no	/noʊ/	nein	No, I am not hungry.		Nein, ich habe keinen Hunger.
+please	/pliːz/	bitte	Water, please.		Wasser, bitte.
+good morning	/ɡʊd ˈmɔːrnɪŋ/	guten Morgen	Good morning, Mom!		Guten Morgen, Mama!
+good night	/ɡʊd ˈnaɪt/	gute Nacht	Good night, sleep well.		Gute Nacht, schlaf gut.
+nice to meet you	/naɪs tə ˈmiːt juː/	freut mich	Nice to meet you, Tom.		Freut mich, Tom.
+## Ich und du 🙋
+I	/aɪ/	ich	I am Korean.		Ich bin Koreaner.
+you	/juː/	du, Sie	Are you a teacher?		Bist du Lehrer?
+he	/hiː/	er	He is my friend.		Er ist mein Freund.
+she	/ʃiː/	sie	She is very kind.		Sie ist sehr nett.
+we	/wiː/	wir	We are students.		Wir sind Studenten.
+they	/ðeɪ/	sie (Plural)	They live in Seoul.		Sie wohnen in Seoul.
+name	/neɪm/	der Name	What is your name?		Wie heißt du?
+person	/ˈpɜːrsən/	die Person, der Mensch	He is a good person.		Er ist ein guter Mensch.
+friend	/frɛnd/	der Freund, die Freundin	She is my best friend.		Sie ist meine beste Freundin.
+be	/biː/	sein	I want to be a doctor.		Ich möchte Arzt werden.
+## Zahlen 🔢
+one	/wʌn/	eins	I have one brother.		Ich habe einen Bruder.
+two	/tuː/	zwei	Two coffees, please.		Zwei Kaffee, bitte.
+three	/θriː/	drei	I have three books.		Ich habe drei Bücher.
+four	/fɔːr/	vier	We are a family of four.		Wir sind eine vierköpfige Familie.
+five	/faɪv/	fünf	It is five o'clock.		Es ist fünf Uhr.
+six	/sɪks/	sechs	I get up at six.		Ich stehe um sechs auf.
+seven	/ˈsɛvən/	sieben	A week has seven days.		Eine Woche hat sieben Tage.
+eight	/eɪt/	acht	School starts at eight.		Die Schule beginnt um acht.
+nine	/naɪn/	neun	My sister is nine.		Meine Schwester ist neun.
+ten	/tɛn/	zehn	It costs ten dollars.		Es kostet zehn Dollar.
+## Familie 👨‍👩‍👧
+family	/ˈfæməli/	die Familie	I love my family.		Ich liebe meine Familie.
+father	/ˈfɑːðər/	der Vater	My father is a teacher.		Mein Vater ist Lehrer.
+mother	/ˈmʌðər/	die Mutter	My mother cooks well.		Meine Mutter kocht gut.
+brother	/ˈbrʌðər/	der Bruder	My brother is tall.		Mein Bruder ist groß.
+sister	/ˈsɪstər/	die Schwester	My sister likes music.		Meine Schwester mag Musik.
+son	/sʌn/	der Sohn	Their son is five.		Ihr Sohn ist fünf.
+daughter	/ˈdɔːtər/	die Tochter	My daughter is a student.		Meine Tochter ist Studentin.
+child	/tʃaɪld/	das Kind	The child is sleeping.		Das Kind schläft.
+husband	/ˈhʌzbənd/	der Ehemann	Her husband is a doctor.		Ihr Mann ist Arzt.
+wife	/waɪf/	die Ehefrau	My wife works at a bank.		Meine Frau arbeitet bei einer Bank.
+## Essen und Trinken 🍚
+water	/ˈwɔːtər/	das Wasser	Can I have some water?		Kann ich etwas Wasser haben?
+coffee	/ˈkɔːfi/	der Kaffee	I drink coffee every morning.		Ich trinke jeden Morgen Kaffee.
+tea	/tiː/	der Tee	Do you want some tea?		Möchtest du Tee?
+bread	/brɛd/	das Brot	I eat bread for breakfast.		Ich esse Brot zum Frühstück.
+rice	/raɪs/	der Reis	Koreans eat rice every day.		Koreaner essen jeden Tag Reis.
+meat	/miːt/	das Fleisch	I do not eat meat.		Ich esse kein Fleisch.
+fish	/fɪʃ/	der Fisch	This fish is fresh.		Dieser Fisch ist frisch.
+apple	/ˈæpəl/	der Apfel	An apple a day is good for you.		Ein Apfel am Tag ist gesund.
+eat	/iːt/	essen	Let's eat together.		Lass uns zusammen essen.
+drink	/drɪŋk/	trinken	I want to drink water.		Ich möchte Wasser trinken.
+## Zeit ⏰
+today	/təˈdeɪ/	heute	Today is Monday.		Heute ist Montag.
+tomorrow	/təˈmɑːroʊ/	morgen	See you tomorrow.		Bis morgen.
+yesterday	/ˈjɛstərdeɪ/	gestern	I was busy yesterday.		Gestern hatte ich viel zu tun.
+now	/naʊ/	jetzt	I am at home now.		Ich bin jetzt zu Hause.
+day	/deɪ/	der Tag	Have a nice day!		Schönen Tag noch!
+week	/wiːk/	die Woche	I go there every week.		Ich gehe jede Woche dorthin.
+month	/mʌnθ/	der Monat	This month is busy.		Dieser Monat ist stressig.
+year	/jɪr/	das Jahr	Happy New Year!		Frohes neues Jahr!
+morning	/ˈmɔːrnɪŋ/	der Morgen, der Vormittag	I study in the morning.		Ich lerne am Morgen.
+evening	/ˈiːvnɪŋ/	der Abend	What do you do in the evening?		Was machst du am Abend?
+## Orte 🏙️
+house	/haʊs/	das Haus	This is my house.		Das ist mein Haus.
+school	/skuːl/	die Schule	I go to school by bus.		Ich fahre mit dem Bus zur Schule.
+restaurant	/ˈrɛstərɑːnt/	das Restaurant	This restaurant is good.		Dieses Restaurant ist gut.
+station	/ˈsteɪʃən/	der Bahnhof	Where is the station?		Wo ist der Bahnhof?
+hospital	/ˈhɑːspɪtəl/	das Krankenhaus	My mother is in the hospital.		Meine Mutter ist im Krankenhaus.
+shop	/ʃɑːp/	der Laden	The shop opens at nine.		Der Laden öffnet um neun.
+city	/ˈsɪti/	die Stadt	Seoul is a big city.		Seoul ist eine große Stadt.
+country	/ˈkʌntri/	das Land	Korea is a small country.		Korea ist ein kleines Land.
+where	/wɛr/	wo	Where do you live?		Wo wohnst du?
+here	/hɪr/	hier	Come here, please.		Komm bitte her.
+## Bewegungen 🏃
+go	/ɡoʊ/	gehen, fahren	I go to work at eight.		Ich gehe um acht zur Arbeit.
+come	/kʌm/	kommen	Can you come tomorrow?		Kannst du morgen kommen?
+see	/siː/	sehen	I can see the sea.		Ich kann das Meer sehen.
+hear	/hɪr/	hören	Can you hear me?		Kannst du mich hören?
+speak	/spiːk/	sprechen	Do you speak English?		Sprechen Sie Englisch?
+read	/riːd/	lesen	I read a book every night.		Ich lese jeden Abend ein Buch.
+write	/raɪt/	schreiben	Please write your name here.		Bitte schreiben Sie hier Ihren Namen.
+buy	/baɪ/	kaufen	I want to buy a new phone.		Ich möchte ein neues Handy kaufen.
+do	/duː/	machen, tun	What do you do on Sundays?		Was machst du sonntags?
+want	/wɑːnt/	wollen, möchten	I want some coffee.		Ich möchte einen Kaffee.
+## Formen und Zustände 🌈
+big	/bɪɡ/	groß	That is a big dog.		Das ist ein großer Hund.
+small	/smɔːl/	klein	I live in a small house.		Ich wohne in einem kleinen Haus.
+good	/ɡʊd/	gut	This is a good book.		Das ist ein gutes Buch.
+bad	/bæd/	schlecht	The weather is bad today.		Das Wetter ist heute schlecht.
+new	/nuː/	neu	I have a new bag.		Ich habe eine neue Tasche.
+old	/oʊld/	alt	This is an old car.		Das ist ein altes Auto.
+hot	/hɑːt/	heiß	It is hot today.		Heute ist es heiß.
+cold	/koʊld/	kalt	The water is cold.		Das Wasser ist kalt.
+expensive	/ɪkˈspɛnsɪv/	teuer	This bag is expensive.		Diese Tasche ist teuer.
+cheap	/tʃiːp/	billig	The food here is cheap.		Das Essen hier ist billig.
+## Arbeit und Lernen 💼
+work	/wɜːrk/	arbeiten, die Arbeit	I work at a hospital.		Ich arbeite in einem Krankenhaus.
+study	/ˈstʌdi/	lernen, studieren	I study English every day.		Ich lerne jeden Tag Englisch.
+student	/ˈstuːdənt/	der Schüler, der Student	I am a student.		Ich bin Student.
+teacher	/ˈtiːtʃər/	der Lehrer, die Lehrerin	Our teacher is kind.		Unsere Lehrerin ist nett.
+book	/bʊk/	das Buch	This book is interesting.		Dieses Buch ist interessant.
+pen	/pɛn/	der Stift	Can I use your pen?		Kann ich deinen Stift benutzen?
+phone	/foʊn/	das Telefon, das Handy	My phone is new.		Mein Handy ist neu.
+computer	/kəmˈpjuːtər/	der Computer	I work on a computer.		Ich arbeite am Computer.
+company	/ˈkʌmpəni/	die Firma	My company is in Seoul.		Meine Firma ist in Seoul.
+money	/ˈmʌni/	das Geld	I do not have money.		Ich habe kein Geld.
+## Fragen und Verbindungen ❓
+what	/wʌt/	was	What is this?		Was ist das?
+who	/huː/	wer	Who is that man?		Wer ist der Mann?
+when	/wɛn/	wann	When is your birthday?		Wann hast du Geburtstag?
+why	/waɪ/	warum	Why are you sad?		Warum bist du traurig?
+how	/haʊ/	wie	How are you?		Wie geht es dir?
+how much	/haʊ ˈmʌtʃ/	wie viel	How much is this?		Wie viel kostet das?
+which	/wɪtʃ/	welcher, welche, welches	Which one do you want?		Welchen möchtest du?
+and	/ænd/	und	I like tea and coffee.		Ich mag Tee und Kaffee.
+but	/bʌt/	aber	It is small but nice.		Es ist klein, aber schön.
+very	/ˈvɛri/	sehr	Thank you very much.		Vielen Dank.
+## Wetter und Jahreszeiten ☀️
+weather	/ˈwɛðər/	das Wetter	How is the weather?		Wie ist das Wetter?
+rain	/reɪn/	der Regen, regnen	It will rain tomorrow.		Morgen regnet es.
+snow	/snoʊ/	der Schnee, schneien	I love the snow.		Ich liebe den Schnee.
+sun	/sʌn/	die Sonne	The sun is hot today.		Die Sonne ist heute heiß.
+spring	/sprɪŋ/	der Frühling	Flowers come out in spring.		Im Frühling blühen die Blumen.
+summer	/ˈsʌmər/	der Sommer	Summer in Korea is hot.		Der Sommer in Korea ist heiß.
+autumn	/ˈɔːtəm/	der Herbst	Autumn is my favorite season.		Der Herbst ist meine Lieblingsjahreszeit.
+winter	/ˈwɪntər/	der Winter	It snows in winter.		Im Winter schneit es.
+warm	/wɔːrm/	warm	It is warm today.		Heute ist es warm.
+wind	/wɪnd/	der Wind	The wind is cold.		Der Wind ist kalt.
+## Verkehr und Reisen 🚌
+car	/kɑːr/	das Auto	My father has a red car.		Mein Vater hat ein rotes Auto.
+bus	/bʌs/	der Bus	I take the bus to work.		Ich fahre mit dem Bus zur Arbeit.
+train	/treɪn/	der Zug	The train is fast.		Der Zug ist schnell.
+airplane	/ˈɛrpleɪn/	das Flugzeug	The airplane is late.		Das Flugzeug hat Verspätung.
+ticket	/ˈtɪkɪt/	die Fahrkarte, das Ticket	I need a ticket.		Ich brauche eine Fahrkarte.
+hotel	/hoʊˈtɛl/	das Hotel	The hotel is near the station.		Das Hotel ist in der Nähe des Bahnhofs.
+travel	/ˈtrævəl/	reisen, die Reise	I want to travel to Japan.		Ich möchte nach Japan reisen.
+left	/lɛft/	links	Turn left here.		Biegen Sie hier links ab.
+right	/raɪt/	rechts	The bank is on the right.		Die Bank ist rechts.
+far	/fɑːr/	weit	Is the airport far?		Ist der Flughafen weit?
+## Körper und Gesundheit 💪
+head	/hɛd/	der Kopf	My head hurts.		Mir tut der Kopf weh.
+eye	/aɪ/	das Auge	She has big eyes.		Sie hat große Augen.
+hand	/hænd/	die Hand	Wash your hands.		Wasch dir die Hände.
+foot	/fʊt/	der Fuß	My foot hurts.		Mir tut der Fuß weh.
+sick	/sɪk/	krank	I am sick today.		Ich bin heute krank.
+doctor	/ˈdɑːktər/	der Arzt, die Ärztin	You need to see a doctor.		Du musst zum Arzt gehen.
+medicine	/ˈmɛdɪsən/	das Medikament	Take this medicine after lunch.		Nimm dieses Medikament nach dem Mittagessen.
+tired	/taɪərd/	müde	I am very tired.		Ich bin sehr müde.
+sleep	/sliːp/	schlafen, der Schlaf	I sleep at eleven.		Ich schlafe um elf.
+healthy	/ˈhɛlθi/	gesund	My grandmother is healthy.		Meine Großmutter ist gesund.
+## Hobbys und Alltag 🎵
+like	/laɪk/	mögen	I like music.		Ich mag Musik.
+music	/ˈmjuːzɪk/	die Musik	I listen to music on the bus.		Im Bus höre ich Musik.
+movie	/ˈmuːvi/	der Film	Let's watch a movie tonight.		Lass uns heute Abend einen Film sehen.
+sport	/spɔːrt/	der Sport	My favorite sport is soccer.		Mein Lieblingssport ist Fußball.
+play	/pleɪ/	spielen	The children play in the park.		Die Kinder spielen im Park.
+weekend	/ˈwiːkɛnd/	das Wochenende	What are you doing this weekend?		Was machst du dieses Wochenende?
+together	/təˈɡɛðər/	zusammen	Let's go together.		Lass uns zusammen gehen.
+love	/lʌv/	lieben, die Liebe	I love you.		Ich liebe dich.
+happy	/ˈhæpi/	glücklich	I am happy today.		Heute bin ich glücklich.
+every day	/ˈɛvri deɪ/	jeden Tag	I walk every day.		Ich gehe jeden Tag spazieren.

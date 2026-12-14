@@ -1,0 +1,166 @@
+# A1 · Spanisch (de) — scripts/build-pairs.mjs 가 packs/ko-es/a1.tsv + trans/es/de/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Erste Begrüßungen 👋
+hola	/ˈola/	hallo	Hola, me llamo Mina.		Hallo, ich heiße Mina.
+adiós	/aˈðjos/	tschüss, auf Wiedersehen	Adiós, hasta mañana.		Tschüss, bis morgen.
+gracias	/ˈɡɾasjas/	danke	Muchas gracias.		Vielen Dank.
+perdón	/peɾˈðon/	Entschuldigung	Perdón, ¿dónde está la estación?		Entschuldigung, wo ist der Bahnhof?
+sí	/si/	ja	Sí, soy estudiante.		Ja, ich bin Student.
+no	/no/	nein, nicht	No, gracias.		Nein, danke.
+por favor	/poɾ faˈβoɾ/	bitte	Un café, por favor.		Einen Kaffee, bitte.
+buenos días	/ˈbwenos ˈðias/	guten Morgen	Buenos días, mamá.		Guten Morgen, Mama.
+buenas noches	/ˈbwenas ˈnotʃes/	gute Nacht, guten Abend	Buenas noches, hasta mañana.		Gute Nacht, bis morgen.
+mucho gusto	/ˈmutʃo ˈɣusto/	freut mich	Mucho gusto, soy Pablo.		Freut mich, ich bin Pablo.
+## Ich und du 🙋
+yo	/ʝo/	ich	Yo soy coreano.		Ich bin Koreaner.
+tú	/tu/	du	¿Tú eres profesor?		Bist du Lehrer?
+él	/el/	er	Él es mi amigo.		Er ist mein Freund.
+ella	/ˈeʝa/	sie	Ella es muy simpática.		Sie ist sehr nett.
+nosotros	/noˈsotɾos/	wir	Nosotros somos estudiantes.		Wir sind Studenten.
+usted	/usˈteð/	Sie	¿Usted es de España?		Kommen Sie aus Spanien?
+el nombre	/el ˈnombɾe/	der Name	¿Cuál es tu nombre?		Wie heißt du?
+la persona	/la peɾˈsona/	die Person	Es una buena persona.		Er ist ein guter Mensch.
+el amigo	/el aˈmiɣo/	der Freund	Pablo es mi amigo.		Pablo ist mein Freund.
+ser	/seɾ/	sein (Wesen, Identität)	Quiero ser médico.		Ich möchte Arzt werden.
+## Zahlen 🔢
+uno	/ˈuno/	eins	Tengo uno.		Ich habe eins.
+dos	/dos/	zwei	Dos cafés, por favor.		Zwei Kaffee, bitte.
+tres	/tɾes/	drei	Tengo tres libros.		Ich habe drei Bücher.
+cuatro	/ˈkwatɾo/	vier	Somos cuatro.		Wir sind zu viert.
+cinco	/ˈsinko/	fünf	Son las cinco.		Es ist fünf Uhr.
+seis	/seis/	sechs	Me levanto a las seis.		Ich stehe um sechs auf.
+siete	/ˈsjete/	sieben	Una semana tiene siete días.		Eine Woche hat sieben Tage.
+ocho	/ˈotʃo/	acht	La escuela empieza a las ocho.		Die Schule beginnt um acht.
+nueve	/ˈnweβe/	neun	Mi hermana tiene nueve años.		Meine Schwester ist neun Jahre alt.
+diez	/djes/	zehn	Cuesta diez euros.		Das kostet zehn Euro.
+## Familie 👨‍👩‍👧
+la familia	/la faˈmilja/	die Familie	Quiero a mi familia.		Ich liebe meine Familie.
+el padre	/el ˈpaðɾe/	der Vater	Mi padre es profesor.		Mein Vater ist Lehrer.
+la madre	/la ˈmaðɾe/	die Mutter	Mi madre cocina bien.		Meine Mutter kocht gut.
+el hermano	/el eɾˈmano/	der Bruder	Mi hermano es alto.		Mein Bruder ist groß.
+la hermana	/la eɾˈmana/	die Schwester	Mi hermana escucha música.		Meine Schwester hört Musik.
+el hijo	/el ˈixo/	der Sohn	Su hijo tiene cinco años.		Ihr Sohn ist fünf Jahre alt.
+la hija	/la ˈixa/	die Tochter	Mi hija es estudiante.		Meine Tochter ist Studentin.
+el niño	/el ˈniɲo/	das Kind, der Junge	El niño duerme.		Das Kind schläft.
+el marido	/el maˈɾiðo/	der Ehemann	Su marido es médico.		Ihr Mann ist Arzt.
+la esposa	/la esˈposa/	die Ehefrau	Mi esposa trabaja en un banco.		Meine Frau arbeitet bei einer Bank.
+## Essen und Trinken 🍚
+el agua	/el ˈaɣwa/	das Wasser	Quiero agua, por favor.		Wasser, bitte.
+el café	/el kaˈfe/	der Kaffee	Bebo café por la mañana.		Morgens trinke ich Kaffee.
+el té	/el te/	der Tee	¿Quieres té?		Möchtest du Tee?
+el pan	/el pan/	das Brot	Compro pan cada día.		Ich kaufe jeden Tag Brot.
+el arroz	/el aˈros/	der Reis	Los coreanos comen arroz.		Koreaner essen Reis.
+la carne	/la ˈkaɾne/	das Fleisch	No como carne.		Ich esse kein Fleisch.
+el pescado	/el pesˈkaðo/	der Fisch	El pescado está fresco.		Der Fisch ist frisch.
+la manzana	/la manˈsana/	der Apfel	Como una manzana.		Ich esse einen Apfel.
+comer	/koˈmeɾ/	essen	¿Vamos a comer juntos?		Essen wir zusammen?
+beber	/beˈβeɾ/	trinken	Quiero beber agua.		Ich möchte Wasser trinken.
+## Zeit ⏰
+hoy	/oi/	heute	Hoy es lunes.		Heute ist Montag.
+mañana	/maˈɲana/	morgen, der Morgen	Hasta mañana.		Bis morgen.
+ayer	/aˈʝeɾ/	gestern	Ayer estuve ocupado.		Gestern hatte ich viel zu tun.
+ahora	/aˈoɾa/	jetzt	Ahora estoy en casa.		Ich bin jetzt zu Hause.
+el día	/el ˈdia/	der Tag	¡Buen día!		Schönen Tag noch!
+la semana	/la seˈmana/	die Woche	Hasta la próxima semana.		Bis nächste Woche.
+el mes	/el mes/	der Monat	Este mes estoy ocupado.		Diesen Monat habe ich viel zu tun.
+el año	/el ˈaɲo/	das Jahr	¡Feliz año nuevo!		Frohes neues Jahr!
+la noche	/la ˈnotʃe/	die Nacht	Estudio por la noche.		Ich lerne nachts.
+la tarde	/la ˈtaɾðe/	der Nachmittag, der Abend	¿Qué haces por la tarde?		Was machst du am Nachmittag?
+## Orte 🏙️
+la casa	/la ˈkasa/	das Haus, das Zuhause	Esta es mi casa.		Das ist mein Haus.
+la escuela	/la esˈkwela/	die Schule	Voy a la escuela en autobús.		Ich fahre mit dem Bus zur Schule.
+el restaurante	/el restawˈɾante/	das Restaurant	Este restaurante es bueno.		Dieses Restaurant ist gut.
+la estación	/la estaˈsjon/	der Bahnhof	¿Dónde está la estación?		Wo ist der Bahnhof?
+el hospital	/el ospiˈtal/	das Krankenhaus	Mi madre está en el hospital.		Meine Mutter ist im Krankenhaus.
+la tienda	/la ˈtjenda/	der Laden	La tienda abre a las nueve.		Der Laden öffnet um neun.
+la ciudad	/la sjuˈðað/	die Stadt	Madrid es una ciudad grande.		Madrid ist eine große Stadt.
+el país	/el paˈis/	das Land	Corea es un país pequeño.		Korea ist ein kleines Land.
+dónde	/ˈdonde/	wo	¿Dónde vives?		Wo wohnst du?
+aquí	/aˈki/	hier	Vivo aquí.		Ich wohne hier.
+## Handlungen 🏃
+ir	/iɾ/	gehen, fahren	Quiero ir a España.		Ich möchte nach Spanien fahren.
+venir	/beˈniɾ/	kommen	¿Puedes venir mañana?		Kannst du morgen kommen?
+ver	/beɾ/	sehen	Quiero ver el mar.		Ich möchte das Meer sehen.
+escuchar	/eskuˈtʃaɾ/	hören, zuhören	Me gusta escuchar música.		Ich höre gern Musik.
+hablar	/aˈβlaɾ/	sprechen	¿Puedes hablar español?		Kannst du Spanisch sprechen?
+leer	/leˈeɾ/	lesen	Me gusta leer por la noche.		Ich lese abends gern.
+escribir	/eskɾiˈβiɾ/	schreiben	Tengo que escribir una carta.		Ich muss einen Brief schreiben.
+comprar	/komˈpɾaɾ/	kaufen	Quiero comprar un teléfono.		Ich möchte ein Handy kaufen.
+hacer	/aˈseɾ/	machen, tun	¿Qué vas a hacer hoy?		Was machst du heute?
+querer	/keˈɾeɾ/	wollen, lieben	¿Qué vas a querer?		Was möchtest du?
+## Form und Zustand 🌈
+grande	/ˈɡɾande/	groß	Es un perro grande.		Das ist ein großer Hund.
+pequeño	/peˈkeɲo/	klein	Vivo en un piso pequeño.		Ich wohne in einer kleinen Wohnung.
+bueno	/ˈbweno/	gut	Este libro es bueno.		Dieses Buch ist gut.
+malo	/ˈmalo/	schlecht	El tiempo es malo hoy.		Heute ist das Wetter schlecht.
+nuevo	/ˈnweβo/	neu	Tengo un bolso nuevo.		Ich habe eine neue Tasche.
+viejo	/ˈbjexo/	alt	Es un coche viejo.		Das ist ein altes Auto.
+caliente	/kaˈljente/	heiß	El café está caliente.		Der Kaffee ist heiß.
+frío	/ˈfɾio/	kalt	El agua está fría.		Das Wasser ist kalt.
+caro	/ˈkaɾo/	teuer	Este bolso es caro.		Diese Tasche ist teuer.
+barato	/baˈɾato/	billig	La comida aquí es barata.		Das Essen hier ist billig.
+## Arbeit und Studium 💼
+trabajar	/tɾaβaˈxaɾ/	arbeiten	Tengo que trabajar hoy.		Heute muss ich arbeiten.
+estudiar	/estuˈðjaɾ/	studieren, lernen	Me gusta estudiar español.		Ich lerne gern Spanisch.
+el estudiante	/el estuˈðjante/	der Student	Soy estudiante.		Ich bin Student.
+el profesor	/el pɾofeˈsoɾ/	der Lehrer	El profesor es simpático.		Der Lehrer ist nett.
+el libro	/el ˈliβɾo/	das Buch	Este libro es interesante.		Dieses Buch ist interessant.
+el bolígrafo	/el boˈliɣɾafo/	der Kugelschreiber	¿Tienes un bolígrafo?		Hast du einen Kuli?
+el teléfono	/el teˈlefono/	das Telefon	Mi teléfono es nuevo.		Mein Handy ist neu.
+el ordenador	/el oɾðenaˈðoɾ/	der Computer	Trabajo con el ordenador.		Ich arbeite am Computer.
+la empresa	/la emˈpɾesa/	die Firma	Mi empresa está en Seúl.		Meine Firma ist in Seoul.
+el dinero	/el diˈneɾo/	das Geld	No tengo dinero.		Ich habe kein Geld.
+## Fragen und Verbindungen ❓
+qué	/ke/	was	¿Qué es esto?		Was ist das?
+quién	/kjen/	wer	¿Quién es él?		Wer ist er?
+cuándo	/ˈkwando/	wann	¿Cuándo es tu cumpleaños?		Wann hast du Geburtstag?
+por qué	/poɾ ˈke/	warum	¿Por qué estás triste?		Warum bist du traurig?
+cómo	/ˈkomo/	wie	¿Cómo estás?		Wie geht es dir?
+cuánto	/ˈkwanto/	wie viel	¿Cuánto cuesta?		Wie viel kostet das?
+cuál	/kwal/	welcher	¿Cuál quieres?		Welchen möchtest du?
+y	/i/	und	Me gusta el té y el café.		Ich mag Tee und Kaffee.
+pero	/ˈpeɾo/	aber	Es pequeño pero bonito.		Es ist klein, aber hübsch.
+muy	/mui/	sehr	Estoy muy bien.		Mir geht es sehr gut.
+## Wetter und Jahreszeiten ☀️
+el tiempo	/el ˈtjempo/	das Wetter, die Zeit	¿Qué tiempo hace?		Wie ist das Wetter?
+la lluvia	/la ˈʝuβja/	der Regen	Me gusta la lluvia.		Ich mag Regen.
+la nieve	/la ˈnjeβe/	der Schnee	La nieve es bonita.		Der Schnee ist schön.
+el sol	/el sol/	die Sonne	Hace sol hoy.		Heute ist es sonnig.
+la primavera	/la pɾimaˈβeɾa/	der Frühling	En primavera hace buen tiempo.		Im Frühling ist das Wetter schön.
+el verano	/el beˈɾano/	der Sommer	El verano en Corea es caluroso.		Der Sommer in Korea ist heiß.
+el otoño	/el oˈtoɲo/	der Herbst	Me gusta el otoño.		Ich mag den Herbst.
+el invierno	/el imˈbjeɾno/	der Winter	Nieva en invierno.		Im Winter schneit es.
+calor	/kaˈloɾ/	die Hitze (hace calor = es ist heiß)	Hoy hace calor.		Heute ist es heiß.
+el viento	/el ˈbjento/	der Wind	El viento es frío.		Der Wind ist kalt.
+## Verkehr und Reisen 🚌
+el coche	/el ˈkotʃe/	das Auto	Mi padre tiene un coche rojo.		Mein Vater hat ein rotes Auto.
+el autobús	/el awtoˈβus/	der Bus	Tomo el autobús.		Ich nehme den Bus.
+el tren	/el tɾen/	der Zug	El tren es rápido.		Der Zug ist schnell.
+el avión	/el aˈβjon/	das Flugzeug	El avión llega tarde.		Das Flugzeug kommt verspätet an.
+el billete	/el biˈʝete/	die Fahrkarte	Necesito un billete.		Ich brauche eine Fahrkarte.
+el hotel	/el oˈtel/	das Hotel	El hotel está cerca de la estación.		Das Hotel ist in der Nähe des Bahnhofs.
+viajar	/bjaˈxaɾ/	reisen	Me gusta viajar.		Ich reise gern.
+a la izquierda	/a la isˈkjeɾða/	links	Gire a la izquierda.		Biegen Sie links ab.
+a la derecha	/a la deˈɾetʃa/	rechts	El banco está a la derecha.		Die Bank ist rechts.
+lejos	/ˈlexos/	weit	¿Está lejos?		Ist es weit?
+## Körper und Gesundheit 💪
+la cabeza	/la kaˈβesa/	der Kopf	Me duele la cabeza.		Ich habe Kopfschmerzen.
+el ojo	/el ˈoxo/	das Auge	Me duele el ojo.		Mir tut das Auge weh.
+la mano	/la ˈmano/	die Hand	Dame la mano.		Gib mir die Hand.
+el pie	/el pje/	der Fuß	Me duele el pie.		Mir tut der Fuß weh.
+enfermo	/emˈfeɾmo/	krank	Estoy enfermo.		Ich bin krank.
+el médico	/el ˈmeðiko/	der Arzt	Tienes que ir al médico.		Du musst zum Arzt gehen.
+la medicina	/la meðiˈsina/	das Medikament	Toma esta medicina.		Nimm dieses Medikament.
+cansado	/kanˈsaðo/	müde	Estoy muy cansado.		Ich bin sehr müde.
+dormir	/doɾˈmiɾ/	schlafen	Quiero dormir.		Ich möchte schlafen.
+la salud	/la saˈluð/	die Gesundheit	La salud es importante.		Gesundheit ist wichtig.
+## Freizeit und Alltag 🎵
+gustar	/ɡusˈtaɾ/	gefallen (me gusta = ich mag)	Me gusta la música.		Ich mag Musik.
+la música	/la ˈmusika/	die Musik	Escucho música en el autobús.		Im Bus höre ich Musik.
+la película	/la peˈlikula/	der Film	¿Vemos una película esta noche?		Sehen wir heute Abend einen Film?
+el deporte	/el deˈpoɾte/	der Sport	Hago deporte los sábados.		Samstags mache ich Sport.
+jugar	/xuˈɣaɾ/	spielen	Los niños van a jugar al parque.		Die Kinder gehen im Park spielen.
+el fin de semana	/el fin de seˈmana/	das Wochenende	¡Buen fin de semana!		Schönes Wochenende!
+juntos	/ˈxuntos/	zusammen	Vamos juntos.		Gehen wir zusammen.
+el amor	/el aˈmoɾ/	die Liebe	El amor es bonito.		Die Liebe ist schön.
+feliz	/feˈlis/	glücklich	Estoy feliz hoy.		Heute bin ich glücklich.
+todos los días	/ˈtoðos los ˈðias/	jeden Tag	Camino todos los días.		Ich gehe jeden Tag spazieren.
