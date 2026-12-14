@@ -1,0 +1,597 @@
+# HSK 3 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+阿姨	阿姨做的饺子很好吃。	Āyí zuò de jiǎozi hěn hǎochī.	The dumplings auntie makes are delicious.
+阿姨	这位阿姨是我妈妈的朋友。	Zhè wèi āyí shì wǒ māma de péngyou.	This lady is my mom's friend.
+奶奶	奶奶给我讲了一个故事。	Nǎinai gěi wǒ jiǎng le yí ge gùshi.	Grandma told me a story.
+奶奶	我周末去看奶奶。	Wǒ zhōumò qù kàn nǎinai.	I visit Grandma on weekends.
+爷爷	爷爷的身体很健康。	Yéye de shēntǐ hěn jiànkāng.	Grandpa is very healthy.
+爷爷	爷爷喜欢喝茶。	Yéye xǐhuan hē chá.	Grandpa likes drinking tea.
+叔叔	叔叔，你好！	Shūshu, nǐ hǎo!	Hello, sir!
+叔叔	我叔叔是司机。	Wǒ shūshu shì sījī.	My uncle is a driver.
+邻居	我们和邻居关系很好。	Wǒmen hé línjū guānxi hěn hǎo.	We get along well with our neighbors.
+邻居	邻居家的狗很可爱。	Línjū jiā de gǒu hěn kě'ài.	The neighbors' dog is cute.
+客人	客人快到了。	Kèrén kuài dào le.	The guests will be here soon.
+客人	请客人先吃。	Qǐng kèrén xiān chī.	Guests, please eat first.
+同事	我和同事一起吃午饭。	Wǒ hé tóngshì yìqǐ chī wǔfàn.	I have lunch with my coworkers.
+同事	她是我的新同事。	Tā shì wǒ de xīn tóngshì.	She is my new coworker.
+经理	经理今天不在。	Jīnglǐ jīntiān bú zài.	The manager isn't in today.
+经理	你去问经理吧。	Nǐ qù wèn jīnglǐ ba.	Go ask the manager.
+校长	校长在办公室。	Xiàozhǎng zài bàngōngshì.	The principal is in the office.
+校长	我们的校长很年轻。	Wǒmen de xiàozhǎng hěn niánqīng.	Our principal is young.
+司机	司机，请开慢一点儿。	Sījī, qǐng kāi màn yìdiǎnr.	Driver, please drive a little slower.
+司机	他是公共汽车司机。	Tā shì gōnggòng qìchē sījī.	He is a bus driver.
+别人	别人说什么不重要。	Biéren shuō shénme bú zhòngyào.	What others say doesn't matter.
+别人	不要拿别人的东西。	Búyào ná biéren de dōngxi.	Don't take other people's things. (2)
+矮	这张桌子有点儿矮。	Zhè zhāng zhuōzi yǒudiǎnr ǎi.	This desk is a little low.
+矮	他个子很矮。	Tā gèzi hěn ǎi.	He is short.
+胖	我的猫太胖了。	Wǒ de māo tài pàng le.	My cat is too fat.
+胖	他比以前胖多了。	Tā bǐ yǐqián pàng duō le.	He's much heavier than before.
+瘦	你最近瘦了。	Nǐ zuìjìn shòu le.	You've lost weight lately.
+瘦	这条裤子太瘦了。	Zhè tiáo kùzi tài shòu le.	These pants are too tight.
+年轻	我妈妈看起来很年轻。	Wǒ māma kàn qǐlai hěn niánqīng.	My mom looks young.
+年轻	年轻人都喜欢上网。	Niánqīngrén dōu xǐhuan shàngwǎng.	Young people all like going online.
+老	爷爷老了。	Yéye lǎo le.	Grandpa has gotten old.
+老	这是一个老房子。	Zhè shì yí ge lǎo fángzi.	This is an old house.
+可爱	这个孩子真可爱。	Zhège háizi zhēn kě'ài.	This child is so cute.
+可爱	熊猫很可爱。	Xióngmāo hěn kě'ài.	Pandas are cute.
+聪明	这只狗很聪明。	Zhè zhī gǒu hěn cōngming.	This dog is smart.
+聪明	你真聪明！	Nǐ zhēn cōngming!	You're so clever!
+头发	我想剪头发。	Wǒ xiǎng jiǎn tóufa.	I want to get a haircut.
+头发	她的头发是黄色的。	Tā de tóufa shì huángsè de.	Her hair is blond.
+脸	快去洗脸。	Kuài qù xǐ liǎn.	Go wash your face.
+脸	他的脸红了。	Tā de liǎn hóng le.	His face turned red.
+鼻子	我鼻子不舒服。	Wǒ bízi bù shūfu.	My nose feels uncomfortable.
+鼻子	她的鼻子很高。	Tā de bízi hěn gāo.	She has a high nose bridge.
+耳朵	兔子的耳朵很长。	Tùzi de ěrduo hěn cháng.	Rabbits have long ears.
+耳朵	我耳朵疼。	Wǒ ěrduo téng.	My ear hurts.
+脚	我的脚很大。	Wǒ de jiǎo hěn dà.	My feet are big.
+脚	走了一天，脚很累。	Zǒu le yì tiān, jiǎo hěn lèi.	I walked all day, my feet are tired.
+腿	她的腿很长。	Tā de tuǐ hěn cháng.	She has long legs.
+腿	爬山以后腿疼。	Páshān yǐhòu tuǐ téng.	My legs hurt after climbing the mountain.
+口	我家有三口人。	Wǒ jiā yǒu sān kǒu rén.	There are three people in my family.
+口	他喝了一口水。	Tā hē le yì kǒu shuǐ.	He took a sip of water.
+疼	我头疼。	Wǒ tóu téng.	I have a headache.
+疼	哪儿疼？	Nǎr téng?	Where does it hurt?
+发烧	孩子发烧了。	Háizi fāshāo le.	The child has a fever.
+发烧	你发烧了，快去医院吧。	Nǐ fāshāo le, kuài qù yīyuàn ba.	You have a fever, go to the hospital.
+感冒	我感冒了。	Wǒ gǎnmào le.	I've caught a cold.
+感冒	多穿点儿，别感冒了。	Duō chuān diǎnr, bié gǎnmào le.	Dress warmly, don't catch a cold.
+健康	祝你身体健康！	Zhù nǐ shēntǐ jiànkāng!	Wishing you good health!
+健康	多吃水果对健康好。	Duō chī shuǐguǒ duì jiànkāng hǎo.	Eating lots of fruit is good for your health.
+锻炼	我每天早上锻炼身体。	Wǒ měi tiān zǎoshang duànliàn shēntǐ.	I exercise every morning.
+锻炼	你应该多锻炼。	Nǐ yīnggāi duō duànliàn.	You should exercise more.
+舒服	这个沙发很舒服。	Zhège shāfā hěn shūfu.	This sofa is comfortable.
+舒服	我今天不太舒服。	Wǒ jīntiān bú tài shūfu.	I'm not feeling very well today.
+饿	我饿了，我们吃饭吧。	Wǒ è le, wǒmen chīfàn ba.	I'm hungry, let's eat.
+饿	你饿不饿？	Nǐ è bu è?	Are you hungry?
+饱	我吃饱了。	Wǒ chī bǎo le.	I'm full.
+饱	你吃饱了吗？	Nǐ chī bǎo le ma?	Have you had enough to eat?
+渴	我渴了，想喝水。	Wǒ kě le, xiǎng hē shuǐ.	I'm thirsty, I want some water.
+渴	运动以后很渴。	Yùndòng yǐhòu hěn kě.	I'm very thirsty after exercising.
+担心	别担心，我没事。	Bié dānxīn, wǒ méi shì.	Don't worry, I'm fine.
+担心	妈妈很担心我。	Māma hěn dānxīn wǒ.	Mom worries about me a lot.
+放心	你放心吧。	Nǐ fàngxīn ba.	Don't worry.
+放心	我一个人去，你放心。	Wǒ yí ge rén qù, nǐ fàngxīn.	I'll go alone, don't worry.
+害怕	我害怕狗。	Wǒ hàipà gǒu.	I'm afraid of dogs.
+害怕	别害怕，有我呢。	Bié hàipà, yǒu wǒ ne.	Don't be afraid, I'm here.
+生气	你别生气了。	Nǐ bié shēngqì le.	Don't be angry.
+生气	妈妈生气了。	Māma shēngqì le.	Mom got angry.
+难过	听到这个消息，我很难过。	Tīngdào zhège xiāoxi, wǒ hěn nánguò.	I was really sad to hear this news.
+难过	别难过了。	Bié nánguò le.	Don't be sad.
+着急	别着急，慢慢来。	Bié zháojí, mànmàn lái.	Don't rush, take your time.
+着急	他很着急地找手机。	Tā hěn zháojí de zhǎo shǒujī.	He anxiously looked for his phone.
+满意	你满意吗？	Nǐ mǎnyì ma?	Are you satisfied?
+满意	老师对我的成绩很满意。	Lǎoshī duì wǒ de chéngjì hěn mǎnyì.	The teacher was pleased with my grades.
+哭	孩子哭了。	Háizi kū le.	The child cried.
+哭	别哭了，没事的。	Bié kū le, méi shì de.	Don't cry, it's OK.
+热情	他对客人很热情。	Tā duì kèrén hěn rèqíng.	He is very warm to his guests.
+热情	谢谢你的热情帮助。	Xièxie nǐ de rèqíng bāngzhù.	Thank you for your kind help.
+认真	他工作很认真。	Tā gōngzuò hěn rènzhēn.	He works very conscientiously.
+认真	请认真听。	Qǐng rènzhēn tīng.	Please listen carefully.
+奇怪	真奇怪，他怎么还没来？	Zhēn qíguài, tā zěnme hái méi lái?	Strange, why hasn't he come yet?
+奇怪	这个味道很奇怪。	Zhège wèidao hěn qíguài.	This tastes strange.
+菜单	请给我看一下菜单。	Qǐng gěi wǒ kàn yíxià càidān.	Please let me see the menu.
+菜单	菜单上有很多菜。	Càidān shang yǒu hěn duō cài.	There are many dishes on the menu.
+面包	我早上吃面包。	Wǒ zǎoshang chī miànbāo.	I eat bread in the morning.
+面包	这个面包很新鲜。	Zhège miànbāo hěn xīnxiān.	This bread is fresh.
+面条	我想吃面条。	Wǒ xiǎng chī miàntiáo.	I want to eat noodles.
+面条	生日要吃面条。	Shēngrì yào chī miàntiáo.	You eat noodles on your birthday.
+蛋糕	我们买个生日蛋糕吧。	Wǒmen mǎi ge shēngrì dàngāo ba.	Let's buy a birthday cake.
+蛋糕	这个蛋糕太甜了。	Zhège dàngāo tài tián le.	This cake is too sweet.
+果汁	我要一杯果汁。	Wǒ yào yì bēi guǒzhī.	A glass of juice, please.
+果汁	孩子们喜欢喝果汁。	Háizimen xǐhuan hē guǒzhī.	Children like drinking juice.
+啤酒	我们喝啤酒吧。	Wǒmen hē píjiǔ ba.	Let's drink beer.
+啤酒	冰箱里有啤酒。	Bīngxiāng li yǒu píjiǔ.	There's beer in the fridge.
+香蕉	香蕉多少钱一斤？	Xiāngjiāo duōshao qián yì jīn?	How much are bananas per jin?
+香蕉	猴子爱吃香蕉。	Hóuzi ài chī xiāngjiāo.	Monkeys love bananas.
+葡萄	这些葡萄很甜。	Zhèxiē pútao hěn tián.	These grapes are really sweet.
+葡萄	我买了一斤葡萄。	Wǒ mǎi le yì jīn pútao.	I bought a jin of grapes.
+糖	咖啡里放糖吗？	Kāfēi li fàng táng ma?	Do you put sugar in your coffee?
+糖	孩子不能吃太多糖。	Háizi bù néng chī tài duō táng.	Children shouldn't eat too much candy.
+甜	这个西瓜很甜。	Zhège xīguā hěn tián.	This watermelon is really sweet.
+甜	我不喜欢太甜的东西。	Wǒ bù xǐhuan tài tián de dōngxi.	I don't like things that are too sweet.
+新鲜	这些菜很新鲜。	Zhèxiē cài hěn xīnxiān.	These vegetables are fresh.
+新鲜	山上的空气很新鲜。	Shān shang de kōngqì hěn xīnxiān.	The air on the mountain is fresh.
+筷子	你会用筷子吗？	Nǐ huì yòng kuàizi ma?	Can you use chopsticks?
+筷子	请给我一双筷子。	Qǐng gěi wǒ yì shuāng kuàizi.	A pair of chopsticks, please.
+盘子	盘子里有很多菜。	Pánzi li yǒu hěn duō cài.	There's a lot of food on the plate.
+盘子	把盘子放在桌子上。	Bǎ pánzi fàng zài zhuōzi shang.	Put the plates on the table.
+碗	我吃了两碗米饭。	Wǒ chī le liǎng wǎn mǐfàn.	I ate two bowls of rice.
+碗	我来洗碗。	Wǒ lái xǐ wǎn.	I'll do the dishes.
+冰箱	冰箱里有什么？	Bīngxiāng li yǒu shénme?	What's in the fridge?
+冰箱	把牛奶放进冰箱。	Bǎ niúnǎi fàng jìn bīngxiāng.	Put the milk in the fridge.
+厨房	妈妈在厨房做饭。	Māma zài chúfáng zuò fàn.	Mom is cooking in the kitchen.
+厨房	我家的厨房很小。	Wǒ jiā de chúfáng hěn xiǎo.	Our kitchen is small.
+包	这个包是新买的。	Zhège bāo shì xīn mǎi de.	This bag is newly bought.
+包	我们一起包饺子吧。	Wǒmen yìqǐ bāo jiǎozi ba.	Let's make dumplings together.
+拿	你手里拿着什么？	Nǐ shǒu li ná zhe shénme?	What are you holding?
+拿	我去拿一下。	Wǒ qù ná yíxià.	I'll go get it.
+放	书放在哪儿？	Shū fàng zài nǎr?	Where should I put the book?
+放	咖啡里别放糖。	Kāfēi li bié fàng táng.	Don't put sugar in the coffee.
+换	我想换一件衣服。	Wǒ xiǎng huàn yí jiàn yīfu.	I want to exchange this piece of clothing.
+换	可以换个房间吗？	Kěyǐ huàn ge fángjiān ma?	Could I change rooms?
+借	我可以借你的笔吗？	Wǒ kěyǐ jiè nǐ de bǐ ma?	May I borrow your pen?
+借	我从图书馆借了两本书。	Wǒ cóng túshūguǎn jiè le liǎng běn shū.	I borrowed two books from the library.
+衬衫	他穿着白衬衫。	Tā chuān zhe bái chènshān.	He is wearing a white shirt.
+衬衫	这件衬衫多少钱？	Zhè jiàn chènshān duōshao qián?	How much is this shirt?
+裤子	这条裤子太长了。	Zhè tiáo kùzi tài cháng le.	These pants are too long.
+裤子	我想买一条黑裤子。	Wǒ xiǎng mǎi yì tiáo hēi kùzi.	I want to buy a pair of black pants.
+裙子	她穿裙子很漂亮。	Tā chuān qúnzi hěn piàoliang.	She looks pretty in a skirt.
+裙子	这条裙子是红色的。	Zhè tiáo qúnzi shì hóngsè de.	This skirt is red.
+帽子	外面冷，戴上帽子。	Wàimiàn lěng, dài shang màozi.	It's cold out, wear a hat.
+帽子	我的帽子呢？	Wǒ de màozi ne?	Where's my hat?
+鞋	这双鞋很舒服。	Zhè shuāng xié hěn shūfu.	These shoes are comfortable.
+鞋	进门要换鞋。	Jìn mén yào huàn xié.	You change your shoes when you come in.
+眼镜	我找不到我的眼镜了。	Wǒ zhǎo bu dào wǒ de yǎnjìng le.	I can't find my glasses.
+眼镜	他戴眼镜。	Tā dài yǎnjìng.	He wears glasses.
+伞	下雨了，带伞吧。	Xià yǔ le, dài sǎn ba.	It's raining, take an umbrella.
+伞	这把伞是谁的？	Zhè bǎ sǎn shì shéi de?	Whose umbrella is this?
+双	我买了一双鞋。	Wǒ mǎi le yì shuāng xié.	I bought a pair of shoes.
+双	她有一双大眼睛。	Tā yǒu yì shuāng dà yǎnjing.	She has big eyes.
+条	河里有一条鱼。	Hé li yǒu yì tiáo yú.	There's a fish in the river.
+条	这条路很长。	Zhè tiáo lù hěn cháng.	This road is long.
+黄	秋天叶子黄了。	Qiūtiān yèzi huáng le.	The leaves turn yellow in autumn.
+黄	我喜欢黄色的花。	Wǒ xǐhuan huángsè de huā.	I like yellow flowers.
+蓝	今天的天很蓝。	Jīntiān de tiān hěn lán.	The sky is really blue today.
+蓝	他穿着一件蓝衬衫。	Tā chuān zhe yí jiàn lán chènshān.	He's wearing a blue shirt.
+绿	春天草绿了。	Chūntiān cǎo lǜ le.	In spring the grass turns green.
+绿	我想喝绿茶。	Wǒ xiǎng hē lǜchá.	I want to drink green tea.
+楼	我住在三楼。	Wǒ zhù zài sān lóu.	I live on the third floor.
+楼	这座楼很高。	Zhè zuò lóu hěn gāo.	This building is tall.
+层	这个楼有二十层。	Zhège lóu yǒu èrshí céng.	This building has twenty floors.
+层	洗手间在几层？	Xǐshǒujiān zài jǐ céng?	Which floor is the restroom on?
+电梯	我们坐电梯上去吧。	Wǒmen zuò diàntī shàngqu ba.	Let's take the elevator up.
+电梯	电梯坏了。	Diàntī huài le.	The elevator is broken.
+灯	请关灯。	Qǐng guān dēng.	Please switch off the light.
+灯	房间里的灯很亮。	Fángjiān li de dēng hěn liàng.	The light in the room is very bright.
+空调	太热了，开空调吧。	Tài rè le, kāi kōngtiáo ba.	It's too hot, turn on the AC.
+空调	这个房间没有空调。	Zhège fángjiān méiyǒu kōngtiáo.	This room has no air conditioning.
+洗手间	请问，洗手间在哪儿？	Qǐngwèn, xǐshǒujiān zài nǎr?	Excuse me, where is the restroom?
+洗手间	我去一下洗手间。	Wǒ qù yíxià xǐshǒujiān.	I'm going to the restroom.
+洗澡	我每天晚上洗澡。	Wǒ měi tiān wǎnshang xǐzǎo.	I shower every evening.
+洗澡	运动以后要洗澡。	Yùndòng yǐhòu yào xǐzǎo.	You should shower after exercising.
+刷	我每天刷三次牙。	Wǒ měi tiān shuā sān cì yá.	I brush my teeth three times a day.
+刷	刷完牙再睡觉。	Shuā wán yá zài shuìjiào.	Brush your teeth, then go to bed.
+打扫	我在打扫房间。	Wǒ zài dǎsǎo fángjiān.	I'm cleaning my room.
+打扫	周末我们一起打扫吧。	Zhōumò wǒmen yìqǐ dǎsǎo ba.	Let's clean together this weekend.
+搬	我们下个月搬家。	Wǒmen xià ge yuè bānjiā.	We're moving next month.
+搬	帮我搬一下桌子。	Bāng wǒ bān yíxià zhuōzi.	Help me move the desk.
+干净	房间很干净。	Fángjiān hěn gānjìng.	The room is clean.
+干净	把手洗干净。	Bǎ shǒu xǐ gānjìng.	Wash your hands clean.
+城市	北京是一个大城市。	Běijīng shì yí ge dà chéngshì.	Beijing is a big city.
+城市	我喜欢这个城市。	Wǒ xǐhuan zhège chéngshì.	I like this city.
+街道	街道很干净。	Jiēdào hěn gānjìng.	The streets are clean.
+街道	晚上街道上人很少。	Wǎnshang jiēdào shang rén hěn shǎo.	There are few people on the streets at night.
+公园	我们去公园走走吧。	Wǒmen qù gōngyuán zǒuzou ba.	Let's take a walk in the park.
+公园	公园里有很多花。	Gōngyuán li yǒu hěn duō huā.	There are lots of flowers in the park.
+超市	我去超市买东西。	Wǒ qù chāoshì mǎi dōngxi.	I'm going shopping at the supermarket.
+超市	超市几点关门？	Chāoshì jǐ diǎn guānmén?	What time does the supermarket close?
+银行	我去银行换钱。	Wǒ qù yínháng huàn qián.	I'm going to the bank to exchange money.
+银行	银行在超市旁边。	Yínháng zài chāoshì pángbiān.	The bank is next to the supermarket.
+宾馆	这个宾馆很干净。	Zhège bīnguǎn hěn gānjìng.	This hotel is clean.
+宾馆	我们住在火车站附近的宾馆。	Wǒmen zhù zài huǒchēzhàn fùjìn de bīnguǎn.	We're staying at a hotel near the train station.
+图书馆	我在图书馆看书。	Wǒ zài túshūguǎn kàn shū.	I read books at the library.
+图书馆	图书馆里很安静。	Túshūguǎn li hěn ānjìng.	It's quiet in the library.
+地铁	坐地铁去最快。	Zuò dìtiě qù zuì kuài.	Going by subway is fastest.
+地铁	地铁站在哪儿？	Dìtiězhàn zài nǎr?	Where is the subway station?
+附近	这附近有银行吗？	Zhè fùjìn yǒu yínháng ma?	Is there a bank near here?
+附近	我家附近有个公园。	Wǒ jiā fùjìn yǒu ge gōngyuán.	There's a park near my home.
+地方	这是什么地方？	Zhè shì shénme dìfang?	What is this place?
+地方	我想去一个安静的地方。	Wǒ xiǎng qù yí ge ānjìng de dìfang.	I want to go somewhere quiet.
+环境	这里的环境很好。	Zhèli de huánjìng hěn hǎo.	The environment here is very nice.
+环境	我们要保护环境。	Wǒmen yào bǎohù huánjìng.	We must protect the environment.
+地图	你有北京地图吗？	Nǐ yǒu Běijīng dìtú ma?	Do you have a map of Beijing?
+地图	用手机看地图很方便。	Yòng shǒujī kàn dìtú hěn fāngbiàn.	Using a map on your phone is convenient.
+护照	请给我看一下你的护照。	Qǐng gěi wǒ kàn yíxià nǐ de hùzhào.	Please show me your passport.
+护照	别忘了带护照。	Bié wàng le dài hùzhào.	Don't forget your passport.
+行李箱	我的行李箱很重。	Wǒ de xínglixiāng hěn zhòng.	My suitcase is heavy.
+行李箱	这是谁的行李箱？	Zhè shì shéi de xínglixiāng?	Whose suitcase is this?
+辆	门口有一辆出租车。	Ménkǒu yǒu yí liàng chūzūchē.	There's a taxi at the door.
+辆	他买了一辆新车。	Tā mǎi le yí liàng xīn chē.	He bought a new car.
+骑	你会骑自行车吗？	Nǐ huì qí zìxíngchē ma?	Can you ride a bike?
+骑	我想骑马。	Wǒ xiǎng qí mǎ.	I want to ride a horse.
+站	下一站是北京站。	Xià yí zhàn shì Běijīng zhàn.	The next stop is Beijing Station.
+站	别站着，请坐。	Bié zhàn zhe, qǐng zuò.	Don't stand, please sit down.
+接	我去机场接你。	Wǒ qù jīchǎng jiē nǐ.	I'll pick you up at the airport.
+接	他不接电话。	Tā bù jiē diànhuà.	He isn't answering the phone.
+迟到	对不起，我迟到了。	Duìbuqǐ, wǒ chídào le.	Sorry, I'm late.
+迟到	上课不能迟到。	Shàngkè bù néng chídào.	You can't be late for class.
+离开	他已经离开北京了。	Tā yǐjīng líkāi Běijīng le.	He has already left Beijing.
+离开	离开房间的时候请关灯。	Líkāi fángjiān de shíhou qǐng guān dēng.	Please turn off the light when you leave the room.
+经过	我每天经过这个公园。	Wǒ měi tiān jīngguò zhège gōngyuán.	I pass this park every day.
+经过	经过一年的学习，他的汉语好多了。	Jīngguò yì nián de xuéxí, tā de Hànyǔ hǎo duō le.	After a year of study, his Chinese is much better.
+照相机	这个照相机很贵。	Zhège zhàoxiàngjī hěn guì.	This camera is expensive.
+照相机	我带了照相机。	Wǒ dài le zhàoxiàngjī.	I brought my camera.
+东	太阳从东边出来。	Tàiyang cóng dōngbian chūlai.	The sun rises in the east.
+东	我家在城市的东边。	Wǒ jiā zài chéngshì de dōngbian.	My home is on the east side of the city.
+西	太阳从西边下去。	Tàiyang cóng xībian xiàqu.	The sun sets in the west.
+西	银行在学校西边。	Yínháng zài xuéxiào xībian.	The bank is west of the school.
+南	我是南方人。	Wǒ shì nánfāngrén.	I'm from the south.
+南	一直往南走。	Yìzhí wǎng nán zǒu.	Go straight south.
+北方	北方人喜欢吃面条。	Běifāngrén xǐhuan chī miàntiáo.	Northerners like eating noodles.
+北方	北方的冬天很冷。	Běifāng de dōngtiān hěn lěng.	Winters in the north are cold.
+中间	坐在中间的是我妈妈。	Zuò zài zhōngjiān de shì wǒ māma.	The person sitting in the middle is my mom.
+中间	两个楼中间有一个花园。	Liǎng ge lóu zhōngjiān yǒu yí ge huāyuán.	There's a garden between the two buildings.
+一边	他一边吃饭，一边看手机。	Tā yìbiān chīfàn, yìbiān kàn shǒujī.	He looks at his phone while eating.
+一边	我们一边走一边聊。	Wǒmen yìbiān zǒu yìbiān liáo.	We chat while we walk.
+带	你带伞了吗？	Nǐ dài sǎn le ma?	Did you bring an umbrella?
+带	我带你去看看。	Wǒ dài nǐ qù kànkan.	I'll take you to have a look.
+关	请关门。	Qǐng guān mén.	Please close the door.
+关	睡觉前关手机。	Shuìjiào qián guān shǒujī.	Turn off your phone before bed.
+低	今天温度很低。	Jīntiān wēndù hěn dī.	The temperature is low today.
+低	请说话声音低一点儿。	Qǐng shuōhuà shēngyīn dī yìdiǎnr.	Please speak a little more quietly.
+短	她的头发很短。	Tā de tóufa hěn duǎn.	Her hair is short.
+短	这条裤子太短了。	Zhè tiáo kùzi tài duǎn le.	These pants are too short.
+春	春天来了。	Chūntiān lái le.	Spring has come.
+春	春节快乐！	Chūnjié kuàilè!	Happy Spring Festival!
+夏	夏天很热。	Xiàtiān hěn rè.	Summer is hot.
+夏	我最喜欢夏天。	Wǒ zuì xǐhuan xiàtiān.	I like summer best.
+秋	秋天是北京最好的季节。	Qiūtiān shì Běijīng zuì hǎo de jìjié.	Autumn is the best season in Beijing.
+秋	秋天的天很蓝。	Qiūtiān de tiān hěn lán.	The autumn sky is very blue.
+冬	冬天常常下雪。	Dōngtiān chángcháng xià xuě.	It often snows in winter.
+冬	我不喜欢冬天。	Wǒ bù xǐhuan dōngtiān.	I don't like winter.
+季节	你最喜欢哪个季节？	Nǐ zuì xǐhuan nǎge jìjié?	Which season do you like best?
+季节	现在是吃西瓜的季节。	Xiànzài shì chī xīguā de jìjié.	Now is watermelon season.
+刮	外面刮大风了。	Wàimiàn guā dà fēng le.	There's a strong wind outside.
+刮	昨天刮了一天风。	Zuótiān guā le yì tiān fēng.	It was windy all day yesterday.
+太阳	今天太阳很大。	Jīntiān tàiyang hěn dà.	The sun is strong today.
+太阳	太阳出来了。	Tàiyang chūlai le.	The sun has come out.
+月亮	今天的月亮很圆。	Jīntiān de yuèliang hěn yuán.	The moon is very round tonight.
+月亮	你看，月亮出来了。	Nǐ kàn, yuèliang chūlai le.	Look, the moon is out.
+云	天上有很多云。	Tiān shang yǒu hěn duō yún.	There are lots of clouds in the sky.
+云	云很白。	Yún hěn bái.	The clouds are white.
+河	河里的水很干净。	Hé li de shuǐ hěn gānjìng.	The river water is clean.
+河	我家旁边有一条河。	Wǒ jiā pángbiān yǒu yì tiáo hé.	There's a river next to my home.
+草	不要在草上走。	Búyào zài cǎo shang zǒu.	Don't walk on the grass.
+草	马在吃草。	Mǎ zài chī cǎo.	The horse is eating grass.
+树	公园里有很多树。	Gōngyuán li yǒu hěn duō shù.	There are lots of trees in the park.
+树	树上有一只鸟。	Shù shang yǒu yì zhī niǎo.	There's a bird in the tree.
+动物	你喜欢什么动物？	Nǐ xǐhuan shénme dòngwù?	What animals do you like?
+动物	我们去动物园看动物吧。	Wǒmen qù dòngwùyuán kàn dòngwù ba.	Let's go see the animals at the zoo.
+熊猫	熊猫喜欢吃什么？	Xióngmāo xǐhuan chī shénme?	What do pandas like to eat?
+熊猫	我在北京看到了熊猫。	Wǒ zài Běijīng kàndào le xióngmāo.	I saw a panda in Beijing.
+鸟	鸟在树上唱歌。	Niǎo zài shù shang chànggē.	A bird is singing in the tree.
+鸟	天上有很多鸟。	Tiān shang yǒu hěn duō niǎo.	There are lots of birds in the sky.
+马	马跑得很快。	Mǎ pǎo de hěn kuài.	Horses run fast.
+马	我骑过马。	Wǒ qí guo mǎ.	I've ridden a horse before.
+花	这些花真漂亮。	Zhèxiē huā zhēn piàoliang.	These flowers are so pretty.
+花	我花了很多钱。	Wǒ huā le hěn duō qián.	I spent a lot of money.
+花园	我家有一个小花园。	Wǒ jiā yǒu yí ge xiǎo huāyuán.	We have a small garden at home.
+花园	花园里的花开了。	Huāyuán li de huā kāi le.	The flowers in the garden have bloomed.
+爬山	周末我们去爬山吧。	Zhōumò wǒmen qù páshān ba.	Let's go hiking this weekend.
+爬山	爬山对身体好。	Páshān duì shēntǐ hǎo.	Hiking is good for your health.
+世界	世界很大。	Shìjiè hěn dà.	The world is big.
+世界	我想去世界各地旅游。	Wǒ xiǎng qù shìjiè gè dì lǚyóu.	I want to travel all over the world.
+国家	你去过几个国家？	Nǐ qù guo jǐ ge guójiā?	How many countries have you been to?
+国家	中国是一个很大的国家。	Zhōngguó shì yí ge hěn dà de guójiā.	China is a very big country.
+有名	这家饭店很有名。	Zhè jiā fàndiàn hěn yǒumíng.	This restaurant is very famous.
+有名	北京有很多有名的地方。	Běijīng yǒu hěn duō yǒumíng de dìfang.	Beijing has many famous places.
+年级	你上几年级？	Nǐ shàng jǐ niánjí?	What grade are you in?
+年级	我妹妹上三年级。	Wǒ mèimei shàng sān niánjí.	My little sister is in third grade.
+班	我们班有二十个学生。	Wǒmen bān yǒu èrshí ge xuésheng.	There are twenty students in our class.
+班	他是我们班最高的。	Tā shì wǒmen bān zuì gāo de.	He's the tallest in our class.
+黑板	请看黑板。	Qǐng kàn hēibǎn.	Please look at the blackboard.
+黑板	老师在黑板上写字。	Lǎoshī zài hēibǎn shang xiě zì.	The teacher is writing on the blackboard.
+铅笔	我可以用一下你的铅笔吗？	Wǒ kěyǐ yòng yíxià nǐ de qiānbǐ ma?	Could I borrow your pencil for a moment?
+铅笔	考试要用铅笔。	Kǎoshì yào yòng qiānbǐ.	You need a pencil for the exam.
+字典	这个字我查一下字典。	Zhège zì wǒ chá yíxià zìdiǎn.	I'll look this character up in the dictionary.
+字典	这本字典很好用。	Zhè běn zìdiǎn hěn hǎoyòng.	This dictionary is easy to use.
+作业	今天的作业很多。	Jīntiān de zuòyè hěn duō.	There's a lot of homework today.
+作业	你写完作业了吗？	Nǐ xiě wán zuòyè le ma?	Have you finished your homework?
+复习	考试前要好好复习。	Kǎoshì qián yào hǎohāo fùxí.	You should review well before the exam.
+复习	我们一起复习吧。	Wǒmen yìqǐ fùxí ba.	Let's review together.
+练习	我每天练习说汉语。	Wǒ měi tiān liànxí shuō Hànyǔ.	I practice speaking Chinese every day.
+练习	请做第五个练习。	Qǐng zuò dì-wǔ ge liànxí.	Please do exercise five.
+数学	我数学不太好。	Wǒ shùxué bú tài hǎo.	Math isn't my strong point.
+数学	他是数学老师。	Tā shì shùxué lǎoshī.	He's a math teacher.
+历史	我对中国历史很感兴趣。	Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.	I'm very interested in Chinese history.
+历史	这座城市的历史很长。	Zhè zuò chéngshì de lìshǐ hěn cháng.	This city has a long history.
+体育	我最喜欢上体育课。	Wǒ zuì xǐhuan shàng tǐyù kè.	P.E. is my favorite class.
+体育	他很喜欢看体育节目。	Tā hěn xǐhuan kàn tǐyù jiémù.	He loves watching sports programs.
+成绩	他的成绩很好。	Tā de chéngjì hěn hǎo.	His grades are very good.
+成绩	考试成绩出来了。	Kǎoshì chéngjì chūlai le.	The exam results are out.
+普通话	你会说普通话吗？	Nǐ huì shuō pǔtōnghuà ma?	Can you speak Mandarin?
+普通话	他的普通话很好。	Tā de pǔtōnghuà hěn hǎo.	His Mandarin is good.
+词语	这个词语是什么意思？	Zhège cíyǔ shì shénme yìsi?	What does this word mean?
+词语	请用这些词语造句。	Qǐng yòng zhèxiē cíyǔ zàojù.	Please make sentences with these words.
+句子	这个句子很难。	Zhège jùzi hěn nán.	This sentence is hard.
+句子	请读这个句子。	Qǐng dú zhège jùzi.	Please read this sentence.
+讲	老师讲得很清楚。	Lǎoshī jiǎng de hěn qīngchu.	The teacher explains very clearly.
+讲	给我讲个故事吧。	Gěi wǒ jiǎng ge gùshi ba.	Tell me a story.
+声音	她的声音很好听。	Tā de shēngyīn hěn hǎotīng.	Her voice is lovely.
+声音	我听到了奇怪的声音。	Wǒ tīngdào le qíguài de shēngyīn.	I heard a strange sound.
+故事	这个故事很有意思。	Zhège gùshi hěn yǒu yìsi.	This story is interesting.
+故事	奶奶每天给我讲故事。	Nǎinai měi tiān gěi wǒ jiǎng gùshi.	Grandma tells me a story every day.
+新闻	你看今天的新闻了吗？	Nǐ kàn jīntiān de xīnwén le ma?	Did you see today's news?
+新闻	爸爸每天晚上看新闻。	Bàba měi tiān wǎnshang kàn xīnwén.	Dad watches the news every evening.
+节目	这个节目很好看。	Zhège jiémù hěn hǎokàn.	This show is good.
+节目	今天晚上有什么节目？	Jīntiān wǎnshang yǒu shénme jiémù?	What's on tonight?
+信	我给朋友写了一封信。	Wǒ gěi péngyou xiě le yì fēng xìn.	I wrote a letter to a friend.
+信	你收到我的信了吗？	Nǐ shōudào wǒ de xìn le ma?	Did you get my letter?
+上网	我每天晚上上网。	Wǒ měi tiān wǎnshang shàngwǎng.	I go online every evening.
+上网	这儿可以上网吗？	Zhèr kěyǐ shàngwǎng ma?	Is there internet here?
+电子	我给你发电子邮件。	Wǒ gěi nǐ fā diànzǐ yóujiàn.	I'll send you an email.
+电子	现在很多人看电子书。	Xiànzài hěn duō rén kàn diànzǐ shū.	Many people read e-books now.
+文化	我对中国文化很感兴趣。	Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.	I'm very interested in Chinese culture.
+文化	每个国家都有自己的文化。	Měi ge guójiā dōu yǒu zìjǐ de wénhuà.	Every country has its own culture.
+音乐	你喜欢听什么音乐？	Nǐ xǐhuan tīng shénme yīnyuè?	What music do you like?
+音乐	我一边听音乐一边学习。	Wǒ yìbiān tīng yīnyuè yìbiān xuéxí.	I study while listening to music.
+表演	她的表演很精彩。	Tā de biǎoyǎn hěn jīngcǎi.	Her performance was wonderful.
+表演	孩子们在表演节目。	Háizimen zài biǎoyǎn jiémù.	The children are putting on a show.
+比赛	明天有足球比赛。	Míngtiān yǒu zúqiú bǐsài.	There's a soccer match tomorrow.
+比赛	我们赢了比赛！	Wǒmen yíng le bǐsài!	We won the match!
+游戏	孩子们在玩游戏。	Háizimen zài wán yóuxì.	The children are playing a game.
+游戏	别玩游戏了，快写作业。	Bié wán yóuxì le, kuài xiě zuòyè.	Stop playing games and do your homework.
+爱好	你有什么爱好？	Nǐ yǒu shénme àihào?	What hobbies do you have?
+爱好	我的爱好是看电影。	Wǒ de àihào shì kàn diànyǐng.	My hobby is watching movies.
+兴趣	我对音乐很有兴趣。	Wǒ duì yīnyuè hěn yǒu xìngqù.	I'm very interested in music.
+兴趣	他对数学没有兴趣。	Tā duì shùxué méiyǒu xìngqù.	He has no interest in math.
+照片	这是我小时候的照片。	Zhè shì wǒ xiǎoshíhou de zhàopiàn.	This is a photo of me as a child.
+照片	给我们照张照片吧。	Gěi wǒmen zhào zhāng zhàopiàn ba.	Please take a photo of us.
+画	这张画很漂亮。	Zhè zhāng huà hěn piàoliang.	This painting is beautiful.
+画	我妹妹喜欢画画儿。	Wǒ mèimei xǐhuan huà huàr.	My little sister likes drawing.
+节日	春节是中国最大的节日。	Chūnjié shì Zhōngguó zuì dà de jiérì.	Spring Festival is China's biggest holiday.
+节日	节日快乐！	Jiérì kuàilè!	Happy holidays!
+礼物	这是给你的礼物。	Zhè shì gěi nǐ de lǐwù.	This is a present for you.
+礼物	谢谢你的礼物！	Xièxie nǐ de lǐwù!	Thank you for the gift!
+办公室	经理在办公室里。	Jīnglǐ zài bàngōngshì li.	The manager is in his office.
+办公室	我们办公室很大。	Wǒmen bàngōngshì hěn dà.	Our office is big.
+会议	会议几点开始？	Huìyì jǐ diǎn kāishǐ?	What time does the meeting start?
+会议	我明天要参加一个会议。	Wǒ míngtiān yào cānjiā yí ge huìyì.	I have to attend a meeting tomorrow.
+举行	比赛在哪儿举行？	Bǐsài zài nǎr jǔxíng?	Where is the match being held?
+举行	他们下个月举行婚礼。	Tāmen xià ge yuè jǔxíng hūnlǐ.	They're holding their wedding next month.
+参加	你参加比赛吗？	Nǐ cānjiā bǐsài ma?	Are you taking part in the competition?
+参加	我参加了朋友的生日会。	Wǒ cānjiā le péngyou de shēngrì huì.	I went to my friend's birthday party.
+结束	会议结束了。	Huìyì jiéshù le.	The meeting is over.
+结束	电影几点结束？	Diànyǐng jǐ diǎn jiéshù?	What time does the movie end?
+完成	我完成作业了。	Wǒ wánchéng zuòyè le.	I've done my homework.
+完成	这个工作明天能完成吗？	Zhège gōngzuò míngtiān néng wánchéng ma?	Can this work be finished by tomorrow?
+解决	这个问题很难解决。	Zhège wèntí hěn nán jiějué.	This problem is hard to solve.
+解决	问题已经解决了。	Wèntí yǐjīng jiějué le.	The problem has already been solved.
+办法	我们想想办法吧。	Wǒmen xiǎngxiang bànfǎ ba.	Let's think of something.
+办法	没有办法。	Méiyǒu bànfǎ.	There's nothing we can do.
+要求	老师的要求很高。	Lǎoshī de yāoqiú hěn gāo.	The teacher has high standards.
+要求	他要求我明天来。	Tā yāoqiú wǒ míngtiān lái.	He asked me to come tomorrow.
+机会	这是一个好机会。	Zhè shì yí ge hǎo jīhuì.	This is a good opportunity.
+机会	我想有机会去中国。	Wǒ xiǎng yǒu jīhuì qù Zhōngguó.	I hope I get a chance to go to China.
+帮忙	我能帮忙吗？	Wǒ néng bāngmáng ma?	Can I help?
+帮忙	谢谢你来帮忙。	Xièxie nǐ lái bāngmáng.	Thanks for coming to help.
+认为	我认为他说得对。	Wǒ rènwéi tā shuō de duì.	I think what he said is right.
+认为	你认为怎么样？	Nǐ rènwéi zěnmeyàng?	What do you think?
+以为	我以为你不来了。	Wǒ yǐwéi nǐ bù lái le.	I thought you weren't coming.
+以为	我以为他是中国人。	Wǒ yǐwéi tā shì Zhōngguórén.	I thought he was Chinese.
+相信	我相信你。	Wǒ xiāngxìn nǐ.	I believe you.
+相信	我不相信他说的话。	Wǒ bù xiāngxìn tā shuō de huà.	I don't believe what he says.
+明白	我明白了。	Wǒ míngbai le.	I see.
+明白	你明白我的意思吗？	Nǐ míngbai wǒ de yìsi ma?	Do you understand what I mean?
+了解	我很了解他。	Wǒ hěn liǎojiě tā.	I know him well.
+了解	我想了解中国文化。	Wǒ xiǎng liǎojiě Zhōngguó wénhuà.	I want to learn about Chinese culture.
+清楚	我听得很清楚。	Wǒ tīng de hěn qīngchu.	I can hear very clearly.
+清楚	这件事我不清楚。	Zhè jiàn shì wǒ bù qīngchu.	I'm not sure about this matter.
+记得	你还记得我吗？	Nǐ hái jìde wǒ ma?	Do you still remember me?
+记得	记得给我打电话。	Jìde gěi wǒ dǎ diànhuà.	Remember to call me.
+忘记	我忘记带钥匙了。	Wǒ wàngjì dài yàoshi le.	I forgot to bring my keys.
+忘记	别忘记今天的作业。	Bié wàngjì jīntiān de zuòyè.	Don't forget today's homework.
+决定	我决定去中国留学。	Wǒ juédìng qù Zhōngguó liúxué.	I've decided to study abroad in China.
+决定	你决定了吗？	Nǐ juédìng le ma?	Have you decided?
+打算	你周末打算做什么？	Nǐ zhōumò dǎsuàn zuò shénme?	What are you planning to do this weekend?
+打算	我打算明年结婚。	Wǒ dǎsuàn míngnián jiéhūn.	I'm planning to get married next year.
+选择	你选择哪个？	Nǐ xuǎnzé nǎge?	Which one do you choose?
+选择	这是一个很难的选择。	Zhè shì yí ge hěn nán de xuǎnzé.	It's a very hard choice.
+同意	我同意你的看法。	Wǒ tóngyì nǐ de kànfǎ.	I agree with you.
+同意	妈妈不同意我去。	Māma bù tóngyì wǒ qù.	Mom won't let me go.
+愿意	你愿意和我一起去吗？	Nǐ yuànyì hé wǒ yìqǐ qù ma?	Would you like to go with me?
+愿意	我很愿意帮助你。	Wǒ hěn yuànyì bāngzhù nǐ.	I'd be very glad to help you.
+敢	我不敢一个人回家。	Wǒ bù gǎn yí ge rén huí jiā.	I'm too scared to go home alone.
+敢	你敢吃这个吗？	Nǐ gǎn chī zhège ma?	Do you dare eat this?
+需要	你需要帮助吗？	Nǐ xūyào bāngzhù ma?	Do you need help?
+需要	我需要一点儿时间。	Wǒ xūyào yìdiǎnr shíjiān.	I need a little time.
+必须	你必须早点儿睡觉。	Nǐ bìxū zǎo diǎnr shuìjiào.	You must go to bed early.
+必须	明天我必须去上班。	Míngtiān wǒ bìxū qù shàngbān.	I have to go to work tomorrow.
+应该	你应该多喝水。	Nǐ yīnggāi duō hē shuǐ.	You should drink more water.
+应该	他应该已经到了。	Tā yīnggāi yǐjīng dào le.	He should have arrived by now.
+注意	注意安全！	Zhùyì ānquán!	Be careful, stay safe!
+注意	请注意听。	Qǐng zhùyì tīng.	Please listen carefully.
+小心	小心！车来了！	Xiǎoxīn! Chē lái le!	Careful! A car's coming!
+小心	路上小心。	Lù shang xiǎoxīn.	Take care on the way.
+照顾	我在家照顾妈妈。	Wǒ zài jiā zhàogù māma.	I'm looking after my mom at home.
+照顾	谢谢你的照顾。	Xièxie nǐ de zhàogù.	Thank you for taking care of me.
+关心	谢谢你的关心。	Xièxie nǐ de guānxīn.	Thanks for your concern.
+关心	父母很关心孩子的学习。	Fùmǔ hěn guānxīn háizi de xuéxí.	Parents care a lot about their children's studies.
+教	你能教我汉语吗？	Nǐ néng jiāo wǒ Hànyǔ ma?	Can you teach me Chinese?
+教	她在大学教数学。	Tā zài dàxué jiāo shùxué.	She teaches math at a university.
+发现	我发现我的手机不见了。	Wǒ fāxiàn wǒ de shǒujī bú jiàn le.	I noticed my phone was gone.
+发现	你发现了什么？	Nǐ fāxiàn le shénme?	What did you find?
+出现	他突然出现了。	Tā tūrán chūxiàn le.	He suddenly appeared.
+出现	出现了一个新问题。	Chūxiàn le yí ge xīn wèntí.	A new problem came up.
+遇到	我在超市遇到了老师。	Wǒ zài chāoshì yùdào le lǎoshī.	I ran into my teacher at the supermarket.
+遇到	遇到问题就问我。	Yùdào wèntí jiù wèn wǒ.	If you run into a problem, ask me.
+见面	我们在哪儿见面？	Wǒmen zài nǎr jiànmiàn?	Where shall we meet?
+见面	很高兴和你见面。	Hěn gāoxìng hé nǐ jiànmiàn.	It's great to meet you.
+结婚	他们结婚三年了。	Tāmen jiéhūn sān nián le.	They've been married for three years.
+结婚	你结婚了吗？	Nǐ jiéhūn le ma?	Are you married?
+变化	这儿的变化很大。	Zhèr de biànhuà hěn dà.	This place has changed a lot.
+变化	天气变化很快。	Tiānqì biànhuà hěn kuài.	The weather changes quickly.
+影响	别影响别人休息。	Bié yǐngxiǎng biéren xiūxi.	Don't disturb others while they rest.
+影响	他对我的影响很大。	Tā duì wǒ de yǐngxiǎng hěn dà.	He had a big influence on me.
+提高	我想提高我的汉语水平。	Wǒ xiǎng tígāo wǒ de Hànyǔ shuǐpíng.	I want to raise my level of Chinese.
+提高	他的成绩提高了很多。	Tā de chéngjì tígāo le hěn duō.	His grades have gone up a lot.
+努力	我会努力的。	Wǒ huì nǔlì de.	I'll do my best.
+努力	只要努力，就能学好。	Zhǐyào nǔlì, jiù néng xué hǎo.	As long as you work hard, you can learn well.
+习惯	我习惯早上喝咖啡。	Wǒ xíguàn zǎoshang hē kāfēi.	I'm in the habit of drinking coffee in the morning.
+习惯	你习惯这儿的生活了吗？	Nǐ xíguàn zhèr de shēnghuó le ma?	Have you gotten used to life here?
+水平	他的汉语水平很高。	Tā de Hànyǔ shuǐpíng hěn gāo.	His Chinese is at a high level.
+水平	我的水平还不够。	Wǒ de shuǐpíng hái bú gòu.	My level isn't good enough yet.
+安静	请安静！	Qǐng ānjìng!	Quiet, please!
+安静	这儿很安静。	Zhèr hěn ānjìng.	It's quiet here.
+方便	坐地铁很方便。	Zuò dìtiě hěn fāngbiàn.	Taking the subway is convenient.
+方便	你现在方便说话吗？	Nǐ xiànzài fāngbiàn shuōhuà ma?	Is now a good time to talk?
+简单	这个问题很简单。	Zhège wèntí hěn jiǎndān.	This problem is simple.
+简单	我们吃点儿简单的吧。	Wǒmen chī diǎnr jiǎndān de ba.	Let's eat something simple.
+容易	汉语不容易。	Hànyǔ bù róngyì.	Chinese isn't easy.
+容易	这个字很容易写。	Zhège zì hěn róngyì xiě.	This character is easy to write.
+难	这个考试很难。	Zhège kǎoshì hěn nán.	This exam is hard.
+难	汉字难写吗？	Hànzì nán xiě ma?	Are Chinese characters hard to write?
+坏	我的手机坏了。	Wǒ de shǒujī huài le.	My phone is broken.
+坏	他不是坏人。	Tā bú shì huàirén.	He isn't a bad person.
+旧	这件衣服很旧了。	Zhè jiàn yīfu hěn jiù le.	These clothes are very worn.
+旧	我想把旧手机卖了。	Wǒ xiǎng bǎ jiù shǒujī mài le.	I want to sell my old phone.
+重要	这件事很重要。	Zhè jiàn shì hěn zhòngyào.	This matter is important.
+重要	健康最重要。	Jiànkāng zuì zhòngyào.	Health is the most important.
+特别	今天特别冷。	Jīntiān tèbié lěng.	It's especially cold today.
+特别	这个礼物很特别。	Zhège lǐwù hěn tèbié.	This gift is special.
+一样	我们俩一样高。	Wǒmen liǎ yíyàng gāo.	We're the same height.
+一样	你和你妈妈长得一样。	Nǐ hé nǐ māma zhǎng de yíyàng.	You look just like your mom.
+相同	我们的爱好相同。	Wǒmen de àihào xiāngtóng.	We have the same hobbies.
+相同	这两个字读音相同。	Zhè liǎng ge zì dúyīn xiāngtóng.	These two characters sound the same.
+差	还差五分钟。	Hái chà wǔ fēnzhōng.	There are still five minutes left.
+差	我的汉语还很差。	Wǒ de Hànyǔ hái hěn chà.	My Chinese is still poor.
+刚才	你刚才说什么？	Nǐ gāngcái shuō shénme?	What did you just say?
+刚才	刚才有人找你。	Gāngcái yǒu rén zhǎo nǐ.	Someone was looking for you just now.
+马上	我马上就到。	Wǒ mǎshàng jiù dào.	I'll be there soon.
+马上	电影马上开始了。	Diànyǐng mǎshàng kāishǐ le.	The movie is about to start.
+最近	你最近怎么样？	Nǐ zuìjìn zěnmeyàng?	How have you been lately?
+最近	最近天气很好。	Zuìjìn tiānqì hěn hǎo.	The weather has been nice lately.
+以前	我以前住在北京。	Wǒ yǐqián zhù zài Běijīng.	I used to live in Beijing.
+以前	睡觉以前别喝咖啡。	Shuìjiào yǐqián bié hē kāfēi.	Don't drink coffee before bed.
+以后	以后我想当老师。	Yǐhòu wǒ xiǎng dāng lǎoshī.	In the future I want to be a teacher.
+以后	下课以后去吃饭吧。	Xiàkè yǐhòu qù chīfàn ba.	Let's go eat after class.
+过去	过去的事就别想了。	Guòqù de shì jiù bié xiǎng le.	Let bygones be bygones.
+过去	我们走过去吧。	Wǒmen zǒu guòqu ba.	Let's walk over there.
+终于	我终于找到工作了。	Wǒ zhōngyú zhǎodào gōngzuò le.	I finally found a job.
+终于	考试终于结束了。	Kǎoshì zhōngyú jiéshù le.	The exam is finally over.
+突然	突然下雨了。	Tūrán xià yǔ le.	It suddenly started raining.
+突然	他突然哭了。	Tā tūrán kū le.	He suddenly burst into tears.
+一会儿	请等一会儿。	Qǐng děng yíhuìr.	Please wait a moment.
+一会儿	我一会儿就来。	Wǒ yíhuìr jiù lái.	I'll be there in a moment.
+久	好久不见！	Hǎojiǔ bú jiàn!	Long time no see!
+久	你等了多久？	Nǐ děng le duō jiǔ?	How long did you wait?
+周末	周末你有空吗？	Zhōumò nǐ yǒu kòng ma?	Are you free this weekend?
+周末	周末我常常去爬山。	Zhōumò wǒ chángcháng qù páshān.	I often go hiking on weekends.
+半	现在八点半。	Xiànzài bā diǎn bàn.	It's half past eight.
+半	我学了半年汉语。	Wǒ xué le bàn nián Hànyǔ.	I studied Chinese for half a year.
+刻	现在三点一刻。	Xiànzài sān diǎn yí kè.	It's a quarter past three.
+刻	我差一刻八点到。	Wǒ chà yí kè bā diǎn dào.	I'll arrive at a quarter to eight.
+分	现在十点二十分。	Xiànzài shí diǎn èrshí fēn.	It's ten twenty now.
+分	我考了九十分。	Wǒ kǎo le jiǔshí fēn.	I got ninety points on the exam.
+角	这个五块五角。	Zhège wǔ kuài wǔ jiǎo.	This is five yuan fifty.
+角	桌子的角很硬。	Zhuōzi de jiǎo hěn yìng.	The corner of the desk is hard.
+万	这个城市有一百万人。	Zhège chéngshì yǒu yìbǎi wàn rén.	This city has a million people.
+万	这辆车十万块。	Zhè liàng chē shí wàn kuài.	This car is a hundred thousand yuan.
+米	我每天跑五千米。	Wǒ měi tiān pǎo wǔqiān mǐ.	I run five thousand meters every day.
+米	他一米八。	Tā yì mǐ bā.	He's 1.8 meters tall.
+一共	一共多少人？	Yígòng duōshao rén?	How many people in total?
+一共	我一共买了三本书。	Wǒ yígòng mǎi le sān běn shū.	I bought three books altogether.
+种	你喜欢哪种水果？	Nǐ xǐhuan nǎ zhǒng shuǐguǒ?	What kind of fruit do you like?
+种	这种手机很便宜。	Zhè zhǒng shǒujī hěn piányi.	This kind of phone is cheap.
+位	这位是王老师。	Zhè wèi shì Wáng lǎoshī.	This is Teacher Wang.
+位	请问您几位？	Qǐngwèn nín jǐ wèi?	How many people are in your party?
+段	这段时间我很忙。	Zhè duàn shíjiān wǒ hěn máng.	I've been busy lately.
+段	请读这段话。	Qǐng dú zhè duàn huà.	Please read this paragraph.
+才	我八点才起床。	Wǒ bā diǎn cái qǐchuáng.	I didn't get up until eight.
+才	他才五岁。	Tā cái wǔ suì.	He's only five.
+又	他又迟到了。	Tā yòu chídào le.	He was late again.
+又	今天又下雨了。	Jīntiān yòu xià yǔ le.	It's raining again today.
+更	今天比昨天更冷。	Jīntiān bǐ zuótiān gèng lěng.	Today is even colder than yesterday.
+更	我更喜欢这个。	Wǒ gèng xǐhuan zhège.	I like this one more.
+极	这个菜好吃极了。	Zhège cài hǎochī jí le.	This dish is incredibly tasty.
+极	今天热极了。	Jīntiān rè jí le.	It's extremely hot today.
+几乎	我几乎每天都跑步。	Wǒ jīhū měi tiān dōu pǎobù.	I run almost every day.
+几乎	教室里几乎没有人。	Jiàoshì li jīhū méiyǒu rén.	There's almost nobody in the classroom.
+经常	我经常去那家饭店。	Wǒ jīngcháng qù nà jiā fàndiàn.	I often go to that restaurant.
+经常	他经常迟到。	Tā jīngcháng chídào.	He's often late.
+总是	他总是很忙。	Tā zǒngshì hěn máng.	He's always busy.
+总是	你总是忘记带钥匙。	Nǐ zǒngshì wàngjì dài yàoshi.	You always forget your keys.
+一直	一直往前走。	Yìzhí wǎng qián zǒu.	Go straight ahead.
+一直	我一直在等你。	Wǒ yìzhí zài děng nǐ.	I've been waiting for you the whole time.
+一定	我一定会来的。	Wǒ yídìng huì lái de.	I'll definitely come.
+一定	你一定很累吧。	Nǐ yídìng hěn lèi ba.	You must be tired.
+其实	其实我不喜欢吃鱼。	Qíshí wǒ bù xǐhuan chī yú.	Actually, I don't like fish.
+其实	其实这个问题很简单。	Qíshí zhège wèntí hěn jiǎndān.	Actually, this problem is simple.
+当然	当然可以！	Dāngrán kěyǐ!	Of course!
+当然	我当然记得你。	Wǒ dāngrán jìde nǐ.	Of course I remember you.
+如果	如果明天下雨，我们就不去了。	Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.	If it rains tomorrow, we won't go.
+如果	如果你有时间，来我家吧。	Rúguǒ nǐ yǒu shíjiān, lái wǒ jiā ba.	If you have time, come to my place.
+虽然	虽然很累，但是很快乐。	Suīrán hěn lèi, dànshì hěn kuàilè.	Although I'm tired, I'm happy.
+虽然	虽然下雨了，他还是来了。	Suīrán xià yǔ le, tā háishi lái le.	Although it rained, he still came.
+而且	这个菜便宜，而且好吃。	Zhège cài piányi, érqiě hǎochī.	This dish is cheap and also delicious.
+而且	她很聪明，而且很努力。	Tā hěn cōngming, érqiě hěn nǔlì.	She's smart, and hardworking too.
+或者	你可以坐地铁或者打车。	Nǐ kěyǐ zuò dìtiě huòzhě dǎchē.	You can take the subway or a taxi.
+或者	星期六或者星期天都可以。	Xīngqīliù huòzhě xīngqītiān dōu kěyǐ.	Either Saturday or Sunday is fine.
+还是	你喝茶还是喝咖啡？	Nǐ hē chá háishi hē kāfēi?	Tea or coffee?
+还是	我们还是明天去吧。	Wǒmen háishi míngtiān qù ba.	Let's just go tomorrow.
+然后	先吃饭，然后去看电影。	Xiān chīfàn, ránhòu qù kàn diànyǐng.	First we eat, then we go see a movie.
+然后	我先洗澡，然后睡觉。	Wǒ xiān xǐzǎo, ránhòu shuìjiào.	I take a shower first, then go to bed.
+除了	除了他，大家都来了。	Chúle tā, dàjiā dōu lái le.	Everyone came except him.
+除了	除了汉语，我还会说英语。	Chúle Hànyǔ, wǒ hái huì shuō Yīngyǔ.	Besides Chinese, I can also speak English.
+为了	为了健康，我每天跑步。	Wèile jiànkāng, wǒ měi tiān pǎobù.	I run every day for my health.
+为了	为了去中国，我在学汉语。	Wèile qù Zhōngguó, wǒ zài xué Hànyǔ.	I'm learning Chinese so I can go to China.
+为什么	你为什么不来？	Nǐ wèishénme bù lái?	Why aren't you coming?
+为什么	为什么天是蓝的？	Wèishénme tiān shì lán de?	Why is the sky blue?
+关于	这是一本关于中国历史的书。	Zhè shì yì běn guānyú Zhōngguó lìshǐ de shū.	This is a book about Chinese history.
+关于	关于这件事，我不清楚。	Guānyú zhè jiàn shì, wǒ bù qīngchu.	I'm not sure about this matter.
+根据	根据天气预报，明天下雨。	Gēnjù tiānqì yùbào, míngtiān xià yǔ.	According to the forecast, it will rain tomorrow.
+根据	这个电影是根据小说写的。	Zhège diànyǐng shì gēnjù xiǎoshuō xiě de.	This movie is based on a novel.
+把	请把门关上。	Qǐng bǎ mén guān shang.	Please close the door.
+把	我把作业写完了。	Wǒ bǎ zuòyè xiě wán le.	I've finished my homework.
+被	我的自行车被人骑走了。	Wǒ de zìxíngchē bèi rén qí zǒu le.	Someone rode off on my bike.
+被	蛋糕被弟弟吃了。	Dàngāo bèi dìdi chī le.	The cake was eaten by my little brother.
+跟	我跟你一起去。	Wǒ gēn nǐ yìqǐ qù.	I'll go with you.
+跟	请跟我读。	Qǐng gēn wǒ dú.	Please read after me.
+比较	今天比较冷。	Jīntiān bǐjiào lěng.	It's fairly cold today.
+比较	我比较喜欢吃面条。	Wǒ bǐjiào xǐhuan chī miàntiáo.	I prefer noodles.
+越	雨越下越大。	Yǔ yuè xià yuè dà.	The rain is getting heavier and heavier.
+越	汉语越学越有意思。	Hànyǔ yuè xué yuè yǒu yìsi.	The more you learn Chinese, the more interesting it gets.
+像	你长得很像你爸爸。	Nǐ zhǎng de hěn xiàng nǐ bàba.	You look a lot like your dad.
+像	她笑起来像个孩子。	Tā xiào qǐlai xiàng ge háizi.	She looks like a child when she smiles.
+使	这个消息使我很高兴。	Zhège xiāoxi shǐ wǒ hěn gāoxìng.	This news made me very happy.
+使	运动使人健康。	Yùndòng shǐ rén jiànkāng.	Exercise makes people healthy.
+地	他高兴地笑了。	Tā gāoxìng de xiào le.	He smiled happily.
+地	请慢慢地说。	Qǐng mànmàn de shuō.	Please speak slowly.
+啊	多漂亮啊！	Duō piàoliang a!	How beautiful!
+啊	你是谁啊？	Nǐ shì shéi a?	Who are you?
+多么	今天天气多么好啊！	Jīntiān tiānqì duōme hǎo a!	What lovely weather today!
+多么	你知道我多么想你吗？	Nǐ zhīdào wǒ duōme xiǎng nǐ ma?	Do you know how much I miss you?
+只	我只有一个妹妹。	Wǒ zhǐ yǒu yí ge mèimei.	I have only one younger sister.
+只	我只喝了一杯。	Wǒ zhǐ hē le yì bēi.	I only drank one glass.
+表示	他点头表示同意。	Tā diǎntóu biǎoshì tóngyì.	He nodded to show he agreed.
+表示	我向你表示感谢。	Wǒ xiàng nǐ biǎoshì gǎnxiè.	I'd like to express my thanks to you.
+关系	我们是什么关系？	Wǒmen shì shénme guānxi?	What's our relationship?
+关系	这和你没有关系。	Zhè hé nǐ méiyǒu guānxi.	This has nothing to do with you.
+其他	你还有其他问题吗？	Nǐ hái yǒu qítā wèntí ma?	Do you have any other questions?
+其他	其他人都走了。	Qítā rén dōu zǒu le.	The others have all left.
+自己	我自己做饭。	Wǒ zìjǐ zuò fàn.	I cook for myself.
+自己	你要相信自己。	Nǐ yào xiāngxìn zìjǐ.	You have to believe in yourself.
+主要	我来北京主要是学汉语。	Wǒ lái Běijīng zhǔyào shì xué Hànyǔ.	I came to Beijing mainly to learn Chinese.
+主要	这是主要的问题。	Zhè shì zhǔyào de wèntí.	This is the main problem.
+作用	这个药没有作用。	Zhège yào méiyǒu zuòyòng.	This medicine doesn't work.
+作用	运动对健康有很大的作用。	Yùndòng duì jiànkāng yǒu hěn dà de zuòyòng.	Exercise does a lot for your health.
+一般	我一般七点起床。	Wǒ yìbān qī diǎn qǐchuáng.	I usually get up at seven.
+一般	这个菜一般。	Zhège cài yìbān.	This dish is so-so.
+检查	医生给我检查了身体。	Yīshēng gěi wǒ jiǎnchá le shēntǐ.	The doctor gave me a checkup.
+检查	请检查一下你的作业。	Qǐng jiǎnchá yíxià nǐ de zuòyè.	Please check your homework.
+用	你会用筷子吗？	Nǐ huì yòng kuàizi ma?	Can you use chopsticks?
+用	这个字用汉语怎么说？	Zhège zì yòng Hànyǔ zěnme shuō?	How do you say this in Chinese?
+先	你先走吧。	Nǐ xiān zǒu ba.	You go first.
+先	先洗手再吃饭。	Xiān xǐ shǒu zài chīfàn.	Wash your hands first, then eat.
+祝	祝你生日快乐！	Zhù nǐ shēngrì kuàilè!	Happy birthday to you!
+祝	祝你一路平安！	Zhù nǐ yílù píng'ān!	Have a safe trip!

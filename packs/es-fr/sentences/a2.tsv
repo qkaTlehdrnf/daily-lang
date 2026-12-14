@@ -1,0 +1,331 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+lundi	Lundi, j'ai un cours de français.		Los lunes tengo clase de francés.
+mardi	On se voit mardi ?		¿Quedamos el martes?
+mercredi	Les enfants ne vont pas à l'école mercredi.		Los miércoles los niños no van a la escuela.
+jeudi	Jeudi, il fait beau.		El jueves hace buen tiempo.
+vendredi	J'aime le vendredi.		Me gustan los viernes.
+samedi	On va au cinéma samedi.		El sábado vamos al cine.
+dimanche	Le dimanche, on mange en famille.		Los domingos comemos en familia.
+le lendemain	Je suis revenu le lendemain.		Volví al día siguiente.
+la veille	Il est arrivé la veille de Noël.		Llegó en Nochebuena.
+la fin	À la fin, tout va bien.		Al final, todo va bien.
+janvier	Mon anniversaire est en janvier.		Mi cumpleaños es en enero.
+février	Il fait froid en février.		En febrero hace frío.
+mars	Je pars en mars.		Me voy en marzo.
+avril	Nous sommes en avril.		Estamos en abril.
+mai	Les fleurs sont belles en mai.		En mayo las flores son bonitas.
+juin	Il fait chaud en juin.		En junio hace calor.
+juillet	Le 14 juillet est la fête nationale.		El 14 de julio es la fiesta nacional.
+août	Il fait très chaud en août.		En agosto hace mucho calor.
+septembre	Septembre est un beau mois.		Septiembre es un mes bonito.
+décembre	Il neige en décembre.		En diciembre nieva.
+la couleur	J'aime cette couleur.		Me gusta este color.
+rouge	La pomme est rouge.		La manzana es roja.
+bleu	Il porte un pull bleu.		Lleva un jersey azul.
+jaune	J'aime les fleurs jaunes.		Me gustan las flores amarillas.
+vert	Je bois du thé vert.		Tomo té verde.
+noir	Je bois mon café noir.		Tomo el café solo.
+blanc	Il a une chemise blanche et un pantalon blanc.		Lleva una camisa blanca y un pantalón blanco.
+gris	J'ai un chat gris.		Tengo un gato gris.
+rose	Ma chambre est rose.		Mi habitación es rosa.
+marron	Il porte des chaussures marron.		Lleva zapatos marrones.
+les vêtements	Mes vêtements sont sales.		Mi ropa está sucia.
+la chemise	Il repasse sa chemise.		Plancha su camisa.
+le pantalon	Je porte un pantalon noir.		Llevo un pantalón negro.
+la robe	J'adore ta robe.		Me encanta tu vestido.
+la jupe	J'ai acheté une jupe.		Me he comprado una falda.
+les chaussures	Enlève tes chaussures, s'il te plaît.		Quítate los zapatos, por favor.
+le chapeau	Ce chapeau est joli.		Este sombrero es bonito.
+le manteau	Mon manteau est chaud.		Mi abrigo es calentito.
+le pull	Je mets un pull.		Me pongo un jersey.
+les chaussettes	J'ai des chaussettes rouges.		Tengo calcetines rojos.
+la chambre	La chambre a une grande fenêtre.		La habitación tiene una ventana grande.
+la cuisine	J'aime la cuisine française.		Me gusta la cocina francesa.
+la salle de bains	Je suis dans la salle de bains.		Estoy en el baño.
+le salon	Le salon est grand.		El salón es grande.
+la porte	Quelqu'un frappe à la porte.		Alguien llama a la puerta.
+la fenêtre	Il regarde par la fenêtre.		Mira por la ventana.
+la table	On met la table.		Ponemos la mesa.
+la chaise	Cette chaise est confortable.		Esta silla es cómoda.
+le lit	Le lit est très grand.		La cama es muy grande.
+le jardin	Les enfants jouent dans le jardin.		Los niños juegan en el jardín.
+le fromage	La France a beaucoup de fromages, et ce fromage est bon.		Francia tiene muchos quesos, y este queso es bueno.
+le beurre	Il n'y a plus de beurre.		No queda mantequilla.
+l'œuf	Cet œuf est frais.		Este huevo es fresco.
+le lait	Le lait est dans le frigo.		La leche está en la nevera.
+le sucre	Sans sucre, merci.		Sin azúcar, gracias.
+le sel	Il y a trop de sel.		Tiene demasiada sal.
+le poulet	Le poulet est délicieux.		El pollo está delicioso.
+les légumes	J'achète des légumes au marché.		Compro verduras en el mercado.
+le fruit	Ce fruit est sucré.		Esta fruta es dulce.
+la soupe	Je fais une soupe de légumes.		Hago sopa de verduras.
+le petit-déjeuner	Je prends un café au petit-déjeuner.		En el desayuno tomo un café.
+le déjeuner	On prend le déjeuner ensemble ?		¿Comemos juntos?
+le dîner	Tu restes pour le dîner ?		¿Te quedas a cenar?
+délicieux	Merci, c'était délicieux.		Gracias, estaba delicioso.
+la faim	Tu as faim ?		¿Tienes hambre?
+la soif	Il fait chaud, j'ai très soif.		Hace calor, tengo mucha sed.
+cuisiner	Il cuisine pour sa famille.		Cocina para su familia.
+le repas	Le repas est prêt.		La comida está lista.
+l'addition	Je paie l'addition.		Pago la cuenta.
+le gâteau	Ce gâteau au chocolat est bon.		Este pastel de chocolate está bueno.
+le chien	Le chien aboie.		El perro ladra.
+le chat	J'ai deux chats, et ce chat est le plus petit.		Tengo dos gatos, y este gato es el más pequeño.
+l'oiseau	Il y a un oiseau dans l'arbre.		Hay un pájaro en el árbol.
+le cheval	Le cheval court vite.		El caballo corre rápido.
+la vache	Il y a une vache dans le champ.		Hay una vaca en el prado.
+le cochon	Le fermier a un cochon.		El granjero tiene un cerdo.
+le lapin	Ma fille a un lapin.		Mi hija tiene un conejo.
+le poisson rouge	Le poisson rouge nage.		El pez de colores nada.
+l'animal	Cet animal est dangereux.		Este animal es peligroso.
+la souris	Il y a une souris dans la cuisine.		Hay un ratón en la cocina.
+l'arbre	On mange sous l'arbre.		Comemos bajo el árbol.
+la fleur	Cette fleur sent bon.		Esta flor huele bien.
+la montagne	La montagne est belle en hiver.		La montaña es bonita en invierno.
+la mer	La mer est calme aujourd'hui.		Hoy el mar está tranquilo.
+la rivière	On pêche dans la rivière.		Pescamos en el río.
+le lac	On fait du bateau sur le lac.		Vamos en barca por el lago.
+la plage	La plage est pleine de monde.		La playa está llena de gente.
+le ciel	Regarde le ciel !		¡Mira el cielo!
+l'étoile	Cette étoile brille.		Esta estrella brilla.
+la lune	On regarde la lune.		Miramos la luna.
+la rue	La rue est calme.		La calle es tranquila.
+le pont	Ce pont est très vieux.		Este puente es muy antiguo.
+le parc	Le parc est fermé la nuit.		El parque cierra por la noche.
+la banque	Je vais à la banque.		Voy al banco.
+la bibliothèque	La bibliothèque est silencieuse.		La biblioteca es tranquila.
+le musée	On visite le musée du Louvre.		Visitamos el Louvre.
+l'église	Il y a une église sur la place.		En la plaza hay una iglesia.
+la poste	La poste est fermée.		Correos está cerrado.
+la pharmacie	La pharmacie est à côté.		La farmacia está al lado.
+le marché	Le marché est très animé.		El mercado está muy animado.
+près de	Le café est près de l'école.		La cafetería está cerca de la escuela.
+à côté de	Assieds-toi à côté de moi.		Siéntate a mi lado.
+devant	La voiture est devant la maison.		El coche está delante de la casa.
+derrière	Il se cache derrière la porte.		Se esconde detrás de la puerta.
+sur	Le chat dort sur le canapé.		El gato duerme en el sofá.
+sous	On marche sous la pluie.		Paseamos bajo la lluvia.
+dans	Il est dans sa chambre.		Está en su habitación.
+entre	Entre nous, c'est un secret.		Entre nosotros, es un secreto.
+en face de	Il habite en face de chez moi.		Vive enfrente de mí.
+tout droit	C'est tout droit, puis à gauche.		Es todo recto y luego a la izquierda.
+le métro	Le métro est rapide.		El metro es rápido.
+le vélo	Mon vélo est cassé.		Mi bicicleta está rota.
+le taxi	Le taxi est cher.		Los taxis son caros.
+le bateau	Le bateau part à midi.		El barco sale a las doce.
+la station	Je descends à la prochaine station.		Me bajo en la próxima estación.
+l'aéroport	L'aéroport est loin de la ville.		El aeropuerto está lejos de la ciudad.
+conduire	Il conduit trop vite.		Conduce demasiado rápido.
+prendre	Tu peux prendre mon parapluie.		Puedes coger mi paraguas.
+le retard	Désolé pour le retard.		Perdón por el retraso.
+la valise	Je fais ma valise.		Hago la maleta.
+le voyage	Le voyage était long.		El viaje fue largo.
+les vacances	Où vas-tu pendant les vacances ?		¿Adónde vas de vacaciones?
+le passeport	Montrez votre passeport, s'il vous plaît.		Enseñe su pasaporte, por favor.
+la carte	Je paie par carte.		Pago con tarjeta.
+la réservation	Je voudrais faire une réservation.		Quisiera hacer una reserva.
+le touriste	Je suis touriste ici.		Aquí soy turista.
+visiter	On visite le château.		Visitamos el castillo.
+l'étranger	Il part à l'étranger.		Se va al extranjero.
+la chambre d'hôtel	J'ai réservé une chambre d'hôtel.		He reservado una habitación de hotel.
+le souvenir	C'est un bon souvenir.		Es un bonito recuerdo.
+le corps	J'ai mal partout dans le corps.		Me duele todo el cuerpo.
+le visage	Lave-toi le visage.		Lávate la cara.
+le nez	Il a un grand nez.		Tiene la nariz grande.
+la bouche	Ne parle pas la bouche pleine.		No hables con la boca llena.
+l'oreille	Il a une oreille rouge.		Tiene una oreja roja.
+les cheveux	Je me lave les cheveux.		Me lavo el pelo.
+le bras	Il a un bras cassé.		Tiene un brazo roto.
+la jambe	Elle a de longues jambes, et sa jambe gauche est blessée.		Tiene las piernas largas, y se ha hecho daño en la pierna izquierda.
+le dos	Couche-toi sur le dos.		Túmbate boca arriba.
+le ventre	Mon ventre gargouille.		Me suenan las tripas.
+la fièvre	La fièvre est tombée.		Ha bajado la fiebre.
+le rhume	Ce rhume dure longtemps.		Este resfriado dura mucho.
+avoir mal	Tu as mal où ?		¿Dónde te duele?
+la pharmacienne	Demande à la pharmacienne.		Pregunta a la farmacéutica.
+le dentiste	Le dentiste est très doux.		El dentista es muy delicado.
+la douleur	J'ai une douleur au genou.		Tengo dolor de rodilla.
+se reposer	Je me repose le dimanche.		Los domingos descanso.
+guérir	Ce médicament aide à guérir.		Este medicamento ayuda a curarse.
+l'ordonnance	Il faut une ordonnance.		Hace falta receta.
+la toux	Ce sirop est pour la toux.		Este jarabe es para la tos.
+le métier	C'est un beau métier.		Es una profesión estupenda.
+l'infirmière	L'infirmière est très gentille.		La enfermera es muy simpática.
+le cuisinier	Mon père est cuisinier.		Mi padre es cocinero.
+le policier	Demande au policier.		Pregunta al policía.
+le chauffeur	Il est chauffeur de taxi.		Es taxista.
+l'ingénieur	L'ingénieur travaille sur un projet.		El ingeniero trabaja en un proyecto.
+l'avocat	L'avocat parle au juge.		El abogado habla con el juez.
+le vendeur	Je demande au vendeur.		Pregunto al dependiente.
+le serveur	Il travaille comme serveur.		Trabaja de camarero.
+l'agriculteur	Mon grand-père était agriculteur.		Mi abuelo era agricultor.
+la classe	On est dans la même classe.		Estamos en la misma clase.
+l'élève	L'élève lève la main.		El alumno levanta la mano.
+les devoirs	Fais tes devoirs !		¡Haz los deberes!
+l'examen	J'ai réussi mon examen.		He aprobado el examen.
+la question	C'est une bonne question.		Es una buena pregunta.
+la réponse	Je n'ai pas de réponse.		No tengo respuesta.
+le mot	Écris un mot.		Escribe una palabra.
+la phrase	La phrase est trop longue.		La frase es demasiado larga.
+la langue	Le français est une belle langue.		El francés es un idioma bonito.
+l'université	L'université est grande.		La universidad es grande.
+ouvrir	Le magasin va ouvrir.		La tienda abre enseguida.
+fermer	La banque va fermer.		El banco cierra enseguida.
+s'asseoir	Je veux m'asseoir.		Quisiera sentarme.
+marcher	On marche jusqu'à la gare.		Vamos andando a la estación.
+courir	Il faut courir pour le bus.		Hay que correr para coger el autobús.
+attendre	Attends-moi !		¡Espérame!
+aider	Il aide sa mère.		Ayuda a su madre.
+donner	Je donne un livre à mon ami.		Le doy un libro a mi amigo.
+savoir	Tu sais nager ?		¿Sabes nadar?
+connaître	Tu connais Marie ?		¿Conoces a Marie?
+penser	Qu'est-ce que tu penses ?		¿Qué piensas?
+comprendre	Tu comprends le français ?		¿Entiendes francés?
+se souvenir	Tu te souviens de son nom ?		¿Te acuerdas de su nombre?
+oublier	N'oublie pas ton parapluie.		No te olvides el paraguas.
+apprendre	On apprend beaucoup ici.		Aquí se aprende mucho.
+enseigner	J'aime enseigner.		Me gusta enseñar.
+demander	Demande à ton père.		Pregúntale a tu padre.
+répondre	Il ne répond pas au téléphone.		No contesta al teléfono.
+dire	Je vais te dire un secret.		Te cuento un secreto.
+expliquer	Le professeur explique la leçon.		El profesor explica la lección.
+vendre	Ils vendent des fruits.		Venden fruta.
+payer	On peut payer par carte ?		¿Se puede pagar con tarjeta?
+chercher	Il cherche un travail.		Busca trabajo.
+trouver	Je trouve ce film génial.		Esta película me parece genial.
+perdre	Ne perds pas ton billet.		No pierdas el billete.
+porter	Je porte ton sac.		Te llevo el bolso.
+mettre	Je mets le lait au frigo.		Pongo la leche en la nevera.
+laver	Lave tes mains.		Lávate las manos.
+envoyer	Envoie-moi une photo.		Envíame una foto.
+recevoir	Je reçois beaucoup d'e-mails.		Recibo muchos correos.
+commencer	Je commence le travail à neuf heures.		Empiezo a trabajar a las nueve.
+finir	Le cours finit à midi.		La clase termina a las doce.
+arriver	Le train arrive à quai.		El tren llega al andén.
+partir	Le bus est déjà parti.		El autobús ya se ha ido.
+rentrer	À quelle heure tu rentres ?		¿A qué hora vuelves a casa?
+sortir	Il sort de la maison.		Sale de casa.
+rester	Reste ici !		¡Quédate aquí!
+se lever	Lève-toi, il est tard !		¡Levántate, es tarde!
+se coucher	Les enfants se couchent tôt.		Los niños se acuestan temprano.
+se laver	Va te laver les mains.		Ve a lavarte las manos.
+triste	C'est une histoire triste.		Es una historia triste.
+content	Il est content de son travail.		Está contento con su trabajo.
+en colère	Ne sois pas en colère.		No te enfades.
+la peur	N'aie pas peur.		No tengas miedo.
+inquiet	Ne sois pas inquiet.		No te preocupes.
+surpris	Il a l'air surpris.		Parece sorprendido.
+fier	Il est fier de son fils.		Está orgulloso de su hijo.
+seul	Il vit seul.		Vive solo.
+amoureux	Je suis tombé amoureux.		Me he enamorado.
+calme	La ville est calme la nuit.		La ciudad está tranquila por la noche.
+beau	C'est un beau garçon.		Es un chico guapo.
+joli	C'est un joli nom.		Es un nombre bonito.
+gentil	Mon voisin est gentil.		Mi vecino es amable.
+jeune	Mon professeur est jeune.		Mi profesor es joven.
+mince	Il est devenu mince.		Ha adelgazado.
+gros	J'ai un gros problème.		Tengo un gran problema.
+drôle	Tu es drôle !		¡Eres gracioso!
+intelligent	C'est un chien intelligent.		Es un perro inteligente.
+timide	Ne sois pas timide.		No seas tímido.
+sympa	C'est un café sympa.		Es una cafetería agradable.
+long	C'est un long voyage.		Es un viaje largo.
+court	J'ai les cheveux courts, et un nom court.		Tengo el pelo corto y un nombre corto.
+lourd	Le repas était lourd.		La comida fue pesada.
+léger	Je prends un repas léger.		Tomo una comida ligera.
+facile	Ce n'est pas facile.		No es fácil.
+difficile	C'est une question difficile.		Es una pregunta difícil.
+rapide	C'est un repas rapide.		Es una comida rápida.
+lent	La tortue est lente, le bus est lent.		La tortuga es lenta, el autobús es lento.
+plein	Le bus est plein.		El autobús está lleno.
+vide	Le frigo est vide.		La nevera está vacía.
+propre	J'ai les mains propres.		Tengo las manos limpias.
+sale	La rue est sale.		La calle está sucia.
+ouvert	La porte est ouverte, le café est ouvert.		La puerta está abierta, la cafetería está abierta.
+fermé	Le restaurant est fermé.		El restaurante está cerrado.
+libre	Cette place est libre ?		¿Está libre este asiento?
+occupé	Les toilettes sont occupées, la ligne est occupée.		El baño está ocupado, la línea está ocupada.
+important	J'ai un rendez-vous important.		Tengo una cita importante.
+possible	Viens dès que possible.		Ven lo antes posible.
+prêt	Le dîner est prêt.		La cena está lista.
+même	C'est la même chose.		Es lo mismo.
+toujours	Je t'aimerai toujours.		Te querré siempre.
+souvent	Il pleut souvent ici.		Aquí llueve a menudo.
+parfois	Il est parfois triste.		A veces está triste.
+jamais	Il n'est jamais venu.		Nunca vino.
+déjà	Tu pars déjà ?		¿Ya te vas?
+encore	Encore une fois !		¡Otra vez!
+bientôt	Il arrive bientôt.		Llega pronto.
+tôt	Il est trop tôt.		Es demasiado temprano.
+tard	Je rentre tard ce soir.		Esta noche vuelvo tarde.
+après	On se voit après ?		¿Hasta luego?
+avant	Je suis arrivé avant toi.		Llegué antes que tú.
+pendant	Pendant les vacances, je lis.		En vacaciones leo.
+l'heure	Le film dure une heure.		La película dura una hora.
+la minute	Le bus arrive dans dix minutes, chaque minute compte.		El autobús llega en diez minutos, cada minuto cuenta.
+midi	Il est midi.		Es mediodía.
+minuit	Je me couche après minuit.		Me acuesto después de medianoche.
+la nuit	Il a plu toute la nuit.		Llovió toda la noche.
+l'après-midi	Bon après-midi !		¡Buena tarde!
+la date	On fixe une date.		Fijamos una fecha.
+l'anniversaire	C'est mon anniversaire demain.		Mañana es mi cumpleaños.
+onze	Le bus onze arrive.		Llega el autobús número once.
+douze	Douze œufs, s'il vous plaît.		Doce huevos, por favor.
+vingt	Ça coûte vingt euros.		Cuesta veinte euros.
+trente	Le mois a trente jours.		El mes tiene treinta días.
+cent	Ça coûte cent euros.		Cuesta cien euros.
+mille	Il y a mille livres ici.		Aquí hay mil libros.
+premier	Le premier train part à six heures.		El primer tren sale a las seis.
+dernier	Le mois dernier, j'étais malade.		El mes pasado estuve enfermo.
+la moitié	La moitié des élèves est absente.		Falta la mitad de los alumnos.
+l'euro	Un euro, s'il vous plaît.		Un euro, por favor.
+le prix	Le prix est trop élevé.		El precio es demasiado alto.
+la taille	Cette taille est trop petite.		Esta talla es demasiado pequeña.
+le client	Il y a beaucoup de clients.		Hay muchos clientes.
+les soldes	J'achète pendant les soldes.		Compro en rebajas.
+le sac	Tu veux un sac ?		¿Quiere una bolsa?
+le cadeau	Merci pour le cadeau.		Gracias por el regalo.
+la monnaie	Gardez la monnaie.		Quédese con el cambio.
+le ticket de caisse	Garde le ticket de caisse.		Guarde el tique.
+essayer	Essaie encore !		¡Inténtalo otra vez!
+coûter	Ce livre coûte dix euros.		Este libro cuesta diez euros.
+le loisir	La lecture est mon loisir préféré.		La lectura es mi afición favorita.
+la lecture	La lecture est importante.		La lectura es importante.
+nager	Tu sais nager ?		¿Sabes nadar?
+danser	Elle danse très bien.		Baila muy bien.
+chanter	Il chante sous la douche.		Canta en la ducha.
+la chanson	Cette chanson est triste.		Esta canción es triste.
+dessiner	Je dessine un chat.		Dibujo un gato.
+la photo	Montre-moi la photo.		Enséñame la foto.
+le jeu	On joue à un jeu ?		¿Jugamos a un juego?
+le football	Le football est populaire en France.		El fútbol es popular en Francia.
+le travail	J'ai beaucoup de travail.		Tengo mucho trabajo.
+le bureau	Mon bureau est en désordre.		Mi escritorio está desordenado.
+la réunion	La réunion est finie.		La reunión ha terminado.
+le ménage	Le ménage prend du temps.		Limpiar lleva tiempo.
+la douche	La douche est froide.		La ducha está fría.
+les courses	Les courses sont lourdes.		La compra pesa.
+la clé	J'ai perdu ma clé.		He perdido la llave.
+le parapluie	J'ai oublié mon parapluie.		Me he olvidado el paraguas.
+les lunettes	Où sont mes lunettes ?		¿Dónde están mis gafas?
+le portefeuille	J'ai trouvé un portefeuille.		He encontrado una cartera.
+le message	Laisse-moi un message.		Déjame un mensaje.
+la lettre	La lettre est arrivée.		Ha llegado la carta.
+le numéro	J'ai changé de numéro.		He cambiado de número.
+l'adresse	Écris ton adresse ici.		Escribe tu dirección aquí.
+appeler	Appelle un taxi.		Llama a un taxi.
+les nouvelles	Tu as des nouvelles de Paul ?		¿Sabes algo de Paul?
+l'histoire	J'aime l'histoire de France.		Me gusta la historia de Francia.
+l'idée	Je n'ai aucune idée.		No tengo ni idea.
+le problème	J'ai un problème avec mon téléphone.		Tengo un problema con el móvil.
+l'erreur	J'ai fait une erreur.		He cometido un error.
+la fête	C'est la fête de la musique.		Es la Fiesta de la Música.
+inviter	Elle invite ses amis.		Invita a sus amigos.
+le rendez-vous	On se donne rendez-vous à midi.		Quedamos a las doce.
+le cinéma	Le cinéma est plein.		El cine está lleno.
+le concert	J'ai des billets pour le concert.		Tengo entradas para el concierto.
+la promenade	La promenade au bord de la mer.		Un paseo junto al mar.
+s'amuser	Les enfants s'amusent dans le parc.		Los niños se divierten en el parque.
+le pique-nique	Le pique-nique était super.		El pícnic fue genial.
+le cirque	On va au cirque dimanche.		El domingo vamos al circo.
+le spectacle	Le spectacle commence bientôt.		El espectáculo empieza enseguida.

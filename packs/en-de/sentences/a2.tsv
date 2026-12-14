@@ -1,0 +1,328 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+der Montag	Der Montag ist immer lang.		Monday is always long.
+der Dienstag	Der Dienstag ist frei.		Tuesday is free.
+der Mittwoch	Der Mittwoch ist die Mitte der Woche.		Wednesday is the middle of the week.
+der Donnerstag	Der Donnerstag ist mein Lieblingstag.		Thursday is my favorite day.
+der Freitag	Endlich ist Freitag!		Finally it's Friday!
+der Samstag	Der Markt ist am Samstag.		The market is on Saturday.
+der Sonntag	Am Sonntag sind die Läden zu, der Sonntag ist ruhig.		On Sunday the shops are closed; Sunday is quiet.
+der Vormittag	Der Vormittag war ruhig.		The morning was quiet.
+der Nachmittag	Der Nachmittag ist sonnig.		The afternoon is sunny.
+der Mittag	Es ist schon Mittag.		It's already noon.
+der Januar	Mein Geburtstag ist im Januar.		My birthday is in January.
+der Februar	Im Februar schneit es oft.		It often snows in February.
+der März	Ich fahre im März nach Berlin.		I'm going to Berlin in March.
+der April	Der April ist launisch.		April is unpredictable.
+der Mai	Der erste Mai ist ein Feiertag.		May 1st is a holiday.
+der Juni	Die Schule endet im Juni.		School ends in June.
+der Juli	Der Juli ist heiß.		July is hot.
+der August	Der August war sehr heiß.		August was very hot.
+der September	Der September ist schön.		September is lovely.
+der Dezember	Im Dezember schneit es.		It snows in December.
+die Farbe	Die Farbe gefällt mir.		I like this color.
+rot	Ich mag rot.		I like red.
+blau	Mein Auto ist blau.		My car is blue.
+gelb	Die Blume ist gelb.		The flower is yellow.
+grün	Die Ampel ist grün.		The light is green.
+schwarz	Ich trinke den Kaffee schwarz.		I drink my coffee black.
+weiß	Die Wand ist weiß.		The wall is white.
+grau	Mein Opa hat graue Haare, sein Bart ist grau.		My grandpa has gray hair; his beard is gray.
+braun	Meine Augen sind braun.		My eyes are brown.
+rosa	Sie mag rosa.		She likes pink.
+die Kleidung	Die Kleidung ist teuer.		The clothes are expensive.
+das Hemd	Er bügelt sein Hemd.		He irons his shirt.
+die Hose	Ich trage eine schwarze Hose.		I'm wearing black trousers.
+das Kleid	Sie trägt ein rotes Kleid.		She's wearing a red dress.
+der Rock	Ich kaufe einen Rock.		I'm buying a skirt.
+die Schuhe	Zieh die Schuhe aus.		Take off your shoes.
+der Hut	Er trägt einen Hut.		He's wearing a hat.
+der Mantel	Der Mantel ist warm.		The coat is warm.
+der Pullover	Ich ziehe einen Pullover an.		I put on a sweater.
+die Socken	Die Socken sind warm.		The socks are warm.
+das Zimmer	Das Zimmer hat ein großes Fenster.		The room has a big window.
+die Küche	Die Küche ist sauber.		The kitchen is clean.
+das Bad	Ich bin im Bad.		I'm in the bathroom.
+das Wohnzimmer	Das Wohnzimmer ist groß.		The living room is big.
+die Tür	Jemand klopft an die Tür.		Someone is knocking at the door.
+das Fenster	Er schaut aus dem Fenster.		He looks out of the window.
+der Tisch	Der Tisch ist rund.		The table is round.
+der Stuhl	Der Stuhl ist bequem.		The chair is comfortable.
+das Bett	Das Bett ist sehr groß.		The bed is very big.
+der Garten	Die Kinder spielen im Garten.		The children play in the garden.
+der Käse	Der Käse ist alt.		The cheese is old.
+die Butter	Die Butter ist im Kühlschrank.		The butter is in the fridge.
+das Ei	Das Ei ist frisch.		The egg is fresh.
+die Milch	Die Milch ist kalt.		The milk is cold.
+der Zucker	Ohne Zucker, bitte.		No sugar, please.
+das Salz	Es ist zu viel Salz drin.		There's too much salt in it.
+das Hähnchen	Das Hähnchen schmeckt gut.		The chicken tastes good.
+das Gemüse	Ich kaufe Gemüse auf dem Markt.		I buy vegetables at the market.
+das Obst	Das Obst ist süß.		The fruit is sweet.
+die Suppe	Ich koche eine Suppe.		I'm making soup.
+das Frühstück	Zum Frühstück trinke ich Tee.		I drink tea at breakfast.
+das Mittagessen	Was gibt es zum Mittagessen?		What's for lunch?
+das Abendessen	Bleibst du zum Abendessen?		Are you staying for dinner?
+lecker	Das war sehr lecker!		That was really delicious!
+der Hunger	Hast du Hunger?		Are you hungry?
+der Durst	Es ist heiß, ich habe großen Durst.		It's hot, I'm really thirsty.
+kochen	Er kocht für die Familie.		He cooks for the family.
+die Mahlzeit	Ich esse drei Mahlzeiten am Tag, und jede Mahlzeit ist klein.		I eat three meals a day, and each meal is small.
+die Rechnung	Ich zahle die Rechnung.		I'll pay the bill.
+der Kuchen	Möchtest du Kuchen?		Would you like some cake?
+der Hund	Der Hund bellt.		The dog is barking.
+die Katze	Ich habe eine Katze.		I have a cat.
+der Vogel	Ein Vogel sitzt auf dem Baum.		A bird is sitting in the tree.
+das Pferd	Sie reitet ein Pferd.		She rides a horse.
+die Kuh	Die Kuh steht auf der Wiese.		The cow is standing in the meadow.
+das Schwein	Der Bauer hat ein Schwein.		The farmer has a pig.
+der Hase	Der Hase ist schnell.		The hare is fast.
+die Maus	Eine Maus ist in der Küche.		There's a mouse in the kitchen.
+das Tier	Das Tier ist gefährlich.		The animal is dangerous.
+der Bär	Im Wald lebt ein Bär.		A bear lives in the forest.
+der Baum	Wir sitzen unter dem Baum.		We sit under the tree.
+die Blume	Die Blume riecht gut.		The flower smells nice.
+der Berg	Der Berg ist im Winter schön.		The mountain is beautiful in winter.
+das Meer	Das Meer ist ruhig.		The sea is calm.
+der Fluss	Der Rhein ist ein langer Fluss.		The Rhine is a long river.
+der See	Wir schwimmen im See.		We swim in the lake.
+der Strand	Der Strand ist voll.		The beach is crowded.
+der Himmel	Schau in den Himmel!		Look at the sky!
+der Stern	Der Stern leuchtet.		The star is shining.
+der Mond	Wir schauen den Mond an.		We look at the moon.
+die Straße	Die Straße ist ruhig.		The street is quiet.
+die Brücke	Die Brücke ist alt.		The bridge is old.
+der Park	Der Park ist schön.		The park is beautiful.
+die Bank	Wir sitzen auf einer Bank.		We sit on a bench.
+die Bibliothek	Die Bibliothek ist ruhig.		The library is quiet.
+das Museum	Wir besuchen das Museum.		We visit the museum.
+die Kirche	Am Sonntag gehen wir in die Kirche.		We go to church on Sundays.
+die Post	Die Post ist geschlossen.		The post office is closed.
+die Apotheke	Die Apotheke ist nebenan.		The pharmacy is next door.
+der Markt	Der Markt ist am Samstag.		The market is on Saturday.
+neben	Setz dich neben mich.		Sit next to me.
+vor	Das Auto steht vor dem Haus.		The car is in front of the house.
+hinter	Er steht hinter der Tür.		He's standing behind the door.
+auf	Die Katze schläft auf dem Sofa.		The cat is sleeping on the sofa.
+unter	Unter dem Bett ist Staub.		There's dust under the bed.
+in	Er ist in seinem Zimmer.		He's in his room.
+zwischen	Zwischen uns ist alles gut.		Everything's fine between us.
+gegenüber	Er wohnt gegenüber.		He lives across the street.
+geradeaus	Fahr geradeaus und dann links.		Drive straight ahead and then left.
+nah	Die Schule ist ganz nah.		The school is very close.
+die U-Bahn	Die U-Bahn ist schnell.		The subway is fast.
+das Fahrrad	Mein Fahrrad ist kaputt.		My bike is broken.
+das Taxi	Das Taxi ist teuer.		Taxis are expensive.
+das Schiff	Das Schiff ist groß.		The ship is big.
+die Haltestelle	Ich steige an der nächsten Haltestelle aus.		I get off at the next stop.
+der Flughafen	Der Flughafen ist weit weg.		The airport is far away.
+fahren	Er fährt zu schnell.		He drives too fast.
+nehmen	Nimm meinen Schirm.		Take my umbrella.
+die Verspätung	Entschuldigung für die Verspätung.		Sorry for being late.
+der Koffer	Ich packe den Koffer.		I'm packing the suitcase.
+die Reise	Die Reise war lang.		The trip was long.
+der Urlaub	Wohin fährst du im Urlaub?		Where are you going on vacation?
+der Pass	Zeigen Sie bitte Ihren Pass.		Please show your passport.
+die Karte	Ich zahle mit Karte.		I'll pay by card.
+die Reservierung	Die Reservierung ist für zwei Personen.		The reservation is for two people.
+der Tourist	Ich bin Tourist.		I'm a tourist.
+besuchen	Wir besuchen Berlin.		We're visiting Berlin.
+das Ausland	Er fährt ins Ausland.		He's going abroad.
+das Andenken	Das Andenken ist aus Holz.		The souvenir is made of wood.
+die Sehenswürdigkeit	Wir sehen jede Sehenswürdigkeit.		We see every sight.
+der Körper	Mein Körper ist müde.		My body is tired.
+das Gesicht	Wasch dir das Gesicht.		Wash your face.
+die Nase	Er hat eine große Nase.		He has a big nose.
+der Mund	Sprich nicht mit vollem Mund.		Don't talk with your mouth full.
+das Ohr	Er hat rote Ohren, ein Ohr ist kalt.		His ears are red; one ear is cold.
+die Haare	Ich wasche mir die Haare.		I wash my hair.
+der Arm	Er hat einen gebrochenen Arm.		He has a broken arm.
+das Bein	Sie hat lange Beine, das linke Bein ist verletzt.		She has long legs; her left leg is injured.
+der Rücken	Leg dich auf den Rücken.		Lie on your back.
+der Bauch	Der Bauch ist voll.		My stomach is full.
+das Fieber	Das Fieber ist weg.		The fever is gone.
+die Erkältung	Die Erkältung dauert lange.		The cold is lasting a long time.
+wehtun	Das wird nicht wehtun.		This won't hurt.
+die Schmerzen	Die Schmerzen sind stark.		The pain is severe.
+der Zahnarzt	Der Zahnarzt ist nett.		The dentist is nice.
+der Husten	Der Husten ist schlimm.		The cough is bad.
+sich ausruhen	Ich will mich ausruhen.		I want to rest.
+die Tablette	Die Tablette hilft.		The pill helps.
+das Rezept	Das Rezept ist von meiner Oma.		The recipe is from my grandma.
+die Gesundheit	Gesundheit! Die Gesundheit geht vor.		Bless you! Health comes first.
+der Beruf	Das ist ein schöner Beruf.		It's a great profession.
+die Krankenschwester	Die Krankenschwester ist nett.		The nurse is nice.
+der Koch	Mein Vater ist Koch.		My father is a cook.
+der Polizist	Frag den Polizisten. Der Polizist weiß es.		Ask the police officer. He knows.
+der Fahrer	Er ist Busfahrer. Der Fahrer ist müde.		He's a bus driver. The driver is tired.
+der Ingenieur	Der Ingenieur baut eine Brücke.		The engineer is building a bridge.
+der Anwalt	Der Anwalt spricht mit dem Richter.		The lawyer is talking to the judge.
+der Verkäufer	Ich frage den Verkäufer.		I ask the salesperson.
+der Kellner	Er arbeitet als Kellner.		He works as a waiter.
+der Bauer	Mein Opa war Bauer.		My grandpa was a farmer.
+die Klasse	Wir sind in derselben Klasse.		We're in the same class.
+der Schüler	Der Schüler hebt die Hand.		The pupil raises his hand.
+die Hausaufgaben	Mach deine Hausaufgaben!		Do your homework!
+die Prüfung	Ich habe die Prüfung bestanden.		I passed the exam.
+die Frage	Das ist eine gute Frage.		That's a good question.
+die Antwort	Ich weiß die Antwort nicht.		I don't know the answer.
+das Wort	Schreib ein Wort.		Write a word.
+der Satz	Der Satz ist zu lang.		The sentence is too long.
+die Sprache	Welche Sprache sprichst du?		What language do you speak?
+die Universität	Die Universität ist groß.		The university is big.
+öffnen	Der Laden wird gleich öffnen.		The shop will open soon.
+schließen	Die Bank wird bald schließen.		The bank will close soon.
+sitzen	Wo sitzt du?		Where are you sitting?
+laufen	Wir laufen zum Bahnhof.		We walk to the station.
+warten	Warte auf mich!		Wait for me!
+helfen	Er hilft seiner Mutter.		He helps his mother.
+geben	Ich gebe dir das Buch.		I'll give you the book.
+wissen	Weißt du, wo er wohnt?		Do you know where he lives?
+kennen	Kennst du Anna?		Do you know Anna?
+denken	Was denkst du?		What do you think?
+verstehen	Verstehst du Deutsch?		Do you understand German?
+sich erinnern	Erinnerst du dich an mich?		Do you remember me?
+vergessen	Vergiss den Schirm nicht.		Don't forget the umbrella.
+unterrichten	Ich unterrichte gern.		I like teaching.
+fragen	Frag deinen Vater.		Ask your father.
+antworten	Er antwortet nicht.		He doesn't answer.
+sagen	Ich sage die Wahrheit.		I'm telling the truth.
+erklären	Der Lehrer erklärt die Regel.		The teacher explains the rule.
+zeigen	Ich zeige dir den Weg.		I'll show you the way.
+erzählen	Er erzählt einen Witz.		He tells a joke.
+verkaufen	Sie verkaufen Obst.		They sell fruit.
+bezahlen	Kann ich mit Karte bezahlen?		Can I pay by card?
+suchen	Er sucht eine Arbeit.		He's looking for work.
+finden	Wie findest du den Film?		What do you think of the movie?
+verlieren	Verlier dein Ticket nicht.		Don't lose your ticket.
+tragen	Ich trage deine Tasche.		I'll carry your bag.
+legen	Ich lege die Milch in den Kühlschrank.		I put the milk in the fridge.
+waschen	Wasch dir die Hände.		Wash your hands.
+schicken	Schick mir ein Foto.		Send me a photo.
+bekommen	Ich bekomme viele E-Mails.		I get a lot of emails.
+anfangen	Ich fange um neun Uhr an.		I start at nine.
+aufhören	Der Regen hört auf.		The rain is stopping.
+ankommen	Der Zug kommt pünktlich an.		The train arrives on time.
+abfahren	Wir fahren morgen ab.		We're leaving tomorrow.
+zurückkommen	Er ist gestern zurückgekommen.		He came back yesterday.
+bleiben	Bleib hier!		Stay here!
+aufstehen	Steh auf, es ist spät!		Get up, it's late!
+duschen	Er duscht kalt.		He takes cold showers.
+anziehen	Ich ziehe einen Mantel an.		I put on a coat.
+traurig	Das ist eine traurige Geschichte, sie ist traurig.		It's a sad story; it's sad.
+froh	Sie ist froh.		She's glad.
+wütend	Sei nicht wütend.		Don't be angry.
+die Angst	Hab keine Angst.		Don't be afraid.
+besorgt	Sei nicht besorgt.		Don't be worried.
+überrascht	Er sieht überrascht aus.		He looks surprised.
+stolz	Er ist stolz auf seinen Sohn.		He's proud of his son.
+allein	Er wohnt allein.		He lives alone.
+verliebt	Ich bin verliebt.		I'm in love.
+ruhig	Die Stadt ist nachts ruhig.		The city is quiet at night.
+schön	Sie ist sehr schön.		She's very beautiful.
+hübsch	Das Kleid ist hübsch.		The dress is pretty.
+nett	Mein Nachbar ist nett.		My neighbor is nice.
+jung	Mein Lehrer ist jung.		My teacher is young.
+schlank	Er ist schlank geworden.		He's gotten slim.
+dick	Das Buch ist dick.		The book is thick.
+lustig	Du bist lustig!		You're funny!
+klug	Das ist ein kluger Hund. Er ist klug.		It's a clever dog. It's smart.
+schüchtern	Sei nicht schüchtern.		Don't be shy.
+freundlich	Er ist immer freundlich.		He's always friendly.
+lang	Das ist eine lange Reise, der Tag war lang.		It's a long trip; the day was long.
+kurz	Ich habe kurze Haare, der Rock ist kurz.		I have short hair; the skirt is short.
+schwer	Deutsch ist schwer.		German is difficult.
+leicht	Das ist leicht!		That's easy!
+einfach	Eine einfache Frage, sie ist einfach.		A simple question; it's simple.
+schwierig	Das ist schwierig.		That's difficult.
+schnell	Komm schnell!		Come quickly!
+langsam	Sprich bitte langsam.		Please speak slowly.
+voll	Der Bus ist voll.		The bus is full.
+leer	Der Kühlschrank ist leer.		The fridge is empty.
+sauber	Meine Hände sind sauber.		My hands are clean.
+schmutzig	Die Straße ist schmutzig.		The street is dirty.
+offen	Die Tür ist offen.		The door is open.
+geschlossen	Die Bank ist heute geschlossen.		The bank is closed today.
+frei	Ist der Platz frei?		Is this seat free?
+beschäftigt	Er ist immer beschäftigt.		He's always busy.
+wichtig	Ich habe einen wichtigen Termin, er ist wichtig.		I have an important appointment; it's important.
+möglich	Komm so schnell wie möglich.		Come as fast as possible.
+fertig	Das Essen ist fertig.		The food is ready.
+gleich	Ich komme gleich.		I'll be right there.
+immer	Ich liebe dich für immer.		I'll love you forever.
+oft	Es regnet oft hier.		It often rains here.
+manchmal	Er ist manchmal traurig.		He's sometimes sad.
+nie	Er war nie hier.		He's never been here.
+schon	Gehst du schon?		Are you leaving already?
+noch	Noch einmal, bitte!		Once more, please!
+bald	Er kommt bald.		He's coming soon.
+früh	Es ist noch früh.		It's still early.
+spät	Ich komme heute spät nach Hause.		I'm coming home late today.
+später	Ich rufe dich später an.		I'll call you later.
+vorher	Ich war vorher in Paris.		I was in Paris before.
+während	Während des Urlaubs lese ich.		During the vacation I read.
+die Stunde	Ich warte seit einer Stunde.		I've been waiting for an hour.
+die Minute	Der Bus kommt in fünf Minuten, jede Minute zählt.		The bus comes in five minutes; every minute counts.
+die Uhr	Meine Uhr ist kaputt.		My watch is broken.
+die Mitternacht	Ich schlafe nach Mitternacht.		I go to sleep after midnight.
+das Datum	Schreib das Datum auf.		Write down the date.
+der Geburtstag	Mein Geburtstag ist morgen.		My birthday is tomorrow.
+der Feiertag	Am Feiertag ist alles zu.		Everything is closed on holidays.
+die Zeit	Die Zeit vergeht schnell.		Time flies.
+elf	Der Bus elf kommt.		The number eleven bus is coming.
+zwölf	Ein Jahr hat zwölf Monate.		A year has twelve months.
+zwanzig	Das kostet zwanzig Euro.		That costs twenty euros.
+dreißig	Der Monat hat dreißig Tage.		The month has thirty days.
+hundert	Das kostet hundert Euro.		That costs a hundred euros.
+tausend	Das Buch hat tausend Seiten.		The book has a thousand pages.
+erste	Der erste Zug fährt um sechs.		The first train leaves at six.
+letzte	Letzte Woche war ich krank.		Last week I was sick.
+die Hälfte	Die Hälfte der Schüler fehlt.		Half the pupils are absent.
+der Euro	Ein Euro, bitte. Der Euro ist stark.		One euro, please. The euro is strong.
+der Preis	Der Preis ist zu hoch.		The price is too high.
+die Größe	Die Größe passt nicht.		The size doesn't fit.
+der Kunde	Heute kommen viele Kunden, jeder Kunde ist wichtig.		Many customers are coming today; every customer matters.
+der Schlussverkauf	Ich kaufe im Schlussverkauf.		I buy things in the sale.
+die Tasche	Brauchen Sie eine Tasche?		Do you need a bag?
+das Geschenk	Danke für das Geschenk.		Thanks for the gift.
+das Kleingeld	Ich habe kein Kleingeld.		I don't have any change.
+der Kassenbon	Behalte den Kassenbon.		Keep the receipt.
+anprobieren	Ich möchte die Schuhe anprobieren.		I'd like to try on the shoes.
+kosten	Das Buch kostet zehn Euro.		The book costs ten euros.
+das Hobby	Lesen ist mein Hobby.		Reading is my hobby.
+schwimmen	Kannst du schwimmen?		Can you swim?
+tanzen	Sie tanzt sehr gut.		She dances very well.
+singen	Er singt unter der Dusche.		He sings in the shower.
+das Lied	Das Lied ist traurig.		The song is sad.
+malen	Ich male eine Katze.		I'm drawing a cat.
+das Foto	Zeig mir das Foto.		Show me the photo.
+das Spiel	Das Spiel beginnt um acht.		The match starts at eight.
+der Fußball	Fußball ist in Deutschland beliebt. Der Fußball ist rund.		Soccer is popular in Germany. The ball is round.
+die Arbeit	Ich habe viel Arbeit.		I have a lot of work.
+das Büro	Das Büro ist groß.		The office is big.
+die Besprechung	Die Besprechung ist vorbei.		The meeting is over.
+putzen	Putz dir die Zähne!		Brush your teeth!
+die Dusche	Ich gehe unter die Dusche.		I'm getting in the shower.
+einkaufen	Wir kaufen am Samstag ein. Wir müssen einkaufen.		We shop on Saturday. We have to go shopping.
+der Schlüssel	Ich habe den Schlüssel verloren.		I lost the key.
+der Regenschirm	Ich habe den Regenschirm vergessen.		I forgot the umbrella.
+die Brille	Wo ist meine Brille?		Where are my glasses?
+das Portemonnaie	Ich habe ein Portemonnaie gefunden.		I found a wallet.
+die Nachricht	Das ist eine gute Nachricht.		That's good news.
+der Brief	Der Brief ist angekommen.		The letter has arrived.
+die Nummer	Ich habe eine neue Nummer.		I have a new number.
+die Adresse	Schreib die Adresse hier.		Write the address here.
+anrufen	Ruf ein Taxi an.		Call a taxi.
+die Nachrichten	Die Nachrichten sind schlecht.		The news is bad.
+die Geschichte	Ich mag die deutsche Geschichte.		I like German history.
+die Idee	Ich habe keine Idee.		I have no idea.
+das Problem	Ich habe ein Problem mit dem Handy.		I have a problem with my phone.
+der Fehler	Ich habe einen Fehler gemacht.		I made a mistake.
+die Party	Die Party war toll.		The party was great.
+einladen	Sie lädt ihre Freunde ein.		She invites her friends.
+der Termin	Der Termin ist um zwei.		The appointment is at two.
+das Kino	Das Kino ist voll.		The cinema is full.
+das Konzert	Ich habe Karten für das Konzert.		I have tickets for the concert.
+der Spaziergang	Der Spaziergang war schön.		The walk was nice.
+das Picknick	Das Picknick war super.		The picnic was great.
+der Zoo	Wir gehen am Sonntag in den Zoo.		We're going to the zoo on Sunday.
+das Theater	Das Theater ist alt.		The theater is old.

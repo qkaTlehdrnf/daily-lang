@@ -1,0 +1,377 @@
+# A2 · 英語 (ja) — scripts/build-pairs.mjs 가 packs/ko-en/a2.tsv + trans/en/ja/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 曜日 📅
+Monday	/ˈmʌndeɪ/	月曜日	I start work on Monday.		月曜日から仕事を始めます。
+Tuesday	/ˈtuːzdeɪ/	火曜日	I have English class on Tuesday.		火曜日は英語の授業があります。
+Wednesday	/ˈwɛnzdeɪ/	水曜日	The shop is closed on Wednesday.		お店は水曜日が休みです。
+Thursday	/ˈθɜːrzdeɪ/	木曜日	We play tennis on Thursday.		私たちは木曜日にテニスをします。
+Friday	/ˈfraɪdeɪ/	金曜日	Let's meet on Friday night.		金曜日の夜に会いましょう。
+Saturday	/ˈsætərdeɪ/	土曜日	I clean my room on Saturday.		土曜日に部屋を掃除します。
+Sunday	/ˈsʌndeɪ/	日曜日	I sleep late on Sunday.		日曜日は朝寝坊します。
+birthday	/ˈbɜːrθdeɪ/	誕生日	My birthday is in May.		私の誕生日は五月です。
+date	/deɪt/	日付、デート	What is the date today?		今日は何日ですか？
+holiday	/ˈhɑːlədeɪ/	休日、休暇	Tomorrow is a holiday.		明日は休日です。
+## 月 🗓️
+January	/ˈdʒænjuɛri/	一月	It is cold in January.		一月は寒いです。
+February	/ˈfɛbruɛri/	二月	February is a short month.		二月は短い月です。
+March	/mɑːrtʃ/	三月	School starts in March.		学校は三月に始まります。
+April	/ˈeɪprəl/	四月	Flowers come out in April.		四月には花が咲きます。
+May	/meɪ/	五月	My birthday is in May.		私の誕生日は五月です。
+June	/dʒuːn/	六月	It rains a lot in June.		六月は雨がたくさん降ります。
+July	/dʒuˈlaɪ/	七月	July is very hot.		七月はとても暑いです。
+August	/ˈɔːɡəst/	八月	I take a vacation in August.		八月に休みを取ります。
+September	/sɛpˈtɛmbər/	九月	The weather is nice in September.		九月は天気がいいです。
+October	/ɑːkˈtoʊbər/	十月	The leaves turn red in October.		十月には葉が赤くなります。
+November	/noʊˈvɛmbər/	十一月	It gets cold in November.		十一月になると寒くなります。
+December	/dɪˈsɛmbər/	十二月	It snows in December.		十二月は雪が降ります。
+## 色 🎨
+color	/ˈkʌlər/	色	What color do you like?		何色が好きですか？
+red	/rɛd/	赤	She has a red bag.		彼女は赤いかばんを持っています。
+blue	/bluː/	青	The sky is blue.		空は青いです。
+yellow	/ˈjɛloʊ/	黄色	The banana is yellow.		バナナは黄色いです。
+green	/ɡriːn/	緑	The grass is green.		草は緑です。
+black	/blæk/	黒	I have a black cat.		黒い猫を飼っています。
+white	/waɪt/	白	The snow is white.		雪は白いです。
+brown	/braʊn/	茶色	My dog is brown.		うちの犬は茶色です。
+pink	/pɪŋk/	ピンク	The flowers are pink.		花はピンク色です。
+gray	/ɡreɪ/	灰色、グレー	The sky is gray today.		今日は空が灰色です。
+## 服 👕
+clothes	/kloʊðz/	服	I need new clothes.		新しい服が必要です。
+shirt	/ʃɜːrt/	シャツ	This shirt is too big.		このシャツは大きすぎます。
+pants	/pænts/	ズボン	These pants are long.		このズボンは長いです。
+dress	/drɛs/	ワンピース、ドレス	She has a long dress.		彼女は長いワンピースを持っています。
+skirt	/skɜːrt/	スカート	Her skirt is short.		彼女のスカートは短いです。
+shoes	/ʃuːz/	靴	Take off your shoes, please.		靴を脱いでください。
+hat	/hæt/	帽子	He always wears a hat.		彼はいつも帽子をかぶっています。
+coat	/koʊt/	コート	Wear your coat. It is cold.		コートを着て。寒いよ。
+jacket	/ˈdʒækɪt/	ジャケット	I left my jacket at school.		学校にジャケットを置いてきました。
+socks	/sɑːks/	靴下	I need clean socks.		きれいな靴下が必要です。
+## 家の中 🏠
+room	/ruːm/	部屋	My room is small.		私の部屋は小さいです。
+kitchen	/ˈkɪtʃɪn/	台所	My mother is in the kitchen.		母は台所にいます。
+bathroom	/ˈbæθruːm/	トイレ、浴室	Where is the bathroom?		トイレはどこですか？
+bedroom	/ˈbɛdruːm/	寝室	The house has two bedrooms.		その家には寝室が二つあります。
+door	/dɔːr/	ドア	Please close the door.		ドアを閉めてください。
+window	/ˈwɪndoʊ/	窓	Can I open the window?		窓を開けてもいいですか？
+table	/ˈteɪbəl/	テーブル	The keys are on the table.		鍵はテーブルの上です。
+chair	/tʃɛr/	いす	Please sit on this chair.		このいすに座ってください。
+bed	/bɛd/	ベッド	I go to bed at eleven.		十一時に寝ます。
+sofa	/ˈsoʊfə/	ソファー	The cat is sleeping on the sofa.		猫がソファーで寝ています。
+## 果物と野菜 🥕
+banana	/bəˈnænə/	バナナ	I eat a banana every morning.		毎朝バナナを食べます。
+orange	/ˈɔːrɪndʒ/	オレンジ	I want an orange juice.		オレンジジュースをください。
+grape	/ɡreɪp/	ぶどう	These grapes are sweet.		このぶどうは甘いです。
+strawberry	/ˈstrɔːbɛri/	いちご	I love strawberry cake.		いちごのケーキが大好きです。
+watermelon	/ˈwɔːtərmɛlən/	すいか	We eat watermelon in summer.		夏にすいかを食べます。
+tomato	/təˈmeɪtoʊ/	トマト	I put a tomato in the salad.		サラダにトマトを入れます。
+potato	/pəˈteɪtoʊ/	じゃがいも	I like potato soup.		じゃがいものスープが好きです。
+carrot	/ˈkærət/	にんじん	Rabbits eat carrots.		うさぎはにんじんを食べます。
+onion	/ˈʌnjən/	玉ねぎ	I need one onion.		玉ねぎが一つ必要です。
+vegetable	/ˈvɛdʒtəbəl/	野菜	Eat your vegetables.		野菜を食べなさい。
+## 食事 🍽️
+breakfast	/ˈbrɛkfəst/	朝ごはん	I have breakfast at seven.		七時に朝ごはんを食べます。
+lunch	/lʌntʃ/	昼ごはん	Let's have lunch together.		一緒にお昼を食べましょう。
+dinner	/ˈdɪnər/	夕ごはん	Dinner is at six.		夕ごはんは六時です。
+egg	/ɛɡ/	卵	I eat two eggs for breakfast.		朝ごはんに卵を二つ食べます。
+milk	/mɪlk/	牛乳	Children drink milk.		子どもは牛乳を飲みます。
+cheese	/tʃiːz/	チーズ	I like cheese on bread.		パンにチーズをのせるのが好きです。
+salt	/sɔːlt/	塩	Can you pass the salt?		塩を取ってもらえますか？
+sugar	/ˈʃʊɡər/	砂糖	No sugar, please.		砂糖なしでお願いします。
+soup	/suːp/	スープ	This soup is hot.		このスープは熱いです。
+cake	/keɪk/	ケーキ	We have a birthday cake.		誕生日ケーキがあります。
+## 味と料理 🍳
+delicious	/dɪˈlɪʃəs/	おいしい	This pizza is delicious.		このピザはおいしいです。
+sweet	/swiːt/	甘い	This cake is very sweet.		このケーキはとても甘いです。
+salty	/ˈsɔːlti/	しょっぱい	The soup is too salty.		スープがしょっぱすぎます。
+spicy	/ˈspaɪsi/	辛い	Korean food is often spicy.		韓国料理は辛いことが多いです。
+cook	/kʊk/	料理する	I cook dinner every day.		毎日夕ごはんを作ります。
+hungry	/ˈhʌŋɡri/	おなかがすいた	I am very hungry.		とてもおなかがすいています。
+thirsty	/ˈθɜːrsti/	のどがかわいた	I am thirsty. I need water.		のどがかわきました。水が必要です。
+menu	/ˈmɛnjuː/	メニュー	Can I see the menu?		メニューを見せてもらえますか？
+order	/ˈɔːrdər/	注文する、注文	Are you ready to order?		ご注文はお決まりですか？
+taste	/teɪst/	味、味見する	Taste this soup.		このスープを味見して。
+## 動物 🐶
+dog	/dɔːɡ/	犬	I walk my dog every day.		毎日犬の散歩をします。
+cat	/kæt/	猫	My cat sleeps all day.		うちの猫は一日中寝ています。
+bird	/bɜːrd/	鳥	A bird is singing.		鳥が歌っています。
+horse	/hɔːrs/	馬	The horse runs fast.		馬は速く走ります。
+cow	/kaʊ/	牛	A cow gives milk.		牛は牛乳を出します。
+pig	/pɪɡ/	豚	The pig is pink.		豚はピンク色です。
+chicken	/ˈtʃɪkɪn/	鶏、鶏肉	I like fried chicken.		フライドチキンが好きです。
+rabbit	/ˈræbɪt/	うさぎ	The rabbit is white.		うさぎは白いです。
+mouse	/maʊs/	ねずみ、マウス	The cat sees a mouse.		猫がねずみを見ています。
+animal	/ˈænɪməl/	動物	What is your favorite animal?		一番好きな動物は何ですか？
+## 自然 🌳
+tree	/triː/	木	There is a big tree in the park.		公園に大きな木があります。
+flower	/ˈflaʊər/	花	She gave me a flower.		彼女が花をくれました。
+mountain	/ˈmaʊntən/	山	We climb a mountain every month.		毎月山に登ります。
+river	/ˈrɪvər/	川	A river runs through Seoul.		ソウルには川が流れています。
+sea	/siː/	海	I want to swim in the sea.		海で泳ぎたいです。
+lake	/leɪk/	湖	The lake is very quiet.		湖はとても静かです。
+sky	/skaɪ/	空	Look at the sky!		空を見て！
+star	/stɑːr/	星	I can see many stars tonight.		今夜は星がたくさん見えます。
+moon	/muːn/	月	The moon is beautiful tonight.		今夜は月がきれいです。
+beach	/biːtʃ/	浜辺、ビーチ	Let's go to the beach.		ビーチに行こう。
+## 町 🏢
+street	/striːt/	通り	I live on this street.		私はこの通りに住んでいます。
+road	/roʊd/	道路、道	Be careful on the road.		道路では気をつけて。
+bridge	/brɪdʒ/	橋	We walk across the bridge.		橋を歩いて渡ります。
+park	/pɑːrk/	公園、駐車する	Let's walk in the park.		公園を歩きましょう。
+building	/ˈbɪldɪŋ/	建物、ビル	That building is very tall.		あのビルはとても高いです。
+market	/ˈmɑːrkɪt/	市場	I buy fruit at the market.		市場で果物を買います。
+bank	/bæŋk/	銀行	The bank opens at nine.		銀行は九時に開きます。
+library	/ˈlaɪbrɛri/	図書館	I study at the library.		図書館で勉強します。
+museum	/mjuˈziːəm/	博物館、美術館	Let's visit the museum.		博物館に行ってみましょう。
+airport	/ˈɛrpɔːrt/	空港	The airport is far from here.		空港はここから遠いです。
+## 位置 📍
+near	/nɪr/	近くに	My house is near the station.		私の家は駅の近くです。
+under	/ˈʌndər/	～の下に	The cat is under the table.		猫がテーブルの下にいます。
+on	/ɑːn/	～の上に	The book is on the desk.		本は机の上にあります。
+in	/ɪn/	～の中に	The keys are in my bag.		鍵はかばんの中にあります。
+next to	/ˈnɛkst tuː/	～の隣に	The bank is next to the park.		銀行は公園の隣です。
+behind	/bɪˈhaɪnd/	～の後ろに	The garden is behind the house.		庭は家の裏にあります。
+in front of	/ɪn ˈfrʌnt əv/	～の前に	Let's meet in front of the station.		駅の前で会いましょう。
+between	/bɪˈtwiːn/	～の間に	The shop is between the bank and the cafe.		お店は銀行とカフェの間にあります。
+inside	/ɪnˈsaɪd/	中に、中へ	It is warm inside.		中は暖かいです。
+outside	/aʊtˈsaɪd/	外に、外へ	The children play outside.		子どもたちが外で遊んでいます。
+## 職業 👩‍⚕️
+job	/dʒɑːb/	仕事、職	I have a new job.		新しい仕事が見つかりました。
+nurse	/nɜːrs/	看護師	My sister is a nurse.		姉は看護師です。
+police officer	/pəˈliːs ˈɔːfɪsər/	警察官	The police officer helped me.		警察官が助けてくれました。
+chef	/ʃɛf/	料理人、シェフ	The chef makes great pasta.		そのシェフはパスタが上手です。
+driver	/ˈdraɪvər/	運転手	The bus driver is friendly.		バスの運転手さんは親切です。
+farmer	/ˈfɑːrmər/	農家の人	The farmer grows rice.		農家の人が米を育てています。
+engineer	/ˌɛndʒɪˈnɪr/	技術者、エンジニア	She works as an engineer.		彼女はエンジニアとして働いています。
+lawyer	/ˈlɔːjər/	弁護士	I need a lawyer.		弁護士が必要です。
+artist	/ˈɑːrtɪst/	芸術家、画家	He is a famous artist.		彼は有名な画家です。
+singer	/ˈsɪŋər/	歌手	She is my favorite singer.		彼女は私の一番好きな歌手です。
+## 学校 🏫
+class	/klæs/	授業、クラス	My class starts at nine.		授業は九時に始まります。
+classroom	/ˈklæsruːm/	教室	The classroom is clean.		教室はきれいです。
+homework	/ˈhoʊmwɜːrk/	宿題	I have a lot of homework.		宿題がたくさんあります。
+test	/tɛst/	テスト	I have a test tomorrow.		明日テストがあります。
+question	/ˈkwɛstʃən/	質問	Can I ask a question?		質問してもいいですか？
+answer	/ˈænsər/	答え、答える	I know the answer.		答えを知っています。
+word	/wɜːrd/	単語、言葉	I learn ten words a day.		一日に十個単語を覚えます。
+sentence	/ˈsɛntəns/	文	Read this sentence aloud.		この文を声に出して読んでください。
+language	/ˈlæŋɡwɪdʒ/	言語	I want to learn a new language.		新しい言語を学びたいです。
+university	/ˌjuːnɪˈvɜːrsəti/	大学	My brother goes to university.		兄は大学に通っています。
+## 動作 2 🚪
+open	/ˈoʊpən/	開ける、開いている	Please open the window.		窓を開けてください。
+close	/kloʊz/	閉める	Close the door, please.		ドアを閉めてください。
+sit	/sɪt/	座る	Please sit here.		ここに座ってください。
+stand	/stænd/	立つ	Please stand up.		立ってください。
+walk	/wɔːk/	歩く	I walk to school.		歩いて学校に行きます。
+run	/rʌn/	走る	I run every morning.		毎朝走ります。
+wait	/weɪt/	待つ	Please wait here.		ここで待ってください。
+help	/hɛlp/	手伝う、助け	Can you help me?		手伝ってもらえますか？
+give	/ɡɪv/	あげる、与える	Give me your hand.		手を出して。
+take	/teɪk/	持っていく、乗る、撮る	Take an umbrella.		傘を持っていって。
+## 動作 3 🤔
+know	/noʊ/	知っている	I know his name.		彼の名前を知っています。
+think	/θɪŋk/	思う、考える	I think you are right.		あなたの言う通りだと思います。
+understand	/ˌʌndərˈstænd/	理解する、わかる	I don't understand.		わかりません。
+remember	/rɪˈmɛmbər/	覚えている	I remember your face.		あなたの顔を覚えています。
+forget	/fərˈɡɛt/	忘れる	Don't forget your bag.		かばんを忘れないで。
+learn	/lɜːrn/	学ぶ、習う	I want to learn Spanish.		スペイン語を習いたいです。
+teach	/tiːtʃ/	教える	She teaches math.		彼女は数学を教えています。
+ask	/æsk/	たずねる、頼む	Can I ask you something?		ちょっと聞いてもいいですか？
+tell	/tɛl/	言う、教える	Tell me your name.		名前を教えてください。
+say	/seɪ/	言う	What did you say?		何て言いましたか？
+## 動作 4 🔧
+start	/stɑːrt/	始まる、始める	The movie starts at seven.		映画は七時に始まります。
+finish	/ˈfɪnɪʃ/	終える	I finish work at six.		六時に仕事を終えます。
+stop	/stɑːp/	止める、止まる	Stop the car, please.		車を止めてください。
+try	/traɪ/	やってみる、試す	Try this cake.		このケーキを食べてみて。
+use	/juːz/	使う	Can I use your phone?		携帯を使ってもいいですか？
+need	/niːd/	必要とする	I need your help.		あなたの助けが必要です。
+find	/faɪnd/	見つける	I can't find my keys.		鍵が見つかりません。
+lose	/luːz/	なくす、負ける	I often lose my umbrella.		よく傘をなくします。
+make	/meɪk/	作る	I make breakfast every day.		毎日朝ごはんを作ります。
+put	/pʊt/	置く、入れる	Put your bag here.		かばんをここに置いてください。
+## 気持ち 😊
+sad	/sæd/	悲しい	Why are you sad?		どうして悲しいの？
+angry	/ˈæŋɡri/	怒った	My mother is angry.		母は怒っています。
+afraid	/əˈfreɪd/	怖がって	I am afraid of dogs.		私は犬が怖いです。
+excited	/ɪkˈsaɪtɪd/	わくわくした	The children are excited.		子どもたちはわくわくしています。
+bored	/bɔːrd/	退屈な	I am bored at home.		家にいると退屈です。
+worried	/ˈwɜːrid/	心配した	I am worried about the test.		テストが心配です。
+surprised	/sərˈpraɪzd/	驚いた	I was surprised to see him.		彼に会って驚きました。
+proud	/praʊd/	誇りに思う	I am proud of you.		あなたを誇りに思います。
+lonely	/ˈloʊnli/	さびしい	I feel lonely at night.		夜はさびしいです。
+glad	/ɡlæd/	うれしい	I am glad to see you.		会えてうれしいです。
+## 人の様子 🧑
+tall	/tɔːl/	背が高い	My brother is very tall.		兄はとても背が高いです。
+short	/ʃɔːrt/	短い、背が低い	My hair is short.		私の髪は短いです。
+young	/jʌŋ/	若い	My teacher is young.		私の先生は若いです。
+beautiful	/ˈbjuːtɪfəl/	美しい	What a beautiful day!		なんて美しい日でしょう！
+kind	/kaɪnd/	親切な、種類	She is kind to everyone.		彼女はだれにでも親切です。
+funny	/ˈfʌni/	面白い、おかしい	My friend is very funny.		私の友達はとても面白いです。
+smart	/smɑːrt/	頭がいい	Your son is smart.		息子さんは頭がいいですね。
+quiet	/ˈkwaɪət/	静かな	Please be quiet.		静かにしてください。
+strong	/strɔːŋ/	強い、力が強い	My father is strong.		父は力が強いです。
+friendly	/ˈfrɛndli/	親しみやすい、人なつっこい	The people here are friendly.		ここの人たちは親切です。
+## 反対語 1 ↔️
+fast	/fæst/	速い、速く	The train is fast.		電車は速いです。
+slow	/sloʊ/	遅い	The bus is slow.		バスは遅いです。
+easy	/ˈiːzi/	簡単な	This question is easy.		この問題は簡単です。
+difficult	/ˈdɪfɪkəlt/	難しい	The test was difficult.		テストは難しかったです。
+long	/lɔːŋ/	長い	She has long hair.		彼女は髪が長いです。
+high	/haɪ/	高い	The mountain is high.		その山は高いです。
+low	/loʊ/	低い	The table is low.		テーブルが低いです。
+heavy	/ˈhɛvi/	重い	This bag is heavy.		このかばんは重いです。
+light	/laɪt/	軽い、光、明かり	This box is light.		この箱は軽いです。
+empty	/ˈɛmpti/	空の	The bottle is empty.		瓶が空です。
+## 反対語 2 ↔️
+full	/fʊl/	いっぱいの、おなかいっぱいの	The bus is full.		バスは満員です。
+clean	/kliːn/	きれいな、掃除する	The room is clean.		部屋はきれいです。
+dirty	/ˈdɜːrti/	汚い	My shoes are dirty.		靴が汚れています。
+early	/ˈɜːrli/	早い、早く	I get up early.		私は早く起きます。
+late	/leɪt/	遅い、遅く	Sorry, I am late.		遅れてすみません。
+rich	/rɪtʃ/	お金持ちの	He is very rich.		彼はとてもお金持ちです。
+poor	/pʊr/	貧しい、かわいそうな	They were poor but happy.		彼らは貧しかったけれど幸せでした。
+busy	/ˈbɪzi/	忙しい	I am busy this week.		今週は忙しいです。
+free	/friː/	自由な、ひまな、無料の	Are you free tonight?		今夜ひまですか？
+different	/ˈdɪfərənt/	違う	We are very different.		私たちはまったく違います。
+## 頻度と時間 ⌚
+hour	/aʊər/	時間 (60分)	I work eight hours a day.		一日に八時間働きます。
+minute	/ˈmɪnɪt/	分	Wait a minute, please.		ちょっと待ってください。
+always	/ˈɔːlweɪz/	いつも	I always drink coffee in the morning.		朝はいつもコーヒーを飲みます。
+usually	/ˈjuːʒuəli/	ふだん、たいてい	I usually walk to work.		ふだんは歩いて通勤します。
+often	/ˈɔːfən/	よく	I often go to the park.		よく公園に行きます。
+sometimes	/ˈsʌmtaɪmz/	ときどき	I sometimes eat meat.		ときどき肉を食べます。
+never	/ˈnɛvər/	決して～ない、一度も～ない	I never smoke.		私はたばこを絶対に吸いません。
+soon	/suːn/	すぐに、もうすぐ	See you soon.		またね。
+again	/əˈɡɛn/	もう一度、また	Please say it again.		もう一度言ってください。
+already	/ɔːlˈrɛdi/	もう、すでに	I already ate.		もう食べました。
+## 買い物 🛍️
+price	/praɪs/	値段	What is the price?		値段はいくらですか？
+sell	/sɛl/	売る	They sell fresh fruit here.		ここでは新鮮な果物を売っています。
+pay	/peɪ/	払う	Can I pay by card?		カードで払えますか？
+cash	/kæʃ/	現金	I don't have any cash.		現金を全然持っていません。
+card	/kɑːrd/	カード	I lost my card.		カードをなくしました。
+customer	/ˈkʌstəmər/	お客さん、顧客	The customer is always right.		お客様は神様です。
+size	/saɪz/	大きさ、サイズ	What size do you wear?		サイズはいくつですか？
+bag	/bæɡ/	かばん、袋	Do you need a bag?		袋はいりますか？
+gift	/ɡɪft/	プレゼント	This is a gift for you.		これはあなたへのプレゼントです。
+sale	/seɪl/	販売、セール	These shoes are on sale.		この靴はセール中です。
+## 体 2 👃
+face	/feɪs/	顔	Wash your face.		顔を洗って。
+nose	/noʊz/	鼻	My nose is cold.		鼻が冷たいです。
+mouth	/maʊθ/	口	Open your mouth.		口を開けて。
+ear	/ɪr/	耳	My ear hurts.		耳が痛いです。
+hair	/hɛr/	髪	She has long black hair.		彼女は長い黒髪です。
+arm	/ɑːrm/	腕	I broke my arm.		腕を骨折しました。
+leg	/lɛɡ/	脚、足	My legs are tired.		脚が疲れました。
+back	/bæk/	背中、戻って	My back hurts.		背中が痛いです。
+tooth	/tuːθ/	歯	My tooth hurts.		歯が痛いです。
+heart	/hɑːrt/	心臓、心	My heart is beating fast.		心臓がどきどきしています。
+## 具合が悪いとき 🏥
+headache	/ˈhɛdeɪk/	頭痛	I have a headache.		頭が痛いです。
+fever	/ˈfiːvər/	熱	The child has a fever.		子どもが熱を出しています。
+cough	/kɔːf/	せき、せきをする	I have a bad cough.		せきがひどいです。
+pain	/peɪn/	痛み	I have pain in my back.		背中に痛みがあります。
+hurt	/hɜːrt/	痛む、けがをさせる	My foot hurts.		足が痛いです。
+rest	/rɛst/	休み、休む	You need some rest.		少し休んだほうがいいです。
+dentist	/ˈdɛntɪst/	歯医者	I go to the dentist tomorrow.		明日歯医者に行きます。
+stomach	/ˈstʌmək/	おなか、胃	My stomach hurts.		おなかが痛いです。
+better	/ˈbɛtər/	よりよい、よくなった	I feel better today.		今日は少しよくなりました。
+cold medicine	/koʊld ˈmɛdɪsən/	風邪薬	I need some cold medicine.		風邪薬が必要です。
+## 余暇 ⚽
+game	/ɡeɪm/	ゲーム、試合	Let's play a game.		ゲームをしよう。
+soccer	/ˈsɑːkər/	サッカー	We play soccer after school.		放課後にサッカーをします。
+swim	/swɪm/	泳ぐ	Can you swim?		泳げますか？
+dance	/dæns/	踊る、ダンス	Let's dance!		踊ろう！
+sing	/sɪŋ/	歌う	I like to sing.		歌うのが好きです。
+song	/sɔːŋ/	歌	This is my favorite song.		これは私の一番好きな歌です。
+draw	/drɔː/	描く	My son likes to draw.		息子は絵を描くのが好きです。
+picture	/ˈpɪktʃər/	絵、写真	Let's take a picture.		写真を撮りましょう。
+hobby	/ˈhɑːbi/	趣味	My hobby is reading.		私の趣味は読書です。
+party	/ˈpɑːrti/	パーティー	We have a party on Friday.		金曜日にパーティーがあります。
+## 家事 🧹
+wash	/wɑːʃ/	洗う	I wash the dishes after dinner.		夕ごはんのあとに皿を洗います。
+dish	/dɪʃ/	皿、料理	Put the dish on the table.		お皿をテーブルに置いて。
+laundry	/ˈlɔːndri/	洗濯、洗濯物	I do the laundry on Sunday.		日曜日に洗濯をします。
+trash	/træʃ/	ごみ	Take out the trash, please.		ごみを出してください。
+garden	/ˈɡɑːrdən/	庭	My grandmother has a small garden.		祖母は小さな庭を持っています。
+key	/kiː/	鍵	Where is my key?		私の鍵はどこ？
+box	/bɑːks/	箱	Put the books in the box.		本を箱に入れて。
+cup	/kʌp/	カップ、杯	Would you like a cup of tea?		紅茶を一杯いかがですか？
+bottle	/ˈbɑːtəl/	瓶、ボトル	I bought a bottle of water.		水を一本買いました。
+umbrella	/ʌmˈbrɛlə/	傘	Take an umbrella with you.		傘を持っていって。
+## 毎日の動作 ☀️
+get up	/ɡɛt ˈʌp/	起きる	I get up at six.		私は六時に起きます。
+wake up	/weɪk ˈʌp/	目が覚める	I wake up early on Monday.		月曜日は早く目が覚めます。
+shower	/ˈʃaʊər/	シャワー	I take a shower every morning.		毎朝シャワーを浴びます。
+brush	/brʌʃ/	ブラシをかける、みがく	I brush my teeth after lunch.		お昼のあとに歯をみがきます。
+wear	/wɛr/	着る、身につける	I wear glasses.		私はめがねをかけています。
+leave	/liːv/	出る、置いていく	I leave home at eight.		八時に家を出ます。
+arrive	/əˈraɪv/	着く	The train arrives at ten.		電車は十時に着きます。
+return	/rɪˈtɜːrn/	帰る、返す	I return home at seven.		七時に家に帰ります。
+call	/kɔːl/	電話する、呼ぶ	I will call you tonight.		今夜電話します。
+send	/sɛnd/	送る	I sent you a message.		メッセージを送りました。
+## 数と量 🔢
+eleven	/ɪˈlɛvən/	11	I go to bed at eleven.		十一時に寝ます。
+twelve	/twɛlv/	12	There are twelve months in a year.		一年は十二か月です。
+twenty	/ˈtwɛnti/	20	I am twenty years old.		私は二十歳です。
+thirty	/ˈθɜːrti/	30	Wait thirty minutes.		三十分待って。
+hundred	/ˈhʌndrəd/	100、百	There are a hundred people here.		ここに百人います。
+thousand	/ˈθaʊzənd/	1,000、千	A thousand people came.		千人が来ました。
+first	/fɜːrst/	最初の、一番目の	This is my first time here.		ここに来るのは初めてです。
+last	/læst/	最後の、この前の	This is the last bus.		これが最終バスです。
+half	/hæf/	半分	Give me half of the cake.		ケーキを半分ください。
+many	/ˈmɛni/	たくさんの (数えられる)	I have many friends.		友達がたくさんいます。
+## 量と程度 ⚖️
+much	/mʌtʃ/	たくさんの (数えられない)、とても	I don't have much time.		あまり時間がありません。
+a lot	/ə ˈlɑːt/	たくさん	I like it a lot.		とても気に入っています。
+little	/ˈlɪtəl/	小さい、少し	I speak a little English.		英語が少し話せます。
+some	/sʌm/	いくらかの、いくつかの	I need some water.		水が少し必要です。
+every	/ˈɛvri/	すべての、毎～	I study every night.		毎晩勉強します。
+all	/ɔːl/	すべての、全部	All my friends are here.		友達がみんなここにいます。
+only	/ˈoʊnli/	ただ～だけ	I have only one brother.		兄弟は一人だけです。
+too	/tuː/	～すぎる、～も	It is too hot.		暑すぎます。
+enough	/ɪˈnʌf/	十分な	I have enough money.		お金は十分あります。
+more	/mɔːr/	もっと多くの、もっと	I want more coffee.		コーヒーをもう少しください。
+## コミュニケーション 💬
+message	/ˈmɛsɪdʒ/	メッセージ	I got your message.		メッセージを受け取りました。
+email	/ˈiːmeɪl/	メール	I will send you an email.		メールを送ります。
+letter	/ˈlɛtər/	手紙、文字	I wrote a letter to my friend.		友達に手紙を書きました。
+number	/ˈnʌmbər/	数字、番号	What is your phone number?		電話番号は何ですか？
+address	/ˈædrɛs/	住所	What is your address?		住所はどこですか？
+news	/nuːz/	ニュース、知らせ	I watch the news every night.		毎晩ニュースを見ます。
+story	/ˈstɔːri/	話、物語	Tell me a story.		お話をして。
+idea	/aɪˈdiːə/	考え、アイデア	That is a good idea.		いい考えですね。
+problem	/ˈprɑːbləm/	問題	No problem.		問題ありません。
+mistake	/mɪˈsteɪk/	間違い	I made a mistake.		間違えました。
+## 旅行 2 🧳
+trip	/trɪp/	旅行	How was your trip?		旅行はどうでしたか？
+passport	/ˈpæspɔːrt/	パスポート	Don't forget your passport.		パスポートを忘れないで。
+map	/mæp/	地図	Let's look at the map.		地図を見ましょう。
+suitcase	/ˈsuːtkeɪs/	スーツケース	My suitcase is very heavy.		私のスーツケースはとても重いです。
+visit	/ˈvɪzɪt/	訪ねる	I visit my grandmother every week.		毎週祖母を訪ねます。
+stay	/steɪ/	泊まる、とどまる	I stay at a hotel.		ホテルに泊まります。
+reservation	/ˌrɛzərˈveɪʃən/	予約	I have a reservation.		予約しています。
+foreign	/ˈfɔːrən/	外国の	I want to learn a foreign language.		外国語を学びたいです。
+abroad	/əˈbrɔːd/	海外に、海外で	I want to study abroad.		海外で勉強したいです。
+tourist	/ˈtʊrɪst/	観光客	There are many tourists here.		ここは観光客が多いです。
+## 乗り物 2 🚲
+bicycle	/ˈbaɪsɪkəl/	自転車	I ride my bicycle to school.		自転車で学校に行きます。
+taxi	/ˈtæksi/	タクシー	Let's take a taxi.		タクシーに乗ろう。
+subway	/ˈsʌbweɪ/	地下鉄	I go to work by subway.		地下鉄で通勤します。
+ship	/ʃɪp/	船	We went to the island by ship.		船で島に行きました。
+drive	/draɪv/	運転する	Can you drive?		運転できますか？
+ride	/raɪd/	乗る	I ride a bike on weekends.		週末に自転車に乗ります。
+stop sign	/ˈstɑːp saɪn/	一時停止の標識	Stop at the stop sign.		一時停止の標識で止まって。
+corner	/ˈkɔːrnər/	角	Turn right at the corner.		角を右に曲がってください。
+straight	/streɪt/	まっすぐ、まっすぐな	Go straight for two blocks.		二ブロックまっすぐ行ってください。
+traffic	/ˈtræfɪk/	交通、車の流れ	There is a lot of traffic today.		今日は道がとても混んでいます。
+## 身ぶりと感覚 👀
+look	/lʊk/	見る、～に見える	Look at this picture.		この写真を見て。
+watch	/wɑːtʃ/	見る (じっと)、腕時計	I watch TV after dinner.		夕ごはんのあとにテレビを見ます。
+listen	/ˈlɪsən/	聞く (耳を傾ける)	Listen to me.		私の話を聞いて。
+feel	/fiːl/	感じる	I feel happy today.		今日は気分がいいです。
+smell	/smɛl/	におい、においをかぐ	This flower smells nice.		この花はいいにおいがします。
+touch	/tʌtʃ/	触る	Don't touch the painting.		絵に触らないでください。
+smile	/smaɪl/	笑顔、ほほえむ	She has a nice smile.		彼女は笑顔がすてきです。
+laugh	/læf/	笑う (声を出して)	We laughed a lot.		私たちはたくさん笑いました。
+cry	/kraɪ/	泣く	The baby is crying.		赤ちゃんが泣いています。
+sleepy	/ˈsliːpi/	眠い	I am sleepy after lunch.		お昼のあとは眠くなります。

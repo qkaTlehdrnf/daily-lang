@@ -6,6 +6,7 @@
 //   node scripts/build-packs.mjs --check  → 최신이 아니면 실패 (CI용)
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { posix } from 'node:path';
 
 const blobSha = buf => createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
 const packs = [];
@@ -14,7 +15,8 @@ for (const dir of readdirSync('packs', { withFileTypes: true }).filter(d => d.is
   if (!existsSync(metaPath)) continue;
   const meta = JSON.parse(readFileSync(metaPath, 'utf8'));
   if (meta.id !== dir) throw new Error(`${metaPath}: id(${meta.id})가 폴더 이름과 달라요`);
-  const p = f => `packs/${dir}/${f}`;
+  // ../ko-zh/strokes.json 처럼 다른 팩의 파일을 같이 쓸 수도 있습니다(앱은 경로가 같으면 한 번만 받음)
+  const p = f => posix.normalize(`packs/${dir}/${f}`);
   const out = { ...meta };
   out.courses = meta.courses.map(c => ({ ...c, file: p(c.file) }));
   out.sentences = (meta.sentences || []).map(p);

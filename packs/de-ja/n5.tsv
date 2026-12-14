@@ -1,0 +1,166 @@
+# N5 · Japanisch (de) — scripts/build-pairs.mjs 가 packs/ko-ja/n5.tsv + trans/ja/de/n5.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Erste Begrüßungen 👋
+こんにちは	こんにちは	hallo, guten Tag	こんにちは、 田中 です。	こんにちは、 たなか です。	Hallo, ich bin Tanaka.
+さようなら	さようなら	auf Wiedersehen	先生、 さようなら。	せんせい、 さようなら。	Auf Wiedersehen, Herr Lehrer.
+ありがとう	ありがとう	danke	ありがとう ございます。	ありがとう ございます。	Vielen Dank.
+すみません	すみません	Entschuldigung	すみません、 駅 は どこ です か。	すみません、 えき は どこ です か。	Entschuldigung, wo ist der Bahnhof?
+はい	はい	ja	はい、 学生 です。	はい、 がくせい です。	Ja, ich bin Student.
+いいえ	いいえ	nein	いいえ、 先生 じゃ ありません。	いいえ、 せんせい じゃ ありません。	Nein, ich bin kein Lehrer.
+お願いします	おねがいします	bitte	水 を お願いします。	みず を おねがいします。	Wasser, bitte.
+おはよう	おはよう	guten Morgen	おはよう ございます。	おはよう ございます。	Guten Morgen.
+おやすみ	おやすみ	gute Nacht	おやすみ なさい。	おやすみ なさい。	Gute Nacht.
+はじめまして	はじめまして	freut mich	はじめまして、 キム です。	はじめまして、 キム です。	Freut mich, ich bin Kim.
+## Ich und du 🙋
+私	わたし	ich	私 は 韓国人 です。	わたし は かんこくじん です。	Ich bin Koreaner.
+あなた	あなた	du, Sie	あなた の 名前 は？	あなた の なまえ は？	Wie heißt du?
+彼	かれ	er, der Freund	彼 は 私 の 友達 です。	かれ は わたし の ともだち です。	Er ist mein Freund.
+彼女	かのじょ	sie, die Freundin	彼女 は 先生 です。	かのじょ は せんせい です。	Sie ist Lehrerin.
+私たち	わたしたち	wir	私たち は 学生 です。	わたしたち は がくせい です。	Wir sind Studenten.
+名前	なまえ	der Name	名前 を 書いて ください。	なまえ を かいて ください。	Schreiben Sie bitte Ihren Namen.
+人	ひと	der Mensch, die Person	あの 人 は 誰 です か。	あの ひと は だれ です か。	Wer ist diese Person?
+友達	ともだち	der Freund, die Freundin	友達 と 映画 を 見ます。	ともだち と えいが を みます。	Ich sehe mit einem Freund einen Film.
+これ	これ	das (hier)	これ は 何 です か。	これ は なん です か。	Was ist das?
+それ	それ	das (da)	それ は 私 の 本 です。	それ は わたし の ほん です。	Das ist mein Buch.
+## Zahlen 🔢
+一	いち	eins	今 一時 です。	いま いちじ です。	Es ist jetzt ein Uhr.
+二	に	zwei	二月 は 寒い です。	にがつ は さむい です。	Der Februar ist kalt.
+三	さん	drei	三時 に 会いましょう。	さんじ に あいましょう。	Treffen wir uns um drei Uhr.
+四	よん	vier	四月 は 春 です。	しがつ は はる です。	Der April ist Frühling.
+五	ご	fünf	五分 待って ください。	ごふん まって ください。	Warten Sie bitte fünf Minuten.
+六	ろく	sechs	六時 に 起きます。	ろくじ に おきます。	Ich stehe um sechs Uhr auf.
+七	なな	sieben	七時 に 朝ご飯 を 食べます。	しちじ に あさごはん を たべます。	Um sieben Uhr frühstücke ich.
+八	はち	acht	学校 は 八時 から です。	がっこう は はちじ から です。	Die Schule beginnt um acht Uhr.
+九	きゅう	neun	九月 に 旅行 します。	くがつ に りょこう します。	Im September verreise ich.
+十	じゅう	zehn	十時 に 寝ます。	じゅうじ に ねます。	Um zehn Uhr gehe ich schlafen.
+## Familie 👨‍👩‍👧
+家族	かぞく	die Familie	私 の 家族 は 四人 です。	わたし の かぞく は よにん です。	Meine Familie hat vier Personen.
+父	ちち	der Vater	父 は 会社員 です。	ちち は かいしゃいん です。	Mein Vater ist Angestellter.
+母	はは	die Mutter	母 は 料理 が 上手 です。	はは は りょうり が じょうず です。	Meine Mutter kocht gut.
+兄	あに	der ältere Bruder	兄 は 背 が 高い です。	あに は せ が たかい です。	Mein älterer Bruder ist groß.
+姉	あね	die ältere Schwester	姉 は 東京 に います。	あね は とうきょう に います。	Meine ältere Schwester ist in Tokio.
+弟	おとうと	der jüngere Bruder	弟 は 高校生 です。	おとうと は こうこうせい です。	Mein jüngerer Bruder geht aufs Gymnasium.
+妹	いもうと	die jüngere Schwester	妹 は 音楽 が 好き です。	いもうと は おんがく が すき です。	Meine jüngere Schwester mag Musik.
+子ども	こども	das Kind	子ども が 公園 で 遊んで います。	こども が こうえん で あそんで います。	Kinder spielen im Park.
+夫	おっと	der Ehemann	夫 は 医者 です。	おっと は いしゃ です。	Mein Mann ist Arzt.
+妻	つま	die Ehefrau	妻 は 銀行 で 働いて います。	つま は ぎんこう で はたらいて います。	Meine Frau arbeitet bei einer Bank.
+## Essen und Trinken 🍚
+水	みず	das Wasser	水 を ください。	みず を ください。	Wasser, bitte.
+コーヒー	コーヒー	der Kaffee	毎朝 コーヒー を 飲みます。	まいあさ コーヒー を のみます。	Ich trinke jeden Morgen Kaffee.
+お茶	おちゃ	der Tee, grüner Tee	お茶 は いかが です か。	おちゃ は いかが です か。	Möchten Sie Tee?
+パン	パン	das Brot	朝 は パン を 食べます。	あさ は パン を たべます。	Morgens esse ich Brot.
+ご飯	ごはん	der Reis, die Mahlzeit	ご飯 を 食べましょう。	ごはん を たべましょう。	Lass uns essen.
+肉	にく	das Fleisch	私 は 肉 が 好き です。	わたし は にく が すき です。	Ich mag Fleisch.
+魚	さかな	der Fisch	この 魚 は おいしい です。	この さかな は おいしい です。	Dieser Fisch ist lecker.
+りんご	りんご	der Apfel	りんご を 三つ 買います。	りんご を みっつ かいます。	Ich kaufe drei Äpfel.
+食べる	たべる	essen	一緒 に 食べる？	いっしょ に たべる？	Essen wir zusammen?
+飲む	のむ	trinken	何 を 飲む？	なに を のむ？	Was trinkst du?
+## Zeit ⏰
+今日	きょう	heute	今日 は 月曜日 です。	きょう は げつようび です。	Heute ist Montag.
+明日	あした	morgen	また 明日。	また あした。	Bis morgen.
+昨日	きのう	gestern	昨日 は 忙しかった です。	きのう は いそがしかった です。	Gestern hatte ich viel zu tun.
+今	いま	jetzt	今 家 に います。	いま いえ に います。	Ich bin jetzt zu Hause.
+朝	あさ	der Morgen	朝 六時 に 起きます。	あさ ろくじ に おきます。	Ich stehe morgens um sechs auf.
+夜	よる	die Nacht, der Abend	夜 は 本 を 読みます。	よる は ほん を よみます。	Abends lese ich Bücher.
+時間	じかん	die Zeit	時間 が ありません。	じかん が ありません。	Ich habe keine Zeit.
+毎日	まいにち	jeden Tag	毎日 日本語 を 勉強 します。	まいにち にほんご を べんきょう します。	Ich lerne jeden Tag Japanisch.
+週末	しゅうまつ	das Wochenende	週末 は 何 を します か。	しゅうまつ は なに を します か。	Was machst du am Wochenende?
+来年	らいねん	nächstes Jahr	来年 日本 へ 行きます。	らいねん にほん へ いきます。	Nächstes Jahr fahre ich nach Japan.
+## Orte 🏙️
+家	いえ	das Haus, das Zuhause	家 に 帰ります。	いえ に かえります。	Ich gehe nach Hause.
+学校	がっこう	die Schule	バス で 学校 へ 行きます。	バス で がっこう へ いきます。	Ich fahre mit dem Bus zur Schule.
+レストラン	レストラン	das Restaurant	この レストラン は 安い です。	この レストラン は やすい です。	Dieses Restaurant ist günstig.
+駅	えき	der Bahnhof	駅 は どこ です か。	えき は どこ です か。	Wo ist der Bahnhof?
+病院	びょういん	das Krankenhaus	病院 へ 行きます。	びょういん へ いきます。	Ich gehe ins Krankenhaus.
+店	みせ	der Laden	店 は 九時 に 開きます。	みせ は くじ に あきます。	Der Laden öffnet um neun Uhr.
+町	まち	die Stadt, das Viertel	静か な 町 です。	しずか な まち です。	Es ist eine ruhige Stadt.
+国	くに	das Land	どこ の 国 の 人 です か。	どこ の くに の ひと です か。	Aus welchem Land kommen Sie?
+どこ	どこ	wo	トイレ は どこ です か。	トイレ は どこ です か。	Wo ist die Toilette?
+ここ	ここ	hier	ここ は 私 の 家 です。	ここ は わたし の いえ です。	Hier ist mein Haus.
+## Handlungen 🏃
+行く	いく	gehen, fahren	明日 学校 に 行く。	あした がっこう に いく。	Morgen gehe ich zur Schule.
+来る	くる	kommen	友達 が 家 に 来る。	ともだち が いえ に くる。	Ein Freund kommt zu mir nach Hause.
+見る	みる	sehen, schauen	テレビ を 見る。	テレビ を みる。	Ich sehe fern.
+聞く	きく	hören, fragen	音楽 を 聞く。	おんがく を きく。	Ich höre Musik.
+話す	はなす	sprechen	日本語 を 話す。	にほんご を はなす。	Ich spreche Japanisch.
+読む	よむ	lesen	毎晩 本 を 読む。	まいばん ほん を よむ。	Ich lese jeden Abend ein Buch.
+書く	かく	schreiben	手紙 を 書く。	てがみ を かく。	Ich schreibe einen Brief.
+買う	かう	kaufen	新しい 服 を 買う。	あたらしい ふく を かう。	Ich kaufe neue Kleidung.
+する	する	machen, tun	一緒 に 宿題 を する。	いっしょ に しゅくだい を する。	Wir machen zusammen Hausaufgaben.
+会う	あう	treffen	駅 で 友達 に 会う。	えき で ともだち に あう。	Ich treffe einen Freund am Bahnhof.
+## Form und Zustand 🌈
+大きい	おおきい	groß	大きい 犬 です ね。	おおきい いぬ です ね。	Was für ein großer Hund!
+小さい	ちいさい	klein	私 の 部屋 は 小さい です。	わたし の へや は ちいさい です。	Mein Zimmer ist klein.
+いい	いい	gut	いい 天気 です ね。	いい てんき です ね。	Schönes Wetter, nicht wahr?
+悪い	わるい	schlecht	今日 は 天気 が 悪い です。	きょう は てんき が わるい です。	Heute ist das Wetter schlecht.
+新しい	あたらしい	neu	新しい 電話 です。	あたらしい でんわ です。	Das ist ein neues Telefon.
+古い	ふるい	alt	これ は 古い 本 です。	これ は ふるい ほん です。	Das ist ein altes Buch.
+暑い	あつい	heiß	今日 は 暑い です。	きょう は あつい です。	Heute ist es heiß.
+寒い	さむい	kalt	冬 は 寒い です。	ふゆ は さむい です。	Im Winter ist es kalt.
+高い	たかい	teuer, hoch	この かばん は 高い です。	この かばん は たかい です。	Diese Tasche ist teuer.
+安い	やすい	billig	この 店 は 安い です。	この みせ は やすい です。	Dieser Laden ist billig.
+## Arbeit und Studium 💼
+仕事	しごと	die Arbeit	仕事 は 九時 から です。	しごと は くじ から です。	Die Arbeit beginnt um neun Uhr.
+勉強	べんきょう	das Lernen	図書館 で 勉強 します。	としょかん で べんきょう します。	Ich lerne in der Bibliothek.
+学生	がくせい	der Student, die Studentin	私 は 大学 の 学生 です。	わたし は だいがく の がくせい です。	Ich bin Student an der Universität.
+先生	せんせい	der Lehrer, die Lehrerin	山田 先生 は 優しい です。	やまだ せんせい は やさしい です。	Herr Yamada ist nett.
+本	ほん	das Buch	この 本 は おもしろい です。	この ほん は おもしろい です。	Dieses Buch ist interessant.
+ペン	ペン	der Stift	ペン を 貸して ください。	ペン を かして ください。	Leihen Sie mir bitte einen Stift.
+電話	でんわ	das Telefon	あとで 電話 します。	あとで でんわ します。	Ich rufe dich später an.
+パソコン	パソコン	der Computer	パソコン で 仕事 を します。	パソコン で しごと を します。	Ich arbeite am Computer.
+会社	かいしゃ	die Firma	会社 は 東京 に あります。	かいしゃ は とうきょう に あります。	Die Firma ist in Tokio.
+お金	おかね	das Geld	お金 が ありません。	おかね が ありません。	Ich habe kein Geld.
+## Fragen und Verbindungen ❓
+何	なに	was	何 を 食べます か。	なに を たべます か。	Was isst du?
+誰	だれ	wer	あの 人 は 誰 です か。	あの ひと は だれ です か。	Wer ist diese Person?
+いつ	いつ	wann	誕生日 は いつ です か。	たんじょうび は いつ です か。	Wann hast du Geburtstag?
+どうして	どうして	warum	どうして 日本語 を 勉強 します か。	どうして にほんご を べんきょう します か。	Warum lernst du Japanisch?
+どう	どう	wie	日本 は どう です か。	にほん は どう です か。	Wie findest du Japan?
+いくら	いくら	wie viel (Preis)	これ は いくら です か。	これ は いくら です か。	Was kostet das?
+どれ	どれ	welcher	どれ が いい です か。	どれ が いい です か。	Welcher ist besser?
+そして	そして	und dann	朝 ご飯 を 食べます。 そして 学校 へ 行きます。	あさ ごはん を たべます。 そして がっこう へ いきます。	Ich frühstücke. Dann gehe ich zur Schule.
+でも	でも	aber	高い です。 でも、 おいしい です。	たかい です。 でも、 おいしい です。	Es ist teuer. Aber es ist lecker.
+とても	とても	sehr	とても おいしい です。	とても おいしい です。	Das ist sehr lecker.
+## Wetter und Jahreszeiten ☀️
+天気	てんき	das Wetter	明日 の 天気 は どう です か。	あした の てんき は どう です か。	Wie wird das Wetter morgen?
+雨	あめ	der Regen	雨 が 降って います。	あめ が ふって います。	Es regnet.
+雪	ゆき	der Schnee	雪 が 降りました。	ゆき が ふりました。	Es hat geschneit.
+風	かぜ	der Wind	今日 は 風 が 強い です。	きょう は かぜ が つよい です。	Heute ist der Wind stark.
+春	はる	der Frühling	春 は 暖かい です。	はる は あたたかい です。	Im Frühling ist es mild.
+夏	なつ	der Sommer	夏 は 海 へ 行きます。	なつ は うみ へ いきます。	Im Sommer fahre ich ans Meer.
+秋	あき	der Herbst	秋 が 一番 好き です。	あき が いちばん すき です。	Am liebsten mag ich den Herbst.
+冬	ふゆ	der Winter	冬 は 雪 が 多い です。	ふゆ は ゆき が おおい です。	Im Winter schneit es viel.
+暖かい	あたたかい	warm, mild	今日 は 暖かい です ね。	きょう は あたたかい です ね。	Heute ist es warm.
+晴れ	はれ	sonniges Wetter	明日 は 晴れ です。	あした は はれ です。	Morgen wird es sonnig.
+## Verkehr und Reisen 🚌
+車	くるま	das Auto	父 の 車 は 白い です。	ちち の くるま は しろい です。	Das Auto meines Vaters ist weiß.
+バス	バス	der Bus	バス は 何時 に 来ます か。	バス は なんじ に きます か。	Um wie viel Uhr kommt der Bus?
+電車	でんしゃ	der Zug	電車 で 会社 へ 行きます。	でんしゃ で かいしゃ へ いきます。	Ich fahre mit dem Zug zur Arbeit.
+飛行機	ひこうき	das Flugzeug	飛行機 で 大阪 へ 行きます。	ひこうき で おおさか へ いきます。	Ich fliege nach Osaka.
+切符	きっぷ	die Fahrkarte	切符 を 二枚 ください。	きっぷ を にまい ください。	Zwei Fahrkarten, bitte.
+ホテル	ホテル	das Hotel	ホテル は 駅 の 近く です。	ホテル は えき の ちかく です。	Das Hotel ist in der Nähe des Bahnhofs.
+旅行	りょこう	die Reise	来月 旅行 に 行きます。	らいげつ りょこう に いきます。	Nächsten Monat gehe ich auf Reisen.
+左	ひだり	links	次 の 角 を 左 です。	つぎ の かど を ひだり です。	An der nächsten Ecke links.
+右	みぎ	rechts	銀行 は 右 に あります。	ぎんこう は みぎ に あります。	Die Bank ist rechts.
+遠い	とおい	weit	駅 は 遠い です か。	えき は とおい です か。	Ist der Bahnhof weit?
+## Körper und Gesundheit 💪
+頭	あたま	der Kopf	頭 が 痛い です。	あたま が いたい です。	Ich habe Kopfschmerzen.
+目	め	das Auge	目 が 疲れました。	め が つかれました。	Meine Augen sind müde.
+手	て	die Hand	手 を 洗って ください。	て を あらって ください。	Waschen Sie sich bitte die Hände.
+足	あし	der Fuß, das Bein	足 が 痛い です。	あし が いたい です。	Mir tut der Fuß weh.
+痛い	いたい	weh tun	お腹 が 痛い です。	おなか が いたい です。	Ich habe Bauchschmerzen.
+医者	いしゃ	der Arzt, die Ärztin	医者 に 行って ください。	いしゃ に いって ください。	Gehen Sie zum Arzt.
+薬	くすり	das Medikament	この 薬 を 飲んで ください。	この くすり を のんで ください。	Nehmen Sie bitte dieses Medikament.
+疲れる	つかれる	müde werden	仕事 は 疲れる。	しごと は つかれる。	Die Arbeit macht müde.
+寝る	ねる	schlafen	毎晩 十一時 に 寝る。	まいばん じゅういちじ に ねる。	Ich gehe jeden Abend um elf Uhr ins Bett.
+元気	げんき	gesund, munter	お元気 です か。	おげんき です か。	Wie geht es Ihnen?
+## Freizeit und Alltag 🎵
+好き	すき	mögen	私 は 猫 が 好き です。	わたし は ねこ が すき です。	Ich mag Katzen.
+音楽	おんがく	die Musik	音楽 を 聞きます。	おんがく を ききます。	Ich höre Musik.
+映画	えいが	der Film	週末 に 映画 を 見ます。	しゅうまつ に えいが を みます。	Am Wochenende sehe ich einen Film.
+スポーツ	スポーツ	der Sport	どんな スポーツ が 好き です か。	どんな スポーツ が すき です か。	Welchen Sport magst du?
+遊ぶ	あそぶ	spielen	公園 で 遊ぶ。	こうえん で あそぶ。	Ich spiele im Park.
+一緒に	いっしょに	zusammen	一緒に 行きましょう。	いっしょに いきましょう。	Gehen wir zusammen.
+楽しい	たのしい	lustig, angenehm	旅行 は 楽しい です。	りょこう は たのしい です。	Reisen macht Spaß.
+料理	りょうり	das Kochen, das Gericht	母 の 料理 は おいしい です。	はは の りょうり は おいしい です。	Das Essen meiner Mutter ist lecker.
+写真	しゃしん	das Foto	写真 を 撮って も いい です か。	しゃしん を とって も いい です か。	Darf ich ein Foto machen?
+歌	うた	das Lied	この 歌 が 好き です。	この うた が すき です。	Ich mag dieses Lied.

@@ -1,0 +1,328 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+der Montag	Der Montag ist immer lang.		月曜日はいつも長いです。
+der Dienstag	Der Dienstag ist frei.		火曜日は休みです。
+der Mittwoch	Der Mittwoch ist die Mitte der Woche.		水曜日は週の真ん中です。
+der Donnerstag	Der Donnerstag ist mein Lieblingstag.		木曜日は私の好きな日です。
+der Freitag	Endlich ist Freitag!		やっと金曜日だ！
+der Samstag	Der Markt ist am Samstag.		市場は土曜日に開かれます。
+der Sonntag	Am Sonntag sind die Läden zu, der Sonntag ist ruhig.		日曜日は店が閉まっていて静かです。
+der Vormittag	Der Vormittag war ruhig.		午前中は静かでした。
+der Nachmittag	Der Nachmittag ist sonnig.		午後は晴れています。
+der Mittag	Es ist schon Mittag.		もうお昼です。
+der Januar	Mein Geburtstag ist im Januar.		私の誕生日は1月です。
+der Februar	Im Februar schneit es oft.		2月はよく雪が降ります。
+der März	Ich fahre im März nach Berlin.		3月にベルリンに行きます。
+der April	Der April ist launisch.		4月は天気が変わりやすいです。
+der Mai	Der erste Mai ist ein Feiertag.		5月1日は祝日です。
+der Juni	Die Schule endet im Juni.		学校は6月に終わります。
+der Juli	Der Juli ist heiß.		7月は暑いです。
+der August	Der August war sehr heiß.		8月はとても暑かったです。
+der September	Der September ist schön.		9月はいい季節です。
+der Dezember	Im Dezember schneit es.		12月は雪が降ります。
+die Farbe	Die Farbe gefällt mir.		この色が気に入りました。
+rot	Ich mag rot.		赤が好きです。
+blau	Mein Auto ist blau.		私の車は青です。
+gelb	Die Blume ist gelb.		花が黄色いです。
+grün	Die Ampel ist grün.		信号が青です。
+schwarz	Ich trinke den Kaffee schwarz.		コーヒーはブラックで飲みます。
+weiß	Die Wand ist weiß.		壁が白いです。
+grau	Mein Opa hat graue Haare, sein Bart ist grau.		祖父は髪もひげも灰色です。
+braun	Meine Augen sind braun.		私の目は茶色です。
+rosa	Sie mag rosa.		彼女はピンクが好きです。
+die Kleidung	Die Kleidung ist teuer.		服が高いです。
+das Hemd	Er bügelt sein Hemd.		彼はシャツにアイロンをかけます。
+die Hose	Ich trage eine schwarze Hose.		黒いズボンをはいています。
+das Kleid	Sie trägt ein rotes Kleid.		彼女は赤いワンピースを着ています。
+der Rock	Ich kaufe einen Rock.		スカートを買います。
+die Schuhe	Zieh die Schuhe aus.		靴を脱いで。
+der Hut	Er trägt einen Hut.		彼は帽子をかぶっています。
+der Mantel	Der Mantel ist warm.		コートが暖かいです。
+der Pullover	Ich ziehe einen Pullover an.		セーターを着ます。
+die Socken	Die Socken sind warm.		靴下が暖かいです。
+das Zimmer	Das Zimmer hat ein großes Fenster.		部屋に大きな窓があります。
+die Küche	Die Küche ist sauber.		台所がきれいです。
+das Bad	Ich bin im Bad.		お風呂場にいます。
+das Wohnzimmer	Das Wohnzimmer ist groß.		居間が広いです。
+die Tür	Jemand klopft an die Tür.		誰かがドアをノックしています。
+das Fenster	Er schaut aus dem Fenster.		彼は窓の外を見ます。
+der Tisch	Der Tisch ist rund.		テーブルが丸いです。
+der Stuhl	Der Stuhl ist bequem.		椅子が座りやすいです。
+das Bett	Das Bett ist sehr groß.		ベッドがとても大きいです。
+der Garten	Die Kinder spielen im Garten.		子どもたちが庭で遊んでいます。
+der Käse	Der Käse ist alt.		チーズが古いです。
+die Butter	Die Butter ist im Kühlschrank.		バターは冷蔵庫にあります。
+das Ei	Das Ei ist frisch.		卵が新鮮です。
+die Milch	Die Milch ist kalt.		牛乳が冷たいです。
+der Zucker	Ohne Zucker, bitte.		砂糖なしでお願いします。
+das Salz	Es ist zu viel Salz drin.		塩が多すぎます。
+das Hähnchen	Das Hähnchen schmeckt gut.		鶏肉がおいしいです。
+das Gemüse	Ich kaufe Gemüse auf dem Markt.		市場で野菜を買います。
+das Obst	Das Obst ist süß.		果物が甘いです。
+die Suppe	Ich koche eine Suppe.		スープを作ります。
+das Frühstück	Zum Frühstück trinke ich Tee.		朝食にはお茶を飲みます。
+das Mittagessen	Was gibt es zum Mittagessen?		お昼は何？
+das Abendessen	Bleibst du zum Abendessen?		夕食を食べていく？
+lecker	Das war sehr lecker!		とてもおいしかったです！
+der Hunger	Hast du Hunger?		おなかすいた？
+der Durst	Es ist heiß, ich habe großen Durst.		暑くて、とてものどが渇いています。
+kochen	Er kocht für die Familie.		彼は家族のために料理します。
+die Mahlzeit	Ich esse drei Mahlzeiten am Tag, und jede Mahlzeit ist klein.		一日三食食べますが、毎回少なめです。
+die Rechnung	Ich zahle die Rechnung.		私が払います。
+der Kuchen	Möchtest du Kuchen?		ケーキ食べる？
+der Hund	Der Hund bellt.		犬がほえています。
+die Katze	Ich habe eine Katze.		猫を飼っています。
+der Vogel	Ein Vogel sitzt auf dem Baum.		鳥が木にとまっています。
+das Pferd	Sie reitet ein Pferd.		彼女は馬に乗ります。
+die Kuh	Die Kuh steht auf der Wiese.		牛が牧草地に立っています。
+das Schwein	Der Bauer hat ein Schwein.		農家の人は豚を飼っています。
+der Hase	Der Hase ist schnell.		うさぎは速いです。
+die Maus	Eine Maus ist in der Küche.		台所にねずみがいます。
+das Tier	Das Tier ist gefährlich.		この動物は危険です。
+der Bär	Im Wald lebt ein Bär.		森にくまが住んでいます。
+der Baum	Wir sitzen unter dem Baum.		木の下に座ります。
+die Blume	Die Blume riecht gut.		花がいい香りです。
+der Berg	Der Berg ist im Winter schön.		冬の山は美しいです。
+das Meer	Das Meer ist ruhig.		海が穏やかです。
+der Fluss	Der Rhein ist ein langer Fluss.		ライン川は長い川です。
+der See	Wir schwimmen im See.		湖で泳ぎます。
+der Strand	Der Strand ist voll.		浜辺が混んでいます。
+der Himmel	Schau in den Himmel!		空を見て！
+der Stern	Der Stern leuchtet.		星が輝いています。
+der Mond	Wir schauen den Mond an.		月を眺めます。
+die Straße	Die Straße ist ruhig.		通りが静かです。
+die Brücke	Die Brücke ist alt.		橋が古いです。
+der Park	Der Park ist schön.		公園がきれいです。
+die Bank	Wir sitzen auf einer Bank.		ベンチに座ります。
+die Bibliothek	Die Bibliothek ist ruhig.		図書館は静かです。
+das Museum	Wir besuchen das Museum.		博物館を見学します。
+die Kirche	Am Sonntag gehen wir in die Kirche.		日曜日は教会に行きます。
+die Post	Die Post ist geschlossen.		郵便局は閉まっています。
+die Apotheke	Die Apotheke ist nebenan.		薬局は隣です。
+der Markt	Der Markt ist am Samstag.		市場は土曜日に開かれます。
+neben	Setz dich neben mich.		私の隣に座って。
+vor	Das Auto steht vor dem Haus.		車は家の前にあります。
+hinter	Er steht hinter der Tür.		彼はドアの後ろに立っています。
+auf	Die Katze schläft auf dem Sofa.		猫がソファの上で寝ています。
+unter	Unter dem Bett ist Staub.		ベッドの下にほこりがあります。
+in	Er ist in seinem Zimmer.		彼は自分の部屋にいます。
+zwischen	Zwischen uns ist alles gut.		私たちの間は何も問題ありません。
+gegenüber	Er wohnt gegenüber.		彼は向かいに住んでいます。
+geradeaus	Fahr geradeaus und dann links.		まっすぐ行ってから左に曲がって。
+nah	Die Schule ist ganz nah.		学校はすぐ近くです。
+die U-Bahn	Die U-Bahn ist schnell.		地下鉄は速いです。
+das Fahrrad	Mein Fahrrad ist kaputt.		自転車が壊れています。
+das Taxi	Das Taxi ist teuer.		タクシーは高いです。
+das Schiff	Das Schiff ist groß.		船が大きいです。
+die Haltestelle	Ich steige an der nächsten Haltestelle aus.		次の停留所で降ります。
+der Flughafen	Der Flughafen ist weit weg.		空港は遠いです。
+fahren	Er fährt zu schnell.		彼はスピードを出しすぎです。
+nehmen	Nimm meinen Schirm.		私の傘を持っていって。
+die Verspätung	Entschuldigung für die Verspätung.		遅れてすみません。
+der Koffer	Ich packe den Koffer.		荷造りをします。
+die Reise	Die Reise war lang.		旅は長かったです。
+der Urlaub	Wohin fährst du im Urlaub?		休暇はどこに行くの？
+der Pass	Zeigen Sie bitte Ihren Pass.		パスポートを見せてください。
+die Karte	Ich zahle mit Karte.		カードで払います。
+die Reservierung	Die Reservierung ist für zwei Personen.		二名の予約です。
+der Tourist	Ich bin Tourist.		私は観光客です。
+besuchen	Wir besuchen Berlin.		ベルリンを訪れます。
+das Ausland	Er fährt ins Ausland.		彼は外国に行きます。
+das Andenken	Das Andenken ist aus Holz.		お土産は木でできています。
+die Sehenswürdigkeit	Wir sehen jede Sehenswürdigkeit.		名所を全部見ます。
+der Körper	Mein Körper ist müde.		体が疲れています。
+das Gesicht	Wasch dir das Gesicht.		顔を洗って。
+die Nase	Er hat eine große Nase.		彼は鼻が大きいです。
+der Mund	Sprich nicht mit vollem Mund.		口に食べ物を入れたまましゃべらないで。
+das Ohr	Er hat rote Ohren, ein Ohr ist kalt.		彼は耳が赤くて、片方の耳が冷たいです。
+die Haare	Ich wasche mir die Haare.		髪を洗います。
+der Arm	Er hat einen gebrochenen Arm.		彼は腕を骨折しています。
+das Bein	Sie hat lange Beine, das linke Bein ist verletzt.		彼女は脚が長くて、左脚をけがしています。
+der Rücken	Leg dich auf den Rücken.		あおむけに寝て。
+der Bauch	Der Bauch ist voll.		おなかがいっぱいです。
+das Fieber	Das Fieber ist weg.		熱が下がりました。
+die Erkältung	Die Erkältung dauert lange.		風邪が長引いています。
+wehtun	Das wird nicht wehtun.		痛くないですよ。
+die Schmerzen	Die Schmerzen sind stark.		痛みがひどいです。
+der Zahnarzt	Der Zahnarzt ist nett.		歯医者さんは親切です。
+der Husten	Der Husten ist schlimm.		せきがひどいです。
+sich ausruhen	Ich will mich ausruhen.		休みたいです。
+die Tablette	Die Tablette hilft.		錠剤が効きます。
+das Rezept	Das Rezept ist von meiner Oma.		祖母のレシピです。
+die Gesundheit	Gesundheit! Die Gesundheit geht vor.		お大事に！健康が第一だよ。
+der Beruf	Das ist ein schöner Beruf.		すてきな職業です。
+die Krankenschwester	Die Krankenschwester ist nett.		看護師さんは親切です。
+der Koch	Mein Vater ist Koch.		父は料理人です。
+der Polizist	Frag den Polizisten. Der Polizist weiß es.		警察官に聞いて。彼なら知ってるよ。
+der Fahrer	Er ist Busfahrer. Der Fahrer ist müde.		彼はバスの運転手です。運転手さんは疲れています。
+der Ingenieur	Der Ingenieur baut eine Brücke.		エンジニアが橋を造ります。
+der Anwalt	Der Anwalt spricht mit dem Richter.		弁護士が裁判官と話します。
+der Verkäufer	Ich frage den Verkäufer.		店員さんに聞きます。
+der Kellner	Er arbeitet als Kellner.		彼はウェイターとして働いています。
+der Bauer	Mein Opa war Bauer.		祖父は農家でした。
+die Klasse	Wir sind in derselben Klasse.		私たちは同じクラスです。
+der Schüler	Der Schüler hebt die Hand.		生徒が手を挙げます。
+die Hausaufgaben	Mach deine Hausaufgaben!		宿題をしなさい！
+die Prüfung	Ich habe die Prüfung bestanden.		試験に合格しました。
+die Frage	Das ist eine gute Frage.		いい質問です。
+die Antwort	Ich weiß die Antwort nicht.		答えがわかりません。
+das Wort	Schreib ein Wort.		単語を一つ書いて。
+der Satz	Der Satz ist zu lang.		文が長すぎます。
+die Sprache	Welche Sprache sprichst du?		何語を話すの？
+die Universität	Die Universität ist groß.		大学は大きいです。
+öffnen	Der Laden wird gleich öffnen.		店はもうすぐ開きます。
+schließen	Die Bank wird bald schließen.		銀行はもうすぐ閉まります。
+sitzen	Wo sitzt du?		どこに座ってる？
+laufen	Wir laufen zum Bahnhof.		駅まで歩きます。
+warten	Warte auf mich!		待って！
+helfen	Er hilft seiner Mutter.		彼はお母さんを手伝います。
+geben	Ich gebe dir das Buch.		本をあげるよ。
+wissen	Weißt du, wo er wohnt?		彼がどこに住んでるか知ってる？
+kennen	Kennst du Anna?		アンナを知ってる？
+denken	Was denkst du?		どう思う？
+verstehen	Verstehst du Deutsch?		ドイツ語わかる？
+sich erinnern	Erinnerst du dich an mich?		私のこと覚えてる？
+vergessen	Vergiss den Schirm nicht.		傘を忘れないで。
+unterrichten	Ich unterrichte gern.		教えるのが好きです。
+fragen	Frag deinen Vater.		お父さんに聞いて。
+antworten	Er antwortet nicht.		彼は返事をしません。
+sagen	Ich sage die Wahrheit.		本当のことを言います。
+erklären	Der Lehrer erklärt die Regel.		先生がルールを説明します。
+zeigen	Ich zeige dir den Weg.		道を教えてあげる。
+erzählen	Er erzählt einen Witz.		彼は冗談を言います。
+verkaufen	Sie verkaufen Obst.		彼らは果物を売っています。
+bezahlen	Kann ich mit Karte bezahlen?		カードで払えますか？
+suchen	Er sucht eine Arbeit.		彼は仕事を探しています。
+finden	Wie findest du den Film?		映画はどうだった？
+verlieren	Verlier dein Ticket nicht.		切符をなくさないで。
+tragen	Ich trage deine Tasche.		君のかばんを持ってあげる。
+legen	Ich lege die Milch in den Kühlschrank.		牛乳を冷蔵庫に入れます。
+waschen	Wasch dir die Hände.		手を洗って。
+schicken	Schick mir ein Foto.		写真を送って。
+bekommen	Ich bekomme viele E-Mails.		メールをたくさん受け取ります。
+anfangen	Ich fange um neun Uhr an.		九時に始めます。
+aufhören	Der Regen hört auf.		雨がやみます。
+ankommen	Der Zug kommt pünktlich an.		電車は時間どおりに着きます。
+abfahren	Wir fahren morgen ab.		明日出発します。
+zurückkommen	Er ist gestern zurückgekommen.		彼は昨日戻ってきました。
+bleiben	Bleib hier!		ここにいて！
+aufstehen	Steh auf, es ist spät!		起きて、遅いよ！
+duschen	Er duscht kalt.		彼は冷たいシャワーを浴びます。
+anziehen	Ich ziehe einen Mantel an.		コートを着ます。
+traurig	Das ist eine traurige Geschichte, sie ist traurig.		悲しい話です。
+froh	Sie ist froh.		彼女は喜んでいます。
+wütend	Sei nicht wütend.		怒らないで。
+die Angst	Hab keine Angst.		怖がらないで。
+besorgt	Sei nicht besorgt.		心配しないで。
+überrascht	Er sieht überrascht aus.		彼は驚いているようです。
+stolz	Er ist stolz auf seinen Sohn.		彼は息子を誇りに思っています。
+allein	Er wohnt allein.		彼は一人暮らしです。
+verliebt	Ich bin verliebt.		恋をしています。
+ruhig	Die Stadt ist nachts ruhig.		町は夜は静かです。
+schön	Sie ist sehr schön.		彼女はとても美しいです。
+hübsch	Das Kleid ist hübsch.		ワンピースがかわいいです。
+nett	Mein Nachbar ist nett.		隣の人は親切です。
+jung	Mein Lehrer ist jung.		私の先生は若いです。
+schlank	Er ist schlank geworden.		彼はやせました。
+dick	Das Buch ist dick.		本が分厚いです。
+lustig	Du bist lustig!		君っておもしろいね！
+klug	Das ist ein kluger Hund. Er ist klug.		賢い犬です。
+schüchtern	Sei nicht schüchtern.		恥ずかしがらないで。
+freundlich	Er ist immer freundlich.		彼はいつも感じがいいです。
+lang	Das ist eine lange Reise, der Tag war lang.		長い旅で、長い一日でした。
+kurz	Ich habe kurze Haare, der Rock ist kurz.		私は髪が短くて、スカートも短いです。
+schwer	Deutsch ist schwer.		ドイツ語は難しいです。
+leicht	Das ist leicht!		簡単です！
+einfach	Eine einfache Frage, sie ist einfach.		簡単な質問です。
+schwierig	Das ist schwierig.		それは難しいです。
+schnell	Komm schnell!		早く来て！
+langsam	Sprich bitte langsam.		ゆっくり話してください。
+voll	Der Bus ist voll.		バスが満員です。
+leer	Der Kühlschrank ist leer.		冷蔵庫が空っぽです。
+sauber	Meine Hände sind sauber.		手がきれいです。
+schmutzig	Die Straße ist schmutzig.		通りが汚いです。
+offen	Die Tür ist offen.		ドアが開いています。
+geschlossen	Die Bank ist heute geschlossen.		銀行は今日休みです。
+frei	Ist der Platz frei?		この席は空いていますか？
+beschäftigt	Er ist immer beschäftigt.		彼はいつも忙しいです。
+wichtig	Ich habe einen wichtigen Termin, er ist wichtig.		大事な約束があります。
+möglich	Komm so schnell wie möglich.		できるだけ早く来て。
+fertig	Das Essen ist fertig.		食事の用意ができました。
+gleich	Ich komme gleich.		すぐ行くよ。
+immer	Ich liebe dich für immer.		ずっと愛してるよ。
+oft	Es regnet oft hier.		ここはよく雨が降ります。
+manchmal	Er ist manchmal traurig.		彼はときどき悲しそうです。
+nie	Er war nie hier.		彼はここに来たことがありません。
+schon	Gehst du schon?		もう行くの？
+noch	Noch einmal, bitte!		もう一回お願いします！
+bald	Er kommt bald.		彼はもうすぐ来ます。
+früh	Es ist noch früh.		まだ早いです。
+spät	Ich komme heute spät nach Hause.		今日は帰りが遅くなります。
+später	Ich rufe dich später an.		あとで電話するね。
+vorher	Ich war vorher in Paris.		その前はパリにいました。
+während	Während des Urlaubs lese ich.		休暇中は本を読みます。
+die Stunde	Ich warte seit einer Stunde.		一時間待っています。
+die Minute	Der Bus kommt in fünf Minuten, jede Minute zählt.		バスは五分後に来ます、一分一分が大事です。
+die Uhr	Meine Uhr ist kaputt.		時計が壊れています。
+die Mitternacht	Ich schlafe nach Mitternacht.		夜中の十二時過ぎに寝ます。
+das Datum	Schreib das Datum auf.		日付を書いて。
+der Geburtstag	Mein Geburtstag ist morgen.		明日は私の誕生日です。
+der Feiertag	Am Feiertag ist alles zu.		祝日は全部閉まっています。
+die Zeit	Die Zeit vergeht schnell.		時間がたつのは早いです。
+elf	Der Bus elf kommt.		十一番のバスが来ます。
+zwölf	Ein Jahr hat zwölf Monate.		一年は十二か月です。
+zwanzig	Das kostet zwanzig Euro.		二十ユーロです。
+dreißig	Der Monat hat dreißig Tage.		一か月は三十日です。
+hundert	Das kostet hundert Euro.		百ユーロです。
+tausend	Das Buch hat tausend Seiten.		この本は千ページあります。
+erste	Der erste Zug fährt um sechs.		始発電車は六時に出ます。
+letzte	Letzte Woche war ich krank.		先週は病気でした。
+die Hälfte	Die Hälfte der Schüler fehlt.		生徒の半分が欠席です。
+der Euro	Ein Euro, bitte. Der Euro ist stark.		一ユーロください。ユーロが強いです。
+der Preis	Der Preis ist zu hoch.		値段が高すぎます。
+die Größe	Die Größe passt nicht.		サイズが合いません。
+der Kunde	Heute kommen viele Kunden, jeder Kunde ist wichtig.		今日はお客さんが多く、一人一人が大切です。
+der Schlussverkauf	Ich kaufe im Schlussverkauf.		セールで買います。
+die Tasche	Brauchen Sie eine Tasche?		袋はいりますか？
+das Geschenk	Danke für das Geschenk.		プレゼントをありがとう。
+das Kleingeld	Ich habe kein Kleingeld.		小銭がありません。
+der Kassenbon	Behalte den Kassenbon.		レシートをとっておいて。
+anprobieren	Ich möchte die Schuhe anprobieren.		靴をはいてみたいです。
+kosten	Das Buch kostet zehn Euro.		本は十ユーロです。
+das Hobby	Lesen ist mein Hobby.		読書が私の趣味です。
+schwimmen	Kannst du schwimmen?		泳げる？
+tanzen	Sie tanzt sehr gut.		彼女はダンスがとても上手です。
+singen	Er singt unter der Dusche.		彼はシャワーを浴びながら歌います。
+das Lied	Das Lied ist traurig.		この歌は悲しいです。
+malen	Ich male eine Katze.		猫を描きます。
+das Foto	Zeig mir das Foto.		写真を見せて。
+das Spiel	Das Spiel beginnt um acht.		試合は八時に始まります。
+der Fußball	Fußball ist in Deutschland beliebt. Der Fußball ist rund.		ドイツではサッカーが人気です。サッカーボールは丸いです。
+die Arbeit	Ich habe viel Arbeit.		仕事がたくさんあります。
+das Büro	Das Büro ist groß.		オフィスが広いです。
+die Besprechung	Die Besprechung ist vorbei.		会議が終わりました。
+putzen	Putz dir die Zähne!		歯を磨いて！
+die Dusche	Ich gehe unter die Dusche.		シャワーを浴びてきます。
+einkaufen	Wir kaufen am Samstag ein. Wir müssen einkaufen.		土曜日に買い物をします。買い物しなきゃ。
+der Schlüssel	Ich habe den Schlüssel verloren.		鍵をなくしました。
+der Regenschirm	Ich habe den Regenschirm vergessen.		傘を忘れました。
+die Brille	Wo ist meine Brille?		私のめがねはどこですか？
+das Portemonnaie	Ich habe ein Portemonnaie gefunden.		財布を拾いました。
+die Nachricht	Das ist eine gute Nachricht.		いい知らせです。
+der Brief	Der Brief ist angekommen.		手紙が届きました。
+die Nummer	Ich habe eine neue Nummer.		番号が変わりました。
+die Adresse	Schreib die Adresse hier.		ここに住所を書いて。
+anrufen	Ruf ein Taxi an.		タクシーを呼んで。
+die Nachrichten	Die Nachrichten sind schlecht.		ニュースはよくありません。
+die Geschichte	Ich mag die deutsche Geschichte.		ドイツの歴史が好きです。
+die Idee	Ich habe keine Idee.		何も思いつきません。
+das Problem	Ich habe ein Problem mit dem Handy.		携帯に問題があります。
+der Fehler	Ich habe einen Fehler gemacht.		間違えました。
+die Party	Die Party war toll.		パーティーは最高でした。
+einladen	Sie lädt ihre Freunde ein.		彼女は友達を招待します。
+der Termin	Der Termin ist um zwei.		約束は二時です。
+das Kino	Das Kino ist voll.		映画館は満員です。
+das Konzert	Ich habe Karten für das Konzert.		コンサートのチケットがあります。
+der Spaziergang	Der Spaziergang war schön.		散歩は気持ちよかったです。
+das Picknick	Das Picknick war super.		ピクニックは最高でした。
+der Zoo	Wir gehen am Sonntag in den Zoo.		日曜日に動物園に行きます。
+das Theater	Das Theater ist alt.		劇場は古いです。

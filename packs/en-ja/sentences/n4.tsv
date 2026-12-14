@@ -1,0 +1,516 @@
+# N4 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+月曜日	月曜日 は 忙しい です。	げつようび は いそがしい です。	Mondays are busy.
+火曜日	火曜日 に 病院 へ 行きます。	かようび に びょういん へ いきます。	I'm going to the hospital on Tuesday.
+水曜日	水曜日 は 雨 でした。	すいようび は あめ でした。	It rained on Wednesday.
+木曜日	木曜日 は 早く 帰ります。	もくようび は はやく かえります。	I go home early on Thursdays.
+金曜日	金曜日 に 映画 を 見ます。	きんようび に えいが を みます。	I'm watching a movie on Friday.
+土曜日	土曜日 に 買い物 を します。	どようび に かいもの を します。	I go shopping on Saturday.
+日曜日	日曜日 に 教会 へ 行きます。	にちようび に きょうかい へ いきます。	I go to church on Sundays.
+先週	先週 は 寒かった です。	せんしゅう は さむかった です。	It was cold last week.
+今週	今週 の 金曜日 は 休み です。	こんしゅう の きんようび は やすみ です。	This Friday is a day off.
+来週	また 来週 会いましょう。	また らいしゅう あいましょう。	Let's meet again next week.
+先月	先月 は 雨 が 多かった です。	せんげつ は あめ が おおかった です。	It rained a lot last month.
+今月	今月 の 十日 に 会います。	こんげつ の とおか に あいます。	We're meeting on the 10th of this month.
+来月	来月 から 新しい 仕事 です。	らいげつ から あたらしい しごと です。	I start a new job next month.
+去年	去年 の 夏 は 暑かった です。	きょねん の なつ は あつかった です。	Last summer was hot.
+今年	今年 は 雪 が 多い です。	ことし は ゆき が おおい です。	There's a lot of snow this year.
+午前	午前 中 は 忙しい です。	ごぜん ちゅう は いそがしい です。	I'm busy in the morning.
+午後	午後 三時 に 来て ください。	ごご さんじ に きて ください。	Please come at 3 p.m.
+昼	昼 は 暖かい です。	ひる は あたたかい です。	It's warm during the day.
+晩	毎晩 本 を 読みます。	まいばん ほん を よみます。	I read every night.
+半	半 分 ください。	はん ぶん ください。	Half, please.
+百	百 人 来ました。	ひゃく にん きました。	A hundred people came.
+千	千 人 の 学生 が います。	せん にん の がくせい が います。	There are a thousand students.
+万	この 町 に は 三 万 人 います。	この まち に は さん まん にん います。	Thirty thousand people live in this town.
+円	円 で 払います。	えん で はらいます。	I'll pay in yen.
+一つ	質問 が 一つ あります。	しつもん が ひとつ あります。	I have a question.
+二つ	部屋 が 二つ あります。	へや が ふたつ あります。	There are two rooms.
+三つ	三つ の 国 に 行きました。	みっつ の くに に いきました。	I went to three countries.
+一人	一人 で 住んで います。	ひとり で すんで います。	I live alone.
+二人	子ども が 二人 います。	こども が ふたり います。	I have two children.
+全部	全部 食べました。	ぜんぶ たべました。	I ate it all.
+卵	卵 は 冷蔵庫 に あります。	たまご は れいぞうこ に あります。	The eggs are in the fridge.
+野菜	この 野菜 は 新鮮 です。	この やさい は しんせん です。	These vegetables are fresh.
+果物	毎朝 果物 を 食べます。	まいあさ くだもの を たべます。	I eat fruit every morning.
+牛乳	牛乳 を 買って ください。	ぎゅうにゅう を かって ください。	Please buy milk.
+お酒	父 は お酒 が 好き です。	ちち は おさけ が すき です。	My father likes to drink.
+ビール	冷たい ビール が 飲みたい です。	つめたい ビール が のみたい です。	I want a cold beer.
+砂糖	砂糖 は 少し だけ です。	さとう は すこし だけ です。	Just a little sugar.
+塩	塩 が 足りません。	しお が たりません。	It needs more salt.
+お弁当	お弁当 を 買います。	おべんとう を かいます。	I'll buy a boxed lunch.
+朝ご飯	朝ご飯 は パン です。	あさごはん は パン です。	Breakfast is bread.
+昼ご飯	昼ご飯 は ラーメン でした。	ひるごはん は ラーメン でした。	Lunch was ramen.
+晩ご飯	晩ご飯 を 作ります。	ばんごはん を つくります。	I'm making dinner.
+ラーメン	この ラーメン は 辛い です。	この ラーメン は からい です。	This ramen is spicy.
+寿司	寿司 は 高い です。	すし は たかい です。	Sushi is expensive.
+おいしい	とても おいしい 店 です。	とても おいしい みせ です。	It's a really good restaurant.
+まずい	まずい 料理 でした。	まずい りょうり でした。	The food was bad.
+甘い	甘い もの が 好き です。	あまい もの が すき です。	I like sweet things.
+辛い	辛い 料理 は だめ です。	からい りょうり は だめ です。	I can't eat spicy food.
+お菓子	お菓子 を 買いました。	おかし を かいました。	I bought some snacks.
+作る	母 が ケーキ を 作りました。	はは が ケーキ を つくりました。	Mom made a cake.
+部屋	部屋 を 掃除 します。	へや を そうじ します。	I clean my room.
+台所	台所 が 広い です。	だいどころ が ひろい です。	The kitchen is spacious.
+お風呂	お風呂 が 熱い です。	おふろ が あつい です。	The bath is hot.
+トイレ	トイレ に 行きたい です。	トイレ に いきたい です。	I want to go to the restroom.
+窓	窓 から 山 が 見えます。	まど から やま が みえます。	I can see the mountains from the window.
+ドア	ドア が 開いて います。	ドア が あいて います。	The door is open.
+机	新しい 机 を 買いました。	あたらしい つくえ を かいました。	I bought a new desk.
+椅子	この 椅子 は 高い です。	この いす は たかい です。	This chair is expensive.
+ベッド	大きい ベッド が 欲しい です。	おおきい ベッド が ほしい です。	I want a big bed.
+冷蔵庫	冷蔵庫 が 古い です。	れいぞうこ が ふるい です。	The fridge is old.
+テレビ	テレビ を 消して ください。	テレビ を けして ください。	Please turn off the TV.
+時計	新しい 時計 を もらいました。	あたらしい とけい を もらいました。	I got a new watch.
+鍵	鍵 を かけて ください。	かぎ を かけて ください。	Please lock the door.
+庭	犬 が 庭 で 遊んで います。	いぬ が にわ で あそんで います。	The dog is playing in the yard.
+階段	階段 に 気 を つけて。	かいだん に き を つけて。	Watch the stairs.
+電気	電気 が 消えました。	でんき が きえました。	The light went off.
+壁	壁 が 白い です。	かべ が しろい です。	The walls are white.
+床	床 が 冷たい です。	ゆか が つめたい です。	The floor is cold.
+棚	棚 の 上 を 見て ください。	たな の うえ を みて ください。	Please look on top of the shelf.
+箱	大きい 箱 です。	おおきい はこ です。	It's a big box.
+上	上 を 見て ください。	うえ を みて ください。	Please look up.
+下	下 に 降ります。	した に おります。	I'm going downstairs.
+中	中 に 入って ください。	なか に はいって ください。	Please come in.
+外	外 で 遊びましょう。	そと で あそびましょう。	Let's play outside.
+前	三 年 前 に 来ました。	さん ねん まえ に きました。	I came three years ago.
+後ろ	家 の 後ろ に 山 が あります。	いえ の うしろ に やま が あります。	There's a mountain behind the house.
+隣	銀行 は 駅 の 隣 です。	ぎんこう は えき の となり です。	The bank is next to the station.
+近く	駅 の 近く に 住んで います。	えき の ちかく に すんで います。	I live near the station.
+間	夏休み の 間 に 旅行 します。	なつやすみ の あいだ に りょこう します。	I'll travel during summer vacation.
+向こう	川 の 向こう に 町 が あります。	かわ の むこう に まち が あります。	There's a town across the river.
+銀行	銀行 で お金 を 下ろします。	ぎんこう で おかね を おろします。	I withdraw money at the bank.
+郵便局	郵便局 は どこ です か。	ゆうびんきょく は どこ です か。	Where is the post office?
+図書館	図書館 は 静か です。	としょかん は しずか です。	The library is quiet.
+公園	子ども が 公園 で 遊んで います。	こども が こうえん で あそんで います。	A child is playing in the park.
+デパート	デパート は 十時 から です。	デパート は じゅうじ から です。	The department store opens at ten.
+コンビニ	コンビニ で お弁当 を 買います。	コンビニ で おべんとう を かいます。	I buy a bento at the convenience store.
+空港	空港 で 友達 を 待ちます。	くうこう で ともだち を まちます。	I wait for my friend at the airport.
+大学	大学 で 日本語 を 勉強 しました。	だいがく で にほんご を べんきょう しました。	I studied Japanese at university.
+教室	教室 は 二階 です。	きょうしつ は にかい です。	The classroom is on the second floor.
+喫茶店	駅 の 前 に 喫茶店 が あります。	えき の まえ に きっさてん が あります。	There's a café in front of the station.
+道	この 道 は 狭い です。	この みち は せまい です。	This road is narrow.
+橋	古い 橋 です。	ふるい はし です。	It's an old bridge.
+交差点	交差点 で 止まります。	こうさてん で とまります。	I stop at the intersection.
+入口	入口 で 待って います。	いりぐち で まって います。	I'm waiting at the entrance.
+出口	東 の 出口 で 会いましょう。	ひがし の でぐち で あいましょう。	Let's meet at the east exit.
+建物	高い 建物 が 多い です。	たかい たてもの が おおい です。	There are many tall buildings.
+海	海 が きれい です。	うみ が きれい です。	The sea is beautiful.
+山	富士山 は 高い 山 です。	ふじさん は たかい やま です。	Mt. Fuji is a high mountain.
+川	この 川 は 長い です。	この かわ は ながい です。	This river is long.
+池	公園 に 池 が あります。	こうえん に いけ が あります。	There's a pond in the park.
+起きる	早く 起きる の は 大変 です。	はやく おきる の は たいへん です。	Getting up early is hard.
+帰る	何時 に 帰る の です か。	なんじ に かえる の です か。	What time are you going home?
+待つ	少し 待って ください。	すこし まって ください。	Please wait a moment.
+入る	お風呂 に 入ります。	おふろ に はいります。	I take a bath.
+出る	電車 が 出ました。	でんしゃ が でました。	The train has left.
+乗る	電車 に 乗って 行きます。	でんしゃ に のって いきます。	I'll go by train.
+降りる	ここ で 降ります。	ここ で おります。	I'll get off here.
+歩く	毎日 一 時間 歩きます。	まいにち いち じかん あるきます。	I walk for an hour every day.
+走る	急いで 走りました。	いそいで はしりました。	I ran in a hurry.
+泳ぐ	私 は 泳げません。	わたし は およげません。	I can't swim.
+座る	どうぞ 座って ください。	どうぞ すわって ください。	Please have a seat.
+立つ	立って ください。	たって ください。	Please stand up.
+開ける	箱 を 開けました。	はこ を あけました。	I opened the box.
+閉める	窓 を 閉めて ください。	まど を しめて ください。	Please close the window.
+つける	エアコン を つけました。	エアコン を つけました。	I turned on the air conditioner.
+消す	字 を 消して ください。	じ を けして ください。	Please erase the writing.
+貸す	傘 を 貸して ください。	かさ を かして ください。	Please lend me an umbrella.
+借りる	図書館 で 本 を 借りました。	としょかん で ほん を かりました。	I borrowed a book from the library.
+教える	電話 番号 を 教えて ください。	でんわ ばんごう を おしえて ください。	Please tell me your phone number.
+習う	日本語 を 習って います。	にほんご を ならって います。	I'm learning Japanese.
+覚える	名前 を 覚えて います か。	なまえ を おぼえて います か。	Do you remember my name?
+忘れる	傘 を 忘れました。	かさ を わすれました。	I left my umbrella behind.
+分かる	よく 分かりません。	よく わかりません。	I don't really understand.
+知る	彼 を 知って います か。	かれ を しって います か。	Do you know him?
+思う	明日 は 雨 だ と 思います。	あした は あめ だ と おもいます。	I think it will rain tomorrow.
+言う	もう 一度 言って ください。	もう いちど いって ください。	Please say it one more time.
+始める	テスト を 始めます。	テスト を はじめます。	We will now begin the test.
+終わる	仕事 は 六時 に 終わります。	しごと は ろくじ に おわります。	Work ends at six.
+使う	この ペン を 使って ください。	この ペン を つかって ください。	Please use this pen.
+住む	どこ に 住んで います か。	どこ に すんで います か。	Where do you live?
+持つ	車 を 持って います。	くるま を もって います。	I have a car.
+取る	写真 を 撮って ください。	しゃしん を とって ください。	Please take a photo.
+置く	机 の 上 に 置いて ください。	つくえ の うえ に おいて ください。	Please put it on the desk.
+売る	この 店 で 何 を 売って います か。	この みせ で なに を うって います か。	What does this shop sell?
+払う	カード で 払います。	カード で はらいます。	I'll pay by card.
+送る	メール を 送りました。	メール を おくりました。	I sent an email.
+もらう	友達 から 手紙 を もらいました。	ともだち から てがみ を もらいました。	I got a letter from a friend.
+あげる	妹 に 本 を あげました。	いもうと に ほん を あげました。	I gave my little sister a book.
+洗う	皿 を 洗って ください。	さら を あらって ください。	Please wash the dishes.
+着る	新しい 服 を 着ました。	あたらしい ふく を きました。	I wore new clothes.
+脱ぐ	ここ で 靴 を 脱いで ください。	ここ で くつ を ぬいで ください。	Please take off your shoes here.
+履く	ズボン を 履きます。	ズボン を はきます。	I wear pants.
+かぶる	帽子 を かぶって 出かけます。	ぼうし を かぶって でかけます。	I put on a hat and go out.
+呼ぶ	名前 を 呼びました。	なまえ を よびました。	I called the name.
+答える	すぐ 答えて ください。	すぐ こたえて ください。	Please answer right away.
+聞こえる	よく 聞こえません。	よく きこえません。	I can't hear well.
+見える	ここ から 海 が 見えます。	ここ から うみ が みえます。	You can see the sea from here.
+並ぶ	一 時間 並びました。	いち じかん ならびました。	I waited in line for an hour.
+曲がる	次 の 角 を 左 に 曲がって ください。	つぎ の かど を ひだり に まがって ください。	Please turn left at the next corner.
+渡る	橋 を 渡りました。	はし を わたりました。	I crossed the bridge.
+休む	今日 は 会社 を 休みました。	きょう は かいしゃ を やすみました。	I took the day off work today.
+働く	父 は 毎日 働いて います。	ちち は まいにち はたらいて います。	My father works every day.
+死ぬ	犬 が 死にました。	いぬ が しにました。	The dog died.
+生まれる	ソウル で 生まれました。	ソウル で うまれました。	I was born in Seoul.
+結婚する	姉 は 結婚して います。	あね は けっこんして います。	My older sister is married.
+散歩する	毎朝 散歩 します。	まいあさ さんぽ します。	I take a walk every morning.
+掃除する	週末 に 掃除 しました。	しゅうまつ に そうじ しました。	I cleaned on the weekend.
+洗濯する	日曜日 に 洗濯 します。	にちようび に せんたく します。	I do the laundry on Sundays.
+練習する	毎日 練習 して います。	まいにち れんしゅう して います。	I practice every day.
+質問する	何 か 質問 が あります か。	なに か しつもん が あります か。	Do you have any questions?
+広い	広い 公園 です。	ひろい こうえん です。	It's a big park.
+狭い	狭い 道 です。	せまい みち です。	It's a narrow road.
+長い	長い 休み が 欲しい です。	ながい やすみ が ほしい です。	I want a long vacation.
+短い	短い 手紙 を 書きました。	みじかい てがみ を かきました。	I wrote a short letter.
+重い	重い 荷物 を 持ちます。	おもい にもつ を もちます。	I carry heavy luggage.
+軽い	軽い 食事 を しました。	かるい しょくじ を しました。	I had a light meal.
+近い	近い 店 に 行きましょう。	ちかい みせ に いきましょう。	Let's go to a nearby shop.
+早い	まだ 早い です。	まだ はやい です。	It's still early.
+遅い	この バス は 遅い です。	この バス は おそい です。	This bus is slow.
+明るい	彼女 は 明るい 人 です。	かのじょ は あかるい ひと です。	She is a cheerful person.
+暗い	暗い 道 は 危ない です。	くらい みち は あぶない です。	Dark roads are dangerous.
+強い	彼 は 強い 人 です。	かれ は つよい ひと です。	He is a strong person.
+弱い	弱い 雨 が 降って います。	よわい あめ が ふって います。	A light rain is falling.
+多い	この 町 は 車 が 多い です。	この まち は くるま が おおい です。	This town has a lot of cars.
+少ない	雨 が 少ない 年 です。	あめ が すくない とし です。	It's a year with little rain.
+冷たい	冷たい ジュース を ください。	つめたい ジュース を ください。	A cold juice, please.
+熱い	熱い スープ を 飲みます。	あつい スープ を のみます。	I have hot soup.
+涼しい	秋 は 涼しい です。	あき は すずしい です。	Autumn is cool.
+難しい	難しい 問題 です。	むずかしい もんだい です。	It's a difficult problem.
+優しい	優しい 人 が 好き です。	やさしい ひと が すき です。	I like kind people.
+忙しい	忙しい 一 週間 でした。	いそがしい いち しゅうかん でした。	It was a busy week.
+面白い	面白い 映画 でした。	おもしろい えいが でした。	It was an interesting movie.
+つまらない	つまらない 話 です。	つまらない はなし です。	It's a boring story.
+若い	若い 人 が 多い です。	わかい ひと が おおい です。	There are a lot of young people.
+可愛い	可愛い 服 です ね。	かわいい ふく です ね。	Those are cute clothes.
+危ない	危ない。 気 を つけて。	あぶない。 き を つけて。	Watch out! Be careful.
+汚い	汚い 手 で 触らないで。	きたない て で さわらないで。	Don't touch it with dirty hands.
+うるさい	うるさい 音 です ね。	うるさい おと です ね。	That's a loud noise.
+静か	静か な 町 に 住みたい です。	しずか な まち に すみたい です。	I want to live in a quiet town.
+にぎやか	にぎやか な 町 です。	にぎやか な まち です。	It's a lively neighborhood.
+きれい	部屋 を きれい に します。	へや を きれい に します。	I clean up my room.
+有名	有名 な 歌手 です。	ゆうめい な かしゅ です。	He's a famous singer.
+親切	親切 な 人 に 会いました。	しんせつ な ひと に あいました。	I met a kind person.
+便利	便利 な 場所 です。	べんり な ばしょ です。	It's a convenient place.
+暇	暇 な 時 に 本 を 読みます。	ひま な とき に ほん を よみます。	I read books when I'm free.
+大切	大切 な 物 を なくしました。	たいせつ な もの を なくしました。	I lost something important.
+上手	日本語 が 上手 です ね。	にほんご が じょうず です ね。	Your Japanese is good.
+下手	下手 な 字 です。	へた な じ です。	It's poor handwriting.
+嫌い	嫌い な 食べ物 は あります か。	きらい な たべもの は あります か。	Are there any foods you dislike?
+大好き	大好き な 歌 です。	だいすき な うた です。	It's a song I love.
+簡単	簡単 な 料理 を 作ります。	かんたん な りょうり を つくります。	I make a simple dish.
+大丈夫	大丈夫 です か。	だいじょうぶ です か。	Are you all right?
+大変	それ は 大変 でした ね。	それ は たいへん でした ね。	That must have been hard.
+同じ	同じ もの を ください。	おなじ もの を ください。	The same one, please.
+色々	色々 ありがとう ございました。	いろいろ ありがとう ございました。	Thank you for everything.
+特別	特別 な 料理 です。	とくべつ な りょうり です。	It's a special dish.
+丈夫	体 が 丈夫 です。	からだ が じょうぶ です。	I'm in good health.
+残念	残念 です が、 行けません。	ざんねん です が、 いけません。	Unfortunately, I can't go.
+体	体 を 大切 に して ください。	からだ を たいせつ に して ください。	Please take care of yourself.
+顔	顔 が 赤い です よ。	かお が あかい です よ。	Your face is red.
+口	口 が 大きい です。	くち が おおきい です。	He has a big mouth.
+耳	うさぎ は 耳 が 長い です。	うさぎ は みみ が ながい です。	Rabbits have long ears.
+鼻	鼻 水 が 出ます。	はな みず が でます。	I have a runny nose.
+歯	歯 が 痛い です。	は が いたい です。	My tooth hurts.
+髪	彼女 は 髪 が 長い です。	かのじょ は かみ が ながい です。	She has long hair.
+お腹	お腹 が 痛い です。	おなか が いたい です。	My stomach hurts.
+背	背 が 伸びました。	せ が のびました。	I've grown taller.
+声	きれい な 声 です ね。	きれい な こえ です ね。	You have a beautiful voice.
+病気	病気 が 治りました。	びょうき が なおりました。	My illness got better.
+風邪	風邪 に 気 を つけて。	かぜ に き を つけて。	Take care not to catch a cold.
+熱	熱 が 下がりました。	ねつ が さがりました。	My fever went down.
+咳	咳 が 止まりません。	せき が とまりません。	My cough won't stop.
+けが	けが は 大丈夫 です か。	けが は だいじょうぶ です か。	Are you OK after your injury?
+看護師	看護師 さん が 来ました。	かんごし さん が きました。	The nurse came.
+治る	すぐ 治ります よ。	すぐ なおります よ。	You'll get better soon.
+入院する	一 週間 入院 しました。	いっ しゅうかん にゅういん しました。	I was in the hospital for a week.
+気分	今日 は 気分 が いい です。	きょう は きぶん が いい です。	I'm in a good mood today.
+具合	具合 が 悪い です。	ぐあい が わるい です。	I'm not feeling well.
+服	服 が 汚れました。	ふく が よごれました。	My clothes got dirty.
+靴	この 靴 は 大きい です。	この くつ は おおきい です。	These shoes are big.
+帽子	赤い 帽子 です。	あかい ぼうし です。	It's a red hat.
+シャツ	シャツ を 洗いました。	シャツ を あらいました。	I washed my shirt.
+ズボン	黒い ズボン を 履きます。	くろい ズボン を はきます。	I wear black pants.
+スカート	短い スカート です。	みじかい スカート です。	It's a short skirt.
+コート	この コート は 暖かい です。	この コート は あたたかい です。	This coat is warm.
+眼鏡	眼鏡 が ありません。	めがね が ありません。	I can't find my glasses.
+傘	傘 を 忘れました。	かさ を わすれました。	I left my umbrella behind.
+かばん	新しい かばん です。	あたらしい かばん です。	It's a new bag.
+色	この 色 は きれい です。	この いろ は きれい です。	This color is pretty.
+赤い	りんご は 赤い です。	りんご は あかい です。	Apples are red.
+青い	青い シャツ を 着て います。	あおい シャツ を きて います。	He's wearing a blue shirt.
+白い	雪 は 白い です。	ゆき は しろい です。	Snow is white.
+黒い	髪 が 黒い です。	かみ が くろい です。	My hair is black.
+黄色い	バナナ は 黄色い です。	バナナ は きいろい です。	Bananas are yellow.
+茶色	犬 は 茶色 です。	いぬ は ちゃいろ です。	The dog is brown.
+緑	緑 の シャツ が 好き です。	みどり の シャツ が すき です。	I like green shirts.
+ピンク	妹 は ピンク が 好き です。	いもうと は ピンク が すき です。	My little sister likes pink.
+灰色	灰色 の コート です。	はいいろ の コート です。	It's a gray coat.
+犬	犬 が 吠えて います。	いぬ が ほえて います。	The dog is barking.
+猫	猫 が 好き です。	ねこ が すき です。	I like cats.
+鳥	鳥 の 声 が 聞こえます。	とり の こえ が きこえます。	I can hear birds singing.
+馬	馬 は 速い です。	うま は はやい です。	Horses are fast.
+牛	牛 の 肉 です。	うし の にく です。	It's beef.
+豚	豚 の 絵 を 描きました。	ぶた の え を かきました。	I drew a picture of a pig.
+動物	動物 園 に 行きましょう。	どうぶつ えん に いきましょう。	Let's go to the zoo.
+虫	部屋 に 虫 が います。	へや に むし が います。	There's a bug in the room.
+ペット	この アパート は ペット が だめ です。	この アパート は ペット が だめ です。	This apartment doesn't allow pets.
+飼う	犬 を 飼いたい です。	いぬ を かいたい です。	I want to have a dog.
+花	母 に 花 を あげました。	はは に はな を あげました。	I gave my mom flowers.
+木	木 の 下 で 休みます。	き の した で やすみます。	I rest under the tree.
+空	空 に 鳥 が います。	そら に とり が います。	There's a bird in the sky.
+星	星 が 光って います。	ほし が ひかって います。	The stars are shining.
+月	今夜 は 月 が きれい です。	こんや は つき が きれい です。	The moon is beautiful tonight.
+太陽	太陽 は 東 から 出ます。	たいよう は ひがし から でます。	The sun rises in the east.
+草	庭 に 草 が 多い です。	にわ に くさ が おおい です。	There's a lot of grass in the yard.
+石	大きい 石 が あります。	おおきい いし が あります。	There's a big stone.
+島	日本 は 島 の 国 です。	にほん は しま の くに です。	Japan is an island nation.
+森	森 の 中 は 静か です。	もり の なか は しずか です。	It's quiet in the forest.
+曇り	明日 は 曇り でしょう。	あした は くもり でしょう。	It will probably be cloudy tomorrow.
+台風	台風 で 電車 が 止まりました。	たいふう で でんしゃ が とまりました。	The trains stopped because of the typhoon.
+降る	雪 が 降って います。	ゆき が ふって います。	It's snowing.
+止む	雪 が 止みました。	ゆき が やみました。	The snow stopped.
+吹く	強い 風 が 吹いて います。	つよい かぜ が ふいて います。	A strong wind is blowing.
+晴れる	空 が 晴れました。	そら が はれました。	The sky has cleared up.
+天気予報	天気予報 で は 雨 です。	てんきよほう で は あめ です。	The forecast says rain.
+気温	気温 が 下がりました。	きおん が さがりました。	The temperature dropped.
+季節	秋 は いい 季節 です。	あき は いい きせつ です。	Autumn is a nice season.
+蒸し暑い	蒸し暑い 夜 です ね。	むしあつい よる です ね。	It's a muggy night, isn't it?
+地下鉄	地下鉄 は 便利 です。	ちかてつ は べんり です。	The subway is convenient.
+新幹線	新幹線 は 高い です。	しんかんせん は たかい です。	The Shinkansen is expensive.
+タクシー	タクシー を 呼んで ください。	タクシー を よんで ください。	Please call a taxi.
+自転車	新しい 自転車 を 買いました。	あたらしい じてんしゃ を かいました。	I bought a new bike.
+船	大きい 船 が 見えます。	おおきい ふね が みえます。	I can see a big ship.
+運転する	父 は 運転 が 上手 です。	ちち は うんてん が じょうず です。	My father is a good driver.
+道路	新しい 道路 が できました。	あたらしい どうろ が できました。	A new road has been built.
+信号	信号 を 守りましょう。	しんごう を まもりましょう。	Let's obey the traffic lights.
+駐車場	駐車場 が 広い です。	ちゅうしゃじょう が ひろい です。	The parking lot is big.
+乗り換える	ここ で 電車 を 乗り換えます。	ここ で でんしゃ を のりかえます。	I change trains here.
+旅館	古い 旅館 です。	ふるい りょかん です。	It's an old ryokan.
+泊まる	友達 の 家 に 泊まりました。	ともだち の いえ に とまりました。	I stayed at my friend's house.
+予約	予約 が あります。	よやく が あります。	I have a reservation.
+地図	地図 を 書いて ください。	ちず を かいて ください。	Please draw me a map.
+荷物	荷物 を 送りました。	にもつ を おくりました。	I sent the package.
+お土産	これ は 京都 の お土産 です。	これ は きょうと の おみやげ です。	This is a souvenir from Kyoto.
+外国	外国 の 友達 が います。	がいこく の ともだち が います。	I have foreign friends.
+観光	観光 客 が 多い です。	かんこう きゃく が おおい です。	There are a lot of tourists.
+パスポート	パスポート を なくしました。	パスポート を なくしました。	I lost my passport.
+景色	山 の 景色 が 好き です。	やま の けしき が すき です。	I like mountain views.
+授業	今日 は 授業 が ありません。	きょう は じゅぎょう が ありません。	There's no class today.
+宿題	宿題 を 忘れました。	しゅくだい を わすれました。	I forgot my homework.
+試験	試験 に 合格 しました。	しけん に ごうかく しました。	I passed the exam.
+問題	問題 ありません。	もんだい ありません。	No problem.
+答え	答え が 分かりません。	こたえ が わかりません。	I don't know the answer.
+漢字	この 漢字 は 読めません。	この かんじ は よめません。	I can't read this kanji.
+言葉	言葉 の 意味 を 調べます。	ことば の いみ を しらべます。	I look up the meaning of a word.
+意味	意味 が 分かりません。	いみ が わかりません。	I don't understand the meaning.
+辞書	辞書 を 貸して ください。	じしょ を かして ください。	Please lend me your dictionary.
+ノート	ノート を 忘れました。	ノート を わすれました。	I left my notebook behind.
+鉛筆	鉛筆 が 三本 あります。	えんぴつ が さんぼん あります。	I have three pencils.
+消しゴム	消しゴム が ありません。	けしゴム が ありません。	I don't have an eraser.
+紙	白い 紙 を ください。	しろい かみ を ください。	White paper, please.
+作文	作文 の 宿題 が あります。	さくぶん の しゅくだい が あります。	I have essay homework.
+留学生	留学生 が 多い 大学 です。	りゅうがくせい が おおい だいがく です。	It's a university with many international students.
+クラス	同じ クラス です。	おなじ クラス です。	We're in the same class.
+夏休み	夏休み は 長い です。	なつやすみ は ながい です。	Summer vacation is long.
+説明する	もう 一度 説明 して ください。	もう いちど せつめい して ください。	Please explain it once more.
+調べる	ネット で 調べました。	ネット で しらべました。	I looked it up online.
+合格する	大学 に 合格 しました。	だいがく に ごうかく しました。	I got into university.
+会議	会議 は 長かった です。	かいぎ は ながかった です。	The meeting was long.
+社長	社長 に 会いました。	しゃちょう に あいました。	I met the president.
+会社員	会社員 は 忙しい です。	かいしゃいん は いそがしい です。	Office workers are busy.
+給料	給料 が 上がりました。	きゅうりょう が あがりました。	My salary went up.
+事務所	事務所 に 電話 して ください。	じむしょ に でんわ して ください。	Please call the office.
+残業	残業 が 多い 会社 です。	ざんぎょう が おおい かいしゃ です。	It's a company with lots of overtime.
+出張	出張 で 疲れました。	しゅっちょう で つかれました。	I'm tired from the business trip.
+書類	書類 が 多い です。	しょるい が おおい です。	There are a lot of documents.
+アルバイト	アルバイト を 探して います。	アルバイト を さがして います。	I'm looking for a part-time job.
+休み	休み の 日 に 何 を します か。	やすみ の ひ に なに を します か。	What do you do on your days off?
+警察官	兄 は 警察官 です。	あに は けいさつかん です。	My older brother is a police officer.
+歌手	彼女 は 有名 な 歌手 です。	かのじょ は ゆうめい な かしゅ です。	She's a famous singer.
+運転手	運転手 さん に 聞きました。	うんてんしゅ さん に ききました。	I asked the driver.
+店員	店員 は 親切 でした。	てんいん は しんせつ でした。	The salesclerk was kind.
+エンジニア	エンジニア に なりたい です。	エンジニア に なりたい です。	I want to be an engineer.
+弁護士	彼 は 弁護士 です。	かれ は べんごし です。	He is a lawyer.
+主婦	主婦 は 忙しい です。	しゅふ は いそがしい です。	Homemakers are busy.
+画家	画家 に なる の が 夢 です。	がか に なる の が ゆめ です。	My dream is to become a painter.
+農家	農家 で 野菜 を 買いました。	のうか で やさい を かいました。	I bought vegetables at a farm.
+職業	いい 職業 です ね。	いい しょくぎょう です ね。	That's a good job.
+両親	両親 と 住んで います。	りょうしん と すんで います。	I live with my parents.
+祖父	祖父 の 家 に 行きます。	そふ の いえ に いきます。	I'm going to my grandfather's house.
+祖母	祖母 に 電話 しました。	そぼ に でんわ しました。	I called my grandmother.
+兄弟	兄弟 が 三人 います。	きょうだい が さんにん います。	I have three siblings.
+息子	息子 さん は 元気 です か。	むすこ さん は げんき です か。	How is your son?
+娘	娘 と 買い物 に 行きます。	むすめ と かいもの に いきます。	I go shopping with my daughter.
+赤ちゃん	可愛い 赤ちゃん です ね。	かわいい あかちゃん です ね。	What a cute baby!
+親	親 は 心配 して います。	おや は しんぱい して います。	My parents are worried.
+おじ	おじ に 会いました。	おじ に あいました。	I met my uncle.
+おば	おば から 手紙 が 来ました。	おば から てがみ が きました。	A letter came from my aunt.
+男	あの 男 は 誰 です か。	あの おとこ は だれ です か。	Who is that man?
+女	女 の 先生 です。	おんな の せんせい です。	She's a female teacher.
+大人	早く 大人 に なりたい。	はやく おとな に なりたい。	I want to grow up fast.
+みんな	みんな 元気 です。	みんな げんき です。	Everyone is well.
+彼氏	彼氏 と 映画 を 見ました。	かれし と えいが を みました。	I watched a movie with my boyfriend.
+恋人	恋人 が 欲しい です。	こいびと が ほしい です。	I want a partner.
+客	お客 さん が 来ました。	お きゃく さん が きました。	A guest has arrived.
+自分	自分 の 部屋 が 欲しい です。	じぶん の へや が ほしい です。	I want my own room.
+皆さん	皆さん に 感謝 します。	みなさん に かんしゃ します。	I'm grateful to you all.
+嬉しい	会えて 嬉しい です。	あえて うれしい です。	I'm glad to see you.
+悲しい	とても 悲しい です。	とても かなしい です。	I'm very sad.
+寂しい	寂しい 夜 です。	さびしい よる です。	It's a lonely night.
+怖い	怖い 夢 を 見ました。	こわい ゆめ を みました。	I had a scary dream.
+恥ずかしい	恥ずかしい 話 です。	はずかしい はなし です。	It's an embarrassing story.
+心配	母 が 心配 です。	はは が しんぱい です。	I'm worried about my mom.
+怒る	先生 に 怒られました。	せんせい に おこられました。	I got scolded by the teacher.
+泣く	映画 を 見て 泣きました。	えいが を みて なきました。	I cried watching the movie.
+笑う	彼女 は よく 笑います。	かのじょ は よく わらいます。	She laughs a lot.
+驚く	とても 驚きました。	とても おどろきました。	I was really surprised.
+歯磨き	歯磨き を 忘れないで。	はみがき を わすれないで。	Don't forget to brush your teeth.
+シャワー	朝 シャワー を 浴びました。	あさ シャワー を あびました。	I took a shower in the morning.
+買い物	買い物 が 好き です。	かいもの が すき です。	I like shopping.
+ゴミ	ゴミ の 日 は 月曜日 です。	ゴミ の ひ は げつようび です。	Garbage day is Monday.
+捨てる	ここ に 捨てないで ください。	ここ に すてないで ください。	Please don't throw things away here.
+引っ越す	大阪 に 引っ越しました。	おおさか に ひっこしました。	I moved to Osaka.
+アパート	新しい アパート です。	あたらしい アパート です。	It's a new apartment.
+家賃	家賃 を 払いました。	やちん を はらいました。	I paid the rent.
+生活	一人 の 生活 に 慣れました。	ひとり の せいかつ に なれました。	I've gotten used to living alone.
+習慣	早起き の 習慣 が あります。	はやおき の しゅうかん が あります。	I'm in the habit of getting up early.
+趣味	私 の 趣味 は 読書 です。	わたし の しゅみ は どくしょ です。	My hobby is reading.
+読書	秋 は 読書 の 季節 です。	あき は どくしょ の きせつ です。	Autumn is the season for reading.
+ゲーム	新しい ゲーム を 買いました。	あたらしい ゲーム を かいました。	I bought a new game.
+釣り	釣り が 趣味 です。	つり が しゅみ です。	Fishing is my hobby.
+ピアノ	ピアノ を 習って います。	ピアノ を ならって います。	I'm taking piano lessons.
+ギター	ギター を 買いました。	ギター を かいました。	I bought a guitar.
+弾く	ギター を 弾いて ください。	ギター を ひいて ください。	Please play the guitar.
+描く	猫 の 絵 を 描きました。	ねこ の え を かきました。	I drew a picture of a cat.
+絵	壁 に 絵 を かけます。	かべ に え を かけます。	I hang a picture on the wall.
+登山	登山 は 楽しい です。	とざん は たのしい です。	Hiking is fun.
+サッカー	サッカー の 試合 を 見ます。	サッカー の しあい を みます。	I watch a soccer match.
+野球	野球 を 見に 行きます。	やきゅう を みに いきます。	I'm going to watch baseball.
+テニス	毎週 テニス を して います。	まいしゅう テニス を して います。	I play tennis every week.
+水泳	水泳 は 体 に いい です。	すいえい は からだ に いい です。	Swimming is good for your body.
+試合	試合 に 勝ちました。	しあい に かちました。	We won the match.
+勝つ	私 たち が 勝ちました。	わたし たち が かちました。	We won.
+負ける	昨日 は 負けました。	きのう は まけました。	We lost yesterday.
+選手	有名 な 選手 です。	ゆうめい な せんしゅ です。	He's a famous athlete.
+運動	運動 が 足りません。	うんどう が たりません。	I don't get enough exercise.
+ボール	ボール で 遊びます。	ボール で あそびます。	I play with a ball.
+値段	値段 が 高い です。	ねだん が たかい です。	The price is high.
+財布	新しい 財布 です。	あたらしい さいふ です。	It's a new wallet.
+お釣り	お釣り は 百 円 です。	おつり は ひゃく えん です。	The change is a hundred yen.
+レシート	レシート は 要りません。	レシート は いりません。	I don't need a receipt.
+セール	セール で 安く 買いました。	セール で やすく かいました。	I bought it cheap in a sale.
+品物	品物 を 選びます。	しなもの を えらびます。	I choose the goods.
+選ぶ	どれ を 選びます か。	どれ を えらびます か。	Which one will you choose?
+試着する	試着 して も いい です か。	しちゃく して も いい です か。	May I try it on?
+袋	袋 に 入れて ください。	ふくろ に いれて ください。	Please put it in a bag.
+足りる	時間 が 足りません。	じかん が たりません。	There isn't enough time.
+話	話 が あります。	はなし が あります。	I have something to tell you.
+手紙	母 から 手紙 が 来ました。	はは から てがみ が きました。	A letter came from my mom.
+メール	メール を 読みました。	メール を よみました。	I read the email.
+返事	すぐ 返事 を します。	すぐ へんじ を します。	I'll reply right away.
+番号	番号 を 忘れました。	ばんごう を わすれました。	I forgot the number.
+住所	新しい 住所 です。	あたらしい じゅうしょ です。	It's my new address.
+約束	明日 約束 が あります。	あした やくそく が あります。	I have plans tomorrow.
+相談	相談 が あります。	そうだん が あります。	I have something to discuss.
+連絡	連絡 が ありません。	れんらく が ありません。	I haven't heard anything.
+挨拶	先生 に 挨拶 しました。	せんせい に あいさつ しました。	I greeted the teacher.
+どこか	どこか で 会いました か。	どこか で あいました か。	Have we met somewhere?
+何か	何か 質問 は あります か。	なにか しつもん は あります か。	Do you have any questions?
+誰か	誰か 助けて。	だれか たすけて。	Somebody help!
+いつか	いつか また 会いましょう。	いつか また あいましょう。	Let's meet again someday.
+あそこ	あそこ で 待って います。	あそこ で まって います。	I'm waiting over there.
+そこ	そこ は 危ない です。	そこ は あぶない です。	It's dangerous there.
+こちら	こちら は 田中 さん です。	こちら は たなか さん です。	This is Mr. Tanaka.
+あちら	あちら の 方 は 誰 です か。	あちら の かた は だれ です か。	Who is that person over there?
+この	この 店 は 安い です。	この みせ は やすい です。	This shop is cheap.
+あの	あの 山 は 高い です。	あの やま は たかい です。	That mountain is high.
+よく	よく 分かりました。	よく わかりました。	I understood well.
+時々	時々 雨 が 降ります。	ときどき あめ が ふります。	It rains sometimes.
+いつも	いつも ありがとう。	いつも ありがとう。	Thanks as always.
+たくさん	人 が たくさん います。	ひと が たくさん います。	There are a lot of people.
+少し	日本語 が 少し 分かります。	にほんご が すこし わかります。	I understand a little Japanese.
+もう	もう 一度 お願い します。	もう いちど おねがい します。	Once more, please.
+まだ	まだ 九時 です。	まだ くじ です。	It's still nine o'clock.
+すぐ	駅 は すぐ そこ です。	えき は すぐ そこ です。	The station is right there.
+ちょっと	ちょっと 高い です。	ちょっと たかい です。	It's a bit expensive.
+ゆっくり	ゆっくり 休んで ください。	ゆっくり やすんで ください。	Please get some good rest.
+もっと	もっと 大きい の が あります か。	もっと おおきい の が あります か。	Do you have a bigger one?
+一番	一番 高い 山 です。	いちばん たかい やま です。	It's the highest mountain.
+本当に	本当に おいしい です。	ほんとうに おいしい です。	It's really delicious.
+たぶん	彼 は たぶん 来ません。	かれ は たぶん きません。	He probably won't come.
+きっと	きっと 来て ください ね。	きっと きて ください ね。	Be sure to come.
+初めて	初めて 寿司 を 食べました。	はじめて すし を たべました。	I ate sushi for the first time.
+また	また 雨 です。	また あめ です。	Rain again.
+まず	まず 名前 を 書いて ください。	まず なまえ を かいて ください。	First, please write your name.
+だんだん	だんだん 分かって きました。	だんだん わかって きました。	I've gradually come to understand.
+ずっと	こっち の 方 が ずっと いい です。	こっち の ほう が ずっと いい です。	This one is much better.
+全然	全然 大丈夫 です。	ぜんぜん だいじょうぶ です。	I'm totally fine.
+あまり	あまり 高く ない です。	あまり たかく ない です。	It's not very expensive.
+大体	大体 一 時間 かかります。	だいたい いち じかん かかります。	It takes about an hour.
+必ず	必ず 電話 します。	かならず でんわ します。	I'll definitely call.
+特に	特に 問題 は ありません。	とくに もんだい は ありません。	There's no particular problem.
+急に	急に 寒く なりました。	きゅうに さむく なりました。	It suddenly got cold.
+やっと	やっと 分かりました。	やっと わかりました。	I finally understood.
+さっき	さっき 食べました。	さっき たべました。	I ate a little while ago.
+これから	これから よろしく お願い します。	これから よろしく おねがい します。	I look forward to working with you.
+今度	今度 の 日曜日 は 暇 です。	こんど の にちようび は ひま です。	I'm free this Sunday.
+だから	だから 言いました よ。	だから いいました よ。	That's why I told you.
+それから	それから どう しました か。	それから どう しました か。	What did you do after that?
+しかし	しかし 時間 が ありません。	しかし じかん が ありません。	However, there's no time.
+それでは	それでは また 明日。	それでは また あした。	Well then, see you tomorrow.
+例えば	例えば 何 です か。	たとえば なん です か。	For example, what?
+ところで	ところで、 彼 は 元気 です か。	ところで、 かれ は げんき です か。	By the way, how is he?
+または	電話 または メール で 連絡 します。	でんわ または メール で れんらく します。	I'll contact you by phone or email.
+すると	ボタン を 押した。 すると 音 が した。	ボタン を おした。 すると おと が した。	I pressed the button. Then there was a sound.
+もし	もし 時間 が あれば 来て ください。	もし じかん が あれば きて ください。	If you have time, please come.
+けれども	高い けれども 買います。	たかい けれども かいます。	It's expensive, but I'll buy it.
+なる	寒く なりました。	さむく なりました。	It got cold.
+できる	駅 の 前 に 店 が できました。	えき の まえ に みせ が できました。	A shop opened in front of the station.
+かかる	お金 が かかります。	おかね が かかります。	It costs money.
+始まる	授業 が 始まりました。	じゅぎょう が はじまりました。	Class has started.
+変わる	町 が 変わりました。	まち が かわりました。	The town has changed.
+変える	予定 を 変えました。	よてい を かえました。	I changed my plans.
+決める	もう 決めました。	もう きめました。	I've already decided.
+続ける	練習 を 続けて ください。	れんしゅう を つづけて ください。	Please keep practicing.
+止まる	時計 が 止まりました。	とけい が とまりました。	The clock stopped.
+止める	ここ で 止めて ください。	ここ で とめて ください。	Please stop here.
+探す	仕事 を 探して います。	しごと を さがして います。	I'm looking for a job.
+見つける	財布 を 見つけました。	さいふ を みつけました。	I found my wallet.
+なくす	鍵 を なくしました。	かぎ を なくしました。	I lost my key.
+落とす	スマホ を 落としました。	スマホ を おとしました。	I dropped my smartphone.
+拾う	財布 を 拾いました。	さいふ を ひろいました。	I found a wallet on the ground.
+押す	ドア を 押して ください。	ドア を おして ください。	Please push the door.
+引く	風邪 を 引きました。	かぜ を ひきました。	I caught a cold.
+投げる	石 を 投げないで ください。	いし を なげないで ください。	Please don't throw stones.
+切る	野菜 を 切って ください。	やさい を きって ください。	Please cut the vegetables.
+運ぶ	机 を 運びました。	つくえ を はこびました。	I moved the desk.
+手伝う	ちょっと 手伝って ください。	ちょっと てつだって ください。	Please help me a bit.
+助ける	助けて ください。	たすけて ください。	Help me, please!
+困る	お金 が なくて 困って います。	おかね が なくて こまって います。	I'm in trouble because I have no money.
+急ぐ	急いで ください。	いそいで ください。	Please hurry.
+遅れる	電車 が 遅れて います。	でんしゃ が おくれて います。	The train is running late.
+間に合う	授業 に 間に合いました。	じゅぎょう に まにあいました。	I made it to class on time.
+慣れる	日本 の 生活 に 慣れました。	にほん の せいかつ に なれました。	I've gotten used to life in Japan.
+頑張る	頑張って ください。	がんばって ください。	Good luck!
+楽しむ	パーティー を 楽しみました。	パーティー を たのしみました。	I enjoyed the party.
+貯める	旅行 の ため に 貯めて います。	りょこう の ため に ためて います。	I'm saving up for a trip.
+集める	ゴミ を 集めて ください。	ゴミ を あつめて ください。	Please collect the trash.
+比べる	二つ を 比べて ください。	ふたつ を くらべて ください。	Please compare the two.
+数える	十 まで 数えて ください。	じゅう まで かぞえて ください。	Please count to ten.
+迎える	空港 に 迎え に 行きます。	くうこう に むかえ に いきます。	I'm going to pick someone up at the airport.
+届く	手紙 が 届きました。	てがみ が とどきました。	The letter arrived.
+届ける	警察 に 届けました。	けいさつ に とどけました。	I reported it to the police.
+片付ける	机 の 上 を 片付けて ください。	つくえ の うえ を かたづけて ください。	Please clear off your desk.
+汚れる	靴 が 汚れました。	くつ が よごれました。	My shoes got dirty.
+壊れる	パソコン が 壊れました。	パソコン が こわれました。	My computer broke.
+壊す	お腹 を 壊しました。	おなか を こわしました。	I have an upset stomach.
+直す	間違い を 直して ください。	まちがい を なおして ください。	Please correct the mistakes.
+間違える	道 を 間違えました。	みち を まちがえました。	I took a wrong turn.
+割れる	皿 が 割れました。	さら が われました。	The plate broke.
+落ちる	試験 に 落ちました。	しけん に おちました。	I failed the exam.
+上がる	どうぞ 上がって ください。	どうぞ あがって ください。	Please come in.
+下がる	気温 が 下がりました。	きおん が さがりました。	The temperature dropped.
+増える	体重 が 増えました。	たいじゅう が ふえました。	I've put on weight.
+減る	お腹 が 減りました。	おなか が へりました。	I'm hungry.

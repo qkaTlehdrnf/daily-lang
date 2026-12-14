@@ -1,0 +1,166 @@
+# N5 · Japanese (en) — scripts/build-pairs.mjs 가 packs/ko-ja/n5.tsv + trans/ja/en/n5.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## First greetings 👋
+こんにちは	こんにちは	hello (daytime greeting)	こんにちは、 田中 です。	こんにちは、 たなか です。	Hello, I'm Tanaka.
+さようなら	さようなら	goodbye	先生、 さようなら。	せんせい、 さようなら。	Goodbye, teacher.
+ありがとう	ありがとう	thank you	ありがとう ございます。	ありがとう ございます。	Thank you very much.
+すみません	すみません	excuse me, I'm sorry	すみません、 駅 は どこ です か。	すみません、 えき は どこ です か。	Excuse me, where is the station?
+はい	はい	yes	はい、 学生 です。	はい、 がくせい です。	Yes, I'm a student.
+いいえ	いいえ	no	いいえ、 先生 じゃ ありません。	いいえ、 せんせい じゃ ありません。	No, I'm not a teacher.
+お願いします	おねがいします	please	水 を お願いします。	みず を おねがいします。	Water, please.
+おはよう	おはよう	good morning	おはよう ございます。	おはよう ございます。	Good morning. (polite)
+おやすみ	おやすみ	good night	おやすみ なさい。	おやすみ なさい。	Good night. (polite)
+はじめまして	はじめまして	nice to meet you	はじめまして、 キム です。	はじめまして、 キム です。	Nice to meet you, I'm Kim.
+## You and me 🙋
+私	わたし	I, me	私 は 韓国人 です。	わたし は かんこくじん です。	I'm Korean.
+あなた	あなた	you	あなた の 名前 は？	あなた の なまえ は？	What's your name?
+彼	かれ	he, boyfriend	彼 は 私 の 友達 です。	かれ は わたし の ともだち です。	He is my friend.
+彼女	かのじょ	she, girlfriend	彼女 は 先生 です。	かのじょ は せんせい です。	She is a teacher.
+私たち	わたしたち	we, us	私たち は 学生 です。	わたしたち は がくせい です。	We are students.
+名前	なまえ	name	名前 を 書いて ください。	なまえ を かいて ください。	Please write your name.
+人	ひと	person	あの 人 は 誰 です か。	あの ひと は だれ です か。	Who is that person?
+友達	ともだち	friend	友達 と 映画 を 見ます。	ともだち と えいが を みます。	I watch movies with my friends.
+これ	これ	this (one)	これ は 何 です か。	これ は なん です か。	What is this?
+それ	それ	that (one, near you)	それ は 私 の 本 です。	それ は わたし の ほん です。	That's my book.
+## Numbers 🔢
+一	いち	one	今 一時 です。	いま いちじ です。	It's one o'clock now.
+二	に	two	二月 は 寒い です。	にがつ は さむい です。	February is cold.
+三	さん	three	三時 に 会いましょう。	さんじ に あいましょう。	Let's meet at three.
+四	よん	four	四月 は 春 です。	しがつ は はる です。	April is spring.
+五	ご	five	五分 待って ください。	ごふん まって ください。	Please wait five minutes.
+六	ろく	six	六時 に 起きます。	ろくじ に おきます。	I get up at six.
+七	なな	seven	七時 に 朝ご飯 を 食べます。	しちじ に あさごはん を たべます。	I eat breakfast at seven.
+八	はち	eight	学校 は 八時 から です。	がっこう は はちじ から です。	School starts at eight.
+九	きゅう	nine	九月 に 旅行 します。	くがつ に りょこう します。	I'm traveling in September.
+十	じゅう	ten	十時 に 寝ます。	じゅうじ に ねます。	I go to bed at ten.
+## Family 👨‍👩‍👧
+家族	かぞく	family	私 の 家族 は 四人 です。	わたし の かぞく は よにん です。	There are four people in my family.
+父	ちち	(my) father	父 は 会社員 です。	ちち は かいしゃいん です。	My father is an office worker.
+母	はは	(my) mother	母 は 料理 が 上手 です。	はは は りょうり が じょうず です。	My mother is a good cook.
+兄	あに	(my) older brother	兄 は 背 が 高い です。	あに は せ が たかい です。	My older brother is tall.
+姉	あね	(my) older sister	姉 は 東京 に います。	あね は とうきょう に います。	My older sister is in Tokyo.
+弟	おとうと	younger brother	弟 は 高校生 です。	おとうと は こうこうせい です。	My little brother is in high school.
+妹	いもうと	younger sister	妹 は 音楽 が 好き です。	いもうと は おんがく が すき です。	My little sister likes music.
+子ども	こども	child	子ども が 公園 で 遊んで います。	こども が こうえん で あそんで います。	A child is playing in the park.
+夫	おっと	(my) husband	夫 は 医者 です。	おっと は いしゃ です。	My husband is a doctor.
+妻	つま	(my) wife	妻 は 銀行 で 働いて います。	つま は ぎんこう で はたらいて います。	My wife works at a bank.
+## Food and drink 🍚
+水	みず	water	水 を ください。	みず を ください。	Water, please.
+コーヒー	コーヒー	coffee	毎朝 コーヒー を 飲みます。	まいあさ コーヒー を のみます。	I drink coffee every morning.
+お茶	おちゃ	tea, green tea	お茶 は いかが です か。	おちゃ は いかが です か。	Would you like some tea?
+パン	パン	bread	朝 は パン を 食べます。	あさ は パン を たべます。	I eat bread in the morning.
+ご飯	ごはん	rice, meal	ご飯 を 食べましょう。	ごはん を たべましょう。	Let's eat.
+肉	にく	meat	私 は 肉 が 好き です。	わたし は にく が すき です。	I like meat.
+魚	さかな	fish	この 魚 は おいしい です。	この さかな は おいしい です。	This fish is delicious.
+りんご	りんご	apple	りんご を 三つ 買います。	りんご を みっつ かいます。	I'll buy three apples.
+食べる	たべる	to eat	一緒 に 食べる？	いっしょ に たべる？	Want to eat together?
+飲む	のむ	to drink	何 を 飲む？	なに を のむ？	What will you drink?
+## Time ⏰
+今日	きょう	today	今日 は 月曜日 です。	きょう は げつようび です。	Today is Monday.
+明日	あした	tomorrow	また 明日。	また あした。	See you tomorrow.
+昨日	きのう	yesterday	昨日 は 忙しかった です。	きのう は いそがしかった です。	I was busy yesterday.
+今	いま	now	今 家 に います。	いま いえ に います。	I'm at home now.
+朝	あさ	morning	朝 六時 に 起きます。	あさ ろくじ に おきます。	I get up at six in the morning.
+夜	よる	night	夜 は 本 を 読みます。	よる は ほん を よみます。	I read books at night.
+時間	じかん	time	時間 が ありません。	じかん が ありません。	I don't have time.
+毎日	まいにち	every day	毎日 日本語 を 勉強 します。	まいにち にほんご を べんきょう します。	I study Japanese every day.
+週末	しゅうまつ	weekend	週末 は 何 を します か。	しゅうまつ は なに を します か。	What do you do on weekends?
+来年	らいねん	next year	来年 日本 へ 行きます。	らいねん にほん へ いきます。	I'm going to Japan next year.
+## Places 🏙️
+家	いえ	house, home	家 に 帰ります。	いえ に かえります。	I'm going home.
+学校	がっこう	school	バス で 学校 へ 行きます。	バス で がっこう へ いきます。	I go to school by bus.
+レストラン	レストラン	restaurant	この レストラン は 安い です。	この レストラン は やすい です。	This restaurant is cheap.
+駅	えき	station	駅 は どこ です か。	えき は どこ です か。	Where is the station?
+病院	びょういん	hospital	病院 へ 行きます。	びょういん へ いきます。	I'm going to the hospital.
+店	みせ	shop, store	店 は 九時 に 開きます。	みせ は くじ に あきます。	The shop opens at nine.
+町	まち	town, neighborhood	静か な 町 です。	しずか な まち です。	It's a quiet town.
+国	くに	country	どこ の 国 の 人 です か。	どこ の くに の ひと です か。	Which country are you from?
+どこ	どこ	where	トイレ は どこ です か。	トイレ は どこ です か。	Where is the restroom?
+ここ	ここ	here	ここ は 私 の 家 です。	ここ は わたし の いえ です。	This is my house.
+## Actions 🏃
+行く	いく	to go	明日 学校 に 行く。	あした がっこう に いく。	I'm going to school tomorrow.
+来る	くる	to come	友達 が 家 に 来る。	ともだち が いえ に くる。	A friend is coming to my house.
+見る	みる	to see, to watch	テレビ を 見る。	テレビ を みる。	I watch TV.
+聞く	きく	to listen, to ask	音楽 を 聞く。	おんがく を きく。	I listen to music.
+話す	はなす	to speak, to talk	日本語 を 話す。	にほんご を はなす。	I speak Japanese.
+読む	よむ	to read	毎晩 本 を 読む。	まいばん ほん を よむ。	I read books every night.
+書く	かく	to write	手紙 を 書く。	てがみ を かく。	I write a letter.
+買う	かう	to buy	新しい 服 を 買う。	あたらしい ふく を かう。	I'm buying new clothes.
+する	する	to do	一緒 に 宿題 を する。	いっしょ に しゅくだい を する。	We do homework together.
+会う	あう	to meet	駅 で 友達 に 会う。	えき で ともだち に あう。	I meet my friend at the station.
+## Shapes and states 🌈
+大きい	おおきい	big	大きい 犬 です ね。	おおきい いぬ です ね。	That's a big dog.
+小さい	ちいさい	small	私 の 部屋 は 小さい です。	わたし の へや は ちいさい です。	My room is small.
+いい	いい	good	いい 天気 です ね。	いい てんき です ね。	Nice weather, isn't it?
+悪い	わるい	bad	今日 は 天気 が 悪い です。	きょう は てんき が わるい です。	The weather is bad today.
+新しい	あたらしい	new	新しい 電話 です。	あたらしい でんわ です。	It's a new phone.
+古い	ふるい	old (things)	これ は 古い 本 です。	これ は ふるい ほん です。	This is an old book.
+暑い	あつい	hot (weather)	今日 は 暑い です。	きょう は あつい です。	It's hot today.
+寒い	さむい	cold (weather)	冬 は 寒い です。	ふゆ は さむい です。	Winter is cold.
+高い	たかい	expensive, high	この かばん は 高い です。	この かばん は たかい です。	This bag is expensive.
+安い	やすい	cheap	この 店 は 安い です。	この みせ は やすい です。	This shop is cheap.
+## Work and study 💼
+仕事	しごと	work, job	仕事 は 九時 から です。	しごと は くじ から です。	Work starts at nine.
+勉強	べんきょう	study	図書館 で 勉強 します。	としょかん で べんきょう します。	I study at the library.
+学生	がくせい	student	私 は 大学 の 学生 です。	わたし は だいがく の がくせい です。	I'm a university student.
+先生	せんせい	teacher	山田 先生 は 優しい です。	やまだ せんせい は やさしい です。	Mr. Yamada is kind.
+本	ほん	book	この 本 は おもしろい です。	この ほん は おもしろい です。	This book is interesting.
+ペン	ペン	pen	ペン を 貸して ください。	ペン を かして ください。	Please lend me a pen.
+電話	でんわ	telephone, phone call	あとで 電話 します。	あとで でんわ します。	I'll call you later.
+パソコン	パソコン	computer (PC)	パソコン で 仕事 を します。	パソコン で しごと を します。	I work on a computer.
+会社	かいしゃ	company, office	会社 は 東京 に あります。	かいしゃ は とうきょう に あります。	The company is in Tokyo.
+お金	おかね	money	お金 が ありません。	おかね が ありません。	I don't have any money.
+## Questions and connectors ❓
+何	なに	what	何 を 食べます か。	なに を たべます か。	What will you eat?
+誰	だれ	who	あの 人 は 誰 です か。	あの ひと は だれ です か。	Who is that person?
+いつ	いつ	when	誕生日 は いつ です か。	たんじょうび は いつ です か。	When is your birthday?
+どうして	どうして	why	どうして 日本語 を 勉強 します か。	どうして にほんご を べんきょう します か。	Why do you study Japanese?
+どう	どう	how	日本 は どう です か。	にほん は どう です か。	How is Japan?
+いくら	いくら	how much	これ は いくら です か。	これ は いくら です か。	How much is this?
+どれ	どれ	which one	どれ が いい です か。	どれ が いい です か。	Which one is good?
+そして	そして	and, and then	朝 ご飯 を 食べます。 そして 学校 へ 行きます。	あさ ごはん を たべます。 そして がっこう へ いきます。	I eat breakfast. Then I go to school.
+でも	でも	but	高い です。 でも、 おいしい です。	たかい です。 でも、 おいしい です。	It's expensive. But it's delicious.
+とても	とても	very	とても おいしい です。	とても おいしい です。	It's very delicious.
+## Weather and seasons ☀️
+天気	てんき	weather	明日 の 天気 は どう です か。	あした の てんき は どう です か。	What's the weather like tomorrow?
+雨	あめ	rain	雨 が 降って います。	あめ が ふって います。	It's raining.
+雪	ゆき	snow	雪 が 降りました。	ゆき が ふりました。	It snowed.
+風	かぜ	wind	今日 は 風 が 強い です。	きょう は かぜ が つよい です。	The wind is strong today.
+春	はる	spring	春 は 暖かい です。	はる は あたたかい です。	Spring is warm.
+夏	なつ	summer	夏 は 海 へ 行きます。	なつ は うみ へ いきます。	In summer I go to the beach.
+秋	あき	autumn, fall	秋 が 一番 好き です。	あき が いちばん すき です。	I like autumn best.
+冬	ふゆ	winter	冬 は 雪 が 多い です。	ふゆ は ゆき が おおい です。	There's a lot of snow in winter.
+暖かい	あたたかい	warm	今日 は 暖かい です ね。	きょう は あたたかい です ね。	It's warm today, isn't it?
+晴れ	はれ	sunny, clear weather	明日 は 晴れ です。	あした は はれ です。	It will be sunny tomorrow.
+## Transportation and travel 🚌
+車	くるま	car	父 の 車 は 白い です。	ちち の くるま は しろい です。	My father's car is white.
+バス	バス	bus	バス は 何時 に 来ます か。	バス は なんじ に きます か。	What time does the bus come?
+電車	でんしゃ	train	電車 で 会社 へ 行きます。	でんしゃ で かいしゃ へ いきます。	I go to work by train.
+飛行機	ひこうき	airplane	飛行機 で 大阪 へ 行きます。	ひこうき で おおさか へ いきます。	I'm flying to Osaka.
+切符	きっぷ	ticket	切符 を 二枚 ください。	きっぷ を にまい ください。	Two tickets, please.
+ホテル	ホテル	hotel	ホテル は 駅 の 近く です。	ホテル は えき の ちかく です。	The hotel is near the station.
+旅行	りょこう	travel, trip	来月 旅行 に 行きます。	らいげつ りょこう に いきます。	I'm going on a trip next month.
+左	ひだり	left	次 の 角 を 左 です。	つぎ の かど を ひだり です。	Turn left at the next corner.
+右	みぎ	right	銀行 は 右 に あります。	ぎんこう は みぎ に あります。	The bank is on the right.
+遠い	とおい	far	駅 は 遠い です か。	えき は とおい です か。	Is the station far?
+## Body and health 💪
+頭	あたま	head	頭 が 痛い です。	あたま が いたい です。	I have a headache.
+目	め	eye	目 が 疲れました。	め が つかれました。	My eyes are tired.
+手	て	hand	手 を 洗って ください。	て を あらって ください。	Please wash your hands.
+足	あし	foot, leg	足 が 痛い です。	あし が いたい です。	My leg hurts.
+痛い	いたい	painful, hurts	お腹 が 痛い です。	おなか が いたい です。	My stomach hurts.
+医者	いしゃ	doctor	医者 に 行って ください。	いしゃ に いって ください。	Please go see a doctor.
+薬	くすり	medicine	この 薬 を 飲んで ください。	この くすり を のんで ください。	Please take this medicine.
+疲れる	つかれる	to get tired	仕事 は 疲れる。	しごと は つかれる。	Work is tiring.
+寝る	ねる	to sleep, to go to bed	毎晩 十一時 に 寝る。	まいばん じゅういちじ に ねる。	I go to bed at eleven every night.
+元気	げんき	well, healthy, energetic	お元気 です か。	おげんき です か。	How are you? (polite)
+## Hobbies and daily life 🎵
+好き	すき	liked, fond of	私 は 猫 が 好き です。	わたし は ねこ が すき です。	I like cats.
+音楽	おんがく	music	音楽 を 聞きます。	おんがく を ききます。	I listen to music.
+映画	えいが	movie	週末 に 映画 を 見ます。	しゅうまつ に えいが を みます。	I watch movies on weekends.
+スポーツ	スポーツ	sports	どんな スポーツ が 好き です か。	どんな スポーツ が すき です か。	What sports do you like?
+遊ぶ	あそぶ	to play, to hang out	公園 で 遊ぶ。	こうえん で あそぶ。	I play in the park.
+一緒に	いっしょに	together	一緒に 行きましょう。	いっしょに いきましょう。	Let's go together.
+楽しい	たのしい	fun, enjoyable	旅行 は 楽しい です。	りょこう は たのしい です。	Traveling is fun.
+料理	りょうり	cooking, dish	母 の 料理 は おいしい です。	はは の りょうり は おいしい です。	My mother's cooking is delicious.
+写真	しゃしん	photo	写真 を 撮って も いい です か。	しゃしん を とって も いい です か。	May I take a photo?
+歌	うた	song	この 歌 が 好き です。	この うた が すき です。	I like this song.

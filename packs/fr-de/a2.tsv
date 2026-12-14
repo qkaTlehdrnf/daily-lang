@@ -1,0 +1,361 @@
+# A2 · allemand (fr) — scripts/build-pairs.mjs 가 packs/ko-de/a2.tsv + trans/de/fr/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Jours de la semaine 📅
+der Montag	/ˈmoːntaːk/	le lundi	Am Montag arbeite ich.		Le lundi, je travaille.
+der Dienstag	/ˈdiːnstaːk/	le mardi	Am Dienstag habe ich Deutsch.		Le mardi, j'ai allemand.
+der Mittwoch	/ˈmɪtvɔx/	le mercredi	Am Mittwoch gehe ich schwimmen.		Le mercredi, je vais nager.
+der Donnerstag	/ˈdɔnɐstaːk/	le jeudi	Am Donnerstag treffe ich Anna.		Jeudi, je vois Anna.
+der Freitag	/ˈfʁaɪ̯taːk/	le vendredi	Am Freitag gehen wir aus.		Le vendredi, nous sortons.
+der Samstag	/ˈzamstaːk/	le samedi	Am Samstag putze ich.		Le samedi, je fais le ménage.
+der Sonntag	/ˈzɔntaːk/	le dimanche	Am Sonntag schlafe ich lange.		Le dimanche, je fais la grasse matinée.
+der Vormittag	/ˈfoːɐ̯mɪtaːk/	la matinée	Am Vormittag lerne ich.		Le matin, j'étudie.
+der Nachmittag	/ˈnaːxmɪtaːk/	l'après-midi	Am Nachmittag trinke ich Kaffee.		L'après-midi, je bois un café.
+der Mittag	/ˈmɪtaːk/	le midi	Zu Mittag esse ich Suppe.		À midi, je mange une soupe.
+## Mois 🗓️
+der Januar	/ˈjanuaːɐ̯/	janvier	Im Januar ist es kalt.		Il fait froid en janvier.
+der Februar	/ˈfeːbʁuaːɐ̯/	février	Der Februar ist kurz.		Février est court.
+der März	/mɛʁts/	mars	Im März beginnt der Frühling.		Le printemps commence en mars.
+der April	/aˈpʁɪl/	avril	Im April regnet es viel.		En avril, il pleut beaucoup.
+der Mai	/maɪ̯/	mai	Im Mai blühen die Blumen.		En mai, les fleurs fleurissent.
+der Juni	/ˈjuːni/	juin	Im Juni ist es warm.		En juin, il fait chaud.
+der Juli	/ˈjuːli/	juillet	Im Juli mache ich Urlaub.		En juillet, je pars en vacances.
+der August	/aʊ̯ˈɡʊst/	août	Im August fahren wir ans Meer.		En août, nous allons à la mer.
+der September	/zɛpˈtɛmbɐ/	septembre	Im September beginnt die Schule.		L'école commence en septembre.
+der Dezember	/deˈtsɛmbɐ/	décembre	Weihnachten ist im Dezember.		Noël est en décembre.
+## Couleurs 🎨
+die Farbe	/ˈfaʁbə/	la couleur	Was ist deine Lieblingsfarbe? Diese Farbe ist schön.		Quelle est ta couleur préférée ? Cette couleur est belle.
+rot	/ʁoːt/	rouge	Der Apfel ist rot.		La pomme est rouge.
+blau	/blaʊ̯/	bleu	Der Himmel ist blau.		Le ciel est bleu.
+gelb	/ɡɛlp/	jaune	Die Banane ist gelb.		La banane est jaune.
+grün	/ɡʁyːn/	vert	Das Gras ist grün.		L'herbe est verte.
+schwarz	/ʃvaʁts/	noir	Die Katze ist schwarz.		Le chat est noir.
+weiß	/vaɪ̯s/	blanc	Der Schnee ist weiß.		La neige est blanche.
+grau	/ɡʁaʊ̯/	gris	Der Himmel ist grau.		Le ciel est gris.
+braun	/bʁaʊ̯n/	marron	Der Hund ist braun.		Le chien est marron.
+rosa	/ˈʁoːza/	rose	Das Kleid ist rosa.		La robe est rose.
+## Vêtements 👕
+die Kleidung	/ˈklaɪ̯dʊŋ/	les vêtements	Ich kaufe neue Kleidung.		J'achète de nouveaux vêtements.
+das Hemd	/hɛmt/	la chemise	Das Hemd ist weiß.		La chemise est blanche.
+die Hose	/ˈhoːzə/	le pantalon	Die Hose ist zu lang.		Le pantalon est trop long.
+das Kleid	/klaɪ̯t/	la robe	Das Kleid ist schön.		La robe est belle.
+der Rock	/ʁɔk/	la jupe	Der Rock ist kurz.		La jupe est courte.
+die Schuhe	/ˈʃuːə/	les chaussures	Die Schuhe sind neu.		Les chaussures sont neuves.
+der Hut	/huːt/	le chapeau	Der Hut ist schön.		Le chapeau est beau.
+der Mantel	/ˈmantl̩/	le manteau	Nimm den Mantel mit.		Prends ton manteau.
+der Pullover	/pʊˈloːvɐ/	le pull	Der Pullover ist weich.		Le pull est doux.
+die Socken	/ˈzɔkn̩/	les chaussettes	Wo sind meine Socken?		Où sont mes chaussettes ?
+## La maison 🏠
+das Zimmer	/ˈtsɪmɐ/	la chambre, la pièce	Mein Zimmer ist klein.		Ma chambre est petite.
+die Küche	/ˈkʏçə/	la cuisine	Mama ist in der Küche.		Maman est dans la cuisine.
+das Bad	/baːt/	la salle de bain	Das Bad ist links.		La salle de bain est à gauche.
+das Wohnzimmer	/ˈvoːnˌtsɪmɐ/	le salon	Wir sehen im Wohnzimmer fern.		Nous regardons la télé au salon.
+die Tür	/tyːɐ̯/	la porte	Mach die Tür zu.		Ferme la porte.
+das Fenster	/ˈfɛnstɐ/	la fenêtre	Mach das Fenster auf.		Ouvre la fenêtre.
+der Tisch	/tɪʃ/	la table	Das Essen steht auf dem Tisch.		Le repas est sur la table.
+der Stuhl	/ʃtuːl/	la chaise	Nimm einen Stuhl.		Prends une chaise.
+das Bett	/bɛt/	le lit	Ich gehe ins Bett.		Je vais au lit.
+der Garten	/ˈɡaʁtn̩/	le jardin	Im Garten sind Blumen.		Il y a des fleurs dans le jardin.
+## Nourriture 2 🥨
+der Käse	/ˈkɛːzə/	le fromage	Ich esse gern Käse.		J'aime le fromage.
+die Butter	/ˈbʊtɐ/	le beurre	Brot mit Butter.		Du pain avec du beurre.
+das Ei	/aɪ̯/	l'œuf	Ich esse ein Ei zum Frühstück.		Je mange un œuf au petit-déjeuner.
+die Milch	/mɪlç/	le lait	Ich trinke Milch.		Je bois du lait.
+der Zucker	/ˈtsʊkɐ/	le sucre	Möchtest du Zucker?		Tu veux du sucre ?
+das Salz	/zalts/	le sel	Gib mir das Salz.		Passe-moi le sel.
+das Hähnchen	/ˈhɛːnçən/	le poulet	Heute gibt es Hähnchen.		Aujourd'hui, c'est poulet.
+das Gemüse	/ɡəˈmyːzə/	les légumes	Iss dein Gemüse!		Mange tes légumes !
+das Obst	/oːpst/	les fruits	Ich esse jeden Tag Obst.		Je mange des fruits tous les jours.
+die Suppe	/ˈzʊpə/	la soupe	Die Suppe ist heiß.		La soupe est chaude.
+## Repas 🍽️
+das Frühstück	/ˈfʁyːʃtʏk/	le petit-déjeuner	Das Frühstück ist fertig.		Le petit-déjeuner est prêt.
+das Mittagessen	/ˈmɪtaːkˌʔɛsn̩/	le déjeuner	Das Mittagessen ist um zwölf.		Le déjeuner est à midi.
+das Abendessen	/ˈaːbn̩tˌʔɛsn̩/	le dîner	Das Abendessen ist lecker.		Le dîner est délicieux.
+lecker	/ˈlɛkɐ/	délicieux	Der Kuchen ist lecker.		Le gâteau est délicieux.
+der Hunger	/ˈhʊŋɐ/	la faim	Ich habe Hunger.		J'ai faim.
+der Durst	/dʊʁst/	la soif	Ich habe Durst.		J'ai soif.
+kochen	/ˈkɔxn̩/	cuisiner	Ich koche gern.		J'aime cuisiner.
+die Mahlzeit	/ˈmaːlˌtsaɪ̯t/	le repas	Guten Appetit! Die Mahlzeit ist fertig.		Bon appétit ! Le repas est prêt.
+die Rechnung	/ˈʁɛçnʊŋ/	l'addition	Die Rechnung, bitte.		L'addition, s'il vous plaît.
+der Kuchen	/ˈkuːxn̩/	le gâteau	Das ist mein Geburtstagskuchen. Der Kuchen ist süß.		C'est mon gâteau d'anniversaire. Le gâteau est sucré.
+## Animaux 🐾
+der Hund	/hʊnt/	le chien	Mein Hund heißt Max.		Mon chien s'appelle Max.
+die Katze	/ˈkatsə/	le chat	Die Katze schläft.		Le chat dort.
+der Vogel	/ˈfoːɡl̩/	l'oiseau	Der Vogel singt.		L'oiseau chante.
+das Pferd	/pfeːɐ̯t/	le cheval	Das Pferd läuft schnell.		Le cheval court vite.
+die Kuh	/kuː/	la vache	Die Kuh gibt Milch.		La vache donne du lait.
+das Schwein	/ʃvaɪ̯n/	le cochon	Das Schwein ist rosa.		Le cochon est rose.
+der Hase	/ˈhaːzə/	le lièvre, le lapin	Der Hase frisst eine Karotte.		Le lapin mange une carotte.
+die Maus	/maʊ̯s/	la souris	Die Katze fängt die Maus.		Le chat attrape la souris.
+das Tier	/tiːɐ̯/	l'animal	Was ist dein Lieblingstier? Das Tier hier ist süß.		Quel est ton animal préféré ? L'animal ici est mignon.
+der Bär	/bɛːɐ̯/	l'ours	Der Bär ist groß.		L'ours est grand.
+## Nature 🌳
+der Baum	/baʊ̯m/	l'arbre	Der Baum ist sehr alt.		L'arbre est très vieux.
+die Blume	/ˈbluːmə/	la fleur	Ich schenke dir eine Blume.		Je t'offre une fleur.
+der Berg	/bɛʁk/	la montagne	Wir fahren in die Berge. Der Berg ist hoch.		Nous allons à la montagne. La montagne est haute.
+das Meer	/meːɐ̯/	la mer	Ich schwimme gern im Meer.		J'aime nager dans la mer.
+der Fluss	/flʊs/	la rivière, le fleuve	Der Fluss ist kalt.		La rivière est froide.
+der See	/zeː/	le lac	Der See ist groß.		Le lac est grand.
+der Strand	/ʃtʁant/	la plage	Wir gehen an den Strand.		Nous allons à la plage.
+der Himmel	/ˈhɪml̩/	le ciel	Der Himmel ist klar.		Le ciel est dégagé.
+der Stern	/ʃtɛʁn/	l'étoile	Ich sehe einen Stern.		Je vois une étoile.
+der Mond	/moːnt/	la lune	Der Mond ist heute voll.		C'est la pleine lune aujourd'hui.
+## La ville 🏙️
+die Straße	/ˈʃtʁaːsə/	la rue	Ich wohne in dieser Straße.		J'habite dans cette rue.
+die Brücke	/ˈbʁʏkə/	le pont	Wir gehen über die Brücke.		Nous traversons le pont.
+der Park	/paʁk/	le parc	Ich laufe im Park.		Je cours dans le parc.
+die Bank	/baŋk/	la banque, le banc	Die Bank öffnet um neun.		La banque ouvre à neuf heures.
+die Bibliothek	/biblioˈteːk/	la bibliothèque	Ich lerne in der Bibliothek.		J'étudie à la bibliothèque.
+das Museum	/muˈzeːʊm/	le musée	Das Museum ist am Montag zu.		Le musée est fermé le lundi.
+die Kirche	/ˈkɪʁçə/	l'église	Die Kirche ist sehr alt.		L'église est très ancienne.
+die Post	/pɔst/	la poste	Ich gehe zur Post.		Je vais à la poste.
+die Apotheke	/apoˈteːkə/	la pharmacie	Wo ist die Apotheke?		Où est la pharmacie ?
+der Markt	/maʁkt/	le marché	Ich kaufe Obst auf dem Markt.		J'achète des fruits au marché.
+## Position 📍
+neben	/ˈneːbn̩/	à côté de	Die Bank ist neben der Post.		La banque est à côté de la poste.
+vor	/foːɐ̯/	devant	Ich warte vor dem Kino.		J'attends devant le cinéma.
+hinter	/ˈhɪntɐ/	derrière	Der Garten ist hinter dem Haus.		Le jardin est derrière la maison.
+auf	/aʊ̯f/	sur	Das Buch liegt auf dem Tisch.		Le livre est sur la table.
+unter	/ˈʊntɐ/	sous	Der Hund liegt unter dem Tisch.		Le chien est couché sous la table.
+in	/ɪn/	dans	Die Schlüssel sind in der Tasche.		Les clés sont dans le sac.
+zwischen	/ˈtsvɪʃn̩/	entre	Die Apotheke ist zwischen der Bank und dem Café.		La pharmacie est entre la banque et le café.
+gegenüber	/ɡeːɡn̩ˈʔyːbɐ/	en face de	Der Bahnhof ist gegenüber dem Hotel.		La gare est en face de l'hôtel.
+geradeaus	/ɡəˈʁaːdəˌʔaʊ̯s/	tout droit	Gehen Sie geradeaus.		Allez tout droit.
+nah	/naː/	proche	Der Bahnhof ist nah.		La gare est proche.
+## Transports 🚆
+die U-Bahn	/ˈuːbaːn/	le métro	Ich fahre mit der U-Bahn.		Je prends le métro.
+das Fahrrad	/ˈfaːɐ̯ʁaːt/	le vélo	Ich fahre mit dem Fahrrad zur Arbeit.		Je vais au travail à vélo.
+das Taxi	/ˈtaksi/	le taxi	Nehmen wir ein Taxi?		On prend un taxi ?
+das Schiff	/ʃɪf/	le bateau	Wir fahren mit dem Schiff.		Nous voyageons en bateau.
+die Haltestelle	/ˈhaltəˌʃtɛlə/	l'arrêt	Wo ist die Haltestelle?		Où est l'arrêt ?
+der Flughafen	/ˈfluːkˌhaːfn̩/	l'aéroport	Ich fahre zum Flughafen.		Je vais à l'aéroport.
+fahren	/ˈfaːʁən/	aller (en véhicule), conduire	Ich fahre nach Berlin.		Je vais à Berlin.
+nehmen	/ˈneːmən/	prendre	Ich nehme den Bus.		Je prends le bus.
+die Verspätung	/fɛɐ̯ˈʃpɛːtʊŋ/	le retard	Der Zug hat Verspätung.		Le train a du retard.
+der Koffer	/ˈkɔfɐ/	la valise	Mein Koffer ist schwer.		Ma valise est lourde.
+## Voyages ✈️
+die Reise	/ˈʁaɪ̯zə/	le voyage	Gute Reise!		Bon voyage !
+der Urlaub	/ˈuːɐ̯laʊ̯p/	les vacances	Ich bin im Urlaub.		Je suis en vacances.
+der Pass	/pas/	le passeport	Ich habe meinen Pass vergessen.		J'ai oublié mon passeport.
+die Karte	/ˈkaʁtə/	la carte	Schau auf die Karte.		Regarde la carte.
+die Reservierung	/ʁezɛʁˈviːʁʊŋ/	la réservation	Ich habe eine Reservierung.		J'ai une réservation.
+der Tourist	/tuˈʁɪst/	le touriste	Hier sind viele Touristen. Der Tourist ist verloren.		Il y a beaucoup de touristes ici. Le touriste est perdu.
+besuchen	/bəˈzuːxn̩/	rendre visite, visiter	Ich besuche meine Oma.		Je rends visite à ma grand-mère.
+das Ausland	/ˈaʊ̯sˌlant/	l'étranger	Ich arbeite im Ausland.		Je travaille à l'étranger.
+das Andenken	/ˈanˌdɛŋkn̩/	le souvenir (objet)	Ich kaufe ein Andenken.		J'achète un souvenir.
+die Sehenswürdigkeit	/ˈzeːənsˌvʏʁdɪçkaɪ̯t/	le site touristique	Das Brandenburger Tor ist eine Sehenswürdigkeit.		La porte de Brandebourg est un site touristique.
+## Le corps 🧍
+der Körper	/ˈkœʁpɐ/	le corps	Sport ist gut für den Körper.		Le sport est bon pour le corps.
+das Gesicht	/ɡəˈzɪçt/	le visage	Sie hat ein schönes Gesicht.		Elle a un beau visage.
+die Nase	/ˈnaːzə/	le nez	Meine Nase läuft.		J'ai le nez qui coule.
+der Mund	/mʊnt/	la bouche	Mach den Mund auf.		Ouvre la bouche.
+das Ohr	/oːɐ̯/	l'oreille	Mein Ohr tut weh.		J'ai mal à l'oreille.
+die Haare	/ˈhaːʁə/	les cheveux	Sie hat lange Haare.		Elle a les cheveux longs.
+der Arm	/aʁm/	le bras	Mein Arm tut weh.		J'ai mal au bras.
+das Bein	/baɪ̯n/	la jambe	Mein Bein tut weh.		J'ai mal à la jambe.
+der Rücken	/ˈʁʏkn̩/	le dos	Ich habe Rückenschmerzen. Mein Rücken tut weh.		J'ai mal au dos. Mon dos me fait mal.
+der Bauch	/baʊ̯x/	le ventre	Mein Bauch tut weh.		J'ai mal au ventre.
+## Santé 🩺
+das Fieber	/ˈfiːbɐ/	la fièvre	Ich habe Fieber.		J'ai de la fièvre.
+die Erkältung	/ɛɐ̯ˈkɛltʊŋ/	le rhume	Ich habe eine Erkältung.		J'ai un rhume.
+wehtun	/ˈveːtuːn/	faire mal	Was tut dir weh? Es kann wehtun.		Où as-tu mal ? Ça peut faire mal.
+die Schmerzen	/ˈʃmɛʁtsn̩/	la douleur	Ich habe Schmerzen.		J'ai mal.
+der Zahnarzt	/ˈtsaːnˌʔaːɐ̯tst/	le dentiste	Ich gehe zum Zahnarzt.		Je vais chez le dentiste.
+der Husten	/ˈhuːstn̩/	la toux	Ich habe Husten.		Je tousse.
+sich ausruhen	/zɪç ˈaʊ̯sˌʁuːən/	se reposer	Du musst dich ausruhen.		Tu dois te reposer.
+die Tablette	/taˈblɛtə/	le comprimé	Nimm eine Tablette.		Prends un comprimé.
+das Rezept	/ʁeˈtsɛpt/	l'ordonnance, la recette	Hier ist Ihr Rezept.		Voici votre ordonnance.
+die Gesundheit	/ɡəˈzʊntˌhaɪ̯t/	la santé	Gesundheit ist wichtig.		La santé, c'est important.
+## Métiers 👩‍⚕️
+der Beruf	/bəˈʁuːf/	le métier	Was ist dein Beruf?		Quel est ton métier ?
+die Krankenschwester	/ˈkʁaŋkn̩ˌʃvɛstɐ/	l'infirmière	Meine Schwester ist Krankenschwester.		Ma sœur est infirmière.
+der Koch	/kɔx/	le cuisinier	Der Koch kocht gut.		Le cuisinier cuisine bien.
+der Polizist	/poliˈtsɪst/	le policier	Der Polizist hilft uns.		Le policier nous aide.
+der Fahrer	/ˈfaːʁɐ/	le chauffeur	Der Fahrer ist freundlich.		Le chauffeur est aimable.
+der Ingenieur	/ɪnʒeˈni̯øːɐ̯/	l'ingénieur	Mein Bruder ist Ingenieur.		Mon frère est ingénieur.
+der Anwalt	/ˈanvalt/	l'avocat	Ich brauche einen Anwalt.		J'ai besoin d'un avocat.
+der Verkäufer	/fɛɐ̯ˈkɔɪ̯fɐ/	le vendeur	Der Verkäufer ist freundlich.		Le vendeur est aimable.
+der Kellner	/ˈkɛlnɐ/	le serveur	Der Kellner bringt die Karte.		Le serveur apporte la carte.
+der Bauer	/ˈbaʊ̯ɐ/	l'agriculteur	Der Bauer arbeitet auf dem Feld.		L'agriculteur travaille aux champs.
+## École 📚
+die Klasse	/ˈklasə/	la classe	In der Klasse sind zwanzig Schüler.		Il y a vingt élèves dans la classe.
+der Schüler	/ˈʃyːlɐ/	l'élève	Der Schüler ist fleißig.		L'élève est travailleur.
+die Hausaufgaben	/ˈhaʊ̯sˌʔaʊ̯fɡaːbn̩/	les devoirs	Ich habe viele Hausaufgaben.		J'ai beaucoup de devoirs.
+die Prüfung	/ˈpʁyːfʊŋ/	l'examen	Die Prüfung ist morgen.		L'examen est demain.
+die Frage	/ˈfʁaːɡə/	la question	Ich habe eine Frage.		J'ai une question.
+die Antwort	/ˈantvɔʁt/	la réponse	Was ist die Antwort?		Quelle est la réponse ?
+das Wort	/vɔʁt/	le mot	Ich kenne das Wort nicht.		Je ne connais pas ce mot.
+der Satz	/zats/	la phrase	Lies den Satz.		Lis la phrase.
+die Sprache	/ˈʃpʁaːxə/	la langue	Ich spreche drei Sprachen. Deutsch ist eine schöne Sprache.		Je parle trois langues. L'allemand est une belle langue.
+die Universität	/univɛʁziˈtɛːt/	l'université	Ich studiere an der Universität.		J'étudie à l'université.
+## Verbes 1 🏃
+öffnen	/ˈœfnən/	ouvrir	Kannst du das Fenster öffnen?		Tu peux ouvrir la fenêtre ?
+schließen	/ˈʃliːsn̩/	fermer	Vergiss nicht, die Tür zu schließen.		N'oublie pas de fermer la porte.
+sitzen	/ˈzɪtsn̩/	être assis	Ich sitze im Garten.		Je suis assis dans le jardin.
+laufen	/ˈlaʊ̯fn̩/	courir, marcher	Ich laufe jeden Morgen.		Je cours tous les matins.
+warten	/ˈvaʁtn̩/	attendre	Ich warte auf den Bus.		J'attends le bus.
+helfen	/ˈhɛlfn̩/	aider	Kann ich Ihnen helfen?		Je peux vous aider ?
+geben	/ˈɡeːbn̩/	donner	Gib mir deine Nummer.		Donne-moi ton numéro.
+wissen	/ˈvɪsn̩/	savoir	Ich weiß es nicht.		Je ne sais pas.
+kennen	/ˈkɛnən/	connaître	Ich kenne dieses Restaurant.		Je connais ce restaurant.
+denken	/ˈdɛŋkn̩/	penser	Ich denke an dich.		Je pense à toi.
+## Verbes 2 🧠
+verstehen	/fɛɐ̯ˈʃteːən/	comprendre	Ich verstehe das nicht.		Je ne comprends pas.
+sich erinnern	/zɪç ɛɐ̯ˈʔɪnɐn/	se souvenir	Ich kann mich nicht erinnern.		Je ne m'en souviens pas.
+vergessen	/fɛɐ̯ˈɡɛsn̩/	oublier	Ich habe meine Schlüssel vergessen.		J'ai oublié mes clés.
+unterrichten	/ʊntɐˈʁɪçtn̩/	enseigner	Sie unterrichtet Englisch.		Elle enseigne l'anglais.
+fragen	/ˈfʁaːɡn̩/	demander	Ich frage nach dem Weg.		Je demande mon chemin.
+antworten	/ˈantvɔʁtn̩/	répondre	Antworte mir bitte.		Réponds-moi, s'il te plaît.
+sagen	/ˈzaːɡn̩/	dire	Was sagst du?		Qu'est-ce que tu dis ?
+erklären	/ɛɐ̯ˈklɛːʁən/	expliquer	Kannst du das erklären?		Tu peux expliquer ça ?
+zeigen	/ˈtsaɪ̯ɡn̩/	montrer	Zeig mir deine Fotos.		Montre-moi tes photos.
+erzählen	/ɛɐ̯ˈtsɛːlən/	raconter	Erzähl mir von deiner Reise.		Raconte-moi ton voyage.
+## Verbes 3 🛍️
+verkaufen	/fɛɐ̯ˈkaʊ̯fn̩/	vendre	Ich verkaufe mein Fahrrad.		Je vends mon vélo.
+bezahlen	/bəˈtsaːlən/	payer	Ich möchte bezahlen.		Je voudrais payer.
+suchen	/ˈzuːxn̩/	chercher	Ich suche meine Brille.		Je cherche mes lunettes.
+finden	/ˈfɪndn̩/	trouver	Ich kann meine Brille nicht finden.		Je ne trouve pas mes lunettes.
+verlieren	/fɛɐ̯ˈliːʁən/	perdre	Ich habe mein Portemonnaie verloren. Ich will nichts verlieren.		J'ai perdu mon porte-monnaie. Je ne veux rien perdre.
+tragen	/ˈtʁaːɡn̩/	porter	Sie trägt ein blaues Kleid.		Elle porte une robe bleue.
+legen	/ˈleːɡn̩/	poser	Leg das Buch auf den Tisch.		Pose le livre sur la table.
+waschen	/ˈvaʃn̩/	laver	Ich wasche das Auto.		Je lave la voiture.
+schicken	/ˈʃɪkn̩/	envoyer	Ich schicke eine Nachricht.		J'envoie un message.
+bekommen	/bəˈkɔmən/	recevoir	Ich habe deinen Brief bekommen.		J'ai reçu ta lettre.
+## Verbes 4 ⏰
+anfangen	/ˈanˌfaŋən/	commencer	Der Film fängt an. Wann kann ich anfangen?		Le film commence. Quand puis-je commencer ?
+aufhören	/ˈaʊ̯fˌhøːʁən/	arrêter	Hör auf zu reden! Ich will aufhören.		Arrête de parler ! Je veux arrêter.
+ankommen	/ˈanˌkɔmən/	arriver	Ich komme um fünf an. Wann wirst du ankommen?		J'arrive à cinq heures. Quand vas-tu arriver ?
+abfahren	/ˈapˌfaːʁən/	partir	Der Bus fährt um acht ab. Wann soll er abfahren?		Le bus part à huit heures. Quand doit-il partir ?
+zurückkommen	/tsuˈʁʏkˌkɔmən/	revenir	Ich komme bald zurück. Wann wirst du zurückkommen?		Je reviens bientôt. Quand vas-tu revenir ?
+bleiben	/ˈblaɪ̯bn̩/	rester	Ich bleibe zu Hause.		Je reste à la maison.
+aufstehen	/ˈaʊ̯fˌʃteːən/	se lever	Ich stehe um sieben auf. Ich will nicht aufstehen.		Je me lève à sept heures. Je ne veux pas me lever.
+duschen	/ˈduːʃn̩/	se doucher	Ich dusche am Morgen.		Je me douche le matin.
+anziehen	/ˈanˌtsiːən/	s'habiller, mettre	Zieh dich an! Was soll ich anziehen?		Habille-toi ! Qu'est-ce que je mets ?
+## Émotions 😊
+traurig	/ˈtʁaʊ̯ʁɪç/	triste	Ich bin heute traurig.		Je suis triste aujourd'hui.
+froh	/fʁoː/	content	Ich bin froh, dich zu sehen.		Je suis content de te voir.
+wütend	/ˈvyːtn̩t/	furieux	Mein Vater ist wütend.		Mon père est furieux.
+die Angst	/aŋst/	la peur	Ich habe Angst im Dunkeln.		J'ai peur dans le noir.
+besorgt	/bəˈzɔʁkt/	inquiet	Ich bin besorgt um dich.		Je m'inquiète pour toi.
+überrascht	/yːbɐˈʁaʃt/	surpris	Ich bin überrascht!		Je suis surpris !
+stolz	/ʃtɔlts/	fier	Ich bin stolz auf dich.		Je suis fier de toi.
+allein	/aˈlaɪ̯n/	seul	Ich bin heute allein.		Je suis seul aujourd'hui.
+verliebt	/fɛɐ̯ˈliːpt/	amoureux	Er ist verliebt in Anna.		Il est amoureux d'Anna.
+ruhig	/ˈʁuːɪç/	calme	Bleib ruhig.		Reste calme.
+## Décrire les gens 🙂
+schön	/ʃøːn/	beau	Das Wetter ist schön.		Il fait beau.
+hübsch	/hʏpʃ/	joli	Was für ein hübscher Garten! Er ist hübsch.		Quel joli jardin ! Il est joli.
+nett	/nɛt/	gentil	Du bist sehr nett.		Tu es très gentil.
+jung	/jʊŋ/	jeune	Sie ist jung.		Elle est jeune.
+schlank	/ʃlaŋk/	mince	Sie ist groß und schlank.		Elle est grande et mince.
+dick	/dɪk/	gros, épais	Die Katze ist dick.		Le chat est gros.
+lustig	/ˈlʊstɪç/	drôle	Der Film ist lustig.		Le film est drôle.
+klug	/kluːk/	intelligent	Sie ist sehr klug.		Elle est très intelligente.
+schüchtern	/ˈʃʏçtɐn/	timide	Mein Sohn ist schüchtern.		Mon fils est timide.
+freundlich	/ˈfʁɔɪ̯ntlɪç/	aimable	Die Leute hier sind freundlich.		Les gens ici sont aimables.
+## Adjectifs 2 📏
+lang	/laŋ/	long	Der Weg ist lang.		Le chemin est long.
+kurz	/kʊʁts/	court	Der Film ist kurz.		Le film est court.
+schwer	/ʃveːɐ̯/	lourd, difficile	Die Tasche ist schwer.		Le sac est lourd.
+leicht	/laɪ̯çt/	léger, facile	Der Mantel ist leicht.		Le manteau est léger.
+einfach	/ˈaɪ̯nfax/	simple	Das ist ganz einfach.		C'est tout simple.
+schwierig	/ˈʃviːʁɪç/	difficile	Die Prüfung war schwierig.		L'examen était difficile.
+schnell	/ʃnɛl/	rapide	Der Zug ist schnell.		Le train est rapide.
+langsam	/ˈlaŋzaːm/	lent	Das Internet ist langsam.		Internet est lent.
+voll	/fɔl/	plein	Das Glas ist voll.		Le verre est plein.
+leer	/leːɐ̯/	vide	Die Flasche ist leer.		La bouteille est vide.
+## Adjectifs 3 🧹
+sauber	/ˈzaʊ̯bɐ/	propre	Das Zimmer ist sauber.		La chambre est propre.
+schmutzig	/ˈʃmʊtsɪç/	sale	Dein Hemd ist schmutzig.		Ta chemise est sale.
+offen	/ˈɔfn̩/	ouvert	Der Laden ist offen.		Le magasin est ouvert.
+geschlossen	/ɡəˈʃlɔsn̩/	fermé	Das Museum ist geschlossen.		Le musée est fermé.
+frei	/fʁaɪ̯/	libre	Bist du heute Abend frei?		Tu es libre ce soir ?
+beschäftigt	/bəˈʃɛftɪçt/	occupé	Ich bin beschäftigt.		Je suis occupé.
+wichtig	/ˈvɪçtɪç/	important	Das ist sehr wichtig.		C'est très important.
+möglich	/ˈmøːklɪç/	possible	Ist das möglich?		C'est possible ?
+fertig	/ˈfɛʁtɪç/	prêt, fini	Ich bin fertig.		J'ai fini.
+gleich	/ɡlaɪ̯ç/	pareil, tout de suite	Wir sind gleich alt.		Nous avons le même âge.
+## Expressions de temps ⏳
+immer	/ˈɪmɐ/	toujours	Er ist immer zu spät.		Il est toujours en retard.
+oft	/ɔft/	souvent	Ich gehe oft ins Kino.		Je vais souvent au cinéma.
+manchmal	/ˈmançmaːl/	parfois	Manchmal koche ich.		Parfois, je cuisine.
+nie	/niː/	jamais	Ich trinke nie Kaffee.		Je ne bois jamais de café.
+schon	/ʃoːn/	déjà	Ich habe schon gegessen.		J'ai déjà mangé.
+noch	/nɔx/	encore	Ich bin noch müde.		Je suis encore fatigué.
+bald	/balt/	bientôt	Bis bald!		À bientôt !
+früh	/fʁyː/	tôt	Ich stehe früh auf.		Je me lève tôt.
+spät	/ʃpɛːt/	tard	Es ist spät.		Il est tard.
+später	/ˈʃpɛːtɐ/	plus tard	Bis später!		À plus tard !
+## Le temps 2 🕐
+vorher	/ˈfoːɐ̯heːɐ̯/	avant	Wasch dir vorher die Hände.		Lave-toi les mains avant.
+während	/ˈvɛːʁənt/	pendant	Ich habe während des Films geschlafen.		J'ai dormi pendant le film.
+die Stunde	/ˈʃtʊndə/	l'heure	Der Film dauert zwei Stunden. Eine Stunde ist lang.		Le film dure deux heures. Une heure, c'est long.
+die Minute	/miˈnuːtə/	la minute	Warte eine Minute.		Attends une minute.
+die Uhr	/uːɐ̯/	la montre, l'heure	Wie viel Uhr ist es?		Quelle heure est-il ?
+die Mitternacht	/ˈmɪtɐˌnaxt/	minuit	Es ist Mitternacht.		Il est minuit.
+das Datum	/ˈdaːtʊm/	la date	Was ist das Datum heute?		Quelle est la date aujourd'hui ?
+der Geburtstag	/ɡəˈbuːɐ̯tstaːk/	l'anniversaire	Alles Gute zum Geburtstag!		Joyeux anniversaire !
+der Feiertag	/ˈfaɪ̯ɐtaːk/	le jour férié	Morgen ist ein Feiertag.		Demain, c'est un jour férié.
+die Zeit	/tsaɪ̯t/	le temps	Ich habe keine Zeit.		Je n'ai pas le temps.
+## Nombres 🔢
+elf	/ɛlf/	onze	Ich bin elf Jahre alt.		J'ai onze ans.
+zwölf	/tsvœlf/	douze	Es ist zwölf Uhr.		Il est midi.
+zwanzig	/ˈtsvantsɪç/	vingt	Ich bin zwanzig.		J'ai vingt ans.
+dreißig	/ˈdʁaɪ̯sɪç/	trente	Es sind dreißig Grad.		Il fait trente degrés.
+hundert	/ˈhʊndɐt/	cent	Hier sind hundert Leute.		Il y a cent personnes ici.
+tausend	/ˈtaʊ̯zn̩t/	mille	Tausend Dank!		Mille mercis !
+erste	/ˈeːɐ̯stə/	premier	Das ist mein erster Tag. Der erste Tag ist schwer.		C'est mon premier jour. Le premier jour est difficile.
+letzte	/ˈlɛtstə/	dernier	Das ist der letzte Bus.		C'est le dernier bus.
+die Hälfte	/ˈhɛlftə/	la moitié	Ich esse die Hälfte.		J'en mange la moitié.
+der Euro	/ˈɔɪ̯ʁo/	l'euro	Das macht fünf Euro.		Ça fait cinq euros.
+## Achats 🛒
+der Preis	/pʁaɪ̯s/	le prix	Was ist der Preis?		Quel est le prix ?
+die Größe	/ˈɡʁøːsə/	la taille	Welche Größe haben Sie?		Quelle taille faites-vous ?
+der Kunde	/ˈkʊndə/	le client	Der Kunde ist zufrieden.		Le client est satisfait.
+der Schlussverkauf	/ˈʃlʊsfɛɐ̯ˌkaʊ̯f/	les soldes	Der Schlussverkauf beginnt morgen.		Les soldes commencent demain.
+die Tasche	/ˈtaʃə/	le sac	Meine Tasche ist schwer.		Mon sac est lourd.
+das Geschenk	/ɡəˈʃɛŋk/	le cadeau	Das ist ein Geschenk für dich.		C'est un cadeau pour toi.
+das Kleingeld	/ˈklaɪ̯nˌɡɛlt/	la monnaie	Haben Sie Kleingeld?		Vous avez de la monnaie ?
+der Kassenbon	/ˈkasn̩ˌbɔŋ/	le ticket de caisse	Hier ist Ihr Kassenbon.		Voici votre ticket.
+anprobieren	/ˈanpʁoˌbiːʁən/	essayer (vêtement)	Kann ich das Kleid anprobieren?		Je peux essayer la robe ?
+kosten	/ˈkɔstn̩/	coûter	Was kostet das?		Combien ça coûte ?
+## Loisirs 🎸
+das Hobby	/ˈhɔbi/	le loisir	Was ist dein Hobby?		Quel est ton loisir ?
+schwimmen	/ˈʃvɪmən/	nager	Ich schwimme gern.		J'aime nager.
+tanzen	/ˈtantsn̩/	danser	Wir gehen heute tanzen.		Nous allons danser ce soir.
+singen	/ˈzɪŋən/	chanter	Ich singe gern.		J'aime chanter.
+das Lied	/liːt/	la chanson	Das ist mein Lieblingslied. Das Lied ist schön.		C'est ma chanson préférée. La chanson est belle.
+malen	/ˈmaːlən/	peindre	Mein Sohn malt gern.		Mon fils aime peindre.
+das Foto	/ˈfoːto/	la photo	Ich mache ein Foto.		Je prends une photo.
+das Spiel	/ʃpiːl/	le jeu, le match	Das Spiel macht Spaß.		Le jeu est amusant.
+der Fußball	/ˈfuːsbal/	le football, le ballon	Ich spiele Fußball.		Je joue au foot.
+## Quotidien 🧺
+die Arbeit	/ˈaʁbaɪ̯t/	le travail	Ich gehe zur Arbeit.		Je vais au travail.
+das Büro	/byˈʁoː/	le bureau	Ich bin im Büro.		Je suis au bureau.
+die Besprechung	/bəˈʃpʁɛçʊŋ/	la réunion	Ich habe um zehn eine Besprechung.		J'ai une réunion à dix heures.
+putzen	/ˈpʊtsn̩/	nettoyer	Ich putze die Wohnung.		Je nettoie l'appartement.
+die Dusche	/ˈduːʃə/	la douche	Die Dusche ist kalt.		La douche est froide.
+einkaufen	/ˈaɪ̯nˌkaʊ̯fn̩/	faire les courses	Ich gehe einkaufen.		Je vais faire les courses.
+der Schlüssel	/ˈʃlʏsl̩/	la clé	Wo ist der Schlüssel?		Où est la clé ?
+der Regenschirm	/ˈʁeːɡn̩ˌʃɪʁm/	le parapluie	Nimm einen Regenschirm mit.		Prends un parapluie.
+die Brille	/ˈbʁɪlə/	les lunettes	Ich trage eine Brille.		Je porte des lunettes.
+das Portemonnaie	/pɔʁtmɔˈneː/	le porte-monnaie	Mein Portemonnaie ist leer.		Mon porte-monnaie est vide.
+## Communication 💬
+die Nachricht	/ˈnaːxʁɪçt/	le message, la nouvelle	Ich habe deine Nachricht bekommen.		J'ai reçu ton message.
+der Brief	/bʁiːf/	la lettre	Ich schreibe einen Brief.		J'écris une lettre.
+die Nummer	/ˈnʊmɐ/	le numéro	Was ist deine Nummer?		Quel est ton numéro ?
+die Adresse	/aˈdʁɛsə/	l'adresse	Was ist deine Adresse?		Quelle est ton adresse ?
+anrufen	/ˈanˌʁuːfn̩/	appeler (téléphone)	Ich rufe dich heute Abend an. Kann ich dich anrufen?		Je t'appelle ce soir. Je peux t'appeler ?
+die Nachrichten	/ˈnaːxʁɪçtn̩/	les informations	Ich sehe die Nachrichten.		Je regarde les informations.
+die Geschichte	/ɡəˈʃɪçtə/	l'histoire	Erzähl mir eine Geschichte.		Raconte-moi une histoire.
+die Idee	/iˈdeː/	l'idée	Das ist eine gute Idee.		C'est une bonne idée.
+das Problem	/pʁoˈbleːm/	le problème	Kein Problem!		Pas de problème !
+der Fehler	/ˈfeːlɐ/	l'erreur	Das ist ein Fehler.		C'est une erreur.
+## Activités du week-end 🎉
+die Party	/ˈpaːɐ̯ti/	la fête	Wir machen am Samstag eine Party.		Nous faisons une fête samedi.
+einladen	/ˈaɪ̯nˌlaːdn̩/	inviter	Ich lade dich zum Essen ein. Ich will dich einladen.		Je t'invite à dîner. Je veux t'inviter.
+der Termin	/tɛʁˈmiːn/	le rendez-vous	Ich habe einen Termin beim Arzt.		J'ai rendez-vous chez le médecin.
+das Kino	/ˈkiːno/	le cinéma	Gehen wir ins Kino?		On va au cinéma ?
+das Konzert	/kɔnˈtsɛʁt/	le concert	Das Konzert beginnt um acht.		Le concert commence à huit heures.
+der Spaziergang	/ʃpaˈtsiːɐ̯ˌɡaŋ/	la promenade	Machen wir einen Spaziergang?		On fait une promenade ?
+das Picknick	/ˈpɪknɪk/	le pique-nique	Wir machen ein Picknick im Park.		Nous faisons un pique-nique au parc.
+der Zoo	/tsoː/	le zoo	Die Kinder lieben den Zoo.		Les enfants adorent le zoo.
+das Theater	/teˈaːtɐ/	le théâtre	Wir gehen ins Theater.		Nous allons au théâtre.

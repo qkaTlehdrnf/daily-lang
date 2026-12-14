@@ -1,0 +1,166 @@
+# A1 · 英語 (ja) — scripts/build-pairs.mjs 가 packs/ko-en/a1.tsv + trans/en/ja/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## はじめのあいさつ 👋
+hello	/həˈloʊ/	こんにちは	Hello, my name is Mina.		こんにちは、私の名前はミナです。
+goodbye	/ɡʊdˈbaɪ/	さようなら、じゃあね	Goodbye, see you tomorrow.		じゃあね、また明日。
+thank you	/ˈθæŋk juː/	ありがとう	Thank you for the coffee.		コーヒーをありがとう。
+sorry	/ˈsɑːri/	ごめんなさい、すみません	I am sorry, I am late.		ごめんなさい、遅れました。
+yes	/jɛs/	はい	Yes, I am a student.		はい、私は学生です。
+no	/noʊ/	いいえ	No, I am not hungry.		いいえ、おなかはすいていません。
+please	/pliːz/	～ください、どうぞ	Water, please.		水をください。
+good morning	/ɡʊd ˈmɔːrnɪŋ/	おはよう	Good morning, Mom!		お母さん、おはよう！
+good night	/ɡʊd ˈnaɪt/	おやすみ	Good night, sleep well.		おやすみ、ゆっくり休んでね。
+nice to meet you	/naɪs tə ˈmiːt juː/	はじめまして	Nice to meet you, Tom.		トム、はじめまして。
+## わたしとあなた 🙋
+I	/aɪ/	私、僕	I am Korean.		私は韓国人です。
+you	/juː/	あなた、君	Are you a teacher?		あなたは先生ですか？
+he	/hiː/	彼	He is my friend.		彼は私の友達です。
+she	/ʃiː/	彼女	She is very kind.		彼女はとても親切です。
+we	/wiː/	私たち	We are students.		私たちは学生です。
+they	/ðeɪ/	彼ら	They live in Seoul.		彼らはソウルに住んでいます。
+name	/neɪm/	名前	What is your name?		お名前は何ですか？
+person	/ˈpɜːrsən/	人	He is a good person.		彼はいい人です。
+friend	/frɛnd/	友達	She is my best friend.		彼女は私の一番の親友です。
+be	/biː/	～である、いる	I want to be a doctor.		私は医者になりたいです。
+## 数字 🔢
+one	/wʌn/	1、ひとつ	I have one brother.		私には兄弟が一人います。
+two	/tuː/	2、ふたつ	Two coffees, please.		コーヒーを二つください。
+three	/θriː/	3、みっつ	I have three books.		私は本を三冊持っています。
+four	/fɔːr/	4、よっつ	We are a family of four.		うちは四人家族です。
+five	/faɪv/	5、いつつ	It is five o'clock.		五時です。
+six	/sɪks/	6、むっつ	I get up at six.		私は六時に起きます。
+seven	/ˈsɛvən/	7、ななつ	A week has seven days.		一週間は七日です。
+eight	/eɪt/	8、やっつ	School starts at eight.		学校は八時に始まります。
+nine	/naɪn/	9、ここのつ	My sister is nine.		妹は九歳です。
+ten	/tɛn/	10、とお	It costs ten dollars.		十ドルです。
+## 家族 👨‍👩‍👧
+family	/ˈfæməli/	家族	I love my family.		私は家族を愛しています。
+father	/ˈfɑːðər/	父	My father is a teacher.		父は先生です。
+mother	/ˈmʌðər/	母	My mother cooks well.		母は料理が上手です。
+brother	/ˈbrʌðər/	兄弟（兄、弟）	My brother is tall.		兄は背が高いです。
+sister	/ˈsɪstər/	姉妹（姉、妹）	My sister likes music.		妹は音楽が好きです。
+son	/sʌn/	息子	Their son is five.		彼らの息子は五歳です。
+daughter	/ˈdɔːtər/	娘	My daughter is a student.		娘は学生です。
+child	/tʃaɪld/	子ども	The child is sleeping.		子どもが寝ています。
+husband	/ˈhʌzbənd/	夫	Her husband is a doctor.		彼女の夫は医者です。
+wife	/waɪf/	妻	My wife works at a bank.		妻は銀行で働いています。
+## 食べ物と飲み物 🍚
+water	/ˈwɔːtər/	水	Can I have some water?		お水をもらえますか？
+coffee	/ˈkɔːfi/	コーヒー	I drink coffee every morning.		毎朝コーヒーを飲みます。
+tea	/tiː/	お茶	Do you want some tea?		お茶はいかがですか？
+bread	/brɛd/	パン	I eat bread for breakfast.		朝ごはんにパンを食べます。
+rice	/raɪs/	ごはん、米	Koreans eat rice every day.		韓国人は毎日ごはんを食べます。
+meat	/miːt/	肉	I do not eat meat.		私は肉を食べません。
+fish	/fɪʃ/	魚	This fish is fresh.		この魚は新鮮です。
+apple	/ˈæpəl/	りんご	An apple a day is good for you.		一日一個のりんごは体にいいです。
+eat	/iːt/	食べる	Let's eat together.		一緒に食べましょう。
+drink	/drɪŋk/	飲む	I want to drink water.		水が飲みたいです。
+## 時間 ⏰
+today	/təˈdeɪ/	今日	Today is Monday.		今日は月曜日です。
+tomorrow	/təˈmɑːroʊ/	明日	See you tomorrow.		また明日。
+yesterday	/ˈjɛstərdeɪ/	昨日	I was busy yesterday.		昨日は忙しかったです。
+now	/naʊ/	今	I am at home now.		今、家にいます。
+day	/deɪ/	日、一日	Have a nice day!		よい一日を！
+week	/wiːk/	週、一週間	I go there every week.		毎週そこへ行きます。
+month	/mʌnθ/	月、一か月	This month is busy.		今月は忙しいです。
+year	/jɪr/	年	Happy New Year!		あけましておめでとう！
+morning	/ˈmɔːrnɪŋ/	朝、午前	I study in the morning.		朝に勉強します。
+evening	/ˈiːvnɪŋ/	夕方、晩	What do you do in the evening?		夕方は何をしますか？
+## 場所 🏙️
+house	/haʊs/	家	This is my house.		ここが私の家です。
+school	/skuːl/	学校	I go to school by bus.		バスで学校に行きます。
+restaurant	/ˈrɛstərɑːnt/	レストラン	This restaurant is good.		このレストランはいいです。
+station	/ˈsteɪʃən/	駅	Where is the station?		駅はどこですか？
+hospital	/ˈhɑːspɪtəl/	病院	My mother is in the hospital.		母は入院しています。
+shop	/ʃɑːp/	店	The shop opens at nine.		お店は九時に開きます。
+city	/ˈsɪti/	都市、町	Seoul is a big city.		ソウルは大きな都市です。
+country	/ˈkʌntri/	国	Korea is a small country.		韓国は小さな国です。
+where	/wɛr/	どこ	Where do you live?		どこに住んでいますか？
+here	/hɪr/	ここ	Come here, please.		ここに来てください。
+## 動作 🏃
+go	/ɡoʊ/	行く	I go to work at eight.		八時に出勤します。
+come	/kʌm/	来る	Can you come tomorrow?		明日来られますか？
+see	/siː/	見る、会う	I can see the sea.		海が見えます。
+hear	/hɪr/	聞こえる、聞く	Can you hear me?		聞こえますか？
+speak	/spiːk/	話す	Do you speak English?		英語を話せますか？
+read	/riːd/	読む	I read a book every night.		毎晩本を読みます。
+write	/raɪt/	書く	Please write your name here.		ここにお名前を書いてください。
+buy	/baɪ/	買う	I want to buy a new phone.		新しい携帯を買いたいです。
+do	/duː/	する	What do you do on Sundays?		日曜日は何をしますか？
+want	/wɑːnt/	ほしい、～したい	I want some coffee.		コーヒーがほしいです。
+## 形と状態 🌈
+big	/bɪɡ/	大きい	That is a big dog.		あれは大きな犬です。
+small	/smɔːl/	小さい	I live in a small house.		小さな家に住んでいます。
+good	/ɡʊd/	いい、よい	This is a good book.		これはいい本です。
+bad	/bæd/	悪い	The weather is bad today.		今日は天気が悪いです。
+new	/nuː/	新しい	I have a new bag.		新しいかばんを持っています。
+old	/oʊld/	古い、年をとった	This is an old car.		これは古い車です。
+hot	/hɑːt/	熱い、暑い	It is hot today.		今日は暑いです。
+cold	/koʊld/	冷たい、寒い	The water is cold.		水が冷たいです。
+expensive	/ɪkˈspɛnsɪv/	高い（値段）	This bag is expensive.		このかばんは高いです。
+cheap	/tʃiːp/	安い	The food here is cheap.		ここの食べ物は安いです。
+## 仕事と勉強 💼
+work	/wɜːrk/	働く、仕事	I work at a hospital.		病院で働いています。
+study	/ˈstʌdi/	勉強する	I study English every day.		毎日英語を勉強します。
+student	/ˈstuːdənt/	学生	I am a student.		私は学生です。
+teacher	/ˈtiːtʃər/	先生	Our teacher is kind.		私たちの先生は親切です。
+book	/bʊk/	本	This book is interesting.		この本はおもしろいです。
+pen	/pɛn/	ペン	Can I use your pen?		ペンを借りてもいいですか？
+phone	/foʊn/	電話、携帯	My phone is new.		私の携帯は新しいです。
+computer	/kəmˈpjuːtər/	コンピューター	I work on a computer.		コンピューターで仕事をします。
+company	/ˈkʌmpəni/	会社	My company is in Seoul.		私の会社はソウルにあります。
+money	/ˈmʌni/	お金	I do not have money.		お金がありません。
+## 質問とつなぎ ❓
+what	/wʌt/	何	What is this?		これは何ですか？
+who	/huː/	だれ	Who is that man?		あの男の人はだれですか？
+when	/wɛn/	いつ	When is your birthday?		誕生日はいつですか？
+why	/waɪ/	なぜ、どうして	Why are you sad?		どうして悲しいの？
+how	/haʊ/	どう、どのように	How are you?		お元気ですか？
+how much	/haʊ ˈmʌtʃ/	いくら	How much is this?		これはいくらですか？
+which	/wɪtʃ/	どれ、どの	Which one do you want?		どれがほしいですか？
+and	/ænd/	そして、～と	I like tea and coffee.		お茶とコーヒーが好きです。
+but	/bʌt/	しかし、でも	It is small but nice.		小さいけれどいいです。
+very	/ˈvɛri/	とても	Thank you very much.		本当にありがとうございます。
+## 天気と季節 ☀️
+weather	/ˈwɛðər/	天気	How is the weather?		天気はどうですか？
+rain	/reɪn/	雨、雨が降る	It will rain tomorrow.		明日は雨が降ります。
+snow	/snoʊ/	雪、雪が降る	I love the snow.		雪が大好きです。
+sun	/sʌn/	太陽、日	The sun is hot today.		今日は日差しが強いです。
+spring	/sprɪŋ/	春	Flowers come out in spring.		春には花が咲きます。
+summer	/ˈsʌmər/	夏	Summer in Korea is hot.		韓国の夏は暑いです。
+autumn	/ˈɔːtəm/	秋	Autumn is my favorite season.		秋は一番好きな季節です。
+winter	/ˈwɪntər/	冬	It snows in winter.		冬は雪が降ります。
+warm	/wɔːrm/	暖かい	It is warm today.		今日は暖かいです。
+wind	/wɪnd/	風	The wind is cold.		風が冷たいです。
+## 交通と旅行 🚌
+car	/kɑːr/	車	My father has a red car.		父は赤い車を持っています。
+bus	/bʌs/	バス	I take the bus to work.		バスで通勤します。
+train	/treɪn/	電車、列車	The train is fast.		電車は速いです。
+airplane	/ˈɛrpleɪn/	飛行機	The airplane is late.		飛行機が遅れています。
+ticket	/ˈtɪkɪt/	切符、チケット	I need a ticket.		切符が必要です。
+hotel	/hoʊˈtɛl/	ホテル	The hotel is near the station.		ホテルは駅の近くです。
+travel	/ˈtrævəl/	旅行する、旅行	I want to travel to Japan.		日本に旅行したいです。
+left	/lɛft/	左	Turn left here.		ここで左に曲がってください。
+right	/raɪt/	右	The bank is on the right.		銀行は右側です。
+far	/fɑːr/	遠い	Is the airport far?		空港は遠いですか？
+## 体と健康 💪
+head	/hɛd/	頭	My head hurts.		頭が痛いです。
+eye	/aɪ/	目	She has big eyes.		彼女は目が大きいです。
+hand	/hænd/	手	Wash your hands.		手を洗ってください。
+foot	/fʊt/	足	My foot hurts.		足が痛いです。
+sick	/sɪk/	病気の、具合が悪い	I am sick today.		今日は具合が悪いです。
+doctor	/ˈdɑːktər/	医者	You need to see a doctor.		お医者さんに診てもらったほうがいいです。
+medicine	/ˈmɛdɪsən/	薬	Take this medicine after lunch.		お昼ごはんの後にこの薬を飲んでください。
+tired	/taɪərd/	疲れた	I am very tired.		とても疲れています。
+sleep	/sliːp/	寝る、眠り	I sleep at eleven.		十一時に寝ます。
+healthy	/ˈhɛlθi/	健康な	My grandmother is healthy.		祖母は元気です。
+## 趣味と毎日 🎵
+like	/laɪk/	好きだ	I like music.		音楽が好きです。
+music	/ˈmjuːzɪk/	音楽	I listen to music on the bus.		バスで音楽を聞きます。
+movie	/ˈmuːvi/	映画	Let's watch a movie tonight.		今夜映画を見ましょう。
+sport	/spɔːrt/	スポーツ	My favorite sport is soccer.		一番好きなスポーツはサッカーです。
+play	/pleɪ/	遊ぶ、（スポーツ・楽器を）する	The children play in the park.		子どもたちが公園で遊んでいます。
+weekend	/ˈwiːkɛnd/	週末	What are you doing this weekend?		今週末は何をしますか？
+together	/təˈɡɛðər/	一緒に	Let's go together.		一緒に行きましょう。
+love	/lʌv/	愛する、愛	I love you.		愛しています。
+happy	/ˈhæpi/	幸せな、うれしい	I am happy today.		今日は幸せです。
+every day	/ˈɛvri deɪ/	毎日	I walk every day.		毎日歩きます。

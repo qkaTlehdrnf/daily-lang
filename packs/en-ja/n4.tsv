@@ -1,0 +1,568 @@
+# N4 · Japanese (en) — scripts/build-pairs.mjs 가 packs/ko-ja/n4.tsv + trans/ja/en/n4.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Days and times 📅
+月曜日	げつようび	Monday	月曜日 に 会議 が あります。	げつようび に かいぎ が あります。	There's a meeting on Monday.
+火曜日	かようび	Tuesday	火曜日 は 休み です。	かようび は やすみ です。	Tuesday is my day off.
+水曜日	すいようび	Wednesday	水曜日 に テスト が あります。	すいようび に テスト が あります。	There's a test on Wednesday.
+木曜日	もくようび	Thursday	木曜日 に 友達 と 会います。	もくようび に ともだち と あいます。	I'm meeting a friend on Thursday.
+金曜日	きんようび	Friday	金曜日 の 夜 は 楽しい です。	きんようび の よる は たのしい です。	Friday nights are fun.
+土曜日	どようび	Saturday	土曜日 は 家 に います。	どようび は いえ に います。	I stay at home on Saturdays.
+日曜日	にちようび	Sunday	日曜日 は 何 を します か。	にちようび は なに を します か。	What do you do on Sundays?
+先週	せんしゅう	last week	先週 京都 へ 行きました。	せんしゅう きょうと へ いきました。	I went to Kyoto last week.
+今週	こんしゅう	this week	今週 は 忙しい です。	こんしゅう は いそがしい です。	I'm busy this week.
+来週	らいしゅう	next week	来週 テスト が あります。	らいしゅう テスト が あります。	There's a test next week.
+## Times 2 🕰️
+先月	せんげつ	last month	先月 引っ越しました。	せんげつ ひっこしました。	I moved last month.
+今月	こんげつ	this month	今月 は お金 が ありません。	こんげつ は おかね が ありません。	I have no money this month.
+来月	らいげつ	next month	来月 日本 へ 行きます。	らいげつ にほん へ いきます。	I'm going to Japan next month.
+去年	きょねん	last year	去年 結婚しました。	きょねん けっこんしました。	I got married last year.
+今年	ことし	this year	今年 二十 歳 に なります。	ことし はたち に なります。	I turn twenty this year.
+午前	ごぜん	a.m., morning	午前 九時 に 始まります。	ごぜん くじ に はじまります。	It starts at 9 a.m.
+午後	ごご	p.m., afternoon	午後 は 暇 です。	ごご は ひま です。	I'm free in the afternoon.
+昼	ひる	daytime, noon, lunch	昼 に 何 を 食べました か。	ひる に なに を たべました か。	What did you have for lunch?
+晩	ばん	evening, night	晩 ご飯 を 作ります。	ばん ごはん を つくります。	I'm making dinner.
+半	はん	half, half past	三時 半 に 会いましょう。	さんじ はん に あいましょう。	Let's meet at half past three.
+## Numbers and counting 🔢
+百	ひゃく	hundred	百 円 です。	ひゃく えん です。	It's a hundred yen.
+千	せん	thousand	千 円 で 買いました。	せん えん で かいました。	I bought it for a thousand yen.
+万	まん	ten thousand	一 万 円 です。	いち まん えん です。	It's ten thousand yen.
+円	えん	yen (Japanese currency)	この 本 は 五百 円 です。	この ほん は ごひゃく えん です。	This book is five hundred yen.
+一つ	ひとつ	one (thing)	りんご を 一つ ください。	りんご を ひとつ ください。	One apple, please.
+二つ	ふたつ	two (things)	ケーキ を 二つ 買いました。	ケーキ を ふたつ かいました。	I bought two cakes.
+三つ	みっつ	three (things)	卵 を 三つ 使います。	たまご を みっつ つかいます。	I use three eggs.
+一人	ひとり	one person, alone	一人 で 旅行 します。	ひとり で りょこう します。	I travel alone.
+二人	ふたり	two people	二人 で 映画 を 見ました。	ふたり で えいが を みました。	The two of us watched a movie.
+全部	ぜんぶ	all, everything	全部 で いくら です か。	ぜんぶ で いくら です か。	How much is it altogether?
+## Food 2 🍱
+卵	たまご	egg	卵 を 二つ 食べます。	たまご を ふたつ たべます。	I eat two eggs.
+野菜	やさい	vegetable	野菜 を たくさん 食べて ください。	やさい を たくさん たべて ください。	Please eat lots of vegetables.
+果物	くだもの	fruit	果物 が 好き です。	くだもの が すき です。	I like fruit.
+牛乳	ぎゅうにゅう	milk	牛乳 を 飲みます。	ぎゅうにゅう を のみます。	I drink milk.
+お酒	おさけ	alcohol, sake	お酒 は 飲みません。	おさけ は のみません。	I don't drink.
+ビール	ビール	beer	ビール を 一つ ください。	ビール を ひとつ ください。	One beer, please.
+砂糖	さとう	sugar	砂糖 を 入れます か。	さとう を いれます か。	Do you take sugar?
+塩	しお	salt	塩 を 取って ください。	しお を とって ください。	Please pass the salt.
+お弁当	おべんとう	boxed lunch, bento	母 が お弁当 を 作りました。	はは が おべんとう を つくりました。	Mom made a bento.
+朝ご飯	あさごはん	breakfast	朝ご飯 を 食べました か。	あさごはん を たべました か。	Did you eat breakfast?
+## Food 3 🍜
+昼ご飯	ひるごはん	lunch	昼ご飯 を 一緒に 食べましょう。	ひるごはん を いっしょに たべましょう。	Let's have lunch together.
+晩ご飯	ばんごはん	dinner	晩ご飯 は 七時 です。	ばんごはん は しちじ です。	Dinner is at seven.
+ラーメン	ラーメン	ramen	ラーメン が 大好き です。	ラーメン が だいすき です。	I love ramen.
+寿司	すし	sushi	寿司 を 食べに 行きましょう。	すし を たべに いきましょう。	Let's go eat sushi.
+おいしい	おいしい	delicious	この ケーキ は おいしい です。	この ケーキ は おいしい です。	This cake is delicious.
+まずい	まずい	bad-tasting	この コーヒー は まずい です。	この コーヒー は まずい です。	This coffee tastes bad.
+甘い	あまい	sweet	この お菓子 は 甘い です。	この おかし は あまい です。	This snack is sweet.
+辛い	からい	spicy	キムチ は 辛い です。	キムチ は からい です。	Kimchi is spicy.
+お菓子	おかし	snack, sweets	子ども は お菓子 が 好き です。	こども は おかし が すき です。	Children like sweets.
+作る	つくる	to make	料理 を 作る の が 好き です。	りょうり を つくる の が すき です。	I like cooking.
+## Home 2 🏠
+部屋	へや	room	私 の 部屋 は 小さい です。	わたし の へや は ちいさい です。	My room is small.
+台所	だいどころ	kitchen	母 は 台所 に います。	はは は だいどころ に います。	Mom is in the kitchen.
+お風呂	おふろ	bath	お風呂 に 入ります。	おふろ に はいります。	I take a bath.
+トイレ	トイレ	toilet, restroom	トイレ は どこ です か。	トイレ は どこ です か。	Where is the restroom?
+窓	まど	window	窓 を 開けて ください。	まど を あけて ください。	Please open the window.
+ドア	ドア	door	ドア を 閉めて ください。	ドア を しめて ください。	Please close the door.
+机	つくえ	desk	机 の 上 に 本 が あります。	つくえ の うえ に ほん が あります。	There's a book on the desk.
+椅子	いす	chair	椅子 に 座って ください。	いす に すわって ください。	Please sit on the chair.
+ベッド	ベッド	bed	ベッド で 寝ます。	ベッド で ねます。	I sleep in a bed.
+冷蔵庫	れいぞうこ	refrigerator	冷蔵庫 に 牛乳 が あります。	れいぞうこ に ぎゅうにゅう が あります。	There's milk in the fridge.
+## Home 3 🛋️
+テレビ	テレビ	television	テレビ を 見ます。	テレビ を みます。	I watch TV.
+時計	とけい	clock, watch	時計 を 見て ください。	とけい を みて ください。	Please look at the clock.
+鍵	かぎ	key, lock	鍵 を なくしました。	かぎ を なくしました。	I lost my key.
+庭	にわ	garden, yard	庭 に 花 が あります。	にわ に はな が あります。	There are flowers in the yard.
+階段	かいだん	stairs	階段 で 上がります。	かいだん で あがります。	I go up the stairs.
+電気	でんき	electricity, light	電気 を つけて ください。	でんき を つけて ください。	Please turn on the light.
+壁	かべ	wall	壁 に 絵 が あります。	かべ に え が あります。	There's a picture on the wall.
+床	ゆか	floor	床 に 座ります。	ゆか に すわります。	I sit on the floor.
+棚	たな	shelf	本 は 棚 に あります。	ほん は たな に あります。	The books are on the shelf.
+箱	はこ	box	箱 の 中 に 何 が あります か。	はこ の なか に なに が あります か。	What's in the box?
+## Position 📍
+上	うえ	on, above, up	机 の 上 に ペン が あります。	つくえ の うえ に ペン が あります。	There's a pen on the desk.
+下	した	under, below, down	椅子 の 下 に 猫 が います。	いす の した に ねこ が います。	There's a cat under the chair.
+中	なか	inside, in	かばん の 中 に 財布 が あります。	かばん の なか に さいふ が あります。	My wallet is in my bag.
+外	そと	outside	外 は 寒い です。	そと は さむい です。	It's cold outside.
+前	まえ	front, before, ago	駅 の 前 で 会いましょう。	えき の まえ で あいましょう。	Let's meet in front of the station.
+後ろ	うしろ	behind, back	後ろ に 誰 か います。	うしろ に だれ か います。	There's someone behind you.
+隣	となり	next to, next door	隣 の 人 は 親切 です。	となり の ひと は しんせつ です。	The person next door is kind.
+近く	ちかく	nearby	近く に コンビニ が あります。	ちかく に コンビニ が あります。	There's a convenience store nearby.
+間	あいだ	between, during	銀行 と 郵便局 の 間 に あります。	ぎんこう と ゆうびんきょく の あいだ に あります。	It's between the bank and the post office.
+向こう	むこう	over there, the other side	向こう に 公園 が あります。	むこう に こうえん が あります。	There's a park over there.
+## Places 2 🏙️
+銀行	ぎんこう	bank	銀行 は 三時 まで です。	ぎんこう は さんじ まで です。	The bank is open until three.
+郵便局	ゆうびんきょく	post office	郵便局 で 切手 を 買います。	ゆうびんきょく で きって を かいます。	I buy stamps at the post office.
+図書館	としょかん	library	図書館 で 勉強 します。	としょかん で べんきょう します。	I study at the library.
+公園	こうえん	park	公園 を 散歩 します。	こうえん を さんぽ します。	I take a walk in the park.
+デパート	デパート	department store	デパート で 服 を 買いました。	デパート で ふく を かいました。	I bought clothes at the department store.
+コンビニ	コンビニ	convenience store	コンビニ は 二十四 時間 です。	コンビニ は にじゅうよ じかん です。	Convenience stores are open 24 hours.
+空港	くうこう	airport	空港 まで バス で 行きます。	くうこう まで バス で いきます。	I go to the airport by bus.
+大学	だいがく	university	兄 は 大学 の 学生 です。	あに は だいがく の がくせい です。	My older brother is a university student.
+教室	きょうしつ	classroom	教室 に 学生 が います。	きょうしつ に がくせい が います。	There are students in the classroom.
+喫茶店	きっさてん	café, coffee shop	喫茶店 で コーヒー を 飲みます。	きっさてん で コーヒー を のみます。	I drink coffee at a café.
+## Places 3 🗺️
+道	みち	road, way	道 を 教えて ください。	みち を おしえて ください。	Please tell me the way.
+橋	はし	bridge	橋 を 渡ります。	はし を わたります。	I cross the bridge.
+交差点	こうさてん	intersection	次 の 交差点 を 右 です。	つぎ の こうさてん を みぎ です。	Turn right at the next intersection.
+入口	いりぐち	entrance	入口 は あちら です。	いりぐち は あちら です。	The entrance is over there.
+出口	でぐち	exit	出口 は どこ です か。	でぐち は どこ です か。	Where is the exit?
+建物	たてもの	building	あの 建物 は 新しい です。	あの たてもの は あたらしい です。	That building is new.
+海	うみ	sea, ocean	夏 に 海 へ 行きます。	なつ に うみ へ いきます。	I go to the sea in summer.
+山	やま	mountain	山 に 登ります。	やま に のぼります。	I climb mountains.
+川	かわ	river	川 で 泳ぎます。	かわ で およぎます。	I swim in the river.
+池	いけ	pond	池 に 魚 が います。	いけ に さかな が います。	There are fish in the pond.
+## Basic verbs 2 🏃
+起きる	おきる	to get up, to wake up	毎朝 六時 に 起きる。	まいあさ ろくじ に おきる。	I get up at six every morning.
+帰る	かえる	to go home, to return	もう 家 に 帰る。	もう いえ に かえる。	I'm going home now.
+待つ	まつ	to wait	ここ で 待つ よ。	ここ で まつ よ。	I'll wait here.
+入る	はいる	to enter	部屋 に 入る。	へや に はいる。	I go into the room.
+出る	でる	to leave, to go out	家 を 出る 時間 です。	いえ を でる じかん です。	It's time to leave the house.
+乗る	のる	to get on, to ride	バス に 乗る。	バス に のる。	I get on the bus.
+降りる	おりる	to get off	次 の 駅 で 降りる。	つぎ の えき で おりる。	I get off at the next station.
+歩く	あるく	to walk	駅 まで 歩く。	えき まで あるく。	I walk to the station.
+走る	はしる	to run	公園 を 走る。	こうえん を はしる。	I run in the park.
+泳ぐ	およぐ	to swim	海 で 泳ぐ の が 好き です。	うみ で およぐ の が すき です。	I like swimming in the sea.
+## Basic verbs 3 ✋
+座る	すわる	to sit	ここ に 座る。	ここ に すわる。	I'll sit here.
+立つ	たつ	to stand	立つ の が つらい です。	たつ の が つらい です。	Standing is hard for me.
+開ける	あける	to open	窓 を 開ける。	まど を あける。	I open the window.
+閉める	しめる	to close, to shut	ドア を 閉める。	ドア を しめる。	I close the door.
+つける	つける	to turn on	電気 を つける。	でんき を つける。	I turn on the light.
+消す	けす	to turn off, to erase	テレビ を 消す。	テレビ を けす。	I turn off the TV.
+貸す	かす	to lend	ペン を 貸す よ。	ペン を かす よ。	I'll lend you a pen.
+借りる	かりる	to borrow	本 を 借りる。	ほん を かりる。	I borrow a book.
+教える	おしえる	to teach, to tell	英語 を 教える。	えいご を おしえる。	I teach English.
+習う	ならう	to learn (from someone)	ピアノ を 習う。	ピアノ を ならう。	I take piano lessons.
+## Basic verbs 4 🗝️
+覚える	おぼえる	to memorize, to remember	言葉 を 覚える。	ことば を おぼえる。	I memorize words.
+忘れる	わすれる	to forget	宿題 を 忘れる な。	しゅくだい を わすれる な。	Don't forget your homework.
+分かる	わかる	to understand	日本語 が 分かる。	にほんご が わかる。	I understand Japanese.
+知る	しる	to know	その 人 を 知る 人 は いません。	その ひと を しる ひと は いません。	Nobody knows that person.
+思う	おもう	to think	いい と 思う。	いい と おもう。	I think it's good.
+言う	いう	to say	本当 の こと を 言う。	ほんとう の こと を いう。	I'll tell the truth.
+始める	はじめる	to start, to begin	仕事 を 始める。	しごと を はじめる。	I start work.
+終わる	おわる	to end, to finish	授業 が 終わる。	じゅぎょう が おわる。	Class ends.
+使う	つかう	to use	パソコン を 使う。	パソコン を つかう。	I use a computer.
+住む	すむ	to live (somewhere)	東京 に 住む。	とうきょう に すむ。	I live in Tokyo.
+## Basic verbs 5 📦
+持つ	もつ	to hold, to have	かばん を 持つ。	かばん を もつ。	I carry a bag.
+取る	とる	to take, to pick up	塩 を 取る。	しお を とる。	I pick up the salt.
+置く	おく	to put, to place	ここ に 置く。	ここ に おく。	I'll put it here.
+売る	うる	to sell	古い 車 を 売る。	ふるい くるま を うる。	I'm selling my old car.
+払う	はらう	to pay	お金 を 払う。	おかね を はらう。	I pay the money.
+送る	おくる	to send	手紙 を 送る。	てがみ を おくる。	I send a letter.
+もらう	もらう	to receive, to get	プレゼント を もらう。	プレゼント を もらう。	I get a present.
+あげる	あげる	to give	花 を あげる。	はな を あげる。	I'll give you flowers.
+洗う	あらう	to wash	手 を 洗う。	て を あらう。	I wash my hands.
+着る	きる	to wear, to put on	コート を 着る。	コート を きる。	I put on a coat.
+## Basic verbs 6 🎒
+脱ぐ	ぬぐ	to take off	靴 を 脱ぐ。	くつ を ぬぐ。	I take off my shoes.
+履く	はく	to put on (shoes, pants)	靴 を 履く。	くつ を はく。	I put on my shoes.
+かぶる	かぶる	to put on (a hat)	帽子 を かぶる。	ぼうし を かぶる。	I put on a hat.
+呼ぶ	よぶ	to call	タクシー を 呼ぶ。	タクシー を よぶ。	I call a taxi.
+答える	こたえる	to answer	質問 に 答える。	しつもん に こたえる。	I answer the question.
+聞こえる	きこえる	to be heard, can hear	音 が 聞こえる。	おと が きこえる。	I can hear a sound.
+見える	みえる	to be visible, can see	山 が 見える。	やま が みえる。	I can see the mountains.
+並ぶ	ならぶ	to line up	店 の 前 に 並ぶ。	みせ の まえ に ならぶ。	I line up in front of the shop.
+曲がる	まがる	to turn, to bend	右 に 曲がる。	みぎ に まがる。	I turn right.
+渡る	わたる	to cross	道 を 渡る。	みち を わたる。	I cross the road.
+## Basic verbs 7 🌙
+休む	やすむ	to rest, to take time off	少し 休む。	すこし やすむ。	I'll rest a bit.
+働く	はたらく	to work	銀行 で 働く。	ぎんこう で はたらく。	I work at a bank.
+死ぬ	しぬ	to die	花 が 死ぬ。	はな が しぬ。	The flower dies.
+生まれる	うまれる	to be born	赤ちゃん が 生まれる。	あかちゃん が うまれる。	A baby is born.
+結婚する	けっこんする	to get married	来年 結婚する。	らいねん けっこんする。	I'm getting married next year.
+散歩する	さんぽする	to take a walk	犬 と 散歩する。	いぬ と さんぽする。	I walk the dog.
+掃除する	そうじする	to clean	部屋 を 掃除する。	へや を そうじする。	I clean my room.
+洗濯する	せんたくする	to do the laundry	服 を 洗濯する。	ふく を せんたくする。	I wash clothes.
+練習する	れんしゅうする	to practice	ピアノ を 練習する。	ピアノ を れんしゅうする。	I practice the piano.
+質問する	しつもんする	to ask a question	先生 に 質問する。	せんせい に しつもんする。	I ask the teacher a question.
+## Adjectives 2 🌈
+広い	ひろい	wide, spacious	この 部屋 は 広い です。	この へや は ひろい です。	This room is spacious.
+狭い	せまい	narrow, small (space)	私 の 部屋 は 狭い です。	わたし の へや は せまい です。	My room is small.
+長い	ながい	long	髪 が 長い です。	かみ が ながい です。	My hair is long.
+短い	みじかい	short	夏休み は 短い です。	なつやすみ は みじかい です。	Summer vacation is short.
+重い	おもい	heavy	この かばん は 重い です。	この かばん は おもい です。	This bag is heavy.
+軽い	かるい	light	この パソコン は 軽い です。	この パソコン は かるい です。	This computer is light.
+近い	ちかい	near, close	駅 は 近い です。	えき は ちかい です。	The station is close.
+早い	はやい	early	朝 が 早い です。	あさ が はやい です。	Mornings are early.
+遅い	おそい	late, slow	もう 遅い です。	もう おそい です。	It's already late.
+## Adjectives 3 ☀️
+明るい	あかるい	bright, cheerful	部屋 が 明るい です。	へや が あかるい です。	The room is bright.
+暗い	くらい	dark	外 は もう 暗い です。	そと は もう くらい です。	It's already dark outside.
+強い	つよい	strong	風 が 強い です。	かぜ が つよい です。	The wind is strong.
+弱い	よわい	weak	私 は お酒 に 弱い です。	わたし は おさけ に よわい です。	I can't hold my liquor.
+多い	おおい	many, a lot	人 が 多い です。	ひと が おおい です。	There are a lot of people.
+少ない	すくない	few, little	お金 が 少ない です。	おかね が すくない です。	I have little money.
+冷たい	つめたい	cold (to the touch)	水 が 冷たい です。	みず が つめたい です。	The water is cold.
+熱い	あつい	hot (to the touch)	お茶 が 熱い です。	おちゃ が あつい です。	The tea is hot.
+涼しい	すずしい	cool	今日 は 涼しい です。	きょう は すずしい です。	It's cool today.
+難しい	むずかしい	difficult	漢字 は 難しい です。	かんじ は むずかしい です。	Kanji are difficult.
+## Adjectives 4 😊
+優しい	やさしい	kind, gentle	母 は 優しい です。	はは は やさしい です。	My mom is kind.
+忙しい	いそがしい	busy	今日 は 忙しい です。	きょう は いそがしい です。	I'm busy today.
+面白い	おもしろい	interesting, funny	この 本 は 面白い です。	この ほん は おもしろい です。	This book is interesting.
+つまらない	つまらない	boring	授業 が つまらない です。	じゅぎょう が つまらない です。	The class is boring.
+若い	わかい	young	先生 は 若い です。	せんせい は わかい です。	The teacher is young.
+可愛い	かわいい	cute	この 猫 は 可愛い です。	この ねこ は かわいい です。	This cat is cute.
+危ない	あぶない	dangerous	ここ は 危ない です。	ここ は あぶない です。	It's dangerous here.
+汚い	きたない	dirty	部屋 が 汚い です。	へや が きたない です。	The room is dirty.
+うるさい	うるさい	noisy, annoying	隣 の 部屋 が うるさい です。	となり の へや が うるさい です。	The room next door is noisy.
+## Na-adjectives 🌸
+静か	しずか	quiet	図書館 は 静か です。	としょかん は しずか です。	The library is quiet.
+にぎやか	にぎやか	lively, bustling	駅 の 前 は にぎやか です。	えき の まえ は にぎやか です。	It's lively in front of the station.
+きれい	きれい	pretty, clean	この 花 は きれい です。	この はな は きれい です。	This flower is pretty.
+有名	ゆうめい	famous	この 店 は 有名 です。	この みせ は ゆうめい です。	This shop is famous.
+親切	しんせつ	kind	駅員 さん は 親切 です。	えきいん さん は しんせつ です。	The station staff are kind.
+便利	べんり	convenient	スマホ は 便利 です。	スマホ は べんり です。	Smartphones are convenient.
+暇	ひま	free (time)	今日 は 暇 です。	きょう は ひま です。	I'm free today.
+大切	たいせつ	important, precious	家族 は 大切 です。	かぞく は たいせつ です。	Family is precious.
+上手	じょうず	skillful, good at	彼女 は 歌 が 上手 です。	かのじょ は うた が じょうず です。	She is good at singing.
+下手	へた	unskillful, bad at	私 は 料理 が 下手 です。	わたし は りょうり が へた です。	I'm bad at cooking.
+## Na-adjectives 2 💫
+嫌い	きらい	disliked	私 は 虫 が 嫌い です。	わたし は むし が きらい です。	I hate bugs.
+大好き	だいすき	love, really like	猫 が 大好き です。	ねこ が だいすき です。	I love cats.
+簡単	かんたん	easy, simple	この 問題 は 簡単 です。	この もんだい は かんたん です。	This problem is easy.
+大丈夫	だいじょうぶ	OK, all right	私 は 大丈夫 です。	わたし は だいじょうぶ です。	I'm OK.
+大変	たいへん	hard, tough, terrible	仕事 が 大変 です。	しごと が たいへん です。	Work is tough.
+同じ	おなじ	same	私 たち は 同じ 年 です。	わたし たち は おなじ とし です。	We're the same age.
+色々	いろいろ	various	色々 な 国 へ 行きました。	いろいろ な くに へ いきました。	I went to various countries.
+特別	とくべつ	special	今日 は 特別 な 日 です。	きょう は とくべつ な ひ です。	Today is a special day.
+丈夫	じょうぶ	sturdy, strong	この かばん は 丈夫 です。	この かばん は じょうぶ です。	This bag is sturdy.
+残念	ざんねん	unfortunate, a pity	それ は 残念 です。	それ は ざんねん です。	That's a shame.
+## Body 2 🧍
+体	からだ	body	体 に いい です。	からだ に いい です。	It's good for your body.
+顔	かお	face	顔 を 洗います。	かお を あらいます。	I wash my face.
+口	くち	mouth	口 を 開けて ください。	くち を あけて ください。	Please open your mouth.
+耳	みみ	ear	耳 が 痛い です。	みみ が いたい です。	My ear hurts.
+鼻	はな	nose	鼻 が 高い です。	はな が たかい です。	He has a high nose bridge.
+歯	は	tooth	歯 を 磨きます。	は を みがきます。	I brush my teeth.
+髪	かみ	hair	髪 を 切りました。	かみ を きりました。	I got my hair cut.
+お腹	おなか	stomach, belly	お腹 が 空きました。	おなか が すきました。	I'm hungry.
+背	せ	height, back	兄 は 背 が 高い です。	あに は せ が たかい です。	My older brother is tall.
+声	こえ	voice	声 が 大きい です。	こえ が おおきい です。	He has a loud voice.
+## Health 🏥
+病気	びょうき	illness	母 が 病気 です。	はは が びょうき です。	My mom is sick.
+風邪	かぜ	cold (illness)	風邪 を ひきました。	かぜ を ひきました。	I caught a cold.
+熱	ねつ	fever, heat	熱 が あります。	ねつ が あります。	I have a fever.
+咳	せき	cough	咳 が 出ます。	せき が でます。	I have a cough.
+けが	けが	injury	足 に けが を しました。	あし に けが を しました。	I hurt my leg.
+看護師	かんごし	nurse	姉 は 看護師 です。	あね は かんごし です。	My older sister is a nurse.
+治る	なおる	to get better, to heal	風邪 が 治る。	かぜ が なおる。	My cold gets better.
+入院する	にゅういんする	to be hospitalized	祖父 が 入院する。	そふ が にゅういんする。	My grandfather is going into the hospital.
+気分	きぶん	feeling, mood	気分 が 悪い です。	きぶん が わるい です。	I feel sick.
+具合	ぐあい	condition (health)	具合 は どう です か。	ぐあい は どう です か。	How are you feeling?
+## Clothes 👕
+服	ふく	clothes	新しい 服 を 買いました。	あたらしい ふく を かいました。	I bought new clothes.
+靴	くつ	shoes	靴 を 脱いで ください。	くつ を ぬいで ください。	Please take off your shoes.
+帽子	ぼうし	hat	帽子 を かぶります。	ぼうし を かぶります。	I wear a hat.
+シャツ	シャツ	shirt	白い シャツ を 着ます。	しろい シャツ を きます。	I wear a white shirt.
+ズボン	ズボン	pants, trousers	ズボン が 長い です。	ズボン が ながい です。	The pants are long.
+スカート	スカート	skirt	スカート を 買いました。	スカート を かいました。	I bought a skirt.
+コート	コート	coat	寒い から コート を 着ます。	さむい から コート を きます。	It's cold, so I wear a coat.
+眼鏡	めがね	glasses	眼鏡 を かけて います。	めがね を かけて います。	I wear glasses.
+傘	かさ	umbrella	傘 を 持って 行きます。	かさ を もって いきます。	I'll take an umbrella.
+かばん	かばん	bag	かばん が 重い です。	かばん が おもい です。	My bag is heavy.
+## Colors 🎨
+色	いろ	color	何 色 が 好き です か。	なに いろ が すき です か。	What color do you like?
+赤い	あかい	red	赤い 花 が 咲いて います。	あかい はな が さいて います。	Red flowers are blooming.
+青い	あおい	blue	空 が 青い です。	そら が あおい です。	The sky is blue.
+白い	しろい	white	白い 猫 が います。	しろい ねこ が います。	There's a white cat.
+黒い	くろい	black	黒い 車 です。	くろい くるま です。	It's a black car.
+黄色い	きいろい	yellow	黄色い 花 です。	きいろい はな です。	It's a yellow flower.
+茶色	ちゃいろ	brown	茶色 の 靴 です。	ちゃいろ の くつ です。	They're brown shoes.
+緑	みどり	green, greenery	緑 が 多い 町 です。	みどり が おおい まち です。	It's a town with lots of greenery.
+ピンク	ピンク	pink	ピンク の 服 です。	ピンク の ふく です。	They're pink clothes.
+灰色	はいいろ	gray	空 が 灰色 です。	そら が はいいろ です。	The sky is gray.
+## Animals 🐾
+犬	いぬ	dog	犬 を 飼って います。	いぬ を かって います。	I have a dog.
+猫	ねこ	cat	猫 が 寝て います。	ねこ が ねて います。	The cat is sleeping.
+鳥	とり	bird	鳥 が 飛んで います。	とり が とんで います。	A bird is flying.
+馬	うま	horse	馬 に 乗りました。	うま に のりました。	I rode a horse.
+牛	うし	cow	牛 が 草 を 食べて います。	うし が くさ を たべて います。	The cow is eating grass.
+豚	ぶた	pig	豚 は 頭 が いい です。	ぶた は あたま が いい です。	Pigs are smart.
+動物	どうぶつ	animal	動物 が 好き です。	どうぶつ が すき です。	I like animals.
+虫	むし	insect, bug	虫 が 嫌い です。	むし が きらい です。	I hate bugs.
+ペット	ペット	pet	ペット を 飼って います か。	ペット を かって います か。	Do you have a pet?
+飼う	かう	to keep (a pet)	猫 を 飼う。	ねこ を かう。	I keep a cat.
+## Nature 🌳
+花	はな	flower	花 が 咲きました。	はな が さきました。	The flowers have bloomed.
+木	き	tree	大きい 木 が あります。	おおきい き が あります。	There's a big tree.
+空	そら	sky	空 が きれい です。	そら が きれい です。	The sky is beautiful.
+星	ほし	star	星 が たくさん 見えます。	ほし が たくさん みえます。	You can see lots of stars.
+月	つき	moon	月 が 明るい です。	つき が あかるい です。	The moon is bright.
+太陽	たいよう	sun	太陽 が 出ました。	たいよう が でました。	The sun came out.
+草	くさ	grass	草 の 上 に 座ります。	くさ の うえ に すわります。	I sit on the grass.
+石	いし	stone	石 を 投げないで。	いし を なげないで。	Don't throw stones.
+島	しま	island	島 に 行きました。	しま に いきました。	I went to an island.
+森	もり	forest	森 を 歩きます。	もり を あるきます。	I walk in the forest.
+## Weather 2 🌦️
+曇り	くもり	cloudy	今日 は 曇り です。	きょう は くもり です。	It's cloudy today.
+台風	たいふう	typhoon	台風 が 来ます。	たいふう が きます。	A typhoon is coming.
+降る	ふる	to fall (rain, snow)	雨 が 降る。	あめ が ふる。	It rains.
+止む	やむ	to stop (rain, snow)	雨 が 止む まで 待ちます。	あめ が やむ まで まちます。	I'll wait until the rain stops.
+吹く	ふく	to blow (wind)	風 が 吹く。	かぜ が ふく。	The wind blows.
+晴れる	はれる	to clear up	明日 は 晴れる でしょう。	あした は はれる でしょう。	It will probably be sunny tomorrow.
+天気予報	てんきよほう	weather forecast	天気予報 を 見ます。	てんきよほう を みます。	I check the weather forecast.
+気温	きおん	temperature (air)	今日 の 気温 は 三十 度 です。	きょう の きおん は さんじゅう ど です。	Today's temperature is thirty degrees.
+季節	きせつ	season	どの 季節 が 好き です か。	どの きせつ が すき です か。	Which season do you like?
+蒸し暑い	むしあつい	hot and humid	夏 は 蒸し暑い です。	なつ は むしあつい です。	Summer is hot and humid.
+## Transportation 🚃
+地下鉄	ちかてつ	subway	地下鉄 で 会社 へ 行きます。	ちかてつ で かいしゃ へ いきます。	I go to work by subway.
+新幹線	しんかんせん	bullet train, Shinkansen	新幹線 で 大阪 へ 行きます。	しんかんせん で おおさか へ いきます。	I'm taking the Shinkansen to Osaka.
+タクシー	タクシー	taxi	タクシー で 帰ります。	タクシー で かえります。	I'll go home by taxi.
+自転車	じてんしゃ	bicycle	自転車 で 学校 へ 行きます。	じてんしゃ で がっこう へ いきます。	I go to school by bike.
+船	ふね	ship, boat	船 で 島 へ 行きます。	ふね で しま へ いきます。	I go to the island by boat.
+運転する	うんてんする	to drive	車 を 運転する。	くるま を うんてんする。	I drive a car.
+道路	どうろ	road	道路 が 込んで います。	どうろ が こんで います。	The road is congested.
+信号	しんごう	traffic light	信号 が 赤 です。	しんごう が あか です。	The light is red.
+駐車場	ちゅうしゃじょう	parking lot	駐車場 は どこ です か。	ちゅうしゃじょう は どこ です か。	Where is the parking lot?
+乗り換える	のりかえる	to transfer, to change (trains)	次 の 駅 で 乗り換える。	つぎ の えき で のりかえる。	I change at the next station.
+## Travel 2 ✈️
+旅館	りょかん	ryokan (Japanese inn)	旅館 に 泊まります。	りょかん に とまります。	I'm staying at a ryokan.
+泊まる	とまる	to stay (overnight)	ホテル に 泊まる。	ホテル に とまる。	I stay at a hotel.
+予約	よやく	reservation	レストラン を 予約 しました。	レストラン を よやく しました。	I made a reservation at the restaurant.
+地図	ちず	map	地図 を 見ます。	ちず を みます。	I look at the map.
+荷物	にもつ	luggage, package	荷物 が 多い です。	にもつ が おおい です。	I have a lot of luggage.
+お土産	おみやげ	souvenir	お土産 を 買いました。	おみやげ を かいました。	I bought souvenirs.
+外国	がいこく	foreign country	外国 に 行きたい です。	がいこく に いきたい です。	I want to go abroad.
+観光	かんこう	sightseeing	京都 を 観光 します。	きょうと を かんこう します。	I'm sightseeing in Kyoto.
+パスポート	パスポート	passport	パスポート を 見せて ください。	パスポート を みせて ください。	Please show me your passport.
+景色	けしき	scenery, view	ここ の 景色 は きれい です。	ここ の けしき は きれい です。	The scenery here is beautiful.
+## School 📚
+授業	じゅぎょう	class, lesson	授業 は 九時 から です。	じゅぎょう は くじ から です。	Class starts at nine.
+宿題	しゅくだい	homework	宿題 が 多い です。	しゅくだい が おおい です。	There's a lot of homework.
+試験	しけん	exam	明日 は 試験 です。	あした は しけん です。	There's an exam tomorrow.
+問題	もんだい	question, problem	この 問題 は 難しい です。	この もんだい は むずかしい です。	This question is difficult.
+答え	こたえ	answer	答え を 書いて ください。	こたえ を かいて ください。	Please write the answer.
+漢字	かんじ	kanji (Chinese characters)	漢字 を 覚えます。	かんじ を おぼえます。	I memorize kanji.
+言葉	ことば	word, language	新しい 言葉 を 習いました。	あたらしい ことば を ならいました。	I learned new words.
+意味	いみ	meaning	この 言葉 の 意味 は 何 です か。	この ことば の いみ は なん です か。	What does this word mean?
+辞書	じしょ	dictionary	辞書 で 調べます。	じしょ で しらべます。	I look it up in the dictionary.
+ノート	ノート	notebook	ノート に 書きます。	ノート に かきます。	I write in my notebook.
+## School 2 ✏️
+鉛筆	えんぴつ	pencil	鉛筆 で 書いて ください。	えんぴつ で かいて ください。	Please write in pencil.
+消しゴム	けしゴム	eraser	消しゴム を 貸して ください。	けしゴム を かして ください。	Please lend me an eraser.
+紙	かみ	paper	紙 に 名前 を 書きます。	かみ に なまえ を かきます。	I write my name on the paper.
+作文	さくぶん	essay, composition	作文 を 書きました。	さくぶん を かきました。	I wrote an essay.
+留学生	りゅうがくせい	international student	彼 は 留学生 です。	かれ は りゅうがくせい です。	He's an international student.
+クラス	クラス	class	クラス に 二十 人 います。	クラス に にじゅう にん います。	There are twenty people in the class.
+夏休み	なつやすみ	summer vacation	夏休み に 海 へ 行きます。	なつやすみ に うみ へ いきます。	I'm going to the beach during summer vacation.
+説明する	せつめいする	to explain	先生 が 説明する。	せんせい が せつめいする。	The teacher explains.
+調べる	しらべる	to look up, to investigate	辞書 で 調べる。	じしょ で しらべる。	I look it up in the dictionary.
+合格する	ごうかくする	to pass (an exam)	試験 に 合格する。	しけん に ごうかくする。	I pass the exam.
+## Work 💼
+会議	かいぎ	meeting	三時 から 会議 が あります。	さんじ から かいぎ が あります。	There's a meeting from three.
+社長	しゃちょう	company president	社長 は 優しい です。	しゃちょう は やさしい です。	The president is kind.
+会社員	かいしゃいん	office worker	父 は 会社員 です。	ちち は かいしゃいん です。	My father is an office worker.
+給料	きゅうりょう	salary	給料 は 毎月 二十五日 です。	きゅうりょう は まいつき にじゅうごにち です。	Payday is the 25th of every month.
+事務所	じむしょ	office	事務所 は 三階 です。	じむしょ は さんがい です。	The office is on the third floor.
+残業	ざんぎょう	overtime	今日 も 残業 です。	きょう も ざんぎょう です。	Overtime again today.
+出張	しゅっちょう	business trip	来週 大阪 に 出張 します。	らいしゅう おおさか に しゅっちょう します。	I'm going to Osaka on business next week.
+書類	しょるい	documents, papers	書類 を 出して ください。	しょるい を だして ください。	Please submit the documents.
+アルバイト	アルバイト	part-time job	コンビニ で アルバイト を します。	コンビニ で アルバイト を します。	I work part-time at a convenience store.
+休み	やすみ	day off, break, vacation	明日 は 休み です。	あした は やすみ です。	Tomorrow is a day off.
+## Jobs 👩‍🍳
+警察官	けいさつかん	police officer	警察官 に 道 を 聞きました。	けいさつかん に みち を ききました。	I asked a police officer for directions.
+歌手	かしゅ	singer	好き な 歌手 は 誰 です か。	すき な かしゅ は だれ です か。	Who is your favorite singer?
+運転手	うんてんしゅ	driver	バス の 運転手 です。	バス の うんてんしゅ です。	He's a bus driver.
+店員	てんいん	salesclerk	店員 さん を 呼びます。	てんいん さん を よびます。	I'll call a salesclerk.
+エンジニア	エンジニア	engineer	兄 は エンジニア です。	あに は エンジニア です。	My older brother is an engineer.
+弁護士	べんごし	lawyer	弁護士 に 相談 します。	べんごし に そうだん します。	I consult a lawyer.
+主婦	しゅふ	housewife, homemaker	母 は 主婦 です。	はは は しゅふ です。	My mother is a homemaker.
+画家	がか	painter, artist	有名 な 画家 の 絵 です。	ゆうめい な がか の え です。	It's a painting by a famous artist.
+農家	のうか	farmer, farm	祖父 は 農家 です。	そふ は のうか です。	My grandfather is a farmer.
+職業	しょくぎょう	occupation	ご 職業 は 何 です か。	ご しょくぎょう は なん です か。	What is your occupation?
+## Family 2 👪
+両親	りょうしん	parents	両親 は 元気 です。	りょうしん は げんき です。	My parents are well.
+祖父	そふ	grandfather	祖父 は 八十 歳 です。	そふ は はちじゅっ さい です。	My grandfather is eighty.
+祖母	そぼ	grandmother	祖母 は 料理 が 上手 です。	そぼ は りょうり が じょうず です。	My grandmother is a good cook.
+兄弟	きょうだい	siblings, brothers	兄弟 は います か。	きょうだい は います か。	Do you have any siblings?
+息子	むすこ	son	息子 は 十 歳 です。	むすこ は じゅっ さい です。	My son is ten.
+娘	むすめ	daughter	娘 は 大学生 です。	むすめ は だいがくせい です。	My daughter is a university student.
+赤ちゃん	あかちゃん	baby	赤ちゃん が 泣いて います。	あかちゃん が ないて います。	The baby is crying.
+親	おや	parent	親 に 話しました。	おや に はなしました。	I told my parents.
+おじ	おじ	uncle	おじ は 大阪 に います。	おじ は おおさか に います。	My uncle is in Osaka.
+おば	おば	aunt	おば は 先生 です。	おば は せんせい です。	My aunt is a teacher.
+## People and relationships 🤝
+男	おとこ	man, male	男 の 人 が 来ました。	おとこ の ひと が きました。	A man came.
+女	おんな	woman, female	女 の 子 が 歌って います。	おんな の こ が うたって います。	A girl is singing.
+大人	おとな	adult	大人 は 千 円 です。	おとな は せん えん です。	Adults are a thousand yen.
+みんな	みんな	everyone	みんな で 歌いましょう。	みんな で うたいましょう。	Let's all sing together.
+彼氏	かれし	boyfriend	彼氏 が います か。	かれし が います か。	Do you have a boyfriend?
+恋人	こいびと	sweetheart, lover	恋人 と 旅行 しました。	こいびと と りょこう しました。	I traveled with my partner.
+客	きゃく	customer, guest	店 に 客 が 多い です。	みせ に きゃく が おおい です。	The shop has many customers.
+自分	じぶん	oneself	自分 で 作りました。	じぶん で つくりました。	I made it myself.
+皆さん	みなさん	everyone (polite)	皆さん、 おはよう ございます。	みなさん、 おはよう ございます。	Good morning, everyone.
+## Feelings 💗
+嬉しい	うれしい	happy, glad	とても 嬉しい です。	とても うれしい です。	I'm very happy.
+悲しい	かなしい	sad	悲しい 映画 でした。	かなしい えいが でした。	It was a sad movie.
+寂しい	さびしい	lonely	一人 で 寂しい です。	ひとり で さびしい です。	I'm lonely on my own.
+怖い	こわい	scary, afraid	犬 が 怖い です。	いぬ が こわい です。	I'm afraid of dogs.
+恥ずかしい	はずかしい	embarrassed, embarrassing	とても 恥ずかしい です。	とても はずかしい です。	I'm so embarrassed.
+心配	しんぱい	worry	心配 しないで ください。	しんぱい しないで ください。	Please don't worry.
+怒る	おこる	to get angry	父 が 怒る。	ちち が おこる。	Dad gets angry.
+泣く	なく	to cry	赤ちゃん が 泣く。	あかちゃん が なく。	The baby cries.
+笑う	わらう	to laugh, to smile	みんな が 笑う。	みんな が わらう。	Everyone laughs.
+驚く	おどろく	to be surprised	ニュース に 驚く。	ニュース に おどろく。	I'm surprised by the news.
+## Daily life 🧼
+歯磨き	はみがき	brushing teeth	食べた 後 は 歯磨き を します。	たべた あと は はみがき を します。	I brush my teeth after eating.
+シャワー	シャワー	shower	シャワー を 浴びます。	シャワー を あびます。	I take a shower.
+買い物	かいもの	shopping	買い物 に 行きます。	かいもの に いきます。	I'm going shopping.
+ゴミ	ゴミ	garbage, trash	ゴミ を 捨てます。	ゴミ を すてます。	I take out the trash.
+捨てる	すてる	to throw away	古い 服 を 捨てる。	ふるい ふく を すてる。	I throw away old clothes.
+引っ越す	ひっこす	to move (house)	来月 引っ越す。	らいげつ ひっこす。	I'm moving next month.
+アパート	アパート	apartment	アパート に 住んで います。	アパート に すんで います。	I live in an apartment.
+家賃	やちん	rent	家賃 が 高い です。	やちん が たかい です。	The rent is expensive.
+生活	せいかつ	life, living	日本 の 生活 は 楽しい です。	にほん の せいかつ は たのしい です。	Life in Japan is fun.
+習慣	しゅうかん	habit, custom	いい 習慣 です ね。	いい しゅうかん です ね。	That's a good habit.
+## Hobbies 🎸
+趣味	しゅみ	hobby	趣味 は 何 です か。	しゅみ は なん です か。	What's your hobby?
+読書	どくしょ	reading	読書 が 好き です。	どくしょ が すき です。	I like reading.
+ゲーム	ゲーム	game	ゲーム を します。	ゲーム を します。	I play games.
+釣り	つり	fishing	父 と 釣り に 行きます。	ちち と つり に いきます。	I go fishing with my dad.
+ピアノ	ピアノ	piano	ピアノ を 弾きます。	ピアノ を ひきます。	I play the piano.
+ギター	ギター	guitar	ギター が 弾けます。	ギター が ひけます。	I can play the guitar.
+弾く	ひく	to play (an instrument)	ピアノ を 弾く。	ピアノ を ひく。	I play the piano.
+描く	かく	to draw, to paint	絵 を 描く。	え を かく。	I draw a picture.
+絵	え	picture, painting	絵 が 上手 です ね。	え が じょうず です ね。	You're good at drawing.
+登山	とざん	mountain climbing, hiking	週末 に 登山 を します。	しゅうまつ に とざん を します。	I go hiking on weekends.
+## Sports ⚽
+サッカー	サッカー	soccer	サッカー を します。	サッカー を します。	I play soccer.
+野球	やきゅう	baseball	野球 が 好き です。	やきゅう が すき です。	I like baseball.
+テニス	テニス	tennis	テニス を します。	テニス を します。	I play tennis.
+水泳	すいえい	swimming	水泳 が 得意 です。	すいえい が とくい です。	I'm good at swimming.
+試合	しあい	match, game	明日 は 試合 です。	あした は しあい です。	There's a match tomorrow.
+勝つ	かつ	to win	試合 に 勝つ。	しあい に かつ。	I win the match.
+負ける	まける	to lose	試合 に 負ける。	しあい に まける。	I lose the match.
+選手	せんしゅ	player, athlete	彼 は 野球 の 選手 です。	かれ は やきゅう の せんしゅ です。	He's a baseball player.
+運動	うんどう	exercise	毎日 運動 します。	まいにち うんどう します。	I exercise every day.
+ボール	ボール	ball	ボール を 投げます。	ボール を なげます。	I throw a ball.
+## Shopping 🛒
+値段	ねだん	price	値段 は いくら です か。	ねだん は いくら です か。	How much is it?
+財布	さいふ	wallet	財布 を 忘れました。	さいふ を わすれました。	I forgot my wallet.
+お釣り	おつり	change (money)	お釣り を ください。	おつり を ください。	My change, please.
+レシート	レシート	receipt	レシート を ください。	レシート を ください。	A receipt, please.
+セール	セール	sale	今 セール を して います。	いま セール を して います。	There's a sale on now.
+品物	しなもの	goods, item	いい 品物 です ね。	いい しなもの です ね。	That's a nice item.
+選ぶ	えらぶ	to choose	好き な 色 を 選ぶ。	すき な いろ を えらぶ。	I choose my favorite color.
+試着する	しちゃくする	to try on	この 服 を 試着する。	この ふく を しちゃくする。	I try on these clothes.
+袋	ふくろ	bag (plastic, paper)	袋 は 要りますか。	ふくろ は いりますか。	Do you need a bag?
+足りる	たりる	to be enough	お金 が 足りる。	おかね が たりる。	I have enough money.
+## Communication 💬
+話	はなし	talk, story	面白い 話 を 聞きました。	おもしろい はなし を ききました。	I heard an interesting story.
+手紙	てがみ	letter	手紙 を 書きます。	てがみ を かきます。	I write a letter.
+メール	メール	email, message	メール を 送ります。	メール を おくります。	I send an email.
+返事	へんじ	reply, answer	返事 を 待って います。	へんじ を まって います。	I'm waiting for a reply.
+番号	ばんごう	number	電話 番号 は 何 です か。	でんわ ばんごう は なん です か。	What's your phone number?
+住所	じゅうしょ	address	住所 を 書いて ください。	じゅうしょ を かいて ください。	Please write your address.
+約束	やくそく	promise, appointment	約束 を 守ります。	やくそく を まもります。	I keep my promises.
+相談	そうだん	consultation, advice	先生 に 相談 します。	せんせい に そうだん します。	I'll ask the teacher for advice.
+連絡	れんらく	contact	後 で 連絡 します。	あと で れんらく します。	I'll get in touch later.
+挨拶	あいさつ	greeting	挨拶 は 大切 です。	あいさつ は たいせつ です。	Greetings are important.
+## Questions and pointing words ❓
+どこか	どこか	somewhere	どこか へ 行きたい。	どこか へ いきたい。	I want to go somewhere.
+何か	なにか	something	何か 食べたい です。	なにか たべたい です。	I want to eat something.
+誰か	だれか	someone	誰か 来ました。	だれか きました。	Someone came.
+いつか	いつか	someday	いつか 日本 に 行きたい。	いつか にほん に いきたい。	I want to go to Japan someday.
+あそこ	あそこ	over there	あそこ に 駅 が あります。	あそこ に えき が あります。	There's a station over there.
+そこ	そこ	there	そこ に 置いて ください。	そこ に おいて ください。	Please put it there.
+こちら	こちら	this way, this (person)	こちら へ どうぞ。	こちら へ どうぞ。	This way, please.
+あちら	あちら	that way, over there	出口 は あちら です。	でぐち は あちら です。	The exit is that way.
+この	この	this	この 本 は 面白い です。	この ほん は おもしろい です。	This book is interesting.
+あの	あの	that (over there)	あの 人 は 誰 です か。	あの ひと は だれ です か。	Who is that person?
+## Adverbs 1 🌀
+よく	よく	often, well	よく 映画 を 見ます。	よく えいが を みます。	I often watch movies.
+時々	ときどき	sometimes	時々 料理 を します。	ときどき りょうり を します。	I cook sometimes.
+いつも	いつも	always	いつも 七時 に 起きます。	いつも しちじ に おきます。	I always get up at seven.
+たくさん	たくさん	a lot, many	たくさん 食べました。	たくさん たべました。	I ate a lot.
+少し	すこし	a little	少し 待って ください。	すこし まって ください。	Please wait a moment.
+もう	もう	already, more	もう 食べました。	もう たべました。	I've already eaten.
+まだ	まだ	still, not yet	まだ 来ません。	まだ きません。	He hasn't come yet.
+すぐ	すぐ	immediately, soon	すぐ 行きます。	すぐ いきます。	I'll go right away.
+ちょっと	ちょっと	a little, a moment	ちょっと 待って。	ちょっと まって。	Wait a moment.
+ゆっくり	ゆっくり	slowly	ゆっくり 話して ください。	ゆっくり はなして ください。	Please speak slowly.
+## Adverbs 2 🌀
+もっと	もっと	more	もっと 食べたい です。	もっと たべたい です。	I want to eat more.
+一番	いちばん	most, best, number one	これ が 一番 好き です。	これ が いちばん すき です。	I like this one best.
+本当に	ほんとうに	really	本当に ありがとう。	ほんとうに ありがとう。	Thank you so much.
+たぶん	たぶん	probably	たぶん 雨 です。	たぶん あめ です。	It will probably rain.
+きっと	きっと	surely	きっと 大丈夫 です。	きっと だいじょうぶ です。	I'm sure it'll be fine.
+初めて	はじめて	for the first time	初めて 日本 に 来ました。	はじめて にほん に きました。	I came to Japan for the first time.
+また	また	again	また 来て ください。	また きて ください。	Please come again.
+まず	まず	first (of all)	まず 手 を 洗います。	まず て を あらいます。	First, I wash my hands.
+だんだん	だんだん	gradually	だんだん 寒く なります。	だんだん さむく なります。	It's gradually getting colder.
+ずっと	ずっと	all along, by far	ずっと 待って いました。	ずっと まって いました。	I've been waiting the whole time.
+## Adverbs 3 🌀
+全然	ぜんぜん	not at all, totally	全然 分かりません。	ぜんぜん わかりません。	I don't understand at all.
+あまり	あまり	not very	あまり 好き じゃ ない です。	あまり すき じゃ ない です。	I don't like it very much.
+大体	だいたい	roughly, mostly	大体 分かりました。	だいたい わかりました。	I mostly understood.
+必ず	かならず	without fail, definitely	必ず 来て ください。	かならず きて ください。	Please be sure to come.
+特に	とくに	especially	特に 夏 が 好き です。	とくに なつ が すき です。	I especially like summer.
+急に	きゅうに	suddenly	急に 雨 が 降りました。	きゅうに あめ が ふりました。	It suddenly rained.
+やっと	やっと	finally, barely	やっと 終わりました。	やっと おわりました。	It's finally over.
+さっき	さっき	a while ago, just now	さっき 電話 が ありました。	さっき でんわ が ありました。	There was a phone call a little while ago.
+これから	これから	from now on	これから 出かけます。	これから でかけます。	I'm going out now.
+今度	こんど	next time, this time	今度 一緒に 行きましょう。	こんど いっしょに いきましょう。	Let's go together next time.
+## Connectors and expressions 🔗
+だから	だから	so, therefore	雨 です。 だから 行きません。	あめ です。 だから いきません。	It's raining. So I'm not going.
+それから	それから	and then, after that	ご飯 を 食べて、 それから 寝ます。	ごはん を たべて、 それから ねます。	I'll eat and then go to bed.
+しかし	しかし	however	高い です。 しかし おいしい です。	たかい です。 しかし おいしい です。	It's expensive. However, it's delicious.
+それでは	それでは	well then	それでは 始めましょう。	それでは はじめましょう。	Well then, let's begin.
+例えば	たとえば	for example	例えば 寿司 が 好き です。	たとえば すし が すき です。	For example, I like sushi.
+ところで	ところで	by the way	ところで、 明日 は 暇 です か。	ところで、 あした は ひま です か。	By the way, are you free tomorrow?
+または	または	or	ペン または 鉛筆 で 書いて ください。	ペン または えんぴつ で かいて ください。	Please write with a pen or pencil.
+すると	すると	then, thereupon	ドア を 開けた。 すると 猫 が いた。	ドア を あけた。 すると ねこ が いた。	I opened the door. And there was a cat.
+もし	もし	if	もし 雨 なら 行きません。	もし あめ なら いきません。	If it rains, I won't go.
+けれども	けれども	but, although	行きたい けれども 時間 が ない。	いきたい けれども じかん が ない。	I want to go, but I don't have time.
+## Verbs 8 🔄
+なる	なる	to become	先生 に なる。	せんせい に なる。	I'll become a teacher.
+できる	できる	can, to be able to, to be built	日本語 が できる。	にほんご が できる。	I can speak Japanese.
+かかる	かかる	to take (time), to cost	一 時間 かかる。	いち じかん かかる。	It takes an hour.
+始まる	はじまる	to begin	映画 が 始まる。	えいが が はじまる。	The movie begins.
+変わる	かわる	to change	信号 が 変わる。	しんごう が かわる。	The light changes.
+変える	かえる	to change (something)	髪型 を 変える。	かみがた を かえる。	I change my hairstyle.
+決める	きめる	to decide	日 を 決める。	ひ を きめる。	I decide the date.
+続ける	つづける	to continue	勉強 を 続ける。	べんきょう を つづける。	I keep studying.
+止まる	とまる	to stop	車 が 止まる。	くるま が とまる。	The car stops.
+止める	とめる	to stop (something), to park	車 を 止める。	くるま を とめる。	I stop the car.
+## Verbs 9 🔄
+探す	さがす	to look for	鍵 を 探す。	かぎ を さがす。	I look for my keys.
+見つける	みつける	to find	いい 店 を 見つける。	いい みせ を みつける。	I find a good shop.
+なくす	なくす	to lose	切符 を なくす。	きっぷ を なくす。	I lose my ticket.
+落とす	おとす	to drop	財布 を 落とす。	さいふ を おとす。	I drop my wallet.
+拾う	ひろう	to pick up	ゴミ を 拾う。	ゴミ を ひろう。	I pick up trash.
+押す	おす	to push, to press	ボタン を 押す。	ボタン を おす。	I press the button.
+引く	ひく	to pull, to catch (a cold)	ドア を 引く。	ドア を ひく。	I pull the door.
+投げる	なげる	to throw	ボール を 投げる。	ボール を なげる。	I throw the ball.
+切る	きる	to cut	紙 を 切る。	かみ を きる。	I cut the paper.
+運ぶ	はこぶ	to carry	荷物 を 運ぶ。	にもつ を はこぶ。	I carry the luggage.
+## Verbs 10 🔄
+手伝う	てつだう	to help	母 を 手伝う。	はは を てつだう。	I help my mom.
+助ける	たすける	to help, to rescue	人 を 助ける。	ひと を たすける。	I help people.
+困る	こまる	to be in trouble	とても 困る。	とても こまる。	I'm really in a fix.
+急ぐ	いそぐ	to hurry	駅 まで 急ぐ。	えき まで いそぐ。	I hurry to the station.
+遅れる	おくれる	to be late	会議 に 遅れる。	かいぎ に おくれる。	I'm late for the meeting.
+間に合う	まにあう	to be in time	電車 に 間に合う。	でんしゃ に まにあう。	I make it in time for the train.
+慣れる	なれる	to get used to	仕事 に 慣れる。	しごと に なれる。	I get used to the job.
+頑張る	がんばる	to do one's best	試験 を 頑張る。	しけん を がんばる。	I do my best on the exam.
+楽しむ	たのしむ	to enjoy	旅行 を 楽しむ。	りょこう を たのしむ。	I enjoy the trip.
+## Verbs 11 🔄
+貯める	ためる	to save (money)	お金 を 貯める。	おかね を ためる。	I save money.
+集める	あつめる	to collect	切手 を 集める。	きって を あつめる。	I collect stamps.
+比べる	くらべる	to compare	値段 を 比べる。	ねだん を くらべる。	I compare prices.
+数える	かぞえる	to count	お金 を 数える。	おかね を かぞえる。	I count the money.
+迎える	むかえる	to welcome, to meet	駅 で 友達 を 迎える。	えき で ともだち を むかえる。	I meet my friend at the station.
+届く	とどく	to arrive, to be delivered	荷物 が 届く。	にもつ が とどく。	The package arrives.
+届ける	とどける	to deliver	書類 を 届ける。	しょるい を とどける。	I deliver the documents.
+片付ける	かたづける	to tidy up	部屋 を 片付ける。	へや を かたづける。	I tidy up my room.
+汚れる	よごれる	to get dirty	服 が 汚れる。	ふく が よごれる。	Clothes get dirty.
+## Verbs 12 🔄
+壊れる	こわれる	to break (down)	時計 が 壊れる。	とけい が こわれる。	The clock breaks.
+壊す	こわす	to break (something)	おもちゃ を 壊す。	おもちゃ を こわす。	I break the toy.
+直す	なおす	to fix, to correct	自転車 を 直す。	じてんしゃ を なおす。	I fix the bike.
+間違える	まちがえる	to make a mistake	答え を 間違える。	こたえ を まちがえる。	I get the answer wrong.
+割れる	われる	to crack, to break	コップ が 割れる。	コップ が われる。	The glass breaks.
+落ちる	おちる	to fall, to fail	葉 が 落ちる。	は が おちる。	Leaves fall.
+上がる	あがる	to rise, to go up, to come in	値段 が 上がる。	ねだん が あがる。	Prices go up.
+下がる	さがる	to fall, to go down	熱 が 下がる。	ねつ が さがる。	The fever goes down.
+増える	ふえる	to increase	人 が 増える。	ひと が ふえる。	The number of people increases.
+減る	へる	to decrease	お金 が 減る。	おかね が へる。	Money decreases.

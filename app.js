@@ -2,10 +2,16 @@
 'use strict';
 
 const APP_VERSION = '0.13.1';
-// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
+// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
   ['0.13.1', '듣기 문제가 뜨면 🔊를 누르지 않아도 소리가 바로 나요. 앱을 막 켰을 때나 인터넷이 약할 때 소리가 안 나던 문제도 고쳤어요', 'Listening questions now play the sound right away, without tapping 🔊. Fixed silent audio right after opening the app or on a weak connection', '聞き取り問題が出たら🔊を押さなくてもすぐ音が出ます。アプリを開いた直後や通信が弱いときに音が出なかった問題も直しました', 'Les questions d\'écoute jouent le son tout de suite, sans toucher 🔊. Correction du son muet juste après l\'ouverture de l\'app ou avec une connexion faible', 'Hörfragen spielen den Ton jetzt sofort ab, ohne 🔊 zu tippen. Behoben: kein Ton direkt nach dem Öffnen der App oder bei schwacher Verbindung', 'Las preguntas de escucha suenan enseguida, sin tocar 🔊. Arreglado el audio mudo justo al abrir la app o con conexión débil'],
-  ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요'],
+  ['0.13.0', '스페인어를 쓰는 사람도 배울 수 있어요: 스페인어로 배우는 영어·중국어·일본어·프랑스어·독일어 과정과 스페인어 화면. 이제 다섯 언어 모두 서로 배울 수 있어요', 'Spanish speakers can now learn too: English, Chinese, Japanese, French and German courses in Spanish, with the app in Spanish', 'スペイン語でも学べるようになりました：スペイン語で学ぶ英語・中国語・日本語・フランス語・ドイツ語のコースと、スペイン語の画面', 'Les hispanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'allemand en espagnol, et l\'app en espagnol', 'Jetzt kann man auch auf Spanisch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Deutschkurse auf Spanisch, und die App auf Spanisch', 'Ahora también puedes aprender en español: cursos de inglés, chino, japonés, francés y alemán en español, y la app en español'],
+  ['0.12.0', '독일어를 쓰는 사람도 배울 수 있어요: 독일어로 배우는 영어·중국어·일본어·프랑스어·스페인어 과정과 독일어 화면', 'German speakers can now learn too: English, Chinese, Japanese, French and Spanish courses in German, with the app in German', 'ドイツ語でも学べるようになりました：ドイツ語で学ぶ英語・中国語・日本語・フランス語・スペイン語のコースと、ドイツ語の画面', 'Les germanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'espagnol en allemand, et l\'app en allemand', 'Jetzt kannst du auch auf Deutsch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Spanischkurse auf Deutsch, und die App auf Deutsch'],
+  ['0.11.0', '프랑스어를 쓰는 사람도 배울 수 있어요: 프랑스어로 배우는 영어·중국어·일본어·독일어·스페인어 과정과 프랑스어 화면', 'French speakers can now learn too: English, Chinese, Japanese, German and Spanish courses in French, with the app in French', 'フランス語でも学べるようになりました：フランス語で学ぶ英語・中国語・日本語・ドイツ語・スペイン語のコースと、フランス語の画面', 'Vous pouvez maintenant apprendre en français : cours d\'anglais, de chinois, de japonais, d\'allemand et d\'espagnol en français, et l\'app en français'],
+  ['0.10.0', '일본어를 쓰는 사람도 배울 수 있어요: 일본어로 배우는 영어·중국어·프랑스어·독일어·스페인어 과정과 일본어 화면', 'Japanese speakers can now learn too: English, Chinese, French, German and Spanish courses in Japanese, with the app in Japanese', '日本語でも学べるようになりました：日本語で学ぶ英語・中国語・フランス語・ドイツ語・スペイン語のコースと、日本語の画面'],
+  ['0.9.0', '처음 켤 때 내가 쓰는 언어를 먼저 골라요(설정에서 바꿀 수 있어요). 영어를 쓰는 사람도 배울 수 있어요: 영어로 배우는 중국어·일본어·프랑스어·독일어·스페인어 과정과 영어 화면', 'English speakers can now learn too: Chinese, Japanese, French, German and Spanish courses in English, with the app in English. Pick your language in Settings'],
+  ['0.8.3', '처음 켤 때 내가 쓰는 언어를 먼저 고르고, 그 다음 배울 언어를 골라요 (설정 → 내가 쓰는 언어에서 바꿀 수 있어요)', 'Pick your own language first, then the language to learn (change it in Settings)'],
+  ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요', 'New logo with 가·A·あ·学 for many languages'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
   ['0.7.6', '한자 쓰기에서 🔍 크게 버튼으로 쓰는 칸을 크게 키울 수 있어요'],
@@ -27,10 +33,1345 @@ const KNOWN_STABILITY = 21;  // 기억 안정도가 3주를 넘으면 "외움"
 
 const $app = document.getElementById('app');
 
+/* ================= 화면 글자 번역 =================
+   앱 화면의 글자는 한국어 원문을 열쇠로 삼아, 내가 쓰는 언어(설정 → 내가 쓰는 언어)의 번역을 찾아 씁니다.
+   - 한국어 화자: 원문 그대로
+   - 번역이 있는 언어: 그 번역 (지금은 영어)
+   - 번역이 아직 없는 언어: 영어 (한국어보다 읽을 수 있는 사람이 많아서)
+   (따로 파일로 두지 않는 까닭: 이미 설치된 앱의 바로 업데이트는 정해진 파일만 받아서, 새 파일은 못 받아요)
+   새 문구를 넣을 때는 tr('한국어 문구')로 감싸고, 아래 표에 같은 열쇠로 번역을 추가하세요.
+   {n} 처럼 중괄호로 쓴 곳은 tr('…', { n: 3 }) 으로 채워집니다. */
+const UI_TEXT = {
+  en: {
+    '병음': 'Pinyin',
+    '한자': 'Hanzi',
+    '히라가나': 'Hiragana',
+    '단어': 'Word',
+    '발음기호': 'IPA',
+    '새 단어 1': 'New words 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': 'See new words and practice recalling them right away',
+    '새 단어 2': 'New words 2',
+    '소리와 성조': 'Sounds & tones',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'Listen to different voices and tell tones and sounds apart',
+    '쓰고 말하기': 'Write & speak',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': 'Write characters, type pinyin and say words out loud',
+    '문장 만들기': 'Build sentences',
+    '배운 단어로 문장을 직접 조립하는 연습': 'Put sentences together from the words you learned',
+    '단원 마무리': 'Unit review',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'A mixed review of the whole unit',
+    '듣기': 'Listen',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'Listen to different voices and tell sounds apart',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Type in hiragana (romaji works too) and say words out loud',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'Spell words yourself and say them out loud',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': 'Spelling is right! Even better with the tones.',
+    '철자는 맞아요! 악센트까지: {w}': 'Spelling is right! With accents: {w}',
+    '관사까지 같이 외우면 좋아요: {w}': 'Try to learn it with the article: {w}',
+    '한국어': 'English',
+    '문장': 'Sentence',
+    '성조': 'Tone',
+    '성조 듣기': 'Hear the tone',
+    '문장 속 단어 뜻': 'Word in context',
+    '빈칸 채우기': 'Fill in the blank',
+    '문장 듣기': 'Sentence audio',
+    '{L} 문장': '{L} sentence',
+    '{R} 쓰기': 'Write {R}',
+    '받아쓰기': 'Dictation',
+    '듣고 문장 만들기': 'Listen & build',
+    '말하기': 'Speak',
+    '따라 말하기': 'Repeat after me',
+    '한자 쓰기': 'Write hanzi',
+    '짝 맞추기': 'Match pairs',
+    '새 단어': 'New word',
+    '1성 ¯': '1st tone ¯',
+    '2성 ˊ': '2nd tone ˊ',
+    '3성 ˇ': '3rd tone ˇ',
+    '4성 ˋ': '4th tone ˋ',
+    '맞아요': 'True',
+    '아니에요': 'False',
+    '새 버전 받는 중': 'Downloading update',
+    '바꾸는 중…': 'Updating…',
+    '앱을 다시 켜 주세요': 'Please restart the app',
+    '학습': 'Learn',
+    '단어장': 'Words',
+    '기록': 'Stats',
+    '설정': 'Settings',
+    '배울 언어 바꾸기': 'Change course',
+    '연속 학습': 'Streak',
+    '오늘 목표': 'Daily goal',
+    '단원 {n}': 'Unit {n}',
+    '잊어 가는 단어 복습': 'Review fading words',
+    '시작!': 'Start!',
+    '모든 레슨 완료!': 'All lessons done!',
+    '복습과 자유 연습으로 실력을 유지하세요.': 'Keep your skills fresh with reviews and free practice.',
+    '지난 단원 보기': 'Show earlier units',
+    '다음 단원 미리 보기 ({n}개 더)': 'Preview next units ({n} more)',
+    'v{v} 적용': 'Apply v{v}',
+    '새 버전': 'Update',
+    '복습': 'Review',
+    '60초': '60s',
+    '최고 {n}': 'best {n}',
+    '다시 하기 (+5 XP)': 'Practice again (+5 XP)',
+    '시작하기 (+10 XP)': 'Start (+10 XP)',
+    '단어 {n}개': '{n} words',
+    '배우는 중': 'Learning',
+    '배우기': 'Learn',
+    '받기': 'Download',
+    '배운 단어 {n}개': '{n} words learned',
+    '다시 받으면 이어서 해요': 'download again to pick up where you left off',
+    '지우기': 'Delete',
+    '받는 중…': 'Downloading…',
+    '다시 시도': 'Try again',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'Couldn\'t download. Check your internet connection and tap again.',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': 'Delete the {L} course? ({size})\nYour progress is kept, so you can continue if you download it again.',
+    '무엇을 배울까요?': 'What do you want to learn?',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': 'Download only the languages you want. You can add or remove more later in Settings.',
+    '{L}로 배우는 과정': 'Courses for {L} speakers',
+    '쓰는 언어 바꾸기': 'Change my language',
+    '{L} 계속 배우기': 'Continue {L}',
+    '다른 언어 받기': 'Get another language',
+    '{L} 언어팩 받는 중…': 'Downloading {L}…',
+    '처음 한 번만 받아요 ({size})': 'Only needed the first time ({size})',
+    '그만하기': 'Quit',
+    '앞에서 본 단어 다시 보기': 'Look back at earlier words',
+    '앞에서 본 단어': 'Earlier words',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Tap to hear the pronunciation. The word in the current question isn\'t shown.',
+    '문제로 돌아가기': 'Back to the question',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'If you quit now, this lesson\'s progress will be lost. Quit?',
+    '예문': 'Example',
+    '단어를 누르면 뜻이 보여요': 'Tap a word to see its meaning',
+    '이전 예문': 'Previous example',
+    '다음 예문': 'Next example',
+    '이전 단어': 'Previous word',
+    '다음 단어': 'Next word',
+    '지금 단어로 돌아가기': 'Back to the current word',
+    '알겠어요': 'Got it',
+    '천천히': 'Slow',
+    '무슨 뜻일까요?': 'What does it mean?',
+    '{L}로 뭘까요?': 'How do you say it in {L}?',
+    '듣고 맞는 단어를 고르세요': 'Listen and pick the word',
+    '듣고 뜻을 고르세요': 'Listen and pick the meaning',
+    '성조가 맞는 발음을 고르세요': 'Pick the pronunciation with the right tones',
+    '몇 성일까요? 잘 듣고 고르세요': 'Which tone is it? Listen carefully',
+    '이 발음의 한자는?': 'Which characters are pronounced like this?',
+    '이렇게 읽는 단어는?': 'Which word is read like this?',
+    '어떻게 읽을까요?': 'How is it read?',
+    '뜻이 맞을까요?': 'Is this the right meaning?',
+    '표시한 단어는 무슨 뜻일까요?': 'What does the highlighted word mean?',
+    '빈칸에 들어갈 단어는?': 'Which word fills the blank?',
+    '이 문장은 무슨 뜻일까요?': 'What does this sentence mean?',
+    '문장을 듣고 뜻을 고르세요': 'Listen to the sentence and pick the meaning',
+    '{L}로 맞게 옮긴 문장은?': 'Which is the correct {L} sentence?',
+    '짝을 맞춰 보세요': 'Match the pairs',
+    '듣고 문장을 만들어 보세요': 'Listen and build the sentence',
+    '{L}로 옮겨 보세요': 'Translate into {L}',
+    '확인': 'Check',
+    '{n}글자': '{n} letters',
+    '병음을 입력해 보세요': 'Type the pinyin',
+    '어떻게 읽는지 히라가나로 써 보세요': 'Write how it is read in hiragana',
+    '듣고 받아쓰세요': 'Listen and write what you hear',
+    '듣고 {R}로 받아쓰세요': 'Listen and write it in {R}',
+    '{L}로 써 보세요': 'Write it in {L}',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': 'How do you say it in {L}? Write it in {R}',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': 'e.g. ni3 hao3 → nǐ hǎo, or nihao',
+    '예: taberu → たべる': 'e.g. taberu → たべる',
+    '철자를 입력하세요': 'Type the spelling',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': 'Type tones as numbers (1–4). Correct spelling without tones also counts.',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'Romaji turns into hiragana. ん is nn, small っ is a double consonant (kitte), long ー is -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'You can type ae·oe·ue·ss instead of ä·ö·ü·ß. Capitalization doesn\'t matter.',
+    '대소문자는 상관없어요.': 'Capitalization doesn\'t matter.',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'Correct spelling without accents (é, ñ…) also counts.',
+    '모르겠어요': 'I don\'t know',
+    '문장을 듣고 따라 말해 보세요': 'Listen and repeat the sentence',
+    '소리 내어 말해 보세요': 'Say it out loud',
+    '먼저 듣기': 'Listen first',
+    '버튼을 누르고 말하세요': 'Tap the button and speak',
+    '지금은 말할 수 없어요': 'I can\'t speak right now',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'That\'s okay. Listen to the pronunciation and try once more.',
+    '듣고 있어요…': 'Listening…',
+    '들린 말': 'Heard',
+    '(없음)': '(nothing)',
+    '한 번 더 해 볼까요?': 'Try once more?',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Microphone permission is needed. You can skip with the button below.',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'Speech recognition isn\'t available. Skip with the button below.',
+    '획순대로 써 보세요': 'Write it in stroke order',
+    '획순 보기': 'Show strokes',
+    '작게': 'Smaller',
+    '크게': 'Bigger',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': 'Draw one stroke at a time inside the box',
+    '획순을 한 번 더 보고 다시 써 보세요.': 'Watch the stroke order again and try once more.',
+    '좋아요!': 'Nice!',
+    '정확해요!': 'Correct!',
+    '완벽해요!': 'Perfect!',
+    '잘했어요!': 'Well done!',
+    '훌륭해요!': 'Great!',
+    '{n}연속!': '{n} in a row!',
+    '정답은': 'The answer is',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'You\'ll see this word again in a moment.',
+    '계속': 'Continue',
+    '레슨 완료!': 'Lesson complete!',
+    '복습 완료!': 'Review complete!',
+    '연습 완료!': 'Practice complete!',
+    '정답률': 'Accuracy',
+    '걸린 시간': 'Time',
+    '{n}일 연속 학습!': '{n}-day streak!',
+    '내일도 한입만 하면 이어져요': 'Just one bite tomorrow keeps it going',
+    '오늘 목표 달성!': 'Daily goal reached!',
+    '헷갈린 단어': 'Tricky words',
+    '이 단어들은 내일 복습에 나와요.': 'These words will come up in tomorrow\'s review.',
+    '계속하기': 'Continue',
+    '점': 'pts',
+    '최고 기록!': 'New record!',
+    '시간 끝!': 'Time\'s up!',
+    '맞힌 수': 'Correct',
+    '최고 기록': 'Best',
+    '틀린 단어': 'Missed words',
+    '한 판 더': 'Play again',
+    '아직': 'New',
+    '외움': 'Known',
+    '기억': 'Recall',
+    '전체': 'All',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': 'Recall % is the estimated chance you can remember the word right now.',
+    '업데이트 완료!': 'Update complete!',
+    '닫기': 'Close',
+    '일': 'Sun',
+    '월': 'Mon',
+    '화': 'Tue',
+    '수': 'Wed',
+    '목': 'Thu',
+    '금': 'Fri',
+    '토': 'Sat',
+    '레벨 {n}': 'Level {n}',
+    '연속 (최고 {n})': 'Streak (best {n})',
+    '배운 단어': 'Words learned',
+    '외운 단어': 'Words known',
+    '지금 기억하고 있을 확률': 'Chance you remember right now',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': 'The average over all learned words. It goes up as you review and drops if you don\'t.',
+    '이번 주 XP': 'XP this week',
+    '배운 단어로 자유 연습 (+5 XP)': 'Free practice with learned words (+5 XP)',
+    '60초 스피드 퀴즈': '60-second speed quiz',
+    '최고 {n}점': 'best {n}',
+    '단어 {n}개부터': 'needs {n} words',
+    '내가 쓰는 언어': 'My language',
+    '바꾸기': 'Change',
+    '배울 언어': 'Courses',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': 'Courses for {L} speakers. Download only what you need to keep the app small. Your progress stays even if you delete a course.',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'Courses for this language aren\'t ready yet.',
+    '하루 목표': 'Daily goal',
+    '가볍게 10': 'Casual 10',
+    '보통 20': 'Regular 20',
+    '열심히 30': 'Serious 30',
+    '집중 50': 'Intense 50',
+    '레슨 하나에 10~15 XP예요.': 'A lesson is worth 10–15 XP.',
+    '소리': 'Sound',
+    '효과음': 'Sound effects',
+    '켜기': 'On',
+    '끄기': 'Off',
+    '자동 발음': 'Auto pronunciation',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'When correct, show the answer briefly and move on automatically',
+    '말하기 문제': 'Speaking exercises',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'This browser doesn\'t support speech recognition, so other exercises replace speaking.',
+    '발음 테스트': 'Test voice',
+    '목소리 {n}개': '{n} voices',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'This browser doesn\'t support text-to-speech.',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': 'Your device may not have a {L} voice. Install one in phone Settings → Text-to-speech.',
+    '콘텐츠와 업데이트': 'Content & updates',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': 'Words and languages come from the open-source repository {link}. When someone adds words or languages there, the app picks them up without reinstalling.',
+    '지금 쓰는 데이터': 'Data in use',
+    'GitHub 최신': 'latest from GitHub',
+    '마지막으로 받은 GitHub 데이터': 'last download from GitHub',
+    '앱에 들어 있는 데이터': 'built into the app',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'The web version always uses the latest from GitHub Pages.',
+    '앱 버전': 'App version',
+    '최신': 'latest',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'Updated inside the app (installed file is v{v}; no need to reinstall)',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': 'Updates download only the changed files and apply inside the app. A new install file is only needed for new device features.',
+    '지금 업데이트 확인': 'Check for updates',
+    '기록 백업': 'Backup',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': 'Your progress is stored only on this device. Export it before switching devices.',
+    '내보내기': 'Export',
+    '가져오기': 'Import',
+    '학습 기록 초기화': 'Reset progress',
+    '하루한입': 'Daily Bite',
+    '확인하는 중…': 'Checking…',
+    '단어 {n}개를 최신으로 받았어요.': 'Loaded the latest {n} words.',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': 'Loaded {n} words (couldn\'t reach GitHub).',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'Downloaded v{v} ({n} files changed). Applying now…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'App v{v} is available. This one needs a new install file.',
+    '앱은 최신 버전이에요.': 'The app is up to date.',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Couldn\'t check. Please check your internet connection.',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Really delete all progress? This cannot be undone.',
+    '가져왔어요!': 'Imported!',
+    '백업 파일을 읽지 못했어요.': 'Couldn\'t read the backup file.',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': 'Couldn\'t load the language list. Check your internet connection and reopen the app.',
+  },
+  ja: {
+    '병음': 'ピンイン',
+    '한자': '漢字',
+    '히라가나': 'ひらがな',
+    '단어': '単語',
+    '발음기호': '発音記号',
+    '새 단어 1': '新しい単語 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': '新しい単語を見て、すぐに思い出す練習',
+    '새 단어 2': '新しい単語 2',
+    '소리와 성조': '音と声調',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'いろいろな声で聞いて、声調と発音を聞き分ける練習',
+    '쓰고 말하기': '書く・話す',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': '漢字を書き、ピンインを入力し、声に出して言う練習',
+    '문장 만들기': '文を作る',
+    '배운 단어로 문장을 직접 조립하는 연습': '覚えた単語で文を組み立てる練習',
+    '단원 마무리': 'ユニットのまとめ',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'ユニット全体を混ぜて解くまとめ',
+    '듣기': 'リスニング',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'いろいろな声で聞いて、発音を聞き分ける練習',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'ひらがなで入力し（ローマ字でもOK）、声に出して言う練習',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'つづりを書き、声に出して言う練習',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': 'つづりは正解！声調も書けるともっといいです。',
+    '철자는 맞아요! 악센트까지: {w}': 'つづりは正解！アクセント記号つき: {w}',
+    '관사까지 같이 외우면 좋아요: {w}': '冠詞といっしょに覚えましょう: {w}',
+    '한국어': '日本語',
+    '문장': '文',
+    '성조': '声調',
+    '성조 듣기': '声調を聞く',
+    '문장 속 단어 뜻': '文の中の単語',
+    '빈칸 채우기': '穴埋め',
+    '문장 듣기': '文を聞く',
+    '{L} 문장': '{L}の文',
+    '{R} 쓰기': '{R}を書く',
+    '받아쓰기': '書き取り',
+    '듣고 문장 만들기': '聞いて文を作る',
+    '말하기': 'スピーキング',
+    '따라 말하기': 'まねして言う',
+    '한자 쓰기': '漢字を書く',
+    '짝 맞추기': 'ペア合わせ',
+    '새 단어': '新しい単語',
+    '1성 ¯': '第1声 ¯',
+    '2성 ˊ': '第2声 ˊ',
+    '3성 ˇ': '第3声 ˇ',
+    '4성 ˋ': '第4声 ˋ',
+    '맞아요': '正しい',
+    '아니에요': '違う',
+    '새 버전 받는 중': 'アップデートをダウンロード中',
+    '바꾸는 중…': '更新中…',
+    '앱을 다시 켜 주세요': 'アプリを再起動してください',
+    '학습': '学習',
+    '단어장': '単語帳',
+    '기록': '記録',
+    '설정': '設定',
+    '배울 언어 바꾸기': 'コースを変える',
+    '연속 학습': '連続学習',
+    '오늘 목표': '今日の目標',
+    '단원 {n}': 'ユニット {n}',
+    '잊어 가는 단어 복습': '忘れかけの単語を復習',
+    '시작!': 'スタート！',
+    '모든 레슨 완료!': 'すべてのレッスン完了！',
+    '복습과 자유 연습으로 실력을 유지하세요.': '復習と自由練習で実力をキープしましょう。',
+    '지난 단원 보기': '前のユニットを見る',
+    '다음 단원 미리 보기 ({n}개 더)': '次のユニットを見る（あと{n}個）',
+    'v{v} 적용': 'v{v}を適用',
+    '새 버전': '新バージョン',
+    '복습': '復習',
+    '60초': '60秒',
+    '최고 {n}': '最高 {n}',
+    '다시 하기 (+5 XP)': 'もう一度 (+5 XP)',
+    '시작하기 (+10 XP)': 'はじめる (+10 XP)',
+    '단어 {n}개': '{n}語',
+    '배우는 중': '学習中',
+    '배우기': '学ぶ',
+    '받기': 'ダウンロード',
+    '배운 단어 {n}개': '覚えた単語 {n}語',
+    '다시 받으면 이어서 해요': 'もう一度ダウンロードすると続きから',
+    '지우기': '削除',
+    '받는 중…': 'ダウンロード中…',
+    '다시 시도': '再試行',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'ダウンロードできませんでした。インターネット接続を確認して、もう一度タップしてください。',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': '{L}のコースを削除しますか？（{size}）\n学習記録は残るので、もう一度ダウンロードすれば続きから学べます。',
+    '무엇을 배울까요?': '何を学びますか？',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': '学びたい言語だけをダウンロードします。あとで設定から追加・削除できます。',
+    '{L}로 배우는 과정': '{L}で学ぶコース',
+    '쓰는 언어 바꾸기': '自分の言語を変える',
+    '{L} 계속 배우기': '{L}の学習を続ける',
+    '다른 언어 받기': 'ほかの言語をダウンロード',
+    '{L} 언어팩 받는 중…': '{L}をダウンロード中…',
+    '처음 한 번만 받아요 ({size})': '最初の一回だけです（{size}）',
+    '그만하기': 'やめる',
+    '앞에서 본 단어 다시 보기': '前に出た単語をもう一度見る',
+    '앞에서 본 단어': '前に出た単語',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'タップすると発音が聞けます。今の問題の単語は表示されません。',
+    '문제로 돌아가기': '問題に戻る',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': '今やめると、このレッスンの進み具合は消えます。やめますか？',
+    '예문': '例文',
+    '단어를 누르면 뜻이 보여요': '単語をタップすると意味が見られます',
+    '이전 예문': '前の例文',
+    '다음 예문': '次の例文',
+    '이전 단어': '前の単語',
+    '다음 단어': '次の単語',
+    '지금 단어로 돌아가기': '今の単語に戻る',
+    '알겠어요': 'わかりました',
+    '천천히': 'ゆっくり',
+    '무슨 뜻일까요?': 'どういう意味？',
+    '{L}로 뭘까요?': '{L}で何と言う？',
+    '듣고 맞는 단어를 고르세요': '聞いて正しい単語を選んでください',
+    '듣고 뜻을 고르세요': '聞いて意味を選んでください',
+    '성조가 맞는 발음을 고르세요': '声調が正しい発音を選んでください',
+    '몇 성일까요? 잘 듣고 고르세요': '第何声？よく聞いて選んでください',
+    '이 발음의 한자는?': 'この発音の漢字は？',
+    '이렇게 읽는 단어는?': 'こう読む単語は？',
+    '어떻게 읽을까요?': 'どう読む？',
+    '뜻이 맞을까요?': '意味は合っている？',
+    '표시한 단어는 무슨 뜻일까요?': '強調された単語の意味は？',
+    '빈칸에 들어갈 단어는?': '空欄に入る単語は？',
+    '이 문장은 무슨 뜻일까요?': 'この文の意味は？',
+    '문장을 듣고 뜻을 고르세요': '文を聞いて意味を選んでください',
+    '{L}로 맞게 옮긴 문장은?': '正しい{L}の文は？',
+    '짝을 맞춰 보세요': 'ペアを合わせてください',
+    '듣고 문장을 만들어 보세요': '聞いて文を作ってください',
+    '{L}로 옮겨 보세요': '{L}に訳してください',
+    '확인': '確認',
+    '{n}글자': '{n}文字',
+    '병음을 입력해 보세요': 'ピンインを入力してください',
+    '어떻게 읽는지 히라가나로 써 보세요': '読み方をひらがなで書いてください',
+    '듣고 받아쓰세요': '聞いて書き取ってください',
+    '듣고 {R}로 받아쓰세요': '聞いて{R}で書き取ってください',
+    '{L}로 써 보세요': '{L}で書いてください',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': '{L}で何と言う？{R}で書いてください',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': '例: ni3 hao3 → nǐ hǎo、または nihao',
+    '예: taberu → たべる': '例: taberu → たべる',
+    '철자를 입력하세요': 'つづりを入力してください',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': '声調は数字（1〜4）で書きます。声調なしでもつづりが合っていれば正解です。',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'ローマ字で打つとひらがなに変わります。んは nn、小さいっは子音を二つ（kitte）、長音ーは -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'ä·ö·ü·ß の代わりに ae·oe·ue·ss でもOKです。大文字・小文字は区別しません。',
+    '대소문자는 상관없어요.': '大文字・小文字は区別しません。',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'アクセント記号（é、ñ など）なしでも、つづりが合っていれば正解です。',
+    '모르겠어요': 'わかりません',
+    '문장을 듣고 따라 말해 보세요': '文を聞いて、まねして言ってください',
+    '소리 내어 말해 보세요': '声に出して言ってください',
+    '먼저 듣기': 'まず聞く',
+    '버튼을 누르고 말하세요': 'ボタンを押して話してください',
+    '지금은 말할 수 없어요': '今は話せません',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': '大丈夫。発音を聞いて、もう一度まねしてみましょう。',
+    '듣고 있어요…': '聞いています…',
+    '들린 말': '聞こえた言葉',
+    '(없음)': '（なし）',
+    '한 번 더 해 볼까요?': 'もう一度やってみますか？',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'マイクの許可が必要です。下のボタンでスキップできます。',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': '音声認識が使えません。下のボタンでスキップしてください。',
+    '획순대로 써 보세요': '書き順どおりに書いてください',
+    '획순 보기': '書き順を見る',
+    '작게': '小さく',
+    '크게': '大きく',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': '枠の中に指で一画ずつ書いてください',
+    '획순을 한 번 더 보고 다시 써 보세요.': '書き順をもう一度見て、書き直してみましょう。',
+    '좋아요!': 'いいね！',
+    '정확해요!': '正確！',
+    '완벽해요!': '完璧！',
+    '잘했어요!': 'よくできました！',
+    '훌륭해요!': 'すばらしい！',
+    '{n}연속!': '{n}連続！',
+    '정답은': '正解は',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'この単語は少しあとでもう一度出ます。',
+    '계속': '続ける',
+    '레슨 완료!': 'レッスン完了！',
+    '복습 완료!': '復習完了！',
+    '연습 완료!': '練習完了！',
+    '정답률': '正答率',
+    '걸린 시간': 'かかった時間',
+    '{n}일 연속 학습!': '{n}日連続学習！',
+    '내일도 한입만 하면 이어져요': '明日もひとくちで連続記録がつながります',
+    '오늘 목표 달성!': '今日の目標達成！',
+    '헷갈린 단어': 'まちがえやすい単語',
+    '이 단어들은 내일 복습에 나와요.': 'これらの単語は明日の復習に出ます。',
+    '계속하기': '続ける',
+    '점': '点',
+    '최고 기록!': '最高記録！',
+    '시간 끝!': '時間切れ！',
+    '맞힌 수': '正解数',
+    '최고 기록': '最高記録',
+    '틀린 단어': 'まちがえた単語',
+    '한 판 더': 'もう一回',
+    '아직': '未学習',
+    '외움': '覚えた',
+    '기억': '記憶',
+    '전체': 'すべて',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': '記憶％は、今この単語を思い出せる確率の推定値です。',
+    '업데이트 완료!': 'アップデート完了！',
+    '닫기': '閉じる',
+    '일': '日',
+    '월': '月',
+    '화': '火',
+    '수': '水',
+    '목': '木',
+    '금': '金',
+    '토': '土',
+    '레벨 {n}': 'レベル {n}',
+    '연속 (최고 {n})': '連続（最高 {n}）',
+    '배운 단어': '学んだ単語',
+    '외운 단어': '覚えた単語',
+    '지금 기억하고 있을 확률': '今覚えている確率',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': '学んだ単語全体の平均です。復習すると上がり、しばらく見ないと下がります。',
+    '이번 주 XP': '今週のXP',
+    '배운 단어로 자유 연습 (+5 XP)': '学んだ単語で自由練習 (+5 XP)',
+    '60초 스피드 퀴즈': '60秒スピードクイズ',
+    '최고 {n}점': '最高 {n}点',
+    '단어 {n}개부터': '{n}語から',
+    '내가 쓰는 언어': '自分の言語',
+    '바꾸기': '変更',
+    '배울 언어': 'コース',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': '{L}で学ぶコースです。必要な言語だけダウンロードすれば、アプリの容量を小さく保てます。削除しても学習記録は残ります。',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'この言語で学ぶコースはまだ準備中です。',
+    '하루 목표': '一日の目標',
+    '가볍게 10': '軽め 10',
+    '보통 20': 'ふつう 20',
+    '열심히 30': 'しっかり 30',
+    '집중 50': '集中 50',
+    '레슨 하나에 10~15 XP예요.': 'レッスン1回で10〜15 XPです。',
+    '소리': '音',
+    '효과음': '効果音',
+    '켜기': 'オン',
+    '끄기': 'オフ',
+    '자동 발음': '自動で発音',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': '正解したら答えを少し見せて自動で次へ',
+    '말하기 문제': 'スピーキング問題',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'このブラウザは音声認識に対応していないため、スピーキングの代わりにほかの問題が出ます。',
+    '발음 테스트': '音声テスト',
+    '목소리 {n}개': '音声 {n}個',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'このブラウザは読み上げに対応していません。',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': '端末に{L}の音声がないかもしれません。スマホの設定 → テキスト読み上げで{L}の音声をダウンロードしてください。',
+    '콘텐츠와 업데이트': 'コンテンツとアップデート',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': '単語と言語はオープンソースのリポジトリ {link} から取得します。誰かがそこに単語や言語を追加すると、アプリを入れ直さなくても反映されます。',
+    '지금 쓰는 데이터': '使用中のデータ',
+    'GitHub 최신': 'GitHubの最新',
+    '마지막으로 받은 GitHub 데이터': '最後に取得したGitHubのデータ',
+    '앱에 들어 있는 데이터': 'アプリ内蔵のデータ',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'Web版はいつもGitHub Pagesの最新内容です。',
+    '앱 버전': 'アプリのバージョン',
+    '최신': '最新',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'アプリ内でアップデートされました（インストールしたファイルは v{v}、入れ直す必要はありません）',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': '新しいバージョンは変わったファイルだけをダウンロードして、アプリ内ですぐ適用されます。新しい端末機能が入るときだけインストールファイルが必要です。',
+    '지금 업데이트 확인': 'アップデートを確認',
+    '기록 백업': '記録のバックアップ',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': '学習記録はこの端末にだけ保存されます。機種変更の前にエクスポートしておきましょう。',
+    '내보내기': 'エクスポート',
+    '가져오기': 'インポート',
+    '학습 기록 초기화': '学習記録をリセット',
+    '하루한입': '一日ひとくち',
+    '확인하는 중…': '確認中…',
+    '단어 {n}개를 최신으로 받았어요.': '最新の単語 {n}語を読み込みました。',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': '単語 {n}語を読み込みました（GitHubに接続できませんでした）。',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v}をダウンロードしました（変更ファイル {n}個）。すぐに適用します…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'アプリ v{v} があります。今回はインストールファイルが必要です。',
+    '앱은 최신 버전이에요.': 'アプリは最新です。',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': '確認できませんでした。インターネット接続を確認してください。',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': '本当にすべての学習記録を削除しますか？元に戻せません。',
+    '가져왔어요!': 'インポートしました！',
+    '백업 파일을 읽지 못했어요.': 'バックアップファイルを読み込めませんでした。',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': '言語リストを読み込めませんでした。インターネット接続を確認して、アプリを開き直してください。',
+  },
+  fr: {
+    '병음': 'Pinyin',
+    '한자': 'Hanzi',
+    '히라가나': 'Hiragana',
+    '단어': 'Mot',
+    '발음기호': 'API',
+    '새 단어 1': 'Nouveaux mots 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': 'Voir de nouveaux mots et s\'entraîner à s\'en souvenir tout de suite',
+    '새 단어 2': 'Nouveaux mots 2',
+    '소리와 성조': 'Sons et tons',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'Écouter différentes voix et distinguer les tons et les sons',
+    '쓰고 말하기': 'Écrire et parler',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': 'Écrire les caractères, taper le pinyin et dire les mots à voix haute',
+    '문장 만들기': 'Construire des phrases',
+    '배운 단어로 문장을 직접 조립하는 연습': 'Assembler des phrases avec les mots appris',
+    '단원 마무리': 'Révision de l\'unité',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'Une révision mélangée de toute l\'unité',
+    '듣기': 'Écoute',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'Écouter différentes voix et distinguer les sons',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Taper en hiragana (le rōmaji marche aussi) et dire les mots à voix haute',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'Écrire les mots soi-même et les dire à voix haute',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': 'L\'orthographe est juste ! Encore mieux avec les tons.',
+    '철자는 맞아요! 악센트까지: {w}': 'L\'orthographe est juste ! Avec les accents : {w}',
+    '관사까지 같이 외우면 좋아요: {w}': 'Essayez de l\'apprendre avec l\'article : {w}',
+    '한국어': 'Français',
+    '문장': 'Phrase',
+    '성조': 'Ton',
+    '성조 듣기': 'Écouter le ton',
+    '문장 속 단어 뜻': 'Mot en contexte',
+    '빈칸 채우기': 'Texte à trous',
+    '문장 듣기': 'Phrase audio',
+    '{L} 문장': 'Phrase en {L}',
+    '{R} 쓰기': 'Écrire en {R}',
+    '받아쓰기': 'Dictée',
+    '듣고 문장 만들기': 'Écouter et construire',
+    '말하기': 'Parler',
+    '따라 말하기': 'Répéter',
+    '한자 쓰기': 'Écrire les hanzi',
+    '짝 맞추기': 'Associer les paires',
+    '새 단어': 'Nouveau mot',
+    '1성 ¯': '1er ton ¯',
+    '2성 ˊ': '2e ton ˊ',
+    '3성 ˇ': '3e ton ˇ',
+    '4성 ˋ': '4e ton ˋ',
+    '맞아요': 'Vrai',
+    '아니에요': 'Faux',
+    '새 버전 받는 중': 'Téléchargement de la mise à jour',
+    '바꾸는 중…': 'Mise à jour…',
+    '앱을 다시 켜 주세요': 'Veuillez redémarrer l\'app',
+    '학습': 'Apprendre',
+    '단어장': 'Mots',
+    '기록': 'Stats',
+    '설정': 'Réglages',
+    '배울 언어 바꾸기': 'Changer de cours',
+    '연속 학습': 'Série',
+    '오늘 목표': 'Objectif du jour',
+    '단원 {n}': 'Unité {n}',
+    '잊어 가는 단어 복습': 'Réviser les mots qui s\'effacent',
+    '시작!': 'C\'est parti !',
+    '모든 레슨 완료!': 'Toutes les leçons sont finies !',
+    '복습과 자유 연습으로 실력을 유지하세요.': 'Entretenez vos acquis avec des révisions et de l\'entraînement libre.',
+    '지난 단원 보기': 'Voir les unités précédentes',
+    '다음 단원 미리 보기 ({n}개 더)': 'Aperçu des unités suivantes ({n} de plus)',
+    'v{v} 적용': 'Installer v{v}',
+    '새 버전': 'Mise à jour',
+    '복습': 'Révision',
+    '60초': '60 s',
+    '최고 {n}': 'record {n}',
+    '다시 하기 (+5 XP)': 'Refaire (+5 XP)',
+    '시작하기 (+10 XP)': 'Commencer (+10 XP)',
+    '단어 {n}개': '{n} mots',
+    '배우는 중': 'En cours',
+    '배우기': 'Apprendre',
+    '받기': 'Télécharger',
+    '배운 단어 {n}개': '{n} mots appris',
+    '다시 받으면 이어서 해요': 'retéléchargez pour reprendre là où vous en étiez',
+    '지우기': 'Supprimer',
+    '받는 중…': 'Téléchargement…',
+    '다시 시도': 'Réessayer',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'Échec du téléchargement. Vérifiez votre connexion internet et touchez à nouveau.',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': 'Supprimer le cours ({L}) ? ({size})\nVotre progression est conservée : vous pourrez continuer en le retéléchargeant.',
+    '무엇을 배울까요?': 'Que voulez-vous apprendre ?',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': 'Téléchargez seulement les langues que vous voulez. Vous pourrez en ajouter ou en supprimer plus tard dans les réglages.',
+    '{L}로 배우는 과정': 'Cours en {L}',
+    '쓰는 언어 바꾸기': 'Changer ma langue',
+    '{L} 계속 배우기': 'Continuer : {L}',
+    '다른 언어 받기': 'Ajouter une autre langue',
+    '{L} 언어팩 받는 중…': 'Téléchargement : {L}…',
+    '처음 한 번만 받아요 ({size})': 'Seulement la première fois ({size})',
+    '그만하기': 'Quitter',
+    '앞에서 본 단어 다시 보기': 'Revoir les mots précédents',
+    '앞에서 본 단어': 'Mots précédents',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Touchez pour écouter la prononciation. Le mot de la question en cours n\'est pas affiché.',
+    '문제로 돌아가기': 'Retour à la question',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Si vous quittez maintenant, la progression de cette leçon sera perdue. Quitter ?',
+    '예문': 'Exemple',
+    '단어를 누르면 뜻이 보여요': 'Touchez un mot pour voir son sens',
+    '이전 예문': 'Exemple précédent',
+    '다음 예문': 'Exemple suivant',
+    '이전 단어': 'Mot précédent',
+    '다음 단어': 'Mot suivant',
+    '지금 단어로 돌아가기': 'Retour au mot actuel',
+    '알겠어요': 'Compris',
+    '천천히': 'Lent',
+    '무슨 뜻일까요?': 'Qu\'est-ce que ça veut dire ?',
+    '{L}로 뭘까요?': 'Comment dit-on en {L} ?',
+    '듣고 맞는 단어를 고르세요': 'Écoutez et choisissez le mot',
+    '듣고 뜻을 고르세요': 'Écoutez et choisissez le sens',
+    '성조가 맞는 발음을 고르세요': 'Choisissez la prononciation avec les bons tons',
+    '몇 성일까요? 잘 듣고 고르세요': 'Quel ton est-ce ? Écoutez bien',
+    '이 발음의 한자는?': 'Quels caractères se prononcent ainsi ?',
+    '이렇게 읽는 단어는?': 'Quel mot se lit ainsi ?',
+    '어떻게 읽을까요?': 'Comment ça se lit ?',
+    '뜻이 맞을까요?': 'Est-ce le bon sens ?',
+    '표시한 단어는 무슨 뜻일까요?': 'Que veut dire le mot surligné ?',
+    '빈칸에 들어갈 단어는?': 'Quel mot complète le trou ?',
+    '이 문장은 무슨 뜻일까요?': 'Que veut dire cette phrase ?',
+    '문장을 듣고 뜻을 고르세요': 'Écoutez la phrase et choisissez le sens',
+    '{L}로 맞게 옮긴 문장은?': 'Quelle est la bonne phrase en {L} ?',
+    '짝을 맞춰 보세요': 'Associez les paires',
+    '듣고 문장을 만들어 보세요': 'Écoutez et construisez la phrase',
+    '{L}로 옮겨 보세요': 'Traduisez en {L}',
+    '확인': 'Vérifier',
+    '{n}글자': '{n} lettres',
+    '병음을 입력해 보세요': 'Tapez le pinyin',
+    '어떻게 읽는지 히라가나로 써 보세요': 'Écrivez la lecture en hiragana',
+    '듣고 받아쓰세요': 'Écoutez et écrivez ce que vous entendez',
+    '듣고 {R}로 받아쓰세요': 'Écoutez et écrivez en {R}',
+    '{L}로 써 보세요': 'Écrivez-le en {L}',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': 'Comment dit-on en {L} ? Écrivez en {R}',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': 'ex. ni3 hao3 → nǐ hǎo, ou nihao',
+    '예: taberu → たべる': 'ex. taberu → たべる',
+    '철자를 입력하세요': 'Tapez l\'orthographe',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': 'Tapez les tons en chiffres (1–4). Une orthographe juste sans les tons compte aussi.',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'Le rōmaji devient des hiragana. ん = nn, petit っ = consonne doublée (kitte), ー long = -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'Vous pouvez taper ae·oe·ue·ss au lieu de ä·ö·ü·ß. Les majuscules n\'ont pas d\'importance.',
+    '대소문자는 상관없어요.': 'Les majuscules n\'ont pas d\'importance.',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'Une orthographe juste sans les accents (é, ñ…) compte aussi.',
+    '모르겠어요': 'Je ne sais pas',
+    '문장을 듣고 따라 말해 보세요': 'Écoutez et répétez la phrase',
+    '소리 내어 말해 보세요': 'Dites-le à voix haute',
+    '먼저 듣기': 'Écouter d\'abord',
+    '버튼을 누르고 말하세요': 'Touchez le bouton et parlez',
+    '지금은 말할 수 없어요': 'Je ne peux pas parler maintenant',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'Pas de souci. Écoutez la prononciation et réessayez.',
+    '듣고 있어요…': 'J\'écoute…',
+    '들린 말': 'Entendu',
+    '(없음)': '(rien)',
+    '한 번 더 해 볼까요?': 'On réessaie ?',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'L\'accès au micro est nécessaire. Vous pouvez passer avec le bouton ci-dessous.',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'La reconnaissance vocale n\'est pas disponible. Passez avec le bouton ci-dessous.',
+    '획순대로 써 보세요': 'Écrivez-le dans l\'ordre des traits',
+    '획순 보기': 'Voir les traits',
+    '작게': 'Plus petit',
+    '크게': 'Plus grand',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': 'Tracez un trait à la fois dans le cadre',
+    '획순을 한 번 더 보고 다시 써 보세요.': 'Regardez encore l\'ordre des traits et réessayez.',
+    '좋아요!': 'Bien !',
+    '정확해요!': 'Exact !',
+    '완벽해요!': 'Parfait !',
+    '잘했어요!': 'Bien joué !',
+    '훌륭해요!': 'Excellent !',
+    '{n}연속!': '{n} d\'affilée !',
+    '정답은': 'La réponse est',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'Ce mot reviendra dans un instant.',
+    '계속': 'Continuer',
+    '레슨 완료!': 'Leçon terminée !',
+    '복습 완료!': 'Révision terminée !',
+    '연습 완료!': 'Entraînement terminé !',
+    '정답률': 'Précision',
+    '걸린 시간': 'Temps',
+    '{n}일 연속 학습!': 'Série de {n} jours !',
+    '내일도 한입만 하면 이어져요': 'Une petite bouchée demain et la série continue',
+    '오늘 목표 달성!': 'Objectif du jour atteint !',
+    '헷갈린 단어': 'Mots difficiles',
+    '이 단어들은 내일 복습에 나와요.': 'Ces mots reviendront dans la révision de demain.',
+    '계속하기': 'Continuer',
+    '점': 'pts',
+    '최고 기록!': 'Nouveau record !',
+    '시간 끝!': 'Temps écoulé !',
+    '맞힌 수': 'Bonnes réponses',
+    '최고 기록': 'Record',
+    '틀린 단어': 'Mots ratés',
+    '한 판 더': 'Rejouer',
+    '아직': 'Nouveau',
+    '외움': 'Su',
+    '기억': 'Mémoire',
+    '전체': 'Tous',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': 'La mémoire en % est la probabilité estimée de vous souvenir du mot maintenant.',
+    '업데이트 완료!': 'Mise à jour terminée !',
+    '닫기': 'Fermer',
+    '일': 'dim.',
+    '월': 'lun.',
+    '화': 'mar.',
+    '수': 'mer.',
+    '목': 'jeu.',
+    '금': 'ven.',
+    '토': 'sam.',
+    '레벨 {n}': 'Niveau {n}',
+    '연속 (최고 {n})': 'Série (record {n})',
+    '배운 단어': 'Mots appris',
+    '외운 단어': 'Mots sus',
+    '지금 기억하고 있을 확률': 'Probabilité de vous en souvenir maintenant',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': 'La moyenne de tous les mots appris. Elle monte quand vous révisez et baisse si vous ne révisez pas.',
+    '이번 주 XP': 'XP de la semaine',
+    '배운 단어로 자유 연습 (+5 XP)': 'Entraînement libre avec les mots appris (+5 XP)',
+    '60초 스피드 퀴즈': 'Quiz éclair de 60 secondes',
+    '최고 {n}점': 'record {n}',
+    '단어 {n}개부터': 'il faut {n} mots',
+    '내가 쓰는 언어': 'Ma langue',
+    '바꾸기': 'Changer',
+    '배울 언어': 'Cours',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': 'Cours en {L}. Téléchargez seulement ce dont vous avez besoin pour garder l\'app légère. Votre progression reste même si vous supprimez un cours.',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'Les cours pour cette langue ne sont pas encore prêts.',
+    '하루 목표': 'Objectif du jour',
+    '가볍게 10': 'Tranquille 10',
+    '보통 20': 'Normal 20',
+    '열심히 30': 'Sérieux 30',
+    '집중 50': 'Intense 50',
+    '레슨 하나에 10~15 XP예요.': 'Une leçon rapporte 10 à 15 XP.',
+    '소리': 'Son',
+    '효과음': 'Effets sonores',
+    '켜기': 'Activé',
+    '끄기': 'Désactivé',
+    '자동 발음': 'Prononciation automatique',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Si c\'est juste, montrer la réponse un instant puis passer automatiquement',
+    '말하기 문제': 'Exercices oraux',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Ce navigateur ne gère pas la reconnaissance vocale : d\'autres exercices remplacent l\'oral.',
+    '발음 테스트': 'Tester la voix',
+    '목소리 {n}개': '{n} voix',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'Ce navigateur ne gère pas la synthèse vocale.',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': 'Votre appareil n\'a peut-être pas de voix en {L}. Installez-en une dans Réglages du téléphone → Synthèse vocale.',
+    '콘텐츠와 업데이트': 'Contenu et mises à jour',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': 'Les mots et les langues viennent du dépôt open source {link}. Quand quelqu\'un y ajoute des mots ou des langues, l\'app les récupère sans réinstallation.',
+    '지금 쓰는 데이터': 'Données utilisées',
+    'GitHub 최신': 'dernière version sur GitHub',
+    '마지막으로 받은 GitHub 데이터': 'dernier téléchargement depuis GitHub',
+    '앱에 들어 있는 데이터': 'intégrées à l\'app',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'La version web utilise toujours la dernière version de GitHub Pages.',
+    '앱 버전': 'Version de l\'app',
+    '최신': 'à jour',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'Mise à jour dans l\'app (fichier installé : v{v}, inutile de réinstaller)',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': 'Les mises à jour ne téléchargent que les fichiers modifiés et s\'appliquent dans l\'app. Un nouveau fichier d\'installation n\'est nécessaire que pour de nouvelles fonctions de l\'appareil.',
+    '지금 업데이트 확인': 'Rechercher des mises à jour',
+    '기록 백업': 'Sauvegarde',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': 'Votre progression n\'est enregistrée que sur cet appareil. Exportez-la avant de changer d\'appareil.',
+    '내보내기': 'Exporter',
+    '가져오기': 'Importer',
+    '학습 기록 초기화': 'Réinitialiser la progression',
+    '하루한입': 'Une bouchée par jour',
+    '확인하는 중…': 'Vérification…',
+    '단어 {n}개를 최신으로 받았어요.': 'Les {n} derniers mots sont chargés.',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': '{n} mots chargés (GitHub injoignable).',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} téléchargée ({n} fichiers modifiés). Installation…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'L\'app v{v} est disponible. Elle nécessite un nouveau fichier d\'installation.',
+    '앱은 최신 버전이에요.': 'L\'app est à jour.',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Vérification impossible. Vérifiez votre connexion internet.',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Vraiment supprimer toute la progression ? C\'est irréversible.',
+    '가져왔어요!': 'Importé !',
+    '백업 파일을 읽지 못했어요.': 'Impossible de lire le fichier de sauvegarde.',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': 'Impossible de charger la liste des langues. Vérifiez votre connexion internet et rouvrez l\'app.',
+  },
+  de: {
+    '병음': 'Pinyin',
+    '한자': 'Hanzi',
+    '히라가나': 'Hiragana',
+    '단어': 'Wort',
+    '발음기호': 'IPA',
+    '새 단어 1': 'Neue Wörter 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': 'Neue Wörter sehen und gleich wieder abrufen',
+    '새 단어 2': 'Neue Wörter 2',
+    '소리와 성조': 'Laute & Töne',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'Verschiedene Stimmen hören und Töne und Laute unterscheiden',
+    '쓰고 말하기': 'Schreiben & Sprechen',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': 'Zeichen schreiben, Pinyin tippen und Wörter laut sagen',
+    '문장 만들기': 'Sätze bauen',
+    '배운 단어로 문장을 직접 조립하는 연습': 'Sätze aus den gelernten Wörtern zusammensetzen',
+    '단원 마무리': 'Lektionsrückblick',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'Gemischte Wiederholung der ganzen Lektion',
+    '듣기': 'Hören',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'Verschiedene Stimmen hören und Laute unterscheiden',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'In Hiragana tippen (Romaji geht auch) und Wörter laut sagen',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'Wörter selbst schreiben und laut sagen',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': 'Die Schreibweise stimmt! Mit Tönen noch besser.',
+    '철자는 맞아요! 악센트까지: {w}': 'Die Schreibweise stimmt! Mit Akzenten: {w}',
+    '관사까지 같이 외우면 좋아요: {w}': 'Lerne es am besten mit Artikel: {w}',
+    '한국어': 'Deutsch',
+    '문장': 'Satz',
+    '성조': 'Ton',
+    '성조 듣기': 'Ton hören',
+    '문장 속 단어 뜻': 'Wort im Kontext',
+    '빈칸 채우기': 'Lückentext',
+    '문장 듣기': 'Satz hören',
+    '{L} 문장': 'Satz auf {L}',
+    '{R} 쓰기': '{R} schreiben',
+    '받아쓰기': 'Diktat',
+    '듣고 문장 만들기': 'Hören & bauen',
+    '말하기': 'Sprechen',
+    '따라 말하기': 'Nachsprechen',
+    '한자 쓰기': 'Hanzi schreiben',
+    '짝 맞추기': 'Paare finden',
+    '새 단어': 'Neues Wort',
+    '1성 ¯': '1. Ton ¯',
+    '2성 ˊ': '2. Ton ˊ',
+    '3성 ˇ': '3. Ton ˇ',
+    '4성 ˋ': '4. Ton ˋ',
+    '맞아요': 'Richtig',
+    '아니에요': 'Falsch',
+    '새 버전 받는 중': 'Update wird geladen',
+    '바꾸는 중…': 'Wird aktualisiert…',
+    '앱을 다시 켜 주세요': 'Bitte starte die App neu',
+    '학습': 'Lernen',
+    '단어장': 'Wörter',
+    '기록': 'Statistik',
+    '설정': 'Einstellungen',
+    '배울 언어 바꾸기': 'Kurs wechseln',
+    '연속 학습': 'Serie',
+    '오늘 목표': 'Tagesziel',
+    '단원 {n}': 'Lektion {n}',
+    '잊어 가는 단어 복습': 'Verblassende Wörter wiederholen',
+    '시작!': 'Los!',
+    '모든 레슨 완료!': 'Alle Lektionen geschafft!',
+    '복습과 자유 연습으로 실력을 유지하세요.': 'Halte dein Wissen mit Wiederholungen und freiem Üben frisch.',
+    '지난 단원 보기': 'Frühere Lektionen anzeigen',
+    '다음 단원 미리 보기 ({n}개 더)': 'Nächste Lektionen ansehen (noch {n})',
+    'v{v} 적용': 'v{v} anwenden',
+    '새 버전': 'Aktualisieren',
+    '복습': 'Wiederholen',
+    '60초': '60 s',
+    '최고 {n}': 'Rekord {n}',
+    '다시 하기 (+5 XP)': 'Nochmal üben (+5 XP)',
+    '시작하기 (+10 XP)': 'Starten (+10 XP)',
+    '단어 {n}개': '{n} Wörter',
+    '배우는 중': 'Wird gelernt',
+    '배우기': 'Lernen',
+    '받기': 'Herunterladen',
+    '배운 단어 {n}개': '{n} Wörter gelernt',
+    '다시 받으면 이어서 해요': 'lade erneut herunter, um weiterzumachen',
+    '지우기': 'Löschen',
+    '받는 중…': 'Wird heruntergeladen…',
+    '다시 시도': 'Nochmal versuchen',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'Download fehlgeschlagen. Prüfe deine Internetverbindung und tippe erneut.',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': 'Kurs löschen ({L})? ({size})\nDein Fortschritt bleibt erhalten, du kannst nach dem erneuten Herunterladen weitermachen.',
+    '무엇을 배울까요?': 'Was möchtest du lernen?',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': 'Lade nur die Sprachen herunter, die du willst. In den Einstellungen kannst du später weitere hinzufügen oder entfernen.',
+    '{L}로 배우는 과정': 'Kurse für {L}-Sprechende',
+    '쓰는 언어 바꾸기': 'Meine Sprache ändern',
+    '{L} 계속 배우기': '{L} fortsetzen',
+    '다른 언어 받기': 'Weitere Sprache holen',
+    '{L} 언어팩 받는 중…': '{L} wird heruntergeladen…',
+    '처음 한 번만 받아요 ({size})': 'Nur beim ersten Mal nötig ({size})',
+    '그만하기': 'Beenden',
+    '앞에서 본 단어 다시 보기': 'Frühere Wörter ansehen',
+    '앞에서 본 단어': 'Frühere Wörter',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Tippe, um die Aussprache zu hören. Das Wort der aktuellen Frage wird nicht angezeigt.',
+    '문제로 돌아가기': 'Zurück zur Frage',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Wenn du jetzt aufhörst, geht der Fortschritt dieser Lektion verloren. Beenden?',
+    '예문': 'Beispiel',
+    '단어를 누르면 뜻이 보여요': 'Tippe auf ein Wort, um seine Bedeutung zu sehen',
+    '이전 예문': 'Vorheriges Beispiel',
+    '다음 예문': 'Nächstes Beispiel',
+    '이전 단어': 'Vorheriges Wort',
+    '다음 단어': 'Nächstes Wort',
+    '지금 단어로 돌아가기': 'Zurück zum aktuellen Wort',
+    '알겠어요': 'Verstanden',
+    '천천히': 'Langsam',
+    '무슨 뜻일까요?': 'Was bedeutet das?',
+    '{L}로 뭘까요?': 'Wie sagt man das auf {L}?',
+    '듣고 맞는 단어를 고르세요': 'Hör zu und wähle das Wort',
+    '듣고 뜻을 고르세요': 'Hör zu und wähle die Bedeutung',
+    '성조가 맞는 발음을 고르세요': 'Wähle die Aussprache mit den richtigen Tönen',
+    '몇 성일까요? 잘 듣고 고르세요': 'Welcher Ton ist das? Hör genau hin',
+    '이 발음의 한자는?': 'Welche Zeichen werden so ausgesprochen?',
+    '이렇게 읽는 단어는?': 'Welches Wort wird so gelesen?',
+    '어떻게 읽을까요?': 'Wie wird es gelesen?',
+    '뜻이 맞을까요?': 'Ist das die richtige Bedeutung?',
+    '표시한 단어는 무슨 뜻일까요?': 'Was bedeutet das markierte Wort?',
+    '빈칸에 들어갈 단어는?': 'Welches Wort passt in die Lücke?',
+    '이 문장은 무슨 뜻일까요?': 'Was bedeutet dieser Satz?',
+    '문장을 듣고 뜻을 고르세요': 'Hör dir den Satz an und wähle die Bedeutung',
+    '{L}로 맞게 옮긴 문장은?': 'Welcher Satz auf {L} ist richtig?',
+    '짝을 맞춰 보세요': 'Finde die Paare',
+    '듣고 문장을 만들어 보세요': 'Hör zu und bilde den Satz',
+    '{L}로 옮겨 보세요': 'Übersetze auf {L}',
+    '확인': 'Prüfen',
+    '{n}글자': '{n} Buchstaben',
+    '병음을 입력해 보세요': 'Tippe das Pinyin',
+    '어떻게 읽는지 히라가나로 써 보세요': 'Schreib die Lesung in Hiragana',
+    '듣고 받아쓰세요': 'Hör zu und schreib, was du hörst',
+    '듣고 {R}로 받아쓰세요': 'Hör zu und schreib es in {R}',
+    '{L}로 써 보세요': 'Schreib es auf {L}',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': 'Wie sagt man das auf {L}? Schreib es in {R}',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': 'z. B. ni3 hao3 → nǐ hǎo oder nihao',
+    '예: taberu → たべる': 'z. B. taberu → たべる',
+    '철자를 입력하세요': 'Tippe die Schreibweise',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': 'Töne als Zahlen (1–4) eingeben. Richtige Schreibweise ohne Töne zählt auch.',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'Romaji wird zu Hiragana. ん ist nn, kleines っ ist ein Doppelkonsonant (kitte), langes ー ist -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'Statt ä·ö·ü·ß kannst du ae·oe·ue·ss tippen. Groß- und Kleinschreibung ist egal.',
+    '대소문자는 상관없어요.': 'Groß- und Kleinschreibung ist egal.',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'Richtige Schreibweise ohne Akzente (é, ñ…) zählt auch.',
+    '모르겠어요': 'Weiß ich nicht',
+    '문장을 듣고 따라 말해 보세요': 'Hör zu und sprich den Satz nach',
+    '소리 내어 말해 보세요': 'Sag es laut',
+    '먼저 듣기': 'Erst anhören',
+    '버튼을 누르고 말하세요': 'Tippe auf den Knopf und sprich',
+    '지금은 말할 수 없어요': 'Ich kann gerade nicht sprechen',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'Kein Problem. Hör dir die Aussprache an und versuch es noch einmal.',
+    '듣고 있어요…': 'Höre zu…',
+    '들린 말': 'Gehört',
+    '(없음)': '(nichts)',
+    '한 번 더 해 볼까요?': 'Noch einmal versuchen?',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Mikrofonzugriff wird benötigt. Mit dem Knopf unten kannst du überspringen.',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'Spracherkennung ist nicht verfügbar. Überspring mit dem Knopf unten.',
+    '획순대로 써 보세요': 'Schreib es in der Strichreihenfolge',
+    '획순 보기': 'Striche zeigen',
+    '작게': 'Kleiner',
+    '크게': 'Größer',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': 'Zeichne im Feld einen Strich nach dem anderen',
+    '획순을 한 번 더 보고 다시 써 보세요.': 'Sieh dir die Strichreihenfolge noch einmal an und versuch es erneut.',
+    '좋아요!': 'Gut!',
+    '정확해요!': 'Richtig!',
+    '완벽해요!': 'Perfekt!',
+    '잘했어요!': 'Gut gemacht!',
+    '훌륭해요!': 'Super!',
+    '{n}연속!': '{n} richtig in Folge!',
+    '정답은': 'Die Antwort ist',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'Dieses Wort kommt gleich noch einmal.',
+    '계속': 'Weiter',
+    '레슨 완료!': 'Lektion geschafft!',
+    '복습 완료!': 'Wiederholung geschafft!',
+    '연습 완료!': 'Übung geschafft!',
+    '정답률': 'Genauigkeit',
+    '걸린 시간': 'Zeit',
+    '{n}일 연속 학습!': '{n} Tage in Folge!',
+    '내일도 한입만 하면 이어져요': 'Morgen nur ein Bissen, und die Serie geht weiter',
+    '오늘 목표 달성!': 'Tagesziel erreicht!',
+    '헷갈린 단어': 'Knifflige Wörter',
+    '이 단어들은 내일 복습에 나와요.': 'Diese Wörter kommen in der Wiederholung morgen dran.',
+    '계속하기': 'Weiter',
+    '점': 'Pkt.',
+    '최고 기록!': 'Neuer Rekord!',
+    '시간 끝!': 'Zeit ist um!',
+    '맞힌 수': 'Richtig',
+    '최고 기록': 'Rekord',
+    '틀린 단어': 'Verpasste Wörter',
+    '한 판 더': 'Nochmal spielen',
+    '아직': 'Neu',
+    '외움': 'Gekonnt',
+    '기억': 'Erinnerung',
+    '전체': 'Alle',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': 'Erinnerung in % ist die geschätzte Chance, dass du dich gerade an das Wort erinnerst.',
+    '업데이트 완료!': 'Update abgeschlossen!',
+    '닫기': 'Schließen',
+    '일': 'So',
+    '월': 'Mo',
+    '화': 'Di',
+    '수': 'Mi',
+    '목': 'Do',
+    '금': 'Fr',
+    '토': 'Sa',
+    '레벨 {n}': 'Level {n}',
+    '연속 (최고 {n})': 'Serie (Rekord {n})',
+    '배운 단어': 'Gelernte Wörter',
+    '외운 단어': 'Gekonnte Wörter',
+    '지금 기억하고 있을 확률': 'Chance, dass du dich gerade erinnerst',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': 'Der Durchschnitt über alle gelernten Wörter. Er steigt mit Wiederholungen und sinkt ohne.',
+    '이번 주 XP': 'XP diese Woche',
+    '배운 단어로 자유 연습 (+5 XP)': 'Freies Üben mit gelernten Wörtern (+5 XP)',
+    '60초 스피드 퀴즈': '60-Sekunden-Schnellquiz',
+    '최고 {n}점': 'Rekord {n}',
+    '단어 {n}개부터': 'braucht {n} Wörter',
+    '내가 쓰는 언어': 'Meine Sprache',
+    '바꾸기': 'Ändern',
+    '배울 언어': 'Kurse',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': 'Kurse für {L}-Sprechende. Lade nur herunter, was du brauchst, damit die App klein bleibt. Dein Fortschritt bleibt erhalten, auch wenn du einen Kurs löschst.',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'Kurse für diese Sprache sind noch nicht fertig.',
+    '하루 목표': 'Tagesziel',
+    '가볍게 10': 'Locker 10',
+    '보통 20': 'Normal 20',
+    '열심히 30': 'Ernsthaft 30',
+    '집중 50': 'Intensiv 50',
+    '레슨 하나에 10~15 XP예요.': 'Eine Lektion bringt 10–15 XP.',
+    '소리': 'Ton',
+    '효과음': 'Soundeffekte',
+    '켜기': 'An',
+    '끄기': 'Aus',
+    '자동 발음': 'Automatische Aussprache',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Bei richtiger Antwort kurz die Lösung zeigen und automatisch weitermachen',
+    '말하기 문제': 'Sprechübungen',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Dieser Browser unterstützt keine Spracherkennung, daher ersetzen andere Übungen das Sprechen.',
+    '발음 테스트': 'Stimme testen',
+    '목소리 {n}개': '{n} Stimmen',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'Dieser Browser unterstützt keine Sprachausgabe.',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': 'Auf deinem Gerät fehlt vielleicht eine Stimme für {L}. Installiere eine unter Einstellungen → Text-in-Sprache.',
+    '콘텐츠와 업데이트': 'Inhalte & Updates',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': 'Wörter und Sprachen kommen aus dem Open-Source-Repository {link}. Wenn dort jemand Wörter oder Sprachen hinzufügt, übernimmt die App sie ohne Neuinstallation.',
+    '지금 쓰는 데이터': 'Verwendete Daten',
+    'GitHub 최신': 'neueste von GitHub',
+    '마지막으로 받은 GitHub 데이터': 'zuletzt von GitHub geladen',
+    '앱에 들어 있는 데이터': 'in der App enthalten',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'Die Webversion nutzt immer die neueste Fassung von GitHub Pages.',
+    '앱 버전': 'App-Version',
+    '최신': 'aktuell',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'In der App aktualisiert (installierte Datei ist v{v}; keine Neuinstallation nötig)',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': 'Updates laden nur geänderte Dateien und werden in der App angewendet. Eine neue Installationsdatei braucht es nur für neue Gerätefunktionen.',
+    '지금 업데이트 확인': 'Nach Updates suchen',
+    '기록 백업': 'Sicherung',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': 'Dein Fortschritt wird nur auf diesem Gerät gespeichert. Exportiere ihn, bevor du das Gerät wechselst.',
+    '내보내기': 'Exportieren',
+    '가져오기': 'Importieren',
+    '학습 기록 초기화': 'Fortschritt zurücksetzen',
+    '하루한입': 'Ein Bissen am Tag',
+    '확인하는 중…': 'Wird geprüft…',
+    '단어 {n}개를 최신으로 받았어요.': 'Die neuesten {n} Wörter geladen.',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': '{n} Wörter geladen (GitHub nicht erreichbar).',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} heruntergeladen ({n} Dateien geändert). Wird jetzt angewendet…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'App v{v} ist verfügbar. Dafür braucht es eine neue Installationsdatei.',
+    '앱은 최신 버전이에요.': 'Die App ist aktuell.',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Prüfung fehlgeschlagen. Bitte prüfe deine Internetverbindung.',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Wirklich den gesamten Fortschritt löschen? Das kann nicht rückgängig gemacht werden.',
+    '가져왔어요!': 'Importiert!',
+    '백업 파일을 읽지 못했어요.': 'Die Sicherungsdatei konnte nicht gelesen werden.',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': 'Die Sprachliste konnte nicht geladen werden. Prüfe deine Internetverbindung und öffne die App erneut.',
+  },
+  es: {
+    '병음': 'Pinyin',
+    '한자': 'Hanzi',
+    '히라가나': 'Hiragana',
+    '단어': 'Palabra',
+    '발음기호': 'AFI',
+    '새 단어 1': 'Palabras nuevas 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': 'Mira palabras nuevas y recuérdalas enseguida',
+    '새 단어 2': 'Palabras nuevas 2',
+    '소리와 성조': 'Sonidos y tonos',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': 'Escucha varias voces y distingue tonos y sonidos',
+    '쓰고 말하기': 'Escribir y hablar',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': 'Escribe caracteres, teclea pinyin y di las palabras en voz alta',
+    '문장 만들기': 'Formar frases',
+    '배운 단어로 문장을 직접 조립하는 연습': 'Forma frases con las palabras que has aprendido',
+    '단원 마무리': 'Repaso de la lección',
+    '단원 전체를 섞어서 풀어 보는 마무리': 'Repaso mixto de toda la lección',
+    '듣기': 'Escuchar',
+    '여러 목소리로 듣고 발음을 구별하는 연습': 'Escucha varias voces y distingue los sonidos',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Escribe en hiragana (también vale romaji) y di las palabras en voz alta',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': 'Escribe tú las palabras y dilas en voz alta',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': '¡La ortografía es correcta! Con tonos, aún mejor.',
+    '철자는 맞아요! 악센트까지: {w}': '¡La ortografía es correcta! Con tildes: {w}',
+    '관사까지 같이 외우면 좋아요: {w}': 'Mejor apréndela con el artículo: {w}',
+    '한국어': 'Español',
+    '문장': 'Frase',
+    '성조': 'Tono',
+    '성조 듣기': 'Escuchar el tono',
+    '문장 속 단어 뜻': 'Palabra en contexto',
+    '빈칸 채우기': 'Rellenar el hueco',
+    '문장 듣기': 'Escuchar la frase',
+    '{L} 문장': 'Frase en {L}',
+    '{R} 쓰기': 'Escribir en {R}',
+    '받아쓰기': 'Dictado',
+    '듣고 문장 만들기': 'Escuchar y formar',
+    '말하기': 'Hablar',
+    '따라 말하기': 'Repetir',
+    '한자 쓰기': 'Escribir hanzi',
+    '짝 맞추기': 'Emparejar',
+    '새 단어': 'Palabra nueva',
+    '1성 ¯': '1.er tono ¯',
+    '2성 ˊ': '2.º tono ˊ',
+    '3성 ˇ': '3.er tono ˇ',
+    '4성 ˋ': '4.º tono ˋ',
+    '맞아요': 'Correcto',
+    '아니에요': 'Incorrecto',
+    '새 버전 받는 중': 'Descargando actualización',
+    '바꾸는 중…': 'Actualizando…',
+    '앱을 다시 켜 주세요': 'Reinicia la app, por favor',
+    '학습': 'Aprender',
+    '단어장': 'Palabras',
+    '기록': 'Estadísticas',
+    '설정': 'Ajustes',
+    '배울 언어 바꾸기': 'Cambiar de curso',
+    '연속 학습': 'Racha',
+    '오늘 목표': 'Meta diaria',
+    '단원 {n}': 'Lección {n}',
+    '잊어 가는 단어 복습': 'Repasar palabras que se olvidan',
+    '시작!': '¡Vamos!',
+    '모든 레슨 완료!': '¡Has completado todas las lecciones!',
+    '복습과 자유 연습으로 실력을 유지하세요.': 'Mantén fresco lo aprendido con repasos y práctica libre.',
+    '지난 단원 보기': 'Ver lecciones anteriores',
+    '다음 단원 미리 보기 ({n}개 더)': 'Ver próximas lecciones (quedan {n})',
+    'v{v} 적용': 'Aplicar v{v}',
+    '새 버전': 'Actualizar',
+    '복습': 'Repasar',
+    '60초': '60 s',
+    '최고 {n}': 'Récord {n}',
+    '다시 하기 (+5 XP)': 'Practicar otra vez (+5 XP)',
+    '시작하기 (+10 XP)': 'Empezar (+10 XP)',
+    '단어 {n}개': '{n} palabras',
+    '배우는 중': 'Aprendiendo',
+    '배우기': 'Aprender',
+    '받기': 'Descargar',
+    '배운 단어 {n}개': '{n} palabras aprendidas',
+    '다시 받으면 이어서 해요': 'vuelve a descargarlo para continuar',
+    '지우기': 'Eliminar',
+    '받는 중…': 'Descargando…',
+    '다시 시도': 'Reintentar',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': 'Error en la descarga. Comprueba tu conexión a internet y vuelve a tocar.',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': '¿Eliminar el curso ({L})? ({size})\nTu progreso se conserva; puedes continuar después de volver a descargarlo.',
+    '무엇을 배울까요?': '¿Qué quieres aprender?',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': 'Descarga solo los idiomas que quieras. Más adelante puedes añadir o quitar otros en Ajustes.',
+    '{L}로 배우는 과정': 'Cursos para hablantes de {L}',
+    '쓰는 언어 바꾸기': 'Cambiar mi idioma',
+    '{L} 계속 배우기': 'Continuar con {L}',
+    '다른 언어 받기': 'Añadir otro idioma',
+    '{L} 언어팩 받는 중…': 'Descargando {L}…',
+    '처음 한 번만 받아요 ({size})': 'Solo hace falta la primera vez ({size})',
+    '그만하기': 'Salir',
+    '앞에서 본 단어 다시 보기': 'Ver palabras anteriores',
+    '앞에서 본 단어': 'Palabras anteriores',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Toca para oír la pronunciación. La palabra de la pregunta actual no se muestra.',
+    '문제로 돌아가기': 'Volver a la pregunta',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Si sales ahora, se perderá el progreso de esta lección. ¿Salir?',
+    '예문': 'Ejemplo',
+    '단어를 누르면 뜻이 보여요': 'Toca una palabra para ver su significado',
+    '이전 예문': 'Ejemplo anterior',
+    '다음 예문': 'Ejemplo siguiente',
+    '이전 단어': 'Palabra anterior',
+    '다음 단어': 'Palabra siguiente',
+    '지금 단어로 돌아가기': 'Volver a la palabra actual',
+    '알겠어요': 'Entendido',
+    '천천히': 'Despacio',
+    '무슨 뜻일까요?': '¿Qué significa?',
+    '{L}로 뭘까요?': '¿Cómo se dice en {L}?',
+    '듣고 맞는 단어를 고르세요': 'Escucha y elige la palabra',
+    '듣고 뜻을 고르세요': 'Escucha y elige el significado',
+    '성조가 맞는 발음을 고르세요': 'Elige la pronunciación con los tonos correctos',
+    '몇 성일까요? 잘 듣고 고르세요': '¿Qué tono es? Escucha con atención',
+    '이 발음의 한자는?': '¿Qué caracteres se pronuncian así?',
+    '이렇게 읽는 단어는?': '¿Qué palabra se lee así?',
+    '어떻게 읽을까요?': '¿Cómo se lee?',
+    '뜻이 맞을까요?': '¿Es este el significado correcto?',
+    '표시한 단어는 무슨 뜻일까요?': '¿Qué significa la palabra marcada?',
+    '빈칸에 들어갈 단어는?': '¿Qué palabra va en el hueco?',
+    '이 문장은 무슨 뜻일까요?': '¿Qué significa esta frase?',
+    '문장을 듣고 뜻을 고르세요': 'Escucha la frase y elige el significado',
+    '{L}로 맞게 옮긴 문장은?': '¿Qué frase en {L} es correcta?',
+    '짝을 맞춰 보세요': 'Encuentra las parejas',
+    '듣고 문장을 만들어 보세요': 'Escucha y forma la frase',
+    '{L}로 옮겨 보세요': 'Traduce al {L}',
+    '확인': 'Comprobar',
+    '{n}글자': '{n} letras',
+    '병음을 입력해 보세요': 'Escribe el pinyin',
+    '어떻게 읽는지 히라가나로 써 보세요': 'Escribe la lectura en hiragana',
+    '듣고 받아쓰세요': 'Escucha y escribe lo que oyes',
+    '듣고 {R}로 받아쓰세요': 'Escucha y escríbelo en {R}',
+    '{L}로 써 보세요': 'Escríbelo en {L}',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': '¿Cómo se dice en {L}? Escríbelo en {R}',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': 'p. ej. ni3 hao3 → nǐ hǎo o nihao',
+    '예: taberu → たべる': 'p. ej. taberu → たべる',
+    '철자를 입력하세요': 'Escribe la palabra',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': 'Escribe los tonos con números (1–4). La ortografía correcta sin tonos también vale.',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': 'El romaji se convierte en hiragana. ん es nn, la っ pequeña es una consonante doble (kitte), la ー larga es -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': 'En lugar de ä·ö·ü·ß puedes escribir ae·oe·ue·ss. Mayúsculas y minúsculas dan igual.',
+    '대소문자는 상관없어요.': 'Mayúsculas y minúsculas dan igual.',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': 'La ortografía correcta sin acentos (é, ñ…) también vale.',
+    '모르겠어요': 'No lo sé',
+    '문장을 듣고 따라 말해 보세요': 'Escucha y repite la frase',
+    '소리 내어 말해 보세요': 'Dilo en voz alta',
+    '먼저 듣기': 'Escucha primero',
+    '버튼을 누르고 말하세요': 'Toca el botón y habla',
+    '지금은 말할 수 없어요': 'Ahora no puedo hablar',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'No pasa nada. Escucha la pronunciación y vuelve a intentarlo.',
+    '듣고 있어요…': 'Escuchando…',
+    '들린 말': 'Se ha oído',
+    '(없음)': '(nada)',
+    '한 번 더 해 볼까요?': '¿Intentarlo otra vez?',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Hace falta acceso al micrófono. Puedes saltarlo con el botón de abajo.',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'El reconocimiento de voz no está disponible. Sáltalo con el botón de abajo.',
+    '획순대로 써 보세요': 'Escríbelo siguiendo el orden de los trazos',
+    '획순 보기': 'Mostrar trazos',
+    '작게': 'Más pequeño',
+    '크게': 'Más grande',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': 'Dibuja en el recuadro un trazo detrás de otro',
+    '획순을 한 번 더 보고 다시 써 보세요.': 'Vuelve a mirar el orden de los trazos e inténtalo otra vez.',
+    '좋아요!': '¡Bien!',
+    '정확해요!': '¡Correcto!',
+    '완벽해요!': '¡Perfecto!',
+    '잘했어요!': '¡Buen trabajo!',
+    '훌륭해요!': '¡Genial!',
+    '{n}연속!': '¡{n} seguidas!',
+    '정답은': 'La respuesta es',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': 'Esta palabra volverá a salir enseguida.',
+    '계속': 'Continuar',
+    '레슨 완료!': '¡Lección completada!',
+    '복습 완료!': '¡Repaso completado!',
+    '연습 완료!': '¡Práctica completada!',
+    '정답률': 'Precisión',
+    '걸린 시간': 'Tiempo',
+    '{n}일 연속 학습!': '¡{n} días seguidos!',
+    '내일도 한입만 하면 이어져요': 'Mañana, solo un bocado y la racha sigue',
+    '오늘 목표 달성!': '¡Meta diaria cumplida!',
+    '헷갈린 단어': 'Palabras difíciles',
+    '이 단어들은 내일 복습에 나와요.': 'Estas palabras saldrán en el repaso de mañana.',
+    '계속하기': 'Continuar',
+    '점': 'ptos.',
+    '최고 기록!': '¡Nuevo récord!',
+    '시간 끝!': '¡Se acabó el tiempo!',
+    '맞힌 수': 'Aciertos',
+    '최고 기록': 'Récord',
+    '틀린 단어': 'Palabras falladas',
+    '한 판 더': 'Jugar otra vez',
+    '아직': 'Nuevas',
+    '외움': 'Dominadas',
+    '기억': 'Memoria',
+    '전체': 'Todas',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': 'La memoria en % es la probabilidad estimada de que recuerdes la palabra ahora mismo.',
+    '업데이트 완료!': '¡Actualización completada!',
+    '닫기': 'Cerrar',
+    '일': 'Do',
+    '월': 'Lu',
+    '화': 'Ma',
+    '수': 'Mi',
+    '목': 'Ju',
+    '금': 'Vi',
+    '토': 'Sá',
+    '레벨 {n}': 'Nivel {n}',
+    '연속 (최고 {n})': 'Racha (récord {n})',
+    '배운 단어': 'Palabras aprendidas',
+    '외운 단어': 'Palabras dominadas',
+    '지금 기억하고 있을 확률': 'Probabilidad de recordar ahora',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': 'La media de todas las palabras aprendidas. Sube con los repasos y baja sin ellos.',
+    '이번 주 XP': 'XP esta semana',
+    '배운 단어로 자유 연습 (+5 XP)': 'Práctica libre con palabras aprendidas (+5 XP)',
+    '60초 스피드 퀴즈': 'Quiz rápido de 60 segundos',
+    '최고 {n}점': 'Récord {n}',
+    '단어 {n}개부터': 'necesita {n} palabras',
+    '내가 쓰는 언어': 'Mi idioma',
+    '바꾸기': 'Cambiar',
+    '배울 언어': 'Cursos',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': 'Cursos para hablantes de {L}. Descarga solo lo que necesites para que la app ocupe poco. Tu progreso se conserva aunque elimines un curso.',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': 'Los cursos para este idioma aún no están listos.',
+    '하루 목표': 'Meta diaria',
+    '가볍게 10': 'Tranquilo 10',
+    '보통 20': 'Normal 20',
+    '열심히 30': 'En serio 30',
+    '집중 50': 'Intensivo 50',
+    '레슨 하나에 10~15 XP예요.': 'Una lección da 10–15 XP.',
+    '소리': 'Sonido',
+    '효과음': 'Efectos de sonido',
+    '켜기': 'Activado',
+    '끄기': 'Desactivado',
+    '자동 발음': 'Pronunciación automática',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Al acertar, mostrar un momento la solución y seguir automáticamente',
+    '말하기 문제': 'Ejercicios de habla',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Este navegador no admite reconocimiento de voz, así que otros ejercicios sustituyen a los de habla.',
+    '발음 테스트': 'Probar la voz',
+    '목소리 {n}개': '{n} voces',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': 'Este navegador no admite síntesis de voz.',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': 'Puede que tu dispositivo no tenga voz para {L}. Instala una en Ajustes → Texto a voz.',
+    '콘텐츠와 업데이트': 'Contenido y actualizaciones',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': 'Las palabras y los idiomas vienen del repositorio de código abierto {link}. Si alguien añade palabras o idiomas allí, la app los recibe sin reinstalar.',
+    '지금 쓰는 데이터': 'Datos en uso',
+    'GitHub 최신': 'lo último de GitHub',
+    '마지막으로 받은 GitHub 데이터': 'cargado de GitHub la última vez',
+    '앱에 들어 있는 데이터': 'incluido en la app',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': 'La versión web usa siempre lo último de GitHub Pages.',
+    '앱 버전': 'Versión de la app',
+    '최신': 'al día',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': 'Actualizada dentro de la app (el archivo instalado es v{v}; no hace falta reinstalar)',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': 'Las actualizaciones descargan solo los archivos cambiados y se aplican dentro de la app. Solo hace falta un nuevo archivo de instalación para funciones nuevas del dispositivo.',
+    '지금 업데이트 확인': 'Buscar actualizaciones',
+    '기록 백업': 'Copia de seguridad',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': 'Tu progreso se guarda solo en este dispositivo. Expórtalo antes de cambiar de dispositivo.',
+    '내보내기': 'Exportar',
+    '가져오기': 'Importar',
+    '학습 기록 초기화': 'Reiniciar el progreso',
+    '하루한입': 'Un bocado al día',
+    '확인하는 중…': 'Comprobando…',
+    '단어 {n}개를 최신으로 받았어요.': 'Se han cargado las {n} palabras más recientes.',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': '{n} palabras cargadas (no se pudo conectar con GitHub).',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} descargada ({n} archivos cambiados). Aplicando ahora…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'Está disponible la app v{v}. Hace falta un nuevo archivo de instalación.',
+    '앱은 최신 버전이에요.': 'La app está al día.',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Error al comprobar. Revisa tu conexión a internet.',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': '¿Seguro que quieres borrar todo tu progreso? No se puede deshacer.',
+    '가져왔어요!': '¡Importado!',
+    '백업 파일을 읽지 못했어요.': 'No se pudo leer el archivo de copia de seguridad.',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': 'No se pudo cargar la lista de idiomas. Comprueba tu conexión a internet y vuelve a abrir la app.',
+  },
+};
+const UI_LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' };
+let uiLang = 'ko';
+function setUiLang(code) {
+  if (!code) code = String((navigator.languages && navigator.languages[0]) || navigator.language || 'ko').slice(0, 2);
+  uiLang = code === 'ko' ? 'ko' : UI_TEXT[code] ? code : 'en';
+  document.documentElement.lang = uiLang;
+}
+function tr(s, vars) {
+  const table = UI_TEXT[uiLang];
+  let out = (table && table[s]) || s;
+  if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  return out;
+}
+const uiLocale = () => UI_LOCALE[uiLang] || 'en-US';
+
 /* ================= 저장 ================= */
 const defaultState = () => ({
   schema: SCHEMA,
-  settings: { lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true },
+  settings: { native: null, lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true },
   langs: {},           // { [언어팩 id, 예: 'ko-zh']: { words: {id: memory}, lessons: {key: {stars, plays}} } }
   streak: { count: 0, last: null, best: 0 },
   xp: { total: 0, days: {} },
@@ -41,7 +1382,10 @@ function load() {
     if (!s) return defaultState();
     const d = defaultState();
     const st = { ...d, ...s, schema: s.schema || 2, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
-    return migrate(st);
+    migrate(st);
+    // v0.8.2: 내가 쓰는 언어(모국어)를 따로 저장합니다. 이미 쓰던 사람은 지금까지처럼 한국어로 둡니다.
+    if (!st.settings.native && (st.settings.lang || Object.keys(st.langs || {}).length)) st.settings.native = 'ko';
+    return st;
   } catch (e) { return defaultState(); }
 }
 // v0.2 (상자 방식, 단원당 레슨 5개) → v0.3 (기억 안정도 방식, 단원당 레슨 6개)
@@ -75,6 +1419,7 @@ function migrateBoxes(st) {
   }
 }
 let state = load();
+setUiLang(state.settings.native);
 function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
 function L() {
   const c = state.settings.lang || '_';
@@ -139,7 +1484,7 @@ const SCRIPTS = {
   kana: { readingName: '히라가나', wordName: '단어', readingQuiz: true, typing: 'kana', segmented: true },
   latin: { readingName: '발음기호', wordName: '단어', readingQuiz: false, typing: 'spelling', spaced: true },
 };
-let languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
+let allPacks = [], languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
 
 // 관사를 뗀 핵심 단어 (der Hund → Hund, l'eau → eau). 문장 속에서 단어를 찾을 때 씁니다.
 function coreOf(word) {
@@ -247,7 +1592,7 @@ const PACKS_KEY = 'daily-lang:packs';  // { [팩 id]: { files: {경로: git 해�
 function installedPacks() { try { return JSON.parse(localStorage.getItem(PACKS_KEY)) || {}; } catch (e) { return {}; } }
 function setInstalled(all) { try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
 const isInstalled = id => !!installedPacks()[id];
-const packById = id => languages.find(p => p.id === id);
+const packById = id => allPacks.find(p => p.id === id);
 const packFiles = p => Object.keys(p.files || {});
 const packUrl = path => (NATIVE ? `${RAW_BASE}${path.split('/').map(encodeURIComponent).join('/')}?t=${Date.now()}` : path);
 const fmtSize = b => (b >= 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)}MB` : `${Math.max(1, Math.round(b / 1024))}KB`);
@@ -298,8 +1643,11 @@ async function installPack(id, onProgress = () => {}, only = null) {
 }
 async function removePack(id) {
   const all = installedPacks(), rec = all[id];
-  if (rec) await Promise.all(Object.keys(rec.files || {}).map(f => idb.del(f)));
-  delete all[id]; setInstalled(all);
+  delete all[id];
+  // 다른 팩과 같이 쓰는 파일(예: 영어 화자용 중국어 팩이 쓰는 ko-zh 획순)은 남겨 둡니다
+  const keep = new Set(Object.values(all).flatMap(r => Object.keys(r.files || {})));
+  if (rec) await Promise.all(Object.keys(rec.files || {}).filter(f => !keep.has(f)).map(f => idb.del(f)));
+  setInstalled(all);
 }
 // 저장소에서 바뀐 파일만 다시 받기 (설치된 팩 전부, 조용히 뒤에서)
 async function refreshPacks() {
@@ -352,11 +1700,17 @@ async function loadCatalog(fresh) {
   // 앱 안 업데이트로 막 바뀐 경우 앱 폴더에 목록이 없을 수 있어서, 그때는 GitHub에서 받아 옵니다
   try { text = await getContent(CATALOG, fresh); } catch (e) { if (fresh) throw e; text = await getContent(CATALOG, true); }
   const cat = JSON.parse(text);
-  languages = (cat.packs || []).filter(p => p.from === 'ko');  // 지금은 한국어 화자용 팩만
+  allPacks = cat.packs || [];
+  filterLanguages();
+}
+// 배울 언어 목록 = 내가 쓰는 언어로 배우는 팩들
+function filterLanguages() {
+  const from = state.settings.native || 'ko';
+  languages = allPacks.filter(p => p.from === from);
 }
 // 지금 고른 언어팩을 불러옵니다. 고른 팩이 없거나 받을 수 없으면 false (→ 언어 고르기 화면)
 async function loadLanguage(fresh = true) {
-  if (!languages.length || fresh) { try { await loadCatalog(fresh); } catch (e) { if (!languages.length) throw e; } }
+  if (!allPacks.length || fresh) { try { await loadCatalog(fresh); } catch (e) { if (!allPacks.length) throw e; } }
   const id = state.settings.lang;
   const p = id && packById(id);
   if (!p) { lang = null; return false; }
@@ -373,6 +1727,7 @@ async function loadLanguage(fresh = true) {
     try { await installPack(id, (d, t) => showBootProgress(p, d, t)); return loadLanguage(false); } catch (e2) { lang = null; return false; }
   }
   lang = { spaced: false, segmented: false, ...SCRIPTS[p.script || 'hanzi'], ...p };
+  lang.readingName = tr(lang.readingName); lang.wordName = tr(lang.wordName);
   document.body.dataset.script = lang.script || 'hanzi';
   segMap = new Map(); strokeMap = null;
   const parts = p.courses.map((c, i) => parseCourse(files[i], c.level));
@@ -454,10 +1809,10 @@ function lessonsOf(unit) {
   const ws = unit.words, half = Math.ceil(ws.length / 2);
   return LESSON_KINDS.map((k, i) => ({
     ...k,
-    title: k.kind === 'sound' && !lang.tones ? '듣기' : k.title,
-    desc: k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
+    title: tr(k.kind === 'sound' && !lang.tones ? '듣기' : k.title),
+    desc: tr(k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
       : k.kind === 'skill' && lang.typing === 'kana' ? '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
-      : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc,
+      : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc),
     words: i === 0 ? ws.slice(0, half) : i === 1 ? ws.slice(half) : ws,
     key: `${unit.index}-${i}`, unit: unit.index, idx: i,
   }));
@@ -664,7 +2019,7 @@ const typedTarget = w => (lang.typing === 'spelling' ? w.word : w.reading);
 function checkTyped(input, w) {
   if (lang.typing === 'pinyin') {
     const r = checkPinyin(input, w.reading);
-    return { ok: !!r, note: r === 'toneless' ? '철자는 맞아요! 성조까지 쓰면 더 좋아요.' : '' };
+    return { ok: !!r, note: r === 'toneless' ? tr('철자는 맞아요! 성조까지 쓰면 더 좋아요.') : '' };
   }
   if (lang.typing === 'kana') {
     const clean = t => toHira(t).replace(/[\s。、！？!?.,]/g, '');
@@ -678,8 +2033,8 @@ function checkTyped(input, w) {
   if (!a) return { ok: false, note: '' };
   if (a === clean(w.word)) return { ok: true, note: '' };
   if (umlaut(w.word) === a) return { ok: true, note: '' };
-  if (fold(w.word) === fold(input)) return { ok: true, note: `철자는 맞아요! 악센트까지: ${w.word}` };
-  if (w.core !== w.word && (a === clean(w.core) || fold(w.core) === fold(input) || umlaut(w.core) === a)) return { ok: true, note: `관사까지 같이 외우면 좋아요: ${w.word}` };
+  if (fold(w.word) === fold(input)) return { ok: true, note: tr('철자는 맞아요! 악센트까지: {w}', { w: w.word }) };
+  if (w.core !== w.word && (a === clean(w.core) || fold(w.core) === fold(input) || umlaut(w.core) === a)) return { ok: true, note: tr('관사까지 같이 외우면 좋아요: {w}', { w: w.word }) };
   return { ok: false, note: '' };
 }
 // 알파벳 언어의 "한국어 → 쓰기" 힌트: 단어마다 첫 글자만 (der Hund → d__ H___)
@@ -757,17 +2112,17 @@ function distractors(w, n, key) {
 }
 // 문제 방향 이름 (화면 위쪽에 작게 표시)
 function modeLabel(mode) {
-  const T = lang.name, R = lang.readingName;
+  const T = lang.name, R = lang.readingName, N = tr('한국어'), H = lang.script === 'hanzi' ? tr('한자') : T, L_ = tr('듣기'), S_ = tr('문장');
   return {
-    meaning: `${T} → 한국어`, word: `한국어 → ${T}`, listen: `듣기 → ${T}`, listenMeaning: '듣기 → 한국어',
-    tone: '성조', toneNumber: '성조 듣기', pinyinWord: `${R} → ${lang.script === 'hanzi' ? '한자' : T}`, wordPinyin: `한국어 → ${R}`, truefalse: 'O / X',
-    contextMeaning: '문장 속 단어 뜻', cloze: '빈칸 채우기', sentenceMeaning: '문장 → 한국어', listenSentence: '문장 듣기 → 한국어', koSentence: `한국어 → ${T} 문장`,
-    type: `${lang.script === 'hanzi' ? '한자' : T} → ${R} 쓰기`, dictation: '받아쓰기', koType: lang.typing === 'spelling' ? `한국어 → ${T} 쓰기` : `한국어 → ${R} 쓰기`, build: '문장 만들기', buildListen: '듣고 문장 만들기',
-    speak: '말하기', speakSentence: '따라 말하기', write: '한자 쓰기', match: '짝 맞추기', intro: '새 단어',
+    meaning: `${T} → ${N}`, word: `${N} → ${T}`, listen: `${L_} → ${T}`, listenMeaning: `${L_} → ${N}`,
+    tone: tr('성조'), toneNumber: tr('성조 듣기'), pinyinWord: `${R} → ${H}`, wordPinyin: `${N} → ${R}`, truefalse: 'O / X',
+    contextMeaning: tr('문장 속 단어 뜻'), cloze: tr('빈칸 채우기'), sentenceMeaning: `${S_} → ${N}`, listenSentence: `${tr('문장 듣기')} → ${N}`, koSentence: `${N} → ${tr('{L} 문장', { L: T })}`,
+    type: `${H} → ${tr('{R} 쓰기', { R })}`, dictation: tr('받아쓰기'), koType: `${N} → ${tr('{R} 쓰기', { R: lang.typing === 'spelling' ? T : R })}`, build: tr('문장 만들기'), buildListen: tr('듣고 문장 만들기'),
+    speak: tr('말하기'), speakSentence: tr('따라 말하기'), write: tr('한자 쓰기'), match: tr('짝 맞추기'), intro: tr('새 단어'),
   }[mode];
 }
 const TONE_NAME = { 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
-const toneLabel = digits => [...digits].map(d => TONE_NAME[d]).join(' · ');
+const toneLabel = digits => [...digits].map(d => tr(TONE_NAME[d])).join(' · ');
 function clozeOf(w) {
   const f = findWord(w.ex, w);
   return f ? w.ex.slice(0, f.i) + '＿＿' + w.ex.slice(f.i + f.len) : null;
@@ -805,7 +2160,7 @@ function exChoice(w, mode) {
   }
   if (mode === 'truefalse') {
     const right = Math.random() < 0.5, other = distractors(w, 1, 'meaning')[0];
-    return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', '⭕ 맞아요', 'ox'), opt('X', '❌ 아니에요', 'ox')], answer: right || !other ? 'O' : 'X' };
+    return { type: 'choice', mode, w, shown: right || !other ? w.meaning : other.meaning, options: [opt('O', `⭕ ${tr('맞아요')}`, 'ox'), opt('X', `❌ ${tr('아니에요')}`, 'ox')], answer: right || !other ? 'O' : 'X' };
   }
   if (mode === 'contextMeaning') {
     // 문장 속에 표시된 단어의 뜻 고르기 (문장을 보고 뜻을 짐작)
@@ -979,14 +2334,14 @@ function showUpdateProgress(d, t) {
     if (S || tab !== 'learn') return;
     const dock = document.querySelector('.dock');
     if (!dock) return;
-    dock.insertAdjacentHTML('afterbegin', '<span class="dock-btn upd" id="updprog">⏳ 새 버전 받는 중 <span id="updpct"></span></span>');
+    dock.insertAdjacentHTML('afterbegin', `<span class="dock-btn upd" id="updprog">⏳ ${tr('새 버전 받는 중')} <span id="updpct"></span></span>`);
     el = document.getElementById('updprog');
   }
   document.getElementById('updpct').textContent = `${Math.round(d / t * 100)}%`;
 }
 async function applyLiveUpdate(btn) {
-  if (btn) btn.textContent = '⏳ 바꾸는 중…';
-  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = '앱을 다시 켜 주세요'; }
+  if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
+  try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = tr('앱을 다시 켜 주세요'); }
 }
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
@@ -994,7 +2349,7 @@ function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window
 let tab = 'learn';
 function navBar() {
   const t = (id, icon, label) => `<button class="${tab === id ? 'on' : ''}" data-tab="${id}"><span>${icon}</span>${label}</button>`;
-  return `<nav class="bottom-nav">${t('learn', '🗺️', '학습')}${t('words', '📖', '단어장')}${t('me', '📊', '기록')}${t('settings', '⚙️', '설정')}</nav>`;
+  return `<nav class="bottom-nav">${t('learn', '🗺️', tr('학습'))}${t('words', '📖', tr('단어장'))}${t('me', '📊', tr('기록'))}${t('settings', '⚙️', tr('설정'))}</nav>`;
 }
 function topStats() {
   const goal = state.settings.dailyGoal, xp = todayXp(), pct = Math.min(100, Math.round(xp / goal * 100));
@@ -1002,9 +2357,9 @@ function topStats() {
   const lv = cur ? units[cur.unit].level : (units[units.length - 1] || {}).level;
   return `
     <header class="top-stats">
-      <button class="pill course-pill" id="course" aria-label="배울 언어 바꾸기">${lang.flag} ${esc(lv || '')} ▾</button>
-      <span class="pill ${state.streak.last === dayKey() ? 'lit' : ''}" title="연속 학습">🔥 ${currentStreak()}</span>
-      <span class="pill goal" title="오늘 목표"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
+      <button class="pill course-pill" id="course" aria-label="${tr('배울 언어 바꾸기')}">${lang.flag} ${esc(lv || '')} ▾</button>
+      <span class="pill ${state.streak.last === dayKey() ? 'lit' : ''}" title="${tr('연속 학습')}">🔥 ${currentStreak()}</span>
+      <span class="pill goal" title="${tr('오늘 목표')}"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
     </header>`;
 }
 function go(t) { tab = t; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, me: profile, settings })[t](); }
@@ -1030,15 +2385,15 @@ function home() {
     return `${levelHead}
       <section class="unit ${doneCount === ls.length ? 'complete' : ''}">
         <div class="unit-head">
-          <div><p class="small">${esc(u.level)} · 단원 ${u.index + 1}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
-          ${stale ? `<button class="stale" data-unit-review="${u.index}" title="잊어 가는 단어 복습">🔁 ${stale}</button>` : `<span class="small">${doneCount}/${ls.length}</span>`}
+          <div><p class="small">${esc(u.level)} · ${tr('단원 {n}', { n: u.index + 1 })}</p><h2>${u.emoji} ${esc(u.title)}</h2></div>
+          ${stale ? `<button class="stale" data-unit-review="${u.index}" title="${tr('잊어 가는 단어 복습')}">🔁 ${stale}</button>` : `<span class="small">${doneCount}/${ls.length}</span>`}
         </div>
         <div class="path">
           ${ls.map(l => {
             const done = isDone(l), open = isUnlocked(l), isCur = cur && cur.key === l.key;
             const stars = done ? L().lessons[l.key].stars : 0;
             return `<div class="node-wrap" style="--x:${zig[(n++) % zig.length]}">
-              ${isCur ? '<span class="bubble">시작!</span>' : ''}
+              ${isCur ? `<span class="bubble">${tr('시작!')}</span>` : ''}
               <button class="node ${done ? 'done' : ''} ${isCur ? 'current' : ''} ${l.kind === 'checkpoint' ? 'chest' : ''}" data-lesson="${l.key}" ${open ? '' : 'disabled'} aria-label="${esc(l.title)}">
                 ${open ? l.icon : '🔒'}
               </button>
@@ -1052,15 +2407,15 @@ function home() {
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
   render(`
     ${topStats()}
-    ${cur ? '' : `<section class="card center"><h2>모든 레슨 완료! 🎉</h2><p class="muted">복습과 자유 연습으로 실력을 유지하세요.</p></section>`}
-    ${from > 0 ? '<button class="btn-ghost" id="more-before">↑ 지난 단원 보기</button>' : ''}
+    ${cur ? '' : `<section class="card center"><h2>${tr('모든 레슨 완료!')} 🎉</h2><p class="muted">${tr('복습과 자유 연습으로 실력을 유지하세요.')}</p></section>`}
+    ${from > 0 ? `<button class="btn-ghost" id="more-before">↑ ${tr('지난 단원 보기')}</button>` : ''}
     <div class="path-wrap">${path}</div>
-    ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ 다음 단원 미리 보기 (${units.length - to}개 더)</button>` : ''}
+    ${to < units.length ? `<button class="btn-ghost" id="more-after">↓ ${tr('다음 단원 미리 보기 ({n}개 더)', { n: units.length - to })}</button>` : ''}
     <div class="dock-space"></div>
     <div class="dock">
-      ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ v${esc(upd.version)} 적용` : '⬇️ 새 버전'}</button>` : ''}
-      ${due.length ? `<button class="dock-btn" id="review">🔁 복습 <b>${due.length}</b></button>` : ''}
-      ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ 60초${L().speedBest ? ` <span class="small">최고 ${L().speedBest}</span>` : ''}</button>` : ''}
+      ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
+      ${due.length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')} <b>${due.length}</b></button>` : ''}
+      ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
   `);
@@ -1085,11 +2440,11 @@ function openLesson(key) {
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `
     <div class="sheet">
-      <p class="small muted">${esc(u.level)} · 단원 ${u.index + 1} · ${esc(u.title)}</p>
+      <p class="small muted">${esc(u.level)} · ${tr('단원 {n}', { n: u.index + 1 })} · ${esc(u.title)}</p>
       <h2>${l.icon} ${esc(l.title)}</h2>
       <p class="muted small">${esc(l.desc)}</p>
       <div class="chips">${l.words.map(w => `<span class="chip zh">${esc(w.word)}</span>`).join('')}</div>
-      <button class="btn-block" id="go">${done ? '다시 하기 (+5 XP)' : '시작하기 (+10 XP)'}</button>
+      <button class="btn-block" id="go">${done ? tr('다시 하기 (+5 XP)') : tr('시작하기 (+10 XP)')}</button>
     </div>`;
   document.body.appendChild(sheet);
   sheet.addEventListener('click', e => { if (e.target === sheet) sheet.remove(); });
@@ -1099,21 +2454,21 @@ function openLesson(key) {
 /* ================= 언어팩 고르기 =================
    처음 켜면 배울 언어를 고르고, 고른 것만 내려받습니다. 설정에서 더 받거나 지울 수 있어요. */
 function packMeta(p) {
-  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · 단어 ${Number(p.words || 0).toLocaleString('ko-KR')}개 · ${fmtSize(p.size || 0)}`;
+  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · ${tr('단어 {n}개', { n: Number(p.words || 0).toLocaleString(uiLocale()) })} · ${fmtSize(p.size || 0)}`;
 }
 function packRow(p) {
   const inst = isInstalled(p.id), cur = lang && lang.id === p.id;
   const learned = state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0;
-  const action = cur ? '<span class="badge known">배우는 중</span>'
-    : inst ? `<button class="btn-small" data-use="${esc(p.id)}">배우기</button>`
-    : `<button class="btn-small" data-get="${esc(p.id)}">⬇️ 받기</button>`;
+  const action = cur ? `<span class="badge known">${tr('배우는 중')}</span>`
+    : inst ? `<button class="btn-small" data-use="${esc(p.id)}">${tr('배우기')}</button>`
+    : `<button class="btn-small" data-get="${esc(p.id)}">⬇️ ${tr('받기')}</button>`;
   return `<div class="card pack-row" data-pack="${esc(p.id)}">
       <span class="pack-flag">${p.flag}</span>
       <div class="grow"><b>${esc(p.name)}</b> <span class="small muted">${esc(p.nativeName || '')}</span>
         <div class="small muted">${packMeta(p)}</div>
-        ${learned ? `<div class="small">배운 단어 ${learned}개${inst ? '' : ' · 다시 받으면 이어서 해요'}</div>` : ''}
+        ${learned ? `<div class="small">${tr('배운 단어 {n}개', { n: learned })}${inst ? '' : ` · ${tr('다시 받으면 이어서 해요')}`}</div>` : ''}
         <div class="pack-prog hidden"><i></i></div></div>
-      <div class="pack-act">${action}${inst && !cur ? `<button class="btn-small ghost" data-del="${esc(p.id)}" aria-label="지우기">🗑</button>` : ''}</div>
+      <div class="pack-act">${action}${inst && !cur ? `<button class="btn-small ghost" data-del="${esc(p.id)}" aria-label="${tr('지우기')}">🗑</button>` : ''}</div>
     </div>`;
 }
 // 받기·배우기·지우기 버튼 연결. after: 끝나고 다시 그릴 화면
@@ -1123,20 +2478,20 @@ function bindPackRows(after) {
     $app.querySelectorAll('[data-get],[data-use],[data-del]').forEach(b => { b.disabled = true; });
     const btn = e.currentTarget, bar = row.querySelector('.pack-prog');
     bar.classList.remove('hidden');
-    btn.textContent = '받는 중…';
+    btn.textContent = tr('받는 중…');
     try {
       await installPack(id, (d, t) => { const pct = Math.round(d / t * 100); btn.textContent = `${pct}%`; bar.firstElementChild.style.width = pct + '%'; });
       await useCourse(id);
     } catch (er) {
-      btn.textContent = '다시 시도';
-      alert('내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.');
+      btn.textContent = tr('다시 시도');
+      alert(tr('내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.'));
       after();
     }
   });
   on('[data-use]', 'click', e => useCourse(e.currentTarget.dataset.use));
   on('[data-del]', 'click', async e => {
     const p = packById(e.currentTarget.dataset.del);
-    if (!confirm(`${p.name} 언어팩을 지울까요? (${fmtSize(p.size || 0)})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.`)) return;
+    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(p.size || 0) }))) return;
     await removePack(p.id);
     after();
   });
@@ -1150,17 +2505,85 @@ async function useCourse(id) {
 }
 function coursePicker() {
   tab = 'learn';
+  filterLanguages();
+  const me = nativeById(state.settings.native || 'ko');
+  if (!languages.length) {
+    // 아직 이 언어로 배우는 과정이 없을 때
+    render(`
+      <div class="picker-head">
+        <div class="big-emoji">${me.flag}</div>
+        <h1>${esc(me.name)}</h1>
+        <p>${esc(me.soon)}</p>
+      </div>
+      <button class="btn-block" id="change-native">← ${esc(me.back)}</button>
+      ${backHome()}
+    `);
+    on('#change-native', 'click', nativePicker);
+    on('#back-home', 'click', () => go('learn'));
+    return;
+  }
   render(`
     <div class="picker-head">
       <div class="big-emoji">🌏</div>
-      <h1>무엇을 배울까요?</h1>
-      <p class="muted">배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.</p>
+      <h1>${tr('무엇을 배울까요?')}</h1>
+      <p class="muted">${tr('배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.')}</p>
     </div>
-    <p class="small muted">한국어로 배우는 과정</p>
+    <div class="row spread native-now"><span class="small muted">${me.flag} ${tr('{L}로 배우는 과정', { L: esc(me.name) })}</span><button class="btn-small ghost" id="change-native">${tr('쓰는 언어 바꾸기')}</button></div>
     <div class="list packs">${languages.map(packRow).join('')}</div>
-    <p class="hint">반대로 다른 나라 사람이 한국어를 배우는 과정도 나중에 추가돼요.</p>
+    ${backHome()}
   `);
+  on('#change-native', 'click', nativePicker);
+  on('#back-home', 'click', () => go('learn'));
   bindPackRows(coursePicker);
+}
+/* ================= 내가 쓰는 언어 고르기 =================
+   처음 켜면 먼저 묻습니다. 목록은 언어팩 목록에 나오는 언어(배우는 쪽·배울 쪽)로 자동으로 만들어져요.
+   글자는 그 언어를 쓰는 사람이 읽을 수 있게 각 언어로 씁니다. */
+const NATIVE_TEXT = {
+  ko: { name: '한국어', flag: '🇰🇷', soon: '곧 준비할게요!', back: '다른 언어 고르기' },
+  zh: { soon: '即将推出！', back: '选择其他语言' },
+  en: { soon: 'Coming soon!', back: 'Choose another language' },
+  ja: { soon: '準備中です！', back: '別の言語を選ぶ' },
+  fr: { soon: 'Bientôt disponible !', back: 'Choisir une autre langue' },
+  de: { soon: 'Bald verfügbar!', back: 'Andere Sprache wählen' },
+  es: { soon: '¡Próximamente!', back: 'Elegir otro idioma' },
+};
+// 이미 배우던 언어가 있으면 고르기 화면에서 그냥 돌아갈 수 있게
+const backHome = () => (lang ? `<button class="btn-ghost" id="back-home">${esc(lang.flag)} ${tr('{L} 계속 배우기', { L: esc(lang.name) })}</button>` : '');
+function nativeById(code) {
+  const p = allPacks.find(x => x.to === code);
+  const t = NATIVE_TEXT[code] || {};
+  return { code, name: t.name || (p && p.nativeName) || code, flag: t.flag || (p && p.flag) || '🏳️', soon: t.soon || 'Coming soon!', back: t.back || 'Choose another language' };
+}
+function nativeList() {
+  const codes = [...new Set(allPacks.flatMap(p => [p.from, p.to]))];
+  const ready = c => allPacks.some(p => p.from === c);
+  // 과정이 있는 언어가 먼저, 나머지는 언어팩 순서대로
+  return codes.sort((a, b) => ready(b) - ready(a)).map(c => ({ ...nativeById(c), ready: ready(c) }));
+}
+function nativePicker() {
+  tab = 'learn';
+  const cur = state.settings.native;
+  render(`
+    <div class="picker-head">
+      <div class="big-emoji">🗣️</div>
+      <h1>어떤 언어를 쓰세요?</h1>
+      <p class="muted">What language do you speak? · 你说什么语言？ · 何語を話しますか？</p>
+    </div>
+    <div class="list packs">${nativeList().map(n => `<div class="card pack-row native-row ${n.code === cur ? 'on' : ''}" role="button" tabindex="0" data-native="${esc(n.code)}">
+        <span class="pack-flag">${n.flag}</span>
+        <div class="grow"><b>${esc(n.name)}</b>${n.ready ? '' : `<div class="small muted">${esc(n.soon)}</div>`}</div>
+        ${n.code === cur ? '<span class="badge known">✓</span>' : ''}
+      </div>`).join('')}</div>
+    ${backHome()}
+  `);
+  on('#back-home', 'click', () => go('learn'));
+  on('[data-native]', 'click', e => {
+    state.settings.native = e.currentTarget.dataset.native; save();
+    setUiLang(state.settings.native);
+    filterLanguages();
+    coursePicker();
+  });
 }
 // 위쪽 국기를 누르면: 받아 둔 언어끼리 바로 바꾸기
 function showCourseSheet() {
@@ -1168,10 +2591,10 @@ function showCourseSheet() {
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet">
-      <h2>배울 언어 바꾸기</h2>
+      <h2>${tr('배울 언어 바꾸기')}</h2>
       <div class="list">${mine.map(p => `<div class="list-item plain course-item ${p.id === lang.id ? 'on' : ''}" role="button" tabindex="0" data-course="${esc(p.id)}">
-        <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">배운 단어 ${state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0}개</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
-        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">다른 언어 받기</span></div>
+        <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">${tr('배운 단어 {n}개', { n: state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0 })}</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
+        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>
       </div>
     </div>`;
   document.body.appendChild(sheet);
@@ -1187,9 +2610,9 @@ function showBootProgress(p, d, t) {
   const el = document.getElementById('bootpct');
   if (el) { el.textContent = `${pct}%`; document.getElementById('bootbar').style.width = pct + '%'; return; }
   render(`<div class="spacer"></div><div class="center big-emoji">${p.flag}</div>
-    <h2 class="center">${esc(p.name)} 언어팩 받는 중… <span id="bootpct">${pct}%</span></h2>
+    <h2 class="center">${tr('{L} 언어팩 받는 중…', { L: esc(p.name) })} <span id="bootpct">${pct}%</span></h2>
     <div class="progress"><i id="bootbar" style="width:${pct}%"></i></div>
-    <p class="center small muted">처음 한 번만 받아요 (${fmtSize(p.size || 0)})</p><div class="spacer"></div>`);
+    <p class="center small muted">${tr('처음 한 번만 받아요 ({size})', { size: fmtSize(p.size || 0) })}</p><div class="spacer"></div>`);
 }
 
 /* ================= 세션 ================= */
@@ -1208,12 +2631,12 @@ function header(e = S.ex[S.i]) {
   const label = e && modeLabel(e.mode);
   return `
     <div class="topbar">
-      <button class="btn-icon" id="quit" aria-label="그만하기">✕</button>
+      <button class="btn-icon" id="quit" aria-label="${tr('그만하기')}">✕</button>
       <div class="grow progress"><i style="width:${pct}%"></i></div>
       ${S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
-      ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="앞에서 본 단어 다시 보기">📖</button>` : ''}
+      ${seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="${tr('앞에서 본 단어 다시 보기')}">📖</button>` : ''}
     </div>
-    ${label ? `<span class="mode-tag">${e.mixed ? '🔁 복습 · ' : ''}${esc(label)}</span>` : ''}`;
+    ${label ? `<span class="mode-tag">${e.mixed ? `🔁 ${tr('복습')} · ` : ''}${esc(label)}</span>` : ''}`;
 }
 // 이번 세션에서 앞서 나온 단어들 (지금 문제의 단어는 답이 보이지 않게 뺍니다)
 function seenWords() {
@@ -1227,10 +2650,10 @@ function showSeen() {
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet seen-sheet">
-      <h2>앞에서 본 단어</h2>
-      <p class="small muted">눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.</p>
+      <h2>${tr('앞에서 본 단어')}</h2>
+      <p class="small muted">${tr('눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.')}</p>
       <div class="list">${ws.map(w => `<div class="list-item plain" role="button" tabindex="0" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></div>`).join('')}</div>
-      <button class="btn-block" id="seen-close">문제로 돌아가기</button>
+      <button class="btn-block" id="seen-close">${tr('문제로 돌아가기')}</button>
     </div>`;
   document.body.appendChild(sheet);
   sheet.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speak(b.dataset.say)));
@@ -1241,7 +2664,7 @@ function showSeen() {
 function bindQuit() {
   on('#peek', 'click', showSeen);
   on('#quit', 'click', () => {
-    if (S.i === 0 || confirm('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?')) { S = null; home(); }
+    if (S.i === 0 || confirm(tr('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?'))) { S = null; home(); }
   });
 }
 function step() {
@@ -1257,8 +2680,8 @@ function wordBlock(w, withExample = true) {
     ${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}
     <div class="meaning">${esc(w.meaning)}</div>
     <div class="row center-row">
-      <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 단어</button>
-      ${withExample ? `<button class="btn-icon speak" data-say-ex="1" data-say="${esc(w.ex)}">🔊 예문</button>` : ''}
+      <button class="btn-icon speak" data-say="${esc(w.word)}">🔊 ${tr('단어')}</button>
+      ${withExample ? `<button class="btn-icon speak" data-say-ex="1" data-say="${esc(w.ex)}">🔊 ${tr('예문')}</button>` : ''}
     </div>
     ${withExample ? exampleBox(w, 0) : ''}`;
 }
@@ -1270,8 +2693,8 @@ function exampleBox(w, i) {
       <span class="zh">${glossSentence(e.zh, w)}</span>
       ${e.py ? `<span class="muted small">${esc(e.py)}</span>` : ''}<span>${esc(e.ko)}</span>
       <div class="row ex-nav">
-        <span class="hint left grow">단어를 누르면 뜻이 보여요</span>
-        ${list.length > 1 ? `<button class="btn-icon ex-prev" ${i ? '' : 'disabled'} aria-label="이전 예문">‹</button><span class="small muted">예문 ${i + 1}/${list.length}</span><button class="btn-icon ex-next" ${i < list.length - 1 ? '' : 'disabled'} aria-label="다음 예문">›</button>` : ''}
+        <span class="hint left grow">${tr('단어를 누르면 뜻이 보여요')}</span>
+        ${list.length > 1 ? `<button class="btn-icon ex-prev" ${i ? '' : 'disabled'} aria-label="${tr('이전 예문')}">‹</button><span class="small muted">${tr('예문')} ${i + 1}/${list.length}</span><button class="btn-icon ex-next" ${i < list.length - 1 ? '' : 'disabled'} aria-label="${tr('다음 예문')}">›</button>` : ''}
       </div>
     </div>`;
 }
@@ -1298,14 +2721,14 @@ function showIntro(e, pos) {
   const w = list[pos], back = pos < last;
   render(`
     ${header()}
-    <p class="tag">${back ? `📖 앞에서 본 단어 (${pos + 1}/${list.length})` : '✨ 새 단어'}</p>
+    <p class="tag">${back ? `📖 ${tr('앞에서 본 단어')} (${pos + 1}/${list.length})` : `✨ ${tr('새 단어')}`}</p>
     <section class="card word-card ${back ? '' : 'pop'}">${wordBlock(w)}</section>
     <div class="row intro-nav">
-      <button class="btn-ghost" id="prev" ${pos > 0 ? '' : 'disabled'}>‹ 이전 단어</button>
-      ${back ? `<button class="btn-ghost" id="fwd">다음 단어 ›</button>` : ''}
+      <button class="btn-ghost" id="prev" ${pos > 0 ? '' : 'disabled'}>‹ ${tr('이전 단어')}</button>
+      ${back ? `<button class="btn-ghost" id="fwd">${tr('다음 단어')} ›</button>` : ''}
     </div>
     <div class="spacer"></div>
-    <button class="btn-block" id="next">${back ? '지금 단어로 돌아가기' : '알겠어요'}</button>
+    <button class="btn-block" id="next">${back ? tr('지금 단어로 돌아가기') : tr('알겠어요')}</button>
   `);
   bindQuit(); bindSpeak();
   if (state.settings.autoSpeak) setTimeout(() => speak(w.word), 200);
@@ -1318,22 +2741,22 @@ function showChoice(e) {
   const w = e.w;
   const audio = (text, big = true) => big
     ? `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`
-    : `<div class="row center-row"><button class="btn-icon speak" id="play">🔊 듣기</button><button class="btn-icon speak" id="slow">🐢 천천히</button></div>`;
+    : `<div class="row center-row"><button class="btn-icon speak" id="play">🔊 ${tr('듣기')}</button><button class="btn-icon speak" id="slow">🐢 ${tr('천천히')}</button></div>`;
   const prompts = {
-    meaning: `<p class="q">무슨 뜻일까요?</p><div class="hanzi">${esc(w.word)}</div><button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊</button>`,
-    word: `<p class="q">${esc(lang.name)}로 뭘까요?</p><div class="meaning big">${esc(w.meaning)}</div>`,
-    listen: `<p class="q">듣고 맞는 단어를 고르세요</p>${audio()}`,
-    listenMeaning: `<p class="q">듣고 뜻을 고르세요</p>${audio()}`,
-    tone: `<p class="q">성조가 맞는 발음을 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
-    toneNumber: `<p class="q">몇 성일까요? 잘 듣고 고르세요</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
-    pinyinWord: `<p class="q">${lang.script === 'hanzi' ? '이 발음의 한자는?' : '이렇게 읽는 단어는?'}</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
-    wordPinyin: `<p class="q">어떻게 읽을까요?</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
-    truefalse: `<p class="q">뜻이 맞을까요?</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
-    contextMeaning: `<p class="q">표시한 단어는 무슨 뜻일까요?</p><div class="cloze zh">${markWord(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
-    cloze: `<p class="q">빈칸에 들어갈 단어는?</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
-    sentenceMeaning: `<p class="q">이 문장은 무슨 뜻일까요?</p><div class="cloze zh">${glossSentence(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
-    listenSentence: `<p class="q">문장을 듣고 뜻을 고르세요</p>${audio()}`,
-    koSentence: `<p class="q">${esc(lang.name)}로 맞게 옮긴 문장은?</p><div class="meaning big">${esc(w.exMeaning)}</div>`,
+    meaning: `<p class="q">${tr('무슨 뜻일까요?')}</p><div class="hanzi">${esc(w.word)}</div><button class="btn-icon speak center-self" data-say="${esc(w.word)}">🔊</button>`,
+    word: `<p class="q">${tr('{L}로 뭘까요?', { L: esc(lang.name) })}</p><div class="meaning big">${esc(w.meaning)}</div>`,
+    listen: `<p class="q">${tr('듣고 맞는 단어를 고르세요')}</p>${audio()}`,
+    listenMeaning: `<p class="q">${tr('듣고 뜻을 고르세요')}</p>${audio()}`,
+    tone: `<p class="q">${tr('성조가 맞는 발음을 고르세요')}</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    toneNumber: `<p class="q">${tr('몇 성일까요? 잘 듣고 고르세요')}</p><div class="hanzi">${esc(w.word)}</div>${audio(w.word, false)}`,
+    pinyinWord: `<p class="q">${tr(lang.script === 'hanzi' ? '이 발음의 한자는?' : '이렇게 읽는 단어는?')}</p><div class="pinyin big-py">${esc(w.reading)}</div>`,
+    wordPinyin: `<p class="q">${tr('어떻게 읽을까요?')}</p><div class="meaning big">${esc(w.meaning)}</div><div class="hanzi md">${esc(w.word)}</div>`,
+    truefalse: `<p class="q">${tr('뜻이 맞을까요?')}</p><div class="hanzi">${esc(w.word)}</div><div class="meaning big">= ${esc(e.shown)}</div>`,
+    contextMeaning: `<p class="q">${tr('표시한 단어는 무슨 뜻일까요?')}</p><div class="cloze zh">${markWord(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
+    cloze: `<p class="q">${tr('빈칸에 들어갈 단어는?')}</p><div class="cloze zh">${esc(e.sentence)}</div><p class="center muted">${esc(w.exMeaning)}</p>`,
+    sentenceMeaning: `<p class="q">${tr('이 문장은 무슨 뜻일까요?')}</p><div class="cloze zh">${glossSentence(w.ex, w)}</div><button class="btn-icon speak center-self" data-say="${esc(w.ex)}">🔊</button>`,
+    listenSentence: `<p class="q">${tr('문장을 듣고 뜻을 고르세요')}</p>${audio()}`,
+    koSentence: `<p class="q">${tr('{L}로 맞게 옮긴 문장은?', { L: esc(lang.name) })}</p><div class="meaning big">${esc(w.exMeaning)}</div>`,
   };
   const sentenceAudio = e.mode === 'listenSentence';
   const sayText = sentenceAudio ? w.ex : w.word;
@@ -1359,7 +2782,7 @@ function showChoice(e) {
     if (!ok) btn.classList.add('wrong');
     const sentence = ['cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
     let note = '';
-    if (e.mode === 'toneNumber') note = `성조: ${toneLabel(e.answer)}`;
+    if (e.mode === 'toneNumber') note = `${tr('성조')}: ${toneLabel(e.answer)}`;
     if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}: ${w.meaning}`;
     result(ok, w, { sentence, note });
   });
@@ -1369,7 +2792,7 @@ function showMatch(e) {
   const left = shuffle(e.words), right = shuffle(e.words);
   render(`
     ${header()}
-    <p class="q">짝을 맞춰 보세요</p>
+    <p class="q">${tr('짝을 맞춰 보세요')}</p>
     <div class="match">
       <div class="col">${left.map(w => `<button class="option zh" data-side="l" data-id="${esc(w.id)}">${esc(w.word)}</button>`).join('')}</div>
       <div class="col">${right.map(w => `<button class="option" data-side="r" data-id="${esc(w.id)}">${esc(w.meaning)}</button>`).join('')}</div>
@@ -1408,7 +2831,7 @@ function showBuild(e) {
   const w = e.w;
   render(`
     ${header()}
-    <p class="q">${e.listen ? '듣고 문장을 만들어 보세요' : `${esc(lang.name)}로 옮겨 보세요`}</p>
+    <p class="q">${e.listen ? tr('듣고 문장을 만들어 보세요') : tr('{L}로 옮겨 보세요', { L: esc(lang.name) })}</p>
     <section class="card build-prompt">
       ${e.listen
         ? `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`
@@ -1417,7 +2840,7 @@ function showBuild(e) {
     <div class="answer-line" id="line"></div>
     <div class="bank" id="bank">${e.tiles.map((t, i) => `<button class="tile zh" data-i="${i}">${esc(t)}</button>`).join('')}</div>
     <div class="spacer"></div>
-    <button class="btn-block" id="check" disabled>확인</button>
+    <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
   bindQuit();
   if (e.listen) {
@@ -1457,18 +2880,18 @@ function showType(e) {
   const prompt = {
     type: `<div class="hanzi">${esc(w.word)}</div><div class="meaning">${esc(w.meaning)}</div>`,
     dictation: `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`,
-    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${[...(ty === 'kana' ? w.reading : w.word)].length}글자)`}</p>`,
+    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${tr('{n}글자', { n: [...(ty === 'kana' ? w.reading : w.word)].length })})`}</p>`,
   }[e.mode];
   const q = {
-    type: ty === 'pinyin' ? '병음을 입력해 보세요' : '어떻게 읽는지 히라가나로 써 보세요',
-    dictation: ty === 'spelling' ? '듣고 받아쓰세요' : `듣고 ${R}로 받아쓰세요`,
-    koType: ty === 'spelling' ? `${esc(lang.name)}로 써 보세요` : `${esc(lang.name)}로 어떻게 말할까요? ${R}로 써 보세요`,
+    type: tr(ty === 'pinyin' ? '병음을 입력해 보세요' : '어떻게 읽는지 히라가나로 써 보세요'),
+    dictation: ty === 'spelling' ? tr('듣고 받아쓰세요') : tr('듣고 {R}로 받아쓰세요', { R }),
+    koType: ty === 'spelling' ? tr('{L}로 써 보세요', { L: esc(lang.name) }) : tr('{L}로 어떻게 말할까요? {R}로 써 보세요', { L: esc(lang.name), R }),
   }[e.mode];
-  const placeholder = { pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요' }[ty];
+  const placeholder = tr({ pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요' }[ty]);
   const hint = {
-    pinyin: '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.',
-    kana: '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -',
-    spelling: lang.to === 'de' ? 'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.' : lang.to === 'en' ? '대소문자는 상관없어요.' : '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.',
+    pinyin: tr('성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.'),
+    kana: tr('로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -'),
+    spelling: tr(lang.to === 'de' ? 'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.' : lang.to === 'en' ? '대소문자는 상관없어요.' : '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.'),
   }[ty];
   render(`
     ${header()}
@@ -1476,9 +2899,9 @@ function showType(e) {
     <section class="card word-card">${prompt}</section>
     <input class="type-input ${ty === 'kana' ? 'zh' : ''}" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="${esc(placeholder)}">
     <p class="hint">${esc(hint)}</p>
-    <div class="row center-row"><button class="btn-icon" id="idk">모르겠어요</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
-    <button class="btn-block" id="check" disabled>확인</button>
+    <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
   bindQuit();
   if (e.mode === 'dictation') {
@@ -1539,17 +2962,17 @@ function showSpeak(e) {
   const target = sent ? stripPunct(w.ex).replace(/\s/g, '') : w.word;
   render(`
     ${header()}
-    <p class="q">${sent ? '문장을 듣고 따라 말해 보세요' : '소리 내어 말해 보세요'}</p>
+    <p class="q">${tr(sent ? '문장을 듣고 따라 말해 보세요' : '소리 내어 말해 보세요')}</p>
     <section class="card word-card">
       ${sent
         ? `<div class="cloze zh">${esc(w.ex)}</div><div class="pinyin">${esc(w.exReading)}</div><div class="meaning">${esc(w.exMeaning)}</div>`
         : `<div class="hanzi">${esc(w.word)}</div>${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}<div class="meaning">${esc(w.meaning)}</div>`}
-      <button class="btn-icon speak center-self" data-say="${esc(sent ? w.ex : w.word)}">🔊 먼저 듣기</button>
+      <button class="btn-icon speak center-self" data-say="${esc(sent ? w.ex : w.word)}">🔊 ${tr('먼저 듣기')}</button>
     </section>
     <div class="row center-row"><button class="mic" id="mic">🎤</button></div>
-    <p class="hint" id="heard">버튼을 누르고 말하세요</p>
+    <p class="hint" id="heard">${tr('버튼을 누르고 말하세요')}</p>
     <div class="spacer"></div>
-    <button class="btn-ghost btn-block" id="skip">지금은 말할 수 없어요</button>
+    <button class="btn-ghost btn-block" id="skip">${tr('지금은 말할 수 없어요')}</button>
   `);
   bindQuit(); bindSpeak();
   const heard = document.getElementById('heard'), mic = document.getElementById('mic');
@@ -1559,22 +2982,22 @@ function showSpeak(e) {
     if (done) return; done = true;
     stopListening();
     mic.disabled = true; document.getElementById('skip').remove();
-    result(ok, w, { sentence: sent, note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
+    result(ok, w, { sentence: sent, note: ok ? '' : tr('괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.') });
   };
   if (sent) autoSay(w.ex, 0.8);
   mic.addEventListener('click', async () => {
     if (done || busy) return;
     busy = true;
     try {
-      const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = '듣고 있어요…'; });
+      const raw = await listenOnce(() => { mic.classList.add('on'); heard.textContent = tr('듣고 있어요…'); });
       const ok = heardRight(raw, w, sent, target, sameSound);
-      heard.textContent = `들린 말: ${raw[0] || '(없음)'}`;
+      heard.textContent = `${tr('들린 말')}: ${raw[0] || tr('(없음)')}`;
       tries++;
       if (ok) finishSpeak(true);
       else if (tries >= 2) finishSpeak(false);
-      else { heard.textContent += ' · 한 번 더 해 볼까요?'; sfx('bad'); }
+      else { heard.textContent += ` · ${tr('한 번 더 해 볼까요?')}`; sfx('bad'); }
     } catch (er) {
-      heard.textContent = er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.';
+      heard.textContent = tr(er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.');
     } finally { busy = false; mic.classList.remove('on'); }
   });
   // 건너뛰기는 틀린 것으로 치지 않아요
@@ -1599,14 +3022,14 @@ function showWrite(e) {
   let ci = 0, mistakes = 0;
   render(`
     ${header()}
-    <p class="q">획순대로 써 보세요</p>
+    <p class="q">${tr('획순대로 써 보세요')}</p>
     <section class="card word-card">
       ${showReading(w) ? `<div class="pinyin">${esc(w.reading)}</div>` : ''}
       <div class="meaning">${esc(w.meaning)}</div>
       <div class="row center-row" id="pads">${chars.map((c, i) => `<div class="pad ${i === 0 ? 'on' : ''}" id="pad${i}"></div>`).join('')}</div>
-      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ 획순 보기</button><button class="btn-icon speak" id="bigw">${state.settings.bigWrite ? '🔎 작게' : '🔍 크게'}</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
+      <div class="row center-row"><button class="btn-icon speak" id="demo">▶ ${tr('획순 보기')}</button><button class="btn-icon speak" id="bigw">${state.settings.bigWrite ? `🔎 ${tr('작게')}` : `🔍 ${tr('크게')}`}</button><button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></div>
     </section>
-    <p class="hint" id="whint">칸 안에 손가락으로 한 획씩 그어 보세요</p>
+    <p class="hint" id="whint">${tr('칸 안에 손가락으로 한 획씩 그어 보세요')}</p>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
@@ -1630,7 +3053,7 @@ function showWrite(e) {
       el.classList.toggle('hidden', big && i !== ci);
       wr.updateDimensions({ width: sz, height: sz, padding: big ? 10 : 6 });
     });
-    document.getElementById('bigw').textContent = big ? '🔎 작게' : '🔍 크게';
+    document.getElementById('bigw').textContent = big ? `🔎 ${tr('작게')}` : `🔍 ${tr('크게')}`;
     $app.querySelector('.word-card').classList.toggle('write-big', big);
   };
   on('#bigw', 'click', () => { state.settings.bigWrite = !state.settings.bigWrite; save(); layout(); });
@@ -1643,7 +3066,7 @@ function showWrite(e) {
         document.getElementById(`pad${ci}`).classList.remove('on');
         ci++;
         if (ci < chars.length) { document.getElementById(`pad${ci}`).classList.add('on'); layout(); startQuiz(); }
-        else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : '획순을 한 번 더 보고 다시 써 보세요.' }); }
+        else { const ok = mistakes <= 2 * chars.length; result(ok, w, { note: ok ? '' : tr('획순을 한 번 더 보고 다시 써 보세요.') }); }
       },
     });
   };
@@ -1665,21 +3088,21 @@ function result(ok, w, opt = {}) {
   // 맞혔든 틀렸든 정답의 발음을 한 번 더 들려줍니다
   const said = opt.sentence ? w.ex : w.word;
   if (state.settings.autoSpeak) speak(said);
-  const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'];
+  const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'].map(x => tr(x));
   const auto = ok && state.settings.autoNext !== false;
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
     <div class="result-inner">
-      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${S.combo}연속!` : ''}` : '❌ 정답은'}</p>
+      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `❌ ${tr('정답은')}`}</p>
       ${opt.sentence
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
            <p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`
         : `<p class="result-head"><span class="zh result-zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
-      ${ok ? '' : '<p class="small">이 단어는 조금 뒤에 한 번 더 나와요.</p>'}
-      <button class="btn-block" id="cont">계속${auto ? '<i class="auto-bar"></i>' : ''}</button>
+      ${ok ? '' : `<p class="small">${tr('이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
+      <button class="btn-block" id="cont">${tr('계속')}${auto ? '<i class="auto-bar"></i>' : ''}</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
@@ -1731,20 +3154,20 @@ function finish() {
     <div class="spacer"></div>
     <div class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div>
     <div class="big-emoji pop">${stars === 3 ? '🏆' : stars === 2 ? '🎉' : '💪'}</div>
-    <h1 class="center">${s.kind === 'lesson' ? '레슨 완료!' : s.kind === 'review' ? '복습 완료!' : '연습 완료!'}</h1>
+    <h1 class="center">${tr(s.kind === 'lesson' ? '레슨 완료!' : s.kind === 'review' ? '복습 완료!' : '연습 완료!')}</h1>
     ${s.kind === 'lesson' ? `<p class="center stars big-stars">${'★'.repeat(stars)}${'☆'.repeat(3 - stars)}</p>` : ''}
     <section class="stats">
       <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
-      <div class="card stat"><b>${Math.round(acc * 100)}%</b><span>정답률</span></div>
-      <div class="card stat"><b>${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}</b><span>걸린 시간</span></div>
+      <div class="card stat"><b>${Math.round(acc * 100)}%</b><span>${tr('정답률')}</span></div>
+      <div class="card stat"><b>${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}</b><span>${tr('걸린 시간')}</span></div>
     </section>
-    ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${state.streak.count}일 연속 학습!</b><p class="small muted">내일도 한입만 하면 이어져요</p></section>` : ''}
-    ${goalHit ? `<section class="card center pop"><b>⚡ 오늘 목표 달성!</b></section>` : ''}
-    ${s.missed.size ? `<section class="card"><h2>헷갈린 단어</h2><div class="list">
+    ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b><p class="small muted">${tr('내일도 한입만 하면 이어져요')}</p></section>` : ''}
+    ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
+    ${s.missed.size ? `<section class="card"><h2>${tr('헷갈린 단어')}</h2><div class="list">
       ${[...s.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
-    </div><p class="small muted">이 단어들은 내일 복습에 나와요.</p></section>` : ''}
+    </div><p class="small muted">${tr('이 단어들은 내일 복습에 나와요.')}</p></section>` : ''}
     <div class="spacer"></div>
-    <button class="btn-block" id="home">계속하기</button>
+    <button class="btn-block" id="home">${tr('계속하기')}</button>
   `);
   bindSpeak();
   on('#home', 'click', home);
@@ -1790,8 +3213,8 @@ function speedStep() {
   }[e.mode];
   render(`
     <div class="topbar">
-      <button class="btn-icon" id="sq-quit" aria-label="그만하기">✕</button>
-      <div class="grow sq-score"><b>${SQ.score}</b> 점 ${SQ.combo >= 3 ? `<span class="combo">🔥${SQ.combo}</span>` : ''}</div>
+      <button class="btn-icon" id="sq-quit" aria-label="${tr('그만하기')}">✕</button>
+      <div class="grow sq-score"><b>${SQ.score}</b> ${tr('점')} ${SQ.combo >= 3 ? `<span class="combo">🔥${SQ.combo}</span>` : ''}</div>
       <div class="sq-clock" style="--p:${Math.max(0, (SQ.end - Date.now()) / 1000 / SPEED_SECONDS)}"><span id="sq-time">${Math.max(0, Math.ceil((SQ.end - Date.now()) / 1000))}</span></div>
     </div>
     <span class="mode-tag">${esc(modeLabel(e.mode))}</span>
@@ -1838,18 +3261,18 @@ function speedEnd() {
   render(`
     <div class="spacer"></div>
     <div class="big-emoji pop">${record ? '🏆' : '⏱️'}</div>
-    <h1 class="center">${record ? '최고 기록!' : '시간 끝!'}</h1>
+    <h1 class="center">${tr(record ? '최고 기록!' : '시간 끝!')}</h1>
     <section class="stats">
       <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
-      <div class="card stat"><b>${q.score}</b><span>맞힌 수</span></div>
-      <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>최고 기록</span></div>
+      <div class="card stat"><b>${q.score}</b><span>${tr('맞힌 수')}</span></div>
+      <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>${tr('최고 기록')}</span></div>
     </section>
-    ${q.missed.size ? `<section class="card"><h2>틀린 단어</h2><div class="list">
+    ${q.missed.size ? `<section class="card"><h2>${tr('틀린 단어')}</h2><div class="list">
       ${[...q.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div></section>` : ''}
     <div class="spacer"></div>
-    <button class="btn-block" id="again">한 판 더</button>
-    <button class="btn-block btn-ghost" id="home">그만하기</button>
+    <button class="btn-block" id="again">${tr('한 판 더')}</button>
+    <button class="btn-block btn-ghost" id="home">${tr('그만하기')}</button>
   `);
   bindSpeak();
   on('#again', 'click', startSpeed);
@@ -1863,18 +3286,18 @@ function wordList() {
   const p = L().words, t = dayKey();
   const badge = w => {
     const c = p[w.id];
-    if (!c) return '<span class="badge">아직</span>';
+    if (!c) return `<span class="badge">${tr('아직')}</span>`;
     const r = Math.round(recall(c, t) * 100);
-    if (c.s >= KNOWN_STABILITY) return `<span class="badge known">외움 ${r}%</span>`;
-    return `<span class="badge learning">기억 ${r}%</span>`;
+    if (c.s >= KNOWN_STABILITY) return `<span class="badge known">${tr('외움')} ${r}%</span>`;
+    return `<span class="badge learning">${tr('기억')} ${r}%</span>`;
   };
   const levels = [...new Set(units.map(u => u.level))];
   const shown = units.filter(u => wordFilter === 'all' || u.level === wordFilter);
   render(`
     ${topStats()}
-    <h1>단어장</h1>
-    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? '전체' : esc(l)}</button>`).join('')}</div>
-    <p class="small muted">기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.</p>
+    <h1>${tr('단어장')}</h1>
+    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? tr('전체') : esc(l)}</button>`).join('')}</div>
+    <p class="small muted">${tr('기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.')}</p>
     ${shown.map(u => `
       <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
       <div class="list">${u.words.map(w => `
@@ -1901,10 +3324,10 @@ function showUpdatedPopup() {
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `<div class="sheet updated-sheet">
       <div class="center big-emoji">🎉</div>
-      <h2 class="center">업데이트 완료!</h2>
+      <h2 class="center">${tr('업데이트 완료!')}</h2>
       <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
-      ${notes.length ? `<ul class="changes">${notes.map(([v, t]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(t)}</li>`).join('')}</ul>` : ''}
-      <button class="btn-block" id="upd-ok">확인</button>
+      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es })[uiLang] || en || t)}</li>`).join('')}</ul>` : ''}
+      <button class="btn-block" id="upd-ok">${tr('알겠어요')}</button>
     </div>`;
   document.body.appendChild(sheet);
   const close = () => sheet.remove();
@@ -1915,7 +3338,7 @@ function showWordSheet(w) {
   speak(w.word);
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
-  sheet.innerHTML = `<div class="sheet word-sheet">${wordBlock(w)}<button class="btn-block" id="ws-close">닫기</button></div>`;
+  sheet.innerHTML = `<div class="sheet word-sheet">${wordBlock(w)}<button class="btn-block" id="ws-close">${tr('닫기')}</button></div>`;
   document.body.appendChild(sheet);
   bindSpeak(sheet);
   const close = () => sheet.remove();
@@ -1929,34 +3352,34 @@ function profile() {
   const p = L().words, learned = Object.keys(p).length, known = Object.values(p).filter(c => c.s >= KNOWN_STABILITY).length;
   const days = Array.from({ length: 7 }, (_, i) => addDays(dayKey(), i - 6));
   const max = Math.max(state.settings.dailyGoal, ...days.map(d => state.xp.days[d] || 0));
-  const wd = ['일', '월', '화', '수', '목', '금', '토'];
+  const wd = ['일', '월', '화', '수', '목', '금', '토'].map(x => tr(x));
   const level = Math.floor(Math.sqrt(state.xp.total / 25)) + 1;
   const nextAt = 25 * level * level, prevAt = 25 * (level - 1) * (level - 1);
   const t = dayKey();
   const avgR = learned ? Math.round(Object.values(p).reduce((a, c) => a + recall(c, t), 0) / learned * 100) : 0;
   render(`
     ${topStats()}
-    <h1>기록</h1>
+    <h1>${tr('기록')}</h1>
     <section class="card level">
-      <div class="row spread"><b>레벨 ${level}</b><span class="small muted">${state.xp.total} / ${nextAt} XP</span></div>
+      <div class="row spread"><b>${tr('레벨 {n}', { n: level })}</b><span class="small muted">${state.xp.total} / ${nextAt} XP</span></div>
       <div class="progress"><i style="width:${Math.round((state.xp.total - prevAt) / (nextAt - prevAt) * 100)}%"></i></div>
     </section>
     <section class="stats">
-      <div class="card stat"><b>🔥 ${currentStreak()}</b><span>연속 (최고 ${state.streak.best || 0})</span></div>
-      <div class="card stat"><b>${learned}</b><span>배운 단어 / ${words.length}</span></div>
-      <div class="card stat"><b>${known}</b><span>외운 단어</span></div>
+      <div class="card stat"><b>🔥 ${currentStreak()}</b><span>${tr('연속 (최고 {n})', { n: state.streak.best || 0 })}</span></div>
+      <div class="card stat"><b>${learned}</b><span>${tr('배운 단어')} / ${words.length}</span></div>
+      <div class="card stat"><b>${known}</b><span>${tr('외운 단어')}</span></div>
     </section>
-    <section class="card"><div class="row spread"><b>지금 기억하고 있을 확률</b><b>${avgR}%</b></div>
-      <p class="small muted">배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.</p></section>
+    <section class="card"><div class="row spread"><b>${tr('지금 기억하고 있을 확률')}</b><b>${avgR}%</b></div>
+      <p class="small muted">${tr('배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.')}</p></section>
     <section class="card">
-      <h2>이번 주 XP</h2>
+      <h2>${tr('이번 주 XP')}</h2>
       <div class="chart">${days.map(d => {
         const v = state.xp.days[d] || 0, [y, m, dd] = d.split('-').map(Number);
         return `<div class="bar-col"><span class="small">${v || ''}</span><div class="bar ${v >= state.settings.dailyGoal ? 'hit' : ''}" style="height:${Math.round(v / max * 100)}%"></div><span class="small muted">${wd[new Date(y, m - 1, dd).getDay()]}</span></div>`;
       }).join('')}</div>
     </section>
-    <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 배운 단어로 자유 연습 (+5 XP)</button>
-    <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ 60초 스피드 퀴즈 ${L().speedBest ? `(최고 ${L().speedBest}점)` : learned < SPEED_MIN_WORDS ? `(단어 ${SPEED_MIN_WORDS}개부터)` : ''}</button>
+    <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 ${tr('배운 단어로 자유 연습 (+5 XP)')}</button>
+    <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ ${tr('60초 스피드 퀴즈')} ${L().speedBest ? `(${tr('최고 {n}점', { n: L().speedBest })})` : learned < SPEED_MIN_WORDS ? `(${tr('단어 {n}개부터', { n: SPEED_MIN_WORDS })})` : ''}</button>
     ${navBar()}
   `);
   bindNav();
@@ -1970,40 +3393,43 @@ function settings() {
   const st = state.settings;
   const seg = (attr, items, cur) => `<div class="seg">${items.map(([v, label]) => `<button data-${attr}="${v}" class="${String(v) === String(cur) ? 'on' : ''}">${label}</button>`).join('')}</div>`;
   render(`
-    <h1>설정</h1>
-    <section class="card stack"><h2>배울 언어</h2>
-      <p class="small muted">한국어로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.</p>
-      <div class="list packs">${languages.map(packRow).join('')}</div></section>
-    <section class="card stack"><h2>하루 목표</h2>
-      ${seg('goal', [[10, '가볍게 10'], [20, '보통 20'], [30, '열심히 30'], [50, '집중 50']], st.dailyGoal)}
-      <p class="small muted">레슨 하나에 10~15 XP예요.</p></section>
-    <section class="card stack"><h2>소리</h2>
-      <div class="row spread"><span>효과음</span>${seg('sound', [[1, '켜기'], [0, '끄기']], st.sound ? 1 : 0)}</div>
-      <div class="row spread"><span>자동 발음</span>${seg('auto', [[1, '켜기'], [0, '끄기']], st.autoSpeak ? 1 : 0)}</div>
-      <div class="row spread"><span>맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기</span>${seg('autonext', [[1, '켜기'], [0, '끄기']], st.autoNext !== false ? 1 : 0)}</div>
-      <div class="row spread"><span>말하기 문제</span>${seg('speaking', [[1, '켜기'], [0, '끄기']], st.speaking ? 1 : 0)}</div>
-      ${hasListen() ? '' : '<p class="small muted">이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.</p>'}
-      ${!lang ? '' : canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 발음 테스트 (${esc(lang.hello)}) · 목소리 ${voices.length}개</button>` : '<p class="small muted">이 브라우저는 음성 읽기를 지원하지 않아요.</p>'}
-      ${lang && canSpeak() && !voices.length ? `<p class="small muted">${esc(lang.name)} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 ${esc(lang.name)} 음성을 받아 주세요.</p>` : ''}
+    <h1>${tr('설정')}</h1>
+    <section class="card stack"><h2>${tr('내가 쓰는 언어')}</h2>
+      <div class="row spread"><span>${nativeById(st.native || 'ko').flag} ${esc(nativeById(st.native || 'ko').name)}</span><button class="btn-small ghost" id="change-native">${tr('바꾸기')}</button></div></section>
+    <section class="card stack"><h2>${tr('배울 언어')}</h2>
+      <p class="small muted">${tr('{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.', { L: esc(nativeById(st.native || 'ko').name) })}</p>
+      ${languages.length ? `<div class="list packs">${languages.map(packRow).join('')}</div>` : `<p class="small muted">${tr('이 언어로 배우는 과정은 아직 준비 중이에요.')}</p>`}</section>
+    <section class="card stack"><h2>${tr('하루 목표')}</h2>
+      ${seg('goal', [[10, tr('가볍게 10')], [20, tr('보통 20')], [30, tr('열심히 30')], [50, tr('집중 50')]], st.dailyGoal)}
+      <p class="small muted">${tr('레슨 하나에 10~15 XP예요.')}</p></section>
+    <section class="card stack"><h2>${tr('소리')}</h2>
+      <div class="row spread"><span>${tr('효과음')}</span>${seg('sound', [[1, tr('켜기')], [0, tr('끄기')]], st.sound ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('자동 발음')}</span>${seg('auto', [[1, tr('켜기')], [0, tr('끄기')]], st.autoSpeak ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기')}</span>${seg('autonext', [[1, tr('켜기')], [0, tr('끄기')]], st.autoNext !== false ? 1 : 0)}</div>
+      <div class="row spread"><span>${tr('말하기 문제')}</span>${seg('speaking', [[1, tr('켜기')], [0, tr('끄기')]], st.speaking ? 1 : 0)}</div>
+      ${hasListen() ? '' : `<p class="small muted">${tr('이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.')}</p>`}
+      ${!lang ? '' : canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 ${tr('발음 테스트')} (${esc(lang.hello)}) · ${tr('목소리 {n}개', { n: voices.length })}</button>` : `<p class="small muted">${tr('이 브라우저는 음성 읽기를 지원하지 않아요.')}</p>`}
+      ${lang && canSpeak() && !voices.length ? `<p class="small muted">${tr('{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.', { L: esc(lang.name) })}</p>` : ''}
     </section>
-    <section class="card stack"><h2>콘텐츠와 업데이트</h2>
-      <p class="small muted">단어와 언어는 오픈소스 저장소 <a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.</p>
-      <p class="small">${NATIVE ? `지금 쓰는 데이터: ${contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터'}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString('ko-KR')})` : ''}` : '웹 버전은 항상 GitHub Pages의 최신 내용이에요.'}</p>
-      <p class="small">앱 버전 v${APP_VERSION}${updateInfo ? ` · 최신 v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? `<br><span class="muted">앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v${esc(apkVer)}, 다시 설치할 필요 없어요)</span>` : ''}</p>
-      ${NATIVE ? '<p class="small muted">새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.</p>' : ''}
-      <button class="btn-ghost" id="checkupdate">🔄 지금 업데이트 확인</button>
+    <section class="card stack"><h2>${tr('콘텐츠와 업데이트')}</h2>
+      <p class="small muted">${tr('단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.', { link: `<a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>` })}</p>
+      <p class="small">${NATIVE ? `${tr('지금 쓰는 데이터')}: ${tr(contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터')}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString(uiLocale())})` : ''}` : tr('웹 버전은 항상 GitHub Pages의 최신 내용이에요.')}</p>
+      <p class="small">${tr('앱 버전')} v${APP_VERSION}${updateInfo ? ` · ${tr('최신')} v${esc(updateInfo.version)}` : ''}${apkVer && apkVer !== APP_VERSION ? `<br><span class="muted">${tr('앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)', { v: esc(apkVer) })}</span>` : ''}</p>
+      ${NATIVE ? `<p class="small muted">${tr('새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.')}</p>` : ''}
+      <button class="btn-ghost" id="checkupdate">🔄 ${tr('지금 업데이트 확인')}</button>
       <p class="small muted" id="updmsg"></p>
     </section>
-    <section class="card stack"><h2>기록 백업</h2>
-      <p class="small muted">학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.</p>
-      <div class="row"><button class="btn-ghost grow" id="export">내보내기</button><button class="btn-ghost grow" id="import">가져오기</button></div>
+    <section class="card stack"><h2>${tr('기록 백업')}</h2>
+      <p class="small muted">${tr('학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.')}</p>
+      <div class="row"><button class="btn-ghost grow" id="export">${tr('내보내기')}</button><button class="btn-ghost grow" id="import">${tr('가져오기')}</button></div>
       <input type="file" id="file" accept="application/json,.json" hidden></section>
-    <section class="card stack"><button class="btn-ghost danger" id="reset">학습 기록 초기화</button></section>
-    <p class="hint">하루한입 v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
+    <section class="card stack"><button class="btn-ghost danger" id="reset">${tr('학습 기록 초기화')}</button></section>
+    <p class="hint">${tr('하루한입')} v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
     ${navBar()}
   `);
   bindNav();
   bindPackRows(settings);
+  on('#change-native', 'click', nativePicker);
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
   on('[data-autonext]', 'click', e => { st.autoNext = e.currentTarget.dataset.autonext === '1'; save(); settings(); });
@@ -2013,18 +3439,18 @@ function settings() {
   on('[data-ext]', 'click', e => { e.preventDefault(); openExternal(e.currentTarget.href); });
   on('#checkupdate', 'click', async () => {
     const msg = document.getElementById('updmsg');
-    msg.textContent = '확인하는 중…';
+    msg.textContent = tr('확인하는 중…');
     try {
       await loadCatalog(true); await refreshPacks(); if (lang) await loadLanguage(false); pickVoices();
       const u = await checkAppUpdate(true);
-      msg.textContent = `단어 ${words.length}개를 ${contentInfo.source === 'github' || !NATIVE ? '최신으로 받았어요' : '불러왔어요(GitHub에 연결하지 못함)'}. ` + (u && u.newer ? (u.live ? `새 버전 v${u.version}을 받았어요(바뀐 파일 ${u.changed}개). 바로 적용할게요…` : `새 앱 버전 v${u.version}이 있어요. 이번엔 설치 파일이 필요해요.`) : '앱은 최신 버전이에요.');
+      msg.textContent = tr(contentInfo.source === 'github' || !NATIVE ? '단어 {n}개를 최신으로 받았어요.' : '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).', { n: words.length }) + ' ' + (u && u.newer ? (u.live ? tr('새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…', { v: u.version, n: u.changed }) : tr('새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.', { v: u.version })) : tr('앱은 최신 버전이에요.'));
       if (u && u.newer) setTimeout(() => (u.live ? applyLiveUpdate() : settings()), 1500);
-    } catch (er) { msg.textContent = '확인하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
+    } catch (er) { msg.textContent = tr('확인하지 못했어요. 인터넷 연결을 확인해 주세요.'); }
   });
   on('#export', 'click', exportData);
   on('#import', 'click', () => document.getElementById('file').click());
   on('#file', 'change', importData);
-  on('#reset', 'click', () => { if (confirm('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.')) { state = defaultState(); save(); home(); } });
+  on('#reset', 'click', () => { if (confirm(tr('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.'))) { state = defaultState(); save(); home(); } });
 }
 async function exportData() {
   const name = `daily-lang-backup-${dayKey()}.json`;
@@ -2041,18 +3467,18 @@ function importData(e) {
   f.text().then(t => {
     const d = JSON.parse(t);
     if (!d.langs || !d.settings) throw new Error('bad');
-    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); save(); alert('가져왔어요!'); home();
-  }).catch(() => alert('백업 파일을 읽지 못했어요.'));
+    localStorage.setItem(STORE_KEY, JSON.stringify(d)); state = load(); save(); alert(tr('가져왔어요!')); home();
+  }).catch(() => alert(tr('백업 파일을 읽지 못했어요.')));
 }
 
 /* ================= 시작 ================= */
 async function boot() {
   let ok = false;
   try { ok = await loadLanguage(false); }
-  catch (e) { render('<div class="spacer"></div><p class="center">언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p><div class="spacer"></div>'); return; }
+  catch (e) { render(`<div class="spacer"></div><p class="center">${tr('언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.')}</p><div class="spacer"></div>`); return; }
   save();
   pickVoices();
-  if (ok) home(); else coursePicker();
+  if (!state.settings.native) nativePicker(); else if (ok) home(); else coursePicker();
   showUpdatedPopup();
   // 화면은 바로 띄우고, 뒤에서 최신 언어팩 목록을 받아 바뀐 파일만 다시 받습니다
   const before = words.length;

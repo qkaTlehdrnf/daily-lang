@@ -1,0 +1,361 @@
+# A2 · ドイツ語 (ja) — scripts/build-pairs.mjs 가 packs/ko-de/a2.tsv + trans/de/ja/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 曜日 📅
+der Montag	/ˈmoːntaːk/	月曜日	Am Montag arbeite ich.		月曜日は仕事です。
+der Dienstag	/ˈdiːnstaːk/	火曜日	Am Dienstag habe ich Deutsch.		火曜日にドイツ語の授業があります。
+der Mittwoch	/ˈmɪtvɔx/	水曜日	Am Mittwoch gehe ich schwimmen.		水曜日に泳ぎに行きます。
+der Donnerstag	/ˈdɔnɐstaːk/	木曜日	Am Donnerstag treffe ich Anna.		木曜日にアンナに会います。
+der Freitag	/ˈfʁaɪ̯taːk/	金曜日	Am Freitag gehen wir aus.		金曜日は遊びに出かけます。
+der Samstag	/ˈzamstaːk/	土曜日	Am Samstag putze ich.		土曜日は掃除をします。
+der Sonntag	/ˈzɔntaːk/	日曜日	Am Sonntag schlafe ich lange.		日曜日は朝寝坊します。
+der Vormittag	/ˈfoːɐ̯mɪtaːk/	午前	Am Vormittag lerne ich.		午前中は勉強します。
+der Nachmittag	/ˈnaːxmɪtaːk/	午後	Am Nachmittag trinke ich Kaffee.		午後はコーヒーを飲みます。
+der Mittag	/ˈmɪtaːk/	正午、昼	Zu Mittag esse ich Suppe.		お昼にスープを食べます。
+## 月 🗓️
+der Januar	/ˈjanuaːɐ̯/	1月	Im Januar ist es kalt.		1月は寒いです。
+der Februar	/ˈfeːbʁuaːɐ̯/	2月	Der Februar ist kurz.		2月は短いです。
+der März	/mɛʁts/	3月	Im März beginnt der Frühling.		3月に春が始まります。
+der April	/aˈpʁɪl/	4月	Im April regnet es viel.		4月は雨が多いです。
+der Mai	/maɪ̯/	5月	Im Mai blühen die Blumen.		5月は花が咲きます。
+der Juni	/ˈjuːni/	6月	Im Juni ist es warm.		6月は暖かいです。
+der Juli	/ˈjuːli/	7月	Im Juli mache ich Urlaub.		7月に休暇をとります。
+der August	/aʊ̯ˈɡʊst/	8月	Im August fahren wir ans Meer.		8月に海に行きます。
+der September	/zɛpˈtɛmbɐ/	9月	Im September beginnt die Schule.		9月に学校が始まります。
+der Dezember	/deˈtsɛmbɐ/	12月	Weihnachten ist im Dezember.		クリスマスは12月です。
+## 色 🎨
+die Farbe	/ˈfaʁbə/	色	Was ist deine Lieblingsfarbe? Diese Farbe ist schön.		好きな色は何？この色きれいだね。
+rot	/ʁoːt/	赤い	Der Apfel ist rot.		りんごが赤いです。
+blau	/blaʊ̯/	青い	Der Himmel ist blau.		空が青いです。
+gelb	/ɡɛlp/	黄色い	Die Banane ist gelb.		バナナは黄色いです。
+grün	/ɡʁyːn/	緑の	Das Gras ist grün.		草が緑です。
+schwarz	/ʃvaʁts/	黒い	Die Katze ist schwarz.		猫が黒いです。
+weiß	/vaɪ̯s/	白い	Der Schnee ist weiß.		雪は白いです。
+grau	/ɡʁaʊ̯/	灰色の	Der Himmel ist grau.		空がどんよりしています。
+braun	/bʁaʊ̯n/	茶色の	Der Hund ist braun.		犬は茶色です。
+rosa	/ˈʁoːza/	ピンクの	Das Kleid ist rosa.		ワンピースはピンクです。
+## 服 👕
+die Kleidung	/ˈklaɪ̯dʊŋ/	服	Ich kaufe neue Kleidung.		新しい服を買います。
+das Hemd	/hɛmt/	シャツ	Das Hemd ist weiß.		シャツが白いです。
+die Hose	/ˈhoːzə/	ズボン	Die Hose ist zu lang.		ズボンが長すぎます。
+das Kleid	/klaɪ̯t/	ワンピース	Das Kleid ist schön.		ワンピースがきれいです。
+der Rock	/ʁɔk/	スカート	Der Rock ist kurz.		スカートが短いです。
+die Schuhe	/ˈʃuːə/	靴	Die Schuhe sind neu.		靴は新品です。
+der Hut	/huːt/	帽子	Der Hut ist schön.		帽子がすてきです。
+der Mantel	/ˈmantl̩/	コート	Nimm den Mantel mit.		コートを持っていって。
+der Pullover	/pʊˈloːvɐ/	セーター	Der Pullover ist weich.		セーターがやわらかいです。
+die Socken	/ˈzɔkn̩/	靴下	Wo sind meine Socken?		私の靴下どこ？
+## 家 🏠
+das Zimmer	/ˈtsɪmɐ/	部屋	Mein Zimmer ist klein.		私の部屋は小さいです。
+die Küche	/ˈkʏçə/	台所	Mama ist in der Küche.		ママは台所にいます。
+das Bad	/baːt/	浴室	Das Bad ist links.		浴室は左です。
+das Wohnzimmer	/ˈvoːnˌtsɪmɐ/	居間	Wir sehen im Wohnzimmer fern.		居間でテレビを見ます。
+die Tür	/tyːɐ̯/	ドア	Mach die Tür zu.		ドアを閉めて。
+das Fenster	/ˈfɛnstɐ/	窓	Mach das Fenster auf.		窓を開けて。
+der Tisch	/tɪʃ/	テーブル	Das Essen steht auf dem Tisch.		料理がテーブルの上にあります。
+der Stuhl	/ʃtuːl/	椅子	Nimm einen Stuhl.		椅子に座って。
+das Bett	/bɛt/	ベッド	Ich gehe ins Bett.		寝ます。
+der Garten	/ˈɡaʁtn̩/	庭	Im Garten sind Blumen.		庭に花があります。
+## 食べ物 2 🥨
+der Käse	/ˈkɛːzə/	チーズ	Ich esse gern Käse.		チーズが好きです。
+die Butter	/ˈbʊtɐ/	バター	Brot mit Butter.		バターを塗ったパン。
+das Ei	/aɪ̯/	卵	Ich esse ein Ei zum Frühstück.		朝ごはんに卵を一つ食べます。
+die Milch	/mɪlç/	牛乳	Ich trinke Milch.		牛乳を飲みます。
+der Zucker	/ˈtsʊkɐ/	砂糖	Möchtest du Zucker?		砂糖入れる？
+das Salz	/zalts/	塩	Gib mir das Salz.		塩を取って。
+das Hähnchen	/ˈhɛːnçən/	鶏肉	Heute gibt es Hähnchen.		今日は鶏肉です。
+das Gemüse	/ɡəˈmyːzə/	野菜	Iss dein Gemüse!		野菜を食べなさい！
+das Obst	/oːpst/	果物	Ich esse jeden Tag Obst.		毎日果物を食べます。
+die Suppe	/ˈzʊpə/	スープ	Die Suppe ist heiß.		スープが熱いです。
+## 食事 🍽️
+das Frühstück	/ˈfʁyːʃtʏk/	朝食	Das Frühstück ist fertig.		朝ごはんができました。
+das Mittagessen	/ˈmɪtaːkˌʔɛsn̩/	昼食	Das Mittagessen ist um zwölf.		昼ごはんは十二時です。
+das Abendessen	/ˈaːbn̩tˌʔɛsn̩/	夕食	Das Abendessen ist lecker.		夕食がおいしいです。
+lecker	/ˈlɛkɐ/	おいしい	Der Kuchen ist lecker.		ケーキがおいしいです。
+der Hunger	/ˈhʊŋɐ/	空腹	Ich habe Hunger.		おなかがすきました。
+der Durst	/dʊʁst/	のどの渇き	Ich habe Durst.		のどが渇きました。
+kochen	/ˈkɔxn̩/	料理する	Ich koche gern.		料理が好きです。
+die Mahlzeit	/ˈmaːlˌtsaɪ̯t/	食事	Guten Appetit! Die Mahlzeit ist fertig.		召し上がれ！食事ができました。
+die Rechnung	/ˈʁɛçnʊŋ/	勘定、請求書	Die Rechnung, bitte.		お会計をお願いします。
+der Kuchen	/ˈkuːxn̩/	ケーキ	Das ist mein Geburtstagskuchen. Der Kuchen ist süß.		私の誕生日ケーキです。ケーキは甘いです。
+## 動物 🐾
+der Hund	/hʊnt/	犬	Mein Hund heißt Max.		うちの犬の名前はマックスです。
+die Katze	/ˈkatsə/	猫	Die Katze schläft.		猫が寝ています。
+der Vogel	/ˈfoːɡl̩/	鳥	Der Vogel singt.		鳥が歌っています。
+das Pferd	/pfeːɐ̯t/	馬	Das Pferd läuft schnell.		馬が速く走ります。
+die Kuh	/kuː/	牛	Die Kuh gibt Milch.		牛は牛乳を出します。
+das Schwein	/ʃvaɪ̯n/	豚	Das Schwein ist rosa.		豚はピンク色です。
+der Hase	/ˈhaːzə/	うさぎ	Der Hase frisst eine Karotte.		うさぎがにんじんを食べています。
+die Maus	/maʊ̯s/	ねずみ	Die Katze fängt die Maus.		猫がねずみを捕まえます。
+das Tier	/tiːɐ̯/	動物	Was ist dein Lieblingstier? Das Tier hier ist süß.		好きな動物は何？この動物かわいいね。
+der Bär	/bɛːɐ̯/	くま	Der Bär ist groß.		くまは大きいです。
+## 自然 🌳
+der Baum	/baʊ̯m/	木	Der Baum ist sehr alt.		この木はとても古いです。
+die Blume	/ˈbluːmə/	花	Ich schenke dir eine Blume.		花を一輪あげる。
+der Berg	/bɛʁk/	山	Wir fahren in die Berge. Der Berg ist hoch.		山に行きます。山が高いです。
+das Meer	/meːɐ̯/	海	Ich schwimme gern im Meer.		海で泳ぐのが好きです。
+der Fluss	/flʊs/	川	Der Fluss ist kalt.		川の水が冷たいです。
+der See	/zeː/	湖	Der See ist groß.		湖が大きいです。
+der Strand	/ʃtʁant/	浜辺	Wir gehen an den Strand.		浜辺に行きます。
+der Himmel	/ˈhɪml̩/	空	Der Himmel ist klar.		空が晴れています。
+der Stern	/ʃtɛʁn/	星	Ich sehe einen Stern.		星が一つ見えます。
+der Mond	/moːnt/	月	Der Mond ist heute voll.		今日は満月です。
+## 町 🏙️
+die Straße	/ˈʃtʁaːsə/	通り	Ich wohne in dieser Straße.		この通りに住んでいます。
+die Brücke	/ˈbʁʏkə/	橋	Wir gehen über die Brücke.		橋を渡ります。
+der Park	/paʁk/	公園	Ich laufe im Park.		公園で走ります。
+die Bank	/baŋk/	銀行、ベンチ	Die Bank öffnet um neun.		銀行は九時に開きます。
+die Bibliothek	/biblioˈteːk/	図書館	Ich lerne in der Bibliothek.		図書館で勉強します。
+das Museum	/muˈzeːʊm/	博物館、美術館	Das Museum ist am Montag zu.		博物館は月曜日休みです。
+die Kirche	/ˈkɪʁçə/	教会	Die Kirche ist sehr alt.		教会はとても古いです。
+die Post	/pɔst/	郵便局	Ich gehe zur Post.		郵便局に行きます。
+die Apotheke	/apoˈteːkə/	薬局	Wo ist die Apotheke?		薬局はどこですか？
+der Markt	/maʁkt/	市場	Ich kaufe Obst auf dem Markt.		市場で果物を買います。
+## 位置 📍
+neben	/ˈneːbn̩/	～の隣に	Die Bank ist neben der Post.		銀行は郵便局の隣です。
+vor	/foːɐ̯/	～の前に	Ich warte vor dem Kino.		映画館の前で待ちます。
+hinter	/ˈhɪntɐ/	～の後ろに	Der Garten ist hinter dem Haus.		庭は家の裏にあります。
+auf	/aʊ̯f/	～の上に	Das Buch liegt auf dem Tisch.		本はテーブルの上にあります。
+unter	/ˈʊntɐ/	～の下に	Der Hund liegt unter dem Tisch.		犬がテーブルの下で寝そべっています。
+in	/ɪn/	～の中に	Die Schlüssel sind in der Tasche.		鍵はかばんの中です。
+zwischen	/ˈtsvɪʃn̩/	～の間に	Die Apotheke ist zwischen der Bank und dem Café.		薬局は銀行とカフェの間にあります。
+gegenüber	/ɡeːɡn̩ˈʔyːbɐ/	～の向かいに	Der Bahnhof ist gegenüber dem Hotel.		駅はホテルの向かいです。
+geradeaus	/ɡəˈʁaːdəˌʔaʊ̯s/	まっすぐ	Gehen Sie geradeaus.		まっすぐ行ってください。
+nah	/naː/	近い	Der Bahnhof ist nah.		駅は近いです。
+## 交通 🚆
+die U-Bahn	/ˈuːbaːn/	地下鉄	Ich fahre mit der U-Bahn.		地下鉄に乗ります。
+das Fahrrad	/ˈfaːɐ̯ʁaːt/	自転車	Ich fahre mit dem Fahrrad zur Arbeit.		自転車で通勤します。
+das Taxi	/ˈtaksi/	タクシー	Nehmen wir ein Taxi?		タクシーに乗ろうか？
+das Schiff	/ʃɪf/	船	Wir fahren mit dem Schiff.		船で行きます。
+die Haltestelle	/ˈhaltəˌʃtɛlə/	停留所	Wo ist die Haltestelle?		停留所はどこですか？
+der Flughafen	/ˈfluːkˌhaːfn̩/	空港	Ich fahre zum Flughafen.		空港に行きます。
+fahren	/ˈfaːʁən/	(乗り物で) 行く、運転する	Ich fahre nach Berlin.		ベルリンに行きます。
+nehmen	/ˈneːmən/	取る、乗る	Ich nehme den Bus.		バスに乗ります。
+die Verspätung	/fɛɐ̯ˈʃpɛːtʊŋ/	遅れ	Der Zug hat Verspätung.		電車が遅れています。
+der Koffer	/ˈkɔfɐ/	スーツケース	Mein Koffer ist schwer.		私のスーツケースは重いです。
+## 旅行 ✈️
+die Reise	/ˈʁaɪ̯zə/	旅行	Gute Reise!		よい旅を！
+der Urlaub	/ˈuːɐ̯laʊ̯p/	休暇	Ich bin im Urlaub.		休暇中です。
+der Pass	/pas/	パスポート	Ich habe meinen Pass vergessen.		パスポートを忘れました。
+die Karte	/ˈkaʁtə/	地図、カード	Schau auf die Karte.		地図を見て。
+die Reservierung	/ʁezɛʁˈviːʁʊŋ/	予約	Ich habe eine Reservierung.		予約しています。
+der Tourist	/tuˈʁɪst/	観光客	Hier sind viele Touristen. Der Tourist ist verloren.		ここには観光客がたくさんいます。その観光客は道に迷っています。
+besuchen	/bəˈzuːxn̩/	訪ねる	Ich besuche meine Oma.		祖母の家に行きます。
+das Ausland	/ˈaʊ̯sˌlant/	外国	Ich arbeite im Ausland.		外国で働いています。
+das Andenken	/ˈanˌdɛŋkn̩/	記念品、お土産	Ich kaufe ein Andenken.		お土産を買います。
+die Sehenswürdigkeit	/ˈzeːənsˌvʏʁdɪçkaɪ̯t/	名所	Das Brandenburger Tor ist eine Sehenswürdigkeit.		ブランデンブルク門は名所です。
+## 体 🧍
+der Körper	/ˈkœʁpɐ/	体	Sport ist gut für den Körper.		運動は体にいいです。
+das Gesicht	/ɡəˈzɪçt/	顔	Sie hat ein schönes Gesicht.		彼女はきれいな顔をしています。
+die Nase	/ˈnaːzə/	鼻	Meine Nase läuft.		鼻水が出ます。
+der Mund	/mʊnt/	口	Mach den Mund auf.		口を開けて。
+das Ohr	/oːɐ̯/	耳	Mein Ohr tut weh.		耳が痛いです。
+die Haare	/ˈhaːʁə/	髪	Sie hat lange Haare.		彼女は髪が長いです。
+der Arm	/aʁm/	腕	Mein Arm tut weh.		腕が痛いです。
+das Bein	/baɪ̯n/	脚	Mein Bein tut weh.		脚が痛いです。
+der Rücken	/ˈʁʏkn̩/	背中、腰	Ich habe Rückenschmerzen. Mein Rücken tut weh.		腰が痛いです。
+der Bauch	/baʊ̯x/	おなか	Mein Bauch tut weh.		おなかが痛いです。
+## 健康 🩺
+das Fieber	/ˈfiːbɐ/	熱	Ich habe Fieber.		熱があります。
+die Erkältung	/ɛɐ̯ˈkɛltʊŋ/	風邪	Ich habe eine Erkältung.		風邪をひいています。
+wehtun	/ˈveːtuːn/	痛む	Was tut dir weh? Es kann wehtun.		どこが痛いの？痛いかもしれないよ。
+die Schmerzen	/ˈʃmɛʁtsn̩/	痛み	Ich habe Schmerzen.		痛みがあります。
+der Zahnarzt	/ˈtsaːnˌʔaːɐ̯tst/	歯医者	Ich gehe zum Zahnarzt.		歯医者に行きます。
+der Husten	/ˈhuːstn̩/	せき	Ich habe Husten.		せきが出ます。
+sich ausruhen	/zɪç ˈaʊ̯sˌʁuːən/	休む	Du musst dich ausruhen.		君は休まないと。
+die Tablette	/taˈblɛtə/	錠剤	Nimm eine Tablette.		錠剤を一つ飲んで。
+das Rezept	/ʁeˈtsɛpt/	処方箋、レシピ	Hier ist Ihr Rezept.		こちらが処方箋です。
+die Gesundheit	/ɡəˈzʊntˌhaɪ̯t/	健康	Gesundheit ist wichtig.		健康は大切です。
+## 職業 👩‍⚕️
+der Beruf	/bəˈʁuːf/	職業	Was ist dein Beruf?		仕事は何？
+die Krankenschwester	/ˈkʁaŋkn̩ˌʃvɛstɐ/	看護師	Meine Schwester ist Krankenschwester.		姉は看護師です。
+der Koch	/kɔx/	料理人	Der Koch kocht gut.		料理人は料理が上手です。
+der Polizist	/poliˈtsɪst/	警察官	Der Polizist hilft uns.		警察官が助けてくれます。
+der Fahrer	/ˈfaːʁɐ/	運転手	Der Fahrer ist freundlich.		運転手さんは親切です。
+der Ingenieur	/ɪnʒeˈni̯øːɐ̯/	エンジニア	Mein Bruder ist Ingenieur.		兄はエンジニアです。
+der Anwalt	/ˈanvalt/	弁護士	Ich brauche einen Anwalt.		弁護士が必要です。
+der Verkäufer	/fɛɐ̯ˈkɔɪ̯fɐ/	店員	Der Verkäufer ist freundlich.		店員さんは親切です。
+der Kellner	/ˈkɛlnɐ/	ウェイター	Der Kellner bringt die Karte.		ウェイターがメニューを持ってきます。
+der Bauer	/ˈbaʊ̯ɐ/	農家の人	Der Bauer arbeitet auf dem Feld.		農家の人が畑で働いています。
+## 学校 📚
+die Klasse	/ˈklasə/	クラス	In der Klasse sind zwanzig Schüler.		クラスには生徒が二十人います。
+der Schüler	/ˈʃyːlɐ/	生徒	Der Schüler ist fleißig.		この生徒はまじめです。
+die Hausaufgaben	/ˈhaʊ̯sˌʔaʊ̯fɡaːbn̩/	宿題	Ich habe viele Hausaufgaben.		宿題がたくさんあります。
+die Prüfung	/ˈpʁyːfʊŋ/	試験	Die Prüfung ist morgen.		試験は明日です。
+die Frage	/ˈfʁaːɡə/	質問	Ich habe eine Frage.		質問があります。
+die Antwort	/ˈantvɔʁt/	答え	Was ist die Antwort?		答えは何ですか？
+das Wort	/vɔʁt/	単語	Ich kenne das Wort nicht.		その単語を知りません。
+der Satz	/zats/	文	Lies den Satz.		文を読んで。
+die Sprache	/ˈʃpʁaːxə/	言語	Ich spreche drei Sprachen. Deutsch ist eine schöne Sprache.		三か国語を話します。ドイツ語は美しい言語です。
+die Universität	/univɛʁziˈtɛːt/	大学	Ich studiere an der Universität.		大学で勉強しています。
+## 動詞 1 🏃
+öffnen	/ˈœfnən/	開ける	Kannst du das Fenster öffnen?		窓を開けてくれる？
+schließen	/ˈʃliːsn̩/	閉める	Vergiss nicht, die Tür zu schließen.		ドアを閉めるのを忘れないで。
+sitzen	/ˈzɪtsn̩/	座っている	Ich sitze im Garten.		庭に座っています。
+laufen	/ˈlaʊ̯fn̩/	走る、歩く	Ich laufe jeden Morgen.		毎朝走ります。
+warten	/ˈvaʁtn̩/	待つ	Ich warte auf den Bus.		バスを待っています。
+helfen	/ˈhɛlfn̩/	手伝う	Kann ich Ihnen helfen?		お手伝いしましょうか？
+geben	/ˈɡeːbn̩/	あげる、渡す	Gib mir deine Nummer.		番号を教えて。
+wissen	/ˈvɪsn̩/	知っている	Ich weiß es nicht.		わかりません。
+kennen	/ˈkɛnən/	知っている (人・場所)	Ich kenne dieses Restaurant.		このレストランを知っています。
+denken	/ˈdɛŋkn̩/	考える	Ich denke an dich.		君のことを思っているよ。
+## 動詞 2 🧠
+verstehen	/fɛɐ̯ˈʃteːən/	理解する	Ich verstehe das nicht.		わかりません。
+sich erinnern	/zɪç ɛɐ̯ˈʔɪnɐn/	覚えている	Ich kann mich nicht erinnern.		思い出せません。
+vergessen	/fɛɐ̯ˈɡɛsn̩/	忘れる	Ich habe meine Schlüssel vergessen.		鍵を忘れました。
+unterrichten	/ʊntɐˈʁɪçtn̩/	教える	Sie unterrichtet Englisch.		彼女は英語を教えています。
+fragen	/ˈfʁaːɡn̩/	尋ねる	Ich frage nach dem Weg.		道を尋ねます。
+antworten	/ˈantvɔʁtn̩/	答える	Antworte mir bitte.		答えてください。
+sagen	/ˈzaːɡn̩/	言う	Was sagst du?		何て言ったの？
+erklären	/ɛɐ̯ˈklɛːʁən/	説明する	Kannst du das erklären?		説明してくれる？
+zeigen	/ˈtsaɪ̯ɡn̩/	見せる、示す	Zeig mir deine Fotos.		写真を見せて。
+erzählen	/ɛɐ̯ˈtsɛːlən/	話す、語る	Erzähl mir von deiner Reise.		旅行の話をして。
+## 動詞 3 🛍️
+verkaufen	/fɛɐ̯ˈkaʊ̯fn̩/	売る	Ich verkaufe mein Fahrrad.		自転車を売ります。
+bezahlen	/bəˈtsaːlən/	支払う	Ich möchte bezahlen.		お会計お願いします。
+suchen	/ˈzuːxn̩/	探す	Ich suche meine Brille.		めがねを探しています。
+finden	/ˈfɪndn̩/	見つける、思う	Ich kann meine Brille nicht finden.		めがねが見つかりません。
+verlieren	/fɛɐ̯ˈliːʁən/	失う、なくす	Ich habe mein Portemonnaie verloren. Ich will nichts verlieren.		財布をなくしました。何も失いたくありません。
+tragen	/ˈtʁaːɡn̩/	運ぶ、着ている	Sie trägt ein blaues Kleid.		彼女は青いワンピースを着ています。
+legen	/ˈleːɡn̩/	置く	Leg das Buch auf den Tisch.		本をテーブルの上に置いて。
+waschen	/ˈvaʃn̩/	洗う	Ich wasche das Auto.		車を洗います。
+schicken	/ˈʃɪkn̩/	送る	Ich schicke eine Nachricht.		メッセージを送ります。
+bekommen	/bəˈkɔmən/	受け取る	Ich habe deinen Brief bekommen.		手紙を受け取ったよ。
+## 動詞 4 ⏰
+anfangen	/ˈanˌfaŋən/	始める、始まる	Der Film fängt an. Wann kann ich anfangen?		映画が始まります。いつから始められますか？
+aufhören	/ˈaʊ̯fˌhøːʁən/	やめる、止む	Hör auf zu reden! Ich will aufhören.		しゃべるのをやめて！やめたいよ。
+ankommen	/ˈanˌkɔmən/	到着する	Ich komme um fünf an. Wann wirst du ankommen?		五時に着きます。いつ着くの？
+abfahren	/ˈapˌfaːʁən/	出発する	Der Bus fährt um acht ab. Wann soll er abfahren?		バスは八時に出発します。いつ出発すればいい？
+zurückkommen	/tsuˈʁʏkˌkɔmən/	戻ってくる	Ich komme bald zurück. Wann wirst du zurückkommen?		すぐ戻るよ。いつ戻ってくるの？
+bleiben	/ˈblaɪ̯bn̩/	とどまる	Ich bleibe zu Hause.		家にいます。
+aufstehen	/ˈaʊ̯fˌʃteːən/	起きる	Ich stehe um sieben auf. Ich will nicht aufstehen.		七時に起きます。起きたくないです。
+duschen	/ˈduːʃn̩/	シャワーを浴びる	Ich dusche am Morgen.		朝シャワーを浴びます。
+anziehen	/ˈanˌtsiːən/	着る	Zieh dich an! Was soll ich anziehen?		服を着て！何を着ようかな？
+## 感情 😊
+traurig	/ˈtʁaʊ̯ʁɪç/	悲しい	Ich bin heute traurig.		今日は悲しいです。
+froh	/fʁoː/	うれしい	Ich bin froh, dich zu sehen.		会えてうれしいよ。
+wütend	/ˈvyːtn̩t/	怒った	Mein Vater ist wütend.		父が怒っています。
+die Angst	/aŋst/	恐れ	Ich habe Angst im Dunkeln.		暗いところが怖いです。
+besorgt	/bəˈzɔʁkt/	心配した	Ich bin besorgt um dich.		君のことが心配だよ。
+überrascht	/yːbɐˈʁaʃt/	驚いた	Ich bin überrascht!		びっくりしました！
+stolz	/ʃtɔlts/	誇らしい	Ich bin stolz auf dich.		君を誇りに思うよ。
+allein	/aˈlaɪ̯n/	一人で	Ich bin heute allein.		今日は一人です。
+verliebt	/fɛɐ̯ˈliːpt/	恋をしている	Er ist verliebt in Anna.		彼はアンナに恋をしています。
+ruhig	/ˈʁuːɪç/	静かな、落ち着いた	Bleib ruhig.		落ち着いて。
+## 人の描写 🙂
+schön	/ʃøːn/	美しい	Das Wetter ist schön.		天気がいいです。
+hübsch	/hʏpʃ/	かわいい、きれいな	Was für ein hübscher Garten! Er ist hübsch.		なんてきれいな庭！きれいだね。
+nett	/nɛt/	親切な	Du bist sehr nett.		君は本当に親切だね。
+jung	/jʊŋ/	若い	Sie ist jung.		彼女は若いです。
+schlank	/ʃlaŋk/	ほっそりした	Sie ist groß und schlank.		彼女は背が高くてほっそりしています。
+dick	/dɪk/	太った、厚い	Die Katze ist dick.		猫が太っています。
+lustig	/ˈlʊstɪç/	おもしろい	Der Film ist lustig.		映画がおもしろいです。
+klug	/kluːk/	賢い	Sie ist sehr klug.		彼女はとても賢いです。
+schüchtern	/ˈʃʏçtɐn/	恥ずかしがりの	Mein Sohn ist schüchtern.		息子は恥ずかしがり屋です。
+freundlich	/ˈfʁɔɪ̯ntlɪç/	親切な、感じのいい	Die Leute hier sind freundlich.		ここの人たちは親切です。
+## 形容詞 2 📏
+lang	/laŋ/	長い	Der Weg ist lang.		道のりが長いです。
+kurz	/kʊʁts/	短い	Der Film ist kurz.		映画は短いです。
+schwer	/ʃveːɐ̯/	重い、難しい	Die Tasche ist schwer.		かばんが重いです。
+leicht	/laɪ̯çt/	軽い、簡単な	Der Mantel ist leicht.		コートが軽いです。
+einfach	/ˈaɪ̯nfax/	簡単な	Das ist ganz einfach.		とても簡単です。
+schwierig	/ˈʃviːʁɪç/	難しい	Die Prüfung war schwierig.		試験は難しかったです。
+schnell	/ʃnɛl/	速い	Der Zug ist schnell.		電車は速いです。
+langsam	/ˈlaŋzaːm/	遅い	Das Internet ist langsam.		ネットが遅いです。
+voll	/fɔl/	いっぱいの	Das Glas ist voll.		グラスがいっぱいです。
+leer	/leːɐ̯/	空の	Die Flasche ist leer.		瓶が空です。
+## 形容詞 3 🧹
+sauber	/ˈzaʊ̯bɐ/	きれいな	Das Zimmer ist sauber.		部屋がきれいです。
+schmutzig	/ˈʃmʊtsɪç/	汚い	Dein Hemd ist schmutzig.		君のシャツ、汚れてるよ。
+offen	/ˈɔfn̩/	開いている	Der Laden ist offen.		店が開いています。
+geschlossen	/ɡəˈʃlɔsn̩/	閉まっている	Das Museum ist geschlossen.		博物館は閉まっています。
+frei	/fʁaɪ̯/	自由な、空いている	Bist du heute Abend frei?		今晩ひま？
+beschäftigt	/bəˈʃɛftɪçt/	忙しい	Ich bin beschäftigt.		忙しいです。
+wichtig	/ˈvɪçtɪç/	重要な	Das ist sehr wichtig.		とても大切です。
+möglich	/ˈmøːklɪç/	可能な	Ist das möglich?		可能ですか？
+fertig	/ˈfɛʁtɪç/	準備ができた、終わった	Ich bin fertig.		終わりました。
+gleich	/ɡlaɪ̯ç/	同じ、すぐに	Wir sind gleich alt.		私たちは同い年です。
+## 時間の表現 ⏳
+immer	/ˈɪmɐ/	いつも	Er ist immer zu spät.		彼はいつも遅刻します。
+oft	/ɔft/	よく	Ich gehe oft ins Kino.		よく映画館に行きます。
+manchmal	/ˈmançmaːl/	ときどき	Manchmal koche ich.		ときどき料理します。
+nie	/niː/	決して～ない	Ich trinke nie Kaffee.		コーヒーは絶対に飲みません。
+schon	/ʃoːn/	もう、すでに	Ich habe schon gegessen.		もう食べました。
+noch	/nɔx/	まだ、もっと	Ich bin noch müde.		まだ疲れています。
+bald	/balt/	もうすぐ	Bis bald!		またね！
+früh	/fʁyː/	早く	Ich stehe früh auf.		早起きです。
+spät	/ʃpɛːt/	遅い	Es ist spät.		もう遅いです。
+später	/ˈʃpɛːtɐ/	あとで	Bis später!		またあとで！
+## 時間 2 🕐
+vorher	/ˈfoːɐ̯heːɐ̯/	その前に	Wasch dir vorher die Hände.		その前に手を洗って。
+während	/ˈvɛːʁənt/	～の間	Ich habe während des Films geschlafen.		映画の間、寝ていました。
+die Stunde	/ˈʃtʊndə/	時間	Der Film dauert zwei Stunden. Eine Stunde ist lang.		映画は二時間です。一時間は長いです。
+die Minute	/miˈnuːtə/	分	Warte eine Minute.		ちょっと待って。
+die Uhr	/uːɐ̯/	時計、～時	Wie viel Uhr ist es?		何時ですか？
+die Mitternacht	/ˈmɪtɐˌnaxt/	真夜中	Es ist Mitternacht.		夜の十二時です。
+das Datum	/ˈdaːtʊm/	日付	Was ist das Datum heute?		今日は何日ですか？
+der Geburtstag	/ɡəˈbuːɐ̯tstaːk/	誕生日	Alles Gute zum Geburtstag!		誕生日おめでとう！
+der Feiertag	/ˈfaɪ̯ɐtaːk/	祝日	Morgen ist ein Feiertag.		明日は祝日です。
+die Zeit	/tsaɪ̯t/	時間	Ich habe keine Zeit.		時間がありません。
+## 数 🔢
+elf	/ɛlf/	11	Ich bin elf Jahre alt.		私は十一歳です。
+zwölf	/tsvœlf/	12	Es ist zwölf Uhr.		十二時です。
+zwanzig	/ˈtsvantsɪç/	20	Ich bin zwanzig.		私は二十歳です。
+dreißig	/ˈdʁaɪ̯sɪç/	30	Es sind dreißig Grad.		三十度です。
+hundert	/ˈhʊndɐt/	100	Hier sind hundert Leute.		ここに百人います。
+tausend	/ˈtaʊ̯zn̩t/	1000	Tausend Dank!		本当にありがとう！
+erste	/ˈeːɐ̯stə/	最初の	Das ist mein erster Tag. Der erste Tag ist schwer.		今日が初日です。初日は大変です。
+letzte	/ˈlɛtstə/	最後の、この前の	Das ist der letzte Bus.		これが最終バスです。
+die Hälfte	/ˈhɛlftə/	半分	Ich esse die Hälfte.		半分食べます。
+der Euro	/ˈɔɪ̯ʁo/	ユーロ	Das macht fünf Euro.		五ユーロです。
+## 買い物 🛒
+der Preis	/pʁaɪ̯s/	値段	Was ist der Preis?		値段はいくらですか？
+die Größe	/ˈɡʁøːsə/	サイズ	Welche Größe haben Sie?		サイズはいくつですか？
+der Kunde	/ˈkʊndə/	客	Der Kunde ist zufrieden.		お客さんは満足しています。
+der Schlussverkauf	/ˈʃlʊsfɛɐ̯ˌkaʊ̯f/	セール	Der Schlussverkauf beginnt morgen.		セールは明日始まります。
+die Tasche	/ˈtaʃə/	かばん、袋	Meine Tasche ist schwer.		かばんが重いです。
+das Geschenk	/ɡəˈʃɛŋk/	プレゼント	Das ist ein Geschenk für dich.		君へのプレゼントだよ。
+das Kleingeld	/ˈklaɪ̯nˌɡɛlt/	小銭	Haben Sie Kleingeld?		小銭はありますか？
+der Kassenbon	/ˈkasn̩ˌbɔŋ/	レシート	Hier ist Ihr Kassenbon.		こちらがレシートです。
+anprobieren	/ˈanpʁoˌbiːʁən/	試着する	Kann ich das Kleid anprobieren?		このワンピースを試着してもいいですか？
+kosten	/ˈkɔstn̩/	(値段が) かかる	Was kostet das?		いくらですか？
+## 趣味 🎸
+das Hobby	/ˈhɔbi/	趣味	Was ist dein Hobby?		趣味は何？
+schwimmen	/ˈʃvɪmən/	泳ぐ	Ich schwimme gern.		泳ぐのが好きです。
+tanzen	/ˈtantsn̩/	踊る	Wir gehen heute tanzen.		今日は踊りに行きます。
+singen	/ˈzɪŋən/	歌う	Ich singe gern.		歌うのが好きです。
+das Lied	/liːt/	歌	Das ist mein Lieblingslied. Das Lied ist schön.		私の好きな歌です。いい歌です。
+malen	/ˈmaːlən/	絵を描く	Mein Sohn malt gern.		息子は絵を描くのが好きです。
+das Foto	/ˈfoːto/	写真	Ich mache ein Foto.		写真を撮ります。
+das Spiel	/ʃpiːl/	ゲーム、試合	Das Spiel macht Spaß.		ゲームは楽しいです。
+der Fußball	/ˈfuːsbal/	サッカー	Ich spiele Fußball.		サッカーをします。
+## 日常 🧺
+die Arbeit	/ˈaʁbaɪ̯t/	仕事、職場	Ich gehe zur Arbeit.		仕事に行きます。
+das Büro	/byˈʁoː/	オフィス	Ich bin im Büro.		オフィスにいます。
+die Besprechung	/bəˈʃpʁɛçʊŋ/	会議	Ich habe um zehn eine Besprechung.		十時に会議があります。
+putzen	/ˈpʊtsn̩/	掃除する、磨く	Ich putze die Wohnung.		部屋を掃除します。
+die Dusche	/ˈduːʃə/	シャワー	Die Dusche ist kalt.		シャワーの水が冷たいです。
+einkaufen	/ˈaɪ̯nˌkaʊ̯fn̩/	買い物をする	Ich gehe einkaufen.		買い物に行きます。
+der Schlüssel	/ˈʃlʏsl̩/	鍵	Wo ist der Schlüssel?		鍵はどこ？
+der Regenschirm	/ˈʁeːɡn̩ˌʃɪʁm/	傘	Nimm einen Regenschirm mit.		傘を持っていって。
+die Brille	/ˈbʁɪlə/	めがね	Ich trage eine Brille.		めがねをかけています。
+das Portemonnaie	/pɔʁtmɔˈneː/	財布	Mein Portemonnaie ist leer.		財布が空っぽです。
+## コミュニケーション 💬
+die Nachricht	/ˈnaːxʁɪçt/	メッセージ、知らせ	Ich habe deine Nachricht bekommen.		メッセージ受け取ったよ。
+der Brief	/bʁiːf/	手紙	Ich schreibe einen Brief.		手紙を書きます。
+die Nummer	/ˈnʊmɐ/	番号	Was ist deine Nummer?		君の番号は？
+die Adresse	/aˈdʁɛsə/	住所	Was ist deine Adresse?		住所はどこ？
+anrufen	/ˈanˌʁuːfn̩/	電話する	Ich rufe dich heute Abend an. Kann ich dich anrufen?		今晩電話するね。電話してもいい？
+die Nachrichten	/ˈnaːxʁɪçtn̩/	ニュース	Ich sehe die Nachrichten.		ニュースを見ます。
+die Geschichte	/ɡəˈʃɪçtə/	話、歴史	Erzähl mir eine Geschichte.		お話をして。
+die Idee	/iˈdeː/	考え、アイデア	Das ist eine gute Idee.		いい考えですね。
+das Problem	/pʁoˈbleːm/	問題	Kein Problem!		問題ありません！
+der Fehler	/ˈfeːlɐ/	間違い	Das ist ein Fehler.		間違いです。
+## 週末の活動 🎉
+die Party	/ˈpaːɐ̯ti/	パーティー	Wir machen am Samstag eine Party.		土曜日にパーティーをします。
+einladen	/ˈaɪ̯nˌlaːdn̩/	招待する	Ich lade dich zum Essen ein. Ich will dich einladen.		食事に招待するよ。君を招待したいな。
+der Termin	/tɛʁˈmiːn/	約束、予約	Ich habe einen Termin beim Arzt.		病院の予約があります。
+das Kino	/ˈkiːno/	映画館	Gehen wir ins Kino?		映画を見に行く？
+das Konzert	/kɔnˈtsɛʁt/	コンサート	Das Konzert beginnt um acht.		コンサートは八時に始まります。
+der Spaziergang	/ʃpaˈtsiːɐ̯ˌɡaŋ/	散歩	Machen wir einen Spaziergang?		散歩しない？
+das Picknick	/ˈpɪknɪk/	ピクニック	Wir machen ein Picknick im Park.		公園でピクニックをします。
+der Zoo	/tsoː/	動物園	Die Kinder lieben den Zoo.		子どもたちは動物園が大好きです。
+das Theater	/teˈaːtɐ/	劇場	Wir gehen ins Theater.		芝居を見に行きます。

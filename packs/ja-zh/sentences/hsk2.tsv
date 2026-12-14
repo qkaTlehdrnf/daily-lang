@@ -1,0 +1,293 @@
+# HSK 2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+哥哥	我哥哥比我高。	Wǒ gēge bǐ wǒ gāo.	兄は私より背が高いです。
+哥哥	哥哥在公司上班。	Gēge zài gōngsī shàngbān.	兄は会社に勤めています。
+姐姐	姐姐会唱歌。	Jiějie huì chànggē.	姉は歌が上手です。
+姐姐	我姐姐已经工作了。	Wǒ jiějie yǐjīng gōngzuò le.	姉はもう働いています。
+弟弟	弟弟正在睡觉。	Dìdi zhèngzài shuìjiào.	弟は寝ています。
+弟弟	我弟弟喜欢踢足球。	Wǒ dìdi xǐhuan tī zúqiú.	弟はサッカーが好きです。
+妹妹	我妹妹今年十岁。	Wǒ mèimei jīnnián shí suì.	妹は今年十歳です。
+妹妹	妹妹在房间里玩。	Mèimei zài fángjiān li wán.	妹は部屋で遊んでいます。
+丈夫	她丈夫是医生。	Tā zhàngfu shì yīshēng.	彼女の夫は医者です。
+丈夫	我丈夫每天做饭。	Wǒ zhàngfu měi tiān zuò fàn.	夫は毎日料理をします。
+妻子	他妻子很漂亮。	Tā qīzi hěn piàoliang.	彼の奥さんはとてもきれいです。
+妻子	我和妻子一起去旅游。	Wǒ hé qīzi yìqǐ qù lǚyóu.	妻と一緒に旅行に行きます。
+孩子	孩子们在外面玩。	Háizimen zài wàimiàn wán.	子どもたちが外で遊んでいます。
+孩子	你有几个孩子？	Nǐ yǒu jǐ ge háizi?	お子さんは何人いますか？
+男人	那个男人是谁？	Nàge nánrén shì shéi?	あの男の人はだれですか？
+男人	这件衣服是男人穿的。	Zhè jiàn yīfu shì nánrén chuān de.	これは男性用の服です。
+女人	那个女人是我老师。	Nàge nǚrén shì wǒ lǎoshī.	あの女の人は私の先生です。
+女人	这儿有很多女人。	Zhèr yǒu hěn duō nǚrén.	ここには女の人がたくさんいます。
+大家	大家好！	Dàjiā hǎo!	みなさん、こんにちは！
+大家	大家一起唱歌吧。	Dàjiā yìqǐ chànggē ba.	みんなで一緒に歌おう。
+您	您贵姓？	Nín guìxìng?	お名前は何とおっしゃいますか？
+您	您要喝什么？	Nín yào hē shénme?	何をお飲みになりますか？
+白	我喜欢白衣服。	Wǒ xǐhuan bái yīfu.	白い服が好きです。
+白	外面都是白的雪。	Wàimiàn dōu shì bái de xuě.	外は一面真っ白な雪です。
+黑	天黑了。	Tiān hēi le.	暗くなりました。
+黑	那只黑猫是我的。	Nà zhī hēi māo shì wǒ de.	あの黒猫は私のです。
+红	她穿着红衣服。	Tā chuān zhe hóng yīfu.	彼女は赤い服を着ています。
+红	苹果红了。	Píngguǒ hóng le.	りんごが赤くなりました。
+颜色	你喜欢什么颜色？	Nǐ xǐhuan shénme yánsè?	何色が好きですか？
+颜色	这个颜色很漂亮。	Zhège yánsè hěn piàoliang.	この色はとてもきれいです。
+高	他个子很高。	Tā gèzi hěn gāo.	彼は背が高いです。
+高	这座山很高。	Zhè zuò shān hěn gāo.	この山は高いです。
+长	她的头发很长。	Tā de tóufa hěn cháng.	彼女の髪は長いです。
+长	这条路很长。	Zhè tiáo lù hěn cháng.	この道は長いです。
+新	我买了新手机。	Wǒ mǎi le xīn shǒujī.	新しい携帯を買いました。
+新	新年快乐！	Xīnnián kuàilè!	新年おめでとう！
+贵	这件衣服太贵了。	Zhè jiàn yīfu tài guì le.	この服は高すぎます。
+贵	北京的房子很贵。	Běijīng de fángzi hěn guì.	北京の家は高いです。
+便宜	这儿的水果很便宜。	Zhèr de shuǐguǒ hěn piányi.	ここの果物は安いです。
+便宜	能便宜一点儿吗？	Néng piányi yìdiǎnr ma?	少し安くなりますか？
+快	他跑得很快。	Tā pǎo de hěn kuài.	彼は走るのがとても速いです。
+快	快来！	Kuài lái!	早く来て！
+慢	请说慢一点儿。	Qǐng shuō màn yìdiǎnr.	もう少しゆっくり話してください。
+慢	这个电脑太慢了。	Zhège diànnǎo tài màn le.	このパソコンは遅すぎます。
+身体	你身体好吗？	Nǐ shēntǐ hǎo ma?	お体は大丈夫ですか？
+身体	运动对身体好。	Yùndòng duì shēntǐ hǎo.	運動は体にいいです。
+眼睛	她的眼睛很大。	Tā de yǎnjing hěn dà.	彼女は目が大きいです。
+眼睛	我眼睛有点儿累。	Wǒ yǎnjing yǒudiǎnr lèi.	目が少し疲れています。
+生病	他生病了，没来上课。	Tā shēngbìng le, méi lái shàngkè.	彼は病気で授業に来ませんでした。
+生病	天冷了，别生病。	Tiān lěng le, bié shēngbìng.	寒くなったから、病気にならないでね。
+药	这个药一天吃三次。	Zhège yào yì tiān chī sān cì.	この薬は一日三回飲みます。
+药	你吃药了吗？	Nǐ chī yào le ma?	薬を飲みましたか？
+累	我今天很累。	Wǒ jīntiān hěn lèi.	今日はすごく疲れました。
+累	你累了吧？休息一下。	Nǐ lèi le ba? Xiūxi yíxià.	疲れたでしょう？少し休んで。
+休息	我们休息一下吧。	Wǒmen xiūxi yíxià ba.	ちょっと休もう。
+休息	星期天我在家休息。	Xīngqītiān wǒ zài jiā xiūxi.	日曜日は家で休みます。
+运动	你喜欢什么运动？	Nǐ xǐhuan shénme yùndòng?	何のスポーツが好きですか？
+运动	我每天运动一个小时。	Wǒ měi tiān yùndòng yí ge xiǎoshí.	毎日一時間運動します。
+跑步	我每天早上跑步。	Wǒ měi tiān zǎoshang pǎobù.	毎朝ジョギングしています。
+跑步	我们一起去跑步吧。	Wǒmen yìqǐ qù pǎobù ba.	一緒に走りに行こう。
+游泳	你会游泳吗？	Nǐ huì yóuyǒng ma?	泳げますか？
+游泳	夏天我常常去游泳。	Xiàtiān wǒ chángcháng qù yóuyǒng.	夏はよく泳ぎに行きます。
+打篮球	他们在打篮球。	Tāmen zài dǎ lánqiú.	彼らはバスケをしています。
+打篮球	下午我们去打篮球吧。	Xiàwǔ wǒmen qù dǎ lánqiú ba.	午後バスケをしに行こう。
+踢	我们去踢足球吧。	Wǒmen qù tī zúqiú ba.	サッカーをしに行こう。
+踢	别踢门！	Bié tī mén!	ドアをけらないで！
+唱歌	她唱歌唱得很好。	Tā chànggē chàng de hěn hǎo.	彼女は歌が上手です。
+唱歌	我们去唱歌吧！	Wǒmen qù chànggē ba!	歌いに行こう！
+跳舞	你会跳舞吗？	Nǐ huì tiàowǔ ma?	踊れますか？
+跳舞	她很喜欢跳舞。	Tā hěn xǐhuan tiàowǔ.	彼女は踊るのが大好きです。
+玩	周末我们去哪儿玩？	Zhōumò wǒmen qù nǎr wán?	週末はどこに遊びに行く？
+玩	别玩手机了！	Bié wán shǒujī le!	携帯で遊ぶのはやめなさい！
+旅游	我想去中国旅游。	Wǒ xiǎng qù Zhōngguó lǚyóu.	中国に旅行に行きたいです。
+旅游	你喜欢旅游吗？	Nǐ xǐhuan lǚyóu ma?	旅行は好きですか？
+笑	她笑得很漂亮。	Tā xiào de hěn piàoliang.	彼女は笑顔がきれいです。
+笑	你笑什么？	Nǐ xiào shénme?	何を笑っているの？
+快乐	生日快乐！	Shēngrì kuàilè!	誕生日おめでとう！
+快乐	我每天都很快乐。	Wǒ měi tiān dōu hěn kuàilè.	毎日楽しいです。
+生日	今天是我的生日。	Jīntiān shì wǒ de shēngrì.	今日は私の誕生日です。
+生日	你的生日是几号？	Nǐ de shēngrì shì jǐ hào?	誕生日は何日ですか？
+送	这是我送你的。	Zhè shì wǒ sòng nǐ de.	これは私からのプレゼントです。
+送	我送你去机场。	Wǒ sòng nǐ qù jīchǎng.	空港まで送ります。
+欢迎	欢迎来中国！	Huānyíng lái Zhōngguó!	中国へようこそ！
+欢迎	欢迎你们！	Huānyíng nǐmen!	みなさん、ようこそ！
+希望	希望你快点儿好。	Xīwàng nǐ kuài diǎnr hǎo.	早くよくなるといいですね。
+希望	我希望明天不下雨。	Wǒ xīwàng míngtiān bú xià yǔ.	明日雨が降らないといいな。
+鸡蛋	我早上吃了两个鸡蛋。	Wǒ zǎoshang chī le liǎng ge jīdàn.	朝、卵を二つ食べました。
+鸡蛋	鸡蛋多少钱一斤？	Jīdàn duōshao qián yì jīn?	卵は一斤いくらですか？
+牛奶	我每天喝牛奶。	Wǒ měi tiān hē niúnǎi.	毎日牛乳を飲みます。
+牛奶	牛奶在桌子上。	Niúnǎi zài zhuōzi shang.	牛乳はテーブルの上にあります。
+咖啡	你喝咖啡吗？	Nǐ hē kāfēi ma?	コーヒーを飲みますか？
+咖啡	这儿的咖啡很好喝。	Zhèr de kāfēi hěn hǎohē.	ここのコーヒーはおいしいです。
+羊肉	北京的羊肉很好吃。	Běijīng de yángròu hěn hǎochī.	北京の羊肉はとてもおいしいです。
+羊肉	你吃羊肉吗？	Nǐ chī yángròu ma?	羊肉を食べますか？
+鱼	我喜欢吃鱼。	Wǒ xǐhuan chī yú.	魚が好きです。
+鱼	河里有很多鱼。	Hé li yǒu hěn duō yú.	川に魚がたくさんいます。
+西瓜	夏天吃西瓜最好了。	Xiàtiān chī xīguā zuì hǎo le.	夏はすいかが一番です。
+西瓜	这个西瓜很大。	Zhège xīguā hěn dà.	このすいかは大きいですね。
+好吃	妈妈做的饭最好吃。	Māma zuò de fàn zuì hǎochī.	母が作ったごはんが一番おいしいです。
+好吃	这个好吃吗？	Zhège hǎochī ma?	これおいしい？
+服务员	服务员，请给我菜单。	Fúwùyuán, qǐng gěi wǒ càidān.	すみません、メニューをください。
+服务员	这儿的服务员很热情。	Zhèr de fúwùyuán hěn rèqíng.	ここの店員さんはとても親切です。
+洗	吃饭前要洗手。	Chīfàn qián yào xǐ shǒu.	食事の前には手を洗わなければなりません。
+洗	我在洗衣服。	Wǒ zài xǐ yīfu.	洗濯をしています。
+要	我要一杯咖啡。	Wǒ yào yì bēi kāfēi.	コーヒーを一杯ください。
+要	明天我要去北京。	Míngtiān wǒ yào qù Běijīng.	明日北京に行くつもりです。
+公共汽车	我坐公共汽车上班。	Wǒ zuò gōnggòng qìchē shàngbān.	バスで通勤しています。
+公共汽车	公共汽车来了。	Gōnggòng qìchē lái le.	バスが来ました。
+船	我们坐船去吧。	Wǒmen zuò chuán qù ba.	船で行こう。
+船	河上有一条船。	Hé shang yǒu yì tiáo chuán.	川に船が一そうあります。
+自行车	我骑自行车去学校。	Wǒ qí zìxíngchē qù xuéxiào.	自転車で学校に行きます。
+自行车	这是谁的自行车？	Zhè shì shéi de zìxíngchē?	これはだれの自転車ですか？
+机场	机场离这儿很远。	Jīchǎng lí zhèr hěn yuǎn.	空港はここから遠いです。
+机场	我在机场等你。	Wǒ zài jīchǎng děng nǐ.	空港で待っています。
+路	这条路很近。	Zhè tiáo lù hěn jìn.	この道が近いです。
+路	路上人很多。	Lù shang rén hěn duō.	道に人がたくさんいます。
+远	你家远吗？	Nǐ jiā yuǎn ma?	家は遠いですか？
+远	北京离上海很远。	Běijīng lí Shànghǎi hěn yuǎn.	北京は上海から遠いです。
+近	我家很近。	Wǒ jiā hěn jìn.	うちは近いです。
+近	学校离这儿很近。	Xuéxiào lí zhèr hěn jìn.	学校はここから近いです。
+离	你家离公司远吗？	Nǐ jiā lí gōngsī yuǎn ma?	家から会社まで遠いですか？
+离	离考试还有三天。	Lí kǎoshì hái yǒu sān tiān.	試験まであと三日です。
+走	我们走吧。	Wǒmen zǒu ba.	行こう。
+走	他已经走了。	Tā yǐjīng zǒu le.	彼はもう帰りました。
+票	我买了两张票。	Wǒ mǎi le liǎng zhāng piào.	チケットを二枚買いました。
+票	电影票多少钱？	Diànyǐng piào duōshao qián?	映画のチケットはいくらですか？
+旁边	银行在医院旁边。	Yínháng zài yīyuàn pángbiān.	銀行は病院の隣にあります。
+旁边	坐我旁边吧。	Zuò wǒ pángbiān ba.	私の隣に座って。
+左边	左边是我的房间。	Zuǒbian shì wǒ de fángjiān.	左側が私の部屋です。
+左边	请往左边走。	Qǐng wǎng zuǒbian zǒu.	左へ行ってください。
+右边	商店在右边。	Shāngdiàn zài yòubian.	店は右側にあります。
+右边	坐在我右边的是我哥哥。	Zuò zài wǒ yòubian de shì wǒ gēge.	私の右に座っているのは兄です。
+外	门外有人。	Mén wài yǒu rén.	ドアの外にだれかいます。
+外	我们去外面吃饭吧。	Wǒmen qù wàimiàn chīfàn ba.	外でごはんを食べよう。
+门	请关门。	Qǐng guān mén.	ドアを閉めてください。
+门	学校门口有很多人。	Xuéxiào ménkǒu yǒu hěn duō rén.	校門のところに人がたくさんいます。
+房间	我的房间很小。	Wǒ de fángjiān hěn xiǎo.	私の部屋は小さいです。
+房间	这个房间多少钱一天？	Zhège fángjiān duōshao qián yì tiān?	この部屋は一泊いくらですか？
+出	我们出去走走吧。	Wǒmen chūqu zǒuzou ba.	ちょっと外を散歩しよう。
+出	他从房间里出来了。	Tā cóng fángjiān li chūlai le.	彼が部屋から出てきました。
+进	请进！	Qǐng jìn!	どうぞお入りください！
+进	他进教室了。	Tā jìn jiàoshì le.	彼は教室に入りました。
+到	我到家了。	Wǒ dào jiā le.	家に着きました。
+到	我们学到第五课了。	Wǒmen xué dào dì-wǔ kè le.	第五課まで習いました。
+从	我从韩国来。	Wǒ cóng Hánguó lái.	私は韓国から来ました。
+从	从明天开始，我要跑步。	Cóng míngtiān kāishǐ, wǒ yào pǎobù.	明日から走るつもりです。
+向	向前走。	Xiàng qián zǒu.	前へ進んでください。
+向	我向他问好。	Wǒ xiàng tā wènhǎo.	彼によろしくと伝えました。
+教室	教室里有很多学生。	Jiàoshì li yǒu hěn duō xuésheng.	教室に学生がたくさんいます。
+教室	我们的教室在三楼。	Wǒmen de jiàoshì zài sān lóu.	私たちの教室は三階です。
+课	今天有汉语课。	Jīntiān yǒu Hànyǔ kè.	今日は中国語の授業があります。
+课	下课了！	Xiàkè le!	授業が終わった！
+考试	明天有考试。	Míngtiān yǒu kǎoshì.	明日試験があります。
+考试	你考试考得怎么样？	Nǐ kǎoshì kǎo de zěnmeyàng?	試験はどうでしたか？
+题	这个题很难。	Zhège tí hěn nán.	この問題は難しいです。
+题	我做错了一个题。	Wǒ zuò cuò le yí ge tí.	一問間違えました。
+问题	我有一个问题。	Wǒ yǒu yí ge wèntí.	質問が一つあります。
+问题	没问题！	Méi wèntí!	問題ありません！
+问	我可以问你一个问题吗？	Wǒ kěyǐ wèn nǐ yí ge wèntí ma?	一つ質問してもいいですか？
+问	你去问老师吧。	Nǐ qù wèn lǎoshī ba.	先生に聞いてきて。
+回答	请回答我的问题。	Qǐng huídá wǒ de wèntí.	私の質問に答えてください。
+回答	他没有回答。	Tā méiyǒu huídá.	彼は答えませんでした。
+懂	你懂我的意思吗？	Nǐ dǒng wǒ de yìsi ma?	私の言いたいことがわかりますか？
+懂	我听不懂。	Wǒ tīng bu dǒng.	聞き取れません。
+意思	这个字是什么意思？	Zhège zì shì shénme yìsi?	この字はどういう意味ですか？
+意思	这本书很有意思。	Zhè běn shū hěn yǒu yìsi.	この本はとても面白いです。
+报纸	爸爸每天看报纸。	Bàba měi tiān kàn bàozhǐ.	父は毎日新聞を読みます。
+报纸	今天的报纸在哪儿？	Jīntiān de bàozhǐ zài nǎr?	今日の新聞はどこですか？
+第一	这是我第一次来中国。	Zhè shì wǒ dì-yī cì lái Zhōngguó.	中国に来たのは初めてです。
+第一	他跑了第一。	Tā pǎo le dì-yī.	彼は一位で走りました。
+公司	我在一家中国公司工作。	Wǒ zài yì jiā Zhōngguó gōngsī gōngzuò.	中国の会社で働いています。
+公司	公司离我家很近。	Gōngsī lí wǒ jiā hěn jìn.	会社は家から近いです。
+上班	你几点上班？	Nǐ jǐ diǎn shàngbān?	何時に出勤しますか？
+上班	我今天不上班。	Wǒ jīntiān bú shàngbān.	今日は仕事に行きません。
+忙	你最近忙吗？	Nǐ zuìjìn máng ma?	最近忙しいですか？
+忙	我忙得没时间吃饭。	Wǒ máng de méi shíjiān chīfàn.	忙しくてごはんを食べる時間もありません。
+事情	我有事情要告诉你。	Wǒ yǒu shìqing yào gàosu nǐ.	話したいことがあるんだ。
+事情	这件事情很重要。	Zhè jiàn shìqing hěn zhòngyào.	このことはとても大事です。
+帮助	谢谢你的帮助。	Xièxie nǐ de bāngzhù.	手伝ってくれてありがとう。
+帮助	我们要互相帮助。	Wǒmen yào hùxiāng bāngzhù.	お互いに助け合わなければなりません。
+介绍	我来介绍一下。	Wǒ lái jièshào yíxià.	私が紹介しましょう。
+介绍	请你介绍一下你自己。	Qǐng nǐ jièshào yíxià nǐ zìjǐ.	自己紹介をしてください。
+告诉	请告诉我你的名字。	Qǐng gàosu wǒ nǐ de míngzi.	名前を教えてください。
+告诉	别告诉别人。	Bié gàosu biéren.	ほかの人に言わないで。
+准备	你准备好了吗？	Nǐ zhǔnbèi hǎo le ma?	準備はできましたか？
+准备	我在准备考试。	Wǒ zài zhǔnbèi kǎoshì.	試験の準備をしています。
+开始	我们开始吧。	Wǒmen kāishǐ ba.	始めよう。
+开始	电影几点开始？	Diànyǐng jǐ diǎn kāishǐ?	映画は何時に始まりますか？
+完	我吃完了。	Wǒ chī wán le.	食べ終わりました。
+完	这本书我看完了。	Zhè běn shū wǒ kàn wán le.	この本は読み終わりました。
+时间	你有时间吗？	Nǐ yǒu shíjiān ma?	時間はありますか？
+时间	时间过得真快。	Shíjiān guò de zhēn kuài.	時間がたつのは本当に早いですね。
+小时	我每天睡八个小时。	Wǒ měi tiān shuì bā ge xiǎoshí.	毎日八時間寝ます。
+小时	坐飞机要两个小时。	Zuò fēijī yào liǎng ge xiǎoshí.	飛行機で二時間かかります。
+早上	早上好！	Zǎoshang hǎo!	おはようございます！
+早上	我早上喝咖啡。	Wǒ zǎoshang hē kāfēi.	朝はコーヒーを飲みます。
+晚上	晚上我们去看电影吧。	Wǎnshang wǒmen qù kàn diànyǐng ba.	夜、映画を見に行こう。
+晚上	你晚上几点睡觉？	Nǐ wǎnshang jǐ diǎn shuìjiào?	夜は何時に寝ますか？
+去年	我去年去了北京。	Wǒ qùnián qù le Běijīng.	去年北京に行きました。
+去年	去年我还是学生。	Qùnián wǒ hái shì xuésheng.	去年はまだ学生でした。
+起床	你几点起床？	Nǐ jǐ diǎn qǐchuáng?	何時に起きますか？
+起床	快起床！要迟到了！	Kuài qǐchuáng! Yào chídào le!	早く起きて！遅刻するよ！
+已经	我已经吃饭了。	Wǒ yǐjīng chīfàn le.	もうごはんを食べました。
+已经	已经十点了。	Yǐjīng shí diǎn le.	もう十時です。
+正在	我正在吃饭。	Wǒ zhèngzài chīfàn.	今ごはんを食べています。
+正在	他们正在开会。	Tāmen zhèngzài kāihuì.	彼らは会議中です。
+着	门开着。	Mén kāi zhe.	ドアが開いています。
+着	他笑着说：“没问题。”	Tā xiào zhe shuō: “Méi wèntí.”	彼は笑いながら「問題ないよ」と言いました。
+每	我每天学习汉语。	Wǒ měi tiān xuéxí Hànyǔ.	毎日中国語を勉強しています。
+每	每个人都很高兴。	Měi ge rén dōu hěn gāoxìng.	みんなとても喜んでいます。
+次	我去过两次中国。	Wǒ qù guo liǎng cì Zhōngguó.	中国に二回行ったことがあります。
+次	请再说一次。	Qǐng zài shuō yí cì.	もう一度言ってください。
+晴	明天是晴天。	Míngtiān shì qíngtiān.	明日は晴れです。
+晴	天晴了，我们出去吧。	Tiān qíng le, wǒmen chūqu ba.	晴れたから、出かけよう。
+阴	今天是阴天。	Jīntiān shì yīntiān.	今日はくもりです。
+阴	天阴了，可能要下雨。	Tiān yīn le, kěnéng yào xià yǔ.	くもってきた、雨が降りそうです。
+雪	下雪了！	Xià xuě le!	雪だ！
+雪	北京冬天常常下雪。	Běijīng dōngtiān chángcháng xià xuě.	北京は冬によく雪が降ります。
+手机	我的手机在哪儿？	Wǒ de shǒujī zài nǎr?	私の携帯はどこ？
+手机	你的手机号是多少？	Nǐ de shǒujī hào shì duōshao?	携帯の番号は何番ですか？
+手表	这块手表很贵。	Zhè kuài shǒubiǎo hěn guì.	この腕時計は高いです。
+手表	我的手表慢了五分钟。	Wǒ de shǒubiǎo màn le wǔ fēnzhōng.	私の時計は五分遅れています。
+张	给我一张纸。	Gěi wǒ yì zhāng zhǐ.	紙を一枚ください。
+张	这张桌子很大。	Zhè zhāng zhuōzi hěn dà.	この机は大きいです。
+件	这件衣服多少钱？	Zhè jiàn yīfu duōshao qián?	この服はいくらですか？
+件	我有一件事想问你。	Wǒ yǒu yí jiàn shì xiǎng wèn nǐ.	一つ聞きたいことがあります。
+公斤	我想买两公斤苹果。	Wǒ xiǎng mǎi liǎng gōngjīn píngguǒ.	りんごを二キロ買いたいです。
+公斤	这个西瓜有五公斤。	Zhège xīguā yǒu wǔ gōngjīn.	このすいかは五キロあります。
+元	一张票五十元。	Yì zhāng piào wǔshí yuán.	チケットは一枚五十元です。
+元	一共一百元。	Yígòng yìbǎi yuán.	全部で百元です。
+卖	这儿卖咖啡吗？	Zhèr mài kāfēi ma?	ここでコーヒーを売っていますか？
+卖	票已经卖完了。	Piào yǐjīng mài wán le.	チケットはもう売り切れました。
+两	我要两杯茶。	Wǒ yào liǎng bēi chá.	お茶を二杯ください。
+两	我等了两个小时。	Wǒ děng le liǎng ge xiǎoshí.	二時間待ちました。
+百	这本书一百块。	Zhè běn shū yìbǎi kuài.	この本は百元です。
+百	我们学校有五百个学生。	Wǒmen xuéxiào yǒu wǔbǎi ge xuésheng.	私たちの学校には学生が五百人います。
+千	这个手机三千块。	Zhège shǒujī sānqiān kuài.	この携帯は三千元です。
+千	北京有几千年的历史。	Běijīng yǒu jǐ qiān nián de lìshǐ.	北京には数千年の歴史があります。
+比	今天比昨天冷。	Jīntiān bǐ zuótiān lěng.	今日は昨日より寒いです。
+比	我比他大两岁。	Wǒ bǐ tā dà liǎng suì.	私は彼より二歳年上です。
+最	你最喜欢什么？	Nǐ zuì xǐhuan shénme?	何が一番好きですか？
+最	他是我们班最高的。	Tā shì wǒmen bān zuì gāo de.	彼はクラスで一番背が高いです。
+非常	我非常喜欢中国菜。	Wǒ fēicháng xǐhuan Zhōngguó cài.	中華料理が大好きです。
+非常	今天非常冷。	Jīntiān fēicháng lěng.	今日はものすごく寒いです。
+真	你真好！	Nǐ zhēn hǎo!	本当に優しいですね！
+真	这个菜真好吃。	Zhège cài zhēn hǎochī.	この料理は本当においしいです。
+也	我也是学生。	Wǒ yě shì xuésheng.	私も学生です。
+也	他也喜欢喝茶。	Tā yě xǐhuan hē chá.	彼もお茶が好きです。
+还	你还在学校吗？	Nǐ hái zài xuéxiào ma?	まだ学校にいますか？
+还	我还想吃一个。	Wǒ hái xiǎng chī yí ge.	もう一つ食べたいです。
+再	再见！	Zàijiàn!	またね！
+再	请再来一次。	Qǐng zài lái yí cì.	もう一度来てください。
+但是	我想去，但是没有时间。	Wǒ xiǎng qù, dànshì méiyǒu shíjiān.	行きたいけど、時間がありません。
+但是	这件衣服很漂亮，但是太贵了。	Zhè jiàn yīfu hěn piàoliang, dànshì tài guì le.	この服はきれいだけど、高すぎます。
+因为	因为下雨，我没去。	Yīnwèi xià yǔ, wǒ méi qù.	雨だったので、行きませんでした。
+因为	我很累，因为昨天没睡觉。	Wǒ hěn lèi, yīnwèi zuótiān méi shuìjiào.	昨日寝ていないので疲れています。
+所以	我生病了，所以没去上班。	Wǒ shēngbìng le, suǒyǐ méi qù shàngbān.	病気だったので仕事に行きませんでした。
+所以	天冷了，所以多穿点儿。	Tiān lěng le, suǒyǐ duō chuān diǎnr.	寒くなったから、たくさん着てね。
+就	我马上就来。	Wǒ mǎshàng jiù lái.	すぐ行きます。
+就	他就是我哥哥。	Tā jiù shì wǒ gēge.	彼がまさに私の兄です。
+一起	我们一起去吧。	Wǒmen yìqǐ qù ba.	一緒に行こう。
+一起	我和朋友一起住。	Wǒ hé péngyou yìqǐ zhù.	友達と一緒に住んでいます。
+可能	他可能不来了。	Tā kěnéng bù lái le.	彼はたぶん来ないでしょう。
+可能	明天可能会下雪。	Míngtiān kěnéng huì xià xuě.	明日は雪が降るかもしれません。
+可以	我可以坐这儿吗？	Wǒ kěyǐ zuò zhèr ma?	ここに座ってもいいですか？
+可以	这儿可以拍照吗？	Zhèr kěyǐ pāizhào ma?	ここで写真を撮ってもいいですか？
+别	别说话！	Bié shuōhuà!	しゃべらないで！
+别	别忘了带手机。	Bié wàng le dài shǒujī.	携帯を持っていくのを忘れないでね。
+让	妈妈让我早点儿睡觉。	Māma ràng wǒ zǎo diǎnr shuìjiào.	母に早く寝なさいと言われました。
+让	让我想一想。	Ràng wǒ xiǎng yi xiǎng.	ちょっと考えさせて。
+为	我为你高兴。	Wǒ wèi nǐ gāoxìng.	よかったね、私もうれしいよ。
+为	为我们的友谊干杯！	Wèi wǒmen de yǒuyì gānbēi!	私たちの友情に乾杯！
+觉得	我觉得这个很好。	Wǒ juéde zhège hěn hǎo.	これはいいと思います。
+觉得	你觉得怎么样？	Nǐ juéde zěnmeyàng?	どう思いますか？
+知道	我不知道。	Wǒ bù zhīdào.	知りません。
+知道	你知道他住在哪儿吗？	Nǐ zhīdào tā zhù zài nǎr ma?	彼がどこに住んでいるか知っていますか？
+找	你找谁？	Nǐ zhǎo shéi?	どなたをお探しですか？
+找	我在找我的手机。	Wǒ zài zhǎo wǒ de shǒujī.	携帯を探しています。
+给	给你。	Gěi nǐ.	どうぞ。
+给	我给你打电话。	Wǒ gěi nǐ dǎ diànhuà.	電話しますね。
+姓	我姓李。	Wǒ xìng Lǐ.	私の名字は李です。
+姓	你姓什么？	Nǐ xìng shénme?	名字は何ですか？
+错	对不起，我错了。	Duìbuqǐ, wǒ cuò le.	ごめんなさい、私が間違っていました。
+错	你说得不错。	Nǐ shuō de búcuò.	なかなかいいことを言いますね。
+得	他汉语说得很好。	Tā Hànyǔ shuō de hěn hǎo.	彼は中国語を話すのが上手です。
+得	你来得太晚了。	Nǐ lái de tài wǎn le.	来るのが遅すぎます。
+吧	我们走吧。	Wǒmen zǒu ba.	行こう。
+吧	你是韩国人吧？	Nǐ shì Hánguórén ba?	韓国人でしょう？
+它	我有一只狗，它很可爱。	Wǒ yǒu yì zhī gǒu, tā hěn kě'ài.	犬を一匹飼っていて、とてもかわいいです。
+它	这是我的猫，它叫小白。	Zhè shì wǒ de māo, tā jiào Xiǎobái.	これはうちの猫で、名前は小白です。
+穿	今天冷，多穿点儿。	Jīntiān lěng, duō chuān diǎnr.	今日は寒いから、たくさん着て。
+穿	她穿着一件红衣服。	Tā chuān zhe yí jiàn hóng yīfu.	彼女は赤い服を着ています。
