@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.8.2';
+const APP_VERSION = '0.13.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
 const CHANGES = [
+  ['0.13.1', '듣기 문제가 뜨면 🔊를 누르지 않아도 소리가 바로 나요. 앱을 막 켰을 때나 인터넷이 약할 때 소리가 안 나던 문제도 고쳤어요', 'Listening questions now play the sound right away, without tapping 🔊. Fixed silent audio right after opening the app or on a weak connection', '聞き取り問題が出たら🔊を押さなくてもすぐ音が出ます。アプリを開いた直後や通信が弱いときに音が出なかった問題も直しました', 'Les questions d\'écoute jouent le son tout de suite, sans toucher 🔊. Correction du son muet juste après l\'ouverture de l\'app ou avec une connexion faible', 'Hörfragen spielen den Ton jetzt sofort ab, ohne 🔊 zu tippen. Behoben: kein Ton direkt nach dem Öffnen der App oder bei schwacher Verbindung', 'Las preguntas de escucha suenan enseguida, sin tocar 🔊. Arreglado el audio mudo justo al abrir la app o con conexión débil'],
   ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
@@ -485,16 +486,28 @@ function pickVoices() {
 if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoices;
 const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in window);
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
+// 인터넷이 있어야 하는 목소리는 늦게 나오거나 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다.
+let webSay = 0;
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
   if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang.speechLang;
-  if (voices.length) u.voice = vary ? pick(voices) : voices[0];
-  u.rate = rate;
-  speechSynthesis.speak(u);
+  const ss = speechSynthesis, my = ++webSay;
+  const go = () => {
+    if (my !== webSay) return;  // 그 사이 새 말이 왔으면 이건 버립니다
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang.speechLang;
+    const local = voices.filter(v => v.localService);
+    if (voices.length) u.voice = vary ? pick(local.length ? local : voices) : (local[0] || voices[0]);
+    u.rate = rate;
+    ss.speak(u);
+    if (ss.paused) ss.resume();
+  };
+  // 크롬(특히 안드로이드)은 말하던 걸 끊고 바로 새로 말하면 새 말을 버릴 때가 있어 잠깐 쉬고 말합니다
+  if (ss.speaking || ss.pending) { ss.cancel(); setTimeout(go, 60); } else go();
 }
+// 듣기 문제가 화면에 뜨면 버튼을 누르지 않아도 바로 들려줍니다 (화면이 그려진 직후)
+const AUTO_SAY_MS = 60;
+const autoSay = (text, rate, vary) => setTimeout(() => speak(text, rate, vary), AUTO_SAY_MS);
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 const hasListen = () => (NATIVE ? window.Native.hasSTT : !!SR);
 const canListen = () => hasListen() && state.settings.speaking;
@@ -1336,7 +1349,7 @@ function showChoice(e) {
   bindQuit(); bindSpeak();
   if (['listen', 'listenMeaning', 'tone', 'toneNumber', 'listenSentence'].includes(e.mode)) {
     const vary = !sentenceAudio;
-    setTimeout(() => speak(sayText, 0.85, vary), 250);
+    autoSay(sayText, 0.85, vary);
     on('#play', 'click', () => speak(sayText, 0.85, vary));
     on('#slow', 'click', () => speak(sayText, 0.45, vary));
   }
@@ -1408,7 +1421,7 @@ function showBuild(e) {
   `);
   bindQuit();
   if (e.listen) {
-    setTimeout(() => speak(w.ex), 250);
+    autoSay(w.ex);
     on('#play', 'click', () => speak(w.ex));
     on('#slow', 'click', () => speak(w.ex, 0.5));
   }
@@ -1469,7 +1482,7 @@ function showType(e) {
   `);
   bindQuit();
   if (e.mode === 'dictation') {
-    setTimeout(() => speak(w.word, 0.8, true), 250);
+    autoSay(w.word, 0.8, true);
     on('#play', 'click', () => speak(w.word, 0.8, true));
     on('#slow', 'click', () => speak(w.word, 0.45, true));
   }
@@ -1548,7 +1561,7 @@ function showSpeak(e) {
     mic.disabled = true; document.getElementById('skip').remove();
     result(ok, w, { sentence: sent, note: ok ? '' : '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.' });
   };
-  if (sent) setTimeout(() => speak(w.ex, 0.8), 250);
+  if (sent) autoSay(w.ex, 0.8);
   mic.addEventListener('click', async () => {
     if (done || busy) return;
     busy = true;
@@ -1789,7 +1802,7 @@ function speedStep() {
     <div class="spacer"></div>
   `);
   on('#sq-quit', 'click', () => { clearInterval(SQ.timer); SQ = null; profile(); });
-  if (e.mode === 'listen') { setTimeout(() => speak(w.word, 0.9, true), 100); on('#play', 'click', () => speak(w.word, 0.9, true)); }
+  if (e.mode === 'listen') { autoSay(w.word, 0.9, true); on('#play', 'click', () => speak(w.word, 0.9, true)); }
   on('.option', 'click', ev => {
     if (!SQ) return;
     const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
