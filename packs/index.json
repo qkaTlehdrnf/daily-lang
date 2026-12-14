@@ -1749,6 +1749,89 @@
    "size": 182537
   },
   {
+   "id": "es-de",
+   "from": "es",
+   "to": "de",
+   "order": 5,
+   "name": "alemán",
+   "nativeName": "Deutsch",
+   "flag": "🇩🇪",
+   "speechLang": "de-DE",
+   "script": "latin",
+   "hello": "Hallo",
+   "levels": "A1~B2",
+   "articles": [
+    "der",
+    "die",
+    "das",
+    "ein",
+    "eine"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/es-de/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/es-de/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/es-de/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/es-de/b2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/es-de/sentences/a1.tsv",
+    "packs/es-de/sentences/a2.tsv",
+    "packs/es-de/sentences/b1.tsv",
+    "packs/es-de/sentences/b2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/es-de/a1.tsv": {
+     "sha": "214638c45313bed6b600b1c4471d1bdbbca85bc9",
+     "size": 12342
+    },
+    "packs/es-de/a2.tsv": {
+     "sha": "d12581069cbeb5e1726baa0e79c4e83b44ad2f60",
+     "size": 28559
+    },
+    "packs/es-de/b1.tsv": {
+     "sha": "e2c3803a3b947f1a28fd27f87b38e88b2fc09d47",
+     "size": 32763
+    },
+    "packs/es-de/b2.tsv": {
+     "sha": "075e67bc1ea3b1996c685b8d78c72db4652a94b8",
+     "size": 36914
+    },
+    "packs/es-de/sentences/a1.tsv": {
+     "sha": "10118ce33b8a60262a1baff7c19cf5aa6473e9a6",
+     "size": 8675
+    },
+    "packs/es-de/sentences/a2.tsv": {
+     "sha": "488803c1585805d09b654f29194abcb15ef38673",
+     "size": 20169
+    },
+    "packs/es-de/sentences/b1.tsv": {
+     "sha": "32bc9933e59bc34b4dd92fc2904aecf3e3ab178e",
+     "size": 22893
+    },
+    "packs/es-de/sentences/b2.tsv": {
+     "sha": "59aacfa87e72f5b1f7bd59f77a38a4b2ec24e475",
+     "size": 25217
+    }
+   },
+   "words": 1184,
+   "units": 120,
+   "sentenceCount": 2368,
+   "size": 187532
+  },
+  {
    "id": "fr-de",
    "from": "fr",
    "to": "de",
