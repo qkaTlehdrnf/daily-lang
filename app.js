@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.13.0';
+const APP_VERSION = '0.13.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.13.1', '뜻이 같은 단어(我们·咱们 = 우리처럼)나 소리가 같은 단어가 보기로 함께 나오지 않아요. 결과창이 떠도 아래 보기까지 스크롤해서 볼 수 있어요', 'Answer choices no longer include two words with the same meaning or sound, and you can scroll to see every choice while the result panel is open', '意味が同じ単語や発音が同じ単語が選択肢に一緒に出なくなりました。結果パネルが出ていても、下の選択肢までスクロールして見られます', 'Les choix ne contiennent plus deux mots de même sens ou de même son, et on peut faire défiler jusqu’au dernier choix quand le résultat est affiché', 'Die Antworten enthalten keine zwei Wörter mit gleicher Bedeutung oder gleichem Klang mehr, und du kannst bei geöffnetem Ergebnis bis zur letzten Antwort scrollen', 'Las opciones ya no incluyen dos palabras con el mismo significado o sonido, y puedes desplazarte hasta la última opción con el resultado abierto'],
   ['0.13.0', '스페인어를 쓰는 사람도 배울 수 있어요: 스페인어로 배우는 영어·중국어·일본어·프랑스어·독일어 과정과 스페인어 화면. 이제 다섯 언어 모두 서로 배울 수 있어요', 'Spanish speakers can now learn too: English, Chinese, Japanese, French and German courses in Spanish, with the app in Spanish', 'スペイン語でも学べるようになりました：スペイン語で学ぶ英語・中国語・日本語・フランス語・ドイツ語のコースと、スペイン語の画面', 'Les hispanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'allemand en espagnol, et l\'app en espagnol', 'Jetzt kann man auch auf Spanisch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Deutschkurse auf Spanisch, und die App auf Spanisch', 'Ahora también puedes aprender en español: cursos de inglés, chino, japonés, francés y alemán en español, y la app en español'],
   ['0.12.0', '독일어를 쓰는 사람도 배울 수 있어요: 독일어로 배우는 영어·중국어·일본어·프랑스어·스페인어 과정과 독일어 화면', 'German speakers can now learn too: English, Chinese, Japanese, French and Spanish courses in German, with the app in German', 'ドイツ語でも学べるようになりました：ドイツ語で学ぶ英語・中国語・日本語・フランス語・スペイン語のコースと、ドイツ語の画面', 'Les germanophones peuvent maintenant apprendre aussi : cours d\'anglais, de chinois, de japonais, de français et d\'espagnol en allemand, et l\'app en allemand', 'Jetzt kannst du auch auf Deutsch lernen: Englisch-, Chinesisch-, Japanisch-, Französisch- und Spanischkurse auf Deutsch, und die App auf Deutsch'],
   ['0.11.0', '프랑스어를 쓰는 사람도 배울 수 있어요: 프랑스어로 배우는 영어·중국어·일본어·독일어·스페인어 과정과 프랑스어 화면', 'French speakers can now learn too: English, Chinese, Japanese, German and Spanish courses in French, with the app in French', 'フランス語でも学べるようになりました：フランス語で学ぶ英語・中国語・日本語・ドイツ語・スペイン語のコースと、フランス語の画面', 'Vous pouvez maintenant apprendre en français : cours d\'anglais, de chinois, de japonais, d\'allemand et d\'espagnol en français, et l\'app en français'],
@@ -2080,9 +2081,39 @@ function showGloss(el) {
    같은 단어를 여러 방향으로 묻습니다: 중→한, 한→중, 소리→중, 소리→뜻, 병음→한자, 문장 속 빈칸 등.
    방향을 바꿔 가며 떠올리면 한쪽으로만 외울 때보다 실제로 쓸 수 있는 지식이 됩니다. */
 // 헷갈리는 보기: 같은 단원, 같은 글자, 비슷한 소리를 우선 (LibreLingo의 "비슷한 타일" 아이디어)
-function distractors(w, n, key) {
+// 뜻 비교용: 괄호 설명을 빼고 쉼표·빗금으로 나눈 뜻 하나하나 ("우리 (듣는 사람 포함)" → "우리", "to go, to walk" → go·walk)
+const SENSE_LEAD = /^(?:to|se|s'|sich|l'|le|la|les|el|los|las|der|die|das|a|an|the|un|une)\s+/;
+const senseCache = new Map();
+function senses(m) {
+  if (!m) return [];
+  let r = senseCache.get(m);
+  if (!r) {
+    r = m.replace(/\([^)]*\)|（[^）]*）|\[[^\]]*\]/g, ' ').split(/[,;/、，；·]/)
+      .map(x => x.trim().toLowerCase().replace(SENSE_LEAD, '').replace(/[.!?。！？…~～]+$/, '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+    if (!r.length) r = [m.trim().toLowerCase()];
+    senseCache.set(m, r);
+  }
+  return r;
+}
+// 두 뜻이 하나라도 겹치면 보기로 같이 내면 안 됨 (둘 다 정답처럼 보임)
+const sameSense = (a, b) => { const sb = senses(b); return senses(a).some(x => sb.includes(x)); };
+const sentKey = s => (s || '').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
+const soundKey = w => (w.reading || '').toLowerCase().replace(/[\s/'·.\-]/g, '');
+// 보기 x가 정답 w(또는 이미 고른 보기)와 헷갈려서 둘 다 맞는 답이 되는지
+function clashes(x, w, key, sound) {
+  if (x[key] === w[key]) return true;
+  if (key === 'ex' || key === 'exMeaning') return sentKey(x.ex) === sentKey(w.ex) || sentKey(x.exMeaning) === sentKey(w.exMeaning);
+  if (sameSense(x.meaning, w.meaning)) return true;
+  if ((key === 'word' || key === 'core') && x.core && w.core && x.core.toLowerCase() === w.core.toLowerCase()) return true;
+  // 소리만 듣거나 읽기만 보고 고를 때는 소리가 같은 단어(他·她 tā)도 둘 다 정답
+  return !!sound && !!soundKey(x) && soundKey(x) === soundKey(w);
+}
+// sound: 소리(듣기)나 읽기만 보여 주는 문제라서 발음이 같은 단어도 빼야 할 때
+function distractors(w, n, key, sound = false) {
   const pw = lang.tones ? pinyinParts(w.reading).letters : null;
-  const scored = words.filter(x => x.id !== w.id && x[key] && x[key] !== w[key]).map(x => {
+  // 읽기를 고르는 문제: 보기 읽기가 뜻이 같은 다른 단어의 읽기이기도 하면(跟 gēn "con" 문제에 和 hé "con") 빼기
+  const badSound = key === 'reading' ? new Set(words.filter(y => y.id !== w.id && sameSense(y.meaning, w.meaning)).map(soundKey)) : null;
+  const scored = words.filter(x => x.id !== w.id && x[key] && !clashes(x, w, key, sound) && !(badSound && badSound.has(soundKey(x)))).map(x => {
     let sc = Math.random() * 2;
     if (x.level === w.level) sc += 1;
     if (!lang.spaced && [...x.word].some(c => /[\u3400-\u9fff]/.test(c) && w.word.includes(c))) sc += 2;
@@ -2092,8 +2123,9 @@ function distractors(w, n, key) {
     if (L().words[x.id]) sc += 1;
     return { x, sc };
   }).sort((a, b) => b.sc - a.sc);
-  const seen = new Set([w[key]]), out = [];
-  for (const { x } of shuffle(scored.slice(0, n * 4))) { if (!seen.has(x[key])) { seen.add(x[key]); out.push(x); } if (out.length >= n) break; }
+  // 보기끼리도 겹치지 않게. 후보가 모자라면 점수 낮은 쪽까지 내려가서 채웁니다.
+  const out = [], top = shuffle(scored.slice(0, n * 4)).concat(scored.slice(n * 4));
+  for (const { x } of top) { if (!out.some(y => clashes(x, y, key, sound))) out.push(x); if (out.length >= n) break; }
   return out;
 }
 // 문제 방향 이름 (화면 위쪽에 작게 표시)
@@ -2166,13 +2198,18 @@ function exChoice(w, mode) {
     }
     mode = 'meaning';
   }
-  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'word')]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
+  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'word', true)]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
   if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'reading')]).map(x => opt(x.reading, x.reading, lang.tones ? 'py' : 'py zh')), answer: w.reading };
   // meaning(중→한), word(한→중), listen(소리→중), listenMeaning(소리→한)
   const key = mode === 'meaning' || mode === 'listenMeaning' ? 'meaning' : 'word';
-  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, key)]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
+  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, key, mode === 'listen' || mode === 'listenMeaning')]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
 }
-function exMatch(ws) { return { type: 'match', mode: 'match', words: shuffle(ws).slice(0, 5) }; }
+// 짝 맞추기: 뜻이 겹치는 단어(我们·咱们 = 우리)는 한 판에 같이 넣지 않음
+function exMatch(ws) {
+  const out = [];
+  for (const x of shuffle(ws)) { if (!out.some(y => sameSense(x.meaning, y.meaning) || x.word === y.word)) out.push(x); if (out.length >= 5) break; }
+  return { type: 'match', mode: 'match', words: out.length >= 3 ? out : shuffle(ws).slice(0, 5) };
+}
 function exBuild(w, listen = false) {
   const tiles = tokenize(w.ex);
   const okTile = x => (lang.spaced ? !/\s/.test(x) && x.length <= 12 : [...x].length <= (lang.segmented ? 4 : 2));
@@ -3092,9 +3129,18 @@ function result(ok, w, opt = {}) {
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
+  // 결과창이 아래 보기를 가리지 않게: 결과창 높이만큼 아래 여백을 늘려 끝까지 스크롤되게 하고,
+  // 정답 보기가 결과창에 가려 있으면 그만큼 올려 보여 줍니다.
+  const shelf = panel.offsetHeight;
+  document.body.style.paddingBottom = shelf + 'px';
+  const target = document.querySelector('#app .option.correct:not(.gone)') || [...document.querySelectorAll('#app .option')].pop();
+  if (target) {
+    const r = target.getBoundingClientRect(), hidden = r.bottom - (innerHeight - shelf - 12);
+    if (hidden > 0) scrollBy({ top: Math.min(hidden, Math.max(0, r.top - 12)), behavior: 'smooth' });
+  }
   const cont = panel.querySelector('#cont');
   let gone = false;
-  const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); next(); };
+  const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); document.body.style.paddingBottom = ''; next(); };
   cont.addEventListener('click', go);
   // 맞히면 1초 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
   // 발음이 끝나기 전에 넘어가지 않게, 긴 말(문장)일수록 조금 더 기다립니다
