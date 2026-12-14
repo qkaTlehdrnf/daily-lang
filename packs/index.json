@@ -1681,6 +1681,90 @@
    "size": 191359
   },
   {
+   "id": "de-es",
+   "from": "de",
+   "to": "es",
+   "order": 6,
+   "name": "Spanisch",
+   "nativeName": "Español",
+   "flag": "🇪🇸",
+   "speechLang": "es-ES",
+   "script": "latin",
+   "hello": "Hola",
+   "levels": "A1~B2",
+   "articles": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/de-es/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/de-es/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/de-es/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/de-es/b2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/de-es/sentences/a1.tsv",
+    "packs/de-es/sentences/a2.tsv",
+    "packs/de-es/sentences/b1.tsv",
+    "packs/de-es/sentences/b2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/de-es/a1.tsv": {
+     "sha": "95cd06dbf0a9a5aa9af1d7c1d6392986a6efdeec",
+     "size": 12129
+    },
+    "packs/de-es/a2.tsv": {
+     "sha": "d5e767746a707f5fe0fed374c48daccc876e1b6a",
+     "size": 29471
+    },
+    "packs/de-es/b1.tsv": {
+     "sha": "cfe3c3e234bafe155d37c414a61d1bb69d63ac83",
+     "size": 33833
+    },
+    "packs/de-es/b2.tsv": {
+     "sha": "6e582ef9f1d3097cdde8cdb328f685995a738d02",
+     "size": 35215
+    },
+    "packs/de-es/sentences/a1.tsv": {
+     "sha": "924e32e03cd596bcdac626868132a02fb9391e20",
+     "size": 8872
+    },
+    "packs/de-es/sentences/a2.tsv": {
+     "sha": "85920671c4ac8df85a9b75c17c884416c11ff814",
+     "size": 20825
+    },
+    "packs/de-es/sentences/b1.tsv": {
+     "sha": "283b8a1bbcc907d4cfaa2db6b19c6ac9da98582b",
+     "size": 23198
+    },
+    "packs/de-es/sentences/b2.tsv": {
+     "sha": "88a3475e960f54b819df36e51ba9fd106ec18d24",
+     "size": 24369
+    }
+   },
+   "words": 1185,
+   "units": 119,
+   "sentenceCount": 2370,
+   "size": 187912
+  },
+  {
    "id": "en-es",
    "from": "en",
    "to": "es",
