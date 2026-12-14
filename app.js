@@ -9,6 +9,7 @@ const CHANGES = [
   ['0.11.0', '프랑스어를 쓰는 사람도 배울 수 있어요: 프랑스어로 배우는 영어·중국어·일본어·독일어·스페인어 과정과 프랑스어 화면', 'French speakers can now learn too: English, Chinese, Japanese, German and Spanish courses in French, with the app in French', 'フランス語でも学べるようになりました：フランス語で学ぶ英語・中国語・日本語・ドイツ語・スペイン語のコースと、フランス語の画面', 'Vous pouvez maintenant apprendre en français : cours d\'anglais, de chinois, de japonais, d\'allemand et d\'espagnol en français, et l\'app en français'],
   ['0.10.0', '일본어를 쓰는 사람도 배울 수 있어요: 일본어로 배우는 영어·중국어·프랑스어·독일어·스페인어 과정과 일본어 화면', 'Japanese speakers can now learn too: English, Chinese, French, German and Spanish courses in Japanese, with the app in Japanese', '日本語でも学べるようになりました：日本語で学ぶ英語・中国語・フランス語・ドイツ語・スペイン語のコースと、日本語の画面'],
   ['0.9.0', '처음 켤 때 내가 쓰는 언어를 먼저 골라요(설정에서 바꿀 수 있어요). 영어를 쓰는 사람도 배울 수 있어요: 영어로 배우는 중국어·일본어·프랑스어·독일어·스페인어 과정과 영어 화면', 'English speakers can now learn too: Chinese, Japanese, French, German and Spanish courses in English, with the app in English. Pick your language in Settings'],
+  ['0.8.3', '처음 켤 때 내가 쓰는 언어를 먼저 고르고, 그 다음 배울 언어를 골라요 (설정 → 내가 쓰는 언어에서 바꿀 수 있어요)', 'Pick your own language first, then the language to learn (change it in Settings)'],
   ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요', 'New logo with 가·A·あ·学 for many languages'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
