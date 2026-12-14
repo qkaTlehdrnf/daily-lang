@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.8.2';
+const APP_VERSION = '0.8.3';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가)
 const CHANGES = [
+  ['0.8.3', '처음 켤 때 내가 쓰는 언어를 먼저 고르고, 그 다음 배울 언어를 골라요 (설정 → 내가 쓰는 언어에서 바꿀 수 있어요)'],
   ['0.8.2', '새 로고! 한 언어(学)가 아니라 가·A·あ·学 네 글자로 여러 언어를 담았어요'],
   ['0.8.1', '영어·일본어·프랑스어·독일어·스페인어 단어를 중국어만큼(각 약 1,200개, 예문 2,400개) 늘렸어요'],
   ['0.8.0', '영어·일본어·프랑스어·독일어·스페인어 추가! 배우고 싶은 언어만 골라 내려받아요 (설정 → 배울 언어). 중국어 기록은 그대로예요'],
@@ -29,7 +30,7 @@ const $app = document.getElementById('app');
 /* ================= 저장 ================= */
 const defaultState = () => ({
   schema: SCHEMA,
-  settings: { lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true },
+  settings: { native: null, lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true },
   langs: {},           // { [언어팩 id, 예: 'ko-zh']: { words: {id: memory}, lessons: {key: {stars, plays}} } }
   streak: { count: 0, last: null, best: 0 },
   xp: { total: 0, days: {} },
@@ -40,7 +41,10 @@ function load() {
     if (!s) return defaultState();
     const d = defaultState();
     const st = { ...d, ...s, schema: s.schema || 2, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
-    return migrate(st);
+    migrate(st);
+    // v0.8.2: 내가 쓰는 언어(모국어)를 따로 저장합니다. 이미 쓰던 사람은 지금까지처럼 한국어로 둡니다.
+    if (!st.settings.native && (st.settings.lang || Object.keys(st.langs || {}).length)) st.settings.native = 'ko';
+    return st;
   } catch (e) { return defaultState(); }
 }
 // v0.2 (상자 방식, 단원당 레슨 5개) → v0.3 (기억 안정도 방식, 단원당 레슨 6개)
@@ -138,7 +142,7 @@ const SCRIPTS = {
   kana: { readingName: '히라가나', wordName: '단어', readingQuiz: true, typing: 'kana', segmented: true },
   latin: { readingName: '발음기호', wordName: '단어', readingQuiz: false, typing: 'spelling', spaced: true },
 };
-let languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
+let allPacks = [], languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
 
 // 관사를 뗀 핵심 단어 (der Hund → Hund, l'eau → eau). 문장 속에서 단어를 찾을 때 씁니다.
 function coreOf(word) {
@@ -246,7 +250,7 @@ const PACKS_KEY = 'daily-lang:packs';  // { [팩 id]: { files: {경로: git 해�
 function installedPacks() { try { return JSON.parse(localStorage.getItem(PACKS_KEY)) || {}; } catch (e) { return {}; } }
 function setInstalled(all) { try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
 const isInstalled = id => !!installedPacks()[id];
-const packById = id => languages.find(p => p.id === id);
+const packById = id => allPacks.find(p => p.id === id);
 const packFiles = p => Object.keys(p.files || {});
 const packUrl = path => (NATIVE ? `${RAW_BASE}${path.split('/').map(encodeURIComponent).join('/')}?t=${Date.now()}` : path);
 const fmtSize = b => (b >= 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)}MB` : `${Math.max(1, Math.round(b / 1024))}KB`);
@@ -351,11 +355,17 @@ async function loadCatalog(fresh) {
   // 앱 안 업데이트로 막 바뀐 경우 앱 폴더에 목록이 없을 수 있어서, 그때는 GitHub에서 받아 옵니다
   try { text = await getContent(CATALOG, fresh); } catch (e) { if (fresh) throw e; text = await getContent(CATALOG, true); }
   const cat = JSON.parse(text);
-  languages = (cat.packs || []).filter(p => p.from === 'ko');  // 지금은 한국어 화자용 팩만
+  allPacks = cat.packs || [];
+  filterLanguages();
+}
+// 배울 언어 목록 = 내가 쓰는 언어로 배우는 팩들
+function filterLanguages() {
+  const from = state.settings.native || 'ko';
+  languages = allPacks.filter(p => p.from === from);
 }
 // 지금 고른 언어팩을 불러옵니다. 고른 팩이 없거나 받을 수 없으면 false (→ 언어 고르기 화면)
 async function loadLanguage(fresh = true) {
-  if (!languages.length || fresh) { try { await loadCatalog(fresh); } catch (e) { if (!languages.length) throw e; } }
+  if (!allPacks.length || fresh) { try { await loadCatalog(fresh); } catch (e) { if (!allPacks.length) throw e; } }
   const id = state.settings.lang;
   const p = id && packById(id);
   if (!p) { lang = null; return false; }
@@ -1137,17 +1147,84 @@ async function useCourse(id) {
 }
 function coursePicker() {
   tab = 'learn';
+  filterLanguages();
+  const me = nativeById(state.settings.native || 'ko');
+  if (!languages.length) {
+    // 아직 이 언어로 배우는 과정이 없을 때
+    render(`
+      <div class="picker-head">
+        <div class="big-emoji">${me.flag}</div>
+        <h1>${esc(me.name)}</h1>
+        <p>${esc(me.soon)}</p>
+      </div>
+      <button class="btn-block" id="change-native">← ${esc(me.back)}</button>
+      ${backHome()}
+    `);
+    on('#change-native', 'click', nativePicker);
+    on('#back-home', 'click', () => go('learn'));
+    return;
+  }
   render(`
     <div class="picker-head">
       <div class="big-emoji">🌏</div>
       <h1>무엇을 배울까요?</h1>
       <p class="muted">배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.</p>
     </div>
-    <p class="small muted">한국어로 배우는 과정</p>
+    <div class="row spread native-now"><span class="small muted">${me.flag} ${esc(me.name)}로 배우는 과정</span><button class="btn-small ghost" id="change-native">쓰는 언어 바꾸기</button></div>
     <div class="list packs">${languages.map(packRow).join('')}</div>
-    <p class="hint">반대로 다른 나라 사람이 한국어를 배우는 과정도 나중에 추가돼요.</p>
+    ${backHome()}
   `);
+  on('#change-native', 'click', nativePicker);
+  on('#back-home', 'click', () => go('learn'));
   bindPackRows(coursePicker);
+}
+/* ================= 내가 쓰는 언어 고르기 =================
+   처음 켜면 먼저 묻습니다. 목록은 언어팩 목록에 나오는 언어(배우는 쪽·배울 쪽)로 자동으로 만들어져요.
+   글자는 그 언어를 쓰는 사람이 읽을 수 있게 각 언어로 씁니다. */
+const NATIVE_TEXT = {
+  ko: { name: '한국어', flag: '🇰🇷', soon: '곧 준비할게요!', back: '다른 언어 고르기' },
+  zh: { soon: '即将推出！', back: '选择其他语言' },
+  en: { soon: 'Coming soon!', back: 'Choose another language' },
+  ja: { soon: '準備中です！', back: '別の言語を選ぶ' },
+  fr: { soon: 'Bientôt disponible !', back: 'Choisir une autre langue' },
+  de: { soon: 'Bald verfügbar!', back: 'Andere Sprache wählen' },
+  es: { soon: '¡Próximamente!', back: 'Elegir otro idioma' },
+};
+// 이미 배우던 언어가 있으면 고르기 화면에서 그냥 돌아갈 수 있게
+const backHome = () => (lang ? `<button class="btn-ghost" id="back-home">${esc(lang.flag)} ${esc(lang.name)} 계속 배우기</button>` : '');
+function nativeById(code) {
+  const p = allPacks.find(x => x.to === code);
+  const t = NATIVE_TEXT[code] || {};
+  return { code, name: t.name || (p && p.nativeName) || code, flag: t.flag || (p && p.flag) || '🏳️', soon: t.soon || 'Coming soon!', back: t.back || 'Choose another language' };
+}
+function nativeList() {
+  const codes = [...new Set(allPacks.flatMap(p => [p.from, p.to]))];
+  const ready = c => allPacks.some(p => p.from === c);
+  // 과정이 있는 언어가 먼저, 나머지는 언어팩 순서대로
+  return codes.sort((a, b) => ready(b) - ready(a)).map(c => ({ ...nativeById(c), ready: ready(c) }));
+}
+function nativePicker() {
+  tab = 'learn';
+  const cur = state.settings.native;
+  render(`
+    <div class="picker-head">
+      <div class="big-emoji">🗣️</div>
+      <h1>어떤 언어를 쓰세요?</h1>
+      <p class="muted">What language do you speak? · 你说什么语言？ · 何語を話しますか？</p>
+    </div>
+    <div class="list packs">${nativeList().map(n => `<div class="card pack-row native-row ${n.code === cur ? 'on' : ''}" role="button" tabindex="0" data-native="${esc(n.code)}">
+        <span class="pack-flag">${n.flag}</span>
+        <div class="grow"><b>${esc(n.name)}</b>${n.ready ? '' : `<div class="small muted">${esc(n.soon)}</div>`}</div>
+        ${n.code === cur ? '<span class="badge known">✓</span>' : ''}
+      </div>`).join('')}</div>
+    ${backHome()}
+  `);
+  on('#back-home', 'click', () => go('learn'));
+  on('[data-native]', 'click', e => {
+    state.settings.native = e.currentTarget.dataset.native; save();
+    filterLanguages();
+    coursePicker();
+  });
 }
 // 위쪽 국기를 누르면: 받아 둔 언어끼리 바로 바꾸기
 function showCourseSheet() {
@@ -1958,9 +2035,11 @@ function settings() {
   const seg = (attr, items, cur) => `<div class="seg">${items.map(([v, label]) => `<button data-${attr}="${v}" class="${String(v) === String(cur) ? 'on' : ''}">${label}</button>`).join('')}</div>`;
   render(`
     <h1>설정</h1>
+    <section class="card stack"><h2>내가 쓰는 언어</h2>
+      <div class="row spread"><span>${nativeById(st.native || 'ko').flag} ${esc(nativeById(st.native || 'ko').name)}</span><button class="btn-small ghost" id="change-native">바꾸기</button></div></section>
     <section class="card stack"><h2>배울 언어</h2>
-      <p class="small muted">한국어로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.</p>
-      <div class="list packs">${languages.map(packRow).join('')}</div></section>
+      <p class="small muted">${esc(nativeById(st.native || 'ko').name)}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.</p>
+      ${languages.length ? `<div class="list packs">${languages.map(packRow).join('')}</div>` : '<p class="small muted">이 언어로 배우는 과정은 아직 준비 중이에요.</p>'}</section>
     <section class="card stack"><h2>하루 목표</h2>
       ${seg('goal', [[10, '가볍게 10'], [20, '보통 20'], [30, '열심히 30'], [50, '집중 50']], st.dailyGoal)}
       <p class="small muted">레슨 하나에 10~15 XP예요.</p></section>
@@ -1991,6 +2070,7 @@ function settings() {
   `);
   bindNav();
   bindPackRows(settings);
+  on('#change-native', 'click', nativePicker);
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
   on('[data-autonext]', 'click', e => { st.autoNext = e.currentTarget.dataset.autonext === '1'; save(); settings(); });
@@ -2039,7 +2119,7 @@ async function boot() {
   catch (e) { render('<div class="spacer"></div><p class="center">언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p><div class="spacer"></div>'); return; }
   save();
   pickVoices();
-  if (ok) home(); else coursePicker();
+  if (!state.settings.native) nativePicker(); else if (ok) home(); else coursePicker();
   showUpdatedPopup();
   // 화면은 바로 띄우고, 뒤에서 최신 언어팩 목록을 받아 바뀐 파일만 다시 받습니다
   const before = words.length;

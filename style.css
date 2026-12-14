@@ -301,3 +301,6 @@ body[data-script="kana"] .option.zh { font-size: 22px; }
 .pack-prog > i { display: block; height: 100%; width: 0; background: var(--good); transition: width .2s; }
 .hidden { display: none !important; }
 .course-item.on { font-weight: 700; }
+.native-row { cursor: pointer; }
+.native-row.on { border-color: var(--accent); }
+.native-now { gap: 8px; }
