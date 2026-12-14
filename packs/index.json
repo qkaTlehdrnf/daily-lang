@@ -178,6 +178,94 @@
    "size": 2977525
   },
   {
+   "id": "es-zh",
+   "from": "es",
+   "to": "zh",
+   "order": 1,
+   "name": "chino",
+   "nativeName": "中文",
+   "flag": "🇨🇳",
+   "speechLang": "zh-CN",
+   "script": "hanzi",
+   "tones": true,
+   "writing": true,
+   "hello": "你好",
+   "levels": "HSK 1~4",
+   "courses": [
+    {
+     "level": "HSK 1",
+     "file": "packs/es-zh/hsk1.tsv"
+    },
+    {
+     "level": "HSK 2",
+     "file": "packs/es-zh/hsk2.tsv"
+    },
+    {
+     "level": "HSK 3",
+     "file": "packs/es-zh/hsk3.tsv"
+    },
+    {
+     "level": "HSK 4",
+     "file": "packs/es-zh/hsk4.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/es-zh/sentences/hsk1.tsv",
+    "packs/es-zh/sentences/hsk2.tsv",
+    "packs/es-zh/sentences/hsk3.tsv",
+    "packs/es-zh/sentences/hsk4.tsv"
+   ],
+   "extraWords": "packs/ko-zh/extra.txt",
+   "strokes": "packs/ko-zh/strokes.json",
+   "generated": true,
+   "files": {
+    "packs/es-zh/hsk1.tsv": {
+     "sha": "d3162587bb6e7ec75a45cab29c51fc0e29f0a0a3",
+     "size": 13730
+    },
+    "packs/es-zh/hsk2.tsv": {
+     "sha": "4060dcbdf16f892c3b749573839abfa67e12b582",
+     "size": 15204
+    },
+    "packs/es-zh/hsk3.tsv": {
+     "sha": "9722c6fb2e60ec2fbc59fc393038eb6a3a75d5c3",
+     "size": 34156
+    },
+    "packs/es-zh/hsk4.tsv": {
+     "sha": "311497b106ba9e5060052159001b1708d3530ed6",
+     "size": 70849
+    },
+    "packs/es-zh/sentences/hsk1.tsv": {
+     "sha": "f0dd3929cbd91f662c942b491a8a57d8edd1f3f9",
+     "size": 23842
+    },
+    "packs/es-zh/sentences/hsk2.tsv": {
+     "sha": "a075f9f150119f83172dbbb072fc6896575df6d5",
+     "size": 25083
+    },
+    "packs/es-zh/sentences/hsk3.tsv": {
+     "sha": "9d210fe3917b151497cfaa7cf1ebff8cf4dc73e5",
+     "size": 55349
+    },
+    "packs/es-zh/sentences/hsk4.tsv": {
+     "sha": "5ad3df4db572bf1162ec8632fc404c836a277ea1",
+     "size": 126660
+    },
+    "packs/ko-zh/extra.txt": {
+     "sha": "fd1ac4ef5a77b6f15b18faf046d7231d656bc76c",
+     "size": 1713
+    },
+    "packs/ko-zh/strokes.json": {
+     "sha": "0e6f7f9b9f68df9eecf1a330e34e80a9197f9dce",
+     "size": 2618019
+    }
+   },
+   "words": 1192,
+   "units": 116,
+   "sentenceCount": 3576,
+   "size": 2984605
+  },
+  {
    "id": "fr-zh",
    "from": "fr",
    "to": "zh",
