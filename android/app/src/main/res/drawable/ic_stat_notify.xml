@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 알림 아이콘: 로고의 2×2 글자 칸을 단색으로 (안드로이드 알림 아이콘은 흰색 모양만 써요) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M3,5a2,2 0,0 1,2,-2h5a1,1 0,0 1,1,1v6a1,1 0,0 1,-1,1H4a1,1 0,0 1,-1,-1z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M13,4a1,1 0,0 1,1,-1h5a2,2 0,0 1,2,2v5a1,1 0,0 1,-1,1h-6a1,1 0,0 1,-1,-1z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M3,14a1,1 0,0 1,1,-1h6a1,1 0,0 1,1,1v6a1,1 0,0 1,-1,1H5a2,2 0,0 1,-2,-2z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M13,14a1,1 0,0 1,1,-1h6a1,1 0,0 1,1,1v5a2,2 0,0 1,-2,2h-5a1,1 0,0 1,-1,-1z" />
+</vector>
