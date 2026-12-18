@@ -15,6 +15,8 @@
   const FS = plugin('Filesystem');
   const WV = plugin('WebView');
   const LN = plugin('LocalNotifications');
+  const CHANNEL = 'study-banner';
+  let channelReady = false;
 
   /* ---------- 앱 안에서 바로 업데이트 ----------
      설치 파일(APK)을 다시 받지 않고, GitHub main 브랜치에서 바뀐 파일만 내려받아
@@ -189,15 +191,21 @@
       } catch (e) { return 'unsupported'; }
     },
     // 우리 알림(id 1000~9999)을 모두 지우고 list 로 새로 예약합니다. list: [{ id, at: Date, title, body }]
-    async scheduleReminders(list) {
+    // 알림 채널: 중요도 높음(4)이라 화면 위에 배너(헤드업)로 떠요. 기본 채널은 중요도 보통이라 상태 표시줄에만 조용히 쌓였어요.
+    // 채널 중요도는 한 번 만들면 앱에서 바꿀 수 없어서, 바꾸려면 새 id로 만들어야 해요.
+    async scheduleReminders(list, channelName) {
       if (!LN) return false;
       try {
+        if (!channelReady) {
+          try { await LN.createChannel({ id: CHANNEL, name: channelName || '하루한입', description: '', importance: 4, visibility: 1, vibration: true }); } catch (e) {}
+          channelReady = true;
+        }
         const { notifications } = await LN.getPending();
         const old = (notifications || []).filter(n => n.id >= 1000 && n.id < 10000).map(n => ({ id: n.id }));
         if (old.length) await LN.cancel({ notifications: old });
         if (!list.length) return true;
         // 정확한 시각 알람(Android 12+ 별도 권한)은 쓰지 않아요: 그 권한 화면이 뜨지 않게, 몇 분 늦어도 괜찮은 알림이라서
-        await LN.schedule({ notifications: list.map(n => ({ id: n.id, title: n.title, body: n.body, largeBody: n.body, schedule: { at: n.at, allowWhileIdle: true }, extra: n.extra || null, smallIcon: 'ic_stat_notify', iconColor: '#c8442f', isExactNotification: false, autoCancel: true })) });
+        await LN.schedule({ notifications: list.map(n => ({ id: n.id, title: n.title, body: n.body, largeBody: n.body, schedule: { at: n.at, allowWhileIdle: true }, channelId: CHANNEL, extra: n.extra || null, smallIcon: 'ic_stat_notify', iconColor: '#c8442f', isExactNotification: false, autoCancel: true })) });
         return true;
       } catch (e) { return false; }
     },

@@ -4,7 +4,7 @@
 const APP_VERSION = '0.15.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
-  ['0.15.0', '알림이 생겼어요: 그날 공부를 안 하면 밤 10시까지 계속 알려 드리고, 원하는 시각이나 몇 시간마다 예문·복습 문제를 보내 드려요(설정 → 알림). 기록 탭의 실력 분석에서 잘하는 부분과 더 연습할 부분을 보고 바로 연습할 수 있어요. 오래전에 외운 단어도 최대 90일에 한 번은 다시 나와요. 이번엔 새 설치 파일(APK)이 필요해요', 'Notifications: if you skip a day we keep reminding you until 10 PM, and you can get example sentences and review questions at set times or every few hours (Settings → Notifications). A new skill analysis in Stats shows your strong and weak spots with one-tap practice. Even old words now come back at least every 90 days. This update needs the new APK', '通知が追加されました：その日に勉強しないと夜10時まで通知し、決めた時刻や数時間ごとに例文・復習問題を送ります（設定 → 通知）。記録タブの実力分析で得意な部分と練習する部分を確認して、すぐ練習できます。昔覚えた単語も最低90日に一度は出てきます。今回は新しいAPKが必要です', 'Notifications : si vous sautez un jour, rappels jusqu\'à 22 h, et phrases ou questions de révision à heures fixes ou toutes les X heures (Paramètres → Notifications). Nouvelle analyse des compétences dans Stats avec entraînement en un geste. Même les vieux mots reviennent au moins tous les 90 jours. Cette mise à jour nécessite le nouvel APK', 'Benachrichtigungen: An Tagen ohne Lernen erinnern wir dich bis 22 Uhr, und zu festen Zeiten oder alle paar Stunden kommen Beispielsätze und Wiederholungsfragen (Einstellungen → Benachrichtigungen). Neue Fähigkeitsanalyse in Statistik mit Üben per Tipp. Auch alte Wörter kommen mindestens alle 90 Tage wieder. Dieses Update braucht die neue APK', 'Notificaciones: si no estudias un día, te avisamos hasta las 22:00, y puedes recibir frases y preguntas de repaso a horas fijas o cada pocas horas (Ajustes → Notificaciones). Nuevo análisis de habilidades en Estadísticas con práctica en un toque. Incluso las palabras antiguas vuelven al menos cada 90 días. Esta actualización necesita el nuevo APK'],
+  ['0.15.0', '알림이 생겼어요: 그날 공부를 안 하면 밤 10시까지 계속 알려 드리고, 원하는 시각이나 몇 시간마다 예문·복습 문제를 보내 드려요(설정 → 알림). 알림은 화면 위에 배너로 떠요. 기록 탭의 실력 분석에서 잘하는 부분과 더 연습할 부분을, 취약한 단어와 문장에서 자주 틀리는 단어·문장을 보고 바로 연습할 수 있어요. 오래전에 외운 단어도 최대 90일에 한 번은 다시 나와요. 이번엔 새 설치 파일(APK)이 필요해요', 'Notifications: if you skip a day we keep reminding you until 10 PM, and you can get example sentences and review questions at set times or every few hours (Settings → Notifications). Notifications pop up as banners. Stats now shows a skill analysis plus the words and sentences you miss most, with one-tap practice. Even old words now come back at least every 90 days. This update needs the new APK', '通知が追加されました：その日に勉強しないと夜10時まで通知し、決めた時刻や数時間ごとに例文・復習問題を送ります（設定 → 通知）。通知はバナーで表示されます。記録タブの実力分析と、苦手な単語・文の一覧からすぐ練習できます。昔覚えた単語も最低90日に一度は出てきます。今回は新しいAPKが必要です', 'Notifications : si vous sautez un jour, rappels jusqu\'à 22 h, et phrases ou questions de révision à heures fixes ou toutes les X heures (Paramètres → Notifications). Les notifications s\'affichent en bannière. Stats montre une analyse des compétences et les mots et phrases que vous ratez le plus, avec entraînement en un geste. Même les vieux mots reviennent au moins tous les 90 jours. Cette mise à jour nécessite le nouvel APK', 'Benachrichtigungen: An Tagen ohne Lernen erinnern wir dich bis 22 Uhr, und zu festen Zeiten oder alle paar Stunden kommen Beispielsätze und Wiederholungsfragen (Einstellungen → Benachrichtigungen). Benachrichtigungen erscheinen als Banner. Statistik zeigt eine Fähigkeitsanalyse und die Wörter und Sätze, die du am häufigsten falsch hast, mit Üben per Tipp. Auch alte Wörter kommen mindestens alle 90 Tage wieder. Dieses Update braucht die neue APK', 'Notificaciones: si no estudias un día, te avisamos hasta las 22:00, y puedes recibir frases y preguntas de repaso a horas fijas o cada pocas horas (Ajustes → Notificaciones). Los avisos aparecen como banner. Estadísticas muestra un análisis de habilidades y las palabras y frases que más fallas, con práctica en un toque. Incluso las palabras antiguas vuelven al menos cada 90 días. Esta actualización necesita el nuevo APK'],
   ['0.14.0', '실력 테스트로 건너뛰기: 이미 아는 단원은 테스트를 보고 통과하면 건너뛸 수 있어요(학습 화면 위 ⏩ 버튼이나 단원 옆 ⏩)', 'Skip ahead with a test: pass a quick test to skip units you already know (⏩ at the top of the path or next to a unit)', '実力テストでスキップ：知っているユニットはテストに合格すればスキップできます（学習画面の上の ⏩ か、ユニット横の ⏩）', 'Avancez grâce à un test : réussissez un test rapide pour passer les unités que vous connaissez (⏩ en haut du parcours ou à côté d\'une unité)', 'Mit einem Test überspringen: Bestehe einen kurzen Test, um Lektionen zu überspringen, die du schon kannst (⏩ oben im Pfad oder neben einer Lektion)', 'Salta con una prueba: aprueba una prueba rápida para saltarte las lecciones que ya sabes (⏩ arriba del camino o junto a una lección)'],
   ['0.13.2', '뜻이 같은 단어(我们·咱们 = 우리처럼)나 소리가 같은 단어가 보기로 함께 나오지 않아요. 결과창이 떠도 아래 보기까지 스크롤해서 볼 수 있어요', 'Answer choices no longer include two words with the same meaning or sound, and you can scroll to see every choice while the result panel is open', '意味が同じ単語や発音が同じ単語が選択肢に一緒に出なくなりました。結果パネルが出ていても、下の選択肢までスクロールして見られます', 'Les choix ne contiennent plus deux mots de même sens ou de même son, et on peut faire défiler jusqu’au dernier choix quand le résultat est affiché', 'Die Antworten enthalten keine zwei Wörter mit gleicher Bedeutung oder gleichem Klang mehr, und du kannst bei geöffnetem Ergebnis bis zur letzten Antwort scrollen', 'Las opciones ya no incluyen dos palabras con el mismo significado o sonido, y puedes desplazarte hasta la última opción con el resultado abierto'],
   ['0.13.1', '듣기 문제가 뜨면 🔊를 누르지 않아도 소리가 바로 나요. 앱을 막 켰을 때나 인터넷이 약할 때 소리가 안 나던 문제도 고쳤어요', 'Listening questions now play the sound right away, without tapping 🔊. Fixed silent audio right after opening the app or on a weak connection', '聞き取り問題が出たら🔊を押さなくてもすぐ音が出ます。アプリを開いた直後や通信が弱いときに音が出なかった問題も直しました', 'Les questions d\'écoute jouent le son tout de suite, sans toucher 🔊. Correction du son muet juste après l\'ouverture de l\'app ou avec une connexion faible', 'Hörfragen spielen den Ton jetzt sofort ab, ohne 🔊 zu tippen. Behoben: kein Ton direkt nach dem Öffnen der App oder bei schwacher Verbindung', 'Las preguntas de escucha suenan enseguida, sin tocar 🔊. Arreglado el audio mudo justo al abrir la app o con conexión débil'],
@@ -331,6 +331,16 @@ const UI_TEXT = {
     '맞힌 문제': 'Correct',
     '다시 도전': 'Try again',
     // v0.15.0 알림·실력 분석
+    '취약한 단어와 문장': 'Weak words & sentences',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': 'Every answer is recorded per word and per sentence. The more recently and often you miss one, the higher it ranks.',
+    '자주 틀린 문제': 'Often missed',
+    '{x}/{n}번 틀림': 'missed {x}/{n}',
+    '취약한 단어 집중 연습': 'Practice weak words',
+    '자주 틀린 문장': 'Often-missed sentences',
+    '자주 틀린 문장 다시 풀기': 'Retry missed sentences',
+    '자주 틀리는 단어 {n}개: {w}': '{n} words you often miss: {w}',
+    '공부 알림': 'Study reminders',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': 'Notifications pop up as banners. If you don\'t see them, turn on pop-up display in phone Settings → Notifications → 하루한입 → Study reminders.',
     '뜻 이해': 'Meaning',
     '떠올려 쓰기': 'Recall & write',
     '발음과 읽기': 'Pronunciation & reading',
@@ -654,6 +664,16 @@ const UI_TEXT = {
     '맞힌 문제': '正解数',
     '다시 도전': 'もう一度挑戦',
     // v0.15.0 알림·실력 분석
+    '취약한 단어와 문장': '苦手な単語と文',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': '問題を解くたびに単語・文ごとの間違いを記録します。最近、よく間違えるものほど上に来ます。',
+    '자주 틀린 문제': 'よく間違える問題',
+    '{x}/{n}번 틀림': '{n}回中{x}回ミス',
+    '취약한 단어 집중 연습': '苦手な単語を集中練習',
+    '자주 틀린 문장': 'よく間違える文',
+    '자주 틀린 문장 다시 풀기': '間違えた文をもう一度',
+    '자주 틀리는 단어 {n}개: {w}': 'よく間違える単語{n}個：{w}',
+    '공부 알림': '学習通知',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': '通知は画面上部にバナーで表示されます。表示されない場合は、設定 → 通知 → 하루한입 → 学習通知 でポップアップ表示をオンにしてください。',
     '뜻 이해': '意味の理解',
     '떠올려 쓰기': '思い出して書く',
     '발음과 읽기': '発音と読み',
@@ -977,6 +997,16 @@ const UI_TEXT = {
     '맞힌 문제': 'Bonnes réponses',
     '다시 도전': 'Réessayer',
     // v0.15.0 알림·실력 분석
+    '취약한 단어와 문장': 'Mots et phrases difficiles',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': 'Chaque réponse est enregistrée par mot et par phrase. Plus une erreur est récente et fréquente, plus elle monte.',
+    '자주 틀린 문제': 'Souvent raté',
+    '{x}/{n}번 틀림': '{x}/{n} erreurs',
+    '취약한 단어 집중 연습': 'Travailler les mots difficiles',
+    '자주 틀린 문장': 'Phrases souvent ratées',
+    '자주 틀린 문장 다시 풀기': 'Refaire les phrases ratées',
+    '자주 틀리는 단어 {n}개: {w}': '{n} mots souvent ratés : {w}',
+    '공부 알림': 'Rappels d\'étude',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': 'Les notifications s\'affichent en bannière. Sinon, activez l\'affichage en pop-up dans Paramètres → Notifications → 하루한입 → Rappels d\'étude.',
     '뜻 이해': 'Compréhension',
     '떠올려 쓰기': 'Rappel et écriture',
     '발음과 읽기': 'Prononciation et lecture',
@@ -1300,6 +1330,16 @@ const UI_TEXT = {
     '맞힌 문제': 'Richtig',
     '다시 도전': 'Nochmal versuchen',
     // v0.15.0 알림·실력 분석
+    '취약한 단어와 문장': 'Schwierige Wörter & Sätze',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': 'Jede Antwort wird pro Wort und Satz gespeichert. Je häufiger und kürzlicher ein Fehler, desto weiter oben.',
+    '자주 틀린 문제': 'Oft falsch',
+    '{x}/{n}번 틀림': '{x}/{n} falsch',
+    '취약한 단어 집중 연습': 'Schwierige Wörter üben',
+    '자주 틀린 문장': 'Oft falsche Sätze',
+    '자주 틀린 문장 다시 풀기': 'Falsche Sätze wiederholen',
+    '자주 틀리는 단어 {n}개: {w}': '{n} oft falsche Wörter: {w}',
+    '공부 알림': 'Lern-Erinnerungen',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': 'Benachrichtigungen erscheinen als Banner. Falls nicht, aktiviere Pop-up in Einstellungen → Benachrichtigungen → 하루한입 → Lern-Erinnerungen.',
     '뜻 이해': 'Bedeutung verstehen',
     '떠올려 쓰기': 'Abrufen & schreiben',
     '발음과 읽기': 'Aussprache & Lesen',
@@ -1623,6 +1663,16 @@ const UI_TEXT = {
     '맞힌 문제': 'Aciertos',
     '다시 도전': 'Intentar de nuevo',
     // v0.15.0 알림·실력 분석
+    '취약한 단어와 문장': 'Palabras y frases difíciles',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': 'Cada respuesta se registra por palabra y por frase. Cuanto más reciente y frecuente el error, más arriba aparece.',
+    '자주 틀린 문제': 'Fallas frecuentes',
+    '{x}/{n}번 틀림': '{x}/{n} fallos',
+    '취약한 단어 집중 연습': 'Practicar palabras difíciles',
+    '자주 틀린 문장': 'Frases que más fallas',
+    '자주 틀린 문장 다시 풀기': 'Repetir frases falladas',
+    '자주 틀리는 단어 {n}개: {w}': '{n} palabras que sueles fallar: {w}',
+    '공부 알림': 'Avisos de estudio',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': 'Los avisos aparecen como banner. Si no los ves, activa la ventana emergente en Ajustes → Notificaciones → 하루한입 → Avisos de estudio.',
     '뜻 이해': 'Comprensión',
     '떠올려 쓰기': 'Recordar y escribir',
     '발음과 읽기': 'Pronunciación y lectura',
@@ -2862,7 +2912,7 @@ function home() {
 
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
   // 오늘의 추천: 복습(아래 버튼에 이미 있음)·다음 레슨이 아닌, 약한 능력·단원이 있을 때만
-  const homeRec = Object.keys(L().words).length >= 10 ? analyze().recs.find(r => r.go === 'skill' || r.go === 'unit') : null;
+  const homeRec = Object.keys(L().words).length >= 10 ? analyze().recs.find(r => r.go === 'skill' || r.go === 'unit' || r.go === 'weakWords') : null;
   render(`
     ${topStats()}
     ${cur ? '' : `<section class="card center"><h2>${tr('모든 레슨 완료!')} 🎉</h2><p class="muted">${tr('복습과 자유 연습으로 실력을 유지하세요.')}</p></section>`}
@@ -3085,6 +3135,7 @@ function startSession(kind, lesson, pool, opt = {}) {
   if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); ex = m.ex; ws = lesson.words.concat(m.mixed); }
   else if (kind === 'review') ({ ex, words: ws } = buildReview(pool || words));
   else if (kind === 'focus') ({ ex, words: ws } = buildFocus(pool || words, opt.modes, opt.first));
+  else if (kind === 'weakSent') { ({ ex, words: ws } = buildWeakSentences(opt.list)); kind = 'focus'; }
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else ({ ex, words: ws } = buildPractice());
   if (!ex.length) return home();
@@ -3543,6 +3594,7 @@ const AUTO_NEXT_MS = 1000;
 function result(ok, w, opt = {}) {
   S.total++;
   trackSkill(S.ex[S.i] && S.ex[S.i].mode, ok);
+  trackWeak(S.ex[S.i] && S.ex[S.i].mode, ok, w);
   if (ok) { S.right++; S.combo++; S.bestCombo = Math.max(S.bestCombo, S.combo); sfx('good'); }
   else {
     S.combo = 0; sfx('bad'); S.missed.add(w.id);
@@ -3902,6 +3954,59 @@ function trackSkill(mode, ok) {
   c.acc += 0.1 * ((ok ? 1 : 0) - c.acc);
   c.n++; c.last = dayKey();
 }
+/* 단어별·문장별 틀린 기록 (계속 쌓아서 취약한 단어·문장을 뽑습니다)
+   words[id] = { n: 푼 횟수, x: 틀린 횟수, lw: 마지막으로 틀린 날, m: { 문제 방향: 틀린 횟수 } }
+   sents[문장] = { id: 단어, r: 읽기, k: 뜻, n, x, lw }
+   취약도 = 베이즈 평활한 오답률 (x + 1) / (n + 3) × 최근성(마지막 오답 후 30일마다 절반쯤, 최소 0.4) × 반복 오답 가중 */
+function trackWeak(mode, ok, w) {
+  if (!mode || !w || !w.id || !lang || mode === 'match' || mode === 'intro') return;
+  const wk = L().weak || (L().weak = { words: {}, sents: {} });
+  const t = dayKey();
+  const c = wk.words[w.id] || (wk.words[w.id] = { n: 0, x: 0, m: {} });
+  c.n++;
+  if (!ok) { c.x++; c.lw = t; c.m[mode] = (c.m[mode] || 0) + 1; }
+  if (SENTENCE_KINDS.has(mode) && w.ex) {
+    const sc = wk.sents[w.ex] || (wk.sents[w.ex] = { id: w.id, r: w.exReading || '', k: w.exMeaning || '', n: 0, x: 0 });
+    sc.n++;
+    if (!ok) { sc.x++; sc.lw = t; }
+  }
+}
+function weakScore(c, t = dayKey()) {
+  if (!c || !c.x) return 0;
+  const age = c.lw ? Math.max(0, daysBetween(c.lw, t)) : 60;
+  return (c.x + 1) / (c.n + 3) * Math.max(0.4, Math.pow(0.5, age / 30)) * (1 + 0.15 * Math.min(c.x, 5));
+}
+function weakList() {
+  const wk = L().weak || { words: {}, sents: {} }, t = dayKey();
+  const ws = Object.entries(wk.words).map(([id, c]) => ({ w: byId(id), c, k: weakScore(c, t) }))
+    .filter(x => x.w && x.k > 0).sort((a, b) => b.k - a.k).slice(0, 10);
+  const ss = Object.entries(wk.sents).map(([text, c]) => ({ text, c, w: byId(c.id), k: weakScore(c, t) }))
+    .filter(x => x.w && x.k > 0).sort((a, b) => b.k - a.k).slice(0, 8);
+  return { ws, ss };
+}
+// 취약한 문장 그대로 연습 (그 문장으로 조립·빈칸·뜻·듣기)
+function buildWeakSentences(list) {
+  const kinds = ['build', 'sentenceMeaning', 'cloze', 'listenSentence', 'koSentence'];
+  const ex = [], used = [];
+  list.forEach((x, i) => {
+    const w = { ...x.w, ex: x.text, exReading: x.c.r, exMeaning: x.c.k, examples: [] };
+    used.push(x.w);
+    ex.push(makeEx(w, kinds[i % kinds.length]));
+    if (i < 4) ex.push(makeEx(w, kinds[(i + 2) % kinds.length]));
+  });
+  return { ex: shuffle(ex), words: used };
+}
+function weakCard(wl) {
+  if (!wl.ws.length && !wl.ss.length) return '';
+  const top = c => { const e = Object.entries(c.m || {}).sort((a, b) => b[1] - a[1])[0]; return e ? modeLabel(e[0]) : ''; };
+  return `<section class="card stack weak"><h2>🔎 ${tr('취약한 단어와 문장')}</h2>
+    <p class="small muted">${tr('문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.')}</p>
+    ${wl.ws.length ? `<div class="list">${wl.ws.map(x => `<div class="row spread weak-row"><span><b class="zh">${esc(x.w.word)}</b> ${showReading(x.w) ? `<span class="py small">${esc(x.w.reading)}</span> ` : ''}<span class="small">${esc(x.w.meaning)}</span>${top(x.c) ? `<br><span class="small muted">${tr('자주 틀린 문제')}: ${esc(top(x.c))}</span>` : ''}</span><span class="small muted">${tr('{x}/{n}번 틀림', { x: x.c.x, n: x.c.n })}</span></div>`).join('')}</div>
+      <button class="btn-ghost" id="weak-words">🎯 ${tr('취약한 단어 집중 연습')}</button>` : ''}
+    ${wl.ss.length ? `<h3>${tr('자주 틀린 문장')}</h3><div class="list">${wl.ss.map(x => `<div class="row spread weak-row"><span><span class="zh">${esc(x.text)}</span><br><span class="small muted">${esc(x.c.k)}</span></span><span class="small muted">${tr('{x}/{n}번 틀림', { x: x.c.x, n: x.c.n })}</span></div>`).join('')}</div>
+      <button class="btn-ghost" id="weak-sents">🧩 ${tr('자주 틀린 문장 다시 풀기')}</button>` : ''}
+  </section>`;
+}
 function analyze() {
   const p = L().words, t = dayKey();
   const unitStats = units.map(u => {
@@ -3925,6 +4030,8 @@ function analyze() {
   const due = dueWords().length;
   if (due) recs.push({ go: 'review', icon: '🔁', text: tr('복습할 단어 {n}개가 기다려요', { n: due }) });
   if (weakSkill) recs.push({ go: 'skill', key: weakSkill.k, icon: SKILL_ICON[weakSkill.k], text: tr('{s} 정답률이 {p}%로 가장 낮아요. 집중 연습해요', { s: tr(SKILL_NAME[weakSkill.k]), p: Math.round(weakSkill.acc * 100) }) });
+  const wl = weakList();
+  if (wl.ws.length >= 3) recs.push({ go: 'weakWords', icon: '🔎', text: tr('자주 틀리는 단어 {n}개: {w}', { n: wl.ws.length, w: wl.ws.slice(0, 3).map(x => x.w.word).join(', ') }) });
   weakUnits.forEach(x => recs.push({ go: 'unit', unit: x.u.index, icon: x.u.emoji, text: tr('단원 {n} “{t}” 단어를 {p}%만 기억하고 있어요. 다시 볼까요?', { n: x.u.index + 1, t: x.u.title, p: Math.round(x.R * 100) }) }));
   const cur = currentLesson();
   if (cur && recs.length < 2) recs.push({ go: 'lesson', icon: '▶️', text: tr('다음 레슨: {t}', { t: `${units[cur.unit].title} · ${cur.title}` }) });
@@ -3936,6 +4043,7 @@ function runRec(r) {
   if (r.go === 'review') return dueWords().length ? startSession('review') : startSession('practice');
   if (r.go === 'skill') return startSession('focus', null, words, { modes: skillModes(r.key) });
   if (r.go === 'unit') return startSession('focus', null, units[r.unit].words);
+  if (r.go === 'weakWords') return startSession('focus', null, words, { first: weakList().ws.map(x => x.w.id) });
   if (r.go === 'lesson') { const cur = currentLesson(); return cur ? openLesson(cur.key) : home(); }
   home();
 }
@@ -3999,7 +4107,11 @@ function buildNotifications(now = new Date()) {
   if (hours.length && lang) {
     const p = L().words, t = dayKey();
     const known = words.filter(w => p[w.id]);
-    const ranked = known.length ? pickMixWords([], Math.min(known.length, PUSH_DAYS * hours.length)) : [];
+    // 자주 틀리는 단어·문장을 먼저, 그 다음 잊어 가거나 오래 안 본 단어
+    const wl = weakList();
+    const weakW = wl.ws.map(x => x.w);
+    const ranked = known.length ? weakW.concat(pickMixWords(weakW, Math.max(0, Math.min(known.length, PUSH_DAYS * hours.length) - weakW.length))) : [];
+    let si = 0;
     const fresh = words.filter(w => !p[w.id]).slice(0, PUSH_DAYS * hours.length);
     const a = known.length >= 10 ? analyze() : null;
     const weak = a && (a.weakSkill ? tr(SKILL_NAME[a.weakSkill.k]) : a.weakUnits[0] ? `${a.weakUnits[0].u.emoji} ${a.weakUnits[0].u.title}` : '');
@@ -4013,6 +4125,8 @@ function buildNotifications(now = new Date()) {
         const w = ranked.length ? ranked[k % ranked.length] : fresh[k % Math.max(1, fresh.length)];
         if (!w) continue;
         const rd = showReading(w) && w.reading ? ` (${w.reading})` : '';
+        const ws = k % 2 === 0 && wl.ss.length && k % 4 === 0 ? wl.ss[si++ % wl.ss.length] : null;
+        if (ws) { out.push({ id, at: when, title: `🧩 ${tr('자주 틀린 문장')}`, body: `${ws.text}${ws.c.r && lang.readingQuiz ? `\n${ws.c.r}` : ''}\n${ws.c.k || ''}`.trim(), extra: { go: 'word', id: ws.c.id } }); continue; }
         if (k % 2 === 0 && w.ex) out.push({ id, at: when, title: `📖 ${tr('오늘의 예문')}`, body: `${w.ex}${w.exReading && lang.readingQuiz ? `\n${w.exReading}` : ''}\n${w.exMeaning || ''}`.trim(), extra: { go: 'word', id: w.id } });
         else if (p[w.id]) out.push({ id, at: when, title: `🧠 ${tr('복습 문제')}`, body: tr('{w} — 무슨 뜻일까요? 눌러서 풀어 봐요', { w: w.word + rd }), extra: { go: 'word', id: w.id } });
         else out.push({ id, at: when, title: `🌱 ${tr('미리 보는 새 단어')}`, body: `${w.word}${rd} — ${w.meaning}`, extra: { go: 'lesson' } });
@@ -4027,12 +4141,12 @@ function syncNotifications(force) {
   clearTimeout(notifyTimer);
   notifyTimer = setTimeout(async () => {
     const st = state.settings;
-    const sig = JSON.stringify([dayKey(), new Date().getHours(), state.streak.last, st.remind, st.remindStart, st.remindEvery, st.push, st.pushEvery, st.pushHours, st.lang, uiLang]);
+    const sig = JSON.stringify([dayKey(), new Date().getHours(), state.streak.last, st.remind, st.remindStart, st.remindEvery, st.push, st.pushEvery, st.pushHours, st.lang, uiLang, lang ? Object.keys(L().words).length : 0]);
     if (!force && sig === notifySig) return;
     notifySig = sig;
     const want = st.remind || pushHoursOf(st).length;
     if (want && (await window.Native.notifyPermission(true)) !== 'granted') return;
-    await window.Native.scheduleReminders(want ? buildNotifications() : []);
+    await window.Native.scheduleReminders(want ? buildNotifications() : [], tr('공부 알림'));
   }, force ? 0 : 1500);
 }
 // 알림을 눌러 앱이 열렸을 때
@@ -4055,6 +4169,7 @@ function profile() {
   const t = dayKey();
   const avgR = learned ? Math.round(Object.values(p).reduce((a, c) => a + recall(c, t), 0) / learned * 100) : 0;
   const an = learned ? analyze() : null;
+  const wl = learned ? weakList() : { ws: [], ss: [] };
   render(`
     ${topStats()}
     <h1>${tr('기록')}</h1>
@@ -4077,6 +4192,7 @@ function profile() {
       }).join('')}</div>
     </section>
     ${learned ? analysisCard(an) : ''}
+    ${learned ? weakCard(wl) : ''}
     <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 ${tr('배운 단어로 자유 연습 (+5 XP)')}</button>
     <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ ${tr('60초 스피드 퀴즈')} ${L().speedBest ? `(${tr('최고 {n}점', { n: L().speedBest })})` : learned < SPEED_MIN_WORDS ? `(${tr('단어 {n}개부터', { n: SPEED_MIN_WORDS })})` : ''}</button>
     ${navBar()}
@@ -4085,6 +4201,8 @@ function profile() {
   on('#practice', 'click', () => startSession('practice'));
   on('#speed', 'click', startSpeed);
   on('[data-rec]', 'click', e => runRec(an.recs[Number(e.currentTarget.dataset.rec)]));
+  on('#weak-words', 'click', () => startSession('focus', null, words, { first: wl.ws.map(x => x.w.id) }));
+  on('#weak-sents', 'click', () => startSession('weakSent', null, null, { list: wl.ss }));
 }
 
 /* ================= 설정 ================= */
@@ -4104,6 +4222,7 @@ function notifySection(st) {
     ${st.push === 'times' ? `<div class="seg wrap">${[7, 9, 12, 13, 15, 18, 20, 22].map(h => `<button data-phour="${h}" class="${hours.includes(h) ? 'on' : ''}">${hourLabel(h)}</button>`).join('')}</div>` : ''}
     ${st.push === 'every' ? seg('pevery', [[2, tr('{n}시간마다', { n: 2 })], [3, tr('{n}시간마다', { n: 3 })], [4, tr('{n}시간마다', { n: 4 })]], st.pushEvery) : ''}
     ${st.push !== 'off' ? `<p class="small muted">${tr('잊어 가거나 오래 안 본 단어의 예문과 뜻 문제를 보내 드려요. 누르면 그 단어로 바로 연습해요.')}</p>` : ''}
+    <p class="small muted">${tr('알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.')}</p>
     <p class="small muted" id="notify-perm"></p>
     <button class="btn-ghost" id="notify-test">🔔 ${tr('알림 미리 보기')}</button>
   </section>`;
@@ -4129,7 +4248,7 @@ function bindNotifySection(st) {
     if ((await window.Native.notifyPermission(true)) !== 'granted') return settings();
     const all = buildNotifications();
     const n = all.find(x => x.id >= 5000) || { title: tr('하루한입'), body: tr('오늘 아직 한입도 안 했어요. 1분이면 충분해요 ✨'), extra: { go: 'lesson' } };
-    await window.Native.scheduleReminders(all.concat({ ...n, id: 9999, at: new Date(Date.now() + 5000) }));
+    await window.Native.scheduleReminders(all.concat({ ...n, id: 9999, at: new Date(Date.now() + 5000) }), tr('공부 알림'));
     const el = document.getElementById('notify-perm'); if (el) el.textContent = tr('5초 뒤에 알림이 와요.');
   });
 }

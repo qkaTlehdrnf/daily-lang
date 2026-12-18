@@ -313,3 +313,6 @@ body[data-script="kana"] .option.zh { font-size: 22px; }
 .home-rec { width: 100%; margin-bottom: 10px; }
 .analysis .progress { margin-top: 4px; }
 .opt { display: flex; flex-direction: column; gap: 6px; }
+.weak-row { align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.weak-row > span:last-child { white-space: nowrap; }
+.weak h3 { margin: 6px 0 0; font-size: 15px; }
