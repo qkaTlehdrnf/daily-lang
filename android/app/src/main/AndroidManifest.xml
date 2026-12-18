@@ -22,6 +22,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
+            <!-- OneDrive 로그인(마이크로소프트)을 마치면 브라우저가 이 주소로 앱을 다시 엽니다 -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="io.github.qkatlehdrnf.dailylang" android:host="auth" />
+            </intent-filter>
+
         </activity>
 
         <provider
