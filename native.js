@@ -15,8 +15,6 @@
   const FS = plugin('Filesystem');
   const WV = plugin('WebView');
   const LN = plugin('LocalNotifications');
-  const CHANNEL = 'study-banner';
-  let channelReady = false;
 
   /* ---------- 앱 안에서 바로 업데이트 ----------
      설치 파일(APK)을 다시 받지 않고, GitHub main 브랜치에서 바뀐 파일만 내려받아
@@ -132,6 +130,9 @@
   }
 
   const wait = ms => new Promise(r => setTimeout(r, ms));
+  // 공부 알림 채널 (scheduleReminders 에서 처음 한 번 만듭니다)
+  const CHANNEL = 'study-banner';
+  let channelReady = false;
   let speakSeq = 0;
 
   window.Native = {
