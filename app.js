@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.15.0';
+const APP_VERSION = '0.16.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.16.0', '학습 기록을 구글 드라이브나 OneDrive에 자동으로 동기화할 수 있어요(설정 → 클라우드 동기화). 폰을 바꾸거나 여러 기기에서 공부해도 기록이 합쳐져요. 이번엔 새 설치 파일(APK)이 필요해요', 'Sync your progress with Google Drive or OneDrive automatically (Settings → Cloud sync), so it follows you to a new phone or other devices. This update needs the new app file (APK)', 'Google ドライブや OneDrive に学習記録を自動同期できます(設定 → クラウド同期)。機種変更やほかの端末でも記録がまとまります。今回は新しいアプリファイル(APK)が必要です', 'Synchronisez vos progrès avec Google Drive ou OneDrive automatiquement (Réglages → Synchronisation cloud) : ils vous suivent sur un nouveau téléphone ou d’autres appareils. Cette mise à jour nécessite le nouveau fichier de l’appli (APK)', 'Synchronisiere deinen Lernstand automatisch mit Google Drive oder OneDrive (Einstellungen → Cloud-Sync), damit er dir auf ein neues Handy oder andere Geräte folgt. Dieses Update braucht die neue App-Datei (APK)', 'Sincroniza tu progreso con Google Drive u OneDrive automáticamente (Ajustes → Sincronización en la nube) para tenerlo en un móvil nuevo u otros dispositivos. Esta actualización necesita el nuevo archivo de la app (APK)'],
   ['0.15.0', '알림이 생겼어요: 그날 공부를 안 하면 밤 10시까지 계속 알려 드리고, 원하는 시각이나 몇 시간마다 예문·복습 문제를 보내 드려요(설정 → 알림). 알림은 화면 위에 배너로 떠요. 기록 탭의 실력 분석에서 잘하는 부분과 더 연습할 부분을, 취약한 단어와 문장에서 자주 틀리는 단어·문장을 보고 바로 연습할 수 있어요. 오래전에 외운 단어도 최대 90일에 한 번은 다시 나와요. 이번엔 새 설치 파일(APK)이 필요해요', 'Notifications: if you skip a day we keep reminding you until 10 PM, and you can get example sentences and review questions at set times or every few hours (Settings → Notifications). Notifications pop up as banners. Stats now shows a skill analysis plus the words and sentences you miss most, with one-tap practice. Even old words now come back at least every 90 days. This update needs the new APK', '通知が追加されました：その日に勉強しないと夜10時まで通知し、決めた時刻や数時間ごとに例文・復習問題を送ります（設定 → 通知）。通知はバナーで表示されます。記録タブの実力分析と、苦手な単語・文の一覧からすぐ練習できます。昔覚えた単語も最低90日に一度は出てきます。今回は新しいAPKが必要です', 'Notifications : si vous sautez un jour, rappels jusqu\'à 22 h, et phrases ou questions de révision à heures fixes ou toutes les X heures (Paramètres → Notifications). Les notifications s\'affichent en bannière. Stats montre une analyse des compétences et les mots et phrases que vous ratez le plus, avec entraînement en un geste. Même les vieux mots reviennent au moins tous les 90 jours. Cette mise à jour nécessite le nouvel APK', 'Benachrichtigungen: An Tagen ohne Lernen erinnern wir dich bis 22 Uhr, und zu festen Zeiten oder alle paar Stunden kommen Beispielsätze und Wiederholungsfragen (Einstellungen → Benachrichtigungen). Benachrichtigungen erscheinen als Banner. Statistik zeigt eine Fähigkeitsanalyse und die Wörter und Sätze, die du am häufigsten falsch hast, mit Üben per Tipp. Auch alte Wörter kommen mindestens alle 90 Tage wieder. Dieses Update braucht die neue APK', 'Notificaciones: si no estudias un día, te avisamos hasta las 22:00, y puedes recibir frases y preguntas de repaso a horas fijas o cada pocas horas (Ajustes → Notificaciones). Los avisos aparecen como banner. Estadísticas muestra un análisis de habilidades y las palabras y frases que más fallas, con práctica en un toque. Incluso las palabras antiguas vuelven al menos cada 90 días. Esta actualización necesita el nuevo APK'],
   ['0.14.0', '실력 테스트로 건너뛰기: 이미 아는 단원은 테스트를 보고 통과하면 건너뛸 수 있어요(학습 화면 위 ⏩ 버튼이나 단원 옆 ⏩)', 'Skip ahead with a test: pass a quick test to skip units you already know (⏩ at the top of the path or next to a unit)', '実力テストでスキップ：知っているユニットはテストに合格すればスキップできます（学習画面の上の ⏩ か、ユニット横の ⏩）', 'Avancez grâce à un test : réussissez un test rapide pour passer les unités que vous connaissez (⏩ en haut du parcours ou à côté d\'une unité)', 'Mit einem Test überspringen: Bestehe einen kurzen Test, um Lektionen zu überspringen, die du schon kannst (⏩ oben im Pfad oder neben einer Lektion)', 'Salta con una prueba: aprueba una prueba rápida para saltarte las lecciones que ya sabes (⏩ arriba del camino o junto a una lección)'],
   ['0.13.2', '뜻이 같은 단어(我们·咱们 = 우리처럼)나 소리가 같은 단어가 보기로 함께 나오지 않아요. 결과창이 떠도 아래 보기까지 스크롤해서 볼 수 있어요', 'Answer choices no longer include two words with the same meaning or sound, and you can scroll to see every choice while the result panel is open', '意味が同じ単語や発音が同じ単語が選択肢に一緒に出なくなりました。結果パネルが出ていても、下の選択肢までスクロールして見られます', 'Les choix ne contiennent plus deux mots de même sens ou de même son, et on peut faire défiler jusqu’au dernier choix quand le résultat est affiché', 'Die Antworten enthalten keine zwei Wörter mit gleicher Bedeutung oder gleichem Klang mehr, und du kannst bei geöffnetem Ergebnis bis zur letzten Antwort scrollen', 'Las opciones ya no incluyen dos palabras con el mismo significado o sonido, y puedes desplazarte hasta la última opción con el resultado abierto'],
@@ -379,6 +380,27 @@ const UI_TEXT = {
     '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': 'Notifications are off on your phone. Allow them in Settings → Apps → 하루한입 → Notifications.',
     '알림 미리 보기': 'Preview a notification',
     '5초 뒤에 알림이 와요.': 'A notification will arrive in 5 seconds.',
+    // v0.16.0 클라우드 동기화
+    '클라우드 동기화': 'Cloud sync',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': 'Saves your progress in a folder only this app uses in your Google Drive or OneDrive, and merges it with your other devices automatically. It never looks at your other files.',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': 'Syncs automatically when you finish studying, close the app or open it again.',
+    '구글 드라이브': 'Google Drive',
+    '구글 드라이브 연결': 'Connect Google Drive',
+    'OneDrive 연결': 'Connect OneDrive',
+    '{P}에 연결돼 있어요.': 'Connected to {P}.',
+    '지금 동기화': 'Sync now',
+    '연결 끊기': 'Disconnect',
+    '마지막 동기화: {t}': 'Last sync: {t}',
+    '아직 동기화하지 않았어요.': 'Not synced yet.',
+    '동기화하는 중…': 'Syncing…',
+    '동기화하지 못했어요: {e}': 'Could not sync: {e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} was disconnected. Please connect again.',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'Cloud sync needs the new app file (v{v}). Get it with “Check for updates” above.',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'Cloud sync works in the Android app. On the web, use Export and Import below.',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Disconnect? Your progress saved in the cloud is not deleted.',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Your progress syncs with {P}. You can also keep a copy as a file.',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'Sign in with your Microsoft account in the browser…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive is coming soon (the app still needs to be registered).',
   },
   ja: {
     '병음': 'ピンイン',
@@ -712,6 +734,27 @@ const UI_TEXT = {
     '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': 'スマホで通知がオフになっています。設定 → アプリ → 하루한입 → 通知 で許可してください。',
     '알림 미리 보기': '通知をプレビュー',
     '5초 뒤에 알림이 와요.': '5秒後に通知が届きます。',
+    // v0.16.0 클라우드 동기화
+    '클라우드 동기화': 'クラウド同期',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': '学習記録を Google ドライブまたは OneDrive のこのアプリ専用フォルダに保存し、ほかの端末の記録と自動でまとめます。ほかのファイルは見ません。',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': '学習を終えたとき、アプリを閉じたとき、また開いたときに自動で同期します。',
+    '구글 드라이브': 'Google ドライブ',
+    '구글 드라이브 연결': 'Google ドライブに接続',
+    'OneDrive 연결': 'OneDrive に接続',
+    '{P}에 연결돼 있어요.': '{P} に接続しています。',
+    '지금 동기화': '今すぐ同期',
+    '연결 끊기': '接続を解除',
+    '마지막 동기화: {t}': '最後の同期: {t}',
+    '아직 동기화하지 않았어요.': 'まだ同期していません。',
+    '동기화하는 중…': '同期しています…',
+    '동기화하지 못했어요: {e}': '同期できませんでした: {e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} の接続が切れました。もう一度接続してください。',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'クラウド同期には新しいアプリファイル(v{v})が必要です。上の「アップデートを確認」から入手してください。',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'クラウド同期は Android アプリで使えます。Web では下のエクスポート・インポートを使ってください。',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '接続を解除しますか？クラウドに保存された記録は消しません。',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': '学習記録は {P} と同期されます。ファイルとして別に保存することもできます。',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'ブラウザで Microsoft アカウントにサインインしてください…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive は準備中です(アプリの登録が必要です)。',
   },
   fr: {
     '병음': 'Pinyin',
@@ -1045,6 +1088,27 @@ const UI_TEXT = {
     '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': 'Les notifications sont désactivées. Autorisez-les dans Paramètres → Applications → 하루한입 → Notifications.',
     '알림 미리 보기': 'Aperçu d\'une notification',
     '5초 뒤에 알림이 와요.': 'Une notification arrive dans 5 secondes.',
+    // v0.16.0 클라우드 동기화
+    '클라우드 동기화': 'Synchronisation cloud',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': 'Enregistre vos progrès dans un dossier réservé à cette appli dans votre Google Drive ou OneDrive, et les fusionne automatiquement avec vos autres appareils. Vos autres fichiers ne sont jamais lus.',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': 'Synchronise automatiquement à la fin d’une séance, à la fermeture et à la réouverture de l’appli.',
+    '구글 드라이브': 'Google Drive',
+    '구글 드라이브 연결': 'Connecter Google Drive',
+    'OneDrive 연결': 'Connecter OneDrive',
+    '{P}에 연결돼 있어요.': 'Connecté à {P}.',
+    '지금 동기화': 'Synchroniser',
+    '연결 끊기': 'Déconnecter',
+    '마지막 동기화: {t}': 'Dernière synchro : {t}',
+    '아직 동기화하지 않았어요.': 'Pas encore synchronisé.',
+    '동기화하는 중…': 'Synchronisation…',
+    '동기화하지 못했어요: {e}': 'Synchronisation impossible : {e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} a été déconnecté. Reconnectez-le.',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'La synchro cloud nécessite le nouveau fichier de l’appli (v{v}). Récupérez-le avec « Rechercher des mises à jour » ci-dessus.',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'La synchro cloud fonctionne dans l’appli Android. Sur le web, utilisez Exporter et Importer ci-dessous.',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Déconnecter ? Vos progrès enregistrés dans le cloud ne sont pas supprimés.',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Vos progrès sont synchronisés avec {P}. Vous pouvez aussi en garder une copie en fichier.',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'Connectez-vous avec votre compte Microsoft dans le navigateur…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive arrive bientôt (l’appli doit encore être enregistrée).',
   },
   de: {
     '병음': 'Pinyin',
@@ -1378,6 +1442,27 @@ const UI_TEXT = {
     '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': 'Benachrichtigungen sind aus. Erlaube sie unter Einstellungen → Apps → 하루한입 → Benachrichtigungen.',
     '알림 미리 보기': 'Benachrichtigung testen',
     '5초 뒤에 알림이 와요.': 'In 5 Sekunden kommt eine Benachrichtigung.',
+    // v0.16.0 클라우드 동기화
+    '클라우드 동기화': 'Cloud-Sync',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': 'Speichert deinen Lernstand in einem Ordner nur für diese App in deinem Google Drive oder OneDrive und führt ihn automatisch mit deinen anderen Geräten zusammen. Deine anderen Dateien werden nie gelesen.',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': 'Synchronisiert automatisch nach dem Lernen, beim Schließen und beim erneuten Öffnen der App.',
+    '구글 드라이브': 'Google Drive',
+    '구글 드라이브 연결': 'Google Drive verbinden',
+    'OneDrive 연결': 'OneDrive verbinden',
+    '{P}에 연결돼 있어요.': 'Mit {P} verbunden.',
+    '지금 동기화': 'Jetzt synchronisieren',
+    '연결 끊기': 'Trennen',
+    '마지막 동기화: {t}': 'Letzte Synchronisierung: {t}',
+    '아직 동기화하지 않았어요.': 'Noch nicht synchronisiert.',
+    '동기화하는 중…': 'Synchronisiere…',
+    '동기화하지 못했어요: {e}': 'Synchronisierung fehlgeschlagen: {e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} wurde getrennt. Bitte erneut verbinden.',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'Der Cloud-Sync braucht die neue App-Datei (v{v}). Hol sie dir oben mit „Nach Updates suchen“.',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'Der Cloud-Sync funktioniert in der Android-App. Im Web nutze unten Exportieren und Importieren.',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Trennen? Dein in der Cloud gespeicherter Lernstand wird nicht gelöscht.',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Dein Lernstand wird mit {P} synchronisiert. Du kannst ihn zusätzlich als Datei sichern.',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'Melde dich im Browser mit deinem Microsoft-Konto an…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive kommt bald (die App muss noch registriert werden).',
   },
   es: {
     '병음': 'Pinyin',
@@ -1711,6 +1796,27 @@ const UI_TEXT = {
     '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': 'Las notificaciones están desactivadas. Actívalas en Ajustes → Aplicaciones → 하루한입 → Notificaciones.',
     '알림 미리 보기': 'Ver un aviso de prueba',
     '5초 뒤에 알림이 와요.': 'Llegará un aviso en 5 segundos.',
+    // v0.16.0 클라우드 동기화
+    '클라우드 동기화': 'Sincronización en la nube',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': 'Guarda tu progreso en una carpeta que solo usa esta app en tu Google Drive o OneDrive y lo combina automáticamente con tus otros dispositivos. Nunca mira tus otros archivos.',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': 'Se sincroniza solo al terminar de estudiar, al cerrar la app y al volver a abrirla.',
+    '구글 드라이브': 'Google Drive',
+    '구글 드라이브 연결': 'Conectar Google Drive',
+    'OneDrive 연결': 'Conectar OneDrive',
+    '{P}에 연결돼 있어요.': 'Conectado a {P}.',
+    '지금 동기화': 'Sincronizar ahora',
+    '연결 끊기': 'Desconectar',
+    '마지막 동기화: {t}': 'Última sincronización: {t}',
+    '아직 동기화하지 않았어요.': 'Aún no se ha sincronizado.',
+    '동기화하는 중…': 'Sincronizando…',
+    '동기화하지 못했어요: {e}': 'No se pudo sincronizar: {e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} se desconectó. Vuelve a conectarlo.',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'La sincronización en la nube necesita el nuevo archivo de la app (v{v}). Consíguelo arriba con «Buscar actualizaciones».',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'La sincronización en la nube funciona en la app de Android. En la web, usa Exportar e Importar abajo.',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '¿Desconectar? Tu progreso guardado en la nube no se borra.',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Tu progreso se sincroniza con {P}. También puedes guardar una copia como archivo.',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'Inicia sesión con tu cuenta de Microsoft en el navegador…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive llegará pronto (falta registrar la app).',
   },
 };
 const UI_LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' };
@@ -1740,17 +1846,18 @@ const defaultState = () => ({
   xp: { total: 0, days: {} },
 });
 function load() {
-  try {
-    const s = JSON.parse(localStorage.getItem(STORE_KEY));
-    if (!s) return defaultState();
-    const d = defaultState();
-    const st = { ...d, ...s, schema: s.schema || 2, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
-    migrate(st);
-    capIntervals(st);
-    // v0.8.2: 내가 쓰는 언어(모국어)를 따로 저장합니다. 이미 쓰던 사람은 지금까지처럼 한국어로 둡니다.
-    if (!st.settings.native && (st.settings.lang || Object.keys(st.langs || {}).length)) st.settings.native = 'ko';
-    return st;
-  } catch (e) { return defaultState(); }
+  try { return normalize(JSON.parse(localStorage.getItem(STORE_KEY))); } catch (e) { return defaultState(); }
+}
+// 저장된 기록(이 기기 것이든 백업·클라우드에서 온 것이든)을 지금 버전 모양으로 맞춥니다
+function normalize(s) {
+  if (!s) return defaultState();
+  const d = defaultState();
+  const st = { ...d, ...s, schema: s.schema || 2, settings: { ...d.settings, ...s.settings }, xp: { ...d.xp, ...s.xp }, streak: { ...d.streak, ...s.streak } };
+  migrate(st);
+  capIntervals(st);
+  // v0.8.2: 내가 쓰는 언어(모국어)를 따로 저장합니다. 이미 쓰던 사람은 지금까지처럼 한국어로 둡니다.
+  if (!st.settings.native && (st.settings.lang || Object.keys(st.langs || {}).length)) st.settings.native = 'ko';
+  return st;
 }
 // v0.2 (상자 방식, 단원당 레슨 5개) → v0.3 (기억 안정도 방식, 단원당 레슨 6개)
 // v0.7 (언어 하나: 'zh') → v0.8 (언어팩 단위: 'ko-zh' = 한국어 화자가 배우는 중국어)
@@ -1795,7 +1902,7 @@ function migrateBoxes(st) {
 }
 let state = load();
 setUiLang(state.settings.native);
-function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} if (typeof syncNotifications === 'function') syncNotifications(); }
+function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} if (typeof syncNotifications === 'function') syncNotifications(); if (typeof cloudLater === 'function') cloudLater(); }
 function L() {
   const c = state.settings.lang || '_';
   if (!state.langs[c]) state.langs[c] = { words: {}, lessons: {} };
@@ -4252,6 +4359,273 @@ function bindNotifySection(st) {
     const el = document.getElementById('notify-perm'); if (el) el.textContent = tr('5초 뒤에 알림이 와요.');
   });
 }
+/* ================= 클라우드 동기화 (구글 드라이브 · OneDrive) =================
+   학습 기록(state) 전체를 클라우드의 "이 앱 전용 폴더"에 파일 하나로 둡니다. 어느 클라우드를 쓸지는 설정에서 고릅니다(CLOUDS).
+   - 구글: 드라이브의 숨은 앱 폴더(appDataFolder), 권한 drive.appdata 하나. 드라이브 설정 → 앱 관리에서 지울 수 있어요.
+   - OneDrive: 앱/하루한입 폴더(approot), 권한 Files.ReadWrite.AppFolder 하나.
+   - 동기화 = 받아서 합치고(mergeStates) 달라졌으면 다시 올리기. 어느 쪽이 먼저 바뀌었는지 몰라도 결과가 같게,
+     단어마다 더 많이 연습한 쪽, 레슨은 더 높은 별, 날짜별 XP는 더 큰 쪽을 고릅니다.
+   - 언제: 앱을 켤 때·다시 열 때, 공부하고 저장한 뒤 잠시 후, 앱을 내릴 때, 설정의 지금 동기화.
+   - 연결 정보(파일 id, 마지막 동기화 시각)는 기록과 따로 이 기기에만 둡니다(기기마다 다르니까). */
+const CLOUD_KEY = 'daily-lang:cloud';
+const CLOUD_FILE = 'daily-lang-progress.json';
+const DRIVE = 'https://www.googleapis.com/drive/v3';
+const DRIVE_UP = 'https://www.googleapis.com/upload/drive/v3';
+const CLOUD_DELAY_MS = 20e3;   // 저장하고 이만큼 조용하면 올립니다(문제마다 올리지 않게)
+const CLOUD_NATIVE_MIN = '0.16.0';
+let cloudBusy = null, cloudTimer = null, cloudDirty = false;
+function cloudInfo() { try { return JSON.parse(localStorage.getItem(CLOUD_KEY)) || {}; } catch (e) { return {}; } }
+function setCloudInfo(patch) { const c = { ...cloudInfo(), ...patch }; try { localStorage.setItem(CLOUD_KEY, JSON.stringify(c)); } catch (e) {} return c; }
+const cloudOn = () => !!(NATIVE && window.Native.hasDrive && cloudInfo().on && cloudOf().ready());
+function cloudLater() {
+  if (!cloudOn()) return;
+  cloudDirty = true;
+  clearTimeout(cloudTimer);
+  cloudTimer = setTimeout(() => cloudSync().catch(() => {}), CLOUD_DELAY_MS);
+}
+// 공부한 흔적이 있는지(새 기기에서 처음 연결하면 클라우드 기록을 그대로 받기 위해)
+const hasProgress = st => (st.xp && st.xp.total > 0) || Object.values(st.langs || {}).some(l => Object.keys(l.words || {}).length);
+function newerCard(b, a) {
+  if ((b.reps || 0) !== (a.reps || 0)) return (b.reps || 0) > (a.reps || 0);
+  return (b.last || '') > (a.last || '');
+}
+// 숫자는 큰 쪽, 나머지는 a를 두고 a에 없는 것만 b에서
+function maxMerge(a, b) {
+  const out = { ...b, ...a };
+  for (const [k, v] of Object.entries(b || {})) if (typeof v === 'number' && typeof a[k] === 'number') out[k] = Math.max(a[k], v);
+  return out;
+}
+/* 두 기록 합치기. a = 이 기기, b = 클라우드. 순서를 바꿔도 공부 기록은 같은 결과가 나옵니다
+   (설정만 이 기기 것을 둡니다: 소리·알림 같은 건 기기마다 다르게 쓸 수 있어서).
+   초기화(reset)는 epoch 로 구분해서, 나중에 초기화한 쪽이 그대로 이깁니다. */
+function mergeStates(a, b) {
+  const copy = x => JSON.parse(JSON.stringify(x));
+  if ((a.epoch || 0) !== (b.epoch || 0)) return copy((a.epoch || 0) > (b.epoch || 0) ? a : b);
+  if (!hasProgress(a)) return { ...copy(b), settings: { ...a.settings, ...b.settings } };
+  const out = copy(a);
+  for (const [k, v] of Object.entries(b.settings || {})) if (out.settings[k] == null) out.settings[k] = v;
+  for (const [id, lb] of Object.entries(b.langs || {})) {
+    const la = out.langs[id] || (out.langs[id] = {});
+    for (const [k, v] of Object.entries(lb)) {
+      if (k === 'words') {
+        const w = la.words || (la.words = {});
+        for (const [wid, c] of Object.entries(v || {})) if (!w[wid] || newerCard(c, w[wid])) w[wid] = c;
+      } else if (k === 'lessons') {
+        const ls = la.lessons || (la.lessons = {});
+        for (const [key, r] of Object.entries(v || {})) ls[key] = ls[key] ? maxMerge(ls[key], r) : r;
+      } else if (k === 'skills') {
+        const sk = la.skills || (la.skills = {});
+        for (const [key, r] of Object.entries(v || {})) if (!sk[key] || (r.n || 0) > (sk[key].n || 0)) sk[key] = r;
+      } else if (typeof v === 'number') la[k] = Math.max(typeof la[k] === 'number' ? la[k] : -Infinity, v);
+      else if (la[k] == null) la[k] = copy(v);
+    }
+  }
+  // XP: 날짜마다 큰 쪽. 합계는 각자의 합계에 상대 쪽이 그날 더 한 만큼을 더해서 큰 쪽
+  const da = a.xp.days || {}, db = b.xp.days || {};
+  const extra = (x, y) => Object.entries(y).reduce((s, [d, n]) => s + Math.max(0, n - (x[d] || 0)), 0);
+  out.xp.days = { ...da };
+  for (const [d, n] of Object.entries(db)) out.xp.days[d] = Math.max(da[d] || 0, n);
+  out.xp.total = Math.max((a.xp.total || 0) + extra(da, db), (b.xp.total || 0) + extra(db, da));
+  // 연속 학습: 두 기기의 연속 기간(시작일~마지막 날)이 겹치거나 이어지면 하나로 잇고, 아니면 더 최근 쪽
+  const sa = a.streak || {}, sb = b.streak || {};
+  const [hi, lo] = (sb.last || '') > (sa.last || '') ? [sb, sa] : [sa, sb];
+  out.streak = { ...hi };
+  if (hi.last && lo.last && hi.count && lo.count) {
+    const start = x => addDays(x.last, 1 - x.count);
+    const loStart = start(lo), hiStart = start(hi);
+    if (loStart < hiStart && daysBetween(lo.last, hiStart) <= 1) out.streak.count = daysBetween(loStart, hi.last) + 1;
+    else if (hi.last === lo.last) out.streak.count = Math.max(hi.count, lo.count);
+  }
+  out.streak.best = Math.max(sa.best || 0, sb.best || 0, out.streak.count || 0);
+  return out;
+}
+async function driveFetch(token, url, opt = {}) {
+  const r = await fetch(url, { ...opt, headers: { Authorization: `Bearer ${token}`, ...(opt.headers || {}) } });
+  if (r.status === 401 || r.status === 403) throw Object.assign(new Error(`drive ${r.status}`), { code: 'NEED_CONSENT' });
+  if (!r.ok && r.status !== 404) throw new Error(`drive ${r.status}`);
+  return r;
+}
+/* --- OneDrive (마이크로소프트 계정) ---
+   브라우저에서 로그인(PKCE) → io.github.qkatlehdrnf.dailylang://auth 로 앱이 다시 열림 → 코드로 토큰 교환.
+   권한은 Files.ReadWrite.AppFolder 하나라 OneDrive의 "앱/하루한입" 폴더만 씁니다.
+   갱신 토큰은 이 기기에만 둡니다(daily-lang:cloud-ms). MS_CLIENT_ID 는 Azure 앱 등록의 클라이언트 ID(비밀값 아님, README 참고). */
+const MS_CLIENT_ID = '';
+const MS_REDIRECT = 'io.github.qkatlehdrnf.dailylang://auth';
+const MS_AUTH = 'https://login.microsoftonline.com/common/oauth2/v2.0';
+const MS_SCOPE = 'Files.ReadWrite.AppFolder offline_access';
+const MS_KEY = 'daily-lang:cloud-ms';
+const GRAPH_FILE = `https://graph.microsoft.com/v1.0/me/drive/special/approot:/${CLOUD_FILE}:/content`;
+function msTokens() { try { return JSON.parse(localStorage.getItem(MS_KEY)) || {}; } catch (e) { return {}; } }
+function setMsTokens(t) { try { if (t) localStorage.setItem(MS_KEY, JSON.stringify(t)); else localStorage.removeItem(MS_KEY); } catch (e) {} }
+const b64url = bytes => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+async function msLogin() {
+  const verifier = b64url(crypto.getRandomValues(new Uint8Array(48)));
+  const challenge = b64url(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier))));
+  const st = b64url(crypto.getRandomValues(new Uint8Array(16)));
+  localStorage.setItem('daily-lang:ms-pkce', JSON.stringify({ verifier, state: st }));
+  const q = new URLSearchParams({ client_id: MS_CLIENT_ID, response_type: 'code', redirect_uri: MS_REDIRECT, scope: MS_SCOPE, code_challenge: challenge, code_challenge_method: 'S256', state: st, prompt: 'select_account' });
+  window.Native.openUrl(`${MS_AUTH}/authorize?${q}`);
+}
+async function msTokenRequest(form) {
+  const r = await window.Native.postForm(`${MS_AUTH}/token`, { client_id: MS_CLIENT_ID, scope: MS_SCOPE, ...form });
+  if (r.status !== 200 || !r.data.access_token) {
+    const bad = r.data && (r.data.error === 'invalid_grant' || r.data.error === 'interaction_required');
+    throw Object.assign(new Error((r.data && r.data.error) || `token ${r.status}`), bad ? { code: 'NEED_CONSENT' } : {});
+  }
+  const t = { access: r.data.access_token, refresh: r.data.refresh_token || msTokens().refresh, exp: Date.now() + (r.data.expires_in || 3600) * 1000 };
+  setMsTokens(t);
+  return t.access;
+}
+// 로그인을 마치고 앱이 다시 열렸을 때
+async function onMsRedirect(url) {
+  if (!url || !url.startsWith(MS_REDIRECT)) return;
+  window.Native.closeBrowser();
+  const q = new URL(url.replace(MS_REDIRECT, 'https://auth.local/')).searchParams;
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem('daily-lang:ms-pkce')) || {}; } catch (e) {}
+  if (!saved.state) return;  // 기다리던 로그인이 없으면(이미 처리했거나 옛 주소) 무시
+  localStorage.removeItem('daily-lang:ms-pkce');
+  try {
+    if (q.get('error') || !q.get('code')) throw Object.assign(new Error(q.get('error_description') || q.get('error') || 'no code'), { code: 'CANCELED' });
+    if (!saved.state || q.get('state') !== saved.state) throw new Error('state mismatch');
+    await msTokenRequest({ grant_type: 'authorization_code', code: q.get('code'), redirect_uri: MS_REDIRECT, code_verifier: saved.verifier });
+    setCloudInfo({ on: true, provider: 'onedrive', needLogin: false, error: null });
+    await cloudSync();
+  } catch (e) {
+    if (!cloudInfo().at) setCloudInfo({ on: false, provider: null });
+    else setCloudInfo({ error: String(e.message || e).slice(0, 120), failedAt: Date.now() });
+  }
+  if (tab === 'settings' && !S) settings();
+}
+const CLOUDS = {
+  gdrive: {
+    name: '구글 드라이브',
+    ready: () => true,
+    token: interactive => window.Native.driveToken(interactive),
+    async get(token) {
+      const q = encodeURIComponent(`name='${CLOUD_FILE}' and trashed=false`);
+      const r = await driveFetch(token, `${DRIVE}/files?spaces=appDataFolder&q=${q}&fields=files(id,modifiedTime)&orderBy=modifiedTime desc&pageSize=10`);
+      const file = ((await r.json()).files || [])[0];
+      if (!file) return null;
+      return { id: file.id, text: await (await driveFetch(token, `${DRIVE}/files/${file.id}?alt=media`)).text() };
+    },
+    async put(token, id, text) {
+      if (id) { await driveFetch(token, `${DRIVE_UP}/files/${id}?uploadType=media`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: text }); return; }
+      const b = 'daily-lang-' + Math.random().toString(36).slice(2);
+      const body = `--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify({ name: CLOUD_FILE, parents: ['appDataFolder'] })}\r\n--${b}\r\nContent-Type: application/json\r\n\r\n${text}\r\n--${b}--`;
+      await driveFetch(token, `${DRIVE_UP}/files?uploadType=multipart&fields=id`, { method: 'POST', headers: { 'Content-Type': `multipart/related; boundary=${b}` }, body });
+    },
+  },
+  onedrive: {
+    name: 'OneDrive',
+    ready: () => !!MS_CLIENT_ID,
+    async token(interactive) {
+      const t = msTokens();
+      if (t.access && t.exp > Date.now() + 60e3) return t.access;
+      if (t.refresh) {
+        try { return await msTokenRequest({ grant_type: 'refresh_token', refresh_token: t.refresh }); } catch (e) { if (e.code !== 'NEED_CONSENT') throw e; setMsTokens(null); }
+      }
+      if (!interactive) throw Object.assign(new Error('login'), { code: 'NEED_CONSENT' });
+      await msLogin();
+      throw Object.assign(new Error('login'), { code: 'PENDING' });
+    },
+    async get(token) {
+      const r = await driveFetch(token, GRAPH_FILE);
+      return r.status === 404 ? null : { id: 'approot', text: await r.text() };
+    },
+    async put(token, id, text) {
+      await driveFetch(token, GRAPH_FILE, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: text });
+    },
+  },
+};
+const cloudOf = (c = cloudInfo()) => CLOUDS[c.provider || 'gdrive'];
+// interactive: 사용자가 버튼을 눌렀을 때만 true (계정 선택·동의 화면을 띄워도 되는 때)
+function cloudSync(interactive = false) {
+  if (!cloudBusy) cloudBusy = doCloudSync(interactive).finally(() => { cloudBusy = null; });
+  return cloudBusy;
+}
+async function doCloudSync(interactive) {
+  if (!NATIVE || !window.Native.hasDrive) return { status: 'unsupported' };
+  // 레슨 중에는 기록을 바꾸지 않고, 끝난 뒤 다시 시도합니다
+  if (S) { cloudLater(); return { status: 'later' }; }
+  clearTimeout(cloudTimer);
+  cloudDirty = false;
+  const cl = cloudOf();
+  try {
+    if (!cl.ready()) throw new Error('not configured');
+    const token = await cl.token(interactive);
+    const file = await cl.get(token);
+    let remote = null;
+    if (file) { try { const r = JSON.parse(file.text); if (r && r.langs && r.settings) remote = normalize(r); } catch (e) {} }
+    if (S) { cloudLater(); return { status: 'later' }; }
+    const beforeLang = state.settings.lang;
+    const local = JSON.stringify(state);
+    if (remote) {
+      const merged = mergeStates(state, remote);
+      if (JSON.stringify(merged) !== local) {
+        state = merged;
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+        if (state.settings.native !== uiLang) setUiLang(state.settings.native);
+        if (state.settings.lang !== beforeLang) await loadLanguage(false).catch(() => {});
+        if (typeof syncNotifications === 'function') syncNotifications(true);
+        if (!S) go(tab);
+      }
+    }
+    const text = JSON.stringify(state);
+    if (!file || text !== file.text) await cl.put(token, file && file.id, text);
+    setCloudInfo({ on: true, at: Date.now(), error: null, needLogin: false });
+    return { status: 'ok' };
+  } catch (e) {
+    if (e.code === 'PENDING') return { status: 'pending' };
+    const needLogin = e.code === 'NEED_CONSENT' || e.code === 'CANCELED';
+    setCloudInfo({ error: String(e.message || e).slice(0, 120), needLogin, failedAt: Date.now() });
+    throw e;
+  }
+}
+function cloudSection() {
+  const c = cloudInfo(), cl = cloudOf(c);
+  const btn = (p, icon, cls = '') => `<button class="btn-ghost ${cls}" data-cloud="${p}" ${CLOUDS[p].ready() ? '' : 'disabled'}>${icon} ${tr(p === 'gdrive' ? '구글 드라이브 연결' : 'OneDrive 연결')}</button>`;
+  let body;
+  if (!NATIVE) body = `<p class="small muted">${tr('클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.')}</p>`;
+  else if (!window.Native.hasDrive) body = `<p class="small muted">${tr('클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.', { v: CLOUD_NATIVE_MIN })}</p>`;
+  else if (!c.on) body = `${btn('gdrive', '🟢')}${btn('onedrive', '🔷')}${CLOUDS.onedrive.ready() ? '' : `<p class="small muted">${tr('OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).')}</p>`}<p class="small muted" id="cloud-msg"></p>`;
+  else {
+    const P = tr(cl.name);
+    const status = c.needLogin ? tr('{P} 연결이 풀렸어요. 다시 연결해 주세요.', { P })
+      : c.error && (c.failedAt || 0) > (c.at || 0) ? tr('동기화하지 못했어요: {e}', { e: esc(c.error) })
+      : c.at ? tr('마지막 동기화: {t}', { t: new Date(c.at).toLocaleString(uiLocale()) }) : tr('아직 동기화하지 않았어요.');
+    body = `<p class="small"><b>${tr('{P}에 연결돼 있어요.', { P })}</b><br><span id="cloud-msg">${status}</span></p>
+      <div class="row">${c.needLogin ? btn(c.provider || 'gdrive', '☁️', 'grow') : `<button class="btn-ghost grow" id="cloud-now">🔄 ${tr('지금 동기화')}</button>`}<button class="btn-ghost grow" id="cloud-off">${tr('연결 끊기')}</button></div>`;
+  }
+  return `<section class="card stack"><h2>☁️ ${tr('클라우드 동기화')}</h2>
+    <p class="small muted">${tr('학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.')} ${tr('공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.')}</p>
+    ${body}</section>`;
+}
+function bindCloudSection() {
+  const run = async provider => {
+    const msg = document.getElementById('cloud-msg');
+    document.querySelectorAll('[data-cloud],#cloud-now').forEach(b => { b.disabled = true; });
+    const first = !cloudInfo().at;
+    if (provider) setCloudInfo({ on: true, provider });
+    if (msg) msg.textContent = tr(provider === 'onedrive' && !msTokens().refresh ? '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…' : '동기화하는 중…');
+    let r = null;
+    try { r = await cloudSync(true); } catch (e) {
+      if (first && (e.code === 'CANCELED' || e.code === 'NEED_CONSENT')) setCloudInfo({ on: false, error: null, needLogin: false });
+    }
+    if (r && r.status === 'pending') { if (first) setCloudInfo({ on: false }); return; }
+    if (tab === 'settings' && !S) settings();
+  };
+  on('[data-cloud]', 'click', e => run(e.currentTarget.dataset.cloud));
+  on('#cloud-now', 'click', () => run());
+  on('#cloud-off', 'click', () => {
+    if (!confirm(tr('연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.'))) return;
+    localStorage.removeItem(CLOUD_KEY);
+    setMsTokens(null);
+    clearTimeout(cloudTimer);
+    settings();
+  });
+}
+
 function settings() {
   tab = 'settings';
   const st = state.settings;
@@ -4276,6 +4650,7 @@ function settings() {
       ${lang && canSpeak() && !voices.length ? `<p class="small muted">${tr('{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.', { L: esc(lang.name) })}</p>` : ''}
     </section>
     ${notifySection(st)}
+    ${cloudSection()}
     <section class="card stack"><h2>${tr('콘텐츠와 업데이트')}</h2>
       <p class="small muted">${tr('단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.', { link: `<a href="https://github.com/${REPO}" data-ext>github.com/${REPO}</a>` })}</p>
       <p class="small">${NATIVE ? `${tr('지금 쓰는 데이터')}: ${tr(contentInfo.source === 'github' ? 'GitHub 최신' : contentInfo.source === 'cache' ? '마지막으로 받은 GitHub 데이터' : '앱에 들어 있는 데이터')}${contentInfo.at ? ` (${new Date(contentInfo.at).toLocaleString(uiLocale())})` : ''}` : tr('웹 버전은 항상 GitHub Pages의 최신 내용이에요.')}</p>
@@ -4285,7 +4660,7 @@ function settings() {
       <p class="small muted" id="updmsg"></p>
     </section>
     <section class="card stack"><h2>${tr('기록 백업')}</h2>
-      <p class="small muted">${tr('학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.')}</p>
+      <p class="small muted">${cloudOn() ? tr('학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.', { P: tr(cloudOf().name) }) : tr('학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.')}</p>
       <div class="row"><button class="btn-ghost grow" id="export">${tr('내보내기')}</button><button class="btn-ghost grow" id="import">${tr('가져오기')}</button></div>
       <input type="file" id="file" accept="application/json,.json" hidden></section>
     <section class="card stack"><button class="btn-ghost danger" id="reset">${tr('학습 기록 초기화')}</button></section>
@@ -4296,6 +4671,7 @@ function settings() {
   bindPackRows(settings);
   on('#change-native', 'click', nativePicker);
   bindNotifySection(st);
+  bindCloudSection();
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
   on('[data-autonext]', 'click', e => { st.autoNext = e.currentTarget.dataset.autonext === '1'; save(); settings(); });
@@ -4316,7 +4692,7 @@ function settings() {
   on('#export', 'click', exportData);
   on('#import', 'click', () => document.getElementById('file').click());
   on('#file', 'change', importData);
-  on('#reset', 'click', () => { if (confirm(tr('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.'))) { state = defaultState(); save(); home(); } });
+  on('#reset', 'click', () => { if (confirm(tr('정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.'))) { state = { ...defaultState(), epoch: Date.now() }; save(); home(); } });
 }
 async function exportData() {
   const name = `daily-lang-backup-${dayKey()}.json`;
@@ -4358,6 +4734,12 @@ async function boot() {
     window.Native.onNotificationTap(extra => setTimeout(() => onNotificationTap(extra), 300));
     syncNotifications(true);
     window.Native.onResume(() => syncNotifications());
+    // 구글 드라이브 동기화: 켤 때, 30분 넘게 내려 뒀다 다시 열 때, 공부하던 중 앱을 내릴 때
+    window.Native.onAppUrl(onMsRedirect);
+    window.Native.launchUrl().then(onMsRedirect);
+    if (cloudOn()) cloudSync().catch(() => {});
+    window.Native.onResume(() => { if (cloudOn() && Date.now() - (cloudInfo().at || 0) > 30 * 60e3) cloudSync().catch(() => {}); });
+    window.Native.onPause(() => { if (cloudOn() && cloudDirty) cloudSync().catch(() => {}); });
     const check = () => checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
     check();
     // 앱을 닫지 않고 다시 열었을 때도(뒤에서 깨어남) 확인합니다

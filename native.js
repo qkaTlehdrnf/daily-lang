@@ -15,6 +15,9 @@
   const FS = plugin('Filesystem');
   const WV = plugin('WebView');
   const LN = plugin('LocalNotifications');
+  // 이 앱 안에 든 플러그인(MainActivity 에서 등록): v0.16.0 APK부터 있어요
+  const Http = plugin('CapacitorHttp');
+  const DA = isNative && C.isPluginAvailable && C.isPluginAvailable('DriveAuth') ? plugin('DriveAuth') : null;
 
   /* ---------- 앱 안에서 바로 업데이트 ----------
      설치 파일(APK)을 다시 받지 않고, GitHub main 브랜치에서 바뀐 파일만 내려받아
@@ -177,6 +180,26 @@
     openUrl(url) { if (Browser) Browser.open({ url }); else window.open(url, '_blank'); },
     onBack(fn) { if (App) App.addListener('backButton', fn); },
     onResume(fn) { if (App) App.addListener('resume', fn); },
+    onPause(fn) { if (App) App.addListener('pause', fn); },
+    // 구글 드라이브 동기화: 폰의 구글 계정으로 드라이브 앱 폴더 권한을 받고 접근 토큰을 돌려줍니다.
+    // interactive 가 false 면 동의 화면을 띄우지 않고, 아직 권한이 없으면 NEED_CONSENT 로 거절합니다.
+    hasDrive: !!DA,
+    // OneDrive 로그인: 브라우저에서 로그인하면 io.github.qkatlehdrnf.dailylang://auth?code=… 로 앱이 다시 열립니다(AndroidManifest의 intent-filter)
+    onAppUrl(fn) { if (App) App.addListener('appUrlOpen', e => fn(e.url)); },
+    async launchUrl() { try { const r = App && await App.getLaunchUrl(); return (r && r.url) || ''; } catch (e) { return ''; } },
+    closeBrowser() { try { if (Browser) Browser.close(); } catch (e) {} },
+    // 토큰 요청은 네이티브 HTTP로 보냅니다(WebView의 fetch는 Origin 헤더가 붙어 마이크로소프트가 브라우저 앱으로 여기고 거절해요)
+    async postForm(url, form) {
+      const data = new URLSearchParams(form).toString();
+      if (!Http) { const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: data }); return { status: r.status, data: await r.json().catch(() => ({})) }; }
+      const r = await Http.request({ url, method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, data });
+      return { status: r.status, data: typeof r.data === 'string' ? JSON.parse(r.data || '{}') : (r.data || {}) };
+    },
+    async driveToken(interactive) {
+      if (!DA) throw Object.assign(new Error('unsupported'), { code: 'UNSUPPORTED' });
+      const r = await DA.authorize({ interactive: !!interactive });
+      return r.accessToken;
+    },
     exit() { if (App) App.exitApp(); },
     canLiveUpdate: !!(FS && WV),
     liveUpdate,
