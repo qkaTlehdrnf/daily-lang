@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.16.0';
+const APP_VERSION = '0.16.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.16.1', '설정의 "지금 업데이트 확인"에서 새 설치 파일이 필요하면 바로 받는 버튼이 나와요. 새 버전을 확인하지 못했을 때 "최신 버전"이라고 잘못 나오던 문제도 고쳤어요', '“Check for updates” in Settings now shows a download button when a new install file is needed, and no longer says “up to date” when the check failed', '設定の「アップデートを確認」で、新しいインストールファイルが必要なときはダウンロードボタンが出ます。確認に失敗したのに「最新です」と表示される問題も直しました', 'Dans les réglages, « Rechercher des mises à jour » affiche un bouton de téléchargement quand un nouveau fichier est nécessaire, et n’indique plus « à jour » si la vérification a échoué', '„Nach Updates suchen“ zeigt jetzt einen Download-Knopf, wenn eine neue Installationsdatei nötig ist, und meldet nicht mehr „aktuell“, wenn die Prüfung fehlgeschlagen ist', '«Buscar actualizaciones» muestra ahora un botón de descarga cuando hace falta un nuevo archivo, y ya no dice «al día» si la comprobación falló'],
   ['0.16.0', '학습 기록을 구글 드라이브나 OneDrive에 자동으로 동기화할 수 있어요(설정 → 클라우드 동기화). 폰을 바꾸거나 여러 기기에서 공부해도 기록이 합쳐져요. 이번엔 새 설치 파일(APK)이 필요해요', 'Sync your progress with Google Drive or OneDrive automatically (Settings → Cloud sync), so it follows you to a new phone or other devices. This update needs the new app file (APK)', 'Google ドライブや OneDrive に学習記録を自動同期できます(設定 → クラウド同期)。機種変更やほかの端末でも記録がまとまります。今回は新しいアプリファイル(APK)が必要です', 'Synchronisez vos progrès avec Google Drive ou OneDrive automatiquement (Réglages → Synchronisation cloud) : ils vous suivent sur un nouveau téléphone ou d’autres appareils. Cette mise à jour nécessite le nouveau fichier de l’appli (APK)', 'Synchronisiere deinen Lernstand automatisch mit Google Drive oder OneDrive (Einstellungen → Cloud-Sync), damit er dir auf ein neues Handy oder andere Geräte folgt. Dieses Update braucht die neue App-Datei (APK)', 'Sincroniza tu progreso con Google Drive u OneDrive automáticamente (Ajustes → Sincronización en la nube) para tenerlo en un móvil nuevo u otros dispositivos. Esta actualización necesita el nuevo archivo de la app (APK)'],
   ['0.15.0', '알림이 생겼어요: 그날 공부를 안 하면 밤 10시까지 계속 알려 드리고, 원하는 시각이나 몇 시간마다 예문·복습 문제를 보내 드려요(설정 → 알림). 알림은 화면 위에 배너로 떠요. 기록 탭의 실력 분석에서 잘하는 부분과 더 연습할 부분을, 취약한 단어와 문장에서 자주 틀리는 단어·문장을 보고 바로 연습할 수 있어요. 오래전에 외운 단어도 최대 90일에 한 번은 다시 나와요. 이번엔 새 설치 파일(APK)이 필요해요', 'Notifications: if you skip a day we keep reminding you until 10 PM, and you can get example sentences and review questions at set times or every few hours (Settings → Notifications). Notifications pop up as banners. Stats now shows a skill analysis plus the words and sentences you miss most, with one-tap practice. Even old words now come back at least every 90 days. This update needs the new APK', '通知が追加されました：その日に勉強しないと夜10時まで通知し、決めた時刻や数時間ごとに例文・復習問題を送ります（設定 → 通知）。通知はバナーで表示されます。記録タブの実力分析と、苦手な単語・文の一覧からすぐ練習できます。昔覚えた単語も最低90日に一度は出てきます。今回は新しいAPKが必要です', 'Notifications : si vous sautez un jour, rappels jusqu\'à 22 h, et phrases ou questions de révision à heures fixes ou toutes les X heures (Paramètres → Notifications). Les notifications s\'affichent en bannière. Stats montre une analyse des compétences et les mots et phrases que vous ratez le plus, avec entraînement en un geste. Même les vieux mots reviennent au moins tous les 90 jours. Cette mise à jour nécessite le nouvel APK', 'Benachrichtigungen: An Tagen ohne Lernen erinnern wir dich bis 22 Uhr, und zu festen Zeiten oder alle paar Stunden kommen Beispielsätze und Wiederholungsfragen (Einstellungen → Benachrichtigungen). Benachrichtigungen erscheinen als Banner. Statistik zeigt eine Fähigkeitsanalyse und die Wörter und Sätze, die du am häufigsten falsch hast, mit Üben per Tipp. Auch alte Wörter kommen mindestens alle 90 Tage wieder. Dieses Update braucht die neue APK', 'Notificaciones: si no estudias un día, te avisamos hasta las 22:00, y puedes recibir frases y preguntas de repaso a horas fijas o cada pocas horas (Ajustes → Notificaciones). Los avisos aparecen como banner. Estadísticas muestra un análisis de habilidades y las palabras y frases que más fallas, con práctica en un toque. Incluso las palabras antiguas vuelven al menos cada 90 días. Esta actualización necesita el nuevo APK'],
   ['0.14.0', '실력 테스트로 건너뛰기: 이미 아는 단원은 테스트를 보고 통과하면 건너뛸 수 있어요(학습 화면 위 ⏩ 버튼이나 단원 옆 ⏩)', 'Skip ahead with a test: pass a quick test to skip units you already know (⏩ at the top of the path or next to a unit)', '実力テストでスキップ：知っているユニットはテストに合格すればスキップできます（学習画面の上の ⏩ か、ユニット横の ⏩）', 'Avancez grâce à un test : réussissez un test rapide pour passer les unités que vous connaissez (⏩ en haut du parcours ou à côté d\'une unité)', 'Mit einem Test überspringen: Bestehe einen kurzen Test, um Lektionen zu überspringen, die du schon kannst (⏩ oben im Pfad oder neben einer Lektion)', 'Salta con una prueba: aprueba una prueba rápida para saltarte las lecciones que ya sabes (⏩ arriba del camino o junto a una lección)'],
@@ -304,6 +305,9 @@ const UI_TEXT = {
     '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'Downloaded v{v} ({n} files changed). Applying now…',
     '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'App v{v} is available. This one needs a new install file.',
     '앱은 최신 버전이에요.': 'The app is up to date.',
+    'v{v} 설치 파일 받기': 'Download v{v} install file',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': 'Open the downloaded file to install it. Don’t uninstall the current app, so your progress stays.',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': 'Couldn’t check for a new app version. Please try again in a moment.',
     '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Couldn\'t check. Please check your internet connection.',
     '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Really delete all progress? This cannot be undone.',
     '가져왔어요!': 'Imported!',
@@ -658,6 +662,9 @@ const UI_TEXT = {
     '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v}をダウンロードしました（変更ファイル {n}個）。すぐに適用します…',
     '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'アプリ v{v} があります。今回はインストールファイルが必要です。',
     '앱은 최신 버전이에요.': 'アプリは最新です。',
+    'v{v} 설치 파일 받기': 'v{v} のインストールファイルをダウンロード',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': 'ダウンロードしたファイルを開いてインストールしてください。今のアプリは削除しないでください。学習記録がそのまま残ります。',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': 'アプリの新しいバージョンを確認できませんでした。しばらくしてからもう一度お試しください。',
     '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': '確認できませんでした。インターネット接続を確認してください。',
     '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': '本当にすべての学習記録を削除しますか？元に戻せません。',
     '가져왔어요!': 'インポートしました！',
@@ -1012,6 +1019,9 @@ const UI_TEXT = {
     '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} téléchargée ({n} fichiers modifiés). Installation…',
     '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'L\'app v{v} est disponible. Elle nécessite un nouveau fichier d\'installation.',
     '앱은 최신 버전이에요.': 'L\'app est à jour.',
+    'v{v} 설치 파일 받기': 'Télécharger le fichier d’installation v{v}',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': 'Ouvrez le fichier téléchargé pour l’installer. Ne désinstallez pas l’appli actuelle : votre progression sera conservée.',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': 'Impossible de vérifier la version de l’appli. Réessayez dans un instant.',
     '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Vérification impossible. Vérifiez votre connexion internet.',
     '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Vraiment supprimer toute la progression ? C\'est irréversible.',
     '가져왔어요!': 'Importé !',
@@ -1366,6 +1376,9 @@ const UI_TEXT = {
     '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} heruntergeladen ({n} Dateien geändert). Wird jetzt angewendet…',
     '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'App v{v} ist verfügbar. Dafür braucht es eine neue Installationsdatei.',
     '앱은 최신 버전이에요.': 'Die App ist aktuell.',
+    'v{v} 설치 파일 받기': 'Installationsdatei v{v} laden',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': 'Öffne die geladene Datei, um sie zu installieren. Lösche die jetzige App nicht, dann bleibt dein Lernstand erhalten.',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': 'Die App-Version konnte nicht geprüft werden. Bitte versuche es gleich noch einmal.',
     '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Prüfung fehlgeschlagen. Bitte prüfe deine Internetverbindung.',
     '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': 'Wirklich den gesamten Fortschritt löschen? Das kann nicht rückgängig gemacht werden.',
     '가져왔어요!': 'Importiert!',
@@ -1720,6 +1733,9 @@ const UI_TEXT = {
     '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': 'v{v} descargada ({n} archivos cambiados). Aplicando ahora…',
     '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': 'Está disponible la app v{v}. Hace falta un nuevo archivo de instalación.',
     '앱은 최신 버전이에요.': 'La app está al día.',
+    'v{v} 설치 파일 받기': 'Descargar el archivo de instalación v{v}',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': 'Abre el archivo descargado para instalarlo. No desinstales la app actual y tu progreso se conservará.',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': 'No se pudo comprobar la versión de la app. Inténtalo de nuevo en un momento.',
     '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': 'Error al comprobar. Revisa tu conexión a internet.',
     '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': '¿Seguro que quieres borrar todo tu progreso? No se puede deshacer.',
     '가져왔어요!': '¡Importado!',
@@ -2913,6 +2929,25 @@ function newerThan(a, b) {
   for (let i = 0; i < 3; i++) { if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) > (pb[i] || 0); }
   return false;
 }
+// 최신 설치 파일(APK) 정보
+async function latestRelease() {
+  try {
+    const r = await withTimeout(fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } }), 6000);
+    if (!r.ok) throw new Error(String(r.status));
+    const rel = await r.json();
+    const version = String(rel.tag_name || '').replace(/^v/, '');
+    const apk = (rel.assets || []).find(a => a.name.endsWith('.apk'));
+    return { version, newer: !!version && newerThan(version, APP_VERSION), url: apk ? apk.browser_download_url : rel.html_url };
+  } catch (e) {
+    // GitHub API는 같은 IP에서 1시간에 60번까지라 통신사 망에서는 막힐 수 있어요.
+    // 그때는 제한이 없는 raw 파일에서 버전을 읽고, 설치 파일 주소는 정해진 이름(android.yml)으로 만듭니다.
+    const r = await withTimeout(fetch(`https://raw.githubusercontent.com/${REPO}/main/package.json`, { cache: 'no-store' }), 6000);
+    if (!r.ok) throw new Error(String(r.status));
+    const { version } = await r.json();
+    return { version, newer: newerThan(version, APP_VERSION), url: `https://github.com/${REPO}/releases/download/v${version}/daily-lang-v${version}.apk` };
+  }
+}
+// 확인하지 못하면 null
 async function checkAppUpdate(force = false) {
   if (!NATIVE && !force) return null;
   try {
@@ -2924,22 +2959,19 @@ async function checkAppUpdate(force = false) {
         const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t));
         if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
         else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
-        if (updateInfo && updateInfo.live) { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
+        if (r.status === 'ready' || r.status === 'none') { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
       } catch (e) { /* 실패하면 아래 APK 확인으로 */ }
     }
     // 2) 새 APK가 꼭 필요한 경우(새 네이티브 기능) 또는 바로 업데이트를 못 하는 옛 앱
-    const r = await withTimeout(fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } }), 6000);
-    if (!r.ok) return null;
-    const rel = await r.json();
-    const version = String(rel.tag_name || '').replace(/^v/, '');
-    const apk = (rel.assets || []).find(a => a.name.endsWith('.apk'));
-    updateInfo = { version, newer: !!version && newerThan(version, APP_VERSION), url: apk ? apk.browser_download_url : rel.html_url, page: rel.html_url, notes: rel.body || '' };
+    updateInfo = await latestRelease();
     localStorage.setItem('daily-lang:update-checked', String(Date.now()));
     return updateInfo;
   } catch (e) { return null; }
 }
 // 처음 받을 때는 1분쯤 걸릴 수 있어서 홈 화면 위에 진행 상황을 보여 줍니다
 function showUpdateProgress(d, t) {
+  const msg = document.getElementById('updmsg');
+  if (msg) { msg.textContent = `⏳ ${tr('새 버전 받는 중')} ${Math.round(d / t * 100)}%`; return; }
   let el = document.getElementById('updprog');
   if (!el) {
     if (S || tab !== 'learn') return;
@@ -2949,6 +2981,15 @@ function showUpdateProgress(d, t) {
     el = document.getElementById('updprog');
   }
   document.getElementById('updpct').textContent = `${Math.round(d / t * 100)}%`;
+}
+// 설정 화면: 새 설치 파일이 필요하면 받는 버튼을 보여 줍니다
+function showApkButton() {
+  const box = document.getElementById('updapk');
+  if (!box) return;
+  const u = NATIVE && updateInfo && updateInfo.newer && !updateInfo.live ? updateInfo : null;
+  box.innerHTML = u ? `<button class="btn-block" id="getapk">⬇️ ${tr('v{v} 설치 파일 받기', { v: esc(u.version) })}</button>
+    <p class="small muted">${tr('받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.')}</p>` : '';
+  if (u) on('#getapk', 'click', () => openExternal(u.url));
 }
 async function applyLiveUpdate(btn) {
   if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
@@ -4658,6 +4699,7 @@ function settings() {
       ${NATIVE ? `<p class="small muted">${tr('새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.')}</p>` : ''}
       <button class="btn-ghost" id="checkupdate">🔄 ${tr('지금 업데이트 확인')}</button>
       <p class="small muted" id="updmsg"></p>
+      <div class="stack" id="updapk"></div>
     </section>
     <section class="card stack"><h2>${tr('기록 백업')}</h2>
       <p class="small muted">${cloudOn() ? tr('학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.', { P: tr(cloudOf().name) }) : tr('학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.')}</p>
@@ -4679,14 +4721,16 @@ function settings() {
   on('[data-speaking]', 'click', e => { st.speaking = e.currentTarget.dataset.speaking === '1'; save(); settings(); });
   on('#testvoice', 'click', () => speak(lang.hello, 0.85, true));
   on('[data-ext]', 'click', e => { e.preventDefault(); openExternal(e.currentTarget.href); });
+  showApkButton();
   on('#checkupdate', 'click', async () => {
     const msg = document.getElementById('updmsg');
     msg.textContent = tr('확인하는 중…');
     try {
       await loadCatalog(true); await refreshPacks(); if (lang) await loadLanguage(false); pickVoices();
       const u = await checkAppUpdate(true);
-      msg.textContent = tr(contentInfo.source === 'github' || !NATIVE ? '단어 {n}개를 최신으로 받았어요.' : '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).', { n: words.length }) + ' ' + (u && u.newer ? (u.live ? tr('새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…', { v: u.version, n: u.changed }) : tr('새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.', { v: u.version })) : tr('앱은 최신 버전이에요.'));
-      if (u && u.newer) setTimeout(() => (u.live ? applyLiveUpdate() : settings()), 1500);
+      msg.textContent = tr(contentInfo.source === 'github' || !NATIVE ? '단어 {n}개를 최신으로 받았어요.' : '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).', { n: words.length }) + ' ' + (u && u.newer ? (u.live ? tr('새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…', { v: u.version, n: u.changed }) : tr('새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.', { v: u.version })) : tr(u ? '앱은 최신 버전이에요.' : '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.'));
+      if (u && u.newer && u.live) setTimeout(() => applyLiveUpdate(), 1500);
+      showApkButton();
     } catch (er) { msg.textContent = tr('확인하지 못했어요. 인터넷 연결을 확인해 주세요.'); }
   });
   on('#export', 'click', exportData);
