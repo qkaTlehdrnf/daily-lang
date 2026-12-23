@@ -1,0 +1,585 @@
+# B2+ ① · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+pactar	Hace falta tiempo para pactar.		交渉するのは時間がかかります。
+el acuerdo	Todavía no hay acuerdo.		まだ合意がありません。
+el término medio	Es un buen término medio.		これはいい妥協です。
+la condición	Esa condición es muy dura.		その条件は難しすぎます。
+la firma	¿Dónde está la firma?		署名はどこですか。
+cooperar	No quiere cooperar.		彼は協力する気がありません。
+el socio	Busco un socio.		パートナーを探しています。
+el interés	Solo piensa en su propio interés.		彼は自分の利益だけ考えます。
+ceder	A veces hay que ceder.		時々譲ることも必要です。
+el choque	El choque fue a peor.		対立が激しくなりました。
+mediar	Ella quiere mediar entre los dos.		彼女は二人の間を仲裁するつもりです。
+el departamento	Nuestro departamento es pequeño.		私の部署は小さいです。
+la sede	Mañana voy a la sede.		明日本社に行きます。
+la sucursal	La sucursal está cerca de la estación.		支店は駅の近くです。
+la secretaria	La secretaria está ocupada.		秘書は今忙しいです。
+el becario	El becario llega temprano todos los días.		インターンは毎日早く来ます。
+el fundador	Es el fundador de esta empresa.		彼はこの会社の創業者です。
+el personal	Falta personal.		スタッフが足りません。
+las funciones	Conoce bien las funciones.		彼は業務をよく知っています。
+el acta	¿Quién escribe el acta?		誰が議事録を書きますか。
+la jornada laboral	¿Cómo es la jornada laboral?		勤務時間は何時からですか。
+las vacaciones pagadas	Las vacaciones pagadas son importantes.		有給休暇は大切です。
+echar a la calle	No lo pueden echar a la calle.		彼を解雇することはできません。
+la acción	Compró una acción.		彼は株を一つ買いました。
+los intereses	Tengo que pagar los intereses.		利子を払わなければなりません。
+el inmueble	Un inmueble es caro.		不動産は高いです。
+el tipo de cambio	¿Cuál es el tipo de cambio?		為替レートはいくらですか。
+la caja fuerte	El dinero está en la caja fuerte.		お金は金庫の中です。
+la quiebra	La empresa evitó la quiebra.		会社は破産を避けました。
+la fortuna	Su fortuna es enorme.		彼女の財産は莫大です。
+hacer una transferencia	¿Puedo hacer una transferencia aquí?		ここで送金することができますか。
+el contable	Mi hermano es contable.		兄は会計士です。
+el casero	Voy a llamar al casero.		大家に電話します。
+el inquilino	Busco un inquilino.		入居者を探しています。
+la fianza	Me devolvieron la fianza.		敷金が戻ってきました。
+el estudio	Este estudio es luminoso.		このワンルームは明るいです。
+el balcón	El balcón es grande.		ベランダが広いです。
+el sótano	La bicicleta está en el sótano.		自転車は地下室にあります。
+el ático	El ático es caluroso en verano.		屋根裏部屋は夏暑いです。
+el techo	El techo es blanco.		天井は白いです。
+el pasillo	El pasillo es largo.		廊下が長いです。
+el garaje	Cierre la puerta del garaje, por favor.		ガレージのドアを閉めてください。
+la valla	El perro saltó la valla.		犬が柵を越えました。
+el timbre	¿Oíste el timbre?		チャイムの音が聞こえましたか。
+el juzgado	Mañana tengo que ir al juzgado.		明日裁判所に行かなければなりません。
+el sospechoso	El sospechoso huyó.		容疑者が逃げました。
+el asesinato	Este libro trata de un asesinato.		この本は殺人の話です。
+la estafa	Cuidado con la estafa.		詐欺に気をつけてください。
+ilegal	¿Es ilegal aquí?		ここでは違法ですか。
+legal	¿Eso es legal?		それは合法ですか。
+demandar	Usted puede demandar.		訴えることができます。
+confesar	Debes confesar.		自白するべきです。
+el detective	Quiero ser detective.		探偵になりたいです。
+el embajador	Hablé con el embajador.		大使と話しました。
+la embajada	La embajada está cerrada hoy.		大使館は今日休みです。
+el parlamento	Hay mucha gente delante del parlamento.		国会の前に人が多いです。
+el alcalde	El nuevo alcalde es una mujer.		新しい市長は女性です。
+el candidato	Ella es un buen candidato.		彼女はいい候補者です。
+el dictador	El dictador era cruel.		その独裁者は残酷でした。
+la revolución	La revolución lo cambió todo.		革命はすべてを変えました。
+el tratado	Este tratado es importante.		この条約は重要です。
+la bandera	La bandera es roja y blanca.		国旗は赤と白です。
+el refugiado	El refugiado necesita un hogar.		その難民には家が必要です。
+el manifestante	El manifestante gritó.		デモ参加者が叫びました。
+el soldado	Mi abuelo era soldado.		祖父は軍人でした。
+el ejército	El ejército entró en la ciudad.		軍隊が町に入りました。
+el arma	No tenía arma.		彼は武器を持っていませんでした。
+la pistola	El policía tiene una pistola.		警察は銃を持っています。
+la bomba	Encontraron una bomba vieja.		彼らは古い爆弾を見つけました。
+el enemigo	El enemigo está cerca.		敵が近くにいます。
+la victoria	Fue una gran victoria.		それは大きな勝利でした。
+la derrota	La derrota fue dolorosa.		その敗北はつらかったです。
+atacar	Este perro puede atacar.		この犬は人を攻撃するかもしれません。
+rendirse	No vamos a rendirnos.		私たちは降伏するつもりはありません。
+el héroe	A todos los niños les gusta un héroe.		子どもはみんな英雄が好きです。
+el músculo	El corazón es un músculo.		心臓は筋肉です。
+el hígado	El alcohol es malo para el hígado.		お酒は肝臓に悪いです。
+el riñón	Ella necesita un riñón.		彼女には腎臓が必要です。
+el nervio	Este nervio llega hasta el brazo.		この神経は腕まで続きます。
+la célula	Vi una célula en el microscopio.		顕微鏡で細胞を見ました。
+el codo	Me golpeé el codo.		肘をぶつけました。
+la muñeca	Ella tiene la muñeca fina.		彼女は手首が細いです。
+el tobillo	Todavía me duele el tobillo.		足首がまだ痛いです。
+el pulgar	El bebé se chupa el pulgar.		赤ちゃんが親指を吸っています。
+la uña	La uña está muy larga.		爪が長すぎます。
+la frente	Tiene la frente ancha.		彼はおでこが広いです。
+la mejilla	La mejilla está roja.		頬が赤いです。
+la barbilla	Me duele la barbilla.		顎が痛いです。
+el labio	Me mordí el labio.		唇を噛みました。
+la lengua	Enséñeme la lengua.		舌を見せてください。
+la ceja	Ella levantó una ceja.		彼女は眉毛を上げました。
+el quirófano	No se puede entrar en el quirófano.		手術室に入ってはいけません。
+la sala de espera	La sala de espera está llena.		待合室はいっぱいです。
+la venda	La venda está muy apretada.		包帯がきついです。
+la tirita	Me puse una tirita en la herida.		傷に絆創膏を貼りました。
+la silla de ruedas	Yo empujo la silla de ruedas.		車椅子を押しますよ。
+el virus	El virus se propaga rápido.		ウイルスは早く広がります。
+el germen	El jabón mata el germen.		石鹸は細菌を殺します。
+el cáncer	Encontraron el cáncer pronto.		がんを早く見つけました。
+la diabetes	Los dulces son malos para la diabetes.		糖尿病に甘い物は悪いです。
+la tensión arterial	La tensión arterial es alta.		血圧が高いです。
+embarazada	Mi hermana está embarazada.		姉は妊娠中です。
+vomitar	El niño empezó a vomitar.		子どもが吐き始めました。
+estornudar	Voy a estornudar.		くしゃみが出そうです。
+el termómetro	El termómetro marca 38 grados.		体温計は三十八度です。
+el efecto secundario	El sueño es un efecto secundario.		眠気は副作用です。
+el cuenco	Este cuenco está vacío.		このお椀は空です。
+la olla	Hiervo agua en la olla.		鍋でお湯を沸かします。
+la tetera	Compré una tetera nueva.		新しいやかんを買いました。
+el microondas	El microondas está roto.		電子レンジが壊れました。
+la tabla de cortar	La tabla de cortar es de madera.		まな板は木でできています。
+la tapa	La tapa no se abre.		蓋が開きません。
+la bandeja	La bandeja pesa mucho.		お盆が重いです。
+el fregadero	El fregadero está atascado.		流し台が詰まりました。
+el grifo	El grifo gotea.		蛇口から水が漏れています。
+el pepino	Pongo pepino en la ensalada.		サラダにきゅうりを入れます。
+el repollo	Hago sopa de repollo.		キャベツのスープを作ります。
+la espinaca	El niño odia la espinaca.		子どもはほうれん草が嫌いです。
+la seta	Encontré una seta en el bosque.		森できのこを見つけました。
+la berenjena	La berenjena es morada.		なすは紫です。
+la calabaza	Me gusta la sopa de calabaza.		かぼちゃのスープが好きです。
+el maíz	El pollo come maíz.		鶏がとうもろこしを食べています。
+el frijol	Planté un frijol.		豆を一つ植えました。
+el jengibre	El jengibre es bueno para el resfriado.		生姜は風邪にいいです。
+el trigo	Cultiva trigo.		彼は小麦を育てています。
+el cacahuete	Toma un cacahuete.		ピーナッツを一つどうぞ。
+el melocotón	Un melocotón, por favor.		桃を一つください。
+la pera	Esta pera todavía está dura.		この梨はまだ硬いです。
+la cereza	Esta cereza está ácida.		このさくらんぼは酸っぱいです。
+la piña	Hay piña en la pizza.		ピザにパイナップルがのっています。
+el mango	Bebo zumo de mango.		マンゴーのジュースを飲みます。
+la ciruela	¿Quieres una ciruela?		プラムを食べますか。
+el coco	¿Cómo se abre un coco?		ココナッツはどう開けますか。
+la nuez	La ardilla come una nuez.		リスがくるみを食べています。
+la semilla	Esta semilla es muy pequeña.		この種はとても小さいです。
+la cáscara	La cáscara es gruesa.		皮が厚いです。
+maduro	Este melón todavía no está maduro.		このメロンはまだ熟していません。
+el vinagre	El olor del vinagre es fuerte.		酢のにおいが強いです。
+la salsa de soja	Se acabó la salsa de soja.		醤油がなくなりました。
+la miel	Las abejas hacen miel.		蜂は蜂蜜を作ります。
+la mermelada	La abuela hace mermelada.		祖母がジャムを作ります。
+la galleta	Esta galleta está crujiente.		このクッキーはさくさくです。
+el caramelo	Le di un caramelo al niño.		子どもに飴をあげました。
+el chocolate	El chocolate se derritió.		チョコレートが溶けました。
+el helado	El helado se está derritiendo.		アイスクリームが溶けています。
+el champán	El champán está frío.		シャンパンが冷えています。
+el vino	Este vino es caro.		このワインは高いです。
+el zumo de naranja	No hay zumo de naranja.		オレンジジュースがありません。
+el yogur	El yogur está en la nevera.		ヨーグルトは冷蔵庫にあります。
+soso	Sin sal está soso.		塩がないと味気ないです。
+la gamba	Soy alérgico a la gamba.		海老のアレルギーです。
+el cangrejo	Vi un cangrejo en la playa.		浜辺で蟹を見ました。
+el calamar	Me gusta el calamar frito.		揚げたイカが好きです。
+el salmón	El salmón es rosado.		鮭はピンク色です。
+el atún	El atún nada rápido.		マグロは速く泳ぎます。
+la ostra	Esta ostra está fresca.		この牡蠣は新鮮です。
+la salchicha	La salchicha está salada.		ソーセージはしょっぱいです。
+el jamón	Corte el jamón fino, por favor.		ハムを薄く切ってください。
+el cordero	El cordero está tierno.		羊肉は柔らかいです。
+el pavo	El pavo es más grande que el pollo.		七面鳥は鶏より大きいです。
+la espina	Tengo una espina en la garganta.		小骨が喉に刺さりました。
+el vegetariano	Un vegetariano no come carne.		ベジタリアンは肉を食べません。
+el cubo	Hay un agujero en el cubo.		バケツに穴があります。
+el trapo	El trapo está sucio.		雑巾が汚いです。
+el martillo	El martillo pesa demasiado.		金槌が重すぎます。
+el clavo	Pisé un clavo.		釘を踏みました。
+el tornillo	Aprieta el tornillo.		ねじを締めてください。
+las tijeras	Las tijeras no cortan.		はさみが切れません。
+la escalera de mano	Se cayó de la escalera de mano.		彼ははしごから落ちました。
+la cuerda	Se rompió la cuerda.		縄が切れました。
+el pegamento	Lo pegué con pegamento.		接着剤でつけました。
+la bombilla	Se fundió la bombilla.		電球が切れました。
+la linterna	Está oscuro, necesitamos una linterna.		暗いので懐中電灯が必要です。
+el interruptor	Pulsa el interruptor.		スイッチを押してください。
+la almohada	Compré una almohada nueva.		新しい枕を買いました。
+la manta	Esta manta es cálida.		この毛布は暖かいです。
+el edredón	El edredón está en el suelo.		布団が床にあります。
+la cortina	La cortina es azul.		カーテンは青いです。
+la alfombra	Hay que limpiar la alfombra.		カーペットを掃除しましょう。
+el cajón	El cajón no se abre.		引き出しが開きません。
+el estante	El estante está vacío.		棚が空です。
+el despertador	Puse el despertador a las siete.		目覚まし時計を七時にしました。
+el marco	Puse la foto en un marco.		写真を額縁に入れました。
+el florero	¿Quién rompió el florero?		誰が花瓶を割りましたか。
+el ventilador	El ventilador hace ruido.		扇風機の音が大きいです。
+la bañera	No tenemos bañera.		家に浴槽がありません。
+el jersey	Este jersey es cálido.		このセーターは暖かいです。
+el chaleco	El chaleco es demasiado pequeño.		ベストが小さすぎます。
+el traje	El traje te queda bien.		スーツが似合います。
+la corbata	La corbata roja es bonita.		赤いネクタイがきれいです。
+el cinturón	Este cinturón es de cuero.		このベルトは革です。
+el guante	¿Es tu guante?		これはあなたの手袋ですか。
+la bufanda	Esta bufanda es suave.		このマフラーは柔らかいです。
+el botón	¿Puedes coser el botón?		ボタンをつけてくれますか。
+el bolsillo	Tengo un agujero en el bolsillo.		ポケットに穴があります。
+la manga	Hay una mancha en la manga.		袖に染みがあります。
+el collar	Este collar es de plata.		このネックレスは銀です。
+el pendiente	¡Encontré el pendiente!		イヤリングが見つかりました！
+el anillo	Este anillo es caro.		この指輪は高いです。
+la tela	Tengo que comprar más tela.		もっと布を買います。
+el algodón	El algodón es bueno para el verano.		綿は夏にいいです。
+el cuero	¿Es cuero de verdad?		これは本物の革ですか。
+la seda	Este vestido es de seda.		このドレスは絹です。
+la lana	Es pura lana.		これは純粋なウールです。
+la aguja	Me pinché la mano con la aguja.		針が手に刺さりました。
+el hilo	¿Tienes hilo rojo?		赤い糸はありますか。
+coser	La abuela me enseñó a coser.		祖母が縫う方法を教えてくれました。
+la mancha	Es una mancha de café.		コーヒーの染みです。
+la moda	La moda cambia rápido.		流行は早く変わります。
+el estampado	El estampado es demasiado complicado.		模様が複雑すぎます。
+a rayas	Este gato es a rayas.		この猫は縞模様です。
+holgado	Me gusta un jersey holgado.		ゆるい服が好きです。
+el maquillaje	No llevo maquillaje.		私は化粧をしません。
+el pintalabios	¿Cuánto cuesta este pintalabios?		この口紅はいくらですか。
+el perfume	Me puse demasiado perfume.		香水をつけすぎました。
+el peine	El peine está en el bolso.		櫛はかばんにあります。
+el cepillo de dientes	Olvidé el cepillo de dientes.		歯ブラシを忘れました。
+la pasta de dientes	Compra pasta de dientes, por favor.		歯磨き粉を買ってください。
+el champú	Este champú huele bien.		このシャンプーはいい香りです。
+afeitarse	No le gusta afeitarse.		彼はひげを剃るのが嫌いです。
+calvo	A los treinta ya era calvo.		彼は三十歳ではげになりました。
+rizado	El bebé tiene el pelo rizado.		赤ちゃんはくせ毛です。
+la arruga	Una arruga es algo natural.		しわは自然なものです。
+el tatuaje	¿Duele un tatuaje?		タトゥーは痛いですか。
+el zorro	El zorro tiene la cola larga.		狐は尾が長いです。
+el lobo	El lobo se parece al perro.		狼は犬に似ています。
+el ciervo	El ciervo come hierba.		鹿は草を食べます。
+la jirafa	La jirafa come hojas.		キリンは葉を食べます。
+la cebra	La cebra es blanca y negra.		シマウマは白黒です。
+el camello	He montado en un camello.		ラクダに乗ったことがあります。
+la ardilla	Hay una ardilla en el parque.		公園にリスがいます。
+la rana	La rana saltó al agua.		カエルが水に飛び込みました。
+la tortuga	La tortuga vive mucho tiempo.		亀は長く生きます。
+el cocodrilo	El cocodrilo tiene muchos dientes.		ワニは歯が多いです。
+el murciélago	Hay un murciélago en la cueva.		洞窟にコウモリがいます。
+la ballena	Vi una ballena desde el barco.		船から鯨を見ました。
+el delfín	¡El delfín saltó!		イルカが跳びました！
+el tiburón	¡El tiburón se acerca!		サメが近づいてきます！
+el pulpo	El pulpo se escondió bajo una roca.		タコが岩の下に隠れました。
+el pingüino	Este pingüino es mono.		このペンギンはかわいいです。
+el águila	El águila tiene buena vista.		鷲は目がいいです。
+el búho	De noche oigo un búho.		夜フクロウの声が聞こえます。
+la paloma	Hay una paloma en el tejado.		屋根に鳩がいます。
+el ala	El ala es bonita.		羽がきれいです。
+la pluma	Recogí una pluma blanca.		白い羽毛を拾いました。
+el nido	Hay tres huevos en el nido.		巣に卵が三つあります。
+la concha	Esta concha es bonita.		この貝殻はきれいです。
+la hormiga	La hormiga es muy pequeña.		蟻はとても小さいです。
+la abeja	La abeja está en la flor.		蜂が花の上にいます。
+la araña	La araña no es un insecto.		蜘蛛は昆虫ではありません。
+la mariposa	La mariposa se fue volando.		蝶が飛んでいきました。
+el mosquito	Me picó un mosquito.		蚊に刺されました。
+la granja	Hay muchos animales en la granja.		農場には動物が多いです。
+la cabra	Con la leche de la cabra se hace queso.		山羊の乳でチーズを作ります。
+el burro	El burro lleva la carga.		ロバが荷物を運びます。
+la cosecha	La cosecha empieza en otoño.		収穫は秋に始まります。
+plantar	En primavera se puede plantar un árbol.		春に木を植える人が多いです。
+el tractor	El tractor hace mucho ruido.		トラクターはうるさいです。
+la raíz	La raíz necesita agua.		根には水が必要です。
+la rama	La rama se rompió.		小枝が折れました。
+el girasol	El girasol es amarillo.		ひまわりは黄色いです。
+el tulipán	Un tulipán rojo, por favor.		赤いチューリップを一本ください。
+el ramo	Este ramo es para mamá.		この花束は母にあげます。
+el pino	El pino es verde también en invierno.		松は冬も緑です。
+el bambú	El bambú crece rápido.		竹は早く伸びます。
+el cactus	No toques el cactus.		サボテンに触らないでください。
+el césped	Tengo que cortar el césped.		芝生を刈らなければなりません。
+florecer	Este árbol puede florecer en abril.		この木は四月に咲く木です。
+la maceta	Hay una maceta junto a la ventana.		窓のそばに植木鉢があります。
+el acantilado	Desde el acantilado se ve el mar.		崖から海が見えます。
+la roca	La roca está resbaladiza.		岩が滑ります。
+el barro	A los cerdos les gusta el barro.		豚は泥が好きです。
+la cima	Hay nieve en la cima.		頂上に雪があります。
+el continente	África es un continente cálido.		アフリカは暑い大陸です。
+el litoral	El litoral es bonito.		海岸は美しいです。
+la loma	La loma no es alta.		丘は高くありません。
+el manantial	Encontramos un manantial en el bosque.		森で泉を見つけました。
+la llovizna	Es solo llovizna, no hace falta paraguas.		小雨だから傘はいりません。
+el granizo	Ayer hubo granizo.		昨日雹が降りました。
+la avalancha	La avalancha golpeó el pueblo.		雪崩が村を襲いました。
+el refugio	¡Vaya al refugio!		避難所へ行ってください！
+el superviviente	El superviviente necesita agua.		生存者には水が必要です。
+la ruina	La ruina es muy antigua.		その廃墟はとても古いです。
+la rueda	La rueda de la bicicleta está torcida.		自転車の車輪が曲がっています。
+el neumático	Un neumático nuevo es caro.		新しいタイヤは高いです。
+el motor	El motor suena raro.		エンジンの音が変です。
+el freno	El freno no funciona.		ブレーキが効きません。
+el volante	El volante está a la izquierda.		ハンドルは左にあります。
+el cinturón de seguridad	El cinturón de seguridad salva vidas.		シートベルトは命を守ります。
+la gasolinera	Nos vemos en la gasolinera.		ガソリンスタンドで会いましょう。
+el camión	Conduce un camión.		彼はトラックを運転します。
+la moto	¿Sabes montar en moto?		バイクに乗れますか。
+adelantar	Quiere adelantarnos.		彼は私たちを追い越すつもりです。
+el túnel	Pasamos por el túnel.		トンネルを通ります。
+el piloto	Quiero ser piloto.		パイロットになりたいです。
+la azafata	Mi hermana es azafata.		姉は客室乗務員です。
+el pasajero	El último pasajero ya está a bordo.		最後の乗客が乗りました。
+la tarjeta de embarque	Perdí mi tarjeta de embarque.		搭乗券をなくしました。
+despegar	No podemos despegar por la niebla.		霧で離陸することができません。
+aterrizar	El avión puede aterrizar aquí.		飛行機はここに着陸することができます。
+la pista de aterrizaje	La pista de aterrizaje es corta.		滑走路が短いです。
+el asiento de pasillo	Prefiero un asiento de pasillo.		通路側の席がいいです。
+el capitán	Quiero hablar con el capitán.		船長と話したいです。
+el faro	Caminemos hasta el faro.		灯台まで歩きましょう。
+el ancla	El ancla pesa mucho.		錨はとても重いです。
+el chaleco salvavidas	El chaleco salvavidas está debajo del asiento.		救命胴衣は座席の下です。
+el mareo	¿Tiene algo para el mareo?		船酔いの薬はありますか。
+el director de escuela	Quiero ver al director de escuela.		校長に会いたいです。
+el jardín de infancia	El jardín de infancia abre a las nueve.		幼稚園は九時に始まります。
+la escuela primaria	Ella enseña en la escuela primaria.		彼女は小学校で教えています。
+el instituto	Echo de menos el instituto.		高校が懐かしいです。
+el uniforme	No me gusta el uniforme.		制服が好きではありません。
+el horario de clases	Perdí el horario de clases.		時間割をなくしました。
+el recreo	El recreo dura diez minutos.		休み時間は十分間です。
+el comedor	El comedor es barato.		食堂は安いです。
+la residencia	La residencia es ruidosa.		寮はうるさいです。
+copiar	Hay que copiar esta frase.		この文を書き写す練習です。
+subrayar	Me gusta subrayar lo importante.		大切な所に下線を引くのが好きです。
+los apuntes	¿Dónde están mis apuntes?		メモはどこですか。
+la goma de borrar	La goma de borrar está debajo de la mesa.		消しゴムは机の下です。
+la regla	Esta regla mide 30 centímetros.		この定規は三十センチです。
+el lápiz	El lápiz se rompió.		鉛筆が折れました。
+el sobre	El sobre está vacío.		封筒は空です。
+el sello	Este sello es raro.		この切手は珍しいです。
+la postal	La postal es bonita.		葉書がきれいです。
+el calendario	Lo apunto en el calendario.		カレンダーに書きます。
+la calculadora	La calculadora está rota.		電卓が壊れました。
+la impresora	La impresora nueva es rápida.		新しいプリンターは速いです。
+la cinta adhesiva	Necesitamos más cinta adhesiva.		テープがもっと必要です。
+la papelera	La papelera está llena.		ゴミ箱がいっぱいです。
+la física	Enseña física.		彼は物理を教えています。
+la química	Estudié química en la universidad.		大学で化学を学びました。
+la biología	Leo un libro de biología.		生物学の本を読みます。
+el átomo	El átomo es la base de todo.		すべては原子でできています。
+el oxígeno	En la montaña hay poco oxígeno.		山の上は酸素が少ないです。
+el gas	¿Cerraste el gas?		ガスを消しましたか。
+la gravedad	La manzana cae por la gravedad.		重力でりんごが落ちます。
+el microscopio	Este microscopio es caro.		この顕微鏡は高いです。
+la evolución	Es un libro sobre la evolución.		これは進化の本です。
+el gen	Los científicos encontraron un gen nuevo.		科学者が新しい遺伝子を見つけました。
+el líquido	¿Qué es este líquido?		この液体は何ですか。
+el astronauta	Mi hijo quiere ser astronauta.		息子は宇宙飛行士になりたがっています。
+el cohete	El cohete sale mañana.		ロケットは明日出発します。
+el satélite	La luna es un satélite de la Tierra.		月は地球の衛星です。
+la galaxia	Hay muchas estrellas en la galaxia.		銀河には星がたくさんあります。
+el extraterrestre	El extraterrestre es verde.		宇宙人は緑色です。
+el telescopio	Me regalaron un telescopio por mi cumpleaños.		誕生日に望遠鏡をもらいました。
+sumar	Sabe sumar números.		数字を足すことができます。
+multiplicar	El niño aprende a multiplicar.		子どもが掛け算を習っています。
+dividir	Es más difícil dividir.		割り算はもっと難しいです。
+la media	Está por encima de la media.		平均より高いです。
+el porcentaje	El porcentaje es alto.		割合が高いです。
+el triángulo	Un triángulo tiene tres lados.		三角形には辺が三つあります。
+el círculo	El niño dibuja un círculo.		子どもが円形を描いています。
+el director de cine	Es un director de cine famoso.		彼は有名な監督です。
+la actriz	Ella quiere ser actriz.		彼女は女優になりたがっています。
+el papel principal	¿Quién hace el papel principal?		主役は誰ですか。
+la película de terror	Esta película de terror da mucho miedo.		このホラー映画は本当に怖いです。
+la comedia	Esa comedia no es graciosa.		そのコメディは面白くないです。
+el documental	¿Viste el documental?		そのドキュメンタリーを見ましたか。
+el cómic	Este cómic es divertido.		この漫画は面白いです。
+los subtítulos	Pon los subtítulos, por favor.		字幕をつけてください。
+el canal	Este canal solo pone noticias.		このチャンネルはニュースだけです。
+el mando a distancia	El mando a distancia no tiene pilas.		リモコンの電池がありません。
+grabar	¿Cómo puedo grabar un vídeo?		動画を録画する方法は何ですか。
+la trama	No entendí la trama.		あらすじが分かりませんでした。
+el piano	El piano está en el salón.		ピアノは居間にあります。
+el violín	El violín es difícil.		バイオリンは難しいです。
+el tambor	El niño toca el tambor.		子どもが太鼓を叩いています。
+la flauta	La flauta es ligera.		フルートは軽いです。
+el coro	El coro estuvo maravilloso.		合唱団は素晴らしかったです。
+el ritmo	El ritmo es demasiado rápido.		リズムが速すぎます。
+la melodía	La melodía se me queda en la cabeza.		そのメロディーが頭から離れません。
+el compositor	¿Quién es tu compositor favorito?		好きな作曲家は誰ですか。
+la letra de la canción	La letra de la canción es bonita.		歌詞が美しいです。
+el altavoz	Compré un altavoz nuevo.		新しいスピーカーを買いました。
+los auriculares	Estos auriculares suenan bien.		このイヤホンは音がいいです。
+la literatura	Quiero leer literatura coreana.		韓国の文学を読みたいです。
+el cuento de hadas	Es solo un cuento de hadas.		それはただの童話です。
+la leyenda	La leyenda es muy antigua.		その伝説はとても古いです。
+el párrafo	Este párrafo es demasiado largo.		この段落は長すぎます。
+el capítulo	Leo un capítulo más.		もう一つの章を読みます。
+la editorial	Trabajo en una editorial.		出版社で働いています。
+el poeta	Es poeta y pintor.		彼は詩人で画家です。
+el tema	Cambiemos de tema.		テーマを変えましょう。
+la cita textual	Empiezo con una cita textual.		引用から始めます。
+el borrador	Terminé el borrador.		下書きができました。
+resumir	Es difícil resumir en una frase.		一言で要約するのは難しいです。
+la ortografía	La ortografía inglesa es difícil.		英語の綴りは難しいです。
+el pincel	Necesito un pincel más fino.		もっと細い筆が必要です。
+la pintura	No hay pintura azul.		青い絵の具がありません。
+el retrato	Pintó mi retrato.		彼が私の肖像画を描きました。
+la estatua	La estatua es famosa.		その像は有名です。
+la obra maestra	Dejó una obra maestra.		彼は傑作を残しました。
+la galería	Ella abrió una galería.		彼女は画廊を開きました。
+la cerámica	Estoy aprendiendo cerámica.		陶器作りを習っています。
+el diseño	Me gusta más este diseño.		このデザインの方がいいです。
+la lente	No toques la lente.		レンズに触らないでください。
+el fotógrafo	Es fotógrafo de bodas.		彼は結婚式の写真家です。
+en blanco y negro	Las películas antiguas eran en blanco y negro.		昔の映画は白黒でした。
+colorear	Puedes colorear esta flor.		この花に色を塗ることができます。
+el voleibol	El voleibol es divertido.		バレーボールは楽しいです。
+el boxeo	Practica el boxeo.		彼はボクシングを練習します。
+el esquí	El esquí es caro.		スキーはお金がかかります。
+el patinaje	El patinaje es difícil.		スケートは難しいです。
+el maratón	El maratón tiene 42 kilómetros.		マラソンは四十二キロです。
+los Juegos Olímpicos	Estoy viendo los Juegos Olímpicos.		オリンピックを見ています。
+la medalla	La medalla pesa mucho.		メダルは重いです。
+el campeón	¡El campeón perdió!		チャンピオンが負けました！
+el estadio	El estadio nuevo es muy grande.		新しい競技場は大きいです。
+el récord	Ese récord mundial es antiguo.		その世界記録は古いです。
+animar	¿Me vas a animar?		私を応援するでしょう？
+el camping	El camping es divertido.		キャンプは楽しいです。
+la tienda de campaña	La tienda de campaña está mojada.		テントが濡れました。
+el saco de dormir	No olvides el saco de dormir.		寝袋を忘れないでください。
+la hoguera	La hoguera se apagó.		焚き火が消えました。
+la brújula	Necesitamos una brújula.		コンパスが必要です。
+la pesca	La pesca requiere paciencia.		魚釣りには忍耐が必要です。
+el cazador	El cazador tiene dos perros.		猟師は犬を二匹飼っています。
+el sendero	El sendero es estrecho.		小道は狭いです。
+explorar	Podemos explorar la cueva.		洞窟を探検することができます。
+la piscina	La piscina está fría.		プールの水が冷たいです。
+el traje de baño	Este traje de baño es demasiado pequeño.		この水着は小さすぎます。
+el rompecabezas	¡Terminé el rompecabezas!		パズルができました！
+el ajedrez	El abuelo me enseñó ajedrez.		祖父がチェスを教えてくれました。
+el dado	¿Dónde está el dado?		サイコロはどこですか。
+el globo	Quiero el globo rojo.		赤い風船をください。
+la cometa	Volamos una cometa en el parque.		公園で凧を揚げます。
+el columpio	El columpio está roto.		ブランコが壊れています。
+el parque infantil	El parque infantil está allí.		遊び場はあそこです。
+la magia	A los niños les gusta la magia.		子どもは手品が好きです。
+el circo	De niño fui al circo.		子どもの時サーカスに行きました。
+el payaso	Me da miedo el payaso.		ピエロが怖いです。
+la adivinanza	Esta adivinanza es demasiado fácil.		このなぞなぞは簡単です。
+esconderse	¿Dónde esconderse?		どこに隠れるのがいいですか。
+modesto	Sé modesto, incluso con éxito.		成功しても謙虚でいてください。
+leal	Es un amigo leal.		彼は忠実な友達です。
+la curiosidad	Abrí la caja por curiosidad.		好奇心で箱を開けました。
+la valentía	Su valentía es increíble.		彼の勇気はすごいです。
+la sabiduría	Hay sabiduría en sus palabras.		彼女の言葉には知恵があります。
+la amabilidad	La amabilidad no cuesta nada.		親切心にお金はいりません。
+el genio	No soy un genio.		私は天才ではありません。
+encantador	Este pueblo es encantador.		この村は魅力的です。
+realista	Este plan no es realista.		この計画は現実的ではありません。
+terco	No seas tan terco.		そんなに頑固にならないで。
+cruel	El mundo a veces es cruel.		世界は時々残酷です。
+codicioso	No seas codicioso.		欲張りはだめです。
+arrogante	Sonó arrogante.		傲慢に聞こえました。
+descuidado	Es descuidado al conducir.		彼は運転が不注意です。
+el cobarde	No soy un cobarde.		私は臆病者ではありません。
+el mentiroso	Nadie cree a un mentiroso.		誰も嘘つきを信じません。
+caprichoso	Mi hijo es a menudo caprichoso.		息子はよく気まぐれになります。
+indiferente	No te hagas el indiferente.		無関心なふりをしないで。
+agresivo	¿Por qué eres tan agresivo?		なぜそんなに攻撃的なのですか。
+hablador	Se vuelve hablador cuando bebe.		彼は飲むとおしゃべりになります。
+presumir	No quiero presumir.		自慢するつもりはありません。
+el terror	Vi el terror en sus ojos.		彼の目に恐怖を見ました。
+la desesperación	Cantó en su desesperación.		絶望の中で歌いました。
+la pasión	Ella habla con pasión.		彼女は情熱を込めて話します。
+la nostalgia	La nostalgia pasa.		ホームシックはすぐ治ります。
+la admiración	Todos miraban con admiración.		みんな感心して見ていました。
+el alivio	Lloró de alivio.		安堵して泣きました。
+el asco	Siento asco.		私は嫌悪を感じます。
+la lástima	Siento lástima por ese perro.		あの犬に哀れみを感じます。
+la tragedia	La historia acaba en tragedia.		話は悲劇で終わります。
+el milagro	Necesitamos un milagro.		奇跡が必要です。
+la pesadilla	El viaje fue una pesadilla.		その旅行は悪夢でした。
+la sonrisa	Respondió con una sonrisa.		微笑みながら答えました。
+la memoria	Su memoria es increíble.		彼女の記憶力はすごいです。
+la lógica	No entiendo tu lógica.		あなたの論理が分かりません。
+el instinto	Es solo instinto.		それはただの本能です。
+la conciencia	No tiene conciencia.		彼には良心がありません。
+el alma	La música es buena para el alma.		音楽は魂にいいです。
+la filosofía	Esa es mi filosofía de vida.		それが私の人生の哲学です。
+el concepto	Explique el concepto, por favor.		この概念を説明してください。
+el malentendido	Hubo un malentendido.		誤解がありました。
+la ilusión	No vivas en una ilusión.		幻想を持たないでください。
+la atención	Este trabajo requiere atención.		この仕事には集中力が要ります。
+jurar	Tiene que jurar en el tribunal.		彼は法廷で誓う必要があります。
+declararse	Hace falta valentía para declararse.		告白するのには勇気がいります。
+el cumplido	Es un cumplido.		それは褒め言葉です。
+el insulto	No acepto ningún insulto.		侮辱は許しません。
+regañar	Mamá me va a regañar.		母は私を責めるでしょう。
+chillar	Estaba tan enfadado que quería chillar.		怒って怒鳴る寸前でした。
+murmurar	Oí a alguien murmurar.		誰かがつぶやく声がしました。
+la indirecta	Entendí la indirecta.		ヒントが分かりました。
+la presentación	La presentación fue muy buena.		プレゼンはとてもよかったです。
+la metáfora	Es una buena metáfora.		いい例えですね。
+el refrán	¿Qué significa este refrán?		このことわざの意味は何ですか。
+el intérprete	Su hijo es intérprete.		彼女の息子は通訳者です。
+la lengua materna	¿Cuál es tu lengua materna?		母語は何ですか。
+el dialecto	Este dialecto es difícil de entender.		この方言は難しいです。
+gatear	El bebé empezó a gatear.		赤ちゃんが這い始めました。
+resbalar	Cuidado con no resbalar.		滑るので気をつけてください。
+tropezar	Se puede tropezar con la piedra.		石につまずくかもしれません。
+dar la vuelta	Tienes que dar la vuelta al pescado.		魚を裏返す時間です。
+abrazar	¿Te puedo abrazar?		あなたを抱きしめることができますか。
+el beso	Recuerdo mi primer beso.		初めてのキスを覚えています。
+el aplauso	¡Un gran aplauso, por favor!		大きな拍手をお願いします！
+masticar	Esta carne es difícil de masticar.		この肉は噛むのが大変です。
+tragar	Esta pastilla es fácil de tragar.		この薬は飲み込むのが楽です。
+lamer	No hay que lamer el plato.		皿をなめるのはやめてください。
+rascar	El gato puede rascar.		猫が掻くかもしれません。
+arrodillarse	Hay que arrodillarse ante el rey.		王の前でひざまずくべきです。
+atragantarse	Pensé que iba a atragantarme.		窒息するかと思いました。
+los abuelos	Visito a menudo a mis abuelos.		よく祖父母を訪ねます。
+el sobrino	Le compré un libro a mi sobrino.		甥に本を買いました。
+la sobrina	Es el cumpleaños de mi sobrina.		今日は姪の誕生日です。
+los gemelos	Los gemelos son iguales.		双子はそっくりです。
+el hijo único	Un hijo único a veces se siente solo.		一人っ子は時々寂しいです。
+la suegra	Mi suegra viene mañana.		義母が明日来ます。
+la nuera	Se lleva bien con su nuera.		彼女は嫁と仲がいいです。
+el antepasado	Esta es la casa de nuestro antepasado.		これは先祖の家です。
+el huérfano	Adoptaron al huérfano.		その孤児を引き取りました。
+la viuda	La viuda vive sola.		その未亡人は一人で暮らしています。
+el nacimiento	El nacimiento es un milagro.		誕生は奇跡です。
+el recién nacido	Un recién nacido duerme mucho.		赤ちゃんはよく寝ます。
+el pañal	No queda ni un pañal.		おむつがもうありません。
+el cochecito	El bebé duerme en el cochecito.		赤ちゃんがベビーカーで寝ています。
+la infancia	Recuerdo mi infancia.		子供時代を覚えています。
+el adolescente	Un adolescente necesita dormir mucho.		十代は睡眠が必要です。
+el adulto	Esta película es para un adulto.		この映画は成人向けです。
+el anciano	El anciano camina despacio.		老人がゆっくり歩きます。
+la novia	La novia está llorando.		花嫁が泣いています。
+la luna de miel	La luna de miel fue perfecta.		新婚旅行は完璧でした。
+el funeral	Mucha gente vino al funeral.		葬式に多くの人が来ました。
+la tumba	Encontraron la tumba de un rey.		王の墓が見つかりました。
+la herencia	Se pelearon por la herencia.		遺産のことで喧嘩しました。
+el dios	Es el dios del mar.		彼は海の神様です。
+el paraíso	¿Existe el paraíso?		天国はあるでしょうか。
+el infierno	El metro en verano es un infierno.		夏の地下鉄は地獄です。
+el ángel	Un ángel tiene alas.		天使には羽があります。
+el diablo	El diablo es rojo.		悪魔は赤いです。
+el fantasma	¿Has visto alguna vez un fantasma?		幽霊を見たことがありますか。
+la oración	Es hora de la oración.		祈りの時間です。
+el monje	El monje toca la campana.		僧侶が鐘を鳴らします。
+el sacerdote	Hablé con el sacerdote.		神父と話しました。
+la Biblia	Esta Biblia es muy antigua.		この聖書はとても古いです。
+la Pascua	La Pascua es en primavera.		復活祭は春です。
+la superstición	No creo en la superstición.		迷信は信じません。
+el príncipe	El príncipe está solo.		その王子は孤独です。
+la princesa	Mi hija quiere ser princesa.		娘はお姫様になりたがっています。
+el reino	El reino duró cien años.		王国は百年続きました。
+el esclavo	No soy tu esclavo.		私はあなたの奴隷ではありません。
+la corona	¿Quién robó la corona?		誰が王冠を盗みましたか。
+el tesoro	¡Encontramos el tesoro!		宝物を見つけました！
+la espada	Sacó su espada.		彼は剣を抜きました。
+el caballero	El caballero cumplió su palabra.		騎士は約束を守りました。
+el arqueólogo	Quería ser arqueólogo.		考古学者になりたかったです。
+el teclado	Este teclado es silencioso.		このキーボードは静かです。
+el portátil	Trabajo con el portátil en un café.		カフェでノートパソコンを使います。
+la carpeta	La carpeta está vacía.		フォルダーは空です。
+el nombre de usuario	Este nombre de usuario ya existe.		このユーザー名はもうあります。
+el pirata informático	El pirata informático solo jugaba.		ハッカーのいたずらです。
+la actualización	La actualización tarda mucho.		更新に時間がかかります。
+los ajustes	Se puede cambiar el idioma en los ajustes.		設定で言語を変えられます。
+hacer una copia	¿Puedes hacer una copia?		コピーすることができますか。
+el cargador	Dejé el cargador en el hotel.		充電器をホテルに忘れました。
+la notificación	Tienes una nueva notificación.		新しい通知が来ました。
+la tienda en línea	Ella abrió una tienda en línea.		彼女はオンラインショップを開きました。
+la exportación	La exportación de arroz bajó.		米の輸出が減りました。
+la importación	La importación de fruta está prohibida.		果物の輸入は禁止です。
+el almacén	Trabaja en un almacén.		彼は倉庫で働いています。
+la materia prima	Falta materia prima.		原料が足りません。
+el petróleo	Descubrieron petróleo.		彼らは石油を発見しました。
+el carbón	El carbón contamina el aire.		石炭は空気を汚します。
+la electricidad	Hay que ahorrar electricidad.		電気を節約しましょう。
+el acero	El acero es muy fuerte.		鋼鉄はとても強いです。
+el cobre	El ladrón robó cobre.		泥棒が銅を盗みました。
+el suministro	El suministro no es suficiente.		供給が足りません。
+la demanda	La demanda crece en verano.		夏は需要が増えます。
+el rival	Ganó el rival.		ライバルが勝ちました。
+el panadero	El panadero hace pan.		パン職人がパンを焼きます。
+el carnicero	El carnicero afila el cuchillo.		肉屋が包丁を研ぎます。
+la peluquera	Mi peluquera es amable.		私の美容師は親切です。
+el sastre	Conozco a un buen sastre.		いい仕立て屋を知っています。
+el fontanero	El fontanero es caro.		配管工は高いです。
+el electricista	Necesitamos un electricista.		電気工事士が必要です。
+el carpintero	Mi abuelo era carpintero.		祖父は大工でした。
+el pescador	El pescador atrapó un pez grande.		漁師が大きな魚を取りました。
+el farmacéutico	El farmacéutico recomendó esta medicina.		薬剤師がこの薬を勧めました。
+el veterinario	El veterinario ama a los animales.		獣医は動物が大好きです。
+el vigilante	Por la noche hay un vigilante.		夜は警備員がいます。
+la niñera	A los niños les gusta la niñera.		子どもはベビーシッターが好きです。

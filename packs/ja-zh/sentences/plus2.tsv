@@ -1,0 +1,570 @@
+# HSK 4+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+郊区	郊区很安静。	Jiāoqū hěn ānjìng.	郊外は静かです。
+摩天大楼	这里要建摩天大楼。	Zhèlǐ yào jiàn mótiān dàlóu.	ここに高層ビルが建ちます。
+塔	这座塔是歪的。	Zhè zuò tǎ shì wāi de.	塔が傾いています。
+喷泉	我往喷泉里扔了一枚硬币。	Wǒ wǎng pēnquán li rēng le yì méi yìngbì.	噴水に硬貨を投げました。
+胡同	猫跑进了胡同。	Māo pǎo jìn le hútòng.	猫が路地に逃げました。
+人行横道	请在人行横道前停车。	Qǐng zài rénxíng héngdào qián tíngchē.	横断歩道の前で止まってください。
+行人	请注意行人。	Qǐng zhùyì xíngrén.	歩行者に注意してください。
+书店	这家书店开到很晚。	Zhè jiā shūdiàn kāi dào hěn wǎn.	この本屋は遅くまで開いています。
+花店	车站旁边有花店。	Chēzhàn pángbiān yǒu huādiàn.	駅の横に花屋があります。
+洗衣店	洗衣店在哪儿？	Xǐyīdiàn zài nǎr?	クリーニング店はどこですか。
+橱窗	我在看橱窗。	Wǒ zài kàn chúchuāng.	ショーウインドーを見ています。
+营业时间	营业时间改了。	Yíngyè shíjiān gǎi le.	営業時間が変わりました。
+挖	狗喜欢挖土。	Gǒu xǐhuan wā tǔ.	犬は土を掘るのが好きです。
+倒	我给您倒茶吧？	Wǒ gěi nín dào chá ba?	お茶を注ぎましょうか。
+撕	这种纸很容易撕。	Zhè zhǒng zhǐ hěn róngyì sī.	この紙は裂くのが簡単です。
+包装	盘子要包装好。	Pánzi yào bāozhuāng hǎo.	皿を包装する必要があります。
+组装	这个很容易组装。	Zhège hěn róngyì zǔzhuāng.	これは組み立てるのが簡単です。
+测量	这个怎么测量？	Zhège zěnme cèliáng?	これはどう測るのですか。
+固定	这个固定在哪儿？	Zhège gùdìng zài nǎr?	これはどこに固定するのですか。
+吸尘	你能吸尘吗？	Nǐ néng xīchén ma?	掃除機をかけることができますか。
+搓	污点要用力搓。	Wūdiǎn yào yònglì cuō.	染みは強くこするといいです。
+解开	可以解开狗绳吗？	Kěyǐ jiěkāi gǒu shéng ma?	犬のひもをほどくことができますか。
+堆	箱子不要堆太高。	Xiāngzi bú yào duī tài gāo.	箱を高く積むのは危険です。
+烧	这里不能烧垃圾。	Zhèlǐ bù néng shāo lājī.	ここでゴミを燃やすのはだめです。
+更换	你能更换轮胎吗？	Nǐ néng gēnghuàn lúntāi ma?	タイヤを取り替えることができますか。
+拓宽	能把门拓宽吗？	Néng bǎ mén tuòkuān ma?	入口を広げることができますか。
+缩短	我得缩短这篇文章。	Wǒ děi suōduǎn zhè piān wénzhāng.	文章を短くする必要があります。
+融化	巧克力在太阳下会融化。	Qiǎokèlì zài tàiyang xià huì rónghuà.	チョコレートは日なたで溶けます。
+结冰	水在零度结冰。	Shuǐ zài língdù jiébīng.	水は零度で凍るのです。
+消失	问题不会自己消失。	Wèntí bú huì zìjǐ xiāoshī.	問題は自然に消えるものではありません。
+露面	星星开始露面了。	Xīngxing kāishǐ lòumiàn le.	星が現れる時間です。
+恢复	恢复需要时间。	Huīfù xūyào shíjiān.	回復するのに時間がかかります。
+推后	我不想把旅行推后。	Wǒ bù xiǎng bǎ lǚxíng tuīhòu.	旅行を遅らせるのは嫌です。
+取消	现在可以取消吗？	Xiànzài kěyǐ qǔxiāo ma?	今キャンセルすることができますか。
+核实	你能再核实一下吗？	Nǐ néng zài héshí yíxià ma?	もう一度確かめることができますか。
+转折点	我们到了转折点。	Wǒmen dào le zhuǎnzhédiǎn.	今が転機です。
+尖	屋顶是尖的。	Wūdǐng shì jiān de.	尖った屋根です。
+平	地球不是平的。	Dìqiú bú shì píng de.	地球は平らではありません。
+斜	墙有点儿斜。	Qiáng yǒudiǎnr xié.	壁が少し斜めです。
+弯	那棵树长弯了。	Nà kē shù zhǎng wān le.	曲がった木です。
+透明	这种纸是透明的。	Zhè zhǒng zhǐ shì tòumíng de.	この紙は透明です。
+滑	雪后的路很滑。	Xuě hòu de lù hěn huá.	雪の道は滑りやすいです。
+黏	米饭太黏了。	Mǐfàn tài nián le.	ご飯がべたべたです。
+结实	这座桥看起来很结实。	Zhè zuò qiáo kànqǐlái hěn jiēshi.	橋は頑丈そうです。
+易碎	这个花瓶易碎。	Zhège huāpíng yìsuì.	この花瓶は壊れやすいです。
+密	字写得太密了。	Zì xiě de tài mì le.	字がびっしりです。
+颠倒	你把地图拿颠倒了。	Nǐ bǎ dìtú ná diāndǎo le.	地図が逆さまですよ。
+边缘	桌子的边缘很锋利。	Zhuōzi de biānyuán hěn fēnglì.	テーブルの端が鋭いです。
+角落	猫在角落里睡觉。	Māo zài jiǎoluò li shuìjiào.	猫が隅で寝ています。
+洞	老鼠钻进了洞里。	Lǎoshǔ zuānjìn le dòng li.	ネズミが穴に入りました。
+黎明	黎明很美。	Límíng hěn měi.	夜明けはきれいです。
+黄昏	黄昏很安静。	Huánghūn hěn ānjìng.	夕暮れは静かです。
+日落	日落是六点。	Rìluò shì liù diǎn.	日没は六時です。
+午夜	已经是午夜了。	Yǐjīng shì wǔyè le.	もう真夜中です。
+后天	后天休息。	Hòutiān xiūxi.	明後日は休みです。
+前天	前天下雨了。	Qiántiān xià yǔ le.	一昨日は雨でした。
+十年	十年来变化很大。	Shínián lái biànhuà hěn dà.	十年で大きく変わりました。
+时代	一个时代结束了。	Yí ge shídài jiéshù le.	一つの時代が終わりました。
+旺季	旺季很贵。	Wàngjì hěn guì.	繁忙期は高いです。
+新年	新年快到了。	Xīnnián kuài dào le.	もうすぐ新年です。
+结婚纪念日	他忘了结婚纪念日。	Tā wàng le jiéhūn jìniànrì.	彼は結婚記念日を忘れました。
+力量	他的力量很大。	Tā de lìliàng hěn dà.	彼の力はすごいです。
+平衡	工作和生活的平衡很重要。	Gōngzuò hé shēnghuó de pínghéng hěn zhòngyào.	仕事と生活のバランスが大切です。
+和谐	颜色很和谐。	Yánsè hěn héxié.	色の調和がいいです。
+正义	正义胜利了。	Zhèngyì shènglì le.	正義が勝ちました。
+荣誉	他为荣誉而战。	Tā wèi róngyù ér zhàn.	彼は名誉のために戦います。
+名声	她不想要名声。	Tā bù xiǎng yào míngshēng.	彼女は名声が欲しくありません。
+谜	谜解开了。	Mí jiěkāi le.	謎が解けました。
+特权	那是国王的特权。	Nà shì guówáng de tèquán.	それは王の特権でした。
+报仇	这部电影讲的是报仇。	Zhè bù diànyǐng jiǎng de shì bàochóu.	この映画は復讐の話です。
+暴力	这部电影有很多暴力。	Zhè bù diànyǐng yǒu hěn duō bàolì.	この映画は暴力が多いです。
+威胁	这种病是很大的威胁。	Zhè zhǒng bìng shì hěn dà de wēixié.	この病気は大きな脅威です。
+缺席	你缺席的时候有人来电话。	Nǐ quēxí de shíhou yǒu rén lái diànhuà.	不在の間に電話がありました。
+存在	我相信外星人的存在。	Wǒ xiāngxìn wàixīngrén de cúnzài.	宇宙人の存在を信じます。
+结构	请看句子的结构。	Qǐng kàn jùzi de jiégòu.	文の構造を見てください。
+系统	系统停了。	Xìtǒng tíng le.	システムが止まりました。
+因素	天气也是一个因素。	Tiānqì yě shì yí ge yīnsù.	天気も一つの要素です。
+准则	准则是什么？	Zhǔnzé shì shénme?	基準は何ですか。
+极限	没有极限。	Méiyǒu jíxiàn.	限界はありません。
+例外	没有例外。	Méiyǒu lìwài.	例外はありません。
+角色	钱扮演很重要的角色。	Qián bànyǎn hěn zhòngyào de juésè.	お金は大きな役割を果たします。
+优先	安全优先。	Ānquán yōuxiān.	安全が優先です。
+优势	年轻是优势。	Niánqīng shì yōushì.	若さは利点です。
+劣势	什么都有劣势。	Shénme dōu yǒu lièshì.	何にでも欠点があります。
+细节	她注意每个细节。	Tā zhùyì měi ge xìjié.	彼女は細部まで見ます。
+来源	没人知道它的来源。	Méi rén zhīdào tā de láiyuán.	由来は誰も知りません。
+象征	这个象征是什么意思？	Zhège xiàngzhēng shì shénme yìsi?	この象徴の意味は何ですか。
+痕迹	他没留下痕迹就走了。	Tā méi liú xià hénjì jiù zǒu le.	彼は跡も残さず去りました。
+小心翼翼	她小心翼翼地开车。	Tā xiǎoxīn-yìyì de kāichē.	彼女は慎重に運転します。
+恰好	恰好要一个小时。	Qiàhǎo yào yí ge xiǎoshí.	ちょうど一時間かかります。
+越来越	他越来越好了。	Tā yuè lái yuè hǎo le.	彼は徐々に良くなっています。
+偷偷	我们偷偷见面。	Wǒmen tōutōu jiànmiàn.	私たちはこっそり会いました。
+说实话	说实话，不好吃。	Shuō shíhuà, bù hǎochī.	正直に言うとおいしくないです。
+幸好	幸好雨停了。	Xìnghǎo yǔ tíng le.	幸い雨が止みました。
+不幸	很不幸，票卖完了。	Hěn búxìng, piào màiwán le.	残念ながら切符は売り切れです。
+必定	他必定在家。	Tā bìdìng zài jiā.	間違いなく家にいます。
+大多	客人大多是学生。	Kèrén dàduō shì xuésheng.	客は主に学生です。
+白白	钱白白花了。	Qián báibái huā le.	お金を無駄に使いました。
+大声	他常常大声说出想法。	Tā chángcháng dàshēng shuō chū xiǎngfǎ.	彼は声に出して考えます。
+亲自	我想亲自说。	Wǒ xiǎng qīnzì shuō.	自ら言いたいです。
+反正	反正太晚了。	Fǎnzhèng tài wǎn le.	いずれにせよもう遅いです。
+大厅	大厅很宽敞。	Dàtīng hěn kuānchǎng.	ロビーが広いです。
+前台	前台二十四小时有人。	Qiántái èrshísì xiǎoshí yǒu rén.	フロントは二十四時間です。
+双人间	双人间多少钱？	Shuāngrénjiān duōshao qián?	二人部屋はいくらですか。
+观景台	观景台免费。	Guānjǐngtái miǎnfèi.	展望台は無料です。
+旅行社	旅行社关门了。	Lǚxíngshè guānmén le.	旅行会社は閉まっています。
+门票	门票又涨价了。	Ménpiào yòu zhǎngjià le.	入場料がまた上がりました。
+时差	时差要几天才能好。	Shíchà yào jǐ tiān cáinéng hǎo.	時差は数日続きます。
+度假村	我们在度假村住一个星期。	Wǒmen zài dùjiàcūn zhù yí ge xīngqī.	リゾートで一週間過ごします。
+游船	我想坐游船。	Wǒ xiǎng zuò yóuchuán.	遊覧船に乗りたいです。
+寺庙	在寺庙里请安静。	Zài sìmiào li qǐng ānjìng.	寺院では静かにしてください。
+大教堂	大教堂在广场旁边。	Dàjiàotáng zài guǎngchǎng pángbiān.	大聖堂は広場の横です。
+当地人	当地人在这儿吃饭。	Dāngdìrén zài zhèr chīfàn.	地元の人はここで食べます。
+身份证	我把身份证忘在家里了。	Wǒ bǎ shēnfènzhèng wàng zài jiā li le.	身分証明書を家に忘れました。
+证书	证书在哪儿领？	Zhèngshū zài nǎr lǐng?	証明書はどこでもらえますか。
+申请表	申请表在那边。	Shēnqǐngbiǎo zài nàbiān.	申込書はあそこにあります。
+印章	我没有印章。	Wǒ méiyǒu yìnzhāng.	判子がありません。
+取款机	取款机坏了。	Qǔkuǎnjī huài le.	ATMが故障しています。
+账号	这个账号不对。	Zhège zhànghào bú duì.	この口座番号は違います。
+手续费	手续费太高了。	Shǒuxùfèi tài gāo le.	手数料が高すぎます。
+电费单	这次的电费单很贵。	Zhè cì de diànfèidān hěn guì.	今回の電気代の請求書は高いです。
+到期日	过了到期日。	Guò le dàoqīrì.	有効期限が過ぎています。
+出生日期	您的出生日期是？	Nín de chūshēng rìqī shì?	生年月日はいつですか。
+国籍	他有两个国籍。	Tā yǒu liǎng ge guójí.	彼は国籍が二つあります。
+挂号信	来了一封挂号信。	Lái le yì fēng guàhàoxìn.	書留が届きました。
+信箱	钥匙在信箱里。	Yàoshi zài xìnxiāng li.	鍵は郵便受けにあります。
+邮递员	狗对着邮递员叫。	Gǒu duì zhe yóudìyuán jiào.	犬が郵便配達員に吠えます。
+紧急出口	不要堵住紧急出口。	Bú yào dǔzhù jǐnjí chūkǒu.	非常口をふさがないでください。
+灭火器	你会用灭火器吗？	Nǐ huì yòng mièhuǒqì ma?	消火器を使えますか。
+消防车	消防车是红色的。	Xiāofángchē shì hóngsè de.	消防車は赤いです。
+爆炸	我听到了爆炸声。	Wǒ tīngdào le bàozhàshēng.	爆発の音を聞きました。
+烟	烟熏得我眼睛疼。	Yānxūn de wǒ yǎnjing téng.	煙で目が痛いです。
+火焰	我看着蜡烛的火焰。	Wǒ kàn zhe làzhú de huǒyàn.	ろうそくの炎を見ます。
+毒药	蛇的毒药很危险。	Shé de dúyào hěn wēixiǎn.	蛇の毒は危険です。
+绑架	这本书讲的是绑架。	Zhè běn shū jiǎng de shì bǎngjià.	この本は誘拐の話です。
+人质	他们救出了人质。	Tāmen jiùchū le rénzhì.	人質を救いました。
+手铐	手铐太紧了。	Shǒukào tài jǐn le.	手錠がきついです。
+指纹	我用指纹解锁手机。	Wǒ yòng zhǐwén jiěsuǒ shǒujī.	指紋でスマホを開きます。
+监控	这里有监控。	Zhèlǐ yǒu jiānkòng.	ここに監視カメラがあります。
+救援人员	他是救援人员。	Tā shì jiùyuán rényuán.	彼は救助隊員です。
+急救	急救能救命。	Jíjiù néng jiùmìng.	応急処置は命を救います。
+药膏	这个药膏一天用两次。	Zhège yàogāo yì tiān yòng liǎng cì.	この軟膏は一日二回です。
+抗生素	抗生素对感冒没用。	Kàngshēngsù duì gǎnmào méi yòng.	抗生物質は風邪に効きません。
+止痛药	我吃了止痛药。	Wǒ chī le zhǐtòngyào.	痛み止めを飲みました。
+维生素	我每天吃维生素。	Wǒ měi tiān chī wéishēngsù.	毎日ビタミンを飲みます。
+蛋白质	你应该多吃蛋白质。	Nǐ yīnggāi duō chī dànbáizhì.	もっとたんぱく質を取りましょう。
+皮疹	皮疹很痒。	Pízhěn hěn yǎng.	発疹がかゆいです。
+淤青	淤青还没消。	Yūqīng hái méi xiāo.	あざがまだ消えません。
+烫伤	烫伤要用冷水冲。	Tàngshāng yào yòng lěngshuǐ chōng.	やけどには冷たい水がいいです。
+伤疤	伤疤几乎看不见。	Shāngbā jīhū kàn bu jiàn.	傷跡はほとんど見えません。
+失眠	失眠的人不能喝咖啡。	Shīmián de rén bù néng hē kāfēi.	コーヒーは不眠症に悪いです。
+抑郁症	她战胜了抑郁症。	Tā zhànshèng le yìyùzhèng.	彼女はうつ病を乗り越えました。
+上瘾	我好像对糖上瘾了。	Wǒ hǎoxiàng duì táng shàngyǐn le.	砂糖の依存症かもしれません。
+麻醉	麻醉还没过去。	Mázuì hái méi guòqù.	麻酔がまだ効いています。
+注射器	我怕注射器。	Wǒ pà zhùshèqì.	注射器が怖いです。
+儿科医生	儿科医生很和气。	Érkē yīshēng hěn héqi.	小児科医は優しいです。
+服务生	服务生拿来了菜单。	Fúwùshēng nálái le càidān.	ウェイターがメニューを持ってきました。
+开胃菜	开胃菜很好吃。	Kāiwèicài hěn hǎochī.	前菜はおいしかったです。
+主菜	我还没选主菜。	Wǒ hái méi xuǎn zhǔcài.	まだメイン料理を選んでいません。
+招牌菜	你们的招牌菜是什么？	Nǐmen de zhāopáicài shì shénme?	名物料理は何ですか。
+自助餐	自助餐有很多甜点。	Zìzhùcān yǒu hěn duō tiándiǎn.	ビュッフェにデザートが多いです。
+常客	常客喝咖啡免费。	Chángkè hē kāfēi miǎnfèi.	常連はコーヒーが無料です。
+餐巾	餐巾掉在地上了。	Cānjīn diào zài dìshang le.	ナプキンが床に落ちました。
+吸管	不要吸管。	Bú yào xīguǎn.	ストローなしでお願いします。
+牙签	牙签断了。	Yáqiān duàn le.	爪楊枝が折れました。
+开瓶器	没用开瓶器就打开了。	Méi yòng kāipíngqì jiù dǎkāi le.	栓抜きなしで開けました。
+罐头	晚饭吃罐头。	Wǎnfàn chī guàntou.	晩ご飯は缶詰です。
+剩菜	剩菜在冰箱里。	Shèngcài zài bīngxiāng li.	残り物は冷蔵庫にあります。
+胃口	散步能让人胃口好。	Sànbù néng ràng rén wèikǒu hǎo.	散歩すると食欲が出ます。
+一口	他一口就吃完了。	Tā yì kǒu jiù chī wán le.	一口で食べました。
+电线	电线断了。	Diànxiàn duàn le.	電線が切れました。
+插座	这个插座没电。	Zhège chāzuò méi diàn.	コンセントが使えません。
+修理	修理不贵。	Xiūlǐ bú guì.	修理は高くありませんでした。
+零件	这个零件已经没有了。	Zhège língjiàn yǐjīng méiyǒu le.	この部品はもうありません。
+说明书	说明书太长了。	Shuōmíngshū tài cháng le.	取扱説明書が長すぎます。
+锯子	这把锯子不快了。	Zhè bǎ jùzi bú kuài le.	この鋸は切れません。
+斧头	他用斧头砍了树。	Tā yòng fǔtóu kǎn le shù.	斧で木を切りました。
+铁锹	下雪了，需要铁锹。	Xiàxuě le, xūyào tiěqiāo.	雪でシャベルが必要です。
+油漆	我买了白色的油漆。	Wǒ mǎi le báisè de yóuqī.	白いペンキを買いました。
+裂缝	裂缝越来越大。	Lièfèng yuè lái yuè dà.	ひびが大きくなっています。
+铁锈	把铁锈擦掉。	Bǎ tiěxiù cā diào.	錆を落としてください。
+霉	浴室里有霉。	Yùshì li yǒu méi.	お風呂にカビがあります。
+外向	他比我外向。	Tā bǐ wǒ wàixiàng.	彼は私より外向的です。
+内向	内向不是坏事。	Nèixiàng bú shì huàishì.	内向的でも悪くありません。
+有教养	看起来很有教养。	Kànqǐlái hěn yǒu jiàoyǎng.	教養があるように見えます。
+能干	他是个能干的医生。	Tā shì ge nénggàn de yīshēng.	彼は有能な医者です。
+强壮	他很强壮。	Tā hěn qiángzhuàng.	彼はとてもたくましいです。
+苍白	他病得脸色苍白。	Tā bìng de liǎnsè cāngbái.	彼は病気で青白い顔です。
+优雅	他跳舞很优雅。	Tā tiàowǔ hěn yōuyǎ.	彼の踊りは優雅です。
+左撇子	我爸爸也是左撇子。	Wǒ bàba yě shì zuǒpiězi.	父も左利きです。
+单身	我单身，很快乐。	Wǒ dānshēn, hěn kuàilè.	私は独身で幸せです。
+富裕	富裕的人也有烦恼。	Fùyù de rén yě yǒu fánnǎo.	裕福な人にも悩みがあります。
+流浪汉	那个流浪汉很饿。	Nàge liúlànghàn hěn è.	そのホームレスは空腹です。
+专家	她爸爸是葡萄酒专家。	Tā bàba shì pútáojiǔ zhuānjiā.	彼女の父はワインの専門家です。
+初学者	这本书适合初学者。	Zhè běn shū shìhé chūxuézhě.	この本は初心者にいいです。
+乐观	我对未来很乐观。	Wǒ duì wèilái hěn lèguān.	私は将来に楽観的です。
+悲观	专家很悲观。	Zhuānjiā hěn bēiguān.	専門家は悲観的です。
+完美	没有完美的人。	Méiyǒu wánměi de rén.	完璧な人はいません。
+可怕	今天过得很可怕。	Jīntiān guò de hěn kěpà.	ひどい一日でした。
+惊人	他的故事很惊人。	Tā de gùshi hěn jīngrén.	彼の話は驚くべきものです。
+滑稽	听起来很滑稽。	Tīng qǐlai hěn huájī.	滑稽に聞こえます。
+神秘	他是个神秘的男人。	Tā shì ge shénmì de nánrén.	彼は神秘的な男です。
+典型	这是他的典型做法。	Zhè shì tā de diǎnxíng zuòfǎ.	彼の典型的なやり方です。
+独特	他的声音很独特。	Tā de shēngyīn hěn dútè.	彼の声は独特です。
+平凡	他是个平凡的人。	Tā shì ge píngfán de rén.	彼は平凡な人です。
+紧急	来了一个紧急电话。	Lái le yí ge jǐnjí diànhuà.	緊急の電話がありました。
+混乱	会议很混乱。	Huìyì hěn hùnluàn.	会議は混乱しました。
+空位	这里有一个空位。	Zhèlǐ yǒu yí ge kòngwèi.	ここに空席が一つあります。
+必不可少	手机对我来说必不可少。	Shǒujī duì wǒ lái shuō bìbùkěshǎo.	スマホは私に不可欠です。
+永恒	爱是永恒的。	Ài shì yǒnghéng de.	愛は永遠です。
+非正式	结果还是非正式的。	Jiéguǒ háishi fēizhèngshì de.	結果はまだ非公式です。
+家教	我在找家教。	Wǒ zài zhǎo jiājiào.	家庭教師を探しています。
+语言学校	语言学校在车站旁边。	Yǔyán xuéxiào zài chēzhàn pángbiān.	語学学校は駅の横です。
+动词	动词在哪儿？	Dòngcí zài nǎr?	動詞はどこですか。
+名词	请写一个名词。	Qǐng xiě yí ge míngcí.	名詞を一つ書いてください。
+形容词	请加一个形容词。	Qǐng jiā yí ge xíngróngcí.	形容詞を一つ足してください。
+词汇量	她的词汇量很大。	Tā de cíhuìliàng hěn dà.	彼女は語彙が豊かです。
+口音	我喜欢她的口音。	Wǒ xǐhuan tā de kǒuyīn.	彼女の訛りが好きです。
+错字	这里有一个错字。	Zhèlǐ yǒu yí ge cuòzì.	誤字が一つあります。
+百科全书	这套百科全书有二十本。	Zhè tào bǎikē quánshū yǒu èrshí běn.	この百科事典は二十冊です。
+听写	我不喜欢听写。	Wǒ bù xǐhuan tīngxiě.	書き取りは嫌いです。
+问卷	问卷的结果出来了。	Wènjuǎn de jiéguǒ chūlái le.	アンケートの結果が出ました。
+资格证	这个工作需要资格证。	Zhège gōngzuò xūyào zīgézhèng.	この仕事には資格が必要です。
+犹豫	他为什么开始犹豫？	Tā wèishénme kāishǐ yóuyù?	彼はなぜためらうのですか。
+推辞	你可以礼貌地推辞。	Nǐ kěyǐ lǐmào de tuīcí.	丁寧に辞退することができます。
+抵抗	他们想抵抗。	Tāmen xiǎng dǐkàng.	彼らは抵抗するつもりでした。
+服从	你必须服从规定。	Nǐ bìxū fúcóng guīdìng.	規則に従うべきです。
+诱惑	我没抵住诱惑。	Wǒ méi dǐzhù yòuhuò.	誘惑に負けました。
+意志	有意志就行。	Yǒu yìzhì jiù xíng.	意志があればできます。
+雄心	雄心毁了他。	Xióngxīn huǐ le tā.	野心が彼を滅ぼしました。
+决心	我的决心很大。	Wǒ de juéxīn hěn dà.	私の決心は固いです。
+冒着风险	我不想冒着风险做。	Wǒ bù xiǎng mào zhe fēngxiǎn zuò.	私は危険を冒すつもりはありません。
+瑜伽	瑜伽对背好。	Yújiā duì bèi hǎo.	ヨガは背中にいいです。
+冥想	我做了十分钟冥想。	Wǒ zuò le shí fēn zhōng míngxiǎng.	瞑想を十分間しました。
+慢跑	慢跑以后很累。	Mànpǎo yǐhòu hěn lèi.	ジョギングの後は疲れます。
+按摩	按摩很舒服。	Ànmó hěn shūfu.	マッサージは気持ちよかったです。
+呼吸	他的呼吸很慢。	Tā de hūxī hěn màn.	彼の呼吸は遅いです。
+脉搏	脉搏很快。	Màibó hěn kuài.	脈が速いです。
+卡路里	我不算卡路里。	Wǒ bú suàn kǎlùlǐ.	私はカロリーを数えません。
+姿势	换个姿势吧。	Huàn ge zīshì ba.	姿勢を変えてください。
+汗水	有汗水的味道。	Yǒu hànshuǐ de wèidao.	汗のにおいがします。
+打呼噜	侧着睡就不会打呼噜。	Cè zhe shuì jiù bú huì dǎ hūlu.	横を向けばいびきをかくことはないです。
+打哈欠	我不停地打哈欠。	Wǒ bù tíng de dǎ hāqian.	あくびをするのが止まりません。
+午睡	午睡半个小时就够了。	Wǔshuì bàn ge xiǎoshí jiù gòu le.	昼寝は三十分で十分です。
+友情	我们的友情很长久。	Wǒmen de yǒuqíng hěn chángjiǔ.	私たちの友情は長いです。
+熟人	熟人给我介绍了工作。	Shúrén gěi wǒ jièshào le gōngzuò.	知人が仕事を紹介してくれました。
+同班同学	他是我以前的同班同学。	Tā shì wǒ yǐqián de tóngbān tóngxué.	彼は昔の同級生です。
+室友	我在找新室友。	Wǒ zài zhǎo xīn shìyǒu.	新しいルームメイトを探しています。
+分手	分手以后他搬走了。	Fēnshǒu yǐhòu tā bānzǒu le.	別れの後彼は引っ越しました。
+欢迎会	欢迎会很愉快。	Huānyínghuì hěn yúkuài.	歓迎会は楽しかったです。
+主人	主人准备了饭菜。	Zhǔrén zhǔnbèi le fàncài.	主人が料理を用意しました。
+聚会	我不能去聚会。	Wǒ bù néng qù jùhuì.	集まりに行けません。
+相亲	相亲怎么样？	Xiāngqīn zěnmeyàng?	お見合いはどうでしたか。
+秩序	我们需要秩序。	Wǒmen xūyào zhìxù.	秩序が必要です。
+邻村	我走到了邻村。	Wǒ zǒu dào le líncūn.	隣町まで歩きました。
+团队合作	团队合作很棒！	Tuánduì hézuò hěn bàng!	いいチームワークでした！
+小石头	孩子捡了一个小石头。	Háizi jiǎn le yí ge xiǎoshítou.	子どもが小石を拾いました。
+砖	掉下来一块砖！	Diào xiàlái yí kuài zhuān!	煉瓦が落ちました！
+水泥	我们需要一袋水泥。	Wǒmen xūyào yí dài shuǐní.	セメントが一袋必要です。
+橡胶	有橡胶的味道。	Yǒu xiàngjiāo de wèidao.	ゴムのにおいがします。
+钻石	钻石闪闪发光。	Zuànshí shǎnshǎnfāguāng.	ダイヤモンドが光ります。
+宝石	小偷把宝石偷走了。	Xiǎotōu bǎ bǎoshí tōuzǒu le.	泥棒が宝石を盗みました。
+冰	冰化了。	Bīng huà le.	氷が溶けました。
+水滴	窗户上有水滴。	Chuānghu shang yǒu shuǐdī.	窓に水滴がついています。
+泡沫	肥皂起泡沫。	Féizào qǐ pàomò.	石鹸の泡が立ちます。
+化学品	他们在水里发现了化学品。	Tāmen zài shuǐ li fāxiàn le huàxuépǐn.	水の中に化学物質がありました。
+粉末	这儿有白色的粉末。	Zhèr yǒu báisè de fěnmò.	白い粉があります。
+标签	标签掉了。	Biāoqiān diào le.	ラベルが取れました。
+站台	我在站台等你。	Wǒ zài zhàntái děng nǐ.	乗り場で待っています。
+快车	我没赶上快车。	Wǒ méi gǎn shang kuàichē.	急行列車に乗り遅れました。
+车厢	我们在五号车厢。	Wǒmen zài wǔ hào chēxiāng.	私たちの車両は五番です。
+铁路	爷爷以前在铁路工作。	Yéye yǐqián zài tiělù gōngzuò.	祖父は鉄道で働いていました。
+检票员	我去问检票员。	Wǒ qù wèn jiǎnpiàoyuán.	車掌に聞きます。
+换乘	换乘很容易。	Huànchéng hěn róngyì.	乗り換えは簡単です。
+头盔	头盔保护了我的头。	Tóukuī bǎohù le wǒ de tóu.	ヘルメットが頭を守りました。
+直升机	我听到直升机的声音。	Wǒ tīngdào zhíshēngjī de shēngyīn.	ヘリコプターの音がします。
+拖车	拖车把我的车拖走了。	Tuōchē bǎ wǒ de chē tuōzǒu le.	レッカー車が私の車を運びました。
+近路	我们走近路吧。	Wǒmen zǒu jìnlù ba.	近道で行きましょう。
+限速	请遵守限速。	Qǐng zūnshǒu xiànsù.	速度制限を守ってください。
+路牌	这个路牌是什么意思？	Zhège lùpái shì shénme yìsi?	この標識の意味は何ですか。
+价签	请把价签拿掉。	Qǐng bǎ jiàqiān ná diào.	値札を取ってください。
+购物车	购物车满了。	Gòuwùchē mǎn le.	カートがいっぱいです。
+购物卡	这张购物卡一年有效。	Zhè zhāng gòuwùkǎ yì nián yǒuxiào.	この商品券は一年使えます。
+二手	这本书是二手的。	Zhè běn shū shì èrshǒu de.	この本は中古です。
+劣质	我不买劣质的东西。	Wǒ bù mǎi lièzhì de dōngxi.	粗悪な物は買いません。
+订单	请看一下我的订单。	Qǐng kàn yíxià wǒ de dìngdān.	私の注文を確認してください。
+分期付款	分期付款更贵。	Fēnqī fùkuǎn gèng guì.	分割払いはもっと高いです。
+脱销	红色的已经脱销了。	Hóngsè de yǐjīng tuōxiāo le.	赤はもう売り切れです。
+优惠券	优惠券今天到期。	Yōuhuìquàn jīntiān dàoqī.	クーポンは今日までです。
+开业	开业是下个星期。	Kāiyè shì xià ge xīngqī.	開店は来週です。
+特价商品	牛奶是特价商品。	Niúnǎi shì tèjià shāngpǐn.	牛乳が特価品です。
+生态系统	我们要保护生态系统。	Wǒmen yào bǎohù shēngtài xìtǒng.	生態系を守りましょう。
+灭绝	我们要防止灭绝。	Wǒmen yào fángzhǐ mièjué.	絶滅を防ぎましょう。
+温室气体	牛会排出温室气体。	Niú huì páichū wēnshì qìtǐ.	牛は温室効果ガスを出します。
+太阳能	太阳能很干净。	Tàiyángnéng hěn gānjìng.	太陽光エネルギーはきれいです。
+核能	他们反对核能。	Tāmen fǎnduì hénéng.	彼らは原子力に反対です。
+北极	北极没有企鹅。	Běijí méiyǒu qǐ'é.	北極にペンギンはいません。
+冰川	我们在冰川上走。	Wǒmen zài bīngchuān shang zǒu.	氷河の上を歩きました。
+赤道	船过了赤道。	Chuán guò le chìdào.	船が赤道を越えました。
+大气	大气保护我们。	Dàqì bǎohù wǒmen.	大気が私たちを守ります。
+垃圾场	垃圾场很臭。	Lājīchǎng hěn chòu.	ゴミ捨て場は臭いです。
+直播	他在直播里出了错。	Tā zài zhíbō li chū le cuò.	生放送で間違えました。
+记者会	总统开了记者会。	Zǒngtǒng kāi le jìzhěhuì.	大統領が記者会見を開きました。
+编辑	他是杂志编辑。	Tā shì zázhì biānjí.	彼は雑誌の編集者です。
+读者	作家想着读者。	Zuòjiā xiǎng zhe dúzhě.	作家は読者のことを考えます。
+海报	这张海报很旧。	Zhè zhāng hǎibào hěn jiù.	このポスターは古いです。
+小册子	小册子里有地图。	Xiǎocèzi li yǒu dìtú.	パンフレットに地図があります。
+口号	我们需要新口号。	Wǒmen xūyào xīn kǒuhào.	新しいスローガンが必要です。
+审查	他们反对审查。	Tāmen fǎnduì shěnchá.	彼らは検閲に反対です。
+名人	她现在是名人了。	Tā xiànzài shì míngrén le.	彼女は今有名人です。
+丑闻	部长因为丑闻辞职了。	Bùzhǎng yīnwèi chǒuwén cízhí le.	スキャンダルで大臣が辞めました。
+留言	这条留言很没礼貌。	Zhè tiáo liúyán hěn méi lǐmào.	この書き込みは失礼です。
+烟花	烟花很美。	Yānhuā hěn měi.	花火がきれいでした。
+请柬	我在写请柬。	Wǒ zài xiě qǐngjiǎn.	招待状を書いています。
+游行	孩子们喜欢看游行。	Háizimen xǐhuan kàn yóuxíng.	子供はパレードが好きです。
+戏服	戏服是我自己做的。	Xìfú shì wǒ zìjǐ zuò de.	衣装を自分で作りました。
+面具	请把面具摘下来。	Qǐng bǎ miànjù zhāixiàlái.	仮面を取ってください。
+丝带	请剪断丝带。	Qǐng jiǎnduàn sīdài.	リボンを切ってください。
+纪念日	他忘了纪念日。	Tā wàng le jìniànrì.	彼は記念日を忘れました。
+狂欢节	我们在狂欢节上跳了舞。	Wǒmen zài kuánghuānjié shang tiào le wǔ.	カーニバルで踊りました。
+魔术师	我想当魔术师。	Wǒ xiǎng dāng móshùshī.	手品師になりたいです。
+木偶	这个木偶是用木头做的。	Zhège mù'ǒu shì yòng mùtou zuò de.	この操り人形は木でできています。
+龙	我不怕龙。	Wǒ bú pà lóng.	竜は怖くないです。
+仙女	仙女有翅膀。	Xiānnǚ yǒu chìbǎng.	妖精には羽があります。
+女巫	女巫有一只黑猫。	Nǚwū yǒu yì zhī hēi māo.	魔女は黒い猫を飼っています。
+巨人	巨人在睡觉。	Jùrén zài shuìjiào.	巨人が寝ています。
+小矮人	小矮人找到了金子。	Xiǎo'ǎirén zhǎodào le jīnzi.	小人が金を見つけました。
+怪物	那个怪物很善良。	Nàge guàiwù hěn shànliáng.	その怪物は優しいです。
+吸血鬼	吸血鬼晚上出来。	Xīxuèguǐ wǎnshang chūlái.	吸血鬼は夜に出ます。
+美人鱼	美人鱼住在海里。	Měirényú zhù zài hǎi li.	人魚は海に住んでいます。
+魔法	魔法在午夜消失。	Mófǎ zài wǔyè xiāoshī.	魔法は夜中に消えます。
+盾牌	这个盾牌很重。	Zhège dùnpái hěn zhòng.	この盾は重いです。
+城堡	我们参观了城堡。	Wǒmen cānguān le chéngbǎo.	お城を見学しました。
+王座	王座是空的。	Wángzuò shì kōng de.	王座は空いています。
+角度	请量一下角度。	Qǐng liáng yíxià jiǎodù.	角度を測ってください。
+曲线	这条曲线很美。	Zhè tiáo qūxiàn hěn měi.	この曲線は美しいです。
+直线	这不是直线。	Zhè bú shì zhíxiàn.	これは直線ではありません。
+立方体	冰块是立方体的。	Bīngkuài shì lìfāngtǐ de.	氷は立方体の形です。
+分数	这个分数很难。	Zhège fēnshù hěn nán.	この分数は難しいです。
+方程	方程错了。	Fāngchéng cuò le.	方程式が間違っています。
+宽度	您知道宽度吗？	Nín zhīdào kuāndù ma?	幅が分かりますか。
+深度	我们量一下深度吧。	Wǒmen liáng yíxià shēndù ba.	深さを測りましょう。
+高度	我改变了架子的高度。	Wǒ gǎibiàn le jiàzi de gāodù.	棚の高さを変えました。
+直径	请量圆的直径。	Qǐng liáng yuán de zhíjìng.	円の直径を測ってください。
+体积	冰的体积比水大。	Bīng de tǐjī bǐ shuǐ dà.	氷は水より体積が大きいです。
+总和	请检查总和。	Qǐng jiǎnchá zǒnghé.	合計を確認してください。
+鹦鹉	我们的鹦鹉是绿色的。	Wǒmen de yīngwǔ shì lǜsè de.	うちのオウムは緑色です。
+天鹅	天鹅的脖子很长。	Tiān'é de bózi hěn cháng.	白鳥は首が長いです。
+乌鸦	乌鸦停在屋顶上。	Wūyā tíng zài wūdǐng shang.	カラスが屋根にいます。
+麻雀	麻雀很小。	Máquè hěn xiǎo.	スズメはとても小さいです。
+鸵鸟	鸵鸟跑得很快。	Tuóniǎo pǎo de hěn kuài.	ダチョウは速く走ります。
+仓鼠	仓鼠跑了！	Cāngshǔ pǎo le!	ハムスターが逃げました！
+刺猬	刺猬冬天睡觉。	Cìwei dōngtiān shuìjiào.	ハリネズミは冬に眠ります。
+河马	河马很危险。	Hémǎ hěn wēixiǎn.	カバは危険です。
+犀牛	犀牛快灭绝了。	Xīniú kuài mièjué le.	サイは絶滅しそうです。
+袋鼠	袋鼠生活在澳大利亚。	Dàishǔ shēnghuó zài Àodàlìyà.	カンガルーはオーストラリアにいます。
+大猩猩	大猩猩在吃香蕉。	Dàxīngxīng zài chī xiāngjiāo.	ゴリラがバナナを食べています。
+豹子	豹子晚上打猎。	Bàozi wǎnshang dǎliè.	ヒョウは夜に狩りをします。
+奶瓶	请洗一下奶瓶。	Qǐng xǐ yíxià nǎipíng.	哺乳瓶を洗ってください。
+婴儿床	我组装了婴儿床。	Wǒ zǔzhuāng le yīng'érchuáng.	ベビーベッドを組み立てました。
+摇篮曲	你知道这首摇篮曲吗？	Nǐ zhīdào zhè shǒu yáolánqǔ ma?	この子守歌を知っていますか。
+滑梯	我们去玩滑梯吧！	Wǒmen qù wán huátī ba!	滑り台で遊ぼう！
+领养	他们在考虑领养。	Tāmen zài kǎolǜ lǐngyǎng.	彼らは養子縁組を考えています。
+助产士	我姐姐是助产士。	Wǒ jiějie shì zhùchǎnshì.	姉は助産師です。
+任性	别这么任性。	Bié zhème rènxìng.	わがままを言わないで。
+照料	孩子由奶奶照料。	Háizi yóu nǎinai zhàoliào.	祖母が子供の世話をします。
+幼儿	幼儿要多睡觉。	Yòu'ér yào duō shuìjiào.	幼児はたくさん寝ます。
+订书机	订书机坏了。	Dìngshūjī huài le.	ホッチキスが壊れました。
+回形针	回形针掉在地上了。	Huíxíngzhēn diào zài dìshang le.	クリップが床に落ちました。
+投影仪	投影仪用不了。	Tóuyǐngyí yòng bu liǎo.	プロジェクターが動きません。
+轮班	护士要轮班。	Hùshi yào lúnbān.	看護師は交代勤務です。
+辞职	我在写辞职信。	Wǒ zài xiě cízhíxìn.	辞職の手紙を書きます。
+养老金	养老金太少了。	Yǎnglǎojīn tài shǎo le.	年金が少なすぎます。
+白板	请擦一下白板。	Qǐng cā yíxià báibǎn.	ホワイトボードを消してください。
+布告栏	布告栏上有消息。	Bùgàolán shang yǒu xiāoxi.	掲示板にお知らせがあります。
+麦克风	请对着麦克风说。	Qǐng duì zhe màikèfēng shuō.	マイクに向かって話してください。
+平板电脑	平板电脑该充电了。	Píngbǎn diànnǎo gāi chōngdiàn le.	タブレットを充電しなければなりません。
+无人机	我用无人机拍了照片。	Wǒ yòng wúrénjī pāi le zhàopiàn.	ドローンで写真を撮りました。
+搜索引擎	我在搜索引擎上找到了。	Wǒ zài sōusuǒ yǐnqíng shang zhǎodào le.	検索エンジンで見つけました。
+表情符号	这个表情符号是什么意思？	Zhège biǎoqíng fúhào shì shénme yìsi?	この絵文字の意味は何ですか。
+扫地机器人	猫怕扫地机器人。	Māo pà sǎodì jīqìrén.	猫はロボット掃除機を怖がります。
+信号	山上信号很弱。	Shān shang xìnhào hěn ruò.	山では電波が弱いです。
+虚拟现实	虚拟现实很逼真。	Xūnǐ xiànshí hěn bīzhēn.	仮想現実は本物のようです。
+水手	爷爷当过水手。	Yéye dāng guò shuǐshǒu.	祖父は船員でした。
+帆	风把帆吹破了。	Fēng bǎ fān chuī pò le.	風で帆が破れました。
+潜水艇	我想坐一次潜水艇。	Wǒ xiǎng zuò yí cì qiánshuǐtǐng.	潜水艦に乗ってみたいです。
+救生员	今天没有救生员。	Jīntiān méiyǒu jiùshēngyuán.	今日はライフセーバーがいません。
+救生艇	救生艇在船后面。	Jiùshēngtǐng zài chuán hòumiàn.	救命ボートは船の後ろにあります。
+珊瑚	请不要碰珊瑚。	Qǐng bú yào pèng shānhú.	サンゴに触らないでください。
+潮水	小心潮水。	Xiǎoxīn cháoshuǐ.	潮に気をつけてください。
+海鸥	我听到海鸥的叫声。	Wǒ tīngdào hǎi'ōu de jiàoshēng.	カモメの声が聞こえます。
+独木舟	独木舟翻了。	Dúmùzhōu fān le.	カヌーがひっくり返りました。
+沙堡	海浪把沙堡冲倒了。	Hǎilàng bǎ shābǎo chōngdǎo le.	波が砂の城を壊しました。
+航行	航行需要十天。	Hángxíng xūyào shí tiān.	航海は十日かかります。
+甜甜圈	这个甜甜圈太甜了。	Zhège tiántiánquān tài tián le.	このドーナツは甘すぎます。
+羊角面包	羊角面包还是热的。	Yángjiǎo miànbāo háishi rè de.	クロワッサンはまだ温かいです。
+鲜奶油	我很喜欢鲜奶油。	Wǒ hěn xǐhuan xiānnǎiyóu.	私は生クリームが大好きです。
+柠檬水	柠檬水是我自己做的。	Níngméngshuǐ shì wǒ zìjǐ zuò de.	レモネードを自分で作りました。
+花草茶	花草茶对身体好。	Huācǎochá duì shēntǐ hǎo.	ハーブティーは体にいいです。
+奶昔	奶昔很浓。	Nǎixī hěn nóng.	ミルクセーキがとても濃いです。
+煎饼	煎饼煎糊了。	Jiānbǐng jiān hú le.	パンケーキが焦げました。
+冰块	冰块化了。	Bīngkuài huà le.	角氷が溶けました。
+烤箱	烤箱还很烫。	Kǎoxiāng hái hěn tàng.	オーブンはまだ熱いです。
+搅拌机	搅拌机太吵了。	Jiǎobànjī tài chǎo le.	ミキサーがうるさいです。
+烤面包机	我们需要一台新烤面包机。	Wǒmen xūyào yì tái xīn kǎomiànbāojī.	新しいトースターが要ります。
+围裙	围裙脏了。	Wéiqún zāng le.	エプロンが汚れています。
+桌布	桌布上有污渍。	Zhuōbù shang yǒu wūzì.	テーブルクロスに染みがあります。
+酥脆	我喜欢酥脆的。	Wǒ xǐhuan sūcuì de.	私はカリカリが好きです。
+油腻	这种奶酪很油腻。	Zhè zhǒng nǎilào hěn yóunì.	このチーズは脂っこいです。
+淡而无味	没有盐就淡而无味。	Méiyǒu yán jiù dàn ér wú wèi.	塩がないと味が薄いです。
+生的	可以吃生的吗？	Kěyǐ chī shēng de ma?	生で食べられますか。
+腐烂	有一股腐烂的味道。	Yǒu yì gǔ fǔlàn de wèidao.	腐った匂いがします。
+多汁	牛排很多汁。	Niúpái hěn duōzhī.	ステーキがジューシーです。
+咬不动	面包放久了，咬不动。	Miànbāo fàng jiǔ le, yǎo bu dòng.	古いパンは固くて噛めないです。
+绵密	酸奶很绵密。	Suānnǎi hěn miánmì.	ヨーグルトがクリーミーです。
+风味	您喜欢什么风味？	Nín xǐhuan shénme fēngwèi?	どんな風味が好きですか。
+烧焦	有烧焦的味道。	Yǒu shāojiāo de wèidao.	焦げた匂いがします。
+安慰	怎么安慰她呢？	Zěnme ānwèi tā ne?	どう彼女を慰めるのですか。
+不理	不能对这个问题不理。	Bù néng duì zhège wèntí bù lǐ.	この問題を無視することはできません。
+打断	请不要打断。	Qǐng bú yào dǎduàn.	話を遮るのはやめてください。
+取笑	不要取笑朋友。	Bú yào qǔxiào péngyou.	友達をからかうのはよくないです。
+背叛	他绝不会背叛我们。	Tā jué bú huì bèipàn wǒmen.	彼が裏切るはずはありません。
+欺骗	欺骗他很容易。	Qīpiàn tā hěn róngyì.	彼を騙すのは簡単です。
+吸收	植物需要吸收水分。	Zhíwù xūyào xīshōu shuǐfèn.	植物は水を吸収する必要があります。
+收集	我想收集硬币。	Wǒ xiǎng shōují yìngbì.	コインを収集するつもりです。
+倒塌	桥好像要倒塌了。	Qiáo hǎoxiàng yào dǎotā le.	橋が崩れると思います。
+结合	我想把工作和旅行结合起来。	Wǒ xiǎng bǎ gōngzuò hé lǚxíng jiéhé qǐlai.	仕事と旅行を組み合わせるつもりです。
+漂浮	这条船能漂浮吗？	Zhè tiáo chuán néng piāofú ma?	この船は浮くのですか。
+流动	让水流动吧。	Ràng shuǐ liúdòng ba.	水が流れるまで待ちます。
+缩水	衣服在热水里会缩水。	Yīfu zài rèshuǐ li huì suōshuǐ.	お湯で洗うと服が縮むので注意してください。
+分开	要把蛋糕分开成四块。	Yào bǎ dàngāo fēnkāi chéng sì kuài.	ケーキを四つに分けるつもりです。
+展开	我把毯子在草地上展开。	Wǒ bǎ tǎnzi zài cǎodì shang zhǎnkāi.	毛布を芝生に広げるつもりです。
+堆起来	椅子可以堆起来。	Yǐzi kěyǐ duī qǐlái.	椅子は積み上げることができます。
+漏水	水龙头可能会漏水。	Shuǐlóngtóu kěnéng huì lòushuǐ.	蛇口が水漏れすることもあります。
+游乐园	游乐园里人很多。	Yóulèyuán li rén hěn duō.	遊園地は人が多いです。
+过山车	我们再坐一次过山车吧！	Wǒmen zài zuò yí cì guòshānchē ba!	ジェットコースターにまた乗りましょう！
+摩天轮	摩天轮慢慢地转。	Mótiānlún mànmàn de zhuǎn.	観覧車がゆっくり回ります。
+水族馆	水族馆六点关门。	Shuǐzúguǎn liù diǎn guānmén.	水族館は六時に閉まります。
+自动售货机	自动售货机坏了。	Zìdòng shòuhuòjī huài le.	自動販売機が壊れています。
+跳蚤市场	跳蚤市场星期天开。	Tiàozao shìchǎng xīngqītiān kāi.	フリーマーケットは日曜日です。
+防晒霜	我忘带防晒霜了。	Wǒ wàng dài fángshàishuāng le.	日焼け止めを忘れました。
+墨镜	我把墨镜弄丢了。	Wǒ bǎ mòjìng nòng diū le.	サングラスをなくしました。
+遮阳伞	风把遮阳伞吹跑了。	Fēng bǎ zhēyángsǎn chuī pǎo le.	風でパラソルが飛びました。
+温泉	这里的温泉很有名。	Zhèlǐ de wēnquán hěn yǒumíng.	ここの温泉は有名です。
+吊床	吊床挂在两棵树中间。	Diàochuáng guà zài liǎng kē shù zhōngjiān.	ハンモックは木の間にあります。
+野餐	因为下雨，野餐取消了。	Yīnwèi xià yǔ, yěcān qǔxiāo le.	雨でピクニックは中止です。
+试衣间	试衣间空着。	Shìyījiān kōng zhe.	試着室は空いています。
+心理学家	那位心理学家写了一本书。	Nà wèi xīnlǐxuéjiā xiě le yì běn shū.	その心理学者は本を書きました。
+哲学家	他是一位有名的哲学家。	Tā shì yí wèi yǒumíng de zhéxuéjiā.	彼は有名な哲学者でした。
+历史学家	我叔叔是历史学家。	Wǒ shūshu shì lìshǐxuéjiā.	おじは歴史家です。
+外交官	我丈夫是外交官。	Wǒ zhàngfu shì wàijiāoguān.	夫は外交官です。
+保镖	保镖个子很高。	Bǎobiāo gèzi hěn gāo.	ボディーガードはとても背が高いです。
+锁匠	锁匠把门打开了。	Suǒjiang bǎ mén dǎkāi le.	鍵屋がドアを開けました。
+配镜师	配镜师检查了我的视力。	Pèijìngshī jiǎnchá le wǒ de shìlì.	眼鏡屋で目を調べました。
+翻译家	他是在家工作的翻译家。	Tā shì zài jiā gōngzuò de fānyìjiā.	彼は家で働く翻訳家です。
+主持人	主持人很幽默。	Zhǔchírén hěn yōumò.	司会者はとても面白いです。
+喜剧演员	我哥哥是喜剧演员。	Wǒ gēge shì xǐjù yǎnyuán.	兄はお笑い芸人です。
+发明家	电话的发明家是谁？	Diànhuà de fāmíngjiā shì shéi?	電話の発明家は誰ですか。
+投资者	投资者应该了解风险。	Tóuzīzhě yīnggāi liǎojiě fēngxiǎn.	投資家はリスクを知るべきです。
+模糊	不戴眼镜，什么都很模糊。	Bú dài yǎnjìng, shénme dōu hěn móhu.	眼鏡がないとぼやけた世界です。
+潮湿	外套还很潮湿。	Wàitào hái hěn cháoshī.	コートはまだ湿っぽいです。
+看不见	我想变得让人看不见。	Wǒ xiǎng biàn de ràng rén kàn bu jiàn.	目に見えない人になりたいです。
+一模一样	我的包跟那个一模一样。	Wǒ de bāo gēn nàge yìmú-yíyàng.	私のかばんはそれとそっくりです。
+防水	我的包是防水的。	Wǒ de bāo shì fángshuǐ de.	私のかばんは防水です。
+陡	这个山坡太陡了。	Zhège shānpō tài dǒu le.	この丘は急すぎます。
+空心	这面墙是空心的。	Zhè miàn qiáng shì kōngxīn de.	壁の中は空洞です。
+生锈	小心生锈的钉子。	Xiǎoxīn shēngxiù de dīngzi.	錆びた釘に注意してください。
+满是灰尘	阁楼又旧又满是灰尘。	Gélóu yòu jiù yòu mǎn shì huīchén.	屋根裏は古くてほこりっぽいです。
+巨大	那只狗很巨大。	Nà zhī gǒu hěn jùdà.	その犬は巨大でした。
+昏暗	这个办公室太昏暗了。	Zhège bàngōngshì tài hūn'àn le.	この事務所は薄暗いです。
+满是泥	我的裤子上满是泥。	Wǒ de kùzi shang mǎn shì ní.	ズボンが泥だらけです。
+有弹性	这条裤子有弹性。	Zhè tiáo kùzi yǒu tánxìng.	伸縮性のあるズボンです。
+便携	充电器是便携的吗？	Chōngdiànqì shì biànxié de ma?	充電器は携帯用ですか。
+化肥	别用太多化肥。	Bié yòng tài duō huàféi.	肥料をあげすぎないでください。
+谷仓	谷仓着火了。	Gǔcāng zháohuǒ le.	納屋が燃えました。
+温室	温室里很暖和。	Wēnshì li hěn nuǎnhuo.	温室の中は暖かいです。
+葡萄园	这个葡萄园是我们家的。	Zhège pútáoyuán shì wǒmen jiā de.	このブドウ畑は家族の物です。
+果园	爷爷在果园里。	Yéye zài guǒyuán li.	祖父は果樹園にいます。
+农药	这种农药对蜜蜂有害。	Zhè zhǒng nóngyào duì mìfēng yǒuhài.	この農薬はハチに危険です。
+家畜	家畜在田野里。	Jiāchù zài tiányě li.	家畜が野原にいます。
+蜂窝	树上有个蜂窝。	Shù shang yǒu ge fēngwō.	木にハチの巣があります。
+风车	风车在转动。	Fēngchē zài zhuǎndòng.	風車が回っています。
+乡间小路	乡间小路晚上很黑。	Xiāngjiān xiǎolù wǎnshang hěn hēi.	田舎道は夜暗いです。
+稻草人	稻草人戴着帽子。	Dàocǎorén dài zhe màozi.	かかしが帽子をかぶっています。
+彗星	彗星有长长的尾巴。	Huìxīng yǒu cháng cháng de wěiba.	彗星は尾が長いです。
+流星	我没见过流星。	Wǒ méi jiàn guò liúxīng.	流れ星を見たことがありません。
+黑洞	黑洞很神秘。	Hēidòng hěn shénmì.	ブラックホールは不思議です。
+空间站	空间站绕着地球转。	Kōngjiānzhàn rào zhe dìqiú zhuǎn.	宇宙ステーションは地球を回っています。
+磁铁	这块磁铁很强。	Zhè kuài cítiě hěn qiáng.	この磁石はとても強いです。
+公式	这个公式很简单。	Zhège gōngshì hěn jiǎndān.	この公式は簡単です。
+氢气	这辆车用氢气。	Zhè liàng chē yòng qīngqì.	この車は水素で走ります。
+二氧化碳	我们呼出二氧化碳。	Wǒmen hūchū èryǎnghuàtàn.	人は二酸化炭素を吐きます。
+十字路口	这个十字路口很危险。	Zhège shízì lùkǒu hěn wēixiǎn.	この交差点は危険です。
+环岛	环岛上有花。	Huándǎo shang yǒu huā.	ロータリーに花があります。
+路灯	房子前面有路灯。	Fángzi qiánmiàn yǒu lùdēng.	家の前に街灯があります。
+市政府	我们在市政府结的婚。	Wǒmen zài shìzhèngfǔ jié de hūn.	市役所で結婚しました。
+警察局	警察局在车站旁边。	Jǐngchájú zài chēzhàn pángbiān.	警察署は駅の隣です。
+消防站	消防站就在那儿。	Xiāofángzhàn jiù zài nàr.	消防署はすぐそこです。
+纪念碑	我们在纪念碑前见。	Wǒmen zài jìniànbēi qián jiàn.	記念碑の前で会いましょう。
+墓地	教堂后面有墓地。	Jiàotáng hòumiàn yǒu mùdì.	教会の後ろに墓地があります。
+涂鸦	这幅涂鸦是艺术。	Zhè fú túyā shì yìshù.	この落書きは芸術です。
+工地	不要进工地。	Bú yào jìn gōngdì.	工事現場に入らないでください。
+吹口哨	我想学吹口哨。	Wǒ xiǎng xué chuī kǒushào.	口笛を吹く練習をしたいです。
+尖叫	没必要尖叫。	Méi bìyào jiānjiào.	悲鳴を上げる必要はありません。
+踮着脚走	她会踮着脚走。	Tā huì diǎn zhe jiǎo zǒu.	彼女は忍び足で歩くことができます。
+赶快	不用赶快走。	Bú yòng gǎnkuài zǒu.	急ぐ必要はありません。
+模仿	你能模仿那个声音吗？	Nǐ néng mófǎng nàge shēngyīn ma?	その声を真似することができますか。
+营救	他们成功营救了所有人。	Tāmen chénggōng yíngjiù le suǒyǒurén.	全員を救助することができました。
+有野心	这个计划很有野心。	Zhège jìhuà hěn yǒu yěxīn.	野心的な計画です。
+笨手笨脚	那个服务员笨手笨脚。	Nàge fúwùyuán bènshǒu-bènjiǎo.	その店員は不器用です。
+善于交际	他不太善于交际。	Tā bú tài shànyú jiāojì.	彼はあまり社交的ではないです。
+狡猾	这个计划很狡猾。	Zhège jìhuà hěn jiǎohuá.	ずる賢い計画です。
+天真	别那么天真！	Bié nàme tiānzhēn!	そんなにお人よしではだめ！
+胆小	我不胆小。	Wǒ bù dǎnxiǎo.	私は臆病ではありません。
+敏感	那个孩子对声音很敏感。	Nàge háizi duì shēngyīn hěn mǐngǎn.	その子は音に敏感です。
+爱说话	你今天不太爱说话。	Nǐ jīntiān bú tài ài shuōhuà.	今日はおしゃべりではないですね。
+谨慎	在山上要谨慎。	Zài shān shang yào jǐnshèn.	山では慎重に。
+就个人来说	就个人来说，我认识他。	Jiù gèrén lái shuō, wǒ rènshi tā.	彼を個人的に知っています。
+悄悄	他们悄悄结了婚。	Tāmen qiāoqiāo jié le hūn.	二人はこっそり結婚しました。
+字面上	这在字面上是什么意思？	Zhè zài zìmiànshàng shì shénme yìsi?	これは文字通りにはどういう意味ですか。
+事先	我事先买了票。	Wǒ shìxiān mǎi le piào.	前もって切符を買いました。
+与此同时	与此同时，请坐在这儿。	Yǔcǐ tóngshí, qǐng zuò zài zhèr.	その間にここに座っていてください。
+不管怎样	不管怎样，我得回家。	Bùguǎn zěnyàng, wǒ děi huí jiā.	何とかして家に帰らなければなりません。
+雀斑	这是雀斑，不是痣。	Zhè shì quèbān, bú shì zhì.	これはほくろではなくそばかすです。
+睫毛	你脸上有一根睫毛。	Nǐ liǎn shang yǒu yì gēn jiémáo.	頬にまつげが付いています。
+肋骨	断了的肋骨很疼。	Duàn le de lèigǔ hěn téng.	折れた肋骨が痛いです。
+脊椎	医生检查了我的脊椎。	Yīshēng jiǎnchá le wǒ de jǐzhuī.	医者が背骨を調べました。
+头骨	我在博物馆看到了一个头骨。	Wǒ zài bówùguǎn kàndào le yí ge tóugǔ.	博物館で頭蓋骨を見ました。
+拳头	他用拳头敲门。	Tā yòng quántou qiāomén.	彼は拳でドアをたたきました。
+手掌	我手掌很痒。	Wǒ shǒuzhǎng hěn yǎng.	手のひらがかゆいです。
+脚趾	脚趾从袜子里露出来了。	Jiǎozhǐ cóng wàzi li lùchū lái le.	靴下から足の指が出ています。
+脚后跟	鞋子磨脚后跟。	Xiézi mó jiǎohòugēn.	靴がかかとにこすれます。
+血管	这条血管很窄。	Zhè tiáo xuèguǎn hěn zhǎi.	この血管はとても細いです。
+鼻孔	这个鼻孔更大。	Zhège bíkǒng gèng dà.	こちらの鼻の穴のほうが大きいです。
+打嗝	打嗝停不下来。	Dǎ gé tíng bú xiàlái.	しゃっくりが止まりません。
+哮喘	我因为哮喘需要吃药。	Wǒ yīnwèi xiāochuǎn xūyào chī yào.	喘息の薬が必要です。
+偏头痛	偏头痛的时候适合待在暗的房间里。	Piāntóutòng de shíhou shìhé dài zài àn de fángjiān li.	偏頭痛には暗い部屋がいいです。
+晒伤	晒伤的地方很疼。	Shàishāng de dìfang hěn téng.	日焼けが痛いです。
+水泡	别弄破脚上的水泡。	Bié nòng pò jiǎo shang de shuǐpào.	足の水ぶくれをつぶさないでください。
+拐杖	请把拐杖给我。	Qǐng bǎ guǎizhàng gěi wǒ.	松葉杖を取ってください。
+担架	病人躺在担架上。	Bìngrén tǎng zài dānjià shang.	患者が担架に寝ています。
+疫苗	这种疫苗很安全。	Zhè zhǒng yìmiáo hěn ānquán.	このワクチンは安全です。
+糖浆	糖浆太甜了。	Tángjiāng tài tián le.	シロップが甘すぎます。
+指甲刀	指甲刀在抽屉里。	Zhǐjiǎdāo zài chōuti li.	爪切りは引き出しにあります。
+蚊帐	蚊帐上有个洞。	Wénzhàng shang yǒu ge dòng.	蚊帳に穴があります。
+线索	还没有线索。	Hái méiyǒu xiànsuǒ.	まだ手がかりがありません。
+不在场证明	她的不在场证明是假的。	Tā de bú zàichǎng zhèngmíng shì jiǎ de.	彼女のアリバイはうそです。
+赎金	家人付了赎金。	Jiārén fù le shújīn.	家族が身代金を払いました。
+电钻	电钻很吵。	Diànzuàn hěn chǎo.	ドリルはとてもうるさいです。
+钩子	钩子掉了。	Gōuzi diào le.	フックが取れました。
+软管	软管上有个洞。	Ruǎnguǎn shang yǒu ge dòng.	ホースに穴があります。
+烟囱	烟囱该打扫了。	Yāncōng gāi dǎsǎo le.	煙突を掃除しなければなりません。
+自动扶梯	请坐自动扶梯。	Qǐng zuò zìdòng fútī.	エスカレーターに乗ってください。
+填字游戏	这个填字游戏很难。	Zhège tiánzì yóuxì hěn nán.	このクロスワードは難しいです。
+滑板	我想要一个新滑板。	Wǒ xiǎng yào yí ge xīn huábǎn.	新しいスケートボードが欲しいです。
+弹珠	蓝色的弹珠是我的。	Lánsè de dànzhū shì wǒ de.	青いビー玉は私のです。
+彩排	最后一次彩排很顺利。	Zuìhòu yí cì cǎipái hěn shùnlì.	最後のリハーサルはうまくいきました。
+草原	草原上开满了花。	Cǎoyuán shang kāi mǎn le huā.	草原に花がいっぱいです。
+沼泽	别穿过沼泽。	Bié chuān guò zhǎozé.	沼を渡らないでください。
+峡谷	河流穿过峡谷。	Héliú chuān guò xiágǔ.	川が峡谷を流れています。
+熔岩	熔岩从火山里流出来。	Róngyán cóng huǒshān li liú chūlái.	火山から溶岩が出ています。
+霜	霜化了。	Shuāng huà le.	霜が溶けました。
+绿洲	这个公园是城市里的绿洲。	Zhège gōngyuán shì chéngshì li de lǜzhōu.	この公園は町のオアシスです。
+俚语	我不懂年轻人的俚语。	Wǒ bù dǒng niánqīngrén de lǐyǔ.	私は若者のスラングが分かりません。
+母语者	我想说得像母语者一样。	Wǒ xiǎng shuō de xiàng mǔyǔzhě yíyàng.	ネイティブスピーカーのように話したいです。
+雕塑家	您知道这位雕塑家吗？	Nín zhīdào zhè wèi diāosùjiā ma?	この彫刻家を知っていますか。
+矿工	矿工的工作很危险。	Kuànggōng de gōngzuò hěn wēixiǎn.	鉱夫の仕事は危険です。
+牧羊人	牧羊人在数羊。	Mùyángrén zài shǔ yáng.	羊飼いが羊を数えています。
+修女	我阿姨是修女。	Wǒ āyí shì xiūnǚ.	おばは修道女です。

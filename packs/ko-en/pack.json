@@ -9,7 +9,7 @@
   "speechLang": "en-US",
   "script": "latin",
   "hello": "Hello",
-  "levels": "A1~B2",
+  "levels": "A1~B2+",
   "articles": [
     "the",
     "a",
@@ -31,12 +31,22 @@
     {
       "level": "B2",
       "file": "b2.tsv"
+    },
+    {
+      "level": "B2+ ①",
+      "file": "plus1.tsv"
+    },
+    {
+      "level": "B2+ ②",
+      "file": "plus2.tsv"
     }
   ],
   "sentences": [
     "sentences/a1.tsv",
     "sentences/a2.tsv",
     "sentences/b1.tsv",
-    "sentences/b2.tsv"
+    "sentences/b2.tsv",
+    "sentences/plus1.tsv",
+    "sentences/plus2.tsv"
   ]
 }

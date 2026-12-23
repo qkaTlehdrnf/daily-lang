@@ -1,0 +1,563 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+la capitale	Je veux vivre dans la capitale.		Quiero vivir en la capital.
+la banlieue	La banlieue est calme.		Las afueras son tranquilas.
+le gratte-ciel	On construit un gratte-ciel ici.		Aquí construyen un rascacielos.
+la tour	La tour penche.		La torre está inclinada.
+la fontaine	J'ai jeté une pièce dans la fontaine.		Tiré una moneda a la fuente.
+la ruelle	Le chat s'est enfui dans la ruelle.		El gato huyó por el callejón.
+le passage piéton	Arrêtez-vous avant le passage piéton.		Pare antes del paso de peatones.
+le piéton	Attention au piéton.		Cuidado con el peatón.
+la librairie	Cette librairie est ouverte tard.		Esta librería abre hasta tarde.
+le fleuriste	Il y a un fleuriste à côté de la gare.		Hay una floristería junto a la estación.
+le pressing	Où est le pressing ?		¿Dónde está la tintorería?
+la vitrine	Je regarde la vitrine.		Miro el escaparate.
+les horaires d'ouverture	Les horaires d'ouverture ont changé.		El horario de apertura ha cambiado.
+creuser	Les chiens aiment creuser.		A los perros les gusta cavar.
+verser	Je peux verser le thé ?		¿Puedo echar el té?
+déchirer	Ce papier est facile à déchirer.		Este papel es fácil de rasgar.
+emballer	Il faut emballer les assiettes.		Hay que envolver los platos.
+assembler	C'est facile à assembler.		Es fácil de montar.
+mesurer	Comment mesurer ça ?		¿Cómo se puede medir esto?
+fixer	Où faut-il fixer ça ?		¿Dónde hay que fijar esto?
+passer l'aspirateur	Peux-tu passer l'aspirateur ?		¿Puedes pasar la aspiradora?
+frotter	Il faut frotter la tache fort.		Hay que frotar la mancha con fuerza.
+détacher	Je peux détacher le chien ?		¿Puedo desatar al perro?
+empiler	Il ne faut pas empiler les cartons trop haut.		No hay que apilar las cajas muy alto.
+brûler	On ne peut pas brûler les ordures ici.		Aquí no se puede quemar basura.
+élargir	Peut-on élargir la porte ?		¿Se puede ensanchar la puerta?
+raccourcir	Je dois raccourcir le texte.		Tengo que acortar el texto.
+fondre	Le chocolat va fondre au soleil.		El chocolate va a derretirse al sol.
+geler	L'eau peut geler à zéro degré.		El agua puede congelarse a cero grados.
+disparaître	Le problème ne va pas disparaître tout seul.		El problema no va a desaparecer solo.
+apparaître	Les étoiles commencent à apparaître.		Las estrellas empiezan a aparecer.
+se rétablir	Il faut du temps pour se rétablir.		Hace falta tiempo para mejorarse.
+reporter	Je ne veux pas reporter le voyage.		No quiero aplazar el viaje.
+annuler	Puis-je annuler maintenant ?		¿Puedo cancelar ahora?
+vérifier	Peux-tu vérifier encore une fois ?		¿Puedes comprobar otra vez?
+le tournant	Nous sommes à un tournant.		Estamos en un punto de inflexión.
+pointu	Le toit est pointu.		El tejado es puntiagudo.
+plat	Le monde n'est pas plat.		El mundo no es plano.
+incliné	Le mur est un peu incliné.		El muro está un poco inclinado.
+tordu	Cet arbre est tordu.		Ese árbol está torcido.
+transparent	Ce papier est transparent.		Este papel es transparente.
+glissant	Le chemin enneigé est glissant.		El camino nevado está resbaladizo.
+collant	Le riz est trop collant.		El arroz está muy pegajoso.
+solide	Le pont a l'air solide.		El puente parece sólido.
+fragile	Ce vase est fragile.		Este florero es frágil.
+dense	Le texte est trop dense.		El texto es demasiado denso.
+à l'envers	Tu tiens la carte à l'envers.		Tienes el mapa al revés.
+le bord	Le bord de la table est coupant.		El borde de la mesa está afilado.
+le coin	Le chat dort dans le coin.		El gato duerme en el rincón.
+le trou	La souris est entrée dans le trou.		El ratón entró en el agujero.
+l'aube	L'aube est belle.		El amanecer es hermoso.
+le crépuscule	Le crépuscule est calme.		El anochecer es tranquilo.
+le coucher de soleil	Le coucher de soleil est à six heures.		La puesta de sol es a las seis.
+après-demain	Après-demain, c'est férié.		Pasado mañana es festivo.
+avant-hier	Avant-hier, il a plu.		Anteayer llovió.
+la décennie	Beaucoup de choses ont changé en une décennie.		Mucho cambió en una década.
+l'ère	Une ère est finie.		Ha terminado una era.
+la haute saison	C'est cher en haute saison.		Es caro en temporada alta.
+le Nouvel An	C'est bientôt le Nouvel An.		Pronto es Año Nuevo.
+l'anniversaire de mariage	Il a oublié l'anniversaire de mariage.		Olvidó el aniversario de boda.
+la force	Sa force est incroyable.		Su fuerza es increíble.
+l'équilibre	L'équilibre dans la vie est important.		El equilibrio en la vida es importante.
+l'harmonie	J'aime l'harmonie des couleurs.		Me gusta la armonía de los colores.
+la justice	La justice a gagné.		Ganó la justicia.
+l'honneur	Il se bat pour l'honneur.		Lucha por el honor.
+la renommée	Elle ne cherche pas la renommée.		Ella no quiere fama.
+le mystère	Le mystère est résolu.		El misterio está resuelto.
+le privilège	C'était un privilège du roi.		Era un privilegio del rey.
+la vengeance	Ce film parle de vengeance.		Esta película trata de una venganza.
+la violence	Il y a beaucoup de violence dans ce film.		Hay mucha violencia en esta película.
+la menace	Cette maladie est une grande menace.		Esta enfermedad es una gran amenaza.
+l'absence	Quelqu'un a appelé pendant ton absence.		Alguien llamó en tu ausencia.
+l'existence	Je crois à l'existence des extraterrestres.		Creo en la existencia de extraterrestres.
+la structure	Regardez la structure de la phrase.		Mira la estructura de la frase.
+le système	Le système est en panne.		El sistema se ha caído.
+le facteur	La météo est aussi un facteur.		El tiempo también es un factor.
+le critère	Quel est le critère ?		¿Cuál es el criterio?
+la limite	Il n'y a pas de limite.		No hay límite.
+l'exception	Il n'y a aucune exception.		No hay ninguna excepción.
+le rôle	L'argent joue un grand rôle.		El dinero juega un gran papel.
+la priorité	La sécurité est la priorité.		La seguridad es la prioridad.
+l'avantage	La jeunesse est un avantage.		La juventud es una ventaja.
+l'inconvénient	Tout a un inconvénient.		Todo tiene una desventaja.
+le détail	Elle voit chaque détail.		Ella ve cada detalle.
+l'origine	Personne ne connaît son origine.		Nadie sabe su origen.
+le symbole	Que veut dire ce symbole ?		¿Qué significa este símbolo?
+la trace	Il est parti sans laisser de trace.		Se fue sin dejar huella.
+prudemment	Elle conduit prudemment.		Ella conduce con cuidado.
+exactement	Ça prend exactement une heure.		Tarda exactamente una hora.
+petit à petit	Il va mieux petit à petit.		Poco a poco está mejor.
+en cachette	Nous nous sommes vus en cachette.		Nos vimos a escondidas.
+franchement	Franchement, ce n'est pas bon.		Sinceramente, no está bueno.
+heureusement	Heureusement, la pluie s'est arrêtée.		Por suerte, dejó de llover.
+malheureusement	Malheureusement, il n'y a plus de billets.		Por desgracia, no quedan entradas.
+sûrement	Il est sûrement à la maison.		Seguramente está en casa.
+principalement	Les clients sont principalement des étudiants.		Los clientes son principalmente estudiantes.
+en vain	Nous avons dépensé l'argent en vain.		Gastamos el dinero en vano.
+à voix haute	Il pense à voix haute.		Piensa en voz alta.
+en personne	Je veux le dire en personne.		Quiero decirlo en persona.
+de toute façon	De toute façon, c'est trop tard.		En cualquier caso, es demasiado tarde.
+le hall	Le hall est grand.		El vestíbulo es grande.
+la réception	La réception est ouverte 24 heures sur 24.		La recepción abre las 24 horas.
+la chambre double	Combien coûte la chambre double ?		¿Cuánto cuesta la habitación doble?
+le belvédère	Le belvédère est gratuit.		El mirador es gratis.
+l'agence de voyages	L'agence de voyages est fermée.		La agencia de viajes está cerrada.
+le prix d'entrée	Le prix d'entrée a encore augmenté.		El precio de entrada volvió a subir.
+le décalage horaire	Le décalage horaire dure quelques jours.		El desfase horario dura unos días.
+la station balnéaire	Nous passons une semaine dans une station balnéaire.		Pasamos una semana en un balneario.
+le bateau de croisière	Je veux prendre un bateau de croisière.		Quiero ir en un crucero.
+le temple	Silence dans le temple, s'il vous plaît.		Silencio en el templo, por favor.
+la cathédrale	La cathédrale est à côté de la place.		La catedral está al lado de la plaza.
+l'habitant du coin	Chaque habitant du coin mange ici.		Todo lugareño come aquí.
+la carte d'identité	J'ai oublié ma carte d'identité à la maison.		Dejé el carné de identidad en casa.
+le certificat	Où puis-je obtenir le certificat ?		¿Dónde me dan el certificado?
+le formulaire	Le formulaire est là-bas.		El formulario está allí.
+le tampon	Je n'ai pas le tampon.		No tengo el sello de goma.
+le distributeur	Le distributeur est en panne.		El cajero automático no funciona.
+la carte de crédit	J'ai perdu ma carte de crédit.		Perdí mi tarjeta de crédito.
+le numéro de compte	Ce numéro de compte est faux.		Este número de cuenta está mal.
+la facture d'électricité	Cette facture d'électricité est élevée.		Esta factura de la luz es alta.
+la date d'expiration	La date d'expiration est passée.		Ha pasado la fecha de caducidad.
+la date de naissance	Quelle est votre date de naissance ?		¿Cuál es su fecha de nacimiento?
+la nationalité	Il a une deuxième nationalité.		Tiene una segunda nacionalidad.
+le visa	Mon visa finit demain.		Mi visado termina mañana.
+la lettre recommandée	Une lettre recommandée est arrivée.		Ha llegado una carta certificada.
+la boîte aux lettres	La clé est dans la boîte aux lettres.		La llave está en el buzón.
+le facteur de la poste	Le chien aboie après le facteur de la poste.		El perro le ladra al cartero.
+la sortie de secours	Ne bloquez pas la sortie de secours.		No bloquee la salida de emergencia.
+l'extincteur	Sais-tu utiliser un extincteur ?		¿Sabes usar un extintor?
+le camion de pompiers	Le camion de pompiers est rouge.		El camión de bomberos es rojo.
+l'explosion	J'ai entendu l'explosion.		Oí la explosión.
+la fumée	La fumée me pique les yeux.		El humo me irrita los ojos.
+la flamme	Je regarde la flamme de la bougie.		Miro la llama de la vela.
+le poison	Le poison du serpent est dangereux.		El veneno de la serpiente es peligroso.
+l'enlèvement	Ce livre raconte un enlèvement.		Este libro cuenta un secuestro.
+l'otage	Ils ont sauvé l'otage.		Salvaron al rehén.
+les menottes	Les menottes sont trop serrées.		Las esposas aprietan demasiado.
+l'empreinte digitale	J'ouvre mon téléphone avec mon empreinte digitale.		Abro el móvil con la huella dactilar.
+la caméra de surveillance	Il y a une caméra de surveillance ici.		Aquí hay una cámara de seguridad.
+le secouriste	Il est secouriste.		Es socorrista.
+les premiers secours	Les premiers secours sauvent des vies.		Los primeros auxilios salvan vidas.
+la pommade	Utilisez cette pommade deux fois par jour.		Use esta pomada dos veces al día.
+l'antibiotique	Un antibiotique n'aide pas contre le rhume.		Un antibiótico no sirve para el resfriado.
+l'antidouleur	J'ai pris un antidouleur.		Tomé un analgésico.
+la vitamine	Je prends une vitamine tous les jours.		Tomo una vitamina todos los días.
+la protéine	Tu dois manger plus de protéine.		Debes comer más proteína.
+l'éruption cutanée	L'éruption cutanée gratte.		La erupción me pica.
+la brûlure	L'eau froide est bonne pour une brûlure.		El agua fría es buena para una quemadura.
+la cicatrice	On voit à peine la cicatrice.		Apenas se ve la cicatriz.
+l'insomnie	Le café est mauvais pour l'insomnie.		El café es malo para el insomnio.
+la dépression	Elle a surmonté sa dépression.		Superó la depresión.
+l'addiction	J'ai peut-être une addiction au sucre.		Quizás tengo adicción al azúcar.
+l'anesthésie	L'anesthésie agit encore.		La anestesia todavía hace efecto.
+la seringue	J'ai peur de la seringue.		Me da miedo la jeringa.
+le pédiatre	Le pédiatre est gentil.		El pediatra es amable.
+l'entrée	L'entrée était délicieuse.		La entrada estaba deliciosa.
+le plat principal	Je n'ai pas encore choisi le plat principal.		Todavía no he elegido el plato principal.
+la spécialité	Quelle est votre spécialité ?		¿Cuál es su especialidad?
+le buffet	Il y a beaucoup de desserts au buffet.		Hay muchos postres en el bufé.
+l'habitué	Un habitué a le café gratuit.		Un cliente habitual tiene café gratis.
+la paille	Sans paille, s'il vous plaît.		Sin pajita, por favor.
+le cure-dent	Le cure-dent s'est cassé.		El palillo se rompió.
+l'ouvre-bouteille	Je l'ai ouvert sans ouvre-bouteille.		Lo abrí sin abrebotellas.
+la boîte de conserve	Le dîner, c'est une boîte de conserve.		La cena es una lata de conserva.
+les restes	Les restes sont dans le frigo.		Las sobras están en la nevera.
+l'appétit	Une promenade donne de l'appétit.		Un paseo abre el apetito.
+la bouchée	Il l'a mangé en une bouchée.		Se lo comió de un bocado.
+le fil électrique	Le fil électrique est cassé.		El cable está roto.
+la prise de courant	La prise de courant ne marche pas.		El enchufe no funciona.
+la pile	La pile est vide.		La pila está gastada.
+la réparation	La réparation n'était pas chère.		La reparación no fue cara.
+la pièce de rechange	Cette pièce de rechange n'existe plus.		Esta pieza de repuesto ya no existe.
+le mode d'emploi	Le mode d'emploi est trop long.		El manual de instrucciones es demasiado largo.
+la scie	Cette scie ne coupe pas bien.		Esta sierra no corta bien.
+la hache	Il a abattu l'arbre avec une hache.		Cortó el árbol con un hacha.
+la pelle	Il faut une pelle pour la neige.		Necesitamos una pala para la nieve.
+la peinture murale	J'ai acheté de la peinture murale blanche.		Compré pintura para paredes blanca.
+la fissure	La fissure grandit.		La grieta crece.
+la rouille	Enlève la rouille.		Quita el óxido.
+la moisissure	Il y a de la moisissure dans la salle de bains.		Hay moho en el baño.
+extraverti	Il est plus extraverti que moi.		Es más extrovertido que yo.
+introverti	Ce n'est pas mal d'être introverti.		No es malo ser introvertido.
+cultivé	Il a l'air cultivé.		Parece culto.
+compétent	C'est un médecin compétent.		Es un médico competente.
+musclé	Il est très musclé.		Es muy musculoso.
+blême	Il était malade et blême.		Estaba enfermo y pálido.
+élégant	Il est élégant quand il danse.		Su baile es elegante.
+gaucher	Mon père est aussi gaucher.		Mi padre también es zurdo.
+célibataire	Je suis célibataire et heureux.		Soy soltero y feliz.
+aisé	Un homme aisé a aussi des soucis.		Un hombre adinerado también tiene problemas.
+le sans-abri	Le sans-abri a faim.		El vagabundo tiene hambre.
+l'expert	Son père est expert en vin.		Su padre es experto en vino.
+le débutant	Ce livre est bien pour un débutant.		Este libro es bueno para un principiante.
+optimiste	Je suis optimiste pour l'avenir.		Soy optimista sobre el futuro.
+pessimiste	L'expert est pessimiste.		El experto es pesimista.
+parfait	Personne n'est parfait.		Nadie es perfecto.
+terrible	Ce jour était terrible.		Fue un día terrible.
+étonnant	Son récit est étonnant.		Su relato es asombroso.
+ridicule	Ça a l'air ridicule.		Suena ridículo.
+mystérieux	C'est un homme mystérieux.		Es un hombre misterioso.
+typique	C'est typique de lui.		Es típico de él.
+unique	Sa voix est unique.		Su voz es única.
+ordinaire	C'est un homme ordinaire.		Es un hombre corriente.
+urgent	Il y a un appel urgent.		Hay una llamada urgente.
+chaotique	Le débat était chaotique.		El debate fue caótico.
+la place libre	Il y a une place libre ici.		Aquí hay un sitio libre.
+essentiel	Mon téléphone m'est essentiel.		El móvil es imprescindible para mí.
+éternel	L'amour est éternel.		El amor es eterno.
+officieux	Le résultat est encore officieux.		El resultado aún es extraoficial.
+le professeur particulier	Je cherche un professeur particulier.		Busco un profesor particular.
+l'école de langues	L'école de langues est à côté de la gare.		La escuela de idiomas está junto a la estación.
+le verbe	Où est le verbe ?		¿Dónde está el verbo?
+le nom commun	Écrivez un nom commun.		Escriba un sustantivo.
+l'adjectif	Ajoutez un adjectif.		Añada un adjetivo.
+le vocabulaire	Elle a un vocabulaire riche.		Tiene un vocabulario rico.
+l'accent	J'aime son accent.		Me gusta su acento.
+la faute de frappe	Il y a une faute de frappe.		Hay una errata.
+l'encyclopédie	Cette encyclopédie a vingt volumes.		Esta enciclopedia tiene veinte tomos.
+la dictée	Je déteste la dictée.		Odio el dictado.
+le sondage	Les résultats du sondage sont là.		Ya están los resultados de la encuesta.
+le brevet	Ce travail demande un brevet.		Este trabajo requiere una acreditación.
+hésiter	Pourquoi a-t-il commencé à hésiter ?		¿Por qué empezó a vacilar?
+décliner	Tu peux décliner poliment.		Puedes declinar con educación.
+abandonner	Je ne veux pas abandonner.		No quiero rendirme.
+résister	Ils ont essayé de résister.		Intentaron resistir.
+obéir	Tu dois obéir aux règles.		Hay que obedecer las reglas.
+la tentation	J'ai cédé à la tentation.		Caí en la tentación.
+la volonté	Il suffit d'avoir de la volonté.		Basta con tener voluntad.
+l'ambition	L'ambition l'a détruit.		La ambición lo destruyó.
+la résolution	Ma résolution est ferme.		Mi resolución es firme.
+prendre un risque	Je ne veux pas prendre un risque.		No quiero correr un riesgo.
+le yoga	Le yoga est bon pour le dos.		El yoga es bueno para la espalda.
+la méditation	J'ai fait dix minutes de méditation.		Hice diez minutos de meditación.
+le footing	Je suis fatigué après le footing.		Estoy cansado después del trote.
+le massage	Le massage était super.		El masaje fue estupendo.
+la respiration	Sa respiration est lente.		Su respiración es lenta.
+le pouls	Le pouls est rapide.		El pulso es rápido.
+les calories	Je ne compte pas les calories.		No cuento las calorías.
+la posture	Change de posture.		Cambia de postura.
+la sueur	Ça sent la sueur.		Huele a sudor.
+ronfler	Sur le côté, tu ne vas pas ronfler.		De lado no vas a roncar.
+bâiller	Je n'arrête pas de bâiller.		No paro de bostezar.
+la sieste	Une sieste de 30 minutes suffit.		Una siesta de 30 minutos es suficiente.
+l'amitié	Notre amitié est ancienne.		Nuestra amistad es antigua.
+le camarade de classe	C'est un ancien camarade de classe.		Es un antiguo compañero de clase.
+le colocataire	Je cherche un nouveau colocataire.		Busco un nuevo compañero de piso.
+la rupture	Après la rupture, il a déménagé.		Después de la ruptura se mudó.
+la fête de bienvenue	La fête de bienvenue était sympa.		La fiesta de bienvenida fue divertida.
+l'hôte	L'hôte a préparé le repas.		El anfitrión preparó la comida.
+la réunion entre amis	Je ne peux pas aller à la réunion entre amis.		No puedo ir al encuentro.
+le rendez-vous arrangé	Comment était le rendez-vous arrangé ?		¿Qué tal la cita a ciegas?
+l'ordre public	Il faut de l'ordre public.		Necesitamos orden.
+la ville voisine	J'ai marché jusqu'à la ville voisine.		Caminé hasta la ciudad vecina.
+le travail d'équipe	C'était un beau travail d'équipe !		¡Fue un gran trabajo en equipo!
+le caillou	L'enfant a ramassé un caillou.		El niño recogió un guijarro.
+la brique	Une brique est tombée !		¡Se cayó un ladrillo!
+le ciment	Il faut un sac de ciment.		Necesitamos un saco de cemento.
+le caoutchouc	Ça sent le caoutchouc.		Huele a goma.
+le diamant	Le diamant brille.		El diamante brilla.
+le bijou	Le voleur a volé un bijou.		El ladrón robó una joya.
+le glaçon	Le glaçon a fondu.		El cubito de hielo se derritió.
+la goutte d'eau	Il y a une goutte d'eau sur la fenêtre.		Hay una gota de agua en la ventana.
+la mousse	Le savon fait de la mousse.		El jabón hace espuma.
+le produit chimique	On a trouvé un produit chimique dans l'eau.		Encontraron una sustancia química en el agua.
+la poudre	Il y a de la poudre blanche.		Hay un polvo fino blanco.
+l'étiquette	L'étiquette s'est décollée.		Se cayó la etiqueta.
+le quai	J'attends sur le quai.		Espero en el andén.
+le train express	J'ai raté le train express.		Perdí el tren rápido.
+le wagon	Notre wagon est le numéro cinq.		Nuestro vagón es el número cinco.
+le chemin de fer	Papi travaillait au chemin de fer.		El abuelo trabajaba en el ferrocarril.
+le contrôleur	Je vais demander au contrôleur.		Voy a preguntar al revisor.
+la correspondance	La correspondance est facile.		El transbordo es fácil.
+le casque	Le casque a protégé ma tête.		El casco protegió mi cabeza.
+l'hélicoptère	J'entends un hélicoptère.		Oigo un helicóptero.
+la dépanneuse	La dépanneuse a pris ma voiture.		La grúa se llevó mi coche.
+le raccourci	Prenons le raccourci.		Tomemos el atajo.
+la limitation de vitesse	Respectez la limitation de vitesse.		Respete el límite de velocidad.
+le panneau	Que veut dire ce panneau ?		¿Qué significa esta señal de tráfico?
+l'étiquette de prix	Enlevez l'étiquette de prix, s'il vous plaît.		Quite la etiqueta del precio, por favor.
+le chariot	Le chariot est plein.		El carrito está lleno.
+le bon d'achat	Ce bon d'achat est valable un an.		Este vale de regalo vale un año.
+d'occasion	Ce livre est d'occasion.		Este libro es de segunda mano.
+de mauvaise qualité	Je n'achète rien de mauvaise qualité.		No compro nada de mala calidad.
+la commande	Vérifiez ma commande, s'il vous plaît.		Compruebe mi pedido, por favor.
+le paiement échelonné	Le paiement échelonné coûte plus cher.		El pago a plazos cuesta más.
+épuisé	Le modèle rouge est déjà épuisé.		El modelo rojo ya está agotado.
+le bon de réduction	Le bon de réduction finit aujourd'hui.		El cupón termina hoy.
+l'ouverture	L'ouverture est la semaine prochaine.		La inauguración es la semana que viene.
+la promotion spéciale	Le lait est en promotion spéciale.		La leche está en oferta especial.
+l'écosystème	Il faut protéger l'écosystème.		Hay que proteger el ecosistema.
+l'extinction	Il faut empêcher l'extinction.		Hay que evitar la extinción.
+le gaz à effet de serre	Les vaches produisent du gaz à effet de serre.		Las vacas producen gas de efecto invernadero.
+l'énergie solaire	L'énergie solaire est propre.		La energía solar es limpia.
+l'énergie nucléaire	Ils sont contre l'énergie nucléaire.		Están en contra de la energía nuclear.
+le pôle Nord	Il n'y a pas de manchots au pôle Nord.		No hay pingüinos en el Polo Norte.
+le glacier	Nous avons marché sur le glacier.		Caminamos sobre el glaciar.
+l'équateur	Le bateau a passé l'équateur.		El barco cruzó el ecuador terrestre.
+l'atmosphère	L'atmosphère nous protège.		La atmósfera nos protege.
+la décharge	La décharge sent mauvais.		El vertedero huele mal.
+la diffusion en direct	Il s'est trompé pendant la diffusion en direct.		Se equivocó en la transmisión en directo.
+la conférence de presse	Le président a tenu une conférence de presse.		El presidente dio una rueda de prensa.
+le rédacteur	Il est rédacteur dans un magazine.		Es editor de una revista.
+le lecteur	L'écrivain pense au lecteur.		El escritor piensa en el lector.
+l'affiche	Cette affiche est ancienne.		Este cartel es antiguo.
+la brochure	Il y a un plan dans la brochure.		Hay un mapa en el folleto.
+le slogan	Il nous faut un nouveau slogan.		Necesitamos un nuevo eslogan.
+la censure	Ils sont contre la censure.		Están en contra de la censura.
+la célébrité	Elle est une célébrité maintenant.		Ahora es una celebridad.
+le scandale	Le ministre est parti à cause du scandale.		El ministro dimitió por el escándalo.
+le commentaire	Ce commentaire est impoli.		Este comentario es grosero.
+le feu d'artifice	Le feu d'artifice était beau.		Los fuegos artificiales fueron hermosos.
+le carton d'invitation	J'écris un carton d'invitation.		Estoy escribiendo una invitación.
+le défilé	Les enfants adorent le défilé.		A los niños les encanta el desfile.
+le déguisement	J'ai fait le déguisement moi-même.		Hice el disfraz yo mismo.
+le masque	Enlevez le masque.		Quítese la máscara.
+le ruban	Coupez le ruban.		Corte la cinta.
+le carnaval	Nous avons dansé au carnaval.		Bailamos en el carnaval.
+le magicien	Je veux être magicien.		Quiero ser mago.
+le tour de magie	Ce tour de magie est difficile.		Ese truco de magia es difícil.
+la marionnette	Cette marionnette est en bois.		Esta marioneta es de madera.
+le dragon	Je n'ai pas peur du dragon.		No le tengo miedo al dragón.
+la fée	La fée a des ailes.		El hada tiene alas.
+la sorcière	La sorcière a un chat noir.		La bruja tiene un gato negro.
+le géant	Le géant dort.		El gigante está durmiendo.
+le nain	Le nain a trouvé de l'or.		El enano encontró oro.
+le monstre	Ce monstre est gentil.		Ese monstruo es bueno.
+le vampire	Le vampire sort la nuit.		El vampiro sale de noche.
+la sirène	La sirène vit dans la mer.		La sirena vive en el mar.
+le bouclier	Ce bouclier est lourd.		Este escudo pesa mucho.
+le trône	Le trône est vide.		El trono está vacío.
+l'angle	Mesurez l'angle.		Mida el ángulo.
+la courbe	Cette courbe est belle.		Esta curva es hermosa.
+la ligne droite	Ce n'est pas une ligne droite.		Esto no es una línea recta.
+le cube	La glace a la forme d'un cube.		El hielo tiene forma de cubo.
+la fraction	Cette fraction est difficile.		Esta fracción es difícil.
+l'équation	L'équation est fausse.		La ecuación está mal.
+la largeur	Connaissez-vous la largeur ?		¿Sabe la anchura?
+la profondeur	Mesurons la profondeur.		Midamos la profundidad.
+la hauteur	J'ai changé la hauteur de l'étagère.		Cambié la altura del estante.
+le diamètre	Mesurez le diamètre du cercle.		Mida el diámetro del círculo.
+le volume	La glace a un plus grand volume que l'eau.		El hielo tiene más volumen que el agua.
+la somme	Vérifiez la somme.		Compruebe la suma.
+le perroquet	Notre perroquet est vert.		Nuestro loro es verde.
+le cygne	Le cygne a un long cou.		El cisne tiene el cuello largo.
+le corbeau	Le corbeau est sur le toit.		El cuervo está en el tejado.
+le moineau	Le moineau est très petit.		El gorrión es muy pequeño.
+l'autruche	L'autruche court vite.		El avestruz corre rápido.
+le hamster	Le hamster s'est échappé !		¡El hámster se ha escapado!
+le hérisson	Le hérisson dort en hiver.		El erizo duerme en invierno.
+l'hippopotame	L'hippopotame est dangereux.		El hipopótamo es peligroso.
+le rhinocéros	Le rhinocéros est menacé.		El rinoceronte está en peligro.
+le kangourou	Le kangourou vit en Australie.		El canguro vive en Australia.
+le gorille	Le gorille mange une banane.		El gorila come un plátano.
+le léopard	Le léopard chasse la nuit.		El leopardo caza de noche.
+le biberon	Lave le biberon, s'il te plaît.		Lava el biberón, por favor.
+le berceau	J'ai monté le berceau.		He montado la cuna.
+la berceuse	Connais-tu cette berceuse ?		¿Conoces esta nana?
+le toboggan	Allons sur le toboggan !		¡Vamos al tobogán!
+l'adoption	Ils pensent à l'adoption.		Están pensando en la adopción.
+la grossesse	Pas d'alcool pendant la grossesse.		Nada de alcohol durante el embarazo.
+la sage-femme	Ma sœur est sage-femme.		Mi hermana es comadrona.
+la garde d'enfants	Mamie s'occupe de la garde d'enfants.		La abuela se encarga del cuidado del niño.
+le tout-petit	Un tout-petit a besoin de beaucoup dormir.		Un niño pequeño necesita dormir mucho.
+l'agrafeuse	L'agrafeuse est cassée.		La grapadora está rota.
+le trombone	Le trombone est tombé par terre.		El clip se cayó al suelo.
+le vidéoprojecteur	Le vidéoprojecteur ne marche pas.		El proyector no funciona.
+les heures supplémentaires	Je déteste les heures supplémentaires.		Odio las horas extras.
+le travail posté	Les infirmières font du travail posté.		Las enfermeras hacen trabajo por turnos.
+la démission	J'écris ma lettre de démission.		Escribo mi carta de dimisión.
+la pension de retraite	La pension de retraite est trop petite.		La pensión de jubilación es muy baja.
+le tableau blanc	Effacez le tableau blanc, s'il vous plaît.		Borre la pizarra blanca, por favor.
+le tableau d'affichage	Il y a des nouvelles sur le tableau d'affichage.		Hay noticias en el tablón de anuncios.
+le micro	Parlez dans le micro.		Hable por el micrófono.
+le câble	Ne touchez pas le câble.		No toque el cable.
+la prise	Cette pièce n'a qu'une prise.		Esta habitación solo tiene un enchufe.
+la tablette	Je dois charger la tablette.		Tengo que cargar la tableta.
+le drone	J'ai pris des photos avec un drone.		Saqué fotos con un dron.
+le moteur de recherche	Je l'ai trouvé avec un moteur de recherche.		Lo encontré con un buscador.
+l'émoji	Que veut dire cet émoji ?		¿Qué significa este emoji?
+l'aspirateur robot	Le chat a peur de l'aspirateur robot.		El gato tiene miedo del robot aspirador.
+la réalité virtuelle	La réalité virtuelle semble vraie.		La realidad virtual parece real.
+le marin	Papi était marin.		El abuelo era marinero.
+la voile	Le vent a déchiré la voile.		El viento rompió la vela del barco.
+le sous-marin	J'aimerais monter dans un sous-marin.		Me gustaría subir a un submarino.
+le maître-nageur	Il n'y a pas de maître-nageur aujourd'hui.		Hoy no hay socorrista.
+le canot de sauvetage	Le canot de sauvetage est à l'arrière du bateau.		El bote salvavidas está detrás del barco.
+le corail	Ne touchez pas le corail.		No toque el coral.
+la marée	Attention à la marée.		Cuidado con la marea.
+la mouette	J'entends une mouette.		Oigo una gaviota.
+le canoë	Le canoë s'est retourné.		La canoa se volcó.
+le château de sable	Une vague a détruit le château de sable.		Una ola destruyó el castillo de arena.
+la navigation	La navigation dure dix jours.		La navegación dura diez días.
+le beignet	Ce beignet est trop sucré.		Esta rosquilla está demasiado dulce.
+le croissant	Le croissant est encore chaud.		El cruasán todavía está caliente.
+la crème chantilly	J'adore la crème chantilly.		Me encanta la nata montada.
+la citronnade	J'ai fait la citronnade moi-même.		Hice la limonada en casa.
+la tisane	La tisane est bonne pour la santé.		La infusión es buena para la salud.
+le milk-shake	Le milk-shake est très épais.		El batido está muy espeso.
+la crêpe	La crêpe est brûlée.		La tortita se ha quemado.
+le mixeur	Le mixeur est trop bruyant.		La licuadora hace mucho ruido.
+le grille-pain	Il nous faut un nouveau grille-pain.		Necesitamos una tostadora nueva.
+le tablier	Le tablier est sale.		El delantal está sucio.
+la nappe	Il y a une tache sur la nappe.		Hay una mancha en el mantel.
+croustillant	Je l'aime bien croustillant.		Me gusta crujiente.
+gras	Ce fromage est gras.		Este queso es grasiento.
+pourri	Ça sent le pourri.		Huele a podrido.
+juteux	Le steak est juteux.		El filete está jugoso.
+coriace	Le vieux pain est coriace.		El pan viejo está correoso.
+crémeux	Le yaourt est crémeux.		El yogur es cremoso.
+la saveur	Quelle saveur aimez-vous ?		¿Le gusta el sabor intenso?
+brûlé	Ça sent le brûlé.		Huele a quemado.
+féliciter	Il faut le féliciter.		Hay que felicitar al chico.
+consoler	Comment la consoler ?		¿Cómo puedo consolar a la chica?
+faire des compliments	Le chef n'aime pas faire des compliments.		Al jefe no le gusta elogiar.
+ignorer	On ne peut pas ignorer ce problème.		No podemos ignorar este problema.
+interrompre	Il ne faut pas interrompre.		No hay que interrumpir.
+taquiner	Il ne faut pas taquiner ses amis.		No hay que burlarse de los amigos.
+menacer	Il ne faut menacer personne.		No se puede amenazar a nadie.
+trahir	Il ne va jamais nous trahir.		Nunca nos va a traicionar.
+tromper	Il est facile de le tromper.		Es fácil engañar a este hombre.
+absorber	Les plantes doivent absorber de l'eau.		Las plantas necesitan absorber agua.
+collectionner	Je veux collectionner des pièces.		Quiero coleccionar monedas.
+s'effondrer	Le pont va s'effondrer.		El puente va a derrumbarse.
+combiner	Je veux combiner travail et voyage.		Quiero combinar trabajo y viajes.
+exploser	La batterie peut exploser.		La batería puede explotar.
+flotter	Ce bateau peut-il flotter ?		¿Este barco puede flotar?
+couler	Laissez couler l'eau.		Deje fluir el agua.
+rétrécir	Les vêtements peuvent rétrécir à l'eau chaude.		La ropa puede encoger con agua caliente.
+étaler	Je vais étaler la couverture sur l'herbe.		Voy a extender la manta en la hierba.
+fuir	Le robinet risque de fuir.		El grifo podría gotear.
+le parc d'attractions	Le parc d'attractions est plein de monde.		El parque de atracciones está lleno.
+les montagnes russes	Refaisons les montagnes russes !		¡Subamos otra vez a la montaña rusa!
+la grande roue	La grande roue tourne lentement.		La noria gira despacio.
+l'aquarium	L'aquarium ferme à six heures.		El acuario cierra a las seis.
+le distributeur de boissons	Le distributeur de boissons est en panne.		La máquina expendedora no funciona.
+le marché aux puces	Le marché aux puces est le dimanche.		El rastro es el domingo.
+le point de vue panoramique	On voit la mer du point de vue panoramique.		Desde el mirador se ve el mar.
+les jumelles	Prête-moi les jumelles, s'il te plaît.		Préstame los prismáticos, por favor.
+la crème solaire	J'ai oublié la crème solaire.		Olvidé la crema solar.
+les lunettes de soleil	J'ai perdu mes lunettes de soleil.		Perdí las gafas de sol.
+le parasol	Le vent a emporté le parasol.		El viento se llevó la sombrilla.
+la source chaude	La source chaude d'ici est célèbre.		Las aguas termales de aquí son famosas.
+le hamac	Le hamac est entre deux arbres.		La hamaca está entre dos árboles.
+la cabine d'essayage	La cabine d'essayage est libre.		El probador está libre.
+le psychologue	Le psychologue a écrit un livre.		El psicólogo escribió un libro.
+le philosophe	C'était un philosophe célèbre.		Fue un filósofo famoso.
+l'historien	Mon oncle est historien.		Mi tío es historiador.
+le diplomate	Mon mari est diplomate.		Mi marido es diplomático.
+l'agent de sécurité	Appelez l'agent de sécurité.		Llame al guardia de seguridad.
+le garde du corps	Le garde du corps est très grand.		El guardaespaldas es muy alto.
+le serrurier	Le serrurier a ouvert la porte.		El cerrajero abrió la puerta.
+l'opticien	L'opticien a vérifié mes yeux.		El óptico me revisó la vista.
+le traducteur	Il travaille à la maison comme traducteur.		Trabaja en casa como traductor.
+le présentateur	Le présentateur est très drôle.		El presentador es muy gracioso.
+l'humoriste	Mon frère est humoriste.		Mi hermano es cómico.
+l'inventeur	Qui est l'inventeur du téléphone ?		¿Quién es el inventor del teléfono?
+l'investisseur	Un investisseur doit connaître les risques.		Un inversor debe conocer los riesgos.
+flou	Sans lunettes, tout est flou.		Sin gafas, todo está borroso.
+invisible	J'aimerais être invisible.		Me gustaría ser invisible.
+identique	Mon sac est identique à celui-là.		Mi bolso es idéntico a ese.
+imperméable	Mon sac est imperméable.		Mi bolso es impermeable.
+raide	Ce coteau est trop raide.		Este cerro es demasiado empinado.
+creux	Le mur est creux.		El muro está hueco.
+rouillé	Attention, ce clou est rouillé.		Cuidado, ese clavo está oxidado.
+poussiéreux	Le grenier est vieux et poussiéreux.		El desván es viejo y polvoriento.
+boueux	Mon pantalon est boueux.		Mi pantalón está embarrado.
+élastique	Ce pantalon est élastique.		Este pantalón es elástico.
+portatif	Le chargeur est-il portatif ?		¿El cargador es portátil?
+l'engrais	N'utilisez pas trop d'engrais.		No use demasiado fertilizante.
+la grange	La grange a brûlé.		El granero se quemó.
+la serre	Il fait chaud dans la serre.		Hace calor en el invernadero.
+le vignoble	Ce vignoble est à ma famille.		Este viñedo es de mi familia.
+le verger	Papi est dans le verger.		El abuelo está en el huerto de frutales.
+le pesticide	Ce pesticide est dangereux pour les abeilles.		Este pesticida es peligroso para las abejas.
+le bétail	Le bétail est dans le champ.		El ganado está en el campo.
+la ruche	Il y a une ruche dans l'arbre.		Hay una colmena en el árbol.
+le moulin à vent	Le moulin à vent tourne.		El molino de viento gira.
+la route de campagne	La route de campagne est sombre la nuit.		El camino rural es oscuro de noche.
+l'épouvantail	L'épouvantail porte un chapeau.		El espantapájaros lleva un sombrero.
+la comète	La comète a une longue queue.		El cometa tiene una cola larga.
+l'étoile filante	Je n'ai jamais vu d'étoile filante.		Nunca he visto una estrella fugaz.
+le trou noir	Le trou noir est mystérieux.		El agujero negro es misterioso.
+la station spatiale	La station spatiale tourne autour de la Terre.		La estación espacial gira alrededor de la Tierra.
+le laboratoire	Elle travaille dans un laboratoire.		Ella trabaja en un laboratorio.
+l'aimant	Cet aimant est très fort.		Este imán es muy fuerte.
+la bactérie	Cette bactérie n'est pas dangereuse.		Esta bacteria no es peligrosa.
+la formule	Cette formule est simple.		Esta fórmula es sencilla.
+l'hydrogène	Cette voiture roule à l'hydrogène.		Este coche funciona con hidrógeno.
+le dioxyde de carbone	Nous rejetons du dioxyde de carbone.		Expulsamos dióxido de carbono.
+le rond-point	Il y a des fleurs sur le rond-point.		Hay flores en la rotonda.
+le lampadaire	Il y a un lampadaire devant la maison.		Hay una farola delante de la casa.
+le commissariat	Le commissariat est à côté de la gare.		La comisaría está al lado de la estación.
+la caserne de pompiers	La caserne de pompiers est juste là.		El parque de bomberos está ahí mismo.
+le cimetière	Il y a un cimetière derrière l'église.		Hay un cementerio detrás de la iglesia.
+le graffiti	Ce graffiti est de l'art.		Este grafiti es arte.
+le chantier	N'entrez pas sur le chantier.		No entre en la obra en construcción.
+siffler	Je veux apprendre à siffler.		Quiero aprender a silbar.
+applaudir	Tout le monde commence à applaudir.		Todos empiezan a aplaudir.
+enlacer	Je peux enlacer le bébé ?		¿Puedo abrazar al bebé?
+prier	On ne peut que prier.		Solo podemos rezar.
+marcher sur la pointe des pieds	Elle sait marcher sur la pointe des pieds.		Ella sabe andar de puntillas.
+imiter	Peux-tu imiter cette voix ?		¿Puedes imitar esa voz?
+secourir	Ils ont pu secourir tout le monde.		Pudieron rescatar a todos.
+ambitieux	Le plan est ambitieux.		El plan es ambicioso.
+maladroit	Le serveur est maladroit.		El camarero es torpe.
+sociable	Il n'est pas très sociable.		No es muy sociable.
+rusé	C'est un plan rusé.		Es un plan astuto.
+naïf	Ne sois pas si naïf !		¡No seas tan ingenuo!
+sensible	L'enfant est sensible au bruit.		El niño es sensible al ruido.
+superstitieux	Je ne suis pas superstitieux.		No soy supersticioso.
+prudent	Soyez prudent en montagne.		Sea prudente en la montaña.
+en partie	C'est en partie ma faute.		Es en parte culpa mía.
+personnellement	Je le connais personnellement.		Lo conozco personalmente.
+temporairement	Je vis temporairement chez mon frère.		Vivo temporalmente con mi hermano.
+en secret	Ils se sont mariés en secret.		Se casaron en secreto.
+littéralement	Qu'est-ce que ça veut dire littéralement ?		¿Qué significa esto literalmente?
+à l'avance	J'ai acheté les billets à l'avance.		Compré las entradas de antemano.
+pendant ce temps	Pendant ce temps, asseyez-vous ici.		Mientras tanto, siéntese aquí.
+d'une manière ou d'une autre	Je dois rentrer d'une manière ou d'une autre.		Tengo que llegar a casa de alguna manera.
+la tache de rousseur	C'est une tache de rousseur, pas un grain de beauté.		Es una peca, no un lunar.
+le cil	Tu as un cil sur la joue.		Tienes una pestaña en la mejilla.
+la colonne vertébrale	Le médecin a examiné ma colonne vertébrale.		El médico examinó mi columna vertebral.
+le crâne	J'ai vu un crâne au musée.		Vi un cráneo en el museo.
+le poing	Il a tapé du poing sur la porte.		Golpeó la puerta con el puño.
+la paume	Ma paume me démange.		Me pica la palma.
+l'orteil	Mon orteil sort de la chaussette.		Se me ve el dedo del pie por el calcetín.
+le talon	La chaussure frotte mon talon.		El zapato me roza el talón.
+le vaisseau sanguin	Ce vaisseau sanguin est très étroit.		Este vaso sanguíneo es muy estrecho.
+la narine	Cette narine est plus grande.		Esta fosa nasal es más grande.
+le hoquet	Mon hoquet ne s'arrête pas.		No se me quita el hipo.
+l'asthme	Il me faut un médicament pour l'asthme.		Necesito una medicina para el asma.
+la migraine	Une pièce sombre aide contre la migraine.		Un cuarto oscuro ayuda con la migraña.
+le coup de soleil	Le coup de soleil fait mal.		La quemadura de sol duele.
+la béquille	Donnez-moi la béquille, s'il vous plaît.		Deme la muleta, por favor.
+le brancard	Le patient est sur le brancard.		El paciente está en la camilla.
+le sirop	Le sirop est trop sucré.		El jarabe es demasiado dulce.
+le coupe-ongles	Le coupe-ongles est dans le tiroir.		El cortaúñas está en el cajón.
+la moustiquaire	Il y a un trou dans la moustiquaire.		Hay un agujero en la mosquitera.
+l'alibi	Son alibi est faux.		Su coartada es falsa.
+la rançon	La famille a payé la rançon.		La familia pagó el dinero del rescate.
+la perceuse	La perceuse est très bruyante.		El taladro hace mucho ruido.
+le crochet	Le crochet est tombé.		Se cayó el gancho.
+le tuyau d'arrosage	Il y a un trou dans le tuyau d'arrosage.		Hay un agujero en la manguera.
+la cheminée	Il faut nettoyer la cheminée.		Hay que limpiar la chimenea.
+l'escalator	Prenez l'escalator.		Tome la escalera mecánica.
+les mots croisés	Ces mots croisés sont difficiles.		Este crucigrama es difícil.
+la planche à roulettes	Je veux une nouvelle planche à roulettes.		Quiero un monopatín nuevo.
+la bille	La bille bleue est à moi.		La canica azul es mía.
+la répétition	La dernière répétition s'est bien passée.		El último ensayo salió bien.
+la prairie	La prairie est pleine de fleurs.		La pradera está llena de flores.
+le marais	Ne traversez pas le marais.		No cruce el pantano.
+le canyon	Une rivière traverse le canyon.		Un río pasa por el cañón.
+la lave	La lave sort du volcan.		Sale lava del volcán.
+le givre	Le givre a fondu.		La escarcha se ha derretido.
+l'oasis	Ce parc est une oasis dans la ville.		Este parque es un oasis en la ciudad.
+l'argot	Je ne comprends pas l'argot des jeunes.		No entiendo la jerga de los jóvenes.
+la citoyenneté	Elle a une double citoyenneté.		Ella tiene doble ciudadanía.
+le locuteur natif	Je veux parler comme un locuteur natif.		Quiero hablar como un hablante nativo.
+le sculpteur	Connaissez-vous ce sculpteur ?		¿Conoce a este escultor?
+le mineur	Le métier de mineur est dangereux.		El trabajo de minero es peligroso.
+le berger	Le berger compte les moutons.		El pastor cuenta las ovejas.
+la religieuse	Ma tante est religieuse.		Mi tía es monja.

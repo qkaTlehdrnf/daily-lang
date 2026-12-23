@@ -11,7 +11,7 @@
   "tones": true,
   "writing": true,
   "hello": "你好",
-  "levels": "HSK 1~4",
+  "levels": "HSK 1~4+",
   "courses": [
     {
       "level": "HSK 1",
@@ -28,13 +28,23 @@
     {
       "level": "HSK 4",
       "file": "hsk4.tsv"
+    },
+    {
+      "level": "HSK 4+ ①",
+      "file": "plus1.tsv"
+    },
+    {
+      "level": "HSK 4+ ②",
+      "file": "plus2.tsv"
     }
   ],
   "sentences": [
     "sentences/hsk1.tsv",
     "sentences/hsk2.tsv",
     "sentences/hsk3.tsv",
-    "sentences/hsk4.tsv"
+    "sentences/hsk4.tsv",
+    "sentences/plus1.tsv",
+    "sentences/plus2.tsv"
   ],
   "extraWords": "../ko-zh/extra.txt",
   "strokes": "../ko-zh/strokes.json",

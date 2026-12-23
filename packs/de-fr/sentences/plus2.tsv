@@ -1,0 +1,563 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+la capitale	Je veux vivre dans la capitale.		Ich möchte in der Hauptstadt leben.
+la banlieue	La banlieue est calme.		Der Vorort ist ruhig.
+le gratte-ciel	On construit un gratte-ciel ici.		Hier entsteht ein Wolkenkratzer.
+la tour	La tour penche.		Der Turm ist schief.
+la fontaine	J'ai jeté une pièce dans la fontaine.		Ich habe eine Münze in den Brunnen geworfen.
+la ruelle	Le chat s'est enfui dans la ruelle.		Die Katze ist in die Gasse gelaufen.
+le passage piéton	Arrêtez-vous avant le passage piéton.		Halten Sie vor dem Zebrastreifen.
+le piéton	Attention au piéton.		Achtung, ein Fußgänger!
+la librairie	Cette librairie est ouverte tard.		Diese Buchhandlung hat lange offen.
+le fleuriste	Il y a un fleuriste à côté de la gare.		Neben dem Bahnhof ist ein Blumengeschäft.
+le pressing	Où est le pressing ?		Wo ist die Reinigung?
+la vitrine	Je regarde la vitrine.		Ich schaue in das Schaufenster.
+les horaires d'ouverture	Les horaires d'ouverture ont changé.		Die Öffnungszeiten haben sich geändert.
+creuser	Les chiens aiment creuser.		Hunde graben gern.
+verser	Je peux verser le thé ?		Soll ich den Tee gießen?
+déchirer	Ce papier est facile à déchirer.		Dieses Papier kann man leicht zerreißen.
+emballer	Il faut emballer les assiettes.		Wir müssen die Teller einwickeln.
+assembler	C'est facile à assembler.		Das ist leicht zusammenzubauen.
+mesurer	Comment mesurer ça ?		Wie kann man das messen?
+fixer	Où faut-il fixer ça ?		Wo soll ich das befestigen?
+passer l'aspirateur	Peux-tu passer l'aspirateur ?		Kannst du bitte staubsaugen?
+frotter	Il faut frotter la tache fort.		Man muss den Fleck stark reiben.
+détacher	Je peux détacher le chien ?		Kann ich den Hund losbinden?
+empiler	Il ne faut pas empiler les cartons trop haut.		Man soll die Kisten nicht zu hoch stapeln.
+brûler	On ne peut pas brûler les ordures ici.		Hier darf man keinen Müll verbrennen.
+élargir	Peut-on élargir la porte ?		Kann man die Tür verbreitern?
+raccourcir	Je dois raccourcir le texte.		Ich muss den Text kürzen.
+fondre	Le chocolat va fondre au soleil.		Die Schokolade wird in der Sonne schmelzen.
+geler	L'eau peut geler à zéro degré.		Wasser kann bei null Grad gefrieren.
+disparaître	Le problème ne va pas disparaître tout seul.		Das Problem wird nicht von allein verschwinden.
+apparaître	Les étoiles commencent à apparaître.		Die Sterne beginnen zu erscheinen.
+se rétablir	Il faut du temps pour se rétablir.		Es braucht Zeit, sich zu erholen.
+reporter	Je ne veux pas reporter le voyage.		Ich will die Reise nicht verschieben.
+annuler	Puis-je annuler maintenant ?		Kann ich jetzt noch absagen?
+vérifier	Peux-tu vérifier encore une fois ?		Kannst du es noch einmal überprüfen?
+le tournant	Nous sommes à un tournant.		Wir sind an einem Wendepunkt.
+pointu	Le toit est pointu.		Das Dach ist spitz.
+plat	Le monde n'est pas plat.		Die Erde ist nicht flach.
+incliné	Le mur est un peu incliné.		Die Wand ist etwas schräg.
+tordu	Cet arbre est tordu.		Dieser Baum ist krumm.
+transparent	Ce papier est transparent.		Dieses Papier ist durchsichtig.
+glissant	Le chemin enneigé est glissant.		Der verschneite Weg ist rutschig.
+collant	Le riz est trop collant.		Der Reis ist zu klebrig.
+solide	Le pont a l'air solide.		Die Brücke sieht stabil aus.
+fragile	Ce vase est fragile.		Diese Vase ist zerbrechlich.
+dense	Le texte est trop dense.		Der Text ist zu dicht.
+à l'envers	Tu tiens la carte à l'envers.		Du hältst die Karte verkehrt herum.
+le bord	Le bord de la table est coupant.		Der Rand vom Tisch ist scharf.
+le coin	Le chat dort dans le coin.		Die Katze schläft in der Ecke.
+le trou	La souris est entrée dans le trou.		Die Maus ist in das Loch gelaufen.
+l'aube	L'aube est belle.		Die Morgendämmerung ist schön.
+le crépuscule	Le crépuscule est calme.		Die Abenddämmerung ist ruhig.
+le coucher de soleil	Le coucher de soleil est à six heures.		Der Sonnenuntergang ist um sechs.
+après-demain	Après-demain, c'est férié.		Übermorgen ist frei.
+avant-hier	Avant-hier, il a plu.		Vorgestern hat es geregnet.
+la décennie	Beaucoup de choses ont changé en une décennie.		In einem Jahrzehnt hat sich viel verändert.
+l'ère	Une ère est finie.		Ein Zeitalter ist zu Ende.
+la haute saison	C'est cher en haute saison.		In der Hochsaison ist es teuer.
+le Nouvel An	C'est bientôt le Nouvel An.		Bald kommt das neue Jahr.
+l'anniversaire de mariage	Il a oublié l'anniversaire de mariage.		Er hat den Hochzeitstag vergessen.
+la force	Sa force est incroyable.		Seine Kraft ist unglaublich.
+l'équilibre	L'équilibre dans la vie est important.		Das Gleichgewicht im Leben ist wichtig.
+l'harmonie	J'aime l'harmonie des couleurs.		Ich mag die Harmonie der Farben.
+la justice	La justice a gagné.		Die Gerechtigkeit hat gesiegt.
+l'honneur	Il se bat pour l'honneur.		Er kämpft für die Ehre.
+la renommée	Elle ne cherche pas la renommée.		Sie will keinen Ruhm.
+le mystère	Le mystère est résolu.		Das Mysterium ist gelöst.
+le privilège	C'était un privilège du roi.		Das war ein Privileg des Königs.
+la vengeance	Ce film parle de vengeance.		In diesem Film geht es um Rache.
+la violence	Il y a beaucoup de violence dans ce film.		In diesem Film gibt es viel Gewalt.
+la menace	Cette maladie est une grande menace.		Diese Krankheit ist eine große Bedrohung.
+l'absence	Quelqu'un a appelé pendant ton absence.		Jemand hat in deiner Abwesenheit angerufen.
+l'existence	Je crois à l'existence des extraterrestres.		Ich glaube an die Existenz von Außerirdischen.
+la structure	Regardez la structure de la phrase.		Schau dir die Struktur des Satzes an.
+le système	Le système est en panne.		Das System ist ausgefallen.
+le facteur	La météo est aussi un facteur.		Das Wetter ist auch ein Faktor.
+le critère	Quel est le critère ?		Was ist das Kriterium?
+la limite	Il n'y a pas de limite.		Es gibt kein Limit.
+l'exception	Il n'y a aucune exception.		Es gibt keine Ausnahme.
+le rôle	L'argent joue un grand rôle.		Geld spielt eine große Rolle.
+la priorité	La sécurité est la priorité.		Sicherheit hat Priorität.
+l'avantage	La jeunesse est un avantage.		Jugend ist ein Vorteil.
+l'inconvénient	Tout a un inconvénient.		Alles hat einen Nachteil.
+le détail	Elle voit chaque détail.		Sie sieht jedes Detail.
+l'origine	Personne ne connaît son origine.		Niemand kennt den Ursprung.
+le symbole	Que veut dire ce symbole ?		Was bedeutet dieses Symbol?
+la trace	Il est parti sans laisser de trace.		Er ging ohne eine Spur.
+prudemment	Elle conduit prudemment.		Sie fährt vorsichtig.
+exactement	Ça prend exactement une heure.		Es dauert exakt eine Stunde.
+petit à petit	Il va mieux petit à petit.		Es geht ihm allmählich besser.
+en cachette	Nous nous sommes vus en cachette.		Wir haben uns heimlich getroffen.
+franchement	Franchement, ce n'est pas bon.		Ehrlich gesagt schmeckt es nicht.
+heureusement	Heureusement, la pluie s'est arrêtée.		Zum Glück hat der Regen aufgehört.
+malheureusement	Malheureusement, il n'y a plus de billets.		Leider sind die Karten ausverkauft.
+sûrement	Il est sûrement à la maison.		Er ist bestimmt zu Hause.
+principalement	Les clients sont principalement des étudiants.		Die Kunden sind hauptsächlich Studenten.
+en vain	Nous avons dépensé l'argent en vain.		Wir haben das Geld vergeblich ausgegeben.
+à voix haute	Il pense à voix haute.		Er denkt laut.
+en personne	Je veux le dire en personne.		Ich will es persönlich sagen.
+de toute façon	De toute façon, c'est trop tard.		Es ist jedenfalls zu spät.
+le hall	Le hall est grand.		Die Lobby ist groß.
+la réception	La réception est ouverte 24 heures sur 24.		Die Rezeption ist rund um die Uhr offen.
+la chambre double	Combien coûte la chambre double ?		Was kostet das Doppelzimmer?
+le belvédère	Le belvédère est gratuit.		Die Aussichtsplattform ist kostenlos.
+l'agence de voyages	L'agence de voyages est fermée.		Das Reisebüro ist geschlossen.
+le prix d'entrée	Le prix d'entrée a encore augmenté.		Der Eintrittspreis ist wieder gestiegen.
+le décalage horaire	Le décalage horaire dure quelques jours.		Der Jetlag dauert ein paar Tage.
+la station balnéaire	Nous passons une semaine dans une station balnéaire.		Wir verbringen eine Woche in einem Badeort.
+le bateau de croisière	Je veux prendre un bateau de croisière.		Ich möchte mit einem Kreuzfahrtschiff fahren.
+le temple	Silence dans le temple, s'il vous plaît.		Bitte seien Sie im Tempel leise.
+la cathédrale	La cathédrale est à côté de la place.		Der Dom ist neben dem Platz.
+l'habitant du coin	Chaque habitant du coin mange ici.		Jeder Einheimische isst hier.
+la carte d'identité	J'ai oublié ma carte d'identité à la maison.		Ich habe meinen Personalausweis zu Hause vergessen.
+le certificat	Où puis-je obtenir le certificat ?		Wo bekomme ich die Bescheinigung?
+le formulaire	Le formulaire est là-bas.		Das Formular liegt dort drüben.
+le tampon	Je n'ai pas le tampon.		Ich habe den Stempel nicht.
+le distributeur	Le distributeur est en panne.		Der Geldautomat ist kaputt.
+la carte de crédit	J'ai perdu ma carte de crédit.		Ich habe meine Kreditkarte verloren.
+le numéro de compte	Ce numéro de compte est faux.		Diese Kontonummer ist falsch.
+la facture d'électricité	Cette facture d'électricité est élevée.		Diese Stromrechnung ist hoch.
+la date d'expiration	La date d'expiration est passée.		Das Ablaufdatum ist vorbei.
+la date de naissance	Quelle est votre date de naissance ?		Wie ist Ihr Geburtsdatum?
+la nationalité	Il a une deuxième nationalité.		Er hat eine zweite Staatsangehörigkeit.
+le visa	Mon visa finit demain.		Mein Visum endet morgen.
+la lettre recommandée	Une lettre recommandée est arrivée.		Ein Einschreiben ist gekommen.
+la boîte aux lettres	La clé est dans la boîte aux lettres.		Der Schlüssel ist im Briefkasten.
+le facteur de la poste	Le chien aboie après le facteur de la poste.		Der Hund bellt den Briefträger an.
+la sortie de secours	Ne bloquez pas la sortie de secours.		Blockieren Sie nicht den Notausgang.
+l'extincteur	Sais-tu utiliser un extincteur ?		Kannst du einen Feuerlöscher benutzen?
+le camion de pompiers	Le camion de pompiers est rouge.		Das Feuerwehrauto ist rot.
+l'explosion	J'ai entendu l'explosion.		Ich habe die Explosion gehört.
+la fumée	La fumée me pique les yeux.		Der Rauch brennt in den Augen.
+la flamme	Je regarde la flamme de la bougie.		Ich sehe die Flamme der Kerze an.
+le poison	Le poison du serpent est dangereux.		Das Gift der Schlange ist gefährlich.
+l'enlèvement	Ce livre raconte un enlèvement.		Das Buch erzählt von einer Entführung.
+l'otage	Ils ont sauvé l'otage.		Sie haben die Geisel gerettet.
+les menottes	Les menottes sont trop serrées.		Die Handschellen sind zu eng.
+l'empreinte digitale	J'ouvre mon téléphone avec mon empreinte digitale.		Ich entsperre mein Handy mit dem Fingerabdruck.
+la caméra de surveillance	Il y a une caméra de surveillance ici.		Hier gibt es eine Überwachungskamera.
+le secouriste	Il est secouriste.		Er ist Rettungshelfer.
+les premiers secours	Les premiers secours sauvent des vies.		Erste Hilfe rettet Leben.
+la pommade	Utilisez cette pommade deux fois par jour.		Benutzen Sie diese Salbe zweimal am Tag.
+l'antibiotique	Un antibiotique n'aide pas contre le rhume.		Ein Antibiotikum hilft nicht gegen Erkältung.
+l'antidouleur	J'ai pris un antidouleur.		Ich habe ein Schmerzmittel genommen.
+la vitamine	Je prends une vitamine tous les jours.		Ich nehme jeden Tag ein Vitamin.
+la protéine	Tu dois manger plus de protéine.		Du solltest mehr Eiweiß essen.
+l'éruption cutanée	L'éruption cutanée gratte.		Der Hautausschlag juckt.
+la brûlure	L'eau froide est bonne pour une brûlure.		Kaltes Wasser ist gut bei einer Verbrennung.
+la cicatrice	On voit à peine la cicatrice.		Man sieht die Narbe kaum.
+l'insomnie	Le café est mauvais pour l'insomnie.		Kaffee ist schlecht bei Schlaflosigkeit.
+la dépression	Elle a surmonté sa dépression.		Sie hat ihre Depression überwunden.
+l'addiction	J'ai peut-être une addiction au sucre.		Vielleicht habe ich eine Sucht nach Zucker.
+l'anesthésie	L'anesthésie agit encore.		Die Narkose wirkt noch.
+la seringue	J'ai peur de la seringue.		Ich habe Angst vor der Spritze.
+le pédiatre	Le pédiatre est gentil.		Der Kinderarzt ist nett.
+l'entrée	L'entrée était délicieuse.		Die Vorspeise war lecker.
+le plat principal	Je n'ai pas encore choisi le plat principal.		Ich habe noch kein Hauptgericht gewählt.
+la spécialité	Quelle est votre spécialité ?		Was ist Ihre Spezialität?
+le buffet	Il y a beaucoup de desserts au buffet.		Am Büfett gibt es viele Nachtische.
+l'habitué	Un habitué a le café gratuit.		Ein Stammgast bekommt Kaffee gratis.
+la paille	Sans paille, s'il vous plaît.		Ohne Strohhalm, bitte.
+le cure-dent	Le cure-dent s'est cassé.		Der Zahnstocher ist abgebrochen.
+l'ouvre-bouteille	Je l'ai ouvert sans ouvre-bouteille.		Ich habe es ohne Flaschenöffner aufgemacht.
+la boîte de conserve	Le dîner, c'est une boîte de conserve.		Zum Abendessen gibt es eine Konservendose.
+les restes	Les restes sont dans le frigo.		Die Reste sind im Kühlschrank.
+l'appétit	Une promenade donne de l'appétit.		Ein Spaziergang macht Appetit.
+la bouchée	Il l'a mangé en une bouchée.		Er hat es mit einem Bissen gegessen.
+le fil électrique	Le fil électrique est cassé.		Das Stromkabel ist gerissen.
+la prise de courant	La prise de courant ne marche pas.		Die Steckdose funktioniert nicht.
+la pile	La pile est vide.		Die Batterie ist leer.
+la réparation	La réparation n'était pas chère.		Die Reparatur war nicht teuer.
+la pièce de rechange	Cette pièce de rechange n'existe plus.		Dieses Ersatzteil gibt es nicht mehr.
+le mode d'emploi	Le mode d'emploi est trop long.		Die Gebrauchsanweisung ist zu lang.
+la scie	Cette scie ne coupe pas bien.		Diese Säge schneidet nicht gut.
+la hache	Il a abattu l'arbre avec une hache.		Er hat den Baum mit der Axt gefällt.
+la pelle	Il faut une pelle pour la neige.		Wir brauchen eine Schaufel für den Schnee.
+la peinture murale	J'ai acheté de la peinture murale blanche.		Ich habe weiße Wandfarbe gekauft.
+la fissure	La fissure grandit.		Der Riss wird größer.
+la rouille	Enlève la rouille.		Entferne den Rost.
+la moisissure	Il y a de la moisissure dans la salle de bains.		Im Bad ist Schimmel.
+extraverti	Il est plus extraverti que moi.		Er ist extrovertierter als ich.
+introverti	Ce n'est pas mal d'être introverti.		Es ist nicht schlimm, introvertiert zu sein.
+cultivé	Il a l'air cultivé.		Er wirkt gebildet.
+compétent	C'est un médecin compétent.		Als Arzt ist er kompetent.
+musclé	Il est très musclé.		Er ist sehr muskulös.
+blême	Il était malade et blême.		Er war krank und blass.
+élégant	Il est élégant quand il danse.		Sein Tanz ist elegant.
+gaucher	Mon père est aussi gaucher.		Mein Vater ist auch Linkshänder.
+célibataire	Je suis célibataire et heureux.		Ich bin ledig und glücklich.
+aisé	Un homme aisé a aussi des soucis.		Wer wohlhabend ist, hat auch Sorgen.
+le sans-abri	Le sans-abri a faim.		Der Obdachlose hat Hunger.
+l'expert	Son père est expert en vin.		Ihr Vater ist Experte für Wein.
+le débutant	Ce livre est bien pour un débutant.		Dieses Buch ist gut für einen Anfänger.
+optimiste	Je suis optimiste pour l'avenir.		Ich bin optimistisch für die Zukunft.
+pessimiste	L'expert est pessimiste.		Der Experte ist pessimistisch.
+parfait	Personne n'est parfait.		Niemand ist perfekt.
+terrible	Ce jour était terrible.		Der Tag war schrecklich.
+étonnant	Son récit est étonnant.		Seine Geschichte ist erstaunlich.
+ridicule	Ça a l'air ridicule.		Das klingt lächerlich.
+mystérieux	C'est un homme mystérieux.		Der Mann ist geheimnisvoll.
+typique	C'est typique de lui.		Das ist typisch für ihn.
+unique	Sa voix est unique.		Seine Stimme ist einzigartig.
+ordinaire	C'est un homme ordinaire.		Er ist ganz gewöhnlich.
+urgent	Il y a un appel urgent.		Der Anruf ist dringend.
+chaotique	Le débat était chaotique.		Das Treffen war chaotisch.
+la place libre	Il y a une place libre ici.		Hier ist ein freier Platz.
+essentiel	Mon téléphone m'est essentiel.		Mein Handy ist für mich unentbehrlich.
+éternel	L'amour est éternel.		Die Liebe ist ewig.
+officieux	Le résultat est encore officieux.		Das Ergebnis ist noch inoffiziell.
+le professeur particulier	Je cherche un professeur particulier.		Ich suche einen Nachhilfelehrer.
+l'école de langues	L'école de langues est à côté de la gare.		Die Sprachschule ist neben dem Bahnhof.
+le verbe	Où est le verbe ?		Wo ist das Verb?
+le nom commun	Écrivez un nom commun.		Schreiben Sie ein Substantiv.
+l'adjectif	Ajoutez un adjectif.		Füge ein Adjektiv hinzu.
+le vocabulaire	Elle a un vocabulaire riche.		Sie hat einen großen Wortschatz.
+l'accent	J'aime son accent.		Ich mag ihren Akzent.
+la faute de frappe	Il y a une faute de frappe.		Da ist ein Tippfehler.
+l'encyclopédie	Cette encyclopédie a vingt volumes.		Dieses Lexikon hat zwanzig Bände.
+la dictée	Je déteste la dictée.		Ich hasse das Diktat.
+le sondage	Les résultats du sondage sont là.		Die Ergebnisse der Umfrage sind da.
+le brevet	Ce travail demande un brevet.		Für diese Arbeit braucht man ein Zertifikat.
+hésiter	Pourquoi a-t-il commencé à hésiter ?		Warum fing er an zu zögern?
+décliner	Tu peux décliner poliment.		Du kannst höflich ablehnen.
+abandonner	Je ne veux pas abandonner.		Ich will nicht aufgeben.
+résister	Ils ont essayé de résister.		Sie versuchten zu widerstehen.
+obéir	Tu dois obéir aux règles.		Man muss den Regeln gehorchen.
+la tentation	J'ai cédé à la tentation.		Ich habe der Versuchung nachgegeben.
+la volonté	Il suffit d'avoir de la volonté.		Der Wille reicht.
+l'ambition	L'ambition l'a détruit.		Der Ehrgeiz hat ihn zerstört.
+la résolution	Ma résolution est ferme.		Mein Entschluss steht fest.
+prendre un risque	Je ne veux pas prendre un risque.		Ich will nicht ein Risiko eingehen.
+le yoga	Le yoga est bon pour le dos.		Yoga ist gut für den Rücken.
+la méditation	J'ai fait dix minutes de méditation.		Ich habe zehn Minuten Meditation gemacht.
+le footing	Je suis fatigué après le footing.		Nach dem Joggen bin ich müde.
+le massage	Le massage était super.		Die Massage war toll.
+la respiration	Sa respiration est lente.		Seine Atmung ist langsam.
+le pouls	Le pouls est rapide.		Der Puls ist schnell.
+les calories	Je ne compte pas les calories.		Ich zähle keine Kalorien.
+la posture	Change de posture.		Ändere deine Haltung.
+la sueur	Ça sent la sueur.		Es riecht nach Schweiß.
+ronfler	Sur le côté, tu ne vas pas ronfler.		Auf der Seite wirst du nicht schnarchen.
+bâiller	Je n'arrête pas de bâiller.		Ich muss ständig gähnen.
+la sieste	Une sieste de 30 minutes suffit.		Ein Mittagsschlaf von 30 Minuten reicht.
+l'amitié	Notre amitié est ancienne.		Unsere Freundschaft ist alt.
+le camarade de classe	C'est un ancien camarade de classe.		Er ist ein alter Klassenkamerad.
+le colocataire	Je cherche un nouveau colocataire.		Ich suche einen neuen Mitbewohner.
+la rupture	Après la rupture, il a déménagé.		Nach der Trennung ist er umgezogen.
+la fête de bienvenue	La fête de bienvenue était sympa.		Die Willkommensfeier war schön.
+l'hôte	L'hôte a préparé le repas.		Der Gastgeber hat das Essen vorbereitet.
+la réunion entre amis	Je ne peux pas aller à la réunion entre amis.		Ich kann nicht zum Treffen kommen.
+le rendez-vous arrangé	Comment était le rendez-vous arrangé ?		Wie war das Blind Date?
+l'ordre public	Il faut de l'ordre public.		Wir brauchen Ordnung.
+la ville voisine	J'ai marché jusqu'à la ville voisine.		Ich bin zum Nachbarort gelaufen.
+le travail d'équipe	C'était un beau travail d'équipe !		Das war tolle Teamarbeit!
+le caillou	L'enfant a ramassé un caillou.		Das Kind hat einen Kieselstein aufgehoben.
+la brique	Une brique est tombée !		Ein Ziegel ist heruntergefallen!
+le ciment	Il faut un sac de ciment.		Wir brauchen einen Sack Zement.
+le caoutchouc	Ça sent le caoutchouc.		Es riecht nach Gummi.
+le diamant	Le diamant brille.		Der Diamant funkelt.
+le bijou	Le voleur a volé un bijou.		Der Dieb hat ein Schmuckstück gestohlen.
+le glaçon	Le glaçon a fondu.		Der Eiswürfel ist geschmolzen.
+la goutte d'eau	Il y a une goutte d'eau sur la fenêtre.		Am Fenster ist ein Wassertropfen.
+la mousse	Le savon fait de la mousse.		Die Seife macht Schaum.
+le produit chimique	On a trouvé un produit chimique dans l'eau.		Man hat eine Chemikalie im Wasser gefunden.
+la poudre	Il y a de la poudre blanche.		Da ist weißes Pulver.
+l'étiquette	L'étiquette s'est décollée.		Das Etikett ist abgegangen.
+le quai	J'attends sur le quai.		Ich warte auf dem Bahnsteig.
+le train express	J'ai raté le train express.		Ich habe den Schnellzug verpasst.
+le wagon	Notre wagon est le numéro cinq.		Unser Waggon ist Nummer fünf.
+le chemin de fer	Papi travaillait au chemin de fer.		Opa hat bei der Eisenbahn gearbeitet.
+le contrôleur	Je vais demander au contrôleur.		Ich frage den Schaffner.
+la correspondance	La correspondance est facile.		Der Umstieg ist einfach.
+le casque	Le casque a protégé ma tête.		Der Helm hat meinen Kopf geschützt.
+l'hélicoptère	J'entends un hélicoptère.		Ich höre einen Hubschrauber.
+la dépanneuse	La dépanneuse a pris ma voiture.		Der Abschleppwagen hat mein Auto mitgenommen.
+le raccourci	Prenons le raccourci.		Nehmen wir die Abkürzung.
+la limitation de vitesse	Respectez la limitation de vitesse.		Beachten Sie das Tempolimit.
+le panneau	Que veut dire ce panneau ?		Was bedeutet dieses Straßenschild?
+l'étiquette de prix	Enlevez l'étiquette de prix, s'il vous plaît.		Bitte entfernen Sie das Preisschild.
+le chariot	Le chariot est plein.		Der Einkaufswagen ist voll.
+le bon d'achat	Ce bon d'achat est valable un an.		Dieser Gutschein gilt ein Jahr.
+d'occasion	Ce livre est d'occasion.		Dieses Buch ist gebraucht.
+de mauvaise qualité	Je n'achète rien de mauvaise qualité.		Ich kaufe nichts, was minderwertig ist.
+la commande	Vérifiez ma commande, s'il vous plaît.		Bitte prüfen Sie meine Bestellung.
+le paiement échelonné	Le paiement échelonné coûte plus cher.		Ratenzahlung kostet mehr.
+épuisé	Le modèle rouge est déjà épuisé.		Das rote Modell ist schon ausverkauft.
+le bon de réduction	Le bon de réduction finit aujourd'hui.		Der Rabattcoupon gilt bis heute.
+l'ouverture	L'ouverture est la semaine prochaine.		Die Eröffnung ist nächste Woche.
+la promotion spéciale	Le lait est en promotion spéciale.		Milch ist heute im Sonderangebot.
+l'écosystème	Il faut protéger l'écosystème.		Wir müssen das Ökosystem schützen.
+l'extinction	Il faut empêcher l'extinction.		Wir müssen das Aussterben verhindern.
+le gaz à effet de serre	Les vaches produisent du gaz à effet de serre.		Kühe produzieren Treibhausgas.
+l'énergie solaire	L'énergie solaire est propre.		Die Sonnenenergie ist sauber.
+l'énergie nucléaire	Ils sont contre l'énergie nucléaire.		Sie sind gegen Kernenergie.
+le pôle Nord	Il n'y a pas de manchots au pôle Nord.		Am Nordpol gibt es keine Pinguine.
+le glacier	Nous avons marché sur le glacier.		Wir sind auf dem Gletscher gelaufen.
+l'équateur	Le bateau a passé l'équateur.		Das Schiff hat den Äquator überquert.
+l'atmosphère	L'atmosphère nous protège.		Die Atmosphäre schützt uns.
+la décharge	La décharge sent mauvais.		Die Mülldeponie stinkt.
+la diffusion en direct	Il s'est trompé pendant la diffusion en direct.		Er hat in der Liveübertragung einen Fehler gemacht.
+la conférence de presse	Le président a tenu une conférence de presse.		Der Präsident gab eine Pressekonferenz.
+le rédacteur	Il est rédacteur dans un magazine.		Er ist Redakteur bei einer Zeitschrift.
+le lecteur	L'écrivain pense au lecteur.		Der Autor denkt an den Leser.
+l'affiche	Cette affiche est ancienne.		Dieses Plakat ist alt.
+la brochure	Il y a un plan dans la brochure.		In der Broschüre ist ein Plan.
+le slogan	Il nous faut un nouveau slogan.		Wir brauchen einen neuen Slogan.
+la censure	Ils sont contre la censure.		Sie sind gegen Zensur.
+la célébrité	Elle est une célébrité maintenant.		Sie ist jetzt eine Berühmtheit.
+le scandale	Le ministre est parti à cause du scandale.		Der Minister ging wegen dem Skandal.
+le commentaire	Ce commentaire est impoli.		Dieser Kommentar ist unhöflich.
+le feu d'artifice	Le feu d'artifice était beau.		Das Feuerwerk war schön.
+le carton d'invitation	J'écris un carton d'invitation.		Ich schreibe eine Einladung.
+le défilé	Les enfants adorent le défilé.		Kinder lieben den Umzug.
+le déguisement	J'ai fait le déguisement moi-même.		Ich habe das Kostüm selbst gemacht.
+le masque	Enlevez le masque.		Nehmen Sie die Maske ab.
+le ruban	Coupez le ruban.		Schneiden Sie das Band durch.
+le carnaval	Nous avons dansé au carnaval.		Wir haben beim Karneval getanzt.
+le magicien	Je veux être magicien.		Ich möchte Zauberkünstler werden.
+le tour de magie	Ce tour de magie est difficile.		Dieser Zaubertrick ist schwer.
+la marionnette	Cette marionnette est en bois.		Diese Marionette ist aus Holz.
+le dragon	Je n'ai pas peur du dragon.		Ich habe keine Angst vor dem Drachen.
+la fée	La fée a des ailes.		Die Fee hat Flügel.
+la sorcière	La sorcière a un chat noir.		Die Hexe hat eine schwarze Katze.
+le géant	Le géant dort.		Der Riese schläft.
+le nain	Le nain a trouvé de l'or.		Der Zwerg hat Gold gefunden.
+le monstre	Ce monstre est gentil.		Dieses Monster ist nett.
+le vampire	Le vampire sort la nuit.		Der Vampir kommt nachts heraus.
+la sirène	La sirène vit dans la mer.		Die Meerjungfrau lebt im Meer.
+le bouclier	Ce bouclier est lourd.		Dieser Schild ist schwer.
+le trône	Le trône est vide.		Der Thron ist leer.
+l'angle	Mesurez l'angle.		Messen Sie den Winkel.
+la courbe	Cette courbe est belle.		Diese Kurve ist schön.
+la ligne droite	Ce n'est pas une ligne droite.		Das ist keine gerade Linie.
+le cube	La glace a la forme d'un cube.		Das Eis hat die Form von einem Würfel.
+la fraction	Cette fraction est difficile.		Dieser Bruch ist schwierig.
+l'équation	L'équation est fausse.		Die Gleichung ist falsch.
+la largeur	Connaissez-vous la largeur ?		Kennen Sie die Breite?
+la profondeur	Mesurons la profondeur.		Messen wir die Tiefe.
+la hauteur	J'ai changé la hauteur de l'étagère.		Ich habe die Höhe des Regals geändert.
+le diamètre	Mesurez le diamètre du cercle.		Messen Sie den Durchmesser des Kreises.
+le volume	La glace a un plus grand volume que l'eau.		Eis hat ein größeres Volumen als Wasser.
+la somme	Vérifiez la somme.		Prüfen Sie die Summe.
+le perroquet	Notre perroquet est vert.		Unser Papagei ist grün.
+le cygne	Le cygne a un long cou.		Der Schwan hat einen langen Hals.
+le corbeau	Le corbeau est sur le toit.		Die Krähe ist auf dem Dach.
+le moineau	Le moineau est très petit.		Der Spatz ist sehr klein.
+l'autruche	L'autruche court vite.		Der Strauß läuft schnell.
+le hamster	Le hamster s'est échappé !		Der Hamster ist entkommen!
+le hérisson	Le hérisson dort en hiver.		Der Igel schläft im Winter.
+l'hippopotame	L'hippopotame est dangereux.		Das Nilpferd ist gefährlich.
+le rhinocéros	Le rhinocéros est menacé.		Das Nashorn ist bedroht.
+le kangourou	Le kangourou vit en Australie.		Das Känguru lebt in Australien.
+le gorille	Le gorille mange une banane.		Der Gorilla frisst eine Banane.
+le léopard	Le léopard chasse la nuit.		Der Leopard jagt nachts.
+le biberon	Lave le biberon, s'il te plaît.		Bitte wasch die Babyflasche ab.
+le berceau	J'ai monté le berceau.		Ich habe das Babybett aufgebaut.
+la berceuse	Connais-tu cette berceuse ?		Kennst du dieses Schlaflied?
+le toboggan	Allons sur le toboggan !		Gehen wir auf die Rutsche!
+l'adoption	Ils pensent à l'adoption.		Sie denken über eine Adoption nach.
+la grossesse	Pas d'alcool pendant la grossesse.		Kein Alkohol in der Schwangerschaft.
+la sage-femme	Ma sœur est sage-femme.		Meine Schwester ist Hebamme.
+la garde d'enfants	Mamie s'occupe de la garde d'enfants.		Oma übernimmt die Kinderbetreuung.
+le tout-petit	Un tout-petit a besoin de beaucoup dormir.		Ein Kleinkind braucht viel Schlaf.
+l'agrafeuse	L'agrafeuse est cassée.		Der Hefter ist kaputt.
+le trombone	Le trombone est tombé par terre.		Die Büroklammer ist auf den Boden gefallen.
+le vidéoprojecteur	Le vidéoprojecteur ne marche pas.		Der Beamer funktioniert nicht.
+les heures supplémentaires	Je déteste les heures supplémentaires.		Ich hasse Überstunden.
+le travail posté	Les infirmières font du travail posté.		Krankenschwestern machen Schichtarbeit.
+la démission	J'écris ma lettre de démission.		Ich schreibe meine Kündigung.
+la pension de retraite	La pension de retraite est trop petite.		Die Rente ist zu niedrig.
+le tableau blanc	Effacez le tableau blanc, s'il vous plaît.		Bitte wischen Sie das Whiteboard ab.
+le tableau d'affichage	Il y a des nouvelles sur le tableau d'affichage.		Das Schwarze Brett hat Neuigkeiten.
+le micro	Parlez dans le micro.		Sprechen Sie in das Mikrofon.
+le câble	Ne touchez pas le câble.		Fassen Sie das Kabel nicht an.
+la prise	Cette pièce n'a qu'une prise.		Dieses Zimmer hat nur eine Steckdose.
+la tablette	Je dois charger la tablette.		Ich muss das Tablet laden.
+le drone	J'ai pris des photos avec un drone.		Ich habe mit einer Drohne fotografiert.
+le moteur de recherche	Je l'ai trouvé avec un moteur de recherche.		Ich habe es mit einer Suchmaschine gefunden.
+l'émoji	Que veut dire cet émoji ?		Was bedeutet dieses Emoji?
+l'aspirateur robot	Le chat a peur de l'aspirateur robot.		Die Katze hat Angst vor dem Saugroboter.
+la réalité virtuelle	La réalité virtuelle semble vraie.		Die virtuelle Realität wirkt echt.
+le marin	Papi était marin.		Opa war Matrose.
+la voile	Le vent a déchiré la voile.		Der Wind hat das Segel zerrissen.
+le sous-marin	J'aimerais monter dans un sous-marin.		Ich möchte in einem U-Boot fahren.
+le maître-nageur	Il n'y a pas de maître-nageur aujourd'hui.		Heute ist kein Rettungsschwimmer da.
+le canot de sauvetage	Le canot de sauvetage est à l'arrière du bateau.		Das Rettungsboot ist hinten am Schiff.
+le corail	Ne touchez pas le corail.		Berühren Sie die Koralle nicht.
+la marée	Attention à la marée.		Vorsicht vor der Flut.
+la mouette	J'entends une mouette.		Ich höre eine Möwe.
+le canoë	Le canoë s'est retourné.		Das Kanu ist umgekippt.
+le château de sable	Une vague a détruit le château de sable.		Eine Welle hat die Sandburg zerstört.
+la navigation	La navigation dure dix jours.		Die Seefahrt dauert zehn Tage.
+le beignet	Ce beignet est trop sucré.		Dieser Donut ist zu süß.
+le croissant	Le croissant est encore chaud.		Das Croissant ist noch warm.
+la crème chantilly	J'adore la crème chantilly.		Ich liebe Schlagsahne.
+la citronnade	J'ai fait la citronnade moi-même.		Ich habe die Limonade selbst gemacht.
+la tisane	La tisane est bonne pour la santé.		Kräutertee ist gesund.
+le milk-shake	Le milk-shake est très épais.		Der Milchshake ist sehr dick.
+la crêpe	La crêpe est brûlée.		Der Pfannkuchen ist verbrannt.
+le mixeur	Le mixeur est trop bruyant.		Der Mixer ist zu laut.
+le grille-pain	Il nous faut un nouveau grille-pain.		Wir brauchen einen neuen Toaster.
+le tablier	Le tablier est sale.		Die Schürze ist schmutzig.
+la nappe	Il y a une tache sur la nappe.		Auf der Tischdecke ist ein Fleck.
+croustillant	Je l'aime bien croustillant.		Ich mag es knusprig.
+gras	Ce fromage est gras.		Dieser Käse ist fettig.
+pourri	Ça sent le pourri.		Es riecht verfault.
+juteux	Le steak est juteux.		Das Steak ist saftig.
+coriace	Le vieux pain est coriace.		Altes Brot ist zäh.
+crémeux	Le yaourt est crémeux.		Der Joghurt ist cremig.
+la saveur	Quelle saveur aimez-vous ?		Welches Aroma mögen Sie?
+brûlé	Ça sent le brûlé.		Es riecht angebrannt.
+féliciter	Il faut le féliciter.		Wir müssen ihm gratulieren.
+consoler	Comment la consoler ?		Wie kann ich sie trösten?
+faire des compliments	Le chef n'aime pas faire des compliments.		Der Chef will nicht gern loben.
+ignorer	On ne peut pas ignorer ce problème.		Wir können dieses Problem nicht ignorieren.
+interrompre	Il ne faut pas interrompre.		Bitte nicht unterbrechen.
+taquiner	Il ne faut pas taquiner ses amis.		Man soll Freunde nicht necken.
+menacer	Il ne faut menacer personne.		Man darf niemanden bedrohen.
+trahir	Il ne va jamais nous trahir.		Er würde uns nie verraten.
+tromper	Il est facile de le tromper.		Es ist leicht, ihn zu täuschen.
+absorber	Les plantes doivent absorber de l'eau.		Pflanzen müssen Wasser aufsaugen.
+collectionner	Je veux collectionner des pièces.		Ich möchte Münzen sammeln.
+s'effondrer	Le pont va s'effondrer.		Die Brücke wird einstürzen.
+combiner	Je veux combiner travail et voyage.		Ich möchte Arbeit und Reisen kombinieren.
+exploser	La batterie peut exploser.		Der Akku kann explodieren.
+flotter	Ce bateau peut-il flotter ?		Kann dieses Boot treiben?
+couler	Laissez couler l'eau.		Lassen Sie das Wasser fließen.
+rétrécir	Les vêtements peuvent rétrécir à l'eau chaude.		Kleidung kann in heißem Wasser einlaufen.
+étaler	Je vais étaler la couverture sur l'herbe.		Ich will die Decke auf dem Gras ausbreiten.
+fuir	Le robinet risque de fuir.		Der Wasserhahn könnte undicht sein.
+le parc d'attractions	Le parc d'attractions est plein de monde.		Der Freizeitpark ist voll.
+les montagnes russes	Refaisons les montagnes russes !		Fahren wir noch mal mit der Achterbahn!
+la grande roue	La grande roue tourne lentement.		Das Riesenrad dreht sich langsam.
+l'aquarium	L'aquarium ferme à six heures.		Das Aquarium schließt um sechs.
+le distributeur de boissons	Le distributeur de boissons est en panne.		Der Automat ist kaputt.
+le marché aux puces	Le marché aux puces est le dimanche.		Der Flohmarkt ist am Sonntag.
+le point de vue panoramique	On voit la mer du point de vue panoramique.		Vom Aussichtspunkt sieht man das Meer.
+les jumelles	Prête-moi les jumelles, s'il te plaît.		Leih mir bitte das Fernglas.
+la crème solaire	J'ai oublié la crème solaire.		Ich habe die Sonnencreme vergessen.
+les lunettes de soleil	J'ai perdu mes lunettes de soleil.		Ich habe meine Sonnenbrille verloren.
+le parasol	Le vent a emporté le parasol.		Der Wind hat den Sonnenschirm weggeweht.
+la source chaude	La source chaude d'ici est célèbre.		Die heiße Quelle hier ist berühmt.
+le hamac	Le hamac est entre deux arbres.		Die Hängematte ist zwischen zwei Bäumen.
+la cabine d'essayage	La cabine d'essayage est libre.		Die Umkleidekabine ist frei.
+le psychologue	Le psychologue a écrit un livre.		Der Psychologe hat ein Buch geschrieben.
+le philosophe	C'était un philosophe célèbre.		Er war ein berühmter Philosoph.
+l'historien	Mon oncle est historien.		Mein Onkel ist Historiker.
+le diplomate	Mon mari est diplomate.		Mein Mann ist Diplomat.
+l'agent de sécurité	Appelez l'agent de sécurité.		Rufen Sie den Wachmann.
+le garde du corps	Le garde du corps est très grand.		Der Leibwächter ist sehr groß.
+le serrurier	Le serrurier a ouvert la porte.		Der Schlüsseldienst hat die Tür geöffnet.
+l'opticien	L'opticien a vérifié mes yeux.		Der Optiker hat meine Augen geprüft.
+le traducteur	Il travaille à la maison comme traducteur.		Er arbeitet zu Hause als Übersetzer.
+le présentateur	Le présentateur est très drôle.		Der Moderator ist sehr lustig.
+l'humoriste	Mon frère est humoriste.		Mein Bruder ist Komiker.
+l'inventeur	Qui est l'inventeur du téléphone ?		Wer ist der Erfinder des Telefons?
+l'investisseur	Un investisseur doit connaître les risques.		Ein Investor muss die Risiken kennen.
+flou	Sans lunettes, tout est flou.		Ohne Brille ist alles verschwommen.
+invisible	J'aimerais être invisible.		Ich wäre gern unsichtbar.
+identique	Mon sac est identique à celui-là.		Meine Tasche ist mit der da identisch.
+imperméable	Mon sac est imperméable.		Meine Tasche ist wasserdicht.
+raide	Ce coteau est trop raide.		Dieser Hügel ist zu steil.
+creux	Le mur est creux.		Die Wand ist hohl.
+rouillé	Attention, ce clou est rouillé.		Vorsicht, der Nagel ist rostig.
+poussiéreux	Le grenier est vieux et poussiéreux.		Der Dachboden ist alt und staubig.
+boueux	Mon pantalon est boueux.		Meine Hose ist schlammig.
+élastique	Ce pantalon est élastique.		Diese Hose ist elastisch.
+portatif	Le chargeur est-il portatif ?		Ist das Ladegerät tragbar?
+l'engrais	N'utilisez pas trop d'engrais.		Nehmen Sie nicht zu viel Dünger.
+la grange	La grange a brûlé.		Die Scheune ist abgebrannt.
+la serre	Il fait chaud dans la serre.		Im Gewächshaus ist es warm.
+le vignoble	Ce vignoble est à ma famille.		Dieser Weinberg gehört meiner Familie.
+le verger	Papi est dans le verger.		Opa ist im Obstgarten.
+le pesticide	Ce pesticide est dangereux pour les abeilles.		Dieses Pestizid ist gefährlich für Bienen.
+le bétail	Le bétail est dans le champ.		Das Vieh ist auf dem Feld.
+la ruche	Il y a une ruche dans l'arbre.		Im Baum ist ein Bienenstock.
+le moulin à vent	Le moulin à vent tourne.		Die Windmühle dreht sich.
+la route de campagne	La route de campagne est sombre la nuit.		Die Landstraße ist nachts dunkel.
+l'épouvantail	L'épouvantail porte un chapeau.		Die Vogelscheuche trägt einen Hut.
+la comète	La comète a une longue queue.		Der Komet hat einen langen Schweif.
+l'étoile filante	Je n'ai jamais vu d'étoile filante.		Ich habe noch nie eine Sternschnuppe gesehen.
+le trou noir	Le trou noir est mystérieux.		Das Schwarze Loch ist geheimnisvoll.
+la station spatiale	La station spatiale tourne autour de la Terre.		Die Raumstation fliegt um die Erde.
+le laboratoire	Elle travaille dans un laboratoire.		Sie arbeitet in einem Labor.
+l'aimant	Cet aimant est très fort.		Dieser Magnet ist sehr stark.
+la bactérie	Cette bactérie n'est pas dangereuse.		Diese Bakterie ist nicht gefährlich.
+la formule	Cette formule est simple.		Diese Formel ist einfach.
+l'hydrogène	Cette voiture roule à l'hydrogène.		Dieses Auto fährt mit Wasserstoff.
+le dioxyde de carbone	Nous rejetons du dioxyde de carbone.		Wir atmen Kohlendioxid aus.
+le rond-point	Il y a des fleurs sur le rond-point.		Auf dem Kreisverkehr sind Blumen.
+le lampadaire	Il y a un lampadaire devant la maison.		Vor dem Haus steht eine Straßenlaterne.
+le commissariat	Le commissariat est à côté de la gare.		Die Polizeiwache ist neben dem Bahnhof.
+la caserne de pompiers	La caserne de pompiers est juste là.		Die Feuerwache ist gleich da.
+le cimetière	Il y a un cimetière derrière l'église.		Hinter der Kirche ist ein Friedhof.
+le graffiti	Ce graffiti est de l'art.		Dieses Graffiti ist Kunst.
+le chantier	N'entrez pas sur le chantier.		Betreten Sie die Baustelle nicht.
+siffler	Je veux apprendre à siffler.		Ich will pfeifen lernen.
+applaudir	Tout le monde commence à applaudir.		Alle fangen an zu klatschen.
+enlacer	Je peux enlacer le bébé ?		Darf ich das Baby umarmen?
+prier	On ne peut que prier.		Wir können nur beten.
+marcher sur la pointe des pieds	Elle sait marcher sur la pointe des pieds.		Sie kann schleichen.
+imiter	Peux-tu imiter cette voix ?		Kannst du diese Stimme nachahmen?
+secourir	Ils ont pu secourir tout le monde.		Sie konnten alle retten.
+ambitieux	Le plan est ambitieux.		Der Plan ist ehrgeizig.
+maladroit	Le serveur est maladroit.		Der Kellner ist ungeschickt.
+sociable	Il n'est pas très sociable.		Er ist nicht sehr gesellig.
+rusé	C'est un plan rusé.		Der Plan ist listig.
+naïf	Ne sois pas si naïf !		Sei nicht so naiv!
+sensible	L'enfant est sensible au bruit.		Das Kind ist gegen Lärm empfindlich.
+superstitieux	Je ne suis pas superstitieux.		Ich bin nicht abergläubisch.
+prudent	Soyez prudent en montagne.		Seien Sie in den Bergen vorsichtig.
+en partie	C'est en partie ma faute.		Es ist teilweise meine Schuld.
+personnellement	Je le connais personnellement.		Ich kenne ihn persönlich.
+temporairement	Je vis temporairement chez mon frère.		Ich wohne vorübergehend bei meinem Bruder.
+en secret	Ils se sont mariés en secret.		Sie haben heimlich geheiratet.
+littéralement	Qu'est-ce que ça veut dire littéralement ?		Was heißt das buchstäblich?
+à l'avance	J'ai acheté les billets à l'avance.		Ich habe die Karten im Voraus gekauft.
+pendant ce temps	Pendant ce temps, asseyez-vous ici.		Setzen Sie sich unterdessen hierhin.
+d'une manière ou d'une autre	Je dois rentrer d'une manière ou d'une autre.		Ich muss irgendwie nach Hause.
+la tache de rousseur	C'est une tache de rousseur, pas un grain de beauté.		Das ist eine Sommersprosse, kein Muttermal.
+le cil	Tu as un cil sur la joue.		Du hast eine Wimper auf der Wange.
+la colonne vertébrale	Le médecin a examiné ma colonne vertébrale.		Der Arzt hat meine Wirbelsäule untersucht.
+le crâne	J'ai vu un crâne au musée.		Im Museum war ein Schädel.
+le poing	Il a tapé du poing sur la porte.		Er schlug mit der Faust an die Tür.
+la paume	Ma paume me démange.		Meine Handfläche juckt.
+l'orteil	Mon orteil sort de la chaussette.		Mein Zeh guckt aus der Socke.
+le talon	La chaussure frotte mon talon.		Der Schuh reibt an der Ferse.
+le vaisseau sanguin	Ce vaisseau sanguin est très étroit.		Dieses Blutgefäß ist sehr eng.
+la narine	Cette narine est plus grande.		Dieses Nasenloch ist größer.
+le hoquet	Mon hoquet ne s'arrête pas.		Mein Schluckauf hört nicht auf.
+l'asthme	Il me faut un médicament pour l'asthme.		Ich brauche ein Medikament gegen Asthma.
+la migraine	Une pièce sombre aide contre la migraine.		Ein dunkles Zimmer hilft bei Migräne.
+le coup de soleil	Le coup de soleil fait mal.		Der Sonnenbrand tut weh.
+la béquille	Donnez-moi la béquille, s'il vous plaît.		Geben Sie mir bitte die Krücke.
+le brancard	Le patient est sur le brancard.		Der Patient liegt auf der Trage.
+le sirop	Le sirop est trop sucré.		Der Sirup ist zu süß.
+le coupe-ongles	Le coupe-ongles est dans le tiroir.		Der Nagelknipser ist in der Schublade.
+la moustiquaire	Il y a un trou dans la moustiquaire.		Im Moskitonetz ist ein Loch.
+l'alibi	Son alibi est faux.		Ihr Alibi ist falsch.
+la rançon	La famille a payé la rançon.		Die Familie hat das Lösegeld bezahlt.
+la perceuse	La perceuse est très bruyante.		Die Bohrmaschine ist sehr laut.
+le crochet	Le crochet est tombé.		Der Haken ist abgefallen.
+le tuyau d'arrosage	Il y a un trou dans le tuyau d'arrosage.		Im Schlauch ist ein Loch.
+la cheminée	Il faut nettoyer la cheminée.		Wir müssen den Schornstein reinigen.
+l'escalator	Prenez l'escalator.		Nehmen Sie die Rolltreppe.
+les mots croisés	Ces mots croisés sont difficiles.		Dieses Kreuzworträtsel ist schwer.
+la planche à roulettes	Je veux une nouvelle planche à roulettes.		Ich möchte ein neues Skateboard.
+la bille	La bille bleue est à moi.		Die blaue Murmel gehört mir.
+la répétition	La dernière répétition s'est bien passée.		Die letzte Probe lief gut.
+la prairie	La prairie est pleine de fleurs.		Die Wiese ist voller Blumen.
+le marais	Ne traversez pas le marais.		Gehen Sie nicht durch den Sumpf.
+le canyon	Une rivière traverse le canyon.		Ein Fluss fließt durch die Schlucht.
+la lave	La lave sort du volcan.		Aus dem Vulkan kommt Lava.
+le givre	Le givre a fondu.		Der Reif ist geschmolzen.
+l'oasis	Ce parc est une oasis dans la ville.		Dieser Park ist eine Oase in der Stadt.
+l'argot	Je ne comprends pas l'argot des jeunes.		Ich verstehe den Slang der Jugend nicht.
+la citoyenneté	Elle a une double citoyenneté.		Sie hat die doppelte Staatsbürgerschaft.
+le locuteur natif	Je veux parler comme un locuteur natif.		Ich möchte wie ein Muttersprachler sprechen.
+le sculpteur	Connaissez-vous ce sculpteur ?		Kennen Sie diesen Bildhauer?
+le mineur	Le métier de mineur est dangereux.		Ein Bergarbeiter lebt gefährlich.
+le berger	Le berger compte les moutons.		Der Hirte zählt die Schafe.
+la religieuse	Ma tante est religieuse.		Meine Tante ist Nonne.
