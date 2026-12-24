@@ -1,0 +1,166 @@
+# A1 · 英语 (zh) — scripts/build-pairs.mjs 가 packs/ko-en/a1.tsv + trans/en/zh/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 初次问候 👋
+hello	/həˈloʊ/	你好	Hello, my name is Mina.		你好，我叫美娜。
+goodbye	/ɡʊdˈbaɪ/	再见	Goodbye, see you tomorrow.		再见，明天见。
+thank you	/ˈθæŋk juː/	谢谢	Thank you for the coffee.		谢谢你的咖啡。
+sorry	/ˈsɑːri/	对不起；抱歉	I am sorry, I am late.		对不起，我迟到了。
+yes	/jɛs/	是；对	Yes, I am a student.		是的，我是学生。
+no	/noʊ/	不；没有	No, I am not hungry.		不，我不饿。
+please	/pliːz/	请	Water, please.		请给我水。
+good morning	/ɡʊd ˈmɔːrnɪŋ/	早上好	Good morning, Mom!		早上好，妈妈！
+good night	/ɡʊd ˈnaɪt/	晚安	Good night, sleep well.		晚安，好好睡。
+nice to meet you	/naɪs tə ˈmiːt juː/	很高兴认识你	Nice to meet you, Tom.		很高兴认识你，汤姆。
+## 我和你 🙋
+I	/aɪ/	我	I am Korean.		我是韩国人。
+you	/juː/	你；您	Are you a teacher?		你是老师吗？
+he	/hiː/	他	He is my friend.		他是我朋友。
+she	/ʃiː/	她	She is very kind.		她很善良。
+we	/wiː/	我们	We are students.		我们是学生。
+they	/ðeɪ/	他们	They live in Seoul.		他们住在首尔。
+name	/neɪm/	名字	What is your name?		你叫什么名字？
+person	/ˈpɜːrsən/	人	He is a good person.		他是个好人。
+friend	/frɛnd/	朋友	She is my best friend.		她是我最好的朋友。
+be	/biː/	是；在	I want to be a doctor.		我想当医生。
+## 数字 🔢
+one	/wʌn/	一	I have one brother.		我有一个兄弟。
+two	/tuː/	二；两	Two coffees, please.		请给我两杯咖啡。
+three	/θriː/	三	I have three books.		我有三本书。
+four	/fɔːr/	四	We are a family of four.		我们家有四口人。
+five	/faɪv/	五	It is five o'clock.		现在五点。
+six	/sɪks/	六	I get up at six.		我六点起床。
+seven	/ˈsɛvən/	七	A week has seven days.		一个星期有七天。
+eight	/eɪt/	八	School starts at eight.		学校八点开始上课。
+nine	/naɪn/	九	My sister is nine.		我妹妹九岁。
+ten	/tɛn/	十	It costs ten dollars.		这个要十美元。
+## 家人 👨‍👩‍👧
+family	/ˈfæməli/	家人；家庭	I love my family.		我爱我的家。
+father	/ˈfɑːðər/	父亲；爸爸	My father is a teacher.		我爸爸是老师。
+mother	/ˈmʌðər/	母亲；妈妈	My mother cooks well.		我妈妈做饭很好吃。
+brother	/ˈbrʌðər/	兄弟（哥哥、弟弟）	My brother is tall.		我哥哥个子很高。
+sister	/ˈsɪstər/	姐妹（姐姐、妹妹）	My sister likes music.		我妹妹喜欢音乐。
+son	/sʌn/	儿子	Their son is five.		他们的儿子五岁了。
+daughter	/ˈdɔːtər/	女儿	My daughter is a student.		我女儿是学生。
+child	/tʃaɪld/	孩子	The child is sleeping.		孩子在睡觉。
+husband	/ˈhʌzbənd/	丈夫	Her husband is a doctor.		她丈夫是医生。
+wife	/waɪf/	妻子	My wife works at a bank.		我妻子在银行工作。
+## 食物和饮料 🍚
+water	/ˈwɔːtər/	水	Can I have some water?		能给我一点水吗？
+coffee	/ˈkɔːfi/	咖啡	I drink coffee every morning.		我每天早上喝咖啡。
+tea	/tiː/	茶	Do you want some tea?		你想喝点茶吗？
+bread	/brɛd/	面包	I eat bread for breakfast.		我早餐吃面包。
+rice	/raɪs/	米饭；米	Koreans eat rice every day.		韩国人每天吃米饭。
+meat	/miːt/	肉	I do not eat meat.		我不吃肉。
+fish	/fɪʃ/	鱼	This fish is fresh.		这条鱼很新鲜。
+apple	/ˈæpəl/	苹果	An apple a day is good for you.		一天一个苹果对身体好。
+eat	/iːt/	吃	Let's eat together.		我们一起吃饭吧。
+drink	/drɪŋk/	喝	I want to drink water.		我想喝水。
+## 时间 ⏰
+today	/təˈdeɪ/	今天	Today is Monday.		今天星期一。
+tomorrow	/təˈmɑːroʊ/	明天	See you tomorrow.		咱们明天见。
+yesterday	/ˈjɛstərdeɪ/	昨天	I was busy yesterday.		我昨天很忙。
+now	/naʊ/	现在	I am at home now.		我现在在家。
+day	/deɪ/	天；日子	Have a nice day!		祝你今天愉快！
+week	/wiːk/	周；星期	I go there every week.		我每周都去那里。
+month	/mʌnθ/	月；月份	This month is busy.		这个月很忙。
+year	/jɪr/	年	Happy New Year!		新年快乐！
+morning	/ˈmɔːrnɪŋ/	早上；上午	I study in the morning.		我早上学习。
+evening	/ˈiːvnɪŋ/	傍晚；晚上	What do you do in the evening?		你晚上做什么？
+## 地点 🏙️
+house	/haʊs/	房子；家	This is my house.		这是我的家。
+school	/skuːl/	学校	I go to school by bus.		我坐公交车去学校。
+restaurant	/ˈrɛstərɑːnt/	餐厅；饭馆	This restaurant is good.		这个饭店很好。
+station	/ˈsteɪʃən/	车站	Where is the station?		车站在哪里？
+hospital	/ˈhɑːspɪtəl/	医院	My mother is in the hospital.		我妈妈在医院。
+shop	/ʃɑːp/	商店	The shop opens at nine.		商店九点开门。
+city	/ˈsɪti/	城市	Seoul is a big city.		首尔是个大城市。
+country	/ˈkʌntri/	国家	Korea is a small country.		韩国是个小国家。
+where	/wɛr/	哪里	Where do you live?		你住在哪儿？
+here	/hɪr/	这里	Come here, please.		请过来。
+## 动作 🏃
+go	/ɡoʊ/	去	I go to work at eight.		我八点去上班。
+come	/kʌm/	来	Can you come tomorrow?		你明天能来吗？
+see	/siː/	看见；看	I can see the sea.		我能看见大海。
+hear	/hɪr/	听见；听	Can you hear me?		你听得见我说话吗？
+speak	/spiːk/	说（话）	Do you speak English?		你会说英语吗？
+read	/riːd/	读；看（书）	I read a book every night.		我每天晚上看书。
+write	/raɪt/	写	Please write your name here.		请在这里写下您的名字。
+buy	/baɪ/	买	I want to buy a new phone.		我想买一部新手机。
+do	/duː/	做	What do you do on Sundays?		你星期天做什么？
+want	/wɑːnt/	想要；想	I want some coffee.		我想要点咖啡。
+## 外形和状态 🌈
+big	/bɪɡ/	大的	That is a big dog.		那是一只大狗。
+small	/smɔːl/	小的	I live in a small house.		我住在一个小房子里。
+good	/ɡʊd/	好的	This is a good book.		这是一本好书。
+bad	/bæd/	坏的；不好的	The weather is bad today.		今天天气不好。
+new	/nuː/	新的	I have a new bag.		我有一个新包。
+old	/oʊld/	旧的；年老的	This is an old car.		这是一辆旧车。
+hot	/hɑːt/	热的；烫的	It is hot today.		今天很热。
+cold	/koʊld/	冷的；凉的	The water is cold.		水很凉。
+expensive	/ɪkˈspɛnsɪv/	贵的	This bag is expensive.		这个包很贵。
+cheap	/tʃiːp/	便宜的	The food here is cheap.		这里的饭菜很便宜。
+## 工作和学习 💼
+work	/wɜːrk/	工作	I work at a hospital.		我在医院工作。
+study	/ˈstʌdi/	学习	I study English every day.		我每天学习英语。
+student	/ˈstuːdənt/	学生	I am a student.		我是学生。
+teacher	/ˈtiːtʃər/	老师	Our teacher is kind.		我们的老师很亲切。
+book	/bʊk/	书	This book is interesting.		这本书很有意思。
+pen	/pɛn/	钢笔；笔	Can I use your pen?		我能用一下你的笔吗？
+phone	/foʊn/	电话；手机	My phone is new.		我的手机是新的。
+computer	/kəmˈpjuːtər/	电脑	I work on a computer.		我用电脑工作。
+company	/ˈkʌmpəni/	公司	My company is in Seoul.		我的公司在首尔。
+money	/ˈmʌni/	钱	I do not have money.		我没有钱。
+## 提问和连接 ❓
+what	/wʌt/	什么	What is this?		这是什么？
+who	/huː/	谁	Who is that man?		那个男人是谁？
+when	/wɛn/	什么时候	When is your birthday?		你的生日是什么时候？
+why	/waɪ/	为什么	Why are you sad?		你为什么难过？
+how	/haʊ/	怎么；怎么样	How are you?		你好吗？
+how much	/haʊ ˈmʌtʃ/	多少（钱）	How much is this?		这个多少钱？
+which	/wɪtʃ/	哪个；哪一个	Which one do you want?		你想要哪一个？
+and	/ænd/	和；而且	I like tea and coffee.		我喜欢茶和咖啡。
+but	/bʌt/	但是；可是	It is small but nice.		虽然小，但是很好。
+very	/ˈvɛri/	很；非常	Thank you very much.		非常感谢你。
+## 天气和季节 ☀️
+weather	/ˈwɛðər/	天气	How is the weather?		天气怎么样？
+rain	/reɪn/	雨；下雨	It will rain tomorrow.		明天会下雨。
+snow	/snoʊ/	雪；下雪	I love the snow.		我很喜欢雪。
+sun	/sʌn/	太阳	The sun is hot today.		今天太阳很晒。
+spring	/sprɪŋ/	春天	Flowers come out in spring.		春天开花。
+summer	/ˈsʌmər/	夏天	Summer in Korea is hot.		韩国的夏天很热。
+autumn	/ˈɔːtəm/	秋天	Autumn is my favorite season.		秋天是我最喜欢的季节。
+winter	/ˈwɪntər/	冬天	It snows in winter.		冬天下雪。
+warm	/wɔːrm/	温暖的；暖和的	It is warm today.		今天很暖和。
+wind	/wɪnd/	风	The wind is cold.		风很冷。
+## 交通和旅行 🚌
+car	/kɑːr/	汽车	My father has a red car.		我爸爸有一辆红色的车。
+bus	/bʌs/	公交车	I take the bus to work.		我坐公共汽车上班。
+train	/treɪn/	火车	The train is fast.		火车很快。
+airplane	/ˈɛrpleɪn/	飞机	The airplane is late.		飞机晚点了。
+ticket	/ˈtɪkɪt/	票	I need a ticket.		我需要一张票。
+hotel	/hoʊˈtɛl/	酒店	The hotel is near the station.		酒店离车站很近。
+travel	/ˈtrævəl/	旅行	I want to travel to Japan.		我想去日本旅行。
+left	/lɛft/	左边	Turn left here.		在这里左转。
+right	/raɪt/	右边	The bank is on the right.		银行在右边。
+far	/fɑːr/	远的	Is the airport far?		机场远吗？
+## 身体和健康 💪
+head	/hɛd/	头	My head hurts.		我头疼。
+eye	/aɪ/	眼睛	She has big eyes.		她有一双大眼睛。
+hand	/hænd/	手	Wash your hands.		洗洗手。
+foot	/fʊt/	脚	My foot hurts.		我脚疼。
+sick	/sɪk/	生病的	I am sick today.		我今天病了。
+doctor	/ˈdɑːktər/	医生	You need to see a doctor.		你需要去看医生。
+medicine	/ˈmɛdɪsən/	药	Take this medicine after lunch.		午饭后吃这个药。
+tired	/taɪərd/	累的	I am very tired.		我很累。
+sleep	/sliːp/	睡觉	I sleep at eleven.		我十一点睡觉。
+healthy	/ˈhɛlθi/	健康的	My grandmother is healthy.		我奶奶很健康。
+## 爱好和日常 🎵
+like	/laɪk/	喜欢	I like music.		我喜欢音乐。
+music	/ˈmjuːzɪk/	音乐	I listen to music on the bus.		我在公交车上听音乐。
+movie	/ˈmuːvi/	电影	Let's watch a movie tonight.		我们今晚看电影吧。
+sport	/spɔːrt/	运动	My favorite sport is soccer.		我最喜欢的运动是足球。
+play	/pleɪ/	玩；踢（球）；演奏	The children play in the park.		孩子们在公园里玩。
+weekend	/ˈwiːkɛnd/	周末	What are you doing this weekend?		你这个周末做什么？
+together	/təˈɡɛðər/	一起	Let's go together.		我们一起去吧。
+love	/lʌv/	爱	I love you.		我爱你。
+happy	/ˈhæpi/	幸福的；高兴的	I am happy today.		我今天很高兴。
+every day	/ˈɛvri deɪ/	每天	I walk every day.		我每天都散步。

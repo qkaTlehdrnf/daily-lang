@@ -1,0 +1,55 @@
+{
+  "id": "zh-de",
+  "from": "zh",
+  "to": "de",
+  "order": 5,
+  "name": "德语",
+  "nativeName": "Deutsch",
+  "flag": "🇩🇪",
+  "speechLang": "de-DE",
+  "script": "latin",
+  "hello": "Hallo",
+  "levels": "A1~B2+",
+  "articles": [
+    "der",
+    "die",
+    "das",
+    "ein",
+    "eine"
+  ],
+  "courses": [
+    {
+      "level": "A1",
+      "file": "a1.tsv"
+    },
+    {
+      "level": "A2",
+      "file": "a2.tsv"
+    },
+    {
+      "level": "B1",
+      "file": "b1.tsv"
+    },
+    {
+      "level": "B2",
+      "file": "b2.tsv"
+    },
+    {
+      "level": "B2+ ①",
+      "file": "plus1.tsv"
+    },
+    {
+      "level": "B2+ ②",
+      "file": "plus2.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/a1.tsv",
+    "sentences/a2.tsv",
+    "sentences/b1.tsv",
+    "sentences/b2.tsv",
+    "sentences/plus1.tsv",
+    "sentences/plus2.tsv"
+  ],
+  "generated": true
+}

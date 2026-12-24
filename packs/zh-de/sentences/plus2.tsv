@@ -1,0 +1,563 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+die Hauptstadt	Ich möchte in der Hauptstadt leben.		我想住在首都。
+der Vorort	Der Vorort ist ruhig.		郊区很安静。
+der Wolkenkratzer	Hier entsteht ein Wolkenkratzer.		这里要建摩天大楼。
+der Turm	Der Turm ist schief.		这座塔是歪的。
+der Brunnen	Ich habe eine Münze in den Brunnen geworfen.		我往喷泉里扔了一枚硬币。
+die Gasse	Die Katze ist in die Gasse gelaufen.		猫跑进了胡同。
+der Zebrastreifen	Halten Sie vor dem Zebrastreifen.		请在人行横道前停车。
+der Fußgänger	Achtung, ein Fußgänger!		请注意行人。
+die Buchhandlung	Diese Buchhandlung hat lange offen.		这家书店开到很晚。
+das Blumengeschäft	Neben dem Bahnhof ist ein Blumengeschäft.		车站旁边有花店。
+die Reinigung	Wo ist die Reinigung?		洗衣店在哪儿？
+das Schaufenster	Ich schaue in das Schaufenster.		我在看橱窗。
+die Öffnungszeiten	Die Öffnungszeiten haben sich geändert.		营业时间改了。
+graben	Hunde graben gern.		狗喜欢挖土。
+gießen	Soll ich den Tee gießen?		我给您倒茶吧？
+zerreißen	Dieses Papier kann man leicht zerreißen.		这种纸很容易撕。
+einwickeln	Wir müssen die Teller einwickeln.		盘子要包装好。
+zusammenbauen	Das ist leicht zusammenzubauen.		这个很容易组装。
+messen	Wie kann man das messen?		这个怎么测量？
+befestigen	Wo soll ich das befestigen?		这个固定在哪儿？
+staubsaugen	Kannst du bitte staubsaugen?		你能吸尘吗？
+reiben	Man muss den Fleck stark reiben.		污点要用力搓。
+losbinden	Kann ich den Hund losbinden?		可以解开狗绳吗？
+stapeln	Man soll die Kisten nicht zu hoch stapeln.		箱子不要堆太高。
+verbrennen	Hier darf man keinen Müll verbrennen.		这里不能烧垃圾。
+austauschen	Können Sie die Reifen austauschen?		你能更换轮胎吗？
+verbreitern	Kann man die Tür verbreitern?		能把门拓宽吗？
+kürzen	Ich muss den Text kürzen.		我得缩短这篇文章。
+schmelzen	Die Schokolade wird in der Sonne schmelzen.		巧克力在太阳下会融化。
+gefrieren	Wasser kann bei null Grad gefrieren.		水在零度结冰。
+verschwinden	Das Problem wird nicht von allein verschwinden.		问题不会自己消失。
+erscheinen	Die Sterne beginnen zu erscheinen.		星星开始露面了。
+sich erholen	Es braucht Zeit, sich zu erholen.		恢复需要时间。
+verschieben	Ich will die Reise nicht verschieben.		我不想把旅行推后。
+absagen	Kann ich jetzt noch absagen?		现在可以取消吗？
+überprüfen	Kannst du es noch einmal überprüfen?		你能再核实一下吗？
+der Wendepunkt	Wir sind an einem Wendepunkt.		我们到了转折点。
+spitz	Das Dach ist spitz.		屋顶是尖的。
+flach	Die Erde ist nicht flach.		地球不是平的。
+schräg	Die Wand ist etwas schräg.		墙有点儿斜。
+krumm	Dieser Baum ist krumm.		那棵树长弯了。
+durchsichtig	Dieses Papier ist durchsichtig.		这种纸是透明的。
+rutschig	Der verschneite Weg ist rutschig.		雪后的路很滑。
+klebrig	Der Reis ist zu klebrig.		米饭太黏了。
+stabil	Die Brücke sieht stabil aus.		这座桥看起来很结实。
+zerbrechlich	Diese Vase ist zerbrechlich.		这个花瓶易碎。
+dicht	Der Text ist zu dicht.		字写得太密了。
+verkehrt herum	Du hältst die Karte verkehrt herum.		你把地图拿颠倒了。
+der Rand	Der Rand vom Tisch ist scharf.		桌子的边缘很锋利。
+die Ecke	Die Katze schläft in der Ecke.		猫在角落里睡觉。
+das Loch	Die Maus ist in das Loch gelaufen.		老鼠钻进了洞里。
+die Morgendämmerung	Die Morgendämmerung ist schön.		黎明很美。
+die Abenddämmerung	Die Abenddämmerung ist ruhig.		黄昏很安静。
+der Sonnenuntergang	Der Sonnenuntergang ist um sechs.		日落是六点。
+übermorgen	Übermorgen ist frei.		后天休息。
+vorgestern	Vorgestern hat es geregnet.		前天下雨了。
+das Jahrzehnt	In einem Jahrzehnt hat sich viel verändert.		十年来变化很大。
+das Zeitalter	Ein Zeitalter ist zu Ende.		一个时代结束了。
+die Hochsaison	In der Hochsaison ist es teuer.		旺季很贵。
+das neue Jahr	Bald kommt das neue Jahr.		新年快到了。
+der Hochzeitstag	Er hat den Hochzeitstag vergessen.		他忘了结婚纪念日。
+die Kraft	Seine Kraft ist unglaublich.		他的力量很大。
+das Gleichgewicht	Das Gleichgewicht im Leben ist wichtig.		工作和生活的平衡很重要。
+die Harmonie	Ich mag die Harmonie der Farben.		颜色很和谐。
+die Gerechtigkeit	Die Gerechtigkeit hat gesiegt.		正义胜利了。
+die Ehre	Er kämpft für die Ehre.		他为荣誉而战。
+der Ruhm	Sie will keinen Ruhm.		她不想要名声。
+das Mysterium	Das Mysterium ist gelöst.		谜解开了。
+das Privileg	Das war ein Privileg des Königs.		那是国王的特权。
+die Rache	In diesem Film geht es um Rache.		这部电影讲的是报仇。
+die Gewalt	In diesem Film gibt es viel Gewalt.		这部电影有很多暴力。
+die Bedrohung	Diese Krankheit ist eine große Bedrohung.		这种病是很大的威胁。
+die Abwesenheit	Jemand hat in deiner Abwesenheit angerufen.		你缺席的时候有人来电话。
+die Existenz	Ich glaube an die Existenz von Außerirdischen.		我相信外星人的存在。
+die Struktur	Schau dir die Struktur des Satzes an.		请看句子的结构。
+das System	Das System ist ausgefallen.		系统停了。
+der Faktor	Das Wetter ist auch ein Faktor.		天气也是一个因素。
+das Kriterium	Was ist das Kriterium?		准则是什么？
+das Limit	Es gibt kein Limit.		没有极限。
+die Ausnahme	Es gibt keine Ausnahme.		没有例外。
+die Rolle	Geld spielt eine große Rolle.		钱扮演很重要的角色。
+die Priorität	Sicherheit hat Priorität.		安全优先。
+der Vorteil	Jugend ist ein Vorteil.		年轻是优势。
+der Nachteil	Alles hat einen Nachteil.		什么都有劣势。
+das Detail	Sie sieht jedes Detail.		她注意每个细节。
+der Ursprung	Niemand kennt den Ursprung.		没人知道它的来源。
+das Symbol	Was bedeutet dieses Symbol?		这个象征是什么意思？
+die Spur	Er ging ohne eine Spur.		他没留下痕迹就走了。
+vorsichtig	Sie fährt vorsichtig.		她小心翼翼地开车。
+exakt	Es dauert exakt eine Stunde.		恰好要一个小时。
+allmählich	Es geht ihm allmählich besser.		他越来越好了。
+heimlich	Wir haben uns heimlich getroffen.		我们偷偷见面。
+ehrlich gesagt	Ehrlich gesagt schmeckt es nicht.		说实话，不好吃。
+zum Glück	Zum Glück hat der Regen aufgehört.		幸好雨停了。
+leider	Leider sind die Karten ausverkauft.		很不幸，票卖完了。
+bestimmt	Er ist bestimmt zu Hause.		他必定在家。
+hauptsächlich	Die Kunden sind hauptsächlich Studenten.		客人大多是学生。
+vergeblich	Wir haben das Geld vergeblich ausgegeben.		钱白白花了。
+persönlich	Ich will es persönlich sagen.		我想亲自说。
+jedenfalls	Es ist jedenfalls zu spät.		反正太晚了。
+die Lobby	Die Lobby ist groß.		大厅很宽敞。
+die Rezeption	Die Rezeption ist rund um die Uhr offen.		前台二十四小时有人。
+das Doppelzimmer	Was kostet das Doppelzimmer?		双人间多少钱？
+die Aussichtsplattform	Die Aussichtsplattform ist kostenlos.		观景台免费。
+das Reisebüro	Das Reisebüro ist geschlossen.		旅行社关门了。
+der Eintrittspreis	Der Eintrittspreis ist wieder gestiegen.		门票又涨价了。
+der Jetlag	Der Jetlag dauert ein paar Tage.		时差要几天才能好。
+der Badeort	Wir verbringen eine Woche in einem Badeort.		我们在度假村住一个星期。
+das Kreuzfahrtschiff	Ich möchte mit einem Kreuzfahrtschiff fahren.		我想坐游船。
+der Tempel	Bitte seien Sie im Tempel leise.		在寺庙里请安静。
+der Dom	Der Dom ist neben dem Platz.		大教堂在广场旁边。
+der Einheimische	Jeder Einheimische isst hier.		当地人在这儿吃饭。
+der Personalausweis	Ich habe meinen Personalausweis zu Hause vergessen.		我把身份证忘在家里了。
+die Bescheinigung	Wo bekomme ich die Bescheinigung?		证书在哪儿领？
+das Formular	Das Formular liegt dort drüben.		申请表在那边。
+der Stempel	Ich habe den Stempel nicht.		我没有印章。
+der Geldautomat	Der Geldautomat ist kaputt.		取款机坏了。
+die Kreditkarte	Ich habe meine Kreditkarte verloren.		我丢了信用卡。
+die Kontonummer	Diese Kontonummer ist falsch.		这个账号不对。
+die Gebühr	Die Gebühr ist zu hoch.		手续费太高了。
+die Stromrechnung	Diese Stromrechnung ist hoch.		这次的电费单很贵。
+das Ablaufdatum	Das Ablaufdatum ist vorbei.		过了到期日。
+das Geburtsdatum	Wie ist Ihr Geburtsdatum?		您的出生日期是？
+die Staatsangehörigkeit	Er hat eine zweite Staatsangehörigkeit.		他有两个国籍。
+das Visum	Mein Visum endet morgen.		我的签证明天到期。
+das Einschreiben	Ein Einschreiben ist gekommen.		来了一封挂号信。
+der Briefkasten	Der Schlüssel ist im Briefkasten.		钥匙在信箱里。
+der Briefträger	Der Hund bellt den Briefträger an.		狗对着邮递员叫。
+der Notausgang	Blockieren Sie nicht den Notausgang.		不要堵住紧急出口。
+der Feuerlöscher	Kannst du einen Feuerlöscher benutzen?		你会用灭火器吗？
+das Feuerwehrauto	Das Feuerwehrauto ist rot.		消防车是红色的。
+die Explosion	Ich habe die Explosion gehört.		我听到了爆炸声。
+der Rauch	Der Rauch brennt in den Augen.		烟熏得我眼睛疼。
+die Flamme	Ich sehe die Flamme der Kerze an.		我看着蜡烛的火焰。
+das Gift	Das Gift der Schlange ist gefährlich.		蛇的毒药很危险。
+die Entführung	Das Buch erzählt von einer Entführung.		这本书讲的是绑架。
+die Geisel	Sie haben die Geisel gerettet.		他们救出了人质。
+die Handschellen	Die Handschellen sind zu eng.		手铐太紧了。
+der Fingerabdruck	Ich entsperre mein Handy mit dem Fingerabdruck.		我用指纹解锁手机。
+die Überwachungskamera	Hier gibt es eine Überwachungskamera.		这里有监控。
+der Rettungshelfer	Er ist Rettungshelfer.		他是救援人员。
+die Erste Hilfe	Erste Hilfe rettet Leben.		急救能救命。
+die Salbe	Benutzen Sie diese Salbe zweimal am Tag.		这个药膏一天用两次。
+das Antibiotikum	Ein Antibiotikum hilft nicht gegen Erkältung.		抗生素对感冒没用。
+das Schmerzmittel	Ich habe ein Schmerzmittel genommen.		我吃了止痛药。
+das Vitamin	Ich nehme jeden Tag ein Vitamin.		我每天吃维生素。
+das Eiweiß	Du solltest mehr Eiweiß essen.		你应该多吃蛋白质。
+der Hautausschlag	Der Hautausschlag juckt.		皮疹很痒。
+der blaue Fleck	Der blaue Fleck ist noch da.		淤青还没消。
+die Verbrennung	Kaltes Wasser ist gut bei einer Verbrennung.		烫伤要用冷水冲。
+die Narbe	Man sieht die Narbe kaum.		伤疤几乎看不见。
+die Schlaflosigkeit	Kaffee ist schlecht bei Schlaflosigkeit.		失眠的人不能喝咖啡。
+die Depression	Sie hat ihre Depression überwunden.		她战胜了抑郁症。
+die Sucht	Vielleicht habe ich eine Sucht nach Zucker.		我好像对糖上瘾了。
+die Narkose	Die Narkose wirkt noch.		麻醉还没过去。
+die Spritze	Ich habe Angst vor der Spritze.		我怕注射器。
+der Kinderarzt	Der Kinderarzt ist nett.		儿科医生很和气。
+die Vorspeise	Die Vorspeise war lecker.		开胃菜很好吃。
+das Hauptgericht	Ich habe noch kein Hauptgericht gewählt.		我还没选主菜。
+die Spezialität	Was ist Ihre Spezialität?		你们的招牌菜是什么？
+das Büfett	Am Büfett gibt es viele Nachtische.		自助餐有很多甜点。
+der Stammgast	Ein Stammgast bekommt Kaffee gratis.		常客喝咖啡免费。
+die Serviette	Die Serviette ist auf den Boden gefallen.		餐巾掉在地上了。
+der Strohhalm	Ohne Strohhalm, bitte.		不要吸管。
+der Zahnstocher	Der Zahnstocher ist abgebrochen.		牙签断了。
+der Flaschenöffner	Ich habe es ohne Flaschenöffner aufgemacht.		没用开瓶器就打开了。
+die Konservendose	Zum Abendessen gibt es eine Konservendose.		晚饭吃罐头。
+die Reste	Die Reste sind im Kühlschrank.		剩菜在冰箱里。
+der Appetit	Ein Spaziergang macht Appetit.		散步能让人胃口好。
+der Bissen	Er hat es mit einem Bissen gegessen.		他一口就吃完了。
+das Stromkabel	Das Stromkabel ist gerissen.		电线断了。
+die Steckdose	Die Steckdose funktioniert nicht.		这个插座没电。
+die Batterie	Die Batterie ist leer.		电池没电了。
+die Reparatur	Die Reparatur war nicht teuer.		修理不贵。
+das Ersatzteil	Dieses Ersatzteil gibt es nicht mehr.		这个零件已经没有了。
+die Gebrauchsanweisung	Die Gebrauchsanweisung ist zu lang.		说明书太长了。
+die Säge	Diese Säge schneidet nicht gut.		这把锯子不快了。
+die Axt	Er hat den Baum mit der Axt gefällt.		他用斧头砍了树。
+die Schaufel	Wir brauchen eine Schaufel für den Schnee.		下雪了，需要铁锹。
+die Wandfarbe	Ich habe weiße Wandfarbe gekauft.		我买了白色的油漆。
+der Riss	Der Riss wird größer.		裂缝越来越大。
+der Rost	Entferne den Rost.		把铁锈擦掉。
+der Schimmel	Im Bad ist Schimmel.		浴室里有霉。
+extrovertiert	Er ist extrovertierter als ich.		他比我外向。
+introvertiert	Es ist nicht schlimm, introvertiert zu sein.		内向不是坏事。
+gebildet	Er wirkt gebildet.		看起来很有教养。
+kompetent	Als Arzt ist er kompetent.		他是个能干的医生。
+muskulös	Er ist sehr muskulös.		他很强壮。
+blass	Er war krank und blass.		他病得脸色苍白。
+elegant	Sein Tanz ist elegant.		他跳舞很优雅。
+der Linkshänder	Mein Vater ist auch Linkshänder.		我爸爸也是左撇子。
+ledig	Ich bin ledig und glücklich.		我单身，很快乐。
+wohlhabend	Wer wohlhabend ist, hat auch Sorgen.		富裕的人也有烦恼。
+der Obdachlose	Der Obdachlose hat Hunger.		那个流浪汉很饿。
+der Experte	Ihr Vater ist Experte für Wein.		她爸爸是葡萄酒专家。
+der Anfänger	Dieses Buch ist gut für einen Anfänger.		这本书适合初学者。
+optimistisch	Ich bin optimistisch für die Zukunft.		我对未来很乐观。
+pessimistisch	Der Experte ist pessimistisch.		专家很悲观。
+perfekt	Niemand ist perfekt.		没有完美的人。
+schrecklich	Der Tag war schrecklich.		今天过得很可怕。
+erstaunlich	Seine Geschichte ist erstaunlich.		他的故事很惊人。
+lächerlich	Das klingt lächerlich.		听起来很滑稽。
+geheimnisvoll	Der Mann ist geheimnisvoll.		他是个神秘的男人。
+typisch	Das ist typisch für ihn.		这是他的典型做法。
+einzigartig	Seine Stimme ist einzigartig.		他的声音很独特。
+gewöhnlich	Er ist ganz gewöhnlich.		他是个平凡的人。
+dringend	Der Anruf ist dringend.		来了一个紧急电话。
+chaotisch	Das Treffen war chaotisch.		会议很混乱。
+der freie Platz	Hier ist ein freier Platz.		这里有一个空位。
+unentbehrlich	Mein Handy ist für mich unentbehrlich.		手机对我来说必不可少。
+ewig	Die Liebe ist ewig.		爱是永恒的。
+inoffiziell	Das Ergebnis ist noch inoffiziell.		结果还是非正式的。
+der Nachhilfelehrer	Ich suche einen Nachhilfelehrer.		我在找家教。
+die Sprachschule	Die Sprachschule ist neben dem Bahnhof.		语言学校在车站旁边。
+das Verb	Wo ist das Verb?		动词在哪儿？
+das Substantiv	Schreiben Sie ein Substantiv.		请写一个名词。
+das Adjektiv	Füge ein Adjektiv hinzu.		请加一个形容词。
+der Wortschatz	Sie hat einen großen Wortschatz.		她的词汇量很大。
+der Akzent	Ich mag ihren Akzent.		我喜欢她的口音。
+der Tippfehler	Da ist ein Tippfehler.		这里有一个错字。
+das Lexikon	Dieses Lexikon hat zwanzig Bände.		这套百科全书有二十本。
+das Diktat	Ich hasse das Diktat.		我不喜欢听写。
+die Umfrage	Die Ergebnisse der Umfrage sind da.		问卷的结果出来了。
+das Zertifikat	Für diese Arbeit braucht man ein Zertifikat.		这个工作需要资格证。
+zögern	Warum fing er an zu zögern?		他为什么开始犹豫？
+aufgeben	Ich will nicht aufgeben.		我不想放弃。
+widerstehen	Sie versuchten zu widerstehen.		他们想抵抗。
+gehorchen	Man muss den Regeln gehorchen.		你必须服从规定。
+die Versuchung	Ich habe der Versuchung nachgegeben.		我没抵住诱惑。
+der Wille	Der Wille reicht.		有意志就行。
+der Ehrgeiz	Der Ehrgeiz hat ihn zerstört.		雄心毁了他。
+der Entschluss	Mein Entschluss steht fest.		我的决心很大。
+ein Risiko eingehen	Ich will nicht ein Risiko eingehen.		我不想冒着风险做。
+das Yoga	Yoga ist gut für den Rücken.		瑜伽对背好。
+die Meditation	Ich habe zehn Minuten Meditation gemacht.		我做了十分钟冥想。
+das Joggen	Nach dem Joggen bin ich müde.		慢跑以后很累。
+die Massage	Die Massage war toll.		按摩很舒服。
+die Atmung	Seine Atmung ist langsam.		他的呼吸很慢。
+der Puls	Der Puls ist schnell.		脉搏很快。
+die Kalorien	Ich zähle keine Kalorien.		我不算卡路里。
+die Haltung	Ändere deine Haltung.		换个姿势吧。
+der Schweiß	Es riecht nach Schweiß.		有汗水的味道。
+schnarchen	Auf der Seite wirst du nicht schnarchen.		侧着睡就不会打呼噜。
+gähnen	Ich muss ständig gähnen.		我不停地打哈欠。
+der Mittagsschlaf	Ein Mittagsschlaf von 30 Minuten reicht.		午睡半个小时就够了。
+die Freundschaft	Unsere Freundschaft ist alt.		我们的友情很长久。
+der Bekannte	Ein Bekannter hat mir eine Arbeit besorgt.		熟人给我介绍了工作。
+der Klassenkamerad	Er ist ein alter Klassenkamerad.		他是我以前的同班同学。
+der Mitbewohner	Ich suche einen neuen Mitbewohner.		我在找新室友。
+die Trennung	Nach der Trennung ist er umgezogen.		分手以后他搬走了。
+die Willkommensfeier	Die Willkommensfeier war schön.		欢迎会很愉快。
+der Gastgeber	Der Gastgeber hat das Essen vorbereitet.		主人准备了饭菜。
+das Blind Date	Wie war das Blind Date?		相亲怎么样？
+die Ordnung	Wir brauchen Ordnung.		我们需要秩序。
+der Nachbarort	Ich bin zum Nachbarort gelaufen.		我走到了邻村。
+die Teamarbeit	Das war tolle Teamarbeit!		团队合作很棒！
+der Kieselstein	Das Kind hat einen Kieselstein aufgehoben.		孩子捡了一个小石头。
+der Ziegel	Ein Ziegel ist heruntergefallen!		掉下来一块砖！
+der Zement	Wir brauchen einen Sack Zement.		我们需要一袋水泥。
+der Gummi	Es riecht nach Gummi.		有橡胶的味道。
+der Diamant	Der Diamant funkelt.		钻石闪闪发光。
+das Schmuckstück	Der Dieb hat ein Schmuckstück gestohlen.		小偷把宝石偷走了。
+der Eiswürfel	Der Eiswürfel ist geschmolzen.		冰化了。
+der Wassertropfen	Am Fenster ist ein Wassertropfen.		窗户上有水滴。
+der Schaum	Die Seife macht Schaum.		肥皂起泡沫。
+die Chemikalie	Man hat eine Chemikalie im Wasser gefunden.		他们在水里发现了化学品。
+das Pulver	Da ist weißes Pulver.		这儿有白色的粉末。
+das Etikett	Das Etikett ist abgegangen.		标签掉了。
+der Bahnsteig	Ich warte auf dem Bahnsteig.		我在站台等你。
+der Schnellzug	Ich habe den Schnellzug verpasst.		我没赶上快车。
+der Waggon	Unser Waggon ist Nummer fünf.		我们在五号车厢。
+die Eisenbahn	Opa hat bei der Eisenbahn gearbeitet.		爷爷以前在铁路工作。
+der Schaffner	Ich frage den Schaffner.		我去问检票员。
+der Umstieg	Der Umstieg ist einfach.		换乘很容易。
+der Helm	Der Helm hat meinen Kopf geschützt.		头盔保护了我的头。
+der Hubschrauber	Ich höre einen Hubschrauber.		我听到直升机的声音。
+der Abschleppwagen	Der Abschleppwagen hat mein Auto mitgenommen.		拖车把我的车拖走了。
+die Abkürzung	Nehmen wir die Abkürzung.		我们走近路吧。
+das Tempolimit	Beachten Sie das Tempolimit.		请遵守限速。
+das Straßenschild	Was bedeutet dieses Straßenschild?		这个路牌是什么意思？
+das Preisschild	Bitte entfernen Sie das Preisschild.		请把价签拿掉。
+der Einkaufswagen	Der Einkaufswagen ist voll.		购物车满了。
+der Gutschein	Dieser Gutschein gilt ein Jahr.		这张购物卡一年有效。
+gebraucht	Dieses Buch ist gebraucht.		这本书是二手的。
+minderwertig	Ich kaufe nichts, was minderwertig ist.		我不买劣质的东西。
+die Bestellung	Bitte prüfen Sie meine Bestellung.		请看一下我的订单。
+die Ratenzahlung	Ratenzahlung kostet mehr.		分期付款更贵。
+ausverkauft	Das rote Modell ist schon ausverkauft.		红色的已经脱销了。
+der Rabattcoupon	Der Rabattcoupon gilt bis heute.		优惠券今天到期。
+die Eröffnung	Die Eröffnung ist nächste Woche.		开业是下个星期。
+das Sonderangebot	Milch ist heute im Sonderangebot.		牛奶是特价商品。
+das Ökosystem	Wir müssen das Ökosystem schützen.		我们要保护生态系统。
+das Aussterben	Wir müssen das Aussterben verhindern.		我们要防止灭绝。
+das Treibhausgas	Kühe produzieren Treibhausgas.		牛会排出温室气体。
+die Sonnenenergie	Die Sonnenenergie ist sauber.		太阳能很干净。
+die Kernenergie	Sie sind gegen Kernenergie.		他们反对核能。
+der Nordpol	Am Nordpol gibt es keine Pinguine.		北极没有企鹅。
+der Gletscher	Wir sind auf dem Gletscher gelaufen.		我们在冰川上走。
+der Äquator	Das Schiff hat den Äquator überquert.		船过了赤道。
+die Atmosphäre	Die Atmosphäre schützt uns.		大气保护我们。
+die Mülldeponie	Die Mülldeponie stinkt.		垃圾场很臭。
+die Liveübertragung	Er hat in der Liveübertragung einen Fehler gemacht.		他在直播里出了错。
+die Pressekonferenz	Der Präsident gab eine Pressekonferenz.		总统开了记者会。
+der Redakteur	Er ist Redakteur bei einer Zeitschrift.		他是杂志编辑。
+der Leser	Der Autor denkt an den Leser.		作家想着读者。
+das Plakat	Dieses Plakat ist alt.		这张海报很旧。
+die Broschüre	In der Broschüre ist ein Plan.		小册子里有地图。
+der Slogan	Wir brauchen einen neuen Slogan.		我们需要新口号。
+die Zensur	Sie sind gegen Zensur.		他们反对审查。
+die Berühmtheit	Sie ist jetzt eine Berühmtheit.		她现在是名人了。
+der Skandal	Der Minister ging wegen dem Skandal.		部长因为丑闻辞职了。
+der Kommentar	Dieser Kommentar ist unhöflich.		这条留言很没礼貌。
+das Feuerwerk	Das Feuerwerk war schön.		烟花很美。
+die Einladung	Ich schreibe eine Einladung.		我在写请柬。
+der Umzug	Kinder lieben den Umzug.		孩子们喜欢看游行。
+das Kostüm	Ich habe das Kostüm selbst gemacht.		戏服是我自己做的。
+die Maske	Nehmen Sie die Maske ab.		请把面具摘下来。
+das Band	Schneiden Sie das Band durch.		请剪断丝带。
+der Jahrestag	Er hat den Jahrestag vergessen.		他忘了纪念日。
+der Karneval	Wir haben beim Karneval getanzt.		我们在狂欢节上跳了舞。
+der Zauberkünstler	Ich möchte Zauberkünstler werden.		我想当魔术师。
+der Zaubertrick	Dieser Zaubertrick ist schwer.		那个魔术很难。
+die Marionette	Diese Marionette ist aus Holz.		这个木偶是用木头做的。
+der Drache	Ich habe keine Angst vor dem Drachen.		我不怕龙。
+die Fee	Die Fee hat Flügel.		仙女有翅膀。
+die Hexe	Die Hexe hat eine schwarze Katze.		女巫有一只黑猫。
+der Riese	Der Riese schläft.		巨人在睡觉。
+der Zwerg	Der Zwerg hat Gold gefunden.		小矮人找到了金子。
+das Monster	Dieses Monster ist nett.		那个怪物很善良。
+der Vampir	Der Vampir kommt nachts heraus.		吸血鬼晚上出来。
+die Meerjungfrau	Die Meerjungfrau lebt im Meer.		美人鱼住在海里。
+der Zauber	Der Zauber endet um Mitternacht.		魔法在午夜消失。
+der Schild	Dieser Schild ist schwer.		这个盾牌很重。
+der Thron	Der Thron ist leer.		王座是空的。
+der Winkel	Messen Sie den Winkel.		请量一下角度。
+die Kurve	Diese Kurve ist schön.		这条曲线很美。
+die gerade Linie	Das ist keine gerade Linie.		这不是直线。
+der Bruch	Dieser Bruch ist schwierig.		这个分数很难。
+die Gleichung	Die Gleichung ist falsch.		方程错了。
+die Breite	Kennen Sie die Breite?		您知道宽度吗？
+die Tiefe	Messen wir die Tiefe.		我们量一下深度吧。
+die Höhe	Ich habe die Höhe des Regals geändert.		我改变了架子的高度。
+der Durchmesser	Messen Sie den Durchmesser des Kreises.		请量圆的直径。
+das Volumen	Eis hat ein größeres Volumen als Wasser.		冰的体积比水大。
+die Summe	Prüfen Sie die Summe.		请检查总和。
+der Papagei	Unser Papagei ist grün.		我们的鹦鹉是绿色的。
+der Schwan	Der Schwan hat einen langen Hals.		天鹅的脖子很长。
+die Krähe	Die Krähe ist auf dem Dach.		乌鸦停在屋顶上。
+der Spatz	Der Spatz ist sehr klein.		麻雀很小。
+der Strauß	Der Strauß läuft schnell.		鸵鸟跑得很快。
+der Hamster	Der Hamster ist entkommen!		仓鼠跑了！
+der Igel	Der Igel schläft im Winter.		刺猬冬天睡觉。
+das Nilpferd	Das Nilpferd ist gefährlich.		河马很危险。
+das Nashorn	Das Nashorn ist bedroht.		犀牛快灭绝了。
+das Känguru	Das Känguru lebt in Australien.		袋鼠生活在澳大利亚。
+der Gorilla	Der Gorilla frisst eine Banane.		大猩猩在吃香蕉。
+der Leopard	Der Leopard jagt nachts.		豹子晚上打猎。
+die Babyflasche	Bitte wasch die Babyflasche ab.		请洗一下奶瓶。
+das Babybett	Ich habe das Babybett aufgebaut.		我组装了婴儿床。
+das Schlaflied	Kennst du dieses Schlaflied?		你知道这首摇篮曲吗？
+die Rutsche	Gehen wir auf die Rutsche!		我们去玩滑梯吧！
+die Adoption	Sie denken über eine Adoption nach.		他们在考虑领养。
+die Schwangerschaft	Kein Alkohol in der Schwangerschaft.		怀孕时不要喝酒。
+die Hebamme	Meine Schwester ist Hebamme.		我姐姐是助产士。
+verwöhnt	Sei nicht so verwöhnt.		别这么任性。
+die Kinderbetreuung	Oma übernimmt die Kinderbetreuung.		孩子由奶奶照料。
+das Kleinkind	Ein Kleinkind braucht viel Schlaf.		幼儿要多睡觉。
+der Hefter	Der Hefter ist kaputt.		订书机坏了。
+die Büroklammer	Die Büroklammer ist auf den Boden gefallen.		回形针掉在地上了。
+der Beamer	Der Beamer funktioniert nicht.		投影仪用不了。
+die Überstunden	Ich hasse Überstunden.		我讨厌加班。
+die Schichtarbeit	Krankenschwestern machen Schichtarbeit.		护士要轮班。
+die Kündigung	Ich schreibe meine Kündigung.		我在写辞职信。
+das Whiteboard	Bitte wischen Sie das Whiteboard ab.		请擦一下白板。
+das Schwarze Brett	Das Schwarze Brett hat Neuigkeiten.		布告栏上有消息。
+das Mikrofon	Sprechen Sie in das Mikrofon.		请对着麦克风说。
+das Kabel	Fassen Sie das Kabel nicht an.		别碰电线。
+das Tablet	Ich muss das Tablet laden.		平板电脑该充电了。
+die Drohne	Ich habe mit einer Drohne fotografiert.		我用无人机拍了照片。
+die Suchmaschine	Ich habe es mit einer Suchmaschine gefunden.		我在搜索引擎上找到了。
+das Emoji	Was bedeutet dieses Emoji?		这个表情符号是什么意思？
+der Saugroboter	Die Katze hat Angst vor dem Saugroboter.		猫怕扫地机器人。
+der Handyempfang	Der Handyempfang ist in den Bergen schlecht.		山上信号很弱。
+die virtuelle Realität	Die virtuelle Realität wirkt echt.		虚拟现实很逼真。
+der Matrose	Opa war Matrose.		爷爷当过水手。
+das Segel	Der Wind hat das Segel zerrissen.		风把帆吹破了。
+das U-Boot	Ich möchte in einem U-Boot fahren.		我想坐一次潜水艇。
+der Rettungsschwimmer	Heute ist kein Rettungsschwimmer da.		今天没有救生员。
+das Rettungsboot	Das Rettungsboot ist hinten am Schiff.		救生艇在船后面。
+die Koralle	Berühren Sie die Koralle nicht.		请不要碰珊瑚。
+die Flut	Vorsicht vor der Flut.		小心潮水。
+die Möwe	Ich höre eine Möwe.		我听到海鸥的叫声。
+das Kanu	Das Kanu ist umgekippt.		独木舟翻了。
+die Sandburg	Eine Welle hat die Sandburg zerstört.		海浪把沙堡冲倒了。
+die Seefahrt	Die Seefahrt dauert zehn Tage.		航行需要十天。
+der Donut	Dieser Donut ist zu süß.		这个甜甜圈太甜了。
+das Croissant	Das Croissant ist noch warm.		羊角面包还是热的。
+die Schlagsahne	Ich liebe Schlagsahne.		我很喜欢鲜奶油。
+die Limonade	Ich habe die Limonade selbst gemacht.		柠檬水是我自己做的。
+der Kräutertee	Kräutertee ist gesund.		花草茶对身体好。
+der Milchshake	Der Milchshake ist sehr dick.		奶昔很浓。
+der Pfannkuchen	Der Pfannkuchen ist verbrannt.		煎饼煎糊了。
+der Backofen	Der Backofen ist noch heiß.		烤箱还很烫。
+der Mixer	Der Mixer ist zu laut.		搅拌机太吵了。
+der Toaster	Wir brauchen einen neuen Toaster.		我们需要一台新烤面包机。
+die Schürze	Die Schürze ist schmutzig.		围裙脏了。
+die Tischdecke	Auf der Tischdecke ist ein Fleck.		桌布上有污渍。
+knusprig	Ich mag es knusprig.		我喜欢酥脆的。
+fettig	Dieser Käse ist fettig.		这种奶酪很油腻。
+fad	Ohne Salz ist es fad.		没有盐就淡而无味。
+verfault	Es riecht verfault.		有一股腐烂的味道。
+saftig	Das Steak ist saftig.		牛排很多汁。
+zäh	Altes Brot ist zäh.		面包放久了，咬不动。
+cremig	Der Joghurt ist cremig.		酸奶很绵密。
+das Aroma	Welches Aroma mögen Sie?		您喜欢什么风味？
+angebrannt	Es riecht angebrannt.		有烧焦的味道。
+gratulieren	Wir müssen ihm gratulieren.		我们应该祝贺他。
+trösten	Wie kann ich sie trösten?		怎么安慰她呢？
+ermutigen	Ich will dich ermutigen.		我想鼓励你。
+loben	Der Chef will nicht gern loben.		老板不喜欢夸奖人。
+ignorieren	Wir können dieses Problem nicht ignorieren.		不能对这个问题不理。
+unterbrechen	Bitte nicht unterbrechen.		请不要打断。
+necken	Man soll Freunde nicht necken.		不要取笑朋友。
+bedrohen	Man darf niemanden bedrohen.		不许威胁任何人。
+verraten	Er würde uns nie verraten.		他绝不会背叛我们。
+täuschen	Es ist leicht, ihn zu täuschen.		欺骗他很容易。
+aufsaugen	Pflanzen müssen Wasser aufsaugen.		植物需要吸收水分。
+sammeln	Ich möchte Münzen sammeln.		我想收集硬币。
+einstürzen	Die Brücke wird einstürzen.		桥好像要倒塌了。
+kombinieren	Ich möchte Arbeit und Reisen kombinieren.		我想把工作和旅行结合起来。
+explodieren	Der Akku kann explodieren.		电池可能会爆炸。
+treiben	Kann dieses Boot treiben?		这条船能漂浮吗？
+fließen	Lassen Sie das Wasser fließen.		让水流动吧。
+einlaufen	Kleidung kann in heißem Wasser einlaufen.		衣服在热水里会缩水。
+ausbreiten	Ich will die Decke auf dem Gras ausbreiten.		我把毯子在草地上展开。
+undicht sein	Der Wasserhahn könnte undicht sein.		水龙头可能会漏水。
+der Freizeitpark	Der Freizeitpark ist voll.		游乐园里人很多。
+die Achterbahn	Fahren wir noch mal mit der Achterbahn!		我们再坐一次过山车吧！
+das Riesenrad	Das Riesenrad dreht sich langsam.		摩天轮慢慢地转。
+das Aquarium	Das Aquarium schließt um sechs.		水族馆六点关门。
+der Automat	Der Automat ist kaputt.		自动售货机坏了。
+der Flohmarkt	Der Flohmarkt ist am Sonntag.		跳蚤市场星期天开。
+der Aussichtspunkt	Vom Aussichtspunkt sieht man das Meer.		从观景台能看到大海。
+das Fernglas	Leih mir bitte das Fernglas.		请借我望远镜。
+die Sonnencreme	Ich habe die Sonnencreme vergessen.		我忘带防晒霜了。
+die Sonnenbrille	Ich habe meine Sonnenbrille verloren.		我把墨镜弄丢了。
+der Sonnenschirm	Der Wind hat den Sonnenschirm weggeweht.		风把遮阳伞吹跑了。
+die heiße Quelle	Die heiße Quelle hier ist berühmt.		这里的温泉很有名。
+die Hängematte	Die Hängematte ist zwischen zwei Bäumen.		吊床挂在两棵树中间。
+die Umkleidekabine	Die Umkleidekabine ist frei.		试衣间空着。
+der Psychologe	Der Psychologe hat ein Buch geschrieben.		那位心理学家写了一本书。
+der Philosoph	Er war ein berühmter Philosoph.		他是一位有名的哲学家。
+der Historiker	Mein Onkel ist Historiker.		我叔叔是历史学家。
+der Diplomat	Mein Mann ist Diplomat.		我丈夫是外交官。
+der Leibwächter	Der Leibwächter ist sehr groß.		保镖个子很高。
+der Schlüsseldienst	Der Schlüsseldienst hat die Tür geöffnet.		锁匠把门打开了。
+der Optiker	Der Optiker hat meine Augen geprüft.		配镜师检查了我的视力。
+der Übersetzer	Er arbeitet zu Hause als Übersetzer.		他是在家工作的翻译家。
+der Moderator	Der Moderator ist sehr lustig.		主持人很幽默。
+der Komiker	Mein Bruder ist Komiker.		我哥哥是喜剧演员。
+der Erfinder	Wer ist der Erfinder des Telefons?		电话的发明家是谁？
+der Investor	Ein Investor muss die Risiken kennen.		投资者应该了解风险。
+verschwommen	Ohne Brille ist alles verschwommen.		不戴眼镜，什么都很模糊。
+unsichtbar	Ich wäre gern unsichtbar.		我想变得让人看不见。
+identisch	Meine Tasche ist mit der da identisch.		我的包跟那个一模一样。
+wasserdicht	Meine Tasche ist wasserdicht.		我的包是防水的。
+steil	Dieser Hügel ist zu steil.		这个山坡太陡了。
+hohl	Die Wand ist hohl.		这面墙是空心的。
+rostig	Vorsicht, der Nagel ist rostig.		小心生锈的钉子。
+staubig	Der Dachboden ist alt und staubig.		阁楼又旧又满是灰尘。
+düster	Dieses Büro ist zu düster.		这个办公室太昏暗了。
+schlammig	Meine Hose ist schlammig.		我的裤子上满是泥。
+elastisch	Diese Hose ist elastisch.		这条裤子有弹性。
+tragbar	Ist das Ladegerät tragbar?		充电器是便携的吗？
+der Dünger	Nehmen Sie nicht zu viel Dünger.		别用太多化肥。
+die Scheune	Die Scheune ist abgebrannt.		谷仓着火了。
+das Gewächshaus	Im Gewächshaus ist es warm.		温室里很暖和。
+der Weinberg	Dieser Weinberg gehört meiner Familie.		这个葡萄园是我们家的。
+der Obstgarten	Opa ist im Obstgarten.		爷爷在果园里。
+das Pestizid	Dieses Pestizid ist gefährlich für Bienen.		这种农药对蜜蜂有害。
+das Vieh	Das Vieh ist auf dem Feld.		家畜在田野里。
+der Bienenstock	Im Baum ist ein Bienenstock.		树上有个蜂窝。
+die Windmühle	Die Windmühle dreht sich.		风车在转动。
+die Landstraße	Die Landstraße ist nachts dunkel.		乡间小路晚上很黑。
+die Vogelscheuche	Die Vogelscheuche trägt einen Hut.		稻草人戴着帽子。
+der Komet	Der Komet hat einen langen Schweif.		彗星有长长的尾巴。
+die Sternschnuppe	Ich habe noch nie eine Sternschnuppe gesehen.		我没见过流星。
+das Schwarze Loch	Das Schwarze Loch ist geheimnisvoll.		黑洞很神秘。
+die Raumstation	Die Raumstation fliegt um die Erde.		空间站绕着地球转。
+der Magnet	Dieser Magnet ist sehr stark.		这块磁铁很强。
+die Bakterie	Diese Bakterie ist nicht gefährlich.		这种细菌不危险。
+die Formel	Diese Formel ist einfach.		这个公式很简单。
+der Wasserstoff	Dieses Auto fährt mit Wasserstoff.		这辆车用氢气。
+das Kohlendioxid	Wir atmen Kohlendioxid aus.		我们呼出二氧化碳。
+der Kreisverkehr	Auf dem Kreisverkehr sind Blumen.		环岛上有花。
+die Straßenlaterne	Vor dem Haus steht eine Straßenlaterne.		房子前面有路灯。
+die Feuerwache	Die Feuerwache ist gleich da.		消防站就在那儿。
+der Friedhof	Hinter der Kirche ist ein Friedhof.		教堂后面有墓地。
+das Graffiti	Dieses Graffiti ist Kunst.		这幅涂鸦是艺术。
+die Baustelle	Betreten Sie die Baustelle nicht.		不要进工地。
+pfeifen	Ich will pfeifen lernen.		我想学吹口哨。
+klatschen	Alle fangen an zu klatschen.		大家开始鼓掌。
+beten	Wir können nur beten.		我们只能祈祷。
+schleichen	Sie kann schleichen.		她会踮着脚走。
+nachahmen	Kannst du diese Stimme nachahmen?		你能模仿那个声音吗？
+ungeschickt	Der Kellner ist ungeschickt.		那个服务员笨手笨脚。
+gesellig	Er ist nicht sehr gesellig.		他不太善于交际。
+listig	Der Plan ist listig.		这个计划很狡猾。
+naiv	Sei nicht so naiv!		别那么天真！
+feige	Ich bin nicht feige.		我不胆小。
+empfindlich	Das Kind ist gegen Lärm empfindlich.		那个孩子对声音很敏感。
+abergläubisch	Ich bin nicht abergläubisch.		我不迷信。
+teilweise	Es ist teilweise meine Schuld.		部分是我的错。
+buchstäblich	Was heißt das buchstäblich?		这在字面上是什么意思？
+im Voraus	Ich habe die Karten im Voraus gekauft.		我事先买了票。
+unterdessen	Setzen Sie sich unterdessen hierhin.		与此同时，请坐在这儿。
+irgendwie	Ich muss irgendwie nach Hause.		不管怎样，我得回家。
+die Sommersprosse	Das ist eine Sommersprosse, kein Muttermal.		这是雀斑，不是痣。
+die Wimper	Du hast eine Wimper auf der Wange.		你脸上有一根睫毛。
+die Rippe	Die gebrochene Rippe tut weh.		断了的肋骨很疼。
+die Wirbelsäule	Der Arzt hat meine Wirbelsäule untersucht.		医生检查了我的脊椎。
+der Schädel	Im Museum war ein Schädel.		我在博物馆看到了一个头骨。
+die Faust	Er schlug mit der Faust an die Tür.		他用拳头敲门。
+die Handfläche	Meine Handfläche juckt.		我手掌很痒。
+der Zeh	Mein Zeh guckt aus der Socke.		脚趾从袜子里露出来了。
+die Ferse	Der Schuh reibt an der Ferse.		鞋子磨脚后跟。
+das Blutgefäß	Dieses Blutgefäß ist sehr eng.		这条血管很窄。
+das Nasenloch	Dieses Nasenloch ist größer.		这个鼻孔更大。
+der Schluckauf	Mein Schluckauf hört nicht auf.		打嗝停不下来。
+das Asthma	Ich brauche ein Medikament gegen Asthma.		我因为哮喘需要吃药。
+die Migräne	Ein dunkles Zimmer hilft bei Migräne.		偏头痛的时候适合待在暗的房间里。
+der Sonnenbrand	Der Sonnenbrand tut weh.		晒伤的地方很疼。
+die Blase	Öffnen Sie die Blase am Fuß nicht.		别弄破脚上的水泡。
+die Krücke	Geben Sie mir bitte die Krücke.		请把拐杖给我。
+die Trage	Der Patient liegt auf der Trage.		病人躺在担架上。
+der Impfstoff	Dieser Impfstoff ist sicher.		这种疫苗很安全。
+der Sirup	Der Sirup ist zu süß.		糖浆太甜了。
+der Nagelknipser	Der Nagelknipser ist in der Schublade.		指甲刀在抽屉里。
+das Moskitonetz	Im Moskitonetz ist ein Loch.		蚊帐上有个洞。
+das Alibi	Ihr Alibi ist falsch.		她的不在场证明是假的。
+das Lösegeld	Die Familie hat das Lösegeld bezahlt.		家人付了赎金。
+die Bohrmaschine	Die Bohrmaschine ist sehr laut.		电钻很吵。
+der Haken	Der Haken ist abgefallen.		钩子掉了。
+der Schlauch	Im Schlauch ist ein Loch.		软管上有个洞。
+der Schornstein	Wir müssen den Schornstein reinigen.		烟囱该打扫了。
+die Rolltreppe	Nehmen Sie die Rolltreppe.		请坐自动扶梯。
+das Kreuzworträtsel	Dieses Kreuzworträtsel ist schwer.		这个填字游戏很难。
+das Skateboard	Ich möchte ein neues Skateboard.		我想要一个新滑板。
+die Murmel	Die blaue Murmel gehört mir.		蓝色的弹珠是我的。
+die Probe	Die letzte Probe lief gut.		最后一次彩排很顺利。
+die Wiese	Die Wiese ist voller Blumen.		草原上开满了花。
+der Sumpf	Gehen Sie nicht durch den Sumpf.		别穿过沼泽。
+die Schlucht	Ein Fluss fließt durch die Schlucht.		河流穿过峡谷。
+die Lava	Aus dem Vulkan kommt Lava.		熔岩从火山里流出来。
+die Oase	Dieser Park ist eine Oase in der Stadt.		这个公园是城市里的绿洲。
+der Slang	Ich verstehe den Slang der Jugend nicht.		我不懂年轻人的俚语。
+die Staatsbürgerschaft	Sie hat die doppelte Staatsbürgerschaft.		她有双重国籍。
+der Muttersprachler	Ich möchte wie ein Muttersprachler sprechen.		我想说得像母语者一样。
+der Bildhauer	Kennen Sie diesen Bildhauer?		您知道这位雕塑家吗？
+der Bergarbeiter	Ein Bergarbeiter lebt gefährlich.		矿工的工作很危险。
+der Hirte	Der Hirte zählt die Schafe.		牧羊人在数羊。
+die Nonne	Meine Tante ist Nonne.		我阿姨是修女。

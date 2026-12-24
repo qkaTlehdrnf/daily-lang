@@ -1,0 +1,43 @@
+{
+  "id": "zh-ja",
+  "from": "zh",
+  "to": "ja",
+  "order": 3,
+  "name": "日语",
+  "nativeName": "日本語",
+  "flag": "🇯🇵",
+  "speechLang": "ja-JP",
+  "script": "kana",
+  "hello": "こんにちは",
+  "levels": "JLPT N5~N3+",
+  "courses": [
+    {
+      "level": "N5",
+      "file": "n5.tsv"
+    },
+    {
+      "level": "N4",
+      "file": "n4.tsv"
+    },
+    {
+      "level": "N3",
+      "file": "n3.tsv"
+    },
+    {
+      "level": "N3+ ①",
+      "file": "plus1.tsv"
+    },
+    {
+      "level": "N3+ ②",
+      "file": "plus2.tsv"
+    }
+  ],
+  "sentences": [
+    "sentences/n5.tsv",
+    "sentences/n4.tsv",
+    "sentences/n3.tsv",
+    "sentences/plus1.tsv",
+    "sentences/plus2.tsv"
+  ],
+  "generated": true
+}

@@ -1,0 +1,377 @@
+# A2 · 英语 (zh) — scripts/build-pairs.mjs 가 packs/ko-en/a2.tsv + trans/en/zh/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 星期 📅
+Monday	/ˈmʌndeɪ/	星期一	I start work on Monday.		我星期一开始上班。
+Tuesday	/ˈtuːzdeɪ/	星期二	I have English class on Tuesday.		我星期二有英语课。
+Wednesday	/ˈwɛnzdeɪ/	星期三	The shop is closed on Wednesday.		商店星期三休息。
+Thursday	/ˈθɜːrzdeɪ/	星期四	We play tennis on Thursday.		我们星期四打网球。
+Friday	/ˈfraɪdeɪ/	星期五	Let's meet on Friday night.		我们星期五晚上见吧。
+Saturday	/ˈsætərdeɪ/	星期六	I clean my room on Saturday.		我星期六打扫房间。
+Sunday	/ˈsʌndeɪ/	星期天	I sleep late on Sunday.		我星期天睡懒觉。
+birthday	/ˈbɜːrθdeɪ/	生日	My birthday is in May.		我的生日在五月。
+date	/deɪt/	日期；约会	What is the date today?		今天几号？
+holiday	/ˈhɑːlədeɪ/	假日；假期	Tomorrow is a holiday.		明天放假。
+## 月份 🗓️
+January	/ˈdʒænjuɛri/	一月	It is cold in January.		一月很冷。
+February	/ˈfɛbruɛri/	二月	February is a short month.		二月是个短月。
+March	/mɑːrtʃ/	三月	School starts in March.		学校三月开学。
+April	/ˈeɪprəl/	四月	Flowers come out in April.		四月开花。
+May	/meɪ/	五月	My birthday is in May.		我的生日在五月。
+June	/dʒuːn/	六月	It rains a lot in June.		六月经常下雨。
+July	/dʒuˈlaɪ/	七月	July is very hot.		七月非常热。
+August	/ˈɔːɡəst/	八月	I take a vacation in August.		我八月休假。
+September	/sɛpˈtɛmbər/	九月	The weather is nice in September.		九月天气很好。
+October	/ɑːkˈtoʊbər/	十月	The leaves turn red in October.		十月树叶变红。
+November	/noʊˈvɛmbər/	十一月	It gets cold in November.		十一月变冷了。
+December	/dɪˈsɛmbər/	十二月	It snows in December.		十二月下雪。
+## 颜色 🎨
+color	/ˈkʌlər/	颜色	What color do you like?		你喜欢什么颜色？
+red	/rɛd/	红色	She has a red bag.		她有一个红色的包。
+blue	/bluː/	蓝色	The sky is blue.		天空是蓝色的。
+yellow	/ˈjɛloʊ/	黄色	The banana is yellow.		香蕉是黄色的。
+green	/ɡriːn/	绿色	The grass is green.		草是绿色的。
+black	/blæk/	黑色	I have a black cat.		我有一只黑猫。
+white	/waɪt/	白色	The snow is white.		雪是白色的。
+brown	/braʊn/	棕色	My dog is brown.		我的狗是棕色的。
+pink	/pɪŋk/	粉红色	The flowers are pink.		这些花是粉红色的。
+gray	/ɡreɪ/	灰色	The sky is gray today.		今天天空灰蒙蒙的。
+## 衣服 👕
+clothes	/kloʊðz/	衣服	I need new clothes.		我需要新衣服。
+shirt	/ʃɜːrt/	衬衫	This shirt is too big.		这件衬衫太大了。
+pants	/pænts/	裤子	These pants are long.		这条裤子很长。
+dress	/drɛs/	连衣裙	She has a long dress.		她有一条长连衣裙。
+skirt	/skɜːrt/	裙子	Her skirt is short.		她的裙子很短。
+shoes	/ʃuːz/	鞋子	Take off your shoes, please.		请脱鞋。
+hat	/hæt/	帽子	He always wears a hat.		他总是戴着帽子。
+coat	/koʊt/	大衣；外套	Wear your coat. It is cold.		穿上大衣吧，天气很冷。
+jacket	/ˈdʒækɪt/	夹克	I left my jacket at school.		我把夹克落在学校了。
+socks	/sɑːks/	袜子	I need clean socks.		我需要干净的袜子。
+## 家里 🏠
+room	/ruːm/	房间	My room is small.		我的房间很小。
+kitchen	/ˈkɪtʃɪn/	厨房	My mother is in the kitchen.		我妈妈在厨房。
+bathroom	/ˈbæθruːm/	洗手间；浴室	Where is the bathroom?		洗手间在哪里？
+bedroom	/ˈbɛdruːm/	卧室	The house has two bedrooms.		这房子有两间卧室。
+door	/dɔːr/	门	Please close the door.		请关门。
+window	/ˈwɪndoʊ/	窗户	Can I open the window?		我可以开窗吗？
+table	/ˈteɪbəl/	桌子	The keys are on the table.		钥匙在桌子上。
+chair	/tʃɛr/	椅子	Please sit on this chair.		请坐这把椅子。
+bed	/bɛd/	床	I go to bed at eleven.		我十一点睡觉。
+sofa	/ˈsoʊfə/	沙发	The cat is sleeping on the sofa.		猫在沙发上睡觉。
+## 水果和蔬菜 🥕
+banana	/bəˈnænə/	香蕉	I eat a banana every morning.		我每天早上吃一根香蕉。
+orange	/ˈɔːrɪndʒ/	橙子；橙色	I want an orange juice.		我想要一杯橙汁。
+grape	/ɡreɪp/	葡萄	These grapes are sweet.		这些葡萄很甜。
+strawberry	/ˈstrɔːbɛri/	草莓	I love strawberry cake.		我很喜欢草莓蛋糕。
+watermelon	/ˈwɔːtərmɛlən/	西瓜	We eat watermelon in summer.		我们夏天吃西瓜。
+tomato	/təˈmeɪtoʊ/	西红柿	I put a tomato in the salad.		我在沙拉里放了西红柿。
+potato	/pəˈteɪtoʊ/	土豆	I like potato soup.		我喜欢土豆汤。
+carrot	/ˈkærət/	胡萝卜	Rabbits eat carrots.		兔子吃胡萝卜。
+onion	/ˈʌnjən/	洋葱	I need one onion.		我需要一个洋葱。
+vegetable	/ˈvɛdʒtəbəl/	蔬菜	Eat your vegetables.		把蔬菜吃了。
+## 吃饭 🍽️
+breakfast	/ˈbrɛkfəst/	早餐	I have breakfast at seven.		我七点吃早餐。
+lunch	/lʌntʃ/	午餐	Let's have lunch together.		我们一起吃午饭吧。
+dinner	/ˈdɪnər/	晚餐	Dinner is at six.		晚餐在六点。
+egg	/ɛɡ/	鸡蛋	I eat two eggs for breakfast.		我早餐吃两个鸡蛋。
+milk	/mɪlk/	牛奶	Children drink milk.		孩子们喝牛奶。
+cheese	/tʃiːz/	奶酪	I like cheese on bread.		我喜欢在面包上放奶酪。
+salt	/sɔːlt/	盐	Can you pass the salt?		能把盐递给我吗？
+sugar	/ˈʃʊɡər/	糖	No sugar, please.		请不要加糖。
+soup	/suːp/	汤	This soup is hot.		这碗汤很烫。
+cake	/keɪk/	蛋糕	We have a birthday cake.		我们有生日蛋糕。
+## 味道和烹饪 🍳
+delicious	/dɪˈlɪʃəs/	好吃的	This pizza is delicious.		这个比萨很好吃。
+sweet	/swiːt/	甜的	This cake is very sweet.		这个蛋糕很甜。
+salty	/ˈsɔːlti/	咸的	The soup is too salty.		汤太咸了。
+spicy	/ˈspaɪsi/	辣的	Korean food is often spicy.		韩国菜常常很辣。
+cook	/kʊk/	做饭；烹饪	I cook dinner every day.		我每天做晚饭。
+hungry	/ˈhʌŋɡri/	饿的	I am very hungry.		我很饿。
+thirsty	/ˈθɜːrsti/	渴的	I am thirsty. I need water.		我渴了，我需要水。
+menu	/ˈmɛnjuː/	菜单	Can I see the menu?		能给我看看菜单吗？
+order	/ˈɔːrdər/	点（菜）；订购	Are you ready to order?		您要点餐了吗？
+taste	/teɪst/	味道；尝	Taste this soup.		尝尝这个汤。
+## 动物 🐶
+dog	/dɔːɡ/	狗	I walk my dog every day.		我每天遛狗。
+cat	/kæt/	猫	My cat sleeps all day.		我的猫整天睡觉。
+bird	/bɜːrd/	鸟	A bird is singing.		一只鸟在唱歌。
+horse	/hɔːrs/	马	The horse runs fast.		马跑得很快。
+cow	/kaʊ/	牛	A cow gives milk.		牛产奶。
+pig	/pɪɡ/	猪	The pig is pink.		猪是粉红色的。
+chicken	/ˈtʃɪkɪn/	鸡；鸡肉	I like fried chicken.		我喜欢炸鸡。
+rabbit	/ˈræbɪt/	兔子	The rabbit is white.		兔子是白色的。
+mouse	/maʊs/	老鼠；鼠标	The cat sees a mouse.		猫看见了老鼠。
+animal	/ˈænɪməl/	动物	What is your favorite animal?		你最喜欢什么动物？
+## 大自然 🌳
+tree	/triː/	树	There is a big tree in the park.		公园里有一棵大树。
+flower	/ˈflaʊər/	花	She gave me a flower.		她送了我一朵花。
+mountain	/ˈmaʊntən/	山	We climb a mountain every month.		我们每个月爬一次山。
+river	/ˈrɪvər/	江；河	A river runs through Seoul.		一条江流过首尔。
+sea	/siː/	大海	I want to swim in the sea.		我想在海里游泳。
+lake	/leɪk/	湖	The lake is very quiet.		湖面很安静。
+sky	/skaɪ/	天空	Look at the sky!		看天空！
+star	/stɑːr/	星星	I can see many stars tonight.		今晚我能看到很多星星。
+moon	/muːn/	月亮	The moon is beautiful tonight.		今晚的月亮很美。
+beach	/biːtʃ/	海滩	Let's go to the beach.		我们去海滩吧。
+## 城市 🏢
+street	/striːt/	街道	I live on this street.		我住在这条街上。
+road	/roʊd/	路；马路	Be careful on the road.		在马路上要小心。
+bridge	/brɪdʒ/	桥	We walk across the bridge.		我们走过这座桥。
+park	/pɑːrk/	公园；停车	Let's walk in the park.		我们在公园散步吧。
+building	/ˈbɪldɪŋ/	大楼；建筑	That building is very tall.		那栋大楼很高。
+market	/ˈmɑːrkɪt/	市场	I buy fruit at the market.		我在市场买水果。
+bank	/bæŋk/	银行	The bank opens at nine.		银行九点开门。
+library	/ˈlaɪbrɛri/	图书馆	I study at the library.		我在图书馆学习。
+museum	/mjuˈziːəm/	博物馆；美术馆	Let's visit the museum.		我们去参观博物馆吧。
+airport	/ˈɛrpɔːrt/	机场	The airport is far from here.		机场离这儿很远。
+## 位置 📍
+near	/nɪr/	在附近；近	My house is near the station.		我家离车站很近。
+under	/ˈʌndər/	在……下面	The cat is under the table.		猫在桌子下面。
+on	/ɑːn/	在……上面	The book is on the desk.		书在桌子上。
+in	/ɪn/	在……里面	The keys are in my bag.		钥匙在我的包里。
+next to	/ˈnɛkst tuː/	在……旁边	The bank is next to the park.		银行在公园旁边。
+behind	/bɪˈhaɪnd/	在……后面	The garden is behind the house.		花园在房子后面。
+in front of	/ɪn ˈfrʌnt əv/	在……前面	Let's meet in front of the station.		我们在车站前面见吧。
+between	/bɪˈtwiːn/	在……之间	The shop is between the bank and the cafe.		商店在银行和咖啡馆之间。
+inside	/ɪnˈsaɪd/	里面	It is warm inside.		里面很暖和。
+outside	/aʊtˈsaɪd/	外面	The children play outside.		孩子们在外面玩。
+## 职业 👩‍⚕️
+job	/dʒɑːb/	工作；职业	I have a new job.		我有了新工作。
+nurse	/nɜːrs/	护士	My sister is a nurse.		我姐姐是护士。
+police officer	/pəˈliːs ˈɔːfɪsər/	警察	The police officer helped me.		警察帮了我。
+chef	/ʃɛf/	厨师	The chef makes great pasta.		这位厨师做的意面很棒。
+driver	/ˈdraɪvər/	司机	The bus driver is friendly.		公交车司机很友好。
+farmer	/ˈfɑːrmər/	农民	The farmer grows rice.		农民种水稻。
+engineer	/ˌɛndʒɪˈnɪr/	工程师	She works as an engineer.		她是一名工程师。
+lawyer	/ˈlɔːjər/	律师	I need a lawyer.		我需要律师。
+artist	/ˈɑːrtɪst/	艺术家；画家	He is a famous artist.		他是著名的艺术家。
+singer	/ˈsɪŋər/	歌手	She is my favorite singer.		她是我最喜欢的歌手。
+## 学校 🏫
+class	/klæs/	课；班级	My class starts at nine.		我的课九点开始。
+classroom	/ˈklæsruːm/	教室	The classroom is clean.		教室很干净。
+homework	/ˈhoʊmwɜːrk/	作业	I have a lot of homework.		我有很多作业。
+test	/tɛst/	考试	I have a test tomorrow.		我明天有考试。
+question	/ˈkwɛstʃən/	问题	Can I ask a question?		我可以问个问题吗？
+answer	/ˈænsər/	回答；答案	I know the answer.		我知道答案。
+word	/wɜːrd/	单词；话	I learn ten words a day.		我一天学十个单词。
+sentence	/ˈsɛntəns/	句子	Read this sentence aloud.		请大声读这个句子。
+language	/ˈlæŋɡwɪdʒ/	语言	I want to learn a new language.		我想学一门新语言。
+university	/ˌjuːnɪˈvɜːrsəti/	大学	My brother goes to university.		我哥哥上大学。
+## 动作 2 🚪
+open	/ˈoʊpən/	打开；开着的	Please open the window.		请打开窗户。
+close	/kloʊz/	关	Close the door, please.		请关门。
+sit	/sɪt/	坐	Please sit here.		请坐这儿。
+stand	/stænd/	站	Please stand up.		请站起来。
+walk	/wɔːk/	走	I walk to school.		我走路去学校。
+run	/rʌn/	跑	I run every morning.		我每天早上跑步。
+wait	/weɪt/	等	Please wait here.		请在这里等。
+help	/hɛlp/	帮助	Can you help me?		你能帮我吗？
+give	/ɡɪv/	给	Give me your hand.		把手给我。
+take	/teɪk/	拿；乘坐；拍	Take an umbrella.		带把伞吧。
+## 动作 3 🤔
+know	/noʊ/	知道；认识	I know his name.		我知道他的名字。
+think	/θɪŋk/	想；认为	I think you are right.		我觉得你是对的。
+understand	/ˌʌndərˈstænd/	理解；明白	I don't understand.		我不明白。
+remember	/rɪˈmɛmbər/	记得	I remember your face.		我记得你的脸。
+forget	/fərˈɡɛt/	忘记	Don't forget your bag.		别忘了你的包。
+learn	/lɜːrn/	学	I want to learn Spanish.		我想学西班牙语。
+teach	/tiːtʃ/	教	She teaches math.		她教数学。
+ask	/æsk/	问；请求	Can I ask you something?		我可以问你一件事吗？
+tell	/tɛl/	告诉	Tell me your name.		告诉我你的名字。
+say	/seɪ/	说	What did you say?		你说什么？
+## 动作 4 🔧
+start	/stɑːrt/	开始	The movie starts at seven.		电影七点开始。
+finish	/ˈfɪnɪʃ/	结束；完成	I finish work at six.		我六点下班。
+stop	/stɑːp/	停	Stop the car, please.		请停车。
+try	/traɪ/	尝试；试试	Try this cake.		尝尝这个蛋糕。
+use	/juːz/	使用	Can I use your phone?		我能用一下你的手机吗？
+need	/niːd/	需要	I need your help.		我需要你的帮助。
+find	/faɪnd/	找到；发现	I can't find my keys.		我找不到钥匙。
+lose	/luːz/	丢；输	I often lose my umbrella.		我常常丢伞。
+make	/meɪk/	做；制作	I make breakfast every day.		我每天做早餐。
+put	/pʊt/	放	Put your bag here.		把包放在这里。
+## 感情 😊
+sad	/sæd/	悲伤的；难过的	Why are you sad?		你为什么难过？
+angry	/ˈæŋɡri/	生气的	My mother is angry.		我妈妈生气了。
+afraid	/əˈfreɪd/	害怕的	I am afraid of dogs.		我怕狗。
+excited	/ɪkˈsaɪtɪd/	兴奋的	The children are excited.		孩子们很兴奋。
+bored	/bɔːrd/	无聊的	I am bored at home.		我在家很无聊。
+worried	/ˈwɜːrid/	担心的	I am worried about the test.		我担心考试。
+surprised	/sərˈpraɪzd/	惊讶的	I was surprised to see him.		见到他我很惊讶。
+proud	/praʊd/	自豪的	I am proud of you.		我为你感到骄傲。
+lonely	/ˈloʊnli/	孤独的	I feel lonely at night.		我晚上觉得孤独。
+glad	/ɡlæd/	高兴的	I am glad to see you.		很高兴见到你。
+## 描述人 🧑
+tall	/tɔːl/	高的（个子）	My brother is very tall.		我哥哥个子很高。
+short	/ʃɔːrt/	短的；矮的	My hair is short.		我的头发很短。
+young	/jʌŋ/	年轻的	My teacher is young.		我的老师很年轻。
+beautiful	/ˈbjuːtɪfəl/	美丽的	What a beautiful day!		多么美好的一天！
+kind	/kaɪnd/	亲切的；种类	She is kind to everyone.		她对每个人都很亲切。
+funny	/ˈfʌni/	有趣的；好笑的	My friend is very funny.		我的朋友很幽默。
+smart	/smɑːrt/	聪明的	Your son is smart.		你儿子很聪明。
+quiet	/ˈkwaɪət/	安静的	Please be quiet.		请安静。
+strong	/strɔːŋ/	强壮的；强的	My father is strong.		我爸爸很强壮。
+friendly	/ˈfrɛndli/	友好的	The people here are friendly.		这里的人很友好。
+## 反义词 1 ↔️
+fast	/fæst/	快的	The train is fast.		火车很快。
+slow	/sloʊ/	慢的	The bus is slow.		公交车很慢。
+easy	/ˈiːzi/	容易的	This question is easy.		这个问题很容易。
+difficult	/ˈdɪfɪkəlt/	难的	The test was difficult.		考试很难。
+long	/lɔːŋ/	长的	She has long hair.		她有一头长发。
+high	/haɪ/	高的	The mountain is high.		这座山很高。
+low	/loʊ/	低的	The table is low.		这张桌子很矮。
+heavy	/ˈhɛvi/	重的	This bag is heavy.		这个包很重。
+light	/laɪt/	轻的；光；灯	This box is light.		这个箱子很轻。
+empty	/ˈɛmpti/	空的	The bottle is empty.		瓶子是空的。
+## 反义词 2 ↔️
+full	/fʊl/	满的；吃饱的	The bus is full.		公交车满了。
+clean	/kliːn/	干净的；打扫	The room is clean.		房间很干净。
+dirty	/ˈdɜːrti/	脏的	My shoes are dirty.		我的鞋很脏。
+early	/ˈɜːrli/	早的；早	I get up early.		我起得很早。
+late	/leɪt/	晚的；晚	Sorry, I am late.		对不起，我迟到了。
+rich	/rɪtʃ/	富有的	He is very rich.		他很有钱。
+poor	/pʊr/	贫穷的；可怜的	They were poor but happy.		他们很穷但是很幸福。
+busy	/ˈbɪzi/	忙的	I am busy this week.		我这周很忙。
+free	/friː/	自由的；空闲的；免费的	Are you free tonight?		你今晚有空吗？
+different	/ˈdɪfərənt/	不同的	We are very different.		我们很不一样。
+## 频率和时间 ⌚
+hour	/aʊər/	小时	I work eight hours a day.		我一天工作八小时。
+minute	/ˈmɪnɪt/	分钟	Wait a minute, please.		请等一下。
+always	/ˈɔːlweɪz/	总是	I always drink coffee in the morning.		我早上总是喝咖啡。
+usually	/ˈjuːʒuəli/	通常	I usually walk to work.		我通常走路去上班。
+often	/ˈɔːfən/	经常	I often go to the park.		我经常去公园。
+sometimes	/ˈsʌmtaɪmz/	有时候	I sometimes eat meat.		我有时候吃肉。
+never	/ˈnɛvər/	从不；从来没有	I never smoke.		我从不抽烟。
+soon	/suːn/	很快；马上	See you soon.		一会儿见。
+again	/əˈɡɛn/	再；又	Please say it again.		请再说一次。
+already	/ɔːlˈrɛdi/	已经	I already ate.		我已经吃过了。
+## 购物 🛍️
+price	/praɪs/	价格	What is the price?		价格是多少？
+sell	/sɛl/	卖	They sell fresh fruit here.		这里卖新鲜水果。
+pay	/peɪ/	付钱	Can I pay by card?		可以刷卡吗？
+cash	/kæʃ/	现金	I don't have any cash.		我没有现金。
+card	/kɑːrd/	卡	I lost my card.		我把卡丢了。
+customer	/ˈkʌstəmər/	客人；顾客	The customer is always right.		顾客永远是对的。
+size	/saɪz/	大小；尺码	What size do you wear?		你穿多大的？
+bag	/bæɡ/	包；袋子	Do you need a bag?		你需要袋子吗？
+gift	/ɡɪft/	礼物	This is a gift for you.		这是给你的礼物。
+sale	/seɪl/	出售；打折	These shoes are on sale.		这双鞋在打折。
+## 身体 2 👃
+face	/feɪs/	脸	Wash your face.		洗洗脸。
+nose	/noʊz/	鼻子	My nose is cold.		我鼻子很凉。
+mouth	/maʊθ/	嘴	Open your mouth.		张开嘴。
+ear	/ɪr/	耳朵	My ear hurts.		我耳朵疼。
+hair	/hɛr/	头发	She has long black hair.		她有一头黑长发。
+arm	/ɑːrm/	胳膊	I broke my arm.		我胳膊断了。
+leg	/lɛɡ/	腿	My legs are tired.		我腿很累。
+back	/bæk/	背；回来	My back hurts.		我背疼。
+tooth	/tuːθ/	牙齿	My tooth hurts.		我牙疼。
+heart	/hɑːrt/	心脏；心	My heart is beating fast.		我的心跳得很快。
+## 生病的时候 🏥
+headache	/ˈhɛdeɪk/	头疼	I have a headache.		我头疼。
+fever	/ˈfiːvər/	发烧	The child has a fever.		孩子发烧了。
+cough	/kɔːf/	咳嗽	I have a bad cough.		我咳得很厉害。
+pain	/peɪn/	疼痛	I have pain in my back.		我背部疼痛。
+hurt	/hɜːrt/	疼；受伤	My foot hurts.		我脚疼。
+rest	/rɛst/	休息	You need some rest.		你需要休息一下。
+dentist	/ˈdɛntɪst/	牙医	I go to the dentist tomorrow.		我明天去看牙医。
+stomach	/ˈstʌmək/	肚子；胃	My stomach hurts.		我肚子疼。
+better	/ˈbɛtər/	更好的；好转的	I feel better today.		我今天感觉好多了。
+cold medicine	/koʊld ˈmɛdɪsən/	感冒药	I need some cold medicine.		我需要感冒药。
+## 休闲 ⚽
+game	/ɡeɪm/	游戏；比赛	Let's play a game.		我们玩游戏吧。
+soccer	/ˈsɑːkər/	足球	We play soccer after school.		我们放学后踢足球。
+swim	/swɪm/	游泳	Can you swim?		你会游泳吗？
+dance	/dæns/	跳舞；舞蹈	Let's dance!		我们跳舞吧！
+sing	/sɪŋ/	唱歌	I like to sing.		我喜欢唱歌。
+song	/sɔːŋ/	歌	This is my favorite song.		这是我最喜欢的歌。
+draw	/drɔː/	画	My son likes to draw.		我儿子喜欢画画。
+picture	/ˈpɪktʃər/	图画；照片	Let's take a picture.		我们拍张照吧。
+hobby	/ˈhɑːbi/	爱好	My hobby is reading.		我的爱好是看书。
+party	/ˈpɑːrti/	派对	We have a party on Friday.		我们星期五有派对。
+## 家务 🧹
+wash	/wɑːʃ/	洗	I wash the dishes after dinner.		我晚饭后洗碗。
+dish	/dɪʃ/	盘子；菜	Put the dish on the table.		把盘子放在桌子上。
+laundry	/ˈlɔːndri/	洗衣服；待洗的衣服	I do the laundry on Sunday.		我星期天洗衣服。
+trash	/træʃ/	垃圾	Take out the trash, please.		请把垃圾拿出去。
+garden	/ˈɡɑːrdən/	花园	My grandmother has a small garden.		我奶奶有个小花园。
+key	/kiː/	钥匙	Where is my key?		我的钥匙在哪里？
+box	/bɑːks/	箱子	Put the books in the box.		把书放进箱子里。
+cup	/kʌp/	杯子	Would you like a cup of tea?		你想喝杯茶吗？
+bottle	/ˈbɑːtəl/	瓶子	I bought a bottle of water.		我买了一瓶水。
+umbrella	/ʌmˈbrɛlə/	雨伞	Take an umbrella with you.		带上雨伞。
+## 日常动作 ☀️
+get up	/ɡɛt ˈʌp/	起床	I get up at six.		我六点起床。
+wake up	/weɪk ˈʌp/	醒来	I wake up early on Monday.		我星期一醒得很早。
+shower	/ˈʃaʊər/	淋浴	I take a shower every morning.		我每天早上洗澡。
+brush	/brʌʃ/	刷	I brush my teeth after lunch.		我午饭后刷牙。
+wear	/wɛr/	穿；戴	I wear glasses.		我戴眼镜。
+leave	/liːv/	离开；落下	I leave home at eight.		我八点离开家。
+arrive	/əˈraɪv/	到达	The train arrives at ten.		火车十点到。
+return	/rɪˈtɜːrn/	回来；归还	I return home at seven.		我七点回家。
+call	/kɔːl/	打电话；叫	I will call you tonight.		我今晚给你打电话。
+send	/sɛnd/	发送；寄	I sent you a message.		我给你发了信息。
+## 数字和数量 🔢
+eleven	/ɪˈlɛvən/	十一	I go to bed at eleven.		我十一点睡觉。
+twelve	/twɛlv/	十二	There are twelve months in a year.		一年有十二个月。
+twenty	/ˈtwɛnti/	二十	I am twenty years old.		我二十岁。
+thirty	/ˈθɜːrti/	三十	Wait thirty minutes.		请等三十分钟。
+hundred	/ˈhʌndrəd/	一百	There are a hundred people here.		这里有一百个人。
+thousand	/ˈθaʊzənd/	一千	A thousand people came.		来了一千人。
+first	/fɜːrst/	第一；首先	This is my first time here.		我是第一次来这里。
+last	/læst/	最后的；上一个的	This is the last bus.		这是末班公交车。
+half	/hæf/	一半	Give me half of the cake.		给我一半蛋糕。
+many	/ˈmɛni/	很多（可数）	I have many friends.		我有很多朋友。
+## 数量和程度 ⚖️
+much	/mʌtʃ/	很多（不可数）；很	I don't have much time.		我没有很多时间。
+a lot	/ə ˈlɑːt/	很多；非常	I like it a lot.		我非常喜欢。
+little	/ˈlɪtəl/	小的；一点	I speak a little English.		我会说一点英语。
+some	/sʌm/	一些	I need some water.		我需要一些水。
+every	/ˈɛvri/	每；每个	I study every night.		我每天晚上学习。
+all	/ɔːl/	所有；全部	All my friends are here.		我的朋友都在这里。
+only	/ˈoʊnli/	只；仅仅	I have only one brother.		我只有一个兄弟。
+too	/tuː/	太；也	It is too hot.		太热了。
+enough	/ɪˈnʌf/	足够的	I have enough money.		我的钱够了。
+more	/mɔːr/	更多的；更	I want more coffee.		我还想要咖啡。
+## 沟通 💬
+message	/ˈmɛsɪdʒ/	信息；消息	I got your message.		我收到你的信息了。
+email	/ˈiːmeɪl/	电子邮件	I will send you an email.		我会给你发邮件。
+letter	/ˈlɛtər/	信；字母	I wrote a letter to my friend.		我给朋友写了一封信。
+number	/ˈnʌmbər/	数字；号码	What is your phone number?		你的电话号码是多少？
+address	/ˈædrɛs/	地址	What is your address?		你的地址是什么？
+news	/nuːz/	新闻；消息	I watch the news every night.		我每天晚上看新闻。
+story	/ˈstɔːri/	故事	Tell me a story.		给我讲个故事吧。
+idea	/aɪˈdiːə/	想法；主意	That is a good idea.		这是个好主意。
+problem	/ˈprɑːbləm/	问题	No problem.		没问题。
+mistake	/mɪˈsteɪk/	错误	I made a mistake.		我犯了个错误。
+## 旅行 2 🧳
+trip	/trɪp/	旅行	How was your trip?		你旅行怎么样？
+passport	/ˈpæspɔːrt/	护照	Don't forget your passport.		别忘了带护照。
+map	/mæp/	地图	Let's look at the map.		我们看看地图吧。
+suitcase	/ˈsuːtkeɪs/	行李箱	My suitcase is very heavy.		我的行李箱很重。
+visit	/ˈvɪzɪt/	拜访；参观	I visit my grandmother every week.		我每周都去看奶奶。
+stay	/steɪ/	停留；住	I stay at a hotel.		我住在酒店。
+reservation	/ˌrɛzərˈveɪʃən/	预订	I have a reservation.		我有预订。
+foreign	/ˈfɔːrən/	外国的	I want to learn a foreign language.		我想学一门外语。
+abroad	/əˈbrɔːd/	在国外；去国外	I want to study abroad.		我想去国外留学。
+tourist	/ˈtʊrɪst/	游客	There are many tourists here.		这里有很多游客。
+## 交通工具 2 🚲
+bicycle	/ˈbaɪsɪkəl/	自行车	I ride my bicycle to school.		我骑自行车去学校。
+taxi	/ˈtæksi/	出租车	Let's take a taxi.		我们坐出租车吧。
+subway	/ˈsʌbweɪ/	地铁	I go to work by subway.		我坐地铁上班。
+ship	/ʃɪp/	船	We went to the island by ship.		我们坐船去了岛上。
+drive	/draɪv/	开车	Can you drive?		你会开车吗？
+ride	/raɪd/	骑；乘坐	I ride a bike on weekends.		我周末骑自行车。
+stop sign	/ˈstɑːp saɪn/	停车标志	Stop at the stop sign.		在停车标志前停下。
+corner	/ˈkɔːrnər/	拐角	Turn right at the corner.		在拐角右转。
+straight	/streɪt/	一直；直的	Go straight for two blocks.		一直走两个街区。
+traffic	/ˈtræfɪk/	交通；车流	There is a lot of traffic today.		今天车很多。
+## 身体动作和感觉 👀
+look	/lʊk/	看；看起来	Look at this picture.		看这张照片。
+watch	/wɑːtʃ/	观看；手表	I watch TV after dinner.		我晚饭后看电视。
+listen	/ˈlɪsən/	听（认真听）	Listen to me.		听我说。
+feel	/fiːl/	感觉	I feel happy today.		我今天感觉很幸福。
+smell	/smɛl/	气味；闻	This flower smells nice.		这朵花很香。
+touch	/tʌtʃ/	触摸	Don't touch the painting.		不要碰这幅画。
+smile	/smaɪl/	微笑	She has a nice smile.		她的笑容很好看。
+laugh	/læf/	笑（出声）	We laughed a lot.		我们笑了很久。
+cry	/kraɪ/	哭	The baby is crying.		宝宝在哭。
+sleepy	/ˈsliːpi/	困的	I am sleepy after lunch.		我午饭后犯困。

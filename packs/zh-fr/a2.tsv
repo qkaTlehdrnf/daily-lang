@@ -1,0 +1,364 @@
+# A2 · 法语 (zh) — scripts/build-pairs.mjs 가 packs/ko-fr/a2.tsv + trans/fr/zh/a2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 星期 📅
+lundi	/lœ̃.di/	星期一	Je travaille lundi.		我星期一上班。
+mardi	/maʁ.di/	星期二	Le magasin est fermé mardi.		商店星期二休息。
+mercredi	/mɛʁ.kʁə.di/	星期三	Mercredi, je vais à la piscine.		我星期三去游泳池。
+jeudi	/ʒø.di/	星期四	Le marché est jeudi.		集市在星期四。
+vendredi	/vɑ̃.dʁə.di/	星期五	Vendredi soir, on sort.		我们星期五晚上出去玩。
+samedi	/sam.di/	星期六	Samedi, je fais le ménage.		我星期六打扫卫生。
+dimanche	/di.mɑ̃ʃ/	星期天	Dimanche, je me repose.		我星期天休息。
+le lendemain	/lɑ̃d.mɛ̃/	第二天	Le lendemain, il est parti.		第二天他走了。
+la veille	/vɛj/	前一天	La veille, j'ai bien dormi.		前一天我睡得很好。
+la fin	/fɛ̃/	结尾；末尾	C'est la fin du film.		电影到结尾了。
+## 月份 🗓️
+janvier	/ʒɑ̃.vje/	一月	Il neige en janvier.		一月下雪。
+février	/fe.vʁi.je/	二月	Février est court.		二月很短。
+mars	/maʁs/	三月	Le printemps commence en mars.		春天从三月开始。
+avril	/a.vʁil/	四月	En avril, il pleut souvent.		四月经常下雨。
+mai	/mɛ/	五月	Le premier mai est férié.		五月一日是法定假日。
+juin	/ʒɥɛ̃/	六月	L'école finit en juin.		学校六月放假。
+juillet	/ʒɥi.jɛ/	七月	Je pars en vacances en juillet.		我七月去度假。
+août	/ut/	八月	En août, Paris est calme.		八月的巴黎很安静。
+septembre	/sɛp.tɑ̃bʁ/	九月	L'école recommence en septembre.		学校九月又开学了。
+décembre	/de.sɑ̃bʁ/	十二月	Noël est en décembre.		圣诞节在十二月。
+## 颜色 🎨
+la couleur	/ku.lœʁ/	颜色	Quelle est ta couleur préférée ?		你最喜欢什么颜色？
+rouge	/ʁuʒ/	红色的	J'ai une voiture rouge.		我有一辆红色的车。
+bleu	/blø/	蓝色的	Le ciel est bleu.		天空是蓝色的。
+jaune	/ʒon/	黄色的	La banane est jaune.		香蕉是黄色的。
+vert	/vɛʁ/	绿色的	Le feu est vert.		现在是绿灯。
+noir	/nwaʁ/	黑色的	Le chat est noir.		这只猫是黑色的。
+blanc	/blɑ̃/	白色的	La neige est blanche, le mur est blanc.		雪是白色的，墙是白色的。
+gris	/ɡʁi/	灰色的	Le ciel est gris aujourd'hui.		今天天空灰蒙蒙的。
+rose	/ʁoz/	粉红色的	Elle aime le rose.		她喜欢粉红色。
+marron	/ma.ʁɔ̃/	棕色的	J'ai les yeux marron.		我的眼睛是棕色的。
+## 衣服 👕
+les vêtements	/vɛt.mɑ̃/	衣服	J'achète des vêtements.		我在买衣服。
+la chemise	/ʃə.miz/	衬衫	Cette chemise est belle.		这件衬衫很好看。
+le pantalon	/pɑ̃.ta.lɔ̃/	裤子	Ce pantalon est trop long.		这条裤子太长了。
+la robe	/ʁɔb/	连衣裙	Elle porte une robe rouge.		她穿着一件红衣服。
+la jupe	/ʒyp/	裙子	Sa jupe est courte.		她的裙子很短。
+les chaussures	/ʃo.syʁ/	鞋子	J'ai de nouvelles chaussures.		我有新鞋子。
+le chapeau	/ʃa.po/	帽子	Il porte un chapeau.		他戴着帽子。
+le manteau	/mɑ̃.to/	大衣	Prends ton manteau, il fait froid.		带上你的大衣，天气冷。
+le pull	/pyl/	毛衣	Ce pull est doux.		这件毛衣很柔软。
+les chaussettes	/ʃo.sɛt/	袜子	Où sont mes chaussettes ?		我的袜子在哪儿？
+## 家 🏠
+la chambre	/ʃɑ̃bʁ/	卧室；房间	Ma chambre est petite.		我的房间很小。
+la cuisine	/kɥi.zin/	厨房；烹饪	Maman est dans la cuisine.		妈妈在厨房。
+la salle de bains	/sal də bɛ̃/	浴室	La salle de bains est à gauche.		浴室在左边。
+le salon	/sa.lɔ̃/	客厅	On regarde la télé dans le salon.		我们在客厅看电视。
+la porte	/pɔʁt/	门	Ferme la porte, s'il te plaît.		请关门。
+la fenêtre	/fə.nɛtʁ/	窗户	Ouvre la fenêtre.		打开窗户。
+la table	/tabl/	桌子；餐桌	Le dîner est sur la table.		晚饭在桌上了。
+la chaise	/ʃɛz/	椅子	Prends une chaise.		搬把椅子坐吧。
+le lit	/li/	床	Je vais au lit.		我要去睡觉了。
+le jardin	/ʒaʁ.dɛ̃/	花园	Il y a des fleurs dans le jardin.		花园里有花。
+## 食物 2 🥖
+le fromage	/fʁɔ.maʒ/	奶酪	J'adore le fromage.		我很喜欢奶酪。
+le beurre	/bœʁ/	黄油	Du pain avec du beurre.		抹黄油的面包。
+l'œuf	/œf/	鸡蛋	Je mange un œuf le matin.		我早上吃一个鸡蛋。
+le lait	/lɛ/	牛奶	Je bois du lait.		我喝牛奶。
+le sucre	/sykʁ/	糖	Tu veux du sucre ?		你要糖吗？
+le sel	/sɛl/	盐	Passe-moi le sel.		把盐递给我。
+le poulet	/pu.lɛ/	鸡肉	Je fais du poulet ce soir.		我今晚做鸡肉。
+les légumes	/le.ɡym/	蔬菜	Mange tes légumes !		把蔬菜吃了！
+le fruit	/fʁɥi/	水果	Je mange un fruit après le repas.		我饭后吃一个水果。
+la soupe	/sup/	汤	La soupe est chaude.		汤很烫。
+## 吃饭 🍽️
+le petit-déjeuner	/pə.ti de.ʒœ.ne/	早餐	Le petit-déjeuner est prêt.		早餐准备好了。
+le déjeuner	/de.ʒœ.ne/	午餐	Le déjeuner est à midi.		中午吃午饭。
+le dîner	/di.ne/	晚餐	Le dîner est servi.		晚餐准备好了。
+délicieux	/de.li.sjø/	好吃的	Ce gâteau est délicieux.		这个蛋糕很好吃。
+la faim	/fɛ̃/	饥饿	J'ai faim.		我饿了。
+la soif	/swaf/	口渴	J'ai soif.		我渴了。
+cuisiner	/kɥi.zi.ne/	做饭；烹饪	J'aime cuisiner.		我喜欢做饭。
+le repas	/ʁə.pa/	饭；一餐	Bon repas !		祝你用餐愉快！
+l'addition	/a.di.sjɔ̃/	账单	L'addition, s'il vous plaît.		请买单。
+le gâteau	/ɡa.to/	蛋糕	C'est mon gâteau d'anniversaire.		这是我的生日蛋糕。
+## 动物 🐾
+le chien	/ʃjɛ̃/	狗	Mon chien s'appelle Max.		我的狗叫马克斯。
+le chat	/ʃa/	猫	Le chat dort sur le lit.		猫睡在床上。
+l'oiseau	/wa.zo/	鸟	L'oiseau chante.		鸟在唱歌。
+le cheval	/ʃə.val/	马	Il monte à cheval.		他骑马。
+la vache	/vaʃ/	牛	La vache donne du lait.		奶牛产奶。
+le cochon	/kɔ.ʃɔ̃/	猪	Le cochon est rose.		猪是粉红色的。
+le lapin	/la.pɛ̃/	兔子	Le lapin mange une carotte.		兔子在吃胡萝卜。
+le poisson rouge	/pwa.sɔ̃ ʁuʒ/	金鱼	J'ai un poisson rouge.		我有一条金鱼。
+l'animal	/a.ni.mal/	动物	Quel est ton animal préféré ?		你最喜欢什么动物？
+la souris	/su.ʁi/	老鼠	Le chat attrape la souris.		猫抓老鼠。
+## 大自然 🌳
+l'arbre	/aʁbʁ/	树	Cet arbre est très vieux.		这棵树很老了。
+la fleur	/flœʁ/	花	Je t'offre une fleur.		我送你一朵花。
+la montagne	/mɔ̃.taɲ/	山	On va à la montagne.		我们去山里。
+la mer	/mɛʁ/	大海	J'aime nager dans la mer.		我喜欢在海里游泳。
+la rivière	/ʁi.vjɛʁ/	江；河	La rivière est froide.		河水很凉。
+le lac	/lak/	湖	Le lac est très grand.		湖很大。
+la plage	/plaʒ/	海滩	On va à la plage cet été.		我们今年夏天去海滩。
+le ciel	/sjɛl/	天空	Le ciel est clair.		天空很晴朗。
+l'étoile	/e.twal/	星星	Je vois une étoile.		我看见一颗星星。
+la lune	/lyn/	月亮	La lune est pleine ce soir.		今晚是满月。
+## 城市 🏙️
+la rue	/ʁy/	街道	J'habite dans cette rue.		我住在这条街上。
+le pont	/pɔ̃/	桥	On traverse le pont.		我们过桥。
+le parc	/paʁk/	公园	Je cours dans le parc.		我在公园跑步。
+la banque	/bɑ̃k/	银行	La banque ouvre à neuf heures.		银行九点开门。
+la bibliothèque	/bi.bli.jɔ.tɛk/	图书馆	J'étudie à la bibliothèque.		我在图书馆学习。
+le musée	/my.ze/	博物馆；美术馆	Le musée est gratuit le dimanche.		博物馆星期天免费。
+l'église	/e.ɡliz/	教堂	L'église est très belle.		教堂很美。
+la poste	/pɔst/	邮局	Je vais à la poste.		我去邮局。
+la pharmacie	/faʁ.ma.si/	药店	Où est la pharmacie ?		药店在哪里？
+le marché	/maʁ.ʃe/	市场	J'achète des fruits au marché.		我在市场买水果。
+## 位置 📍
+près de	/pʁɛ də/	在……附近	J'habite près de la gare.		我住在车站附近。
+à côté de	/a ko.te də/	在……旁边	La banque est à côté de la poste.		银行在邮局旁边。
+devant	/də.vɑ̃/	在……前面	Je t'attends devant le cinéma.		我在电影院前面等你。
+derrière	/dɛ.ʁjɛʁ/	在……后面	Le jardin est derrière la maison.		花园在房子后面。
+sur	/syʁ/	在……上面	Le livre est sur la table.		书在桌子上。
+sous	/su/	在……下面	Le chien est sous la table.		狗在桌子下面。
+dans	/dɑ̃/	在……里面	Les clés sont dans mon sac.		钥匙在我的包里。
+entre	/ɑ̃tʁ/	在……之间	La pharmacie est entre la banque et le café.		药店在银行和咖啡馆之间。
+en face de	/ɑ̃ fas də/	在……对面	La gare est en face de l'hôtel.		车站在酒店对面。
+tout droit	/tu dʁwa/	一直走；直走	Allez tout droit.		一直向前走。
+## 交通 🚆
+le métro	/me.tʁo/	地铁	Je prends le métro.		我坐地铁。
+le vélo	/ve.lo/	自行车	Je vais au travail à vélo.		我骑自行车去上班。
+le taxi	/tak.si/	出租车	On prend un taxi ?		我们坐出租车吧？
+le bateau	/ba.to/	船	On va sur l'île en bateau.		我们坐船去岛上。
+la station	/sta.sjɔ̃/	（地铁）站	Où est la station de métro ?		地铁站在哪里？
+l'aéroport	/a.e.ʁɔ.pɔʁ/	机场	Je vais à l'aéroport.		我去机场。
+conduire	/kɔ̃.dɥiʁ/	开车	Je sais conduire.		我会开车。
+prendre	/pʁɑ̃dʁ/	乘坐；拿	Je vais prendre le bus.		我要坐公交车。
+le retard	/ʁə.taʁ/	延误；迟到	Le train a du retard.		火车晚点了。
+la valise	/va.liz/	行李箱	Ma valise est lourde.		我的行李箱很重。
+## 旅行 ✈️
+le voyage	/vwa.jaʒ/	旅行；旅程	Bon voyage !		旅途愉快！
+les vacances	/va.kɑ̃s/	假期	Je suis en vacances.		我在度假。
+le passeport	/pas.pɔʁ/	护照	J'ai oublié mon passeport.		我忘了带护照。
+la carte	/kaʁt/	地图；卡	Regarde la carte.		看看地图。
+la réservation	/ʁe.zɛʁ.va.sjɔ̃/	预订	J'ai une réservation.		我有预订。
+le touriste	/tu.ʁist/	游客	Il y a beaucoup de touristes, et ce touriste est perdu.		有很多游客，这位游客迷路了。
+visiter	/vi.zi.te/	参观；游览	Je veux visiter Paris.		我想游览巴黎。
+l'étranger	/e.tʁɑ̃.ʒe/	国外；外国人	Je travaille à l'étranger.		我在国外工作。
+la chambre d'hôtel	/ʃɑ̃bʁ do.tɛl/	酒店房间	La chambre d'hôtel est propre.		酒店房间很干净。
+le souvenir	/suv.niʁ/	纪念品；回忆	J'achète un souvenir.		我在买纪念品。
+## 身体 🧍
+le corps	/kɔʁ/	身体	Le sport est bon pour le corps.		运动对身体有好处。
+le visage	/vi.zaʒ/	脸	Elle a un joli visage.		她长得很漂亮。
+le nez	/ne/	鼻子	J'ai le nez qui coule.		我流鼻涕。
+la bouche	/buʃ/	嘴	Ouvre la bouche.		张开嘴。
+l'oreille	/ɔ.ʁɛj/	耳朵	J'ai mal à l'oreille.		我耳朵疼。
+les cheveux	/ʃə.vø/	头发	Elle a les cheveux longs.		她有一头长发。
+le bras	/bʁa/	胳膊	J'ai mal au bras.		我胳膊疼。
+la jambe	/ʒɑ̃b/	腿	Ma jambe me fait mal.		我腿疼。
+le dos	/do/	背	J'ai mal au dos.		我背疼。
+le ventre	/vɑ̃tʁ/	肚子	J'ai mal au ventre.		我肚子疼。
+## 健康 🩺
+la fièvre	/fjɛvʁ/	发烧	J'ai de la fièvre.		我发烧了。
+le rhume	/ʁym/	感冒	J'ai un rhume.		我感冒了。
+avoir mal	/a.vwaʁ mal/	疼	J'ai mal à la tête.		我头疼。
+la pharmacienne	/faʁ.ma.sjɛn/	药剂师（女）	La pharmacienne est gentille.		药剂师很亲切。
+le dentiste	/dɑ̃.tist/	牙医	Je vais chez le dentiste.		我去看牙医。
+la douleur	/du.lœʁ/	疼痛	La douleur est forte.		疼得很厉害。
+se reposer	/sə ʁə.po.ze/	休息	Tu dois te reposer.		你需要休息。
+guérir	/ɡe.ʁiʁ/	痊愈；治好	Je vais vite guérir.		我会很快好起来的。
+l'ordonnance	/ɔʁ.dɔ.nɑ̃s/	处方	Voici votre ordonnance.		这是您的处方。
+la toux	/tu/	咳嗽	J'ai une mauvaise toux.		我咳得很厉害。
+## 职业 👩‍⚕️
+le métier	/me.tje/	职业；行当	Quel est ton métier ?		您做什么工作？
+l'infirmière	/ɛ̃.fiʁ.mjɛʁ/	护士（女）	Ma sœur est infirmière.		我姐姐是护士。
+le cuisinier	/kɥi.zi.nje/	厨师	Le cuisinier prépare le repas.		厨师在准备饭菜。
+le policier	/pɔ.li.sje/	警察	Le policier aide les gens.		警察帮助人们。
+le chauffeur	/ʃo.fœʁ/	司机	Le chauffeur de bus est sympa.		公交车司机很和气。
+l'ingénieur	/ɛ̃.ʒe.njœʁ/	工程师	Mon frère est ingénieur.		我哥哥是工程师。
+l'avocat	/a.vɔ.ka/	律师	J'ai besoin d'un avocat.		我需要律师。
+le vendeur	/vɑ̃.dœʁ/	售货员	Le vendeur est aimable.		售货员很友好。
+le serveur	/sɛʁ.vœʁ/	服务员	Le serveur apporte le menu.		服务员把菜单拿来了。
+l'agriculteur	/a.ɡʁi.kyl.tœʁ/	农民	L'agriculteur travaille dans les champs.		农民在田里干活。
+## 学校 📚
+la classe	/klas/	班级；教室	Il y a vingt élèves dans la classe.		班里有二十个学生。
+l'élève	/e.lɛv/	学生（中小学）	Cet élève est très sérieux.		这个学生很认真。
+les devoirs	/də.vwaʁ/	作业	J'ai beaucoup de devoirs.		我有很多作业。
+l'examen	/ɛɡ.za.mɛ̃/	考试（正式的）	L'examen est demain.		考试在明天。
+la question	/kɛs.tjɔ̃/	问题	J'ai une question.		我有一个问题。
+la réponse	/ʁe.pɔ̃s/	回答；答案	Quelle est la réponse ?		答案是什么？
+le mot	/mo/	词	Je ne connais pas ce mot.		我不认识这个词。
+la phrase	/fʁaz/	句子	Lis cette phrase.		读一下这个句子。
+la langue	/lɑ̃ɡ/	语言；舌头	Je parle trois langues, et ma langue préférée est le français.		我会三种语言，最喜欢的语言是法语。
+l'université	/y.ni.vɛʁ.si.te/	大学	Je vais à l'université.		我上大学。
+## 动词 1 🏃
+ouvrir	/u.vʁiʁ/	打开	Tu peux ouvrir la fenêtre ?		你能打开窗户吗？
+fermer	/fɛʁ.me/	关	N'oublie pas de fermer la porte.		别忘了关门。
+s'asseoir	/sa.swaʁ/	坐下	Vous pouvez vous asseoir.		您可以坐下。
+marcher	/maʁ.ʃe/	走	J'aime marcher le soir.		我喜欢晚上散步。
+courir	/ku.ʁiʁ/	跑	Je cours tous les matins.		我每天早上跑步。
+attendre	/a.tɑ̃dʁ/	等	J'attends le bus.		我在等公交车。
+aider	/e.de/	帮助	Je peux vous aider ?		需要我帮忙吗？
+donner	/dɔ.ne/	给	Donne-moi ton numéro.		把你的号码给我。
+savoir	/sa.vwaʁ/	知道；会	Je ne sais pas.		我不知道。
+connaître	/kɔ.nɛtʁ/	认识；熟悉	Je connais ce restaurant.		我知道这家餐厅。
+## 动词 2 🧠
+penser	/pɑ̃.se/	想；认为	Je pense à toi.		我在想你。
+comprendre	/kɔ̃.pʁɑ̃dʁ/	理解；明白	Je ne comprends pas.		我不明白。
+se souvenir	/sə suv.niʁ/	记得	Je me souviens de toi.		我记得你。
+oublier	/u.bli.je/	忘记	J'ai oublié mes clés.		我忘带钥匙了。
+apprendre	/a.pʁɑ̃dʁ/	学	J'apprends le français.		我在学法语。
+enseigner	/ɑ̃.se.ɲe/	教	Elle enseigne l'anglais.		她教英语。
+demander	/də.mɑ̃.de/	询问；要求	Je demande le chemin.		我在问路。
+répondre	/ʁe.pɔ̃dʁ/	回答	Réponds à ma question.		回答我的问题。
+dire	/diʁ/	说	Qu'est-ce que tu dis ?		你说什么？
+expliquer	/ɛks.pli.ke/	解释；说明	Peux-tu expliquer ?		你能解释一下吗？
+## 动词 3 🛍️
+vendre	/vɑ̃dʁ/	卖	Je vends mon vélo.		我在卖我的自行车。
+payer	/pe.je/	付钱	Je vais payer.		我来付。
+chercher	/ʃɛʁ.ʃe/	寻找	Je cherche mes lunettes.		我在找我的眼镜。
+trouver	/tʁu.ve/	找到；觉得	J'ai trouvé mes clés.		我找到钥匙了。
+perdre	/pɛʁdʁ/	丢失；输	J'ai perdu mon portefeuille.		我的钱包丢了。
+porter	/pɔʁ.te/	携带；穿戴	Elle porte une robe bleue.		她穿着蓝色的连衣裙。
+mettre	/mɛtʁ/	放；穿上	Mets ton manteau.		穿上大衣。
+laver	/la.ve/	洗	Je lave la voiture.		我在洗车。
+envoyer	/ɑ̃.vwa.je/	发送；寄	J'envoie un message.		我发信息。
+recevoir	/ʁə.sə.vwaʁ/	收到	J'ai reçu ta lettre.		我收到了你的信。
+## 动词 4 ⏰
+commencer	/kɔ.mɑ̃.se/	开始	Le film va commencer.		电影马上开始了。
+finir	/fi.niʁ/	结束；完成	J'ai fini mes devoirs.		我做完作业了。
+arriver	/a.ʁi.ve/	到达	J'arrive dans cinq minutes.		我五分钟后到。
+partir	/paʁ.tiʁ/	出发；离开	Je pars demain.		我明天走。
+rentrer	/ʁɑ̃.tʁe/	回家	Je rentre à la maison.		我回家了。
+sortir	/sɔʁ.tiʁ/	出去	On sort ce soir ?		我们今晚出去玩吧？
+rester	/ʁɛs.te/	停留；住	Je reste à la maison.		我待在家里。
+se lever	/sə lə.ve/	起床	Je me lève à sept heures.		我七点起床。
+se coucher	/sə ku.ʃe/	上床睡觉	Je me couche à onze heures.		我十一点睡觉。
+se laver	/sə la.ve/	洗漱；洗澡	Je me lave le matin.		我早上洗澡。
+## 感情 😊
+triste	/tʁist/	悲伤的；难过的	Je suis triste aujourd'hui.		我今天很难过。
+content	/kɔ̃.tɑ̃/	高兴的；满意的	Je suis content de te voir.		见到你很高兴。
+en colère	/ɑ̃ kɔ.lɛʁ/	生气的	Mon père est en colère.		我爸爸生气了。
+la peur	/pœʁ/	恐惧；害怕	J'ai peur du noir.		我怕黑。
+inquiet	/ɛ̃.kjɛ/	担心的	Je suis inquiet pour toi.		我很担心你。
+surpris	/syʁ.pʁi/	惊讶的	Je suis surpris !		我很惊讶！
+fier	/fjɛʁ/	自豪的	Je suis fier de toi.		我为你骄傲。
+seul	/sœl/	独自的；孤单的	Je suis seul ce soir.		今晚我一个人。
+amoureux	/a.mu.ʁø/	恋爱中的	Il est amoureux de Marie.		他爱上了玛丽。
+calme	/kalm/	平静的；安静的	Reste calme.		保持冷静。
+## 描述人 🙂
+beau	/bo/	美丽的；英俊的	Il fait beau aujourd'hui.		今天天气很好。
+joli	/ʒɔ.li/	漂亮的	Quel joli jardin !		多漂亮的花园！
+gentil	/ʒɑ̃.ti/	亲切的；善良的	Tu es très gentil.		您真好。
+jeune	/ʒœn/	年轻的	Elle est jeune.		她很年轻。
+mince	/mɛ̃s/	苗条的	Elle est grande et mince.		她又高又苗条。
+gros	/ɡʁo/	胖的；大的	Le chat est gros.		这只猫很胖。
+drôle	/dʁol/	好笑的	Ce film est drôle.		这部电影很搞笑。
+intelligent	/ɛ̃.te.li.ʒɑ̃/	聪明的	Elle est très intelligente, et son frère est intelligent aussi.		她很聪明，她弟弟也很聪明。
+timide	/ti.mid/	害羞的	Mon fils est timide.		我儿子很害羞。
+sympa	/sɛ̃.pa/	和气的；不错的	Ton ami est sympa.		你的朋友很不错。
+## 形容词 2 📏
+long	/lɔ̃/	长的	Le chemin est long.		路很长。
+court	/kuʁ/	短的	Ce film est court.		这部电影很短。
+lourd	/luʁ/	重的	Ce sac est lourd.		这个包很重。
+léger	/le.ʒe/	轻的	Ce manteau est léger.		这件大衣很轻。
+facile	/fa.sil/	容易的	C'est facile !		很容易！
+difficile	/di.fi.sil/	难的	Le français est difficile.		法语很难。
+rapide	/ʁa.pid/	快的	Le TGV est rapide.		TGV高速列车很快。
+lent	/lɑ̃/	慢的	Internet est lent.		网速很慢。
+plein	/plɛ̃/	满的	Le verre est plein.		杯子满了。
+vide	/vid/	空的	La bouteille est vide.		瓶子是空的。
+## 形容词 3 🧹
+propre	/pʁɔpʁ/	干净的	La chambre est propre.		房间很干净。
+sale	/sal/	脏的	Ta chemise est sale.		你的衬衫脏了。
+ouvert	/u.vɛʁ/	开着的	Le magasin est ouvert.		商店开着。
+fermé	/fɛʁ.me/	关着的	Le musée est fermé le lundi.		博物馆星期一闭馆。
+libre	/libʁ/	自由的；空着的	Tu es libre ce soir ?		你今晚有空吗？
+occupé	/ɔ.ky.pe/	忙的；被占用的	Je suis occupé.		我很忙。
+important	/ɛ̃.pɔʁ.tɑ̃/	重要的	C'est très important.		这很重要。
+possible	/pɔ.sibl/	可能的	C'est possible ?		这可能吗？
+prêt	/pʁɛ/	准备好的	Je suis prêt.		我准备好了。
+même	/mɛm/	相同的	On a le même âge.		我们同岁。
+## 时间表达 ⏳
+toujours	/tu.ʒuʁ/	总是	Il est toujours en retard.		他总是迟到。
+souvent	/su.vɑ̃/	经常	Je vais souvent au cinéma.		我经常去看电影。
+parfois	/paʁ.fwa/	有时候	Parfois, je cuisine.		我有时候做饭。
+jamais	/ʒa.mɛ/	从不	Je ne bois jamais de café.		我从不喝咖啡。
+déjà	/de.ʒa/	已经	J'ai déjà mangé.		我已经吃饭了。
+encore	/ɑ̃.kɔʁ/	还；再	Je suis encore fatigué.		我还是很累。
+bientôt	/bjɛ̃.to/	很快；马上	À bientôt !		回头见！
+tôt	/to/	早	Je me lève tôt.		我起得很早。
+tard	/taʁ/	晚	Il est tard.		很晚了。
+après	/a.pʁɛ/	在……之后	Après le travail, je fais du sport.		下班后我去运动。
+## 时间 2 🕐
+avant	/a.vɑ̃/	在……之前	Lave-toi les mains avant le repas.		饭前洗手。
+pendant	/pɑ̃.dɑ̃/	在……期间	J'ai dormi pendant le film.		看电影的时候我睡着了。
+l'heure	/œʁ/	小时；点钟	Quelle heure est-il ?		几点了？
+la minute	/mi.nyt/	分钟	Attends une minute.		等一分钟。
+midi	/mi.di/	中午	On mange à midi.		我们中午吃饭。
+minuit	/mi.nɥi/	午夜	Il est minuit.		现在是半夜十二点。
+la nuit	/nɥi/	夜晚	Bonne nuit !		晚安！
+l'après-midi	/a.pʁɛ mi.di/	下午	Je travaille l'après-midi.		我下午工作。
+la date	/dat/	日期	Quelle est la date aujourd'hui ?		今天几号？
+l'anniversaire	/a.ni.vɛʁ.sɛʁ/	生日	Joyeux anniversaire !		生日快乐！
+## 数字 🔢
+onze	/ɔ̃z/	十一	J'ai onze ans.		我十一岁。
+douze	/duz/	十二	Il y a douze mois.		有十二个月。
+vingt	/vɛ̃/	二十	J'ai vingt ans.		我二十岁。
+trente	/tʁɑ̃t/	三十	Il fait trente degrés.		三十度。
+cent	/sɑ̃/	一百	Il y a cent personnes.		有一百个人。
+mille	/mil/	一千	Mille mercis !		万分感谢！
+premier	/pʁə.mje/	第一的	C'est mon premier jour.		这是我的第一天。
+dernier	/dɛʁ.nje/	最后的；上一个的	C'est le dernier bus.		这是末班车。
+la moitié	/mwa.tje/	一半	Je mange la moitié.		我吃一半。
+l'euro	/ø.ʁo/	欧元	Ça fait cinq euros.		这个五欧元。
+## 购物 🛒
+le prix	/pʁi/	价格	Quel est le prix ?		价格是多少？
+la taille	/taj/	尺码；身高	Quelle est votre taille ?		你穿什么尺码？
+le client	/kli.jɑ̃/	顾客	Le client est content.		顾客很满意。
+les soldes	/sɔld/	打折季	Les soldes commencent demain.		打折季明天开始。
+le sac	/sak/	包；袋子	Mon sac est lourd.		我的包很重。
+le cadeau	/ka.do/	礼物	C'est un cadeau pour toi.		这是送给你的礼物。
+la monnaie	/mɔ.nɛ/	零钱	Vous avez de la monnaie ?		您有零钱吗？
+le ticket de caisse	/ti.kɛ də kɛs/	收据；发票	Voici votre ticket de caisse.		这是您的收据。
+essayer	/e.se.je/	尝试；试穿	Je peux essayer cette robe ?		我可以试试这条连衣裙吗？
+coûter	/ku.te/	花费；值（多少钱）	Ça coûte combien ?		这个要多少钱？
+## 爱好 🎸
+le loisir	/lwa.ziʁ/	休闲活动	Quels sont tes loisirs ?		你有什么爱好？
+la lecture	/lɛk.tyʁ/	阅读	J'aime la lecture.		我喜欢阅读。
+nager	/na.ʒe/	游泳	J'aime nager.		我喜欢游泳。
+danser	/dɑ̃.se/	跳舞	On va danser ce soir.		我们今晚去跳舞。
+chanter	/ʃɑ̃.te/	唱歌	J'aime chanter.		我喜欢唱歌。
+la chanson	/ʃɑ̃.sɔ̃/	歌	C'est ma chanson préférée.		这是我最喜欢的歌。
+dessiner	/de.si.ne/	画	Mon fils aime dessiner.		我儿子喜欢画画。
+la photo	/fɔ.to/	照片	Je prends une photo.		我在拍照。
+le jeu	/ʒø/	游戏	C'est un jeu amusant.		这个游戏很有趣。
+le football	/fut.bol/	足球	Je joue au football.		我踢足球。
+## 日常生活 🧺
+le travail	/tʁa.vaj/	工作	Je vais au travail.		我去上班。
+le bureau	/by.ʁo/	办公室；书桌	Je suis au bureau.		我在办公室。
+la réunion	/ʁe.y.njɔ̃/	会议	J'ai une réunion à dix heures.		我十点有个会议。
+le ménage	/me.naʒ/	家务；打扫	Je fais le ménage.		我在打扫卫生。
+la douche	/duʃ/	淋浴	Je prends une douche.		我在洗澡。
+les courses	/kuʁs/	（日常）采购	Je fais les courses.		我去买菜。
+la clé	/kle/	钥匙	Où est la clé ?		钥匙在哪里？
+le parapluie	/pa.ʁa.plɥi/	雨伞	Prends un parapluie.		带把伞吧。
+les lunettes	/ly.nɛt/	眼镜	Je porte des lunettes.		我戴眼镜。
+le portefeuille	/pɔʁt.fœj/	钱包	Mon portefeuille est vide.		我的钱包是空的。
+## 沟通 💬
+le message	/me.saʒ/	信息；消息	J'ai reçu ton message.		我收到你的信息了。
+la lettre	/lɛtʁ/	信；字母	J'écris une lettre.		我在写信。
+le numéro	/ny.me.ʁo/	号码	Quel est ton numéro ?		你的号码是多少？
+l'adresse	/a.dʁɛs/	地址	Quelle est ton adresse ?		您的地址是什么？
+appeler	/a.pə.le/	打电话；叫	Je t'appelle ce soir.		我今晚给你打电话。
+les nouvelles	/nu.vɛl/	消息；近况	J'ai de bonnes nouvelles.		我有好消息。
+l'histoire	/is.twaʁ/	故事；历史	Raconte-moi une histoire.		给我讲个故事吧。
+l'idée	/i.de/	想法；主意	C'est une bonne idée.		这是个好主意。
+le problème	/pʁɔ.blɛm/	问题	Pas de problème !		没问题！
+l'erreur	/e.ʁœʁ/	错误	C'est une erreur.		这是个错误。
+## 周末活动 🎉
+la fête	/fɛt/	派对；节日	On fait une fête samedi.		我们星期六办派对。
+inviter	/ɛ̃.vi.te/	邀请	Je t'invite au restaurant.		我请你去餐厅吃饭。
+le rendez-vous	/ʁɑ̃.de.vu/	预约；约会	J'ai un rendez-vous chez le médecin.		我预约了医生。
+le cinéma	/si.ne.ma/	电影院	On va au cinéma ?		我们去看电影吧？
+le concert	/kɔ̃.sɛʁ/	音乐会	Le concert commence à vingt heures.		音乐会晚上八点开始。
+la promenade	/pʁɔm.nad/	散步	On fait une promenade ?		我们去散步吧？
+s'amuser	/sa.my.ze/	玩得开心	Amusez-vous bien !		玩得开心！
+le pique-nique	/pik.nik/	野餐	On fait un pique-nique au parc.		我们在公园野餐。
+le cirque	/siʁk/	马戏团	Les enfants adorent le cirque.		孩子们很喜欢马戏团。
+le spectacle	/spɛk.takl/	演出	Le spectacle était magnifique.		演出精彩极了。

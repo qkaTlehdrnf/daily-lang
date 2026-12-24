@@ -1219,6 +1219,113 @@
    "size": 384423
   },
   {
+   "id": "zh-en",
+   "from": "zh",
+   "to": "en",
+   "order": 2,
+   "name": "英语",
+   "nativeName": "English",
+   "flag": "🇺🇸",
+   "speechLang": "en-US",
+   "script": "latin",
+   "hello": "Hello",
+   "levels": "A1~B2+",
+   "articles": [
+    "the",
+    "a",
+    "an"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/zh-en/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/zh-en/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/zh-en/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/zh-en/b2.tsv"
+    },
+    {
+     "level": "B2+ ①",
+     "file": "packs/zh-en/plus1.tsv"
+    },
+    {
+     "level": "B2+ ②",
+     "file": "packs/zh-en/plus2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/zh-en/sentences/a1.tsv",
+    "packs/zh-en/sentences/a2.tsv",
+    "packs/zh-en/sentences/b1.tsv",
+    "packs/zh-en/sentences/b2.tsv",
+    "packs/zh-en/sentences/plus1.tsv",
+    "packs/zh-en/sentences/plus2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/zh-en/a1.tsv": {
+     "sha": "256d0d27b50d687f749336db91d92025efad804d",
+     "size": 10977
+    },
+    "packs/zh-en/a2.tsv": {
+     "sha": "e15fb9a5b120b93adeb1fc408131b97d51875a7c",
+     "size": 26243
+    },
+    "packs/zh-en/b1.tsv": {
+     "sha": "bb3ecccd9775c8ba9a38bdaf2397e60faae6dd97",
+     "size": 28817
+    },
+    "packs/zh-en/b2.tsv": {
+     "sha": "93543389b86256c39880ddc02cb8b88846beb667",
+     "size": 30089
+    },
+    "packs/zh-en/plus1.tsv": {
+     "sha": "9af18a313c64a2f6ee05e3b87e026783399b4c42",
+     "size": 51606
+    },
+    "packs/zh-en/plus2.tsv": {
+     "sha": "ed284212ff029fbe2b5dd940392a1f9d2df9d828",
+     "size": 52771
+    },
+    "packs/zh-en/sentences/a1.tsv": {
+     "sha": "929f072537ed25074bfe242dce1e7e6bd38c726c",
+     "size": 7705
+    },
+    "packs/zh-en/sentences/a2.tsv": {
+     "sha": "0a6693b132bfd8b1209084ed8e6a6f9f7c6339ac",
+     "size": 18743
+    },
+    "packs/zh-en/sentences/b1.tsv": {
+     "sha": "054e54db2f75f60c022d80d3b33253787c748b1c",
+     "size": 19949
+    },
+    "packs/zh-en/sentences/b2.tsv": {
+     "sha": "c3b85eaa80adee2c1b7c4974ebcba51aaad3df78",
+     "size": 20959
+    },
+    "packs/zh-en/sentences/plus1.tsv": {
+     "sha": "e02e5e1f5be2fcf68d51efec0e39cff874c5887c",
+     "size": 37046
+    },
+    "packs/zh-en/sentences/plus2.tsv": {
+     "sha": "c22a6d756b234219c32ca63ed2c16d9629de219f",
+     "size": 37425
+    }
+   },
+   "words": 2416,
+   "units": 255,
+   "sentenceCount": 4832,
+   "size": 342330
+  },
+  {
    "id": "de-ja",
    "from": "de",
    "to": "ja",
@@ -1661,6 +1768,95 @@
    "units": 249,
    "sentenceCount": 4768,
    "size": 629099
+  },
+  {
+   "id": "zh-ja",
+   "from": "zh",
+   "to": "ja",
+   "order": 3,
+   "name": "日语",
+   "nativeName": "日本語",
+   "flag": "🇯🇵",
+   "speechLang": "ja-JP",
+   "script": "kana",
+   "hello": "こんにちは",
+   "levels": "JLPT N5~N3+",
+   "courses": [
+    {
+     "level": "N5",
+     "file": "packs/zh-ja/n5.tsv"
+    },
+    {
+     "level": "N4",
+     "file": "packs/zh-ja/n4.tsv"
+    },
+    {
+     "level": "N3",
+     "file": "packs/zh-ja/n3.tsv"
+    },
+    {
+     "level": "N3+ ①",
+     "file": "packs/zh-ja/plus1.tsv"
+    },
+    {
+     "level": "N3+ ②",
+     "file": "packs/zh-ja/plus2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/zh-ja/sentences/n5.tsv",
+    "packs/zh-ja/sentences/n4.tsv",
+    "packs/zh-ja/sentences/n3.tsv",
+    "packs/zh-ja/sentences/plus1.tsv",
+    "packs/zh-ja/sentences/plus2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/zh-ja/n5.tsv": {
+     "sha": "403c757977f98d2cb444b0268178ec9738a3d7dc",
+     "size": 18321
+    },
+    "packs/zh-ja/n4.tsv": {
+     "sha": "88c9dd1258cbe4704537bde44f2e5703e8e47d2b",
+     "size": 61172
+    },
+    "packs/zh-ja/n3.tsv": {
+     "sha": "6da0cb131a41430e560c3153a22d11ff01f14d1a",
+     "size": 64611
+    },
+    "packs/zh-ja/plus1.tsv": {
+     "sha": "554fe1bb4cb1514ffb3130a1380922ba8781e63b",
+     "size": 88938
+    },
+    "packs/zh-ja/plus2.tsv": {
+     "sha": "7e36c844abb9fe04dae629627fd06cb513bad7c6",
+     "size": 88023
+    },
+    "packs/zh-ja/sentences/n5.tsv": {
+     "sha": "156e1cc8f5e9bc52e7732d51da8399bdf1b8da67",
+     "size": 15354
+    },
+    "packs/zh-ja/sentences/n4.tsv": {
+     "sha": "6e9a1093f46d288a8a7bb56a5d400809119d542a",
+     "size": 53920
+    },
+    "packs/zh-ja/sentences/n3.tsv": {
+     "sha": "c227c740af84099a0c7ea189a4a835ffee1b3982",
+     "size": 54438
+    },
+    "packs/zh-ja/sentences/plus1.tsv": {
+     "sha": "42c823bf9cd0ba96ca8aee8afc697da1a49c1176",
+     "size": 76102
+    },
+    "packs/zh-ja/sentences/plus2.tsv": {
+     "sha": "a5347909198090bfe95c2e0b02bc8afc6c49a5ae",
+     "size": 74418
+    }
+   },
+   "words": 2384,
+   "units": 249,
+   "sentenceCount": 4768,
+   "size": 595297
   },
   {
    "id": "de-fr",
@@ -2212,6 +2408,116 @@
    "size": 392164
   },
   {
+   "id": "zh-fr",
+   "from": "zh",
+   "to": "fr",
+   "order": 4,
+   "name": "法语",
+   "nativeName": "Français",
+   "flag": "🇫🇷",
+   "speechLang": "fr-FR",
+   "script": "latin",
+   "hello": "Bonjour",
+   "levels": "A1~B2+",
+   "articles": [
+    "le",
+    "la",
+    "les",
+    "l'",
+    "un",
+    "une"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/zh-fr/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/zh-fr/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/zh-fr/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/zh-fr/b2.tsv"
+    },
+    {
+     "level": "B2+ ①",
+     "file": "packs/zh-fr/plus1.tsv"
+    },
+    {
+     "level": "B2+ ②",
+     "file": "packs/zh-fr/plus2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/zh-fr/sentences/a1.tsv",
+    "packs/zh-fr/sentences/a2.tsv",
+    "packs/zh-fr/sentences/b1.tsv",
+    "packs/zh-fr/sentences/b2.tsv",
+    "packs/zh-fr/sentences/plus1.tsv",
+    "packs/zh-fr/sentences/plus2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/zh-fr/a1.tsv": {
+     "sha": "e4608b56238796b8888843e2d8fb7857c5ccbfb9",
+     "size": 11582
+    },
+    "packs/zh-fr/a2.tsv": {
+     "sha": "86a6e00437785c0b3fc375a6a0f44fde8f06b206",
+     "size": 25879
+    },
+    "packs/zh-fr/b1.tsv": {
+     "sha": "0a8eac12e6c821deb98a9b50a96f70a79b754d55",
+     "size": 29148
+    },
+    "packs/zh-fr/b2.tsv": {
+     "sha": "b3657be7cdd638f626944a86e4b63d7307c7ac6b",
+     "size": 31171
+    },
+    "packs/zh-fr/plus1.tsv": {
+     "sha": "ba83d8777b2ee4d323f38265d4b8cbda36fdbcda",
+     "size": 54138
+    },
+    "packs/zh-fr/plus2.tsv": {
+     "sha": "45a17f6a2cd13cd6b2554a87b2c06b57f1a87e3f",
+     "size": 53211
+    },
+    "packs/zh-fr/sentences/a1.tsv": {
+     "sha": "c7ca77c2574d8392255484bdcd81a2b88fe34844",
+     "size": 8512
+    },
+    "packs/zh-fr/sentences/a2.tsv": {
+     "sha": "be25faa494b46f1e8e0f509315be40f9d78b9141",
+     "size": 19644
+    },
+    "packs/zh-fr/sentences/b1.tsv": {
+     "sha": "21508f398addffe2af7775c317ad10b78911fbe5",
+     "size": 21699
+    },
+    "packs/zh-fr/sentences/b2.tsv": {
+     "sha": "3e34b265f7512812431c480e62f5c86272b17a7b",
+     "size": 22544
+    },
+    "packs/zh-fr/sentences/plus1.tsv": {
+     "sha": "a42b3a4f5004792d43281675d04974d0d2f5b180",
+     "size": 41019
+    },
+    "packs/zh-fr/sentences/plus2.tsv": {
+     "sha": "e5e2b1eeee64b7e7c5087bf51450e7cf5f8460f9",
+     "size": 39613
+    }
+   },
+   "words": 2371,
+   "units": 250,
+   "sentenceCount": 4742,
+   "size": 358160
+  },
+  {
    "id": "en-de",
    "from": "en",
    "to": "de",
@@ -2754,6 +3060,115 @@
    "units": 246,
    "sentenceCount": 4732,
    "size": 407257
+  },
+  {
+   "id": "zh-de",
+   "from": "zh",
+   "to": "de",
+   "order": 5,
+   "name": "德语",
+   "nativeName": "Deutsch",
+   "flag": "🇩🇪",
+   "speechLang": "de-DE",
+   "script": "latin",
+   "hello": "Hallo",
+   "levels": "A1~B2+",
+   "articles": [
+    "der",
+    "die",
+    "das",
+    "ein",
+    "eine"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/zh-de/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/zh-de/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/zh-de/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/zh-de/b2.tsv"
+    },
+    {
+     "level": "B2+ ①",
+     "file": "packs/zh-de/plus1.tsv"
+    },
+    {
+     "level": "B2+ ②",
+     "file": "packs/zh-de/plus2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/zh-de/sentences/a1.tsv",
+    "packs/zh-de/sentences/a2.tsv",
+    "packs/zh-de/sentences/b1.tsv",
+    "packs/zh-de/sentences/b2.tsv",
+    "packs/zh-de/sentences/plus1.tsv",
+    "packs/zh-de/sentences/plus2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/zh-de/a1.tsv": {
+     "sha": "124c2e3925bb5f5ae0517f04d144a87cba6a6e43",
+     "size": 12073
+    },
+    "packs/zh-de/a2.tsv": {
+     "sha": "d51aaf53a2bcce5188aaf07f88df810c0f95fcc9",
+     "size": 27742
+    },
+    "packs/zh-de/b1.tsv": {
+     "sha": "56f0ebe4aa9a40d4371d32ee942f54ca32f7b146",
+     "size": 31427
+    },
+    "packs/zh-de/b2.tsv": {
+     "sha": "3793f8036f5ace06290e4afa3065a3c6472ee521",
+     "size": 35361
+    },
+    "packs/zh-de/plus1.tsv": {
+     "sha": "ff962ba41094acf6051b1e8fe2915309b458f236",
+     "size": 57281
+    },
+    "packs/zh-de/plus2.tsv": {
+     "sha": "9a59230d78361fc1202502791cef12b4b68db142",
+     "size": 55260
+    },
+    "packs/zh-de/sentences/a1.tsv": {
+     "sha": "1491065620c3fd6cfc395de01568455e48d99619",
+     "size": 8435
+    },
+    "packs/zh-de/sentences/a2.tsv": {
+     "sha": "a2f1713c290be060cf8cb15c7ca5dd979f95904e",
+     "size": 19664
+    },
+    "packs/zh-de/sentences/b1.tsv": {
+     "sha": "cadba0818263238f4f3fa44a8248a0d1ac7de7d1",
+     "size": 22395
+    },
+    "packs/zh-de/sentences/b2.tsv": {
+     "sha": "7d51b2e07e798e8620443d9b7c28753d91936c2a",
+     "size": 24616
+    },
+    "packs/zh-de/sentences/plus1.tsv": {
+     "sha": "3d0c40df712a6cb6cfd916ad78a6e781309c1b1e",
+     "size": 41655
+    },
+    "packs/zh-de/sentences/plus2.tsv": {
+     "sha": "32907dc8002f9229550dd3eea60910574a41eafa",
+     "size": 39571
+    }
+   },
+   "words": 2366,
+   "units": 246,
+   "sentenceCount": 4732,
+   "size": 375480
   },
   {
    "id": "de-es",
@@ -3303,6 +3718,116 @@
    "units": 240,
    "sentenceCount": 4648,
    "size": 387518
+  },
+  {
+   "id": "zh-es",
+   "from": "zh",
+   "to": "es",
+   "order": 6,
+   "name": "西班牙语",
+   "nativeName": "Español",
+   "flag": "🇪🇸",
+   "speechLang": "es-ES",
+   "script": "latin",
+   "hello": "Hola",
+   "levels": "A1~B2+",
+   "articles": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una"
+   ],
+   "courses": [
+    {
+     "level": "A1",
+     "file": "packs/zh-es/a1.tsv"
+    },
+    {
+     "level": "A2",
+     "file": "packs/zh-es/a2.tsv"
+    },
+    {
+     "level": "B1",
+     "file": "packs/zh-es/b1.tsv"
+    },
+    {
+     "level": "B2",
+     "file": "packs/zh-es/b2.tsv"
+    },
+    {
+     "level": "B2+ ①",
+     "file": "packs/zh-es/plus1.tsv"
+    },
+    {
+     "level": "B2+ ②",
+     "file": "packs/zh-es/plus2.tsv"
+    }
+   ],
+   "sentences": [
+    "packs/zh-es/sentences/a1.tsv",
+    "packs/zh-es/sentences/a2.tsv",
+    "packs/zh-es/sentences/b1.tsv",
+    "packs/zh-es/sentences/b2.tsv",
+    "packs/zh-es/sentences/plus1.tsv",
+    "packs/zh-es/sentences/plus2.tsv"
+   ],
+   "generated": true,
+   "files": {
+    "packs/zh-es/a1.tsv": {
+     "sha": "23eca452013261c8732902dd44fe406f9a3285c0",
+     "size": 11678
+    },
+    "packs/zh-es/a2.tsv": {
+     "sha": "f9bf52898db7ed217fff1305a7f5636778944adf",
+     "size": 27389
+    },
+    "packs/zh-es/b1.tsv": {
+     "sha": "84da0de0914c32f1a30a9ac782c0b4d258e88517",
+     "size": 30750
+    },
+    "packs/zh-es/b2.tsv": {
+     "sha": "0ff2a97d2b5fbd8b8d7ef249fd042e5e1dee5361",
+     "size": 32152
+    },
+    "packs/zh-es/plus1.tsv": {
+     "sha": "26409758e3db9828e004309ba01704b7bb0fb2fb",
+     "size": 52169
+    },
+    "packs/zh-es/plus2.tsv": {
+     "sha": "2a4814ebb35bb2a9cb2e1bb9f66520a8eac59ada",
+     "size": 53067
+    },
+    "packs/zh-es/sentences/a1.tsv": {
+     "sha": "5880a03ba0ab6659de9299d6fcdefc106a3811e6",
+     "size": 8336
+    },
+    "packs/zh-es/sentences/a2.tsv": {
+     "sha": "11f619f2cc412fba46c23e9295cdf3743308b6f5",
+     "size": 19377
+    },
+    "packs/zh-es/sentences/b1.tsv": {
+     "sha": "13e5457335bdba870fb9109dc752880726c47a35",
+     "size": 21310
+    },
+    "packs/zh-es/sentences/b2.tsv": {
+     "sha": "a16473e40aa8732bd4697ec6453839cf317ab8d7",
+     "size": 22154
+    },
+    "packs/zh-es/sentences/plus1.tsv": {
+     "sha": "0f7e1b624363b67ae2b8414b2dc0cef255d7a310",
+     "size": 37430
+    },
+    "packs/zh-es/sentences/plus2.tsv": {
+     "sha": "59e04482cacf7bf9d0cf2fa293993aead96062c7",
+     "size": 37678
+    }
+   },
+   "words": 2324,
+   "units": 240,
+   "sentenceCount": 4648,
+   "size": 353490
   }
  ]
 }

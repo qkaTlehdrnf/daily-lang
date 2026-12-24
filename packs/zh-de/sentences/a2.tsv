@@ -1,0 +1,328 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+der Montag	Der Montag ist immer lang.		星期一总是很长。
+der Dienstag	Der Dienstag ist frei.		星期二休息。
+der Mittwoch	Der Mittwoch ist die Mitte der Woche.		星期三是一周的中间。
+der Donnerstag	Der Donnerstag ist mein Lieblingstag.		星期四是我最喜欢的一天。
+der Freitag	Endlich ist Freitag!		终于星期五了！
+der Samstag	Der Markt ist am Samstag.		集市在星期六。
+der Sonntag	Am Sonntag sind die Läden zu, der Sonntag ist ruhig.		星期天商店不开门，星期天很安静。
+der Vormittag	Der Vormittag war ruhig.		上午很安静。
+der Nachmittag	Der Nachmittag ist sonnig.		下午阳光明媚。
+der Mittag	Es ist schon Mittag.		已经中午了。
+der Januar	Mein Geburtstag ist im Januar.		我的生日在一月。
+der Februar	Im Februar schneit es oft.		二月经常下雪。
+der März	Ich fahre im März nach Berlin.		我三月去柏林。
+der April	Der April ist launisch.		四月天气多变。
+der Mai	Der erste Mai ist ein Feiertag.		五月一日是节日。
+der Juni	Die Schule endet im Juni.		学校六月放假。
+der Juli	Der Juli ist heiß.		七月很热。
+der August	Der August war sehr heiß.		八月非常热。
+der September	Der September ist schön.		九月很美好。
+der Dezember	Im Dezember schneit es.		十二月下雪。
+die Farbe	Die Farbe gefällt mir.		我喜欢这个颜色。
+rot	Ich mag rot.		我喜欢红色。
+blau	Mein Auto ist blau.		我的车是蓝色的。
+gelb	Die Blume ist gelb.		这朵花是黄色的。
+grün	Die Ampel ist grün.		现在是绿灯。
+schwarz	Ich trinke den Kaffee schwarz.		我喝黑咖啡。
+weiß	Die Wand ist weiß.		这面墙是白色的。
+grau	Mein Opa hat graue Haare, sein Bart ist grau.		我爷爷头发花白，胡子也是灰色的。
+braun	Meine Augen sind braun.		我的眼睛是棕色的。
+rosa	Sie mag rosa.		她喜欢粉红色。
+die Kleidung	Die Kleidung ist teuer.		这些衣服很贵。
+das Hemd	Er bügelt sein Hemd.		他在熨衬衫。
+die Hose	Ich trage eine schwarze Hose.		我穿着黑裤子。
+das Kleid	Sie trägt ein rotes Kleid.		她穿着一件红衣服。
+der Rock	Ich kaufe einen Rock.		我买一条裙子。
+die Schuhe	Zieh die Schuhe aus.		把鞋脱了吧。
+der Hut	Er trägt einen Hut.		他戴着帽子。
+der Mantel	Der Mantel ist warm.		这件大衣很暖和。
+der Pullover	Ich ziehe einen Pullover an.		我穿上毛衣。
+die Socken	Die Socken sind warm.		这双袜子很暖和。
+das Zimmer	Das Zimmer hat ein großes Fenster.		房间有一扇大窗户。
+die Küche	Die Küche ist sauber.		厨房很干净。
+das Bad	Ich bin im Bad.		我在浴室里。
+das Wohnzimmer	Das Wohnzimmer ist groß.		客厅很大。
+die Tür	Jemand klopft an die Tür.		有人在敲门。
+das Fenster	Er schaut aus dem Fenster.		他从窗户往外看。
+der Tisch	Der Tisch ist rund.		这张桌子是圆的。
+der Stuhl	Der Stuhl ist bequem.		这把椅子很舒服。
+das Bett	Das Bett ist sehr groß.		这张床很大。
+der Garten	Die Kinder spielen im Garten.		孩子们在花园里玩。
+der Käse	Der Käse ist alt.		这奶酪放很久了。
+die Butter	Die Butter ist im Kühlschrank.		黄油在冰箱里。
+das Ei	Das Ei ist frisch.		这个蛋很新鲜。
+die Milch	Die Milch ist kalt.		牛奶是凉的。
+der Zucker	Ohne Zucker, bitte.		请不要加糖。
+das Salz	Es ist zu viel Salz drin.		里面盐放太多了。
+das Hähnchen	Das Hähnchen schmeckt gut.		这鸡肉很好吃。
+das Gemüse	Ich kaufe Gemüse auf dem Markt.		我在市场买蔬菜。
+das Obst	Das Obst ist süß.		水果很甜。
+die Suppe	Ich koche eine Suppe.		我做汤。
+das Frühstück	Zum Frühstück trinke ich Tee.		我早餐喝茶。
+das Mittagessen	Was gibt es zum Mittagessen?		午饭吃什么？
+das Abendessen	Bleibst du zum Abendessen?		你留下来吃晚饭吗？
+lecker	Das war sehr lecker!		刚才那个真好吃！
+der Hunger	Hast du Hunger?		你饿不饿？
+der Durst	Es ist heiß, ich habe großen Durst.		天气热，我渴极了。
+kochen	Er kocht für die Familie.		他给全家做饭。
+die Mahlzeit	Ich esse drei Mahlzeiten am Tag, und jede Mahlzeit ist klein.		我一天吃三顿饭，每顿都不多。
+die Rechnung	Ich zahle die Rechnung.		我来付账。
+der Kuchen	Möchtest du Kuchen?		你想吃点蛋糕吗？
+der Hund	Der Hund bellt.		狗在叫。
+die Katze	Ich habe eine Katze.		我有一只猫。
+der Vogel	Ein Vogel sitzt auf dem Baum.		一只鸟停在树上。
+das Pferd	Sie reitet ein Pferd.		她骑着马。
+die Kuh	Die Kuh steht auf der Wiese.		奶牛站在草地上。
+das Schwein	Der Bauer hat ein Schwein.		农夫有一头猪。
+der Hase	Der Hase ist schnell.		兔子跑得很快。
+die Maus	Eine Maus ist in der Küche.		厨房里有一只老鼠。
+das Tier	Das Tier ist gefährlich.		这只动物很危险。
+der Bär	Im Wald lebt ein Bär.		森林里住着一只熊。
+der Baum	Wir sitzen unter dem Baum.		我们坐在树下。
+die Blume	Die Blume riecht gut.		这花很香。
+der Berg	Der Berg ist im Winter schön.		冬天山上很美。
+das Meer	Das Meer ist ruhig.		海面很平静。
+der Fluss	Der Rhein ist ein langer Fluss.		莱茵河是一条长河。
+der See	Wir schwimmen im See.		我们在湖里游泳。
+der Strand	Der Strand ist voll.		海滩上人很多。
+der Himmel	Schau in den Himmel!		看天空！
+der Stern	Der Stern leuchtet.		这颗星星闪闪发光。
+der Mond	Wir schauen den Mond an.		我们在看月亮。
+die Straße	Die Straße ist ruhig.		这条街很安静。
+die Brücke	Die Brücke ist alt.		这座桥很老。
+der Park	Der Park ist schön.		这个公园很美。
+die Bank	Wir sitzen auf einer Bank.		我们坐在长椅上。
+die Bibliothek	Die Bibliothek ist ruhig.		图书馆很安静。
+das Museum	Wir besuchen das Museum.		我们参观博物馆。
+die Kirche	Am Sonntag gehen wir in die Kirche.		我们星期天去教堂。
+die Post	Die Post ist geschlossen.		邮局关门了。
+die Apotheke	Die Apotheke ist nebenan.		药店就在旁边。
+der Markt	Der Markt ist am Samstag.		集市在星期六。
+neben	Setz dich neben mich.		坐我旁边吧。
+vor	Das Auto steht vor dem Haus.		车在房子前面。
+hinter	Er steht hinter der Tür.		他站在门后面。
+auf	Die Katze schläft auf dem Sofa.		猫在沙发上睡觉。
+unter	Unter dem Bett ist Staub.		床底下有灰尘。
+in	Er ist in seinem Zimmer.		他在他的房间里。
+zwischen	Zwischen uns ist alles gut.		我们之间一切都好。
+gegenüber	Er wohnt gegenüber.		他住在街对面。
+geradeaus	Fahr geradeaus und dann links.		一直往前开，然后左转。
+nah	Die Schule ist ganz nah.		学校离得很近。
+die U-Bahn	Die U-Bahn ist schnell.		地铁很快。
+das Fahrrad	Mein Fahrrad ist kaputt.		我的自行车坏了。
+das Taxi	Das Taxi ist teuer.		出租车很贵。
+das Schiff	Das Schiff ist groß.		这艘船很大。
+die Haltestelle	Ich steige an der nächsten Haltestelle aus.		我在下一站下车。
+der Flughafen	Der Flughafen ist weit weg.		机场离得很远。
+fahren	Er fährt zu schnell.		他开得太快了。
+nehmen	Nimm meinen Schirm.		拿我的伞吧。
+die Verspätung	Entschuldigung für die Verspätung.		对不起，我来晚了。
+der Koffer	Ich packe den Koffer.		我收拾行李箱。
+die Reise	Die Reise war lang.		旅途很长。
+der Urlaub	Wohin fährst du im Urlaub?		你去哪里度假？
+der Pass	Zeigen Sie bitte Ihren Pass.		请出示您的护照。
+die Karte	Ich zahle mit Karte.		我刷卡。
+die Reservierung	Die Reservierung ist für zwei Personen.		预订的是两个人。
+der Tourist	Ich bin Tourist.		我是个游客。
+besuchen	Wir besuchen Berlin.		我们参观柏林。
+das Ausland	Er fährt ins Ausland.		他要出国。
+das Andenken	Das Andenken ist aus Holz.		这个纪念品是木头做的。
+die Sehenswürdigkeit	Wir sehen jede Sehenswürdigkeit.		我们看遍每一处景点。
+der Körper	Mein Körper ist müde.		我的身体很疲倦。
+das Gesicht	Wasch dir das Gesicht.		洗洗脸。
+die Nase	Er hat eine große Nase.		他鼻子很大。
+der Mund	Sprich nicht mit vollem Mund.		嘴里有东西时别说话。
+das Ohr	Er hat rote Ohren, ein Ohr ist kalt.		他耳朵红了，一只耳朵是凉的。
+die Haare	Ich wasche mir die Haare.		我在洗头发。
+der Arm	Er hat einen gebrochenen Arm.		他胳膊断了。
+das Bein	Sie hat lange Beine, das linke Bein ist verletzt.		她的腿很长，左腿受伤了。
+der Rücken	Leg dich auf den Rücken.		仰面躺下。
+der Bauch	Der Bauch ist voll.		我肚子很饱。
+das Fieber	Das Fieber ist weg.		烧已经退了。
+die Erkältung	Die Erkältung dauert lange.		这次感冒持续很久。
+wehtun	Das wird nicht wehtun.		这不会疼的。
+die Schmerzen	Die Schmerzen sind stark.		疼得很厉害。
+der Zahnarzt	Der Zahnarzt ist nett.		这位牙医人很好。
+der Husten	Der Husten ist schlimm.		咳得很厉害。
+sich ausruhen	Ich will mich ausruhen.		我想休息。
+die Tablette	Die Tablette hilft.		这药片很管用。
+das Rezept	Das Rezept ist von meiner Oma.		这是我奶奶的食谱。
+die Gesundheit	Gesundheit! Die Gesundheit geht vor.		祝你健康！健康第一。
+der Beruf	Das ist ein schöner Beruf.		这是个很棒的职业。
+die Krankenschwester	Die Krankenschwester ist nett.		这位护士人很好。
+der Koch	Mein Vater ist Koch.		我爸爸是厨师。
+der Polizist	Frag den Polizisten. Der Polizist weiß es.		问警察吧，他知道。
+der Fahrer	Er ist Busfahrer. Der Fahrer ist müde.		他是公交车司机。司机很累。
+der Ingenieur	Der Ingenieur baut eine Brücke.		工程师在造一座桥。
+der Anwalt	Der Anwalt spricht mit dem Richter.		律师在和法官谈话。
+der Verkäufer	Ich frage den Verkäufer.		我问问售货员。
+der Kellner	Er arbeitet als Kellner.		他当服务员。
+der Bauer	Mein Opa war Bauer.		我爷爷以前是农民。
+die Klasse	Wir sind in derselben Klasse.		我们在同一个班。
+der Schüler	Der Schüler hebt die Hand.		学生举手。
+die Hausaufgaben	Mach deine Hausaufgaben!		做作业吧！
+die Prüfung	Ich habe die Prüfung bestanden.		我通过了考试。
+die Frage	Das ist eine gute Frage.		这个问题很好。
+die Antwort	Ich weiß die Antwort nicht.		我不知道答案。
+das Wort	Schreib ein Wort.		写一个词。
+der Satz	Der Satz ist zu lang.		这个句子太长了。
+die Sprache	Welche Sprache sprichst du?		你说什么语言？
+die Universität	Die Universität ist groß.		这所大学很大。
+öffnen	Der Laden wird gleich öffnen.		商店很快就开门。
+schließen	Die Bank wird bald schließen.		银行很快就关门。
+sitzen	Wo sitzt du?		你坐在哪里？
+laufen	Wir laufen zum Bahnhof.		我们走到车站。
+warten	Warte auf mich!		等等我！
+helfen	Er hilft seiner Mutter.		他帮妈妈的忙。
+geben	Ich gebe dir das Buch.		我把书给你。
+wissen	Weißt du, wo er wohnt?		你知道他住在哪儿吗？
+kennen	Kennst du Anna?		你认识安娜吗？
+denken	Was denkst du?		你觉得怎么样？
+verstehen	Verstehst du Deutsch?		你听得懂德语吗？
+sich erinnern	Erinnerst du dich an mich?		你还记得我吗？
+vergessen	Vergiss den Schirm nicht.		别忘了带雨伞。
+unterrichten	Ich unterrichte gern.		我喜欢教书。
+fragen	Frag deinen Vater.		问问你爸爸。
+antworten	Er antwortet nicht.		他不回答。
+sagen	Ich sage die Wahrheit.		我说的是实话。
+erklären	Der Lehrer erklärt die Regel.		老师在讲解规则。
+zeigen	Ich zeige dir den Weg.		我给你指路。
+erzählen	Er erzählt einen Witz.		他在讲笑话。
+verkaufen	Sie verkaufen Obst.		他们卖水果。
+bezahlen	Kann ich mit Karte bezahlen?		可以刷卡吗？
+suchen	Er sucht eine Arbeit.		他在找工作。
+finden	Wie findest du den Film?		你觉得这部电影怎么样？
+verlieren	Verlier dein Ticket nicht.		别把票弄丢了。
+tragen	Ich trage deine Tasche.		我来帮你拿包。
+legen	Ich lege die Milch in den Kühlschrank.		我把牛奶放进冰箱。
+waschen	Wasch dir die Hände.		洗洗手。
+schicken	Schick mir ein Foto.		发给我一张照片。
+bekommen	Ich bekomme viele E-Mails.		我收到很多邮件。
+anfangen	Ich fange um neun Uhr an.		我九点开始。
+aufhören	Der Regen hört auf.		雨停了。
+ankommen	Der Zug kommt pünktlich an.		火车准时到达。
+abfahren	Wir fahren morgen ab.		我们明天出发。
+zurückkommen	Er ist gestern zurückgekommen.		他昨天回来了。
+bleiben	Bleib hier!		留在这里！
+aufstehen	Steh auf, es ist spät!		起床吧，已经晚了！
+duschen	Er duscht kalt.		他洗冷水澡。
+anziehen	Ich ziehe einen Mantel an.		我穿上一件大衣。
+traurig	Das ist eine traurige Geschichte, sie ist traurig.		这是个悲伤的故事，很悲伤。
+froh	Sie ist froh.		她很高兴。
+wütend	Sei nicht wütend.		你别生气了。
+die Angst	Hab keine Angst.		别害怕。
+besorgt	Sei nicht besorgt.		别担心。
+überrascht	Er sieht überrascht aus.		他看起来很惊讶。
+stolz	Er ist stolz auf seinen Sohn.		他为儿子感到骄傲。
+allein	Er wohnt allein.		他一个人生活。
+verliebt	Ich bin verliebt.		我恋爱了。
+ruhig	Die Stadt ist nachts ruhig.		晚上城市很安静。
+schön	Sie ist sehr schön.		她非常美丽。
+hübsch	Das Kleid ist hübsch.		这条连衣裙很漂亮。
+nett	Mein Nachbar ist nett.		我的邻居人很好。
+jung	Mein Lehrer ist jung.		我的老师很年轻。
+schlank	Er ist schlank geworden.		他瘦了。
+dick	Das Buch ist dick.		这本书很厚。
+lustig	Du bist lustig!		你真逗！
+klug	Das ist ein kluger Hund. Er ist klug.		这只狗很聪明，真机灵。
+schüchtern	Sei nicht schüchtern.		别害羞。
+freundlich	Er ist immer freundlich.		他总是很友好。
+lang	Das ist eine lange Reise, der Tag war lang.		这是一次漫长的旅行，那天过得很漫长。
+kurz	Ich habe kurze Haare, der Rock ist kurz.		我是短发，裙子也很短。
+schwer	Deutsch ist schwer.		德语很难。
+leicht	Das ist leicht!		很简单！
+einfach	Eine einfache Frage, sie ist einfach.		一个简单的问题，很简单。
+schwierig	Das ist schwierig.		那很难。
+schnell	Komm schnell!		快来！
+langsam	Sprich bitte langsam.		请慢慢地说。
+voll	Der Bus ist voll.		公交车满了。
+leer	Der Kühlschrank ist leer.		冰箱是空的。
+sauber	Meine Hände sind sauber.		我的手很干净。
+schmutzig	Die Straße ist schmutzig.		街道很脏。
+offen	Die Tür ist offen.		门开着。
+geschlossen	Die Bank ist heute geschlossen.		银行今天不营业。
+frei	Ist der Platz frei?		这个座位有人吗？
+beschäftigt	Er ist immer beschäftigt.		他总是很忙。
+wichtig	Ich habe einen wichtigen Termin, er ist wichtig.		我有个重要的约会，很重要。
+möglich	Komm so schnell wie möglich.		请尽快过来。
+fertig	Das Essen ist fertig.		饭做好了。
+gleich	Ich komme gleich.		我马上就来。
+immer	Ich liebe dich für immer.		我永远爱你。
+oft	Es regnet oft hier.		这里经常下雨。
+manchmal	Er ist manchmal traurig.		他有时候很难过。
+nie	Er war nie hier.		他从来没来过这里。
+schon	Gehst du schon?		你要走了吗？
+noch	Noch einmal, bitte!		请再来一次！
+bald	Er kommt bald.		他很快就来。
+früh	Es ist noch früh.		时间还早。
+spät	Ich komme heute spät nach Hause.		我今天回家晚。
+später	Ich rufe dich später an.		我晚点给你打电话。
+vorher	Ich war vorher in Paris.		我以前去过巴黎。
+während	Während des Urlaubs lese ich.		假期里我读书。
+die Stunde	Ich warte seit einer Stunde.		我等了一个小时了。
+die Minute	Der Bus kommt in fünf Minuten, jede Minute zählt.		公交车五分钟后来，每分钟都很重要。
+die Uhr	Meine Uhr ist kaputt.		我的手表坏了。
+die Mitternacht	Ich schlafe nach Mitternacht.		我过了午夜才睡。
+das Datum	Schreib das Datum auf.		写下日期。
+der Geburtstag	Mein Geburtstag ist morgen.		我的生日是明天。
+der Feiertag	Am Feiertag ist alles zu.		节假日什么都不开门。
+die Zeit	Die Zeit vergeht schnell.		时光飞逝。
+elf	Der Bus elf kommt.		十一路公交车来了。
+zwölf	Ein Jahr hat zwölf Monate.		一年有十二个月。
+zwanzig	Das kostet zwanzig Euro.		这个二十欧元。
+dreißig	Der Monat hat dreißig Tage.		这个月有三十天。
+hundert	Das kostet hundert Euro.		这个一百欧元。
+tausend	Das Buch hat tausend Seiten.		这本书有一千页。
+erste	Der erste Zug fährt um sechs.		第一班火车六点开。
+letzte	Letzte Woche war ich krank.		上周我生病了。
+die Hälfte	Die Hälfte der Schüler fehlt.		一半学生缺席。
+der Euro	Ein Euro, bitte. Der Euro ist stark.		请付一欧元。欧元很坚挺。
+der Preis	Der Preis ist zu hoch.		价格太高了。
+die Größe	Die Größe passt nicht.		尺码不合适。
+der Kunde	Heute kommen viele Kunden, jeder Kunde ist wichtig.		今天来了很多顾客，每位顾客都很重要。
+der Schlussverkauf	Ich kaufe im Schlussverkauf.		我趁打折买东西。
+die Tasche	Brauchen Sie eine Tasche?		你需要袋子吗？
+das Geschenk	Danke für das Geschenk.		谢谢你的礼物。
+das Kleingeld	Ich habe kein Kleingeld.		我没有零钱。
+der Kassenbon	Behalte den Kassenbon.		请保留收据。
+anprobieren	Ich möchte die Schuhe anprobieren.		我想试穿这双鞋。
+kosten	Das Buch kostet zehn Euro.		这本书卖十欧元。
+das Hobby	Lesen ist mein Hobby.		看书是我的爱好。
+schwimmen	Kannst du schwimmen?		你会游泳吗？
+tanzen	Sie tanzt sehr gut.		她跳舞跳得很好。
+singen	Er singt unter der Dusche.		他洗澡时唱歌。
+das Lied	Das Lied ist traurig.		这首歌很伤感。
+malen	Ich male eine Katze.		我在画一只猫。
+das Foto	Zeig mir das Foto.		给我看看照片。
+das Spiel	Das Spiel beginnt um acht.		比赛八点开始。
+der Fußball	Fußball ist in Deutschland beliebt. Der Fußball ist rund.		足球在德国很受欢迎。球是圆的。
+die Arbeit	Ich habe viel Arbeit.		我有很多工作。
+das Büro	Das Büro ist groß.		办公室很大。
+die Besprechung	Die Besprechung ist vorbei.		会议结束了。
+putzen	Putz dir die Zähne!		刷牙！
+die Dusche	Ich gehe unter die Dusche.		我去洗澡。
+einkaufen	Wir kaufen am Samstag ein. Wir müssen einkaufen.		我们星期六购物。我们得去买东西。
+der Schlüssel	Ich habe den Schlüssel verloren.		我把钥匙弄丢了。
+der Regenschirm	Ich habe den Regenschirm vergessen.		我忘带雨伞了。
+die Brille	Wo ist meine Brille?		我的眼镜在哪儿？
+das Portemonnaie	Ich habe ein Portemonnaie gefunden.		我捡到了一个钱包。
+die Nachricht	Das ist eine gute Nachricht.		这是好消息。
+der Brief	Der Brief ist angekommen.		信到了。
+die Nummer	Ich habe eine neue Nummer.		我有新号码了。
+die Adresse	Schreib die Adresse hier.		把地址写在这里。
+anrufen	Ruf ein Taxi an.		叫一辆出租车。
+die Nachrichten	Die Nachrichten sind schlecht.		新闻很糟糕。
+die Geschichte	Ich mag die deutsche Geschichte.		我喜欢德国历史。
+die Idee	Ich habe keine Idee.		我完全不知道。
+das Problem	Ich habe ein Problem mit dem Handy.		我的手机有问题。
+der Fehler	Ich habe einen Fehler gemacht.		我犯了个错误。
+die Party	Die Party war toll.		派对棒极了。
+einladen	Sie lädt ihre Freunde ein.		她邀请朋友们。
+der Termin	Der Termin ist um zwei.		约在两点。
+das Kino	Das Kino ist voll.		电影院坐满了。
+das Konzert	Ich habe Karten für das Konzert.		我有音乐会的票。
+der Spaziergang	Der Spaziergang war schön.		散步很惬意。
+das Picknick	Das Picknick war super.		野餐很棒。
+der Zoo	Wir gehen am Sonntag in den Zoo.		我们星期天去动物园。
+das Theater	Das Theater ist alt.		这座剧院很古老。
