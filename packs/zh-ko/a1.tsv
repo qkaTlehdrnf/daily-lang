@@ -1,0 +1,274 @@
+# A1 · 韩语 (zh) — scripts/build-pairs.mjs 가 packs/en-ko/a1.tsv + trans/ko/zh/a1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 初次问候 👋
+안녕하세요	annyeonghaseyo	你好	안녕하세요, 제 이름은 미나예요.	Annyeonghaseyo, je ireumeun minayeyo.	你好，我叫美娜。
+안녕히 가세요	annyeonghi gaseyo	再见（对离开的人）	안녕히 가세요, 내일 봬요!	Annyeonghi gaseyo, naeil bwaeyo!	再见，明天见！
+안녕히 계세요	annyeonghi gyeseyo	再见（对留下的人）	선생님, 안녕히 계세요.	Seonsaengnim, annyeonghi gyeseyo.	老师，再见。
+고맙습니다	gomapseumnida	谢谢（亲切）	정말 고맙습니다.	Jeongmal gomapseumnida.	非常感谢你。
+감사합니다	gamsahamnida	谢谢（正式）	초대 감사합니다.	Chodae gamsahamnida.	谢谢你的邀请。
+미안합니다	mianhamnida	对不起	늦어서 미안합니다.	Neujeoseo mianhamnida.	对不起，我来晚了。
+죄송합니다	joesonghamnida	非常抱歉（正式）	기다리게 해서 죄송합니다.	Gidarige haeseo joesonghamnida.	很抱歉让您久等了。
+네	ne	是；对	네, 이건 제 가방이에요.	Ne, igeon je gabangieyo.	对，这是我的包。
+아니요	aniyo	不；没有	아니요, 배 안 고파요.	Aniyo, bae an gopayo.	不，我不饿。
+잘 자요	jal jayo	晚安	잘 자요, 푹 쉬어요.	Jal jayo, puk swieoyo.	晚安，好好睡。
+만나서 반가워요	mannaseo bangawoyo	很高兴认识你	톰, 만나서 반가워요.	Tom, mannaseo bangawoyo.	很高兴认识你，汤姆。
+## 我和你 🙋
+나	na	我（非正式）	나는 용이 무섭지 않아요.	Naneun yongi museopji anayo.	我不怕龙。
+저	jeo	我（谦称）；那（远处）	저는 의사가 되고 싶어요.	Jeoneun uisaga doego sipeoyo.	我想当医生。
+너	neo	你（非正式）	항상 너를 사랑할 거야.	Hangsang neoreul saranghal geoya.	我会永远爱你。
+우리	uri	我们	우리는 저녁을 같이 먹어요.	Urineun jeonyeogeul gachi meogeoyo.	我们一起吃晚饭。
+그	geu	他；那个	그는 새로 온 학생이에요.	Geuneun saero on haksaengieyo.	他是新学生。
+그녀	geunyeo	她	그녀는 아주 친절한 사람이에요.	Geunyeoneun aju chinjeolhan saramieyo.	她是个很善良的人。
+이름	ireum	名字	여기에 이름을 써 주세요.	Yeogie ireumeul sseo juseyo.	请在这里写下您的名字。
+사람	saram	人	저 사람은 우리 선생님이에요.	Jeo sarameun uri seonsaengnimieyo.	那个人是我老师。
+친구	chingu	朋友	저는 매주 친구들을 만나요.	Jeoneun maeju chingudeureul mannayo.	我每周都见朋友。
+있다	itda	有；在	저는 자매가 둘 있어요.	Jeoneun jamaega dul isseoyo.	我有两个姐妹。
+없다	eopda	没有；不在	우리 집에는 욕조가 없어요.	Uri jibeneun yokjoga eopseoyo.	我家没有浴缸。
+아니다	anida	不是	어머니는 서른이 아니라 쉰이세요.	Eomeonineun seoreuni anira swiniseyo.	我妈妈五十岁，不是三十岁。
+## 数字 🔢
+하나	hana	一；一个	뭐 하나 물어봐도 돼요?	Mwo hana mureobwado dwaeyo?	我可以问你一件事吗？
+둘	dul	二；两个	그는 손자가 둘 있어요.	Geuneun sonjaga dul isseoyo.	他有两个孙子。
+셋	set	三；三个	표 세 장 주세요.	Pyo se jang juseyo.	请给我三张票。
+넷	net	四；四个	케이크를 넷으로 나눠야 해요.	Keikeureul neseuro nanwoya haeyo.	要把蛋糕分开成四块。
+다섯	daseot	五；五个	그들의 아들은 다섯 살이에요.	Geudeurui adeureun daseot sarieyo.	他们的儿子五岁了。
+여섯	yeoseot	六；六个	저는 여섯 시에 일어나요.	Jeoneun yeoseot sie ireonayo.	我六点起床。
+일곱	ilgop	七；七个	저는 일곱 시에 일어나요.	Jeoneun ilgop sie ireonayo.	我七点起床。
+여덟	yeodeol	八；八个	학교는 여덟 시에 시작해요.	Hakgyoneun yeodeol sie sijakhaeyo.	学校八点开始上课。
+아홉	ahop	九；九个	제 여동생은 아홉 살이에요.	Je yeodongsaengeun ahop sarieyo.	我妹妹九岁。
+열	yeol	十；发烧	기차는 열 시에 도착해요.	Gichaneun yeol sie dochakhaeyo.	火车十点到。
+## 数字 2 🧮
+일	il	一（汉字词）；工作	우리 집은 일 층이에요.	Uri jibeun il cheungieyo.	我家在一楼。
+이	i	二（汉字词）；这	교실은 이 층에 있어요.	Gyosireun i cheunge isseoyo.	教室在二楼。
+삼	sam	三（汉字词）	시험은 삼 일 뒤예요.	Siheomeun sam il dwiyeyo.	考试在三天后。
+사	sa	四（汉字词）	회의실은 사 층이에요.	Hoeuisireun sa cheungieyo.	会议室在四楼。
+오	o	五（汉字词）	버스가 오 분 뒤에 와요.	Beoseuga o bun dwie wayo.	公交车五分钟后到。
+육	yuk	六（汉字词）	육 개월 동안 한국어를 배웠어요.	Yuk gaewol dongan hangugeoreul baewosseoyo.	我学了六个月韩语。
+칠	chil	七（汉字词）	칠 번 버스를 타세요.	Chil beon beoseureul taseyo.	请坐七路公交车。
+팔	pal	八（汉字词）；胳膊	식당은 팔 층에 있어요.	Sikdangeun pal cheunge isseoyo.	餐厅在八楼。
+구	gu	九（汉字词）	구 번 출구로 나오세요.	Gu beon chulguro naoseyo.	请从九号出口出来。
+십	sip	十（汉字词）	다섯 시 십 분이에요.	Daseot si sip bunieyo.	现在五点十分。
+## 家人 👨‍👩‍👧
+가족	gajok	家人；家庭	우리 가족은 서울에 살아요.	Uri gajogeun seoure sarayo.	我的家人住在首尔。
+아버지	abeoji	父亲；爸爸	아버지는 빨간 차가 있어요.	Abeojineun ppalgan chaga isseoyo.	我爸爸有一辆红色的车。
+어머니	eomeoni	母亲；妈妈	어머니께 안부 전해 주세요.	Eomeonikke anbu jeonhae juseyo.	跟你妈妈问个好。
+아빠	appa	爸爸	아빠는 신문을 보고 계세요.	Appaneun sinmuneul bogo gyeseyo.	爸爸在看报纸。
+엄마	eomma	妈妈	엄마께 드릴 기념품을 샀어요.	Eommakke deuril ginyeompumeul sasseoyo.	我给妈妈买了纪念品。
+아들	adeul	儿子	제 아들은 기차를 좋아해요.	Je adeureun gichareul joahaeyo.	我儿子喜欢火车。
+딸	ttal	女儿	그들의 딸은 아주 똑똑해요.	Geudeurui ttareun aju ttokttokhaeyo.	他们的女儿很聪明。
+아이	ai	孩子	아이들이 아주 예의 바르네요.	Aideuri aju yeui bareuneyo.	孩子们很有礼貌。
+남편	nampyeon	丈夫	제 남편은 매일 요리해요.	Je nampyeoneun maeil yorihaeyo.	我丈夫每天做饭。
+아내	anae	妻子	제 아내는 은행에서 일해요.	Je anaeneun eunhaengeseo ilhaeyo.	我妻子在银行工作。
+## 家人 2 👵
+형	hyeong	哥哥（男生叫）	제 형은 키가 커요.	Je hyeongeun kiga keoyo.	我哥哥个子很高。
+오빠	oppa	哥哥（女生叫）	오빠는 회사에 다녀요.	Oppaneun hoesae danyeoyo.	哥哥在公司上班。
+누나	nuna	姐姐（男生叫）	누나는 저보다 세 살 많아요.	Nunaneun jeoboda se sal manayo.	姐姐比我大三岁。
+언니	eonni	姐姐（女生叫）	제 언니는 서울에서 일해요.	Je eonnineun seoureseo ilhaeyo.	我姐姐在首尔工作。
+동생	dongsaeng	弟弟妹妹	제 동생은 채식주의자예요.	Je dongsaengeun chaesikjuuijayeyo.	我弟弟是素食者。
+남동생	namdongsaeng	弟弟	케이크를 남동생이 먹어 버렸어요.	Keikeureul namdongsaengi meogeo beoryeosseoyo.	蛋糕被弟弟吃了。
+여동생	yeodongsaeng	妹妹	제 여동생은 음악을 좋아해요.	Je yeodongsaengeun eumageul joahaeyo.	我妹妹喜欢音乐。
+할아버지	harabeoji	爷爷；外公	할아버지가 체스를 가르쳐 줬어요.	Harabeojiga cheseureul gareuchyeo jwosseoyo.	爷爷教我国际象棋。
+할머니	halmeoni	奶奶；外婆	할머니는 작은 정원이 있으세요.	Halmeonineun jageun jeongwoni isseuseyo.	我奶奶有个小花园。
+부모님	bumonim	父母	부모님이 가도 된다고 하셨어요.	Bumonimi gado doendago hasyeosseoyo.	父母允许我去了。
+## 食物和饮料 🍚
+물	mul	水	저는 물을 많이 마셔요.	Jeoneun mureul mani masyeoyo.	我喝很多水。
+커피	keopi	咖啡	커피 두 잔 주세요.	Keopi du jan juseyo.	请给我两杯咖啡。
+차	cha	茶；车	저는 차와 커피를 좋아해요.	Jeoneun chawa keopireul joahaeyo.	我喜欢茶和咖啡。
+빵	ppang	面包	저는 아침으로 빵을 먹어요.	Jeoneun achimeuro ppangeul meogeoyo.	我早餐吃面包。
+밥	bap	米饭；饭	밥 할 줄 알아요?	Bap hal jul arayo?	你会煮饭吗？
+고기	gogi	肉	저는 고기를 안 먹어요.	Jeoneun gogireul an meogeoyo.	我不吃肉。
+생선	saengseon	鱼	저는 금요일마다 생선을 먹어요.	Jeoneun geumyoilmada saengseoneul meogeoyo.	我每周五吃鱼。
+사과	sagwa	苹果	중력 때문에 사과가 떨어져요.	Jungnyeok ttaemune sagwaga tteoreojyeoyo.	因为重力，苹果会掉下来。
+먹다	meokda	吃	우리는 이 식탁에서 먹어요.	Urineun i siktageseo meogeoyo.	我们在这张桌子上吃饭。
+마시다	masida	喝	커피를 좋아하지만 차를 마셔요.	Keopireul joahajiman chareul masyeoyo.	我喜欢咖啡，但是我喝茶。
+## 韩国料理 🍲
+김치	gimchi	泡菜	저는 매일 김치를 먹어요.	Jeoneun maeil gimchireul meogeoyo.	我每天吃泡菜。
+불고기	bulgogi	韩式烤牛肉	불고기 이 인분 주세요.	Bulgogi i inbun juseyo.	请来两人份烤牛肉。
+비빔밥	bibimbap	拌饭	비빔밥에 채소가 많아요.	Bibimbabe chaesoga manayo.	拌饭里有很多蔬菜。
+김밥	gimbap	紫菜包饭	김밥 두 줄 주세요.	Gimbap du jul juseyo.	请给我两条紫菜包饭。
+떡볶이	tteokbokki	辣炒年糕	이 떡볶이는 너무 매워요.	I tteokbokkineun neomu maewoyo.	这个炒年糕太辣了。
+냉면	naengmyeon	冷面	여름에는 냉면이 최고예요.	Yeoreumeneun naengmyeoni choegoyeyo.	夏天吃冷面最棒。
+삼겹살	samgyeopsal	烤五花肉	친구들과 삼겹살을 구워 먹었어요.	Chingudeulgwa samgyeopsareul guwo meogeosseoyo.	我和朋友们烤五花肉吃了。
+된장찌개	doenjangjjigae	大酱汤	엄마가 된장찌개를 끓였어요.	Eommaga doenjangjjigaereul kkeuryeosseoyo.	妈妈煮了大酱汤。
+반찬	banchan	菜；配菜	오늘 반찬은 뭐예요?	Oneul banchaneun mwoyeyo?	今天的菜是什么？
+젓가락	jeotgarak	筷子	젓가락 쓸 줄 알아요?	Jeotgarak sseul jul arayo?	你会用筷子吗？
+숟가락	sutgarak	勺子	숟가락 하나 더 주세요.	Sutgarak hana deo juseyo.	请再给我一把勺子。
+## 时间 ⏰
+오늘	oneul	今天	오늘 차가 많이 막혀요.	Oneul chaga mani makhyeoyo.	今天车很多。
+내일	naeil	明天	내일 올 수 있어요?	Naeil ol su isseoyo?	你明天能来吗？
+어제	eoje	昨天	어제 비가 많이 왔어요.	Eoje biga mani wasseoyo.	昨天下了大雨。
+지금	jigeum	现在	저는 지금 집에 있어요.	Jeoneun jigeum jibe isseoyo.	我现在在家。
+날	nal	天；日子	저는 화창한 날을 좋아해요.	Jeoneun hwachanghan nareul joahaeyo.	我很喜欢晴天。
+주	ju	周；星期	다음 주에 시험이 있어요.	Daeum jue siheomi isseoyo.	下周有考试。
+달	dal	月；月亮	오월은 여행하기 좋은 달이에요.	Oworeun yeohaenghagi joeun darieyo.	五月是适合旅行的月份。
+년	nyeon	年	연구는 몇 년 걸려요.	Yeonguneun myeot nyeon geollyeoyo.	研究需要好几年。
+아침	achim	早上；早饭	좋은 아침이에요, 잘 지내요?	Joeun achimieyo, jal jinaeyo?	早上好，你好吗？
+저녁	jeonyeok	傍晚；晚饭	저는 매일 저녁을 요리해요.	Jeoneun maeil jeonyeogeul yorihaeyo.	我每天做晚饭。
+## 地点 🏙️
+집	jip	房子；家	저는 작은 집에 살아요.	Jeoneun jageun jibe sarayo.	我住在一个小房子里。
+학교	hakgyo	学校	저는 버스로 학교에 가요.	Jeoneun beoseuro hakgyoe gayo.	我坐公交车去学校。
+식당	sikdang	餐厅；饭馆	이 식당은 비싸지 않아요.	I sikdangeun bissaji anayo.	这家餐厅不贵。
+역	yeok	车站	어느 버스가 역에 가요?	Eoneu beoseuga yeoge gayo?	哪路公交车去车站？
+병원	byeongwon	医院	병원은 학교 뒤에 있어요.	Byeongwoneun hakgyo dwie isseoyo.	医院在学校后面。
+가게	gage	商店	가게는 아홉 시에 열어요.	Gageneun ahop sie yeoreoyo.	商店九点开门。
+도시	dosi	城市	저는 이 도시가 좋아요.	Jeoneun i dosiga joayo.	我喜欢这个城市。
+나라	nara	国家	나라마다 고유한 문화가 있어요.	Naramada goyuhan munhwaga isseoyo.	每个国家都有自己的文化。
+어디	eodi	哪里	제 열쇠 어디 있어요?	Je yeolsoe eodi isseoyo?	我的钥匙在哪里？
+여기	yeogi	这里	저는 올해 여기 살아요.	Jeoneun olhae yeogi sarayo.	我今年住在这里。
+## 这个和那个 👉
+이것	igeot	这个	이걸 고칠 도구가 필요해요.	Igeol gochil doguga piryohaeyo.	我需要工具来修这个。
+그것	geugeot	那个（离对方近）	제 가방이 그것과 똑같아요.	Je gabangi geugeotgwa ttokgatayo.	我的包跟那个一模一样。
+저것	jeogeot	那个（远处）	이게 저것보다 나아요.	Ige jeogeotboda naayo.	这个比那个好。
+거기	geogi	那里（离对方近）	저는 매주 거기에 가요.	Jeoneun maeju geogie gayo.	我每周都去那里。
+저기	jeogi	那里（远处）	저기에 역이 있어요.	Jeogie yeogi isseoyo.	那里有车站。
+이쪽	ijjok	这边	이쪽으로 오세요.	Ijjogeuro oseyo.	请走这边。
+뭐	mwo	什么（口语）	이번 주말에 뭐 해요?	Ibeon jumare mwo haeyo?	你这个周末做什么？
+누구	nugu	谁	이 영화 감독이 누구예요?	I yeonghwa gamdogi nuguyeyo?	这部电影的导演是谁？
+것	geot	东西；的（事物）	뭔가 만드는 걸 좋아해요.	Mwonga mandeuneun geol joahaeyo.	我喜欢创造东西。
+## 动作 🏃
+가다	gada	去	저는 여름에 바다에 가요.	Jeoneun yeoreume badae gayo.	我夏天去海边。
+오다	oda	来	그를 설득해서 오게 했어요.	Geureul seoldeukhaeseo oge haesseoyo.	我说服他来了。
+보다	boda	看	오늘은 코미디를 보고 싶어요.	Oneureun komidireul bogo sipeoyo.	今天我想看喜剧。
+듣다	deutda	听	저는 버스에서 음악을 들어요.	Jeoneun beoseueseo eumageul deureoyo.	我在公交车上听音乐。
+말하다	malhada	说（话）	그는 자부심을 갖고 말해요.	Geuneun jabusimeul gatgo malhaeyo.	他自豪地说。
+읽다	ikda	读；看（书）	이 책을 읽고 싶어요.	I chaegeul ilgo sipeoyo.	我想看这本书。
+쓰다	sseuda	写；用；苦	펜 또는 연필로 쓰세요.	Pen ttoneun yeonpillo sseuseyo.	请用圆珠笔或铅笔写。
+사다	sada	买	새 휴대폰을 사고 싶어요.	Sae hyudaeponeul sago sipeoyo.	我想买一部新手机。
+하다	hada	做	주말에 뭐 할 계획이에요?	Jumare mwo hal gyehoegieyo?	你周末打算做什么？
+원하다	wonhada	想要	그녀는 명성을 원하지 않아요.	Geunyeoneun myeongseongeul wonhaji anayo.	她不想要名声。
+## 外形和状态 🌈
+크다	keuda	大；（个子）高	저는 큰 회사에 다녀요.	Jeoneun keun hoesae danyeoyo.	我在一家大公司工作。
+작다	jakda	小	이 양말은 너무 작아요.	I yangmareun neomu jagayo.	这双袜子太小了。
+좋다	jota	好	이 영화 정말 좋아요.	I yeonghwa jeongmal joayo.	这部电影非常好看。
+나쁘다	nappeuda	坏；不好	자세가 나쁘면 허리가 아파요.	Jasega nappeumyeon heoriga apayo.	姿势不好，腰会疼。
+새	sae	新的；鸟	이건 제 새 휴대폰이에요.	Igeon je sae hyudaeponieyo.	这是我的新手机。
+오래되다	oraedoeda	旧；年头久	그들은 오래된 폭탄을 찾았어요.	Geudeureun oraedoen poktaneul chajasseoyo.	他们找到了一颗旧炸弹。
+덥다	deopda	热（天气）	팔월이 가장 더운 달이에요.	Parwori gajang deoun darieyo.	八月是最热的月份。
+춥다	chupda	冷的（天气）	오늘 꽤 추워요.	Oneul kkwae chuwoyo.	今天挺冷的。
+비싸다	bissada	贵	제 생각에는 너무 비싸요.	Je saenggageneun neomu bissayo.	我觉得这太贵了。
+싸다	ssada	便宜	이 온라인 쇼핑몰은 싸요.	I ollain syopingmoreun ssayo.	这家网店很便宜。
+## 工作和学习 💼
+일하다	ilhada	工作	저는 매일 열심히 일해요.	Jeoneun maeil yeolsimhi ilhaeyo.	我每天努力工作。
+공부하다	gongbuhada	学习	저는 매일 영어를 공부해요.	Jeoneun maeil yeongeoreul gongbuhaeyo.	我每天学习英语。
+학생	haksaeng	学生	모든 학생이 책이 있어요.	Modeun haksaengi chaegi isseoyo.	每个学生都有一本书。
+선생님	seonsaengnim	老师	선생님께 무례하게 굴지 마요.	Seonsaengnimkke muryehage gulji mayo.	不要对老师无礼。
+책	chaek	书	책은 책상 위에 있어요.	Chaegeun chaeksang wie isseoyo.	书在桌子上。
+펜	pen	钢笔；笔	펜 좀 써도 될까요?	Pen jom sseodo doelkkayo?	我能用一下你的笔吗？
+전화	jeonhwa	电话	전화 좀 받아 주세요.	Jeonhwa jom bada juseyo.	请接一下电话。
+컴퓨터	keompyuteo	电脑	저는 새 컴퓨터가 있어요.	Jeoneun sae keompyuteoga isseoyo.	我有一台新电脑。
+회사	hoesa	公司	제 회사는 서울에 있어요.	Je hoesaneun seoure isseoyo.	我的公司在首尔。
+돈	don	钱	저는 매달 돈을 모아요.	Jeoneun maedal doneul moayo.	我每个月都存钱。
+## 提问和连接 ❓
+무엇	mueot	什么	이것은 무엇이에요?	Igeoseun mueosieyo?	这是什么？
+언제	eonje	什么时候	다음 버스는 언제 와요?	Daeum beoseuneun eonje wayo?	下一班公交车什么时候来？
+왜	wae	为什么	그가 왜 떠났는지 궁금해요.	Geuga wae tteonanneunji gunggeumhaeyo.	我想知道他为什么走了。
+어떻게	eotteoke	怎么；如何	이 글자 어떻게 읽어요?	I geulja eotteoke ilgeoyo?	这个字怎么读？
+얼마	eolma	多少（钱）	표 한 장에 얼마예요?	Pyo han jange eolmayeyo?	一张票多少钱？
+어느	eoneu	哪	이건 어느 나라 국기예요?	Igeon eoneu nara gukgiyeyo?	这是哪国的国旗？
+그리고	geurigo	而且；和	싸요. 그리고 맛있어요.	Ssayo. Geurigo masisseoyo.	很便宜，而且很好吃。
+하지만	hajiman	但是；可是	일본어는 어려워요. 하지만 즐거워요.	Ilboneoneun eoryeowoyo. Hajiman jeulgeowoyo.	日语很难，但是很有趣。
+아주	aju	很；非常	이 케이크는 아주 달아요.	I keikeuneun aju darayo.	这个蛋糕很甜。
+몇	myeot	几	어서 오세요, 몇 분이세요?	Eoseo oseyo, myeot buniseyo?	欢迎光临，几位？
+## 量词 📦
+개	gae	个（量词）；狗	사과 다섯 개 주세요.	Sagwa daseot gae juseyo.	请给我五个苹果。
+명	myeong	名（量词，人）	여기 백 명이 있어요.	Yeogi baek myeongi isseoyo.	这里有一百个人。
+분	bun	分钟；位（敬语）	이삼 분 기다려요.	Isam bun gidaryeoyo.	等几分钟。
+마리	mari	只（量词，动物）	고양이가 두 마리 있어요.	Goyangiga du mari isseoyo.	我有两只猫。
+병	byeong	瓶；病	우리는 종이와 병을 재활용해요.	Urineun jongiwa byeongeul jaehwaryonghaeyo.	我们回收纸和瓶子。
+잔	jan	杯（量词）	차 한 잔 드실래요?	Cha han jan deusillaeyo?	你想喝杯茶吗？
+권	gwon	本（量词，书）	책이 세 권 있어요.	Chaegi se gwon isseoyo.	我有三本书。
+살	sal	岁	올해 스무 살이 돼요.	Olhae seumu sari dwaeyo.	我今年满二十岁。
+원	won	韩元	원은 한국의 화폐예요.	Woneun hangugui hwapyeyeyo.	韩元是韩国的货币。
+번	beon	次；号	방 번호가 몇 번이에요?	Bang beonhoga myeot beonieyo?	你的房间号码是多少？
+## 天气和季节 ☀️
+날씨	nalssi	天气	날씨가 기분에 영향을 줘요.	Nalssiga gibune yeonghyangeul jwoyo.	天气影响我的心情。
+비	bi	雨	유월에는 비가 많이 와요.	Yuworeneun biga mani wayo.	六月经常下雨。
+해	hae	太阳；年	해가 곧 질 거예요.	Haega got jil geoyeyo.	太阳快要下山了。
+봄	bom	春天	봄이 되자 풀이 파래졌어요.	Bomi doeja puri paraejyeosseoyo.	春天草绿了。
+여름	yeoreum	夏天	여름에 저는 바다에 가요.	Yeoreume jeoneun badae gayo.	夏天我去海边。
+가을	gaeul	秋天	가을에 잎이 노랗게 물들었어요.	Gaeure ipi norake muldeureosseoyo.	秋天叶子黄了。
+겨울	gyeoul	冬天	새들은 겨울에 남쪽으로 날아가요.	Saedeureun gyeoure namjjogeuro naragayo.	鸟儿冬天飞往南方。
+따뜻하다	ttatteuthada	温暖；暖和	이 재킷은 따뜻해요.	I jaekiseun ttatteuthaeyo.	这件夹克很暖和。
+바람	baram	风	강한 바람이 불고 있어요.	Ganghan barami bulgo isseoyo.	刮着大风。
+맑다	makda	晴朗；清澈	오늘 하늘이 맑아요.	Oneul haneuri malgayo.	今天天空很晴朗。
+## 交通和旅行 🚌
+자동차	jadongcha	汽车	그 공장은 자동차를 만들어요.	Geu gongjangeun jadongchareul mandeureoyo.	这家工厂生产汽车。
+버스	beoseu	公交车	저는 버스를 기다리고 있어요.	Jeoneun beoseureul gidarigo isseoyo.	我在等公交车。
+기차	gicha	火车	우리는 기차로 국경을 넘었어요.	Urineun gicharo gukgyeongeul neomeosseoyo.	我们坐火车过了边境。
+비행기	bihaenggi	飞机	저는 비행기로 여행해요.	Jeoneun bihaenggiro yeohaenghaeyo.	我坐飞机旅行。
+표	pyo	票	불행히도 표가 다 팔렸어요.	Bulhaenghido pyoga da pallyeosseoyo.	很不幸，票卖完了。
+호텔	hotel	酒店	이 호텔 방은 깨끗해요.	I hotel bangeun kkaekkeuthaeyo.	这个酒店房间很干净。
+여행	yeohaeng	旅行	여행을 미루고 싶지 않아요.	Yeohaengeul mirugo sipji anayo.	我不想把旅行推后。
+왼쪽	oenjjok	左边	핸들이 왼쪽에 있어요.	Haendeuri oenjjoge isseoyo.	方向盘在左边。
+오른쪽	oreunjjok	右边	주유소는 길 오른쪽에 있어요.	Juyusoneun gil oreunjjoge isseoyo.	加油站在路的右边。
+멀다	meolda	远	두 도시는 거리가 멀어요.	Du dosineun georiga meoreoyo.	两个城市的距离很远。
+## 身体和健康 💪
+머리	meori	头	헬멧이 머리를 지켜 줬어요.	Helmesi meorireul jikyeo jwosseoyo.	头盔保护了我的头。
+눈	nun	眼睛；雪	연기 때문에 눈이 아파요.	Yeongi ttaemune nuni apayo.	烟熏得我眼睛疼。
+손	son	手	감기를 예방하려면 손을 씻어요.	Gamgireul yebangharyeomyeon soneul ssiseoyo.	洗手可以预防感冒。
+발	bal	脚	그의 발에서 피가 나요.	Geuui bareseo piga nayo.	他的脚流血了。
+아프다	apeuda	疼；生病	아파서 출근 안 했어요.	Apaseo chulgeun an haesseoyo.	我生病了，所以没上班。
+의사	uisa	医生	그녀는 의사가 되길 바라요.	Geunyeoneun uisaga doegil barayo.	她希望成为医生。
+약	yak	药	천식 때문에 약이 필요해요.	Cheonsik ttaemune yagi piryohaeyo.	我因为哮喘需要吃药。
+피곤하다	pigonhada	累	피곤했지만 그는 그래도 갔어요.	Pigonhaetjiman geuneun geuraedo gasseoyo.	尽管很累，他还是去了。
+자다	jada	睡觉	저는 열한 시에 자요.	Jeoneun yeolhan sie jayo.	我十一点睡觉。
+건강하다	geonganghada	健康	운동은 사람을 건강하게 해요.	Undongeun sarameul geonganghage haeyo.	运动使人健康。
+## 爱好和日常 🎵
+좋아하다	joahada	喜欢	저는 여행하는 걸 좋아해요.	Jeoneun yeohaenghaneun geol joahaeyo.	我喜欢旅行。
+음악	eumak	音乐	어떤 종류의 음악을 좋아해요?	Eotteon jongnyuui eumageul joahaeyo?	你喜欢哪种音乐？
+영화	yeonghwa	电影	오늘 밤에 영화 봐요.	Oneul bame yeonghwa bwayo.	我们今晚看电影吧。
+운동	undong	运动	운동은 스트레스에 도움이 돼요.	Undongeun seuteureseue doumi dwaeyo.	运动有助于缓解压力。
+놀다	nolda	玩	아이가 장난감을 가지고 놀아요.	Aiga jangnangameul gajigo norayo.	孩子在玩玩具。
+주말	jumal	周末	저는 주말마다 운동을 해요.	Jeoneun jumalmada undongeul haeyo.	我每个周末都运动。
+함께	hamkke	一起	우리는 함께 이 일을 해냈어요.	Urineun hamkke i ireul haenaesseoyo.	我们共同完成了这个任务。
+사랑하다	saranghada	爱	저는 우리 가족을 사랑해요.	Jeoneun uri gajogeul saranghaeyo.	我爱我的家。
+행복하다	haengbokhada	幸福	행복한 어린 시절을 보냈어요.	Haengbokhan eorin sijeoreul bonaesseoyo.	我的童年很幸福。
+매일	maeil	每天	저는 매일 개를 산책시켜요.	Jeoneun maeil gaereul sanchaeksikyeoyo.	我每天遛狗。
+## 常用语 💬
+주세요	juseyo	请给我	그럴 경우엔 전화해 주세요.	Geureol gyeonguen jeonhwahae juseyo.	那种情况下请给我打电话。
+괜찮아요	gwaenchanayo	没关系	의견이 달라도 괜찮아요.	Uigyeoni dallado gwaenchanayo.	意见不同也没关系。
+여보세요	yeoboseyo	喂	여보세요, 왕 선생님이세요?	Yeoboseyo, wang seonsaengnimiseyo?	喂，是王老师吗？
+어서 오세요	eoseo oseyo	欢迎光临	어서 오세요, 몇 분이세요?	Eoseo oseyo, myeot buniseyo?	欢迎光临，几位？
+잘 먹겠습니다	jal meokgetseumnida	我开动了（饭前用语）	다 같이 잘 먹겠습니다.	Da gachi jal meokgetseumnida.	大家一起说“我开动了”。
+잘 먹었습니다	jal meogeotseumnida	谢谢款待（饭后用语）	정말 맛있었어요. 잘 먹었습니다.	Jeongmal masisseosseoyo. Jal meogeotseumnida.	真好吃。我吃好了，谢谢。
+축하합니다	chukhahamnida	祝贺；恭喜	결혼을 축하합니다.	Gyeolhoneul chukhahamnida.	恭喜你们结婚。
+실례합니다	sillyehamnida	打扰了；告辞了	실례합니다, 들어가도 될까요?	Sillyehamnida, deureogado doelkkayo?	打扰了，可以进来吗？
+천천히	cheoncheonhi	慢慢地	안개 속에서는 천천히 운전해요.	Angae sogeseoneun cheoncheonhi unjeonhaeyo.	雾天要慢慢开车。
+정말	jeongmal	真的	그 코미디언은 정말 웃겨요.	Geu komidieoneun jeongmal utgyeoyo.	那个喜剧演员真好笑。
+## 必备动词 🔑
+살다	salda	住；生活	많은 동물이 숲에 살아요.	Maneun dongmuri supe sarayo.	森林里住着很多动物。
+넣다	neota	放进	물건을 상자에 넣어 주세요.	Mulgeoneul sangjae neoeo juseyo.	请把东西放进盒子里。
+되다	doeda	成为；可以	의사가 되고 싶어요.	Uisaga doego sipeoyo.	我想成为医生。
+다니다	danida	上（学、班）	그는 사립 학교에 다녀요.	Geuneun sarip hakgyoe danyeoyo.	他上私立学校。
+나오다	naoda	出来	설문 조사 결과가 나왔어요.	Seolmun josa gyeolgwaga nawasseoyo.	问卷的结果出来了。
+들어가다	deureogada	进去	실례하겠다고 하며 들어가요.	Sillyehagetdago hamyeo deureogayo.	我说着“打扰了”走进去。
+나가다	nagada	出去	비가 왔지만 우리는 나갔어요.	Biga watjiman urineun nagasseoyo.	虽然下雨，我们还是出去了。
+들어오다	deureooda	进来	월급은 월말에 들어와요.	Wolgeubeun wolmare deureowayo.	工资月底发。
+켜다	kyeoda	打开（电器）	자막을 켜 주세요.	Jamageul kyeo juseyo.	请打开字幕。
+끄다	kkeuda	关掉（电器）	모든 기기를 꺼 주세요.	Modeun gigireul kkeo juseyo.	关掉所有设备。
+신다	sinda	穿（鞋、袜）	그는 갈색 신발을 신었어요.	Geuneun galsaek sinbareul sineosseoyo.	他穿着棕色的鞋。
+벗다	beotda	脱	너무 더워서 외투를 벗었어요.	Neomu deowoseo oetureul beoseosseoyo.	太热了，我把外衣脱了。
+## 必备词 ⭐
+다음	daeum	下一个	다음 모퉁이에서 왼쪽으로 도세요.	Daeum motungieseo oenjjogeuro doseyo.	请在下一个拐角向左转。
+또	tto	又；再	오늘 또 비가 와요.	Oneul tto biga wayo.	今天又下雨了。
+다	da	都；全	이 요리들 다 좋아해요.	I yorideul da joahaeyo.	这些菜我都喜欢。
+좀	jom	稍微；请	쓰레기 좀 버려 주세요.	Sseuregi jom beoryeo juseyo.	请把垃圾拿出去。
+이제	ije	现在；如今	이제 박수를 쳐도 돼요.	Ije baksureul chyeodo dwaeyo.	现在可以鼓掌了。
+이번	ibeon	这次	이번 시험에 자신 있어요.	Ibeon siheome jasin isseoyo.	我对这次考试很有信心。
+올해	olhae	今年	올해 저는 여기 살아요.	Olhae jeoneun yeogi sarayo.	今年我住在这里。
+작년	jangnyeon	去年	우리는 작년에 부산으로 이사했어요.	Urineun jangnyeone busaneuro isahaesseoyo.	我们去年搬到了釜山。
+내년	naenyeon	明年	내년에 유학 갈 생각이에요.	Naenyeone yuhak gal saenggagieyo.	我打算明年留学。
+여자	yeoja	女人	새 시장은 여자예요.	Sae sijangeun yeojayeyo.	新市长是女的。
+남자	namja	男人	저 남자는 누구예요?	Jeo namjaneun nuguyeyo?	那个男人是谁？
+아기	agi	婴儿	아기가 아기 침대에서 자요.	Agiga agi chimdaeeseo jayo.	宝宝睡在婴儿床里。
+## 人与感受 🙂
+싫다	silta	讨厌；不愿意	책 빌려주는 거 싫어요.	Chaek billyeojuneun geo sireoyo.	我不喜欢把书借给别人。
+싫어하다	sireohada	不喜欢	싫어하는 음식 있어요?	Sireohaneun eumsik isseoyo?	你有不喜欢的食物吗？
+힘들다	himdeulda	累；辛苦	아이를 돌보는 일은 힘들어요.	Aireul dolboneun ireun himdeureoyo.	照料孩子很累。
+고마워요	gomawoyo	谢谢你	일부러 와 주셔서 고마워요.	Ilbureo wa jusyeoseo gomawoyo.	谢谢你特意来。
+당신	dangsin	你（夫妻间或书面）	당신 뒤에 누가 있어요?	Dangsin dwie nuga isseoyo?	谁在你后面？
+그들	geudeul	他们	그들은 일요일에 교회에 가요.	Geudeureun iryoire gyohoee gayo.	他们星期天去教堂。
+어떤	eotteon	什么样的；某	어떤 과일을 좋아해요?	Eotteon gwaireul joahaeyo?	你喜欢哪种水果？
+이런	ireon	这样的	이런 상황은 아주 흔해요.	Ireon sanghwangeun aju heunhaeyo.	这种情况很普遍。
+음식	eumsik	食物；饭菜	저는 간단한 음식을 좋아해요.	Jeoneun gandanhan eumsigeul joahaeyo.	我喜欢简单的食物。
+과일	gwail	水果	저는 시장에서 과일을 사요.	Jeoneun sijangeseo gwaireul sayo.	我在市场买水果。
+책상	chaeksang	书桌	제 책상이 어질러져 있어요.	Je chaeksangi eojilleojyeo isseoyo.	我的书桌很乱。
+층	cheung	楼；层	제 사무실은 삼 층에 있어요.	Je samusireun sam cheunge isseoyo.	我的办公室在三楼。

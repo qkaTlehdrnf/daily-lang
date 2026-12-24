@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.18.0';
-// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
+const APP_VERSION = '0.19.0';
+// 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.19.0', '이제 일곱 언어 모두 서로 배울 수 있어요! 외국인을 위한 한국어 과정(영어·중국어·일본어·프랑스어·독일어·스페인어로 배우는 한국어, 단어 약 2,500개)과 중국어로 배우는 과정·중국어 화면이 생겼어요', 'Learn Korean! A new Korean course for English, Chinese, Japanese, French, German and Spanish speakers (about 2,500 words, with romanization). Chinese speakers can now use the app in Chinese and learn all six other languages', '韓国語が学べるようになりました！約2,500語、ローマ字の読み付きです。中国語で学ぶコースと中国語の画面も加わりました', 'Apprenez le coréen ! Un nouveau cours d’environ 2 500 mots, avec la romanisation. L’app est aussi disponible en chinois, avec des cours pour les sinophones', 'Lerne Koreanisch! Ein neuer Kurs mit etwa 2.500 Wörtern und Umschrift. Die App gibt es jetzt auch auf Chinesisch, mit Kursen für Chinesischsprachige', '¡Aprende coreano! Un curso nuevo de unas 2500 palabras, con romanización. La app también está en chino, con cursos para hablantes de chino', '现在可以用中文学习了！新增用中文学习韩语、英语、日语、法语、德语和西班牙语的课程，应用界面也有中文了'],
   ['0.18.0', '레슨과 복습마다 예문 문제가 5개 이상 나와요. 문장의 뜻 고르기와 뜻에 맞는 문장 고르기가 번갈아 나옵니다', 'Every lesson and review now has at least 5 example sentence questions, alternating between choosing what a sentence means and choosing the sentence that matches a meaning', 'レッスンと復習のたびに例文の問題が5問以上出ます。文の意味を選ぶ問題と、意味に合う文を選ぶ問題が交互に出ます', 'Chaque leçon et chaque révision contient au moins 5 questions sur des phrases : choisir le sens d’une phrase, puis choisir la phrase qui correspond au sens', 'Jede Lektion und jede Wiederholung enthält jetzt mindestens 5 Satzaufgaben: abwechselnd die Bedeutung eines Satzes und den passenden Satz zu einer Bedeutung wählen', 'Cada lección y cada repaso tiene al menos 5 preguntas con frases: elegir qué significa una frase y elegir la frase que corresponde a un significado'],
   ['0.17.0', '단어가 두 배로 늘었어요! 여섯 언어 모두 약 1,200개에서 약 2,400개로, 새 단어마다 예문 2개씩. 새 단원은 기존 과정 뒤(HSK 4+·N3+·B2+)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words! All six languages go from about 1,200 to about 2,400 words, each new word with 2 example sentences. New units come after the existing course (HSK 4+, N3+, B2+), so your progress is unchanged', '単語が2倍になりました！6言語すべて約1,200語から約2,400語へ、新しい単語には例文が2つずつ付きます。新しいユニットは今までのコースの後（HSK 4+・N3+・B2+）に続くので、記録はそのままです', 'Deux fois plus de mots ! Les six langues passent d’environ 1 200 à environ 2 400 mots, avec 2 phrases d’exemple par nouveau mot. Les nouvelles unités suivent le parcours existant (HSK 4+, N3+, B2+) : vos progrès ne changent pas', 'Doppelt so viele Wörter! Alle sechs Sprachen wachsen von etwa 1.200 auf etwa 2.400 Wörter, jedes neue Wort mit 2 Beispielsätzen. Die neuen Lektionen folgen auf den bisherigen Kurs (HSK 4+, N3+, B2+), dein Lernstand bleibt erhalten', '¡El doble de palabras! Los seis idiomas pasan de unas 1200 a unas 2400 palabras, cada palabra nueva con 2 frases de ejemplo. Las unidades nuevas van después del curso actual (HSK 4+, N3+, B2+), así que tu progreso no cambia'],
   ['0.16.1', '설정의 "지금 업데이트 확인"에서 새 설치 파일이 필요하면 바로 받는 버튼이 나와요. 새 버전을 확인하지 못했을 때 "최신 버전"이라고 잘못 나오던 문제도 고쳤어요', '“Check for updates” in Settings now shows a download button when a new install file is needed, and no longer says “up to date” when the check failed', '設定の「アップデートを確認」で、新しいインストールファイルが必要なときはダウンロードボタンが出ます。確認に失敗したのに「最新です」と表示される問題も直しました', 'Dans les réglages, « Rechercher des mises à jour » affiche un bouton de téléchargement quand un nouveau fichier est nécessaire, et n’indique plus « à jour » si la vérification a échoué', '„Nach Updates suchen“ zeigt jetzt einen Download-Knopf, wenn eine neue Installationsdatei nötig ist, und meldet nicht mehr „aktuell“, wenn die Prüfung fehlgeschlagen ist', '«Buscar actualizaciones» muestra ahora un botón de descarga cuando hace falta un nuevo archivo, y ya no dice «al día» si la comprobación falló'],
@@ -45,7 +46,7 @@ const $app = document.getElementById('app');
 /* ================= 화면 글자 번역 =================
    앱 화면의 글자는 한국어 원문을 열쇠로 삼아, 내가 쓰는 언어(설정 → 내가 쓰는 언어)의 번역을 찾아 씁니다.
    - 한국어 화자: 원문 그대로
-   - 번역이 있는 언어: 그 번역 (지금은 영어)
+   - 번역이 있는 언어: 그 번역 (영어·일본어·프랑스어·독일어·스페인어·중국어)
    - 번역이 아직 없는 언어: 영어 (한국어보다 읽을 수 있는 사람이 많아서)
    (따로 파일로 두지 않는 까닭: 이미 설치된 앱의 바로 업데이트는 정해진 파일만 받아서, 새 파일은 못 받아요)
    새 문구를 넣을 때는 tr('한국어 문구')로 감싸고, 아래 표에 같은 열쇠로 번역을 추가하세요.
@@ -57,6 +58,10 @@ const UI_TEXT = {
     '히라가나': 'Hiragana',
     '단어': 'Word',
     '발음기호': 'IPA',
+    '로마자': 'Romanization',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Type words in Hangul (romanization works too) and say them out loud',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': 'You can type in Hangul or in romanization. Spacing doesn\'t matter.',
+    '예: 학교 또는 hakgyo': 'e.g. 학교 or hakgyo',
     '새 단어 1': 'New words 1',
     '새 단어를 보고 바로 떠올려 보는 연습': 'See new words and practice recalling them right away',
     '새 단어 2': 'New words 2',
@@ -414,6 +419,10 @@ const UI_TEXT = {
     '히라가나': 'ひらがな',
     '단어': '単語',
     '발음기호': '発音記号',
+    '로마자': 'ローマ字',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'ハングルで書いて(ローマ字でもOK)、声に出して言う練習',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': 'ハングルでもローマ字でも正解です。分かち書きは気にしなくて大丈夫です。',
+    '예: 학교 또는 hakgyo': '例：학교 または hakgyo',
     '새 단어 1': '新しい単語 1',
     '새 단어를 보고 바로 떠올려 보는 연습': '新しい単語を見て、すぐに思い出す練習',
     '새 단어 2': '新しい単語 2',
@@ -771,6 +780,10 @@ const UI_TEXT = {
     '히라가나': 'Hiragana',
     '단어': 'Mot',
     '발음기호': 'API',
+    '로마자': 'Romanisation',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Écrire en hangeul (la romanisation marche aussi) et parler à voix haute',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': 'Vous pouvez écrire en hangeul ou en romanisation. Les espaces ne comptent pas.',
+    '예: 학교 또는 hakgyo': 'ex. : 학교 ou hakgyo',
     '새 단어 1': 'Nouveaux mots 1',
     '새 단어를 보고 바로 떠올려 보는 연습': 'Voir de nouveaux mots et s\'entraîner à s\'en souvenir tout de suite',
     '새 단어 2': 'Nouveaux mots 2',
@@ -1128,6 +1141,10 @@ const UI_TEXT = {
     '히라가나': 'Hiragana',
     '단어': 'Wort',
     '발음기호': 'IPA',
+    '로마자': 'Umschrift',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Wörter auf Hangul tippen (Umschrift geht auch) und laut sprechen',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': 'Du kannst Hangul oder Umschrift tippen. Leerzeichen spielen keine Rolle.',
+    '예: 학교 또는 hakgyo': 'z. B. 학교 oder hakgyo',
     '새 단어 1': 'Neue Wörter 1',
     '새 단어를 보고 바로 떠올려 보는 연습': 'Neue Wörter sehen und gleich wieder abrufen',
     '새 단어 2': 'Neue Wörter 2',
@@ -1485,6 +1502,10 @@ const UI_TEXT = {
     '히라가나': 'Hiragana',
     '단어': 'Palabra',
     '발음기호': 'AFI',
+    '로마자': 'Romanización',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': 'Escribe en hangul (también vale la romanización) y habla en voz alta',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': 'Puedes escribir en hangul o en romanización. Los espacios no importan.',
+    '예: 학교 또는 hakgyo': 'p. ej.: 학교 o hakgyo',
     '새 단어 1': 'Palabras nuevas 1',
     '새 단어를 보고 바로 떠올려 보는 연습': 'Mira palabras nuevas y recuérdalas enseguida',
     '새 단어 2': 'Palabras nuevas 2',
@@ -1836,8 +1857,366 @@ const UI_TEXT = {
     '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': 'Inicia sesión con tu cuenta de Microsoft en el navegador…',
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive llegará pronto (falta registrar la app).',
   },
+  zh: {
+    '병음': '拼音',
+    '한자': '汉字',
+    '히라가나': '平假名',
+    '단어': '单词',
+    '발음기호': '音标',
+    '로마자': '罗马字',
+    '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': '用韩文输入（也可以打罗马字）并开口说的练习',
+    '한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.': '用韩文或罗马字写都算对。不用在意空格。',
+    '예: 학교 또는 hakgyo': '例：학교 或 hakgyo',
+    '새 단어 1': '新单词 1',
+    '새 단어를 보고 바로 떠올려 보는 연습': '看新单词，马上回想的练习',
+    '새 단어 2': '新单词 2',
+    '소리와 성조': '发音和声调',
+    '여러 목소리로 듣고 성조와 발음을 구별하는 연습': '听不同的声音，分辨声调和发音的练习',
+    '쓰고 말하기': '写与说',
+    '한자를 직접 쓰고, 병음을 입력하고, 소리 내어 말하는 연습': '写汉字、输入拼音、开口说的练习',
+    '문장 만들기': '造句',
+    '배운 단어로 문장을 직접 조립하는 연습': '用学过的单词组成句子的练习',
+    '단원 마무리': '单元总结',
+    '단원 전체를 섞어서 풀어 보는 마무리': '把整个单元混在一起的总结练习',
+    '듣기': '听力',
+    '여러 목소리로 듣고 발음을 구별하는 연습': '听不同的声音，分辨发音的练习',
+    '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습': '用平假名输入（也可以打罗马字）并开口说的练习',
+    '철자를 직접 쓰고 소리 내어 말하는 연습': '自己拼写并开口说的练习',
+    '철자는 맞아요! 성조까지 쓰면 더 좋아요.': '拼写对了！加上声调就更好了。',
+    '철자는 맞아요! 악센트까지: {w}': '拼写对了！带重音符号：{w}',
+    '관사까지 같이 외우면 좋아요: {w}': '连冠词一起记更好：{w}',
+    '한국어': '中文',
+    '문장': '句子',
+    '성조': '声调',
+    '성조 듣기': '听声调',
+    '문장 속 단어 뜻': '句中词义',
+    '빈칸 채우기': '填空',
+    '문장 듣기': '听句子',
+    '{L} 문장': '{L}句子',
+    '{R} 쓰기': '写{R}',
+    '받아쓰기': '听写',
+    '듣고 문장 만들기': '听后造句',
+    '말하기': '口语',
+    '따라 말하기': '跟读',
+    '한자 쓰기': '写汉字',
+    '짝 맞추기': '配对',
+    '새 단어': '新单词',
+    '1성 ¯': '第一声 ¯',
+    '2성 ˊ': '第二声 ˊ',
+    '3성 ˇ': '第三声 ˇ',
+    '4성 ˋ': '第四声 ˋ',
+    '맞아요': '对',
+    '아니에요': '不对',
+    '새 버전 받는 중': '正在下载新版本',
+    '바꾸는 중…': '正在更新…',
+    '앱을 다시 켜 주세요': '请重新打开应用',
+    '학습': '学习',
+    '단어장': '单词本',
+    '기록': '记录',
+    '설정': '设置',
+    '배울 언어 바꾸기': '更换课程',
+    '연속 학습': '连续学习',
+    '오늘 목표': '今日目标',
+    '단원 {n}': '第 {n} 单元',
+    '잊어 가는 단어 복습': '复习快忘记的单词',
+    '시작!': '开始！',
+    '모든 레슨 완료!': '所有课程都完成了！',
+    '복습과 자유 연습으로 실력을 유지하세요.': '用复习和自由练习保持水平吧。',
+    '지난 단원 보기': '查看之前的单元',
+    '다음 단원 미리 보기 ({n}개 더)': '预览后面的单元（还有 {n} 个）',
+    'v{v} 적용': '应用 v{v}',
+    '새 버전': '新版本',
+    '복습': '复习',
+    '60초': '60秒',
+    '최고 {n}': '最高 {n}',
+    '다시 하기 (+5 XP)': '再做一次 (+5 XP)',
+    '시작하기 (+10 XP)': '开始 (+10 XP)',
+    '단어 {n}개': '{n} 个单词',
+    '배우는 중': '学习中',
+    '배우기': '学习',
+    '받기': '下载',
+    '배운 단어 {n}개': '学过 {n} 个单词',
+    '다시 받으면 이어서 해요': '重新下载后可以继续学习',
+    '지우기': '删除',
+    '받는 중…': '下载中…',
+    '다시 시도': '重试',
+    '내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.': '下载失败。请检查网络连接后再试一次。',
+    '{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.': '要删除{L}课程吗？（{size}）\n学习记录会保留，重新下载后可以继续学习。',
+    '무엇을 배울까요?': '想学什么语言？',
+    '배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.': '只下载想学的语言。以后可以在设置里添加或删除。',
+    '{L}로 배우는 과정': '用{L}学习的课程',
+    '쓰는 언어 바꾸기': '更换我的语言',
+    '{L} 계속 배우기': '继续学{L}',
+    '다른 언어 받기': '下载其他语言',
+    '{L} 언어팩 받는 중…': '正在下载{L}…',
+    '처음 한 번만 받아요 ({size})': '只需下载一次（{size}）',
+    '그만하기': '退出',
+    '앞에서 본 단어 다시 보기': '回看前面的单词',
+    '앞에서 본 단어': '前面的单词',
+    '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': '点一下听发音。当前题目的单词不会显示。',
+    '문제로 돌아가기': '回到题目',
+    '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': '现在退出，本课的进度会丢失。要退出吗？',
+    '예문': '例句',
+    '단어를 누르면 뜻이 보여요': '点单词可以看意思',
+    '이전 예문': '上一个例句',
+    '다음 예문': '下一个例句',
+    '이전 단어': '上一个单词',
+    '다음 단어': '下一个单词',
+    '지금 단어로 돌아가기': '回到当前单词',
+    '알겠어요': '知道了',
+    '천천히': '慢速',
+    '무슨 뜻일까요?': '是什么意思？',
+    '{L}로 뭘까요?': '用{L}怎么说？',
+    '듣고 맞는 단어를 고르세요': '听一听，选出正确的单词',
+    '듣고 뜻을 고르세요': '听一听，选出意思',
+    '성조가 맞는 발음을 고르세요': '选出声调正确的发音',
+    '몇 성일까요? 잘 듣고 고르세요': '是第几声？仔细听后选择',
+    '이 발음의 한자는?': '这个发音是哪个汉字？',
+    '이렇게 읽는 단어는?': '这样读的是哪个单词？',
+    '어떻게 읽을까요?': '怎么读？',
+    '뜻이 맞을까요?': '意思对吗？',
+    '표시한 단어는 무슨 뜻일까요?': '标出的单词是什么意思？',
+    '빈칸에 들어갈 단어는?': '空格里应填哪个单词？',
+    '이 문장은 무슨 뜻일까요?': '这句话是什么意思？',
+    '문장을 듣고 뜻을 고르세요': '听句子，选出意思',
+    '{L}로 맞게 옮긴 문장은?': '哪一句是正确的{L}翻译？',
+    '짝을 맞춰 보세요': '请配对',
+    '듣고 문장을 만들어 보세요': '听一听，组成句子',
+    '{L}로 옮겨 보세요': '翻译成{L}',
+    '확인': '检查',
+    '{n}글자': '{n} 个字',
+    '병음을 입력해 보세요': '请输入拼音',
+    '어떻게 읽는지 히라가나로 써 보세요': '请用平假名写出读音',
+    '듣고 받아쓰세요': '听一听，写下来',
+    '듣고 {R}로 받아쓰세요': '听一听，用{R}写下来',
+    '{L}로 써 보세요': '用{L}写出来',
+    '{L}로 어떻게 말할까요? {R}로 써 보세요': '用{L}怎么说？用{R}写出来',
+    '예: ni3 hao3 → nǐ hǎo, 또는 nihao': '例：ni3 hao3 → nǐ hǎo，或 nihao',
+    '예: taberu → たべる': '例：taberu → たべる',
+    '철자를 입력하세요': '请输入拼写',
+    '성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.': '声调用数字（1~4）输入。不写声调，只要拼写正确也算对。',
+    '로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -': '输入罗马字会变成平假名。ん 打 nn，小 っ 打双辅音（kitte），长音 ー 打 -',
+    'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.': '可以用 ae·oe·ue·ss 代替 ä·ö·ü·ß。不区分大小写。',
+    '대소문자는 상관없어요.': '不区分大小写。',
+    '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.': '不写重音符号（é、ñ 等），只要拼写正确也算对。',
+    '모르겠어요': '不知道',
+    '문장을 듣고 따라 말해 보세요': '听句子并跟读',
+    '소리 내어 말해 보세요': '大声说出来',
+    '먼저 듣기': '先听一听',
+    '버튼을 누르고 말하세요': '按下按钮后说话',
+    '지금은 말할 수 없어요': '现在不方便说话',
+    '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': '没关系。听听发音，再跟读一次吧。',
+    '듣고 있어요…': '正在听…',
+    '들린 말': '听到的是',
+    '(없음)': '（无）',
+    '한 번 더 해 볼까요?': '再试一次好吗？',
+    '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': '需要麦克风权限。可以用下面的按钮跳过。',
+    '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': '无法使用语音识别。请用下面的按钮跳过。',
+    '획순대로 써 보세요': '按笔顺写一写',
+    '획순 보기': '查看笔顺',
+    '작게': '缩小',
+    '크게': '放大',
+    '칸 안에 손가락으로 한 획씩 그어 보세요': '用手指在格子里一笔一笔地写',
+    '획순을 한 번 더 보고 다시 써 보세요.': '再看一遍笔顺，然后重新写一次。',
+    '좋아요!': '很好！',
+    '정확해요!': '正确！',
+    '완벽해요!': '完美！',
+    '잘했어요!': '做得好！',
+    '훌륭해요!': '太棒了！',
+    '{n}연속!': '连对 {n} 题！',
+    '정답은': '正确答案是',
+    '이 단어는 조금 뒤에 한 번 더 나와요.': '这个单词稍后会再出现一次。',
+    '계속': '继续',
+    '레슨 완료!': '课程完成！',
+    '복습 완료!': '复习完成！',
+    '연습 완료!': '练习完成！',
+    '정답률': '正确率',
+    '걸린 시간': '用时',
+    '{n}일 연속 학습!': '连续学习 {n} 天！',
+    '내일도 한입만 하면 이어져요': '明天也来一口，就能继续保持',
+    '오늘 목표 달성!': '今日目标达成！',
+    '헷갈린 단어': '容易混淆的单词',
+    '이 단어들은 내일 복습에 나와요.': '这些单词会在明天的复习中出现。',
+    '계속하기': '继续',
+    '점': '分',
+    '최고 기록!': '新纪录！',
+    '시간 끝!': '时间到！',
+    '맞힌 수': '答对',
+    '최고 기록': '最高纪录',
+    '틀린 단어': '答错的单词',
+    '한 판 더': '再来一局',
+    '아직': '未学',
+    '외움': '已掌握',
+    '기억': '记忆',
+    '전체': '全部',
+    '기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.': '记忆 % 是估算的现在能想起这个单词的概率。',
+    '업데이트 완료!': '更新完成！',
+    '닫기': '关闭',
+    '일': '日',
+    '월': '一',
+    '화': '二',
+    '수': '三',
+    '목': '四',
+    '금': '五',
+    '토': '六',
+    '레벨 {n}': '等级 {n}',
+    '연속 (최고 {n})': '连续（最高 {n}）',
+    '배운 단어': '学过的单词',
+    '외운 단어': '掌握的单词',
+    '지금 기억하고 있을 확률': '现在还记得的概率',
+    '배운 단어 전체의 평균이에요. 복습할수록 오르고, 오래 안 보면 떨어져요.': '这是所有学过单词的平均值。复习会上升，久不看会下降。',
+    '이번 주 XP': '本周 XP',
+    '배운 단어로 자유 연습 (+5 XP)': '用学过的单词自由练习 (+5 XP)',
+    '60초 스피드 퀴즈': '60秒快速问答',
+    '최고 {n}점': '最高 {n} 分',
+    '단어 {n}개부터': '需要 {n} 个单词',
+    '내가 쓰는 언어': '我的语言',
+    '바꾸기': '更换',
+    '배울 언어': '学习的语言',
+    '{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.': '这是用{L}学习的课程。只下载需要的语言，应用就不会占太多空间。删除后学习记录仍会保留。',
+    '이 언어로 배우는 과정은 아직 준비 중이에요.': '用这种语言学习的课程还在准备中。',
+    '하루 목표': '每日目标',
+    '가볍게 10': '轻松 10',
+    '보통 20': '普通 20',
+    '열심히 30': '认真 30',
+    '집중 50': '专注 50',
+    '레슨 하나에 10~15 XP예요.': '一课可得 10~15 XP。',
+    '소리': '声音',
+    '효과음': '音效',
+    '켜기': '开',
+    '끄기': '关',
+    '자동 발음': '自动发音',
+    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': '答对后短暂显示答案，然后自动进入下一题',
+    '말하기 문제': '口语题',
+    '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': '此浏览器不支持语音识别，会用其他题目代替口语题。',
+    '발음 테스트': '测试发音',
+    '목소리 {n}개': '{n} 个声音',
+    '이 브라우저는 음성 읽기를 지원하지 않아요.': '此浏览器不支持语音朗读。',
+    '{L} 음성이 기기에 없을 수 있어요. 휴대폰 설정 → 텍스트 음성 변환에서 {L} 음성을 받아 주세요.': '设备上可能没有{L}语音。请在手机设置 → 文字转语音中下载{L}语音。',
+    '콘텐츠와 업데이트': '内容与更新',
+    '단어와 언어는 오픈소스 저장소 {link}에서 받아 와요. 누군가 저장소에 단어나 언어를 추가하면 앱을 다시 설치하지 않아도 반영돼요.': '单词和语言来自开源仓库 {link}。有人在仓库里添加单词或语言后，不用重新安装应用也会更新。',
+    '지금 쓰는 데이터': '正在使用的数据',
+    'GitHub 최신': 'GitHub 最新',
+    '마지막으로 받은 GitHub 데이터': '上次从 GitHub 下载的数据',
+    '앱에 들어 있는 데이터': '应用内置数据',
+    '웹 버전은 항상 GitHub Pages의 최신 내용이에요.': '网页版始终使用 GitHub Pages 上的最新内容。',
+    '앱 버전': '应用版本',
+    '최신': '最新',
+    '앱 안에서 바로 업데이트됐어요 (처음 설치한 파일은 v{v}, 다시 설치할 필요 없어요)': '已在应用内直接更新（最初安装的文件是 v{v}，无需重新安装）',
+    '새 버전은 바뀐 파일만 받아서 앱 안에서 바로 적용돼요. 새 기기 기능이 들어갈 때만 설치 파일을 다시 받아요.': '新版本只下载有变化的文件，并直接在应用内生效。只有加入新的设备功能时才需要重新下载安装文件。',
+    '지금 업데이트 확인': '检查更新',
+    '기록 백업': '记录备份',
+    '학습 기록은 이 기기에만 저장돼요. 기기를 바꾸기 전에 내보내 두세요.': '学习记录只保存在这台设备上。更换设备前请先导出。',
+    '내보내기': '导出',
+    '가져오기': '导入',
+    '학습 기록 초기화': '重置学习记录',
+    '하루한입': '每日一口',
+    '확인하는 중…': '正在检查…',
+    '단어 {n}개를 최신으로 받았어요.': '已下载最新的 {n} 个单词。',
+    '단어 {n}개를 불러왔어요(GitHub에 연결하지 못함).': '已加载 {n} 个单词（无法连接 GitHub）。',
+    '새 버전 v{v}을 받았어요(바뀐 파일 {n}개). 바로 적용할게요…': '已下载新版本 v{v}（{n} 个文件有变化）。马上应用…',
+    '새 앱 버전 v{v}이 있어요. 이번엔 설치 파일이 필요해요.': '有新的应用版本 v{v}。这次需要安装文件。',
+    '앱은 최신 버전이에요.': '应用已是最新版本。',
+    'v{v} 설치 파일 받기': '下载 v{v} 安装文件',
+    '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.': '打开下载的文件安装即可。请不要卸载现在的应用，这样学习记录才会保留。',
+    '새 앱 버전은 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.': '无法检查新的应用版本。请稍后再试。',
+    '확인하지 못했어요. 인터넷 연결을 확인해 주세요.': '检查失败。请检查网络连接。',
+    '정말 모든 학습 기록을 지울까요? 되돌릴 수 없어요.': '真的要删除所有学习记录吗？此操作无法撤销。',
+    '가져왔어요!': '导入成功！',
+    '백업 파일을 읽지 못했어요.': '无法读取备份文件。',
+    '언어 목록을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.': '无法加载语言列表。请检查网络连接后重新打开。',
+    '실력 테스트로 건너뛰기': '通过测试跳级',
+    '이미 아는 부분은 테스트를 보고 건너뛸 수 있어요. 어디서부터 시작할까요?': '已经会的部分可以通过测试跳过。想从哪里开始？',
+    '다음 단원부터': '从下一单元开始',
+    '{level}부터': '从 {level} 开始',
+    '단원 목록에서 원하는 단원의 ⏩ 버튼을 눌러도 돼요.': '也可以点单元列表中任意单元的 ⏩ 按钮。',
+    '여기까지 건너뛰기': '跳到这里',
+    '단원 {a}~{b}의 단어 {w}개 중에서 {q}문제를 내요.': '从第 {a}~{b} 单元的 {w} 个单词中出 {q} 道题。',
+    '{n}개까지 틀려도 통과예요(❤️). 통과하면 앞 단원을 끝낸 것으로 치고 이 단원부터 시작해요. 건너뛴 단어는 복습에 조금씩 나와요.': '最多答错 {n} 题也能通过（❤️）。通过后，前面的单元算作完成，从这个单元开始。跳过的单词会在复习中慢慢出现。',
+    '테스트 시작': '开始测试',
+    '테스트를 보고 이 단원으로 건너뛰기': '通过测试跳到这个单元',
+    '건너뛰기': '跳过',
+    '테스트로 건너뜀': '已通过测试跳过',
+    '이미 아는 부분은 실력 테스트로 건너뛰기': '已经会一些了？通过测试跳级',
+    '남은 기회': '剩余机会',
+    '실력 테스트': '水平测试',
+    '테스트 통과!': '测试通过！',
+    '이번엔 아쉬워요': '这次有点可惜',
+    '단원 {n}개를 건너뛰었어요. 이제 단원 {u}부터 시작해요.': '跳过了 {n} 个单元。现在从第 {u} 单元开始。',
+    '{a}문제 중 {b}개를 틀려서 테스트가 끝났어요. 차례로 배우거나 다시 도전해 보세요.': '{a} 题中答错了 {b} 题，测试结束。可以按顺序学习，或再挑战一次。',
+    '맞힌 문제': '答对的题',
+    '다시 도전': '再次挑战',
+    '취약한 단어와 문장': '薄弱的单词和句子',
+    '문제를 풀 때마다 단어별·문장별로 틀린 기록을 모아요. 최근에, 자주 틀릴수록 위에 와요.': '每次答题都会按单词和句子记录错误。最近错得越多，排得越靠前。',
+    '자주 틀린 문제': '常错的题',
+    '{x}/{n}번 틀림': '错 {x}/{n} 次',
+    '취약한 단어 집중 연습': '集中练习薄弱单词',
+    '자주 틀린 문장': '常错的句子',
+    '자주 틀린 문장 다시 풀기': '重做常错的句子',
+    '자주 틀리는 단어 {n}개: {w}': '常错的单词 {n} 个：{w}',
+    '공부 알림': '学习提醒',
+    '알림은 화면 위에 배너로 떠요. 배너가 안 보이면 휴대폰 설정 → 알림 → 하루한입 → 공부 알림에서 \'팝업으로 표시\'를 켜 주세요.': '通知会以横幅显示在屏幕上方。如果看不到横幅，请在手机设置 → 通知 → 하루한입 → 学习提醒中打开“弹出显示”。',
+    '뜻 이해': '理解词义',
+    '떠올려 쓰기': '回想书写',
+    '발음과 읽기': '发音和读法',
+    '복습할 단어 {n}개가 기다려요': '有 {n} 个单词等着复习',
+    '{s} 정답률이 {p}%로 가장 낮아요. 집중 연습해요': '{s}的正确率最低，只有 {p}%。集中练习吧',
+    '단원 {n} “{t}” 단어를 {p}%만 기억하고 있어요. 다시 볼까요?': '第 {n} 单元“{t}”的单词只记得 {p}%。要再看看吗？',
+    '다음 레슨: {t}': '下一课：{t}',
+    '실력 분석': '能力分析',
+    '{n}문제 더 풀면 분석해요': '再做 {n} 题就能分析',
+    '잘하는 부분': '擅长的部分',
+    '더 연습할 부분': '需要多练的部分',
+    '오래전에 외운 단어도 최대 {n}일에 한 번은 다시 나와요. 틀리면 곧 다시 물어봐요.': '很久以前掌握的单词，最多 {n} 天也会再出现一次。答错了很快会再问。',
+    '오늘이 얼마 안 남았어요. 자기 전에 한입만 해요 🌙': '今天快结束了。睡前来一口吧 🌙',
+    '🔥 {n}일 연속 기록이 오늘 끊겨요! 레슨 하나면 이어져요': '🔥 连续 {n} 天的记录今天就要断了！学一课就能保持',
+    '{n}일째 쉬고 있어요. 오늘 한입으로 다시 시작해요': '已经休息 {n} 天了。今天从一口重新开始吧',
+    '오늘 아직 한입도 안 했어요. 1분이면 충분해요 ✨': '今天还没来一口呢。一分钟就够了 ✨',
+    '아직 오늘 공부 전이에요. 지금 레슨 하나 어때요?': '今天还没学习。现在来一课怎么样？',
+    '약한 부분: {s}. 눌러서 5분만 집중 연습해요': '薄弱项：{s}。点一下，集中练习 5 分钟',
+    '오늘의 예문': '今日例句',
+    '복습 문제': '复习题',
+    '{w} — 무슨 뜻일까요? 눌러서 풀어 봐요': '{w} — 是什么意思？点一下来答题',
+    '미리 보는 새 단어': '新单词预览',
+    '{h}시': '{h}点',
+    '알림': '通知',
+    '알림은 안드로이드 앱에서 받을 수 있어요.': '通知功能可在安卓应用中使用。',
+    '알림을 받으려면 새 설치 파일(APK)을 한 번 설치해 주세요.': '要接收通知，请安装一次新的安装文件（APK）。',
+    '공부 안 한 날 계속 알리기': '没学习的日子持续提醒',
+    '첫 알림': '第一次提醒',
+    '그 다음': '之后',
+    '{n}시간마다': '每 {n} 小时',
+    '그날 레슨을 하나도 안 하면 밤 10시까지 계속 알려 드려요. 한입이라도 하면 그날 알림은 멈춰요.': '当天一课都没学的话，会一直提醒到晚上 10 点。只要学一口，当天就不再提醒。',
+    '예문·복습 문제 알림': '例句和复习题通知',
+    '정한 시각': '指定时间',
+    '몇 시간마다': '每隔几小时',
+    '잊어 가거나 오래 안 본 단어의 예문과 뜻 문제를 보내 드려요. 누르면 그 단어로 바로 연습해요.': '会发送快忘记或很久没看的单词的例句和词义题。点一下就能直接练习那个单词。',
+    '휴대폰에서 알림이 꺼져 있어요. 설정 → 앱 → 하루한입 → 알림에서 허용해 주세요.': '手机上的通知已关闭。请在设置 → 应用 → 하루한입 → 通知中允许。',
+    '알림 미리 보기': '预览通知',
+    '5초 뒤에 알림이 와요.': '5 秒后会收到通知。',
+    '클라우드 동기화': '云同步',
+    '학습 기록을 내 구글 드라이브나 OneDrive의 이 앱 전용 폴더에 저장하고, 다른 기기의 기록과 자동으로 합쳐요. 다른 파일은 보지 않아요.': '把学习记录保存在你的 Google Drive 或 OneDrive 中本应用专用的文件夹里，并自动与其他设备的记录合并。不会查看其他文件。',
+    '공부를 마치거나 앱을 닫을 때, 다시 열 때 자동으로 동기화해요.': '学完、关闭应用或重新打开时会自动同步。',
+    '구글 드라이브': 'Google Drive',
+    '구글 드라이브 연결': '连接 Google Drive',
+    'OneDrive 연결': '连接 OneDrive',
+    '{P}에 연결돼 있어요.': '已连接到 {P}。',
+    '지금 동기화': '立即同步',
+    '연결 끊기': '断开连接',
+    '마지막 동기화: {t}': '上次同步：{t}',
+    '아직 동기화하지 않았어요.': '还没有同步。',
+    '동기화하는 중…': '正在同步…',
+    '동기화하지 못했어요: {e}': '同步失败：{e}',
+    '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} 的连接已断开。请重新连接。',
+    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': '云同步需要新的安装文件（v{v}）。请用上面的“检查更新”下载。',
+    '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': '云同步可在安卓应用中使用。网页版请使用下面的导出和导入。',
+    '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '要断开连接吗？云端保存的记录不会删除。',
+    '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': '学习记录会与 {P} 同步。也可以另存为文件。',
+    '브라우저에서 마이크로소프트 계정으로 로그인해 주세요…': '请在浏览器中登录你的微软账号…',
+    'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive 连接还在准备中（需要注册应用）。',
+  },
 };
-const UI_LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' };
+const UI_LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', zh: 'zh-CN' };
 let uiLang = 'ko';
 function setUiLang(code) {
   if (!code) code = String((navigator.languages && navigator.languages[0]) || navigator.language || 'ko').slice(0, 2);
@@ -1978,11 +2357,13 @@ function updateMemory(c, ok, today) {
    문자 체계(script)마다 문제 만드는 방식이 조금씩 다릅니다:
    - hanzi: 한자 + 병음(성조). 병음 입력, 한자 쓰기
    - kana : 일본어. 읽기는 히라가나, 입력은 로마자로 쳐도 가나로 바뀝니다. 예문은 데이터에서 띄어 쓴 곳이 문장 조립 타일
-   - latin: 영어·프랑스어·독일어·스페인어. 읽기는 발음기호, 입력은 철자 그대로(악센트·관사는 너그럽게) */
+   - latin: 영어·프랑스어·독일어·스페인어. 읽기는 발음기호, 입력은 철자 그대로(악센트·관사는 너그럽게)
+   - hangul: 한국어. 읽기는 로마자, 입력은 한글·로마자 둘 다. 조사·어미가 붙은 꼴도 같은 단어로 찾습니다(아래 koFind) */
 const SCRIPTS = {
   hanzi: { readingName: '병음', wordName: '한자', readingQuiz: true, typing: 'pinyin' },
   kana: { readingName: '히라가나', wordName: '단어', readingQuiz: true, typing: 'kana', segmented: true },
   latin: { readingName: '발음기호', wordName: '단어', readingQuiz: false, typing: 'spelling', spaced: true },
+  hangul: { readingName: '로마자', wordName: '단어', readingQuiz: true, typing: 'hangul', spaced: true },
 };
 let allPacks = [], languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
 
@@ -2024,6 +2405,103 @@ function parseCourse(text, level) {
     cur.words.push(w); out.words.push(w);
   }
   return out;
+}
+
+/* ================= 한국어 단어 찾기 =================
+   문장 속에서는 단어에 조사가 붙거나(학교 → 학교에서) 어미가 바뀌므로(덥다 → 더워요) 띄어쓰기 한 덩이(어절)를 단어와 맞춰 봅니다.
+   명사류는 "단어 + 조사", 동사·형용사(-다)는 "어간·아/어형·(으)형 + 어미"로 찾습니다. */
+const KO_L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', KO_V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ', KO_T = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ';
+const isHangul = c => c >= '가' && c <= '힣';
+const koSplit = c => { const o = c.charCodeAt(0) - 0xAC00; return [KO_L[Math.floor(o / 588)], KO_V[Math.floor((o % 588) / 28)], KO_T[o % 28].trim()]; };
+const koJoin = (l, v, t = '') => String.fromCharCode(0xAC00 + KO_L.indexOf(l) * 588 + KO_V.indexOf(v) * 28 + (t ? KO_T.indexOf(t) : 0));
+const koTail = (s, t) => { const [l, v] = koSplit(s[s.length - 1]); return s.slice(0, -1) + koJoin(l, v, t); };  // 마지막 글자의 받침 바꾸기
+const KO_NOT_VERB = new Set(['바다', '소다', '판다', '사이다', '캐나다', '베란다', '수다']);
+// 규칙 활용인데 받침 모양이 불규칙과 같은 말 / 받침 모양은 규칙인데 불규칙인 말
+const KO_B_REGULAR = /(입|잡|씹|뽑|접|좁|집|꼽|업|굽히)$/, KO_D_IRREGULAR = /(듣|걷|깨닫|싣|묻|긷)$/, KO_S_IRREGULAR = /(낫|짓|붓|잇|긋|젓)$/, KO_REU_REGULAR = /(따르|치르|들르|다다르)$/;
+const koIsVerb = w => w.length > 1 && w.endsWith('다') && !KO_NOT_VERB.has(w);
+// 동사·형용사의 세 가지 꼴: c = 자음 어미 앞(먹-고), a = 아/어형(먹어, 더워, 불러), n = (으) 어미 앞(먹으-면, 더우-면)
+function koStems(word) {
+  const c = word.slice(0, -1), last = c[c.length - 1], head = c.slice(0, -1), [l, v, t] = koSplit(last);
+  const bright = 'ㅏㅗㅑ'.includes(v), prev = head ? koSplit(head[head.length - 1]) : null;
+  let a = [], n = c;
+  if (/적이$/.test(c)) return { c, a: [c + '에', c + '었', head + '여'], n };
+  if (last === '하') return { c, a: [head + '해', head + '하여'], n };
+  if (t === 'ㅂ' && !KO_B_REGULAR.test(c)) { const b = koTail(c, ''); return { c, a: [b + (/(돕|곱)$/.test(c) ? '와' : '워')], n: b + '우' }; }
+  if (t === 'ㄷ' && KO_D_IRREGULAR.test(c)) { const b = koTail(c, 'ㄹ'); return { c, a: [b + (bright ? '아' : '어')], n: b + '으' }; }
+  if (t === 'ㅅ' && KO_S_IRREGULAR.test(c)) { const b = koTail(c, ''); return { c, a: [b + (bright ? '아' : '어')], n: b + '으' }; }
+  if (t === 'ㅎ' && v !== 'ㅗ' && v !== 'ㅜ' && c.length > 1 && !/(넣|쌓|닿|낳)$/.test(c)) return { c, a: [head + koJoin(l, v === 'ㅑ' ? 'ㅒ' : 'ㅐ')], n: koTail(c, '') };
+  if (t) return { c, a: [c + (bright ? '아' : '어')], n: t === 'ㄹ' ? c : c + '으' };
+  if (last === '르' && head && !KO_REU_REGULAR.test(c)) return { c, a: [koTail(head, 'ㄹ') + ('ㅏㅗ'.includes(prev[1]) ? '라' : '러')].concat(/이르$/.test(c) ? [c + '러'] : []), n };
+  if (v === 'ㅡ') return { c, a: [head + koJoin(l, prev && 'ㅏㅗ'.includes(prev[1]) ? 'ㅏ' : 'ㅓ')], n };
+  if (v === 'ㅗ') a = [head + koJoin(l, 'ㅘ'), c + '아'];
+  else if (v === 'ㅜ') a = [head + koJoin(l, 'ㅝ'), c + '어'];
+  else if (v === 'ㅣ') a = [head + koJoin(l, 'ㅕ'), c + '어'];
+  else if (v === 'ㅚ') a = [head + koJoin(l, 'ㅙ'), c + '어'];
+  else if ('ㅏㅓㅐㅔㅕ'.includes(v)) a = [c, c + '어'];
+  else a = [c + '어'];
+  if (/아니$/.test(c)) a.push(c + '에', c + '야', c + '라');
+  return { c, a, n };
+}
+const KO_END_C = /^(다|고|지|죠|네|는|기|거|게(?![가를는도의])|구|군|자|도록|던|든|더|겠|습|잖|길|긴|나요|니\?|곤)/, KO_END_A = /^(요|서|도|야|라|다|주|줘|준|줄|보|봐|볼|두|버|지|졌|진|져|질|있|하|했|내|냈)/, KO_END_N = /^(면|니|려|러|세|시|신|실|십|셔|셨|며|므|라|마|오|나|는|네|ㅂ시다)/;
+function koVerbHit(tok, st) {
+  if (st.a.includes(tok)) return true;
+  for (const a of st.a) {
+    if (tok.startsWith(a) && KO_END_A.test(tok.slice(a.length))) return true;
+    if (!koSplit(a[a.length - 1])[2] && tok.startsWith(koTail(a, 'ㅆ'))) return true;  // 먹었-, 더웠-, 했-
+  }
+  if (tok.startsWith(st.c) && KO_END_C.test(tok.slice(st.c.length))) return true;
+  const t = koSplit(st.n[st.n.length - 1])[2], open = t === 'ㄹ' ? koTail(st.n, '') : t ? null : st.n;
+  if (tok.startsWith(st.n) && KO_END_N.test(tok.slice(st.n.length))) return true;
+  if (!open) return false;
+  if (t === 'ㄹ' && (tok === st.n || (tok.startsWith(open) && /^(는|세|시|네|니)/.test(tok.slice(open.length))) || tok.startsWith(koTail(open, 'ㄻ')))) return true;
+  // 한 글자 어간의 -ㅁ 꼴 + 조사(봄이, 잠을)는 거의 다른 명사라서 뺍니다
+  const after = { ㄴ: /^(데|지|가\?|다)/, ㄹ: /^(게|까|래|지|걸|거|수록)/, ㅂ: /^(니|시다)/, ㅁ: open.length > 1 ? /^(은|이|을|에)/ : /^$/ };
+  for (const j of ['ㄴ', 'ㄹ', 'ㅂ', 'ㅁ']) { const x = koTail(open, j); if (tok.startsWith(x) && (tok === x || after[j].test(tok.slice(x.length)))) return true; }
+  return false;
+}
+// 명사 뒤 조사·이다. 받침 있는 말과 없는 말에 붙는 꼴이 다릅니다.
+const KO_CASE = '에서는?|에서도|에게서?|에게는|한테서?|에는|에도|에만|에|께서?|의|도|만으로|만|부터|까지|마다|처럼|보다|밖에|들';
+const KO_JOSA_T = new RegExp(`^(?:${KO_CASE}|은|이|을|과|이랑|이나|이라도|으로는|으로|이에요|입니다|이었어요|이야|이다|인데|이고|이라|이지만|일|인|이면|이죠|이네요)`);
+const KO_JOSA_V = new RegExp(`^(?:${KO_CASE}|는|가|를|와|랑|나|라도|로는|로|예요|입니다|였어요|야|다|인데|이고|이라|라|지만|일|인|이면|죠|네요|ㄴ|이에요)`);
+function koNounHit(tok, word) {
+  if (tok === word) return true;
+  if (!tok.startsWith(word) || !isHangul(word[word.length - 1])) return false;
+  const rest = tok.slice(word.length), t = koSplit(word[word.length - 1])[2];
+  if (t === 'ㄹ' && /^로/.test(rest)) return true;
+  if (/^들/.test(rest)) return word.length > 1 && (rest === '들' || KO_JOSA_T.test(rest.slice(1)));
+  return (t ? KO_JOSA_T : KO_JOSA_V).test(rest);
+}
+const KO_IRREGULAR = { 하나: ['한'], 둘: ['두'], 셋: ['세'], 넷: ['네'], 스물: ['스무'], 나: ['내', '내가', '날', '난'], 저: ['제', '제가', '전', '절'], 너: ['네가', '넌', '널'], 무엇: ['뭐', '뭘', '뭐가', '무슨'], 뭐: ['뭘', '뭐가', '뭐예요'], 이것: ['이거', '이건', '이게', '이걸'], 그것: ['그거', '그건', '그게', '그걸'], 저것: ['저거', '저건', '저게', '저걸'], 것: ['거', '건', '게', '걸', '거예요'], 누구: ['누가'], 여기: ['여긴'], 때문: ['때문에', '때문이에요'] };
+function koHit(tok, w) {
+  if (!w.ko) {
+    const parts = w.word.split(' '), last = parts[parts.length - 1];
+    w.ko = { parts, last, st: koIsVerb(last) ? koStems(last) : null, irr: KO_IRREGULAR[w.word] || [] };
+  }
+  const k = w.ko;
+  if (k.irr.includes(tok)) return { len: tok.length, inflected: true };
+  if (!k.st) return koNounHit(tok, k.last) ? { len: k.last.length, inflected: false } : null;
+  if (tok === k.last) return { len: tok.length, inflected: false };
+  return koVerbHit(tok, k.st) ? { len: tok.length, inflected: true } : null;
+}
+// 문장을 어절로: [{ t, i }]
+const koTokens = s => [...s.matchAll(/[가-힣]+/g)].map(m => ({ t: m[0], i: m.index }));
+function koFind(sentence, w) {
+  const toks = koTokens(sentence);
+  if (!w.ko) koHit('', w);
+  const p = w.ko.parts;
+  for (let i = p.length - 1; i < toks.length; i++) {
+    if (p.length > 1 && !p.slice(0, -1).every((x, j) => toks[i - p.length + 1 + j].t === x)) continue;
+    const h = koHit(toks[i].t, w);
+    if (h) { const at = toks[i - p.length + 1].i; return { i: at, len: toks[i].i + h.len - at, inflected: h.inflected }; }
+  }
+  return null;
+}
+// 첫 글자(받침 빼고)로 단어를 찾기 쉽게 모아 둔 표에 쓸 열쇠
+const koKey = c => { const [l, v] = koSplit(c); return l + v; };
+function koKeys(w) {
+  if (!w.ko) koHit('', w);
+  const first = w.ko.parts.length > 1 || !w.ko.st ? [w.word, ...w.ko.irr] : [w.word, w.ko.st.n, ...w.ko.st.a];
+  return new Set(first.filter(x => isHangul(x[0])).map(x => koKey(x[0])));
 }
 
 /* ================= 콘텐츠 받아 오기 =================
@@ -2229,7 +2707,7 @@ async function loadLanguage(fresh = true) {
   lang = { spaced: false, segmented: false, ...SCRIPTS[p.script || 'hanzi'], ...p };
   lang.readingName = tr(lang.readingName); lang.wordName = tr(lang.wordName);
   document.body.dataset.script = lang.script || 'hanzi';
-  segMap = new Map(); strokeMap = null;
+  segMap = new Map(); strokeMap = null; koIndex = null;
   const parts = p.courses.map((c, i) => parseCourse(files[i], c.level));
   words = parts.flatMap(x => x.words);
   units = parts.flatMap(x => x.units).map((u, i) => ({ ...u, index: i }));
@@ -2258,15 +2736,18 @@ function attachExamples(tsv) {
   const corpus = new Map();
   const add = (w, s) => { if (!corpus.has(w.id)) corpus.set(w.id, []); corpus.get(w.id).push({ zh: s.ex, py: s.exReading, ko: s.exMeaning, lv: lv(s.level) }); };
   // 단어 수 × 문장 수만큼 다 비교하면 앱이 늦게 켜지므로, 첫 낱말(일본어는 첫 글자)이 문장에 있는 단어만 확인합니다
-  const keys = s => (lang.spaced ? s.toLowerCase().match(/[\p{L}\p{M}]+/gu) : [...s]) || [];
+  const ko = lang.script === 'hangul';
+  const keys = s => (ko ? koTokens(s).map(t => koKey(t.t[0])) : lang.spaced ? s.toLowerCase().match(/[\p{L}\p{M}]+/gu) : [...s]) || [];
   const byKey = new Map();
-  if (lang.script !== 'hanzi') for (const w of words) { const k = keys(lang.spaced ? w.core : w.word)[0]; if (!byKey.has(k)) byKey.set(k, []); byKey.get(k).push(w); }
+  // 한국어의 한 글자 말(이·눈·가다…)은 모양이 같은 다른 말과 헷갈려서 다른 단어의 예문에서는 찾지 않습니다
+  const koShort = w => w.word.replace(/다$/, '').length < 2;
+  if (lang.script !== 'hanzi') for (const w of words) for (const k of ko ? (koShort(w) ? [] : koKeys(w)) : [keys(lang.spaced ? w.core : w.word)[0]]) { if (!byKey.has(k)) byKey.set(k, []); byKey.get(k).push(w); }
   for (const s of words) {
     if (!s.ex) continue;
     if (lang.script === 'hanzi') {
       for (const t of new Set(tokenize(s.ex))) { const w = lexicon.get(t); if (w && w.id !== s.id) add(w, s); }
     } else {
-      for (const k of new Set(keys(s.ex))) for (const w of byKey.get(k) || []) if (w.id !== s.id && findWord(s.ex, w)) add(w, s);
+      for (const w of new Set([...new Set(keys(s.ex))].flatMap(k => byKey.get(k) || []))) if (w.id !== s.id && findWord(s.ex, w)) add(w, s);
     }
   }
   for (const w of words) {
@@ -2282,6 +2763,7 @@ function attachExamples(tsv) {
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function findWord(sentence, w) {
   if (!sentence || !w) return null;
+  if (lang.script === 'hangul') return koFind(sentence, w);
   if (lang.spaced) {
     const m = new RegExp(`(^|[^\\p{L}\\p{M}])(${reEsc(w.core).replace(/'/g, "['’]")})(?![\\p{L}\\p{M}])`, 'iu').exec(sentence);
     return m ? { i: m.index + m[1].length, len: m[2].length } : null;
@@ -2291,9 +2773,9 @@ function findWord(sentence, w) {
   if (lang.script === 'hanzi' && !tokenize(sentence).includes(w.word)) return null;
   return { i, len: w.word.length };
 }
-// 문제에 쓸 예문 하나 고르기: 단어 정보는 그대로, 예문만 바꾼 사본을 돌려줍니다
-function withExample(w, needWord = false) {
-  const pool = (w.examples || []).filter(e => !needWord || findWord(e.zh, w));
+// 문제에 쓸 예문 하나 고르기: 단어 정보는 그대로, 예문만 바꾼 사본을 돌려줍니다 (blank: 단어 자리를 비울 수 있는 예문만)
+function withExample(w, needWord = false, blank = false) {
+  const pool = (w.examples || []).filter(e => { const f = needWord && findWord(e.zh, w); return !needWord || (f && !(blank && f.inflected)); });
   if (pool.length < 2) return w;
   const e = pick(pool);
   return { ...w, ex: e.zh, exReading: e.py, exMeaning: e.ko };
@@ -2316,6 +2798,7 @@ function lessonsOf(unit) {
     title: tr(k.kind === 'sound' && !lang.tones ? '듣기' : k.title),
     desc: tr(k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
       : k.kind === 'skill' && lang.typing === 'kana' ? '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
+      : k.kind === 'skill' && lang.typing === 'hangul' ? '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
       : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc),
     words: i === 0 ? ws.slice(0, half) : i === 1 ? ws.slice(half) : ws,
     key: `${unit.index}-${i}`, unit: unit.index, idx: i,
@@ -2518,7 +3001,7 @@ function romajiToKana(text, final = false) {
 const toHira = s => s.replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60));
 const showReading = w => !!w.reading && w.reading !== w.word;
 // 직접 쓰는 문제에서 맞춰야 하는 답 (중국어·일본어: 읽기 / 알파벳 언어: 단어 철자)
-const typedTarget = w => (lang.typing === 'spelling' ? w.word : w.reading);
+const typedTarget = w => (lang.typing === 'spelling' || lang.typing === 'hangul' ? w.word : w.reading);
 /* 직접 쓴 답 채점: { ok, note }. 편하게 친 입력도 최대한 받아 줍니다. */
 function checkTyped(input, w) {
   if (lang.typing === 'pinyin') {
@@ -2529,6 +3012,11 @@ function checkTyped(input, w) {
     const clean = t => toHira(t).replace(/[\s。、！？!?.,]/g, '');
     const got = clean(romajiToKana(input, true));
     return { ok: got === clean(w.reading) || got === clean(w.word), note: '' };
+  }
+  if (lang.typing === 'hangul') {
+    const clean = t => t.normalize('NFC').toLowerCase().replace(/[\s\p{P}]/gu, '');
+    const got = clean(input);
+    return { ok: !!got && (got === clean(w.word) || got === clean(w.reading)), note: '' };
   }
   const clean = t => t.toLowerCase().normalize('NFC').replace(/’/g, "'").replace(/[.,!?¿¡;:]/g, '').replace(/\s+/g, ' ').trim();
   const fold = t => clean(t).normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss').replace(/['-]/g, '');
@@ -2542,6 +3030,8 @@ function checkTyped(input, w) {
   return { ok: false, note: '' };
 }
 // 알파벳 언어의 "한국어 → 쓰기" 힌트: 단어마다 첫 글자만 (der Hund → d__ H___)
+// 한국어 힌트: 글자마다 첫소리만 (학교 → ㅎㄱ)
+const choseongHint = word => [...word].map(ch => (isHangul(ch) ? koSplit(ch)[0] : ch)).join('');
 const spellingHint = word => word.split(' ').map(x => [...x].map((ch, i) => (i === 0 || !/\p{L}/u.test(ch) ? ch : '_')).join('')).join('  ');
 
 /* 문장을 단어 타일로 나누기
@@ -2560,8 +3050,32 @@ function tokenize(sentence) {
   return out;
 }
 const stripPunct = s => tokenize(s).join(lang.spaced ? ' ' : '');
+// 한국어 어절 → 단어 (학교에서 → 학교, 더워요 → 덥다). 여럿이면 지금 배우는 단어, 똑같은 꼴, 가장 긴 단어 순서로
+// 한 글자 단어(가다·이·새…)에 조사나 어미가 붙은 것처럼 보이지만 다른 말인 것
+const KO_LOOKALIKE = /^(가지|가져|간은|감시|개인|남은|날려|내려|독일|돌려|들려|뜨거|별로|벌려|사랑|사실|새로|서서|설거지|시어|아시아|업데이트|오지만|웃기|이야기|자기|자라|자세|자신|잠가|절도|젊은이|지나|지지|차가|찢어졌|피자|풀[이은을]|풀려|한가|하나|길러|알이|쌀|쓰러|없어[졌지]|오세요라고|열려)/;
+let koIndex = null;
+function koLookup(tok, me) {
+  if (!koIndex) {
+    koIndex = new Map();
+    for (const w of words) if (!w.word.includes(' ')) for (const k of koKeys(w)) { if (!koIndex.has(k)) koIndex.set(k, []); koIndex.get(k).push(w); }
+  }
+  let best = null, score = 0;
+  const other = KO_LOOKALIKE.test(tok);
+  for (const w of koIndex.get(koKey(tok[0])) || []) {
+    if (!koHit(tok, w) || (other && w.ko.last.replace(/다$/, '').length === 1)) continue;
+    const sc = (me && w.id === me.id ? 100 : 0) + (w.word === tok || w.ko.irr.includes(tok) ? 50 : 0) + w.ko.last.replace(/다$/, '').length;
+    if (sc > score) { best = w; score = sc; }
+  }
+  return best;
+}
 // 예문을 눌러 볼 수 있는 단어로 보여 주기 (미니 사전). me: 지금 배우는 단어는 강조
 function glossSentence(s, me) {
+  if (lang.script === 'hangul') {
+    return s.split(/([가-힣]+)/).map(part => {
+      const w = isHangul(part[0] || '') && koLookup(part, me);
+      return w ? `<span class="tok" data-tok="${esc(w.word)}"${me && w.id === me.id ? ' data-me="1"' : ''}>${esc(part)}</span>` : esc(part);
+    }).join('');
+  }
   if (lang.spaced) {
     return s.split(/([\p{L}\p{M}'’-]+)/u).map(part => {
       if (!/\p{L}/u.test(part)) return esc(part);
@@ -2636,6 +3150,7 @@ function distractors(w, n, key, sound = false) {
     if (!lang.spaced && [...x.word].some(c => /[\u3400-\u9fff]/.test(c) && w.word.includes(c))) sc += 2;
     if (pw && pinyinParts(x.reading).letters === pw) sc += 3;
     if (lang.spaced && x.core[0] && x.core[0].toLowerCase() === (w.core[0] || '').toLowerCase()) sc += 0.7;
+    if (lang.script === 'hangul' && koIsVerb(x.word) === koIsVerb(w.word)) sc += 1.5;  // 동사는 동사끼리, 명사는 명사끼리
     if (x.word.length === w.word.length) sc += 0.5;
     if (L().words[x.id]) sc += 1;
     return { x, sc };
@@ -2652,7 +3167,7 @@ function modeLabel(mode) {
     meaning: `${T} → ${N}`, word: `${N} → ${T}`, listen: `${L_} → ${T}`, listenMeaning: `${L_} → ${N}`,
     tone: tr('성조'), toneNumber: tr('성조 듣기'), pinyinWord: `${R} → ${H}`, wordPinyin: `${N} → ${R}`, truefalse: 'O / X',
     contextMeaning: tr('문장 속 단어 뜻'), cloze: tr('빈칸 채우기'), sentenceMeaning: `${S_} → ${N}`, listenSentence: `${tr('문장 듣기')} → ${N}`, koSentence: `${N} → ${tr('{L} 문장', { L: T })}`,
-    type: `${H} → ${tr('{R} 쓰기', { R })}`, dictation: tr('받아쓰기'), koType: `${N} → ${tr('{R} 쓰기', { R: lang.typing === 'spelling' ? T : R })}`, build: tr('문장 만들기'), buildListen: tr('듣고 문장 만들기'),
+    type: `${H} → ${tr('{R} 쓰기', { R })}`, dictation: tr('받아쓰기'), koType: `${N} → ${tr('{R} 쓰기', { R: lang.typing === 'spelling' || lang.typing === 'hangul' ? T : R })}`, build: tr('문장 만들기'), buildListen: tr('듣고 문장 만들기'),
     speak: tr('말하기'), speakSentence: tr('따라 말하기'), write: tr('한자 쓰기'), match: tr('짝 맞추기'), intro: tr('새 단어'),
   }[mode];
 }
@@ -2660,7 +3175,7 @@ const TONE_NAME = { 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
 const toneLabel = digits => [...digits].map(d => tr(TONE_NAME[d])).join(' · ');
 function clozeOf(w) {
   const f = findWord(w.ex, w);
-  return f ? w.ex.slice(0, f.i) + '＿＿' + w.ex.slice(f.i + f.len) : null;
+  return f && !f.inflected ? w.ex.slice(0, f.i) + '＿＿' + w.ex.slice(f.i + f.len) : null;
 }
 // 문장 속 이 단어를 <mark>로 표시한 HTML
 function markWord(sentence, w) {
@@ -2730,7 +3245,9 @@ function exMatch(ws) {
 function exBuild(w, listen = false) {
   const tiles = tokenize(w.ex);
   const okTile = x => (lang.spaced ? !/\s/.test(x) && x.length <= 12 : [...x].length <= (lang.segmented ? 4 : 2));
-  const extra = distractors(w, 8, 'core').map(x => x.core).filter(x => okTile(x) && !tiles.includes(x)).slice(0, Math.min(3, Math.max(2, 7 - tiles.length)));
+  // 한국어는 문장 속 꼴 그대로(먹다 → 먹어요) 섞어야 기본형만 보고 가려내지 못합니다
+  const tileOf = x => { const f = lang.script === 'hangul' && findWord(x.ex, x); return f ? tokenize(x.ex.slice(f.i))[0] : x.core; };
+  const extra = distractors(w, 8, 'core').map(tileOf).filter(x => okTile(x) && !tiles.includes(x)).slice(0, Math.min(3, Math.max(2, 7 - tiles.length)));
   listen = listen && canSpeak();
   return { type: 'build', mode: listen ? 'buildListen' : 'build', w, listen, answer: tiles, tiles: shuffle([...tiles, ...extra]) };
 }
@@ -2738,7 +3255,7 @@ const exIntro = w => ({ type: 'intro', mode: 'intro', w });
 // 직접 써서 답하기: type(한자→병음), dictation(소리→병음), koType(한국어→병음)
 function exType(w, mode = 'type') {
   // 단어를 보고 그대로 베껴 쓰게 되는 경우는 다른 방향으로
-  if (mode === 'type' && (lang.typing === 'spelling' || !showReading(w))) mode = 'dictation';
+  if (mode === 'type' && (lang.typing === 'spelling' || lang.typing === 'hangul' || !showReading(w))) mode = 'dictation';
   if (mode === 'dictation' && !canSpeak()) mode = lang.typing === 'pinyin' || (lang.typing === 'kana' && showReading(w)) ? 'type' : 'koType';
   return { type: 'type', mode, w };
 }
@@ -2747,7 +3264,7 @@ const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', mode
 // 문제 하나 만들기: 이름표로 고르면 그 형태로 만들어 줍니다
 const SENTENCE_KINDS = new Set(['build', 'buildListen', 'speakSentence', 'cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence']);
 function makeEx(w, kind) {
-  if (SENTENCE_KINDS.has(kind)) w = withExample(w, kind === 'cloze' || kind === 'contextMeaning');
+  if (SENTENCE_KINDS.has(kind)) w = withExample(w, kind === 'cloze' || kind === 'contextMeaning', kind === 'cloze');
   switch (kind) {
     case 'build': return exBuild(w, false);
     case 'buildListen': return exBuild(w, true);
@@ -3238,7 +3755,7 @@ function coursePicker() {
    글자는 그 언어를 쓰는 사람이 읽을 수 있게 각 언어로 씁니다. */
 const NATIVE_TEXT = {
   ko: { name: '한국어', flag: '🇰🇷', soon: '곧 준비할게요!', back: '다른 언어 고르기' },
-  zh: { soon: '即将推出！', back: '选择其他语言' },
+  zh: { name: '中文', soon: '即将推出！', back: '选择其他语言' },
   en: { soon: 'Coming soon!', back: 'Choose another language' },
   ja: { soon: '準備中です！', back: '別の言語を選ぶ' },
   fr: { soon: 'Bientôt disponible !', back: 'Choisir une autre langue' },
@@ -3578,28 +4095,29 @@ function showBuild(e) {
 
 /* 직접 입력하기(병음·히라가나·철자): 고르기보다 떠올리기가 더 오래 남는다 */
 function showType(e) {
-  const w = e.w, ty = lang.typing, R = lang.readingName;
+  const w = e.w, ty = lang.typing, R = lang.readingName, asWord = ty === 'spelling' || ty === 'hangul';  // asWord: 읽기가 아니라 단어를 씁니다
   const prompt = {
     type: `<div class="hanzi">${esc(w.word)}</div><div class="meaning">${esc(w.meaning)}</div>`,
     dictation: `<div class="row center-row"><button class="speaker" id="play">🔊</button><button class="speaker slow" id="slow">🐢</button></div>`,
-    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${tr('{n}글자', { n: [...(ty === 'kana' ? w.reading : w.word)].length })})`}</p>`,
+    koType: `<div class="meaning big">${esc(w.meaning)}</div><p class="center muted">${ty === 'spelling' ? `<span class="hint-letters">${esc(spellingHint(w.word))}</span>` : ty === 'hangul' ? `<span class="hint-letters">${esc(choseongHint(w.word))}</span>` : `${[...(ty === 'kana' ? w.reading : w.word)].map(() => '□').join(' ')} (${tr('{n}글자', { n: [...(ty === 'kana' ? w.reading : w.word)].length })})`}</p>`,
   }[e.mode];
   const q = {
     type: tr(ty === 'pinyin' ? '병음을 입력해 보세요' : '어떻게 읽는지 히라가나로 써 보세요'),
-    dictation: ty === 'spelling' ? tr('듣고 받아쓰세요') : tr('듣고 {R}로 받아쓰세요', { R }),
-    koType: ty === 'spelling' ? tr('{L}로 써 보세요', { L: esc(lang.name) }) : tr('{L}로 어떻게 말할까요? {R}로 써 보세요', { L: esc(lang.name), R }),
+    dictation: asWord ? tr('듣고 받아쓰세요') : tr('듣고 {R}로 받아쓰세요', { R }),
+    koType: asWord ? tr('{L}로 써 보세요', { L: esc(lang.name) }) : tr('{L}로 어떻게 말할까요? {R}로 써 보세요', { L: esc(lang.name), R }),
   }[e.mode];
-  const placeholder = tr({ pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요' }[ty]);
+  const placeholder = tr({ pinyin: '예: ni3 hao3 → nǐ hǎo, 또는 nihao', kana: '예: taberu → たべる', spelling: '철자를 입력하세요', hangul: '예: 학교 또는 hakgyo' }[ty]);
   const hint = {
     pinyin: tr('성조는 숫자(1~4)로 써요. 성조 없이 써도 철자가 맞으면 정답이에요.'),
     kana: tr('로마자로 치면 히라가나로 바뀌어요. ん은 nn, 작은 っ는 자음 두 번(kitte), 장음 ー는 -'),
+    hangul: tr('한글로 써도, 로마자로 써도 정답이에요. 띄어쓰기는 상관없어요.'),
     spelling: tr(lang.to === 'de' ? 'ä·ö·ü·ß 대신 ae·oe·ue·ss로 써도 돼요. 대소문자는 상관없어요.' : lang.to === 'en' ? '대소문자는 상관없어요.' : '악센트(é, ñ 등)를 빼고 써도 철자가 맞으면 정답이에요.'),
   }[ty];
   render(`
     ${header()}
     <p class="q">${q}</p>
     <section class="card word-card">${prompt}</section>
-    <input class="type-input ${ty === 'kana' ? 'zh' : ''}" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="${esc(placeholder)}">
+    <input class="type-input ${ty === 'kana' ? 'zh' : ''}" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="${ty === 'hangul' ? 'text' : 'latin'}" placeholder="${esc(placeholder)}">
     <p class="hint">${esc(hint)}</p>
     <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
@@ -3645,6 +4163,11 @@ function showType(e) {
    중국어·일본어: 문장은 글자의 70% 이상이 들렸으면, 단어는 같은 소리 단어(일본어는 읽기)가 들렸으면 정답
    알파벳 언어: 문장은 단어의 70% 이상, 단어는 그 단어(관사 없이)가 들렸으면 정답 */
 function heardRight(raw, w, sent, target, sameSound) {
+  if (lang.script === 'hangul') {  // 음성 인식은 띄어쓰기를 자주 다르게 적어서 붙여서 비교합니다
+    const flat = t => t.replace(PUNCT_RE, '').replace(/\s/g, '');
+    if (sent) return raw.some(t => { const got = flat(t); return tokenize(w.ex).filter(x => got.includes(x)).length >= Math.ceil(tokenize(w.ex).length * 0.7); });
+    return raw.some(t => flat(t).includes(flat(w.word)));
+  }
   if (lang.spaced) {
     const norm = t => ` ${t.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(PUNCT_RE, ' ').replace(/['’-]/g, ' ').replace(/\s+/g, ' ').trim()} `;
     if (sent) {
@@ -4084,7 +4607,7 @@ function showUpdatedPopup() {
       <div class="center big-emoji">🎉</div>
       <h2 class="center">${tr('업데이트 완료!')}</h2>
       <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
-      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es })[uiLang] || en || t)}</li>`).join('')}</ul>` : ''}
+      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es, zh]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es, zh })[uiLang] || en || t)}</li>`).join('')}</ul>` : ''}
       <button class="btn-block" id="upd-ok">${tr('알겠어요')}</button>
     </div>`;
   document.body.appendChild(sheet);

@@ -1,0 +1,627 @@
+# B2+ ② · 韩语 (zh) — scripts/build-pairs.mjs 가 packs/en-ko/plus2.tsv + trans/ko/zh/plus2.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 城市与商店 1 🏙️
+수도	sudo	首都	파리는 프랑스의 수도예요.	Parineun peurangseuui sudoyeyo.	巴黎是法国的首都。
+교외	gyooe	郊区	우리는 교외에 살아요.	Urineun gyooee sarayo.	我们住在郊区。
+고층 건물	gocheung geonmul	摩天大楼	이 고층 건물은 백 층이에요.	I gocheung geonmureun baek cheungieyo.	这座摩天大楼有一百层。
+탑	tap	塔	탑에서 도시가 보여요.	Tabeseo dosiga boyeoyo.	从塔上能看到城市。
+분수	bunsu	喷泉	광장에 분수가 있어요.	Gwangjange bunsuga isseoyo.	广场上有喷泉。
+골목	golmok	胡同	이 골목은 어두워요.	I golmogeun eoduwoyo.	这条胡同很黑。
+횡단보도	hoengdanbodo	人行横道	횡단보도에서 건너세요.	Hoengdanbodoeseo geonneoseyo.	请走人行横道。
+## 城市与商店 2 🏙️
+보행자	bohaengja	行人	보행자가 먼저예요.	Bohaengjaga meonjeoyeyo.	行人优先。
+서점	seojeom	书店	서점에서 만나요.	Seojeomeseo mannayo.	在书店见吧。
+꽃집	kkotjip	花店	꽃집이 문을 닫았어요.	Kkotjibi muneul dadasseoyo.	花店关门了。
+세탁소	setakso	洗衣店	정장을 세탁소에 맡겼어요.	Jeongjangeul setaksoe matgyeosseoyo.	我把西装送到洗衣店了。
+쇼윈도	syowindo	橱窗	쇼윈도에 있는 옷이 예뻐요.	Syowindoe inneun osi yeppeoyo.	橱窗里的衣服很漂亮。
+영업시간	yeongeopsigan	营业时间	영업시간이 언제예요?	Yeongeopsigani eonjeyeyo?	营业时间是几点？
+## 手工活 🔧
+파다	pada	挖	구멍을 파야 해요.	Gumeongeul paya haeyo.	我们要挖一个洞。
+붓다	butda	倒	물을 천천히 부으세요.	Mureul cheoncheonhi bueuseyo.	慢慢地倒水。
+찢다	jjitda	撕	편지를 찢고 싶었어요.	Pyeonjireul jjitgo sipeosseoyo.	我想把信撕了。
+포장하다	pojanghada	包装	선물을 포장해 줄 수 있어요?	Seonmureul pojanghae jul su isseoyo?	你能包装礼物吗？
+조립하다	joriphada	组装	가구를 조립해야 해요.	Gagureul joriphaeya haeyo.	得组装家具。
+재다	jaeda	测量	방을 재야 해요.	Bangeul jaeya haeyo.	我们要测量房间。
+고정하다	gojeonghada	固定	선반을 벽에 고정하세요.	Seonbaneul byeoge gojeonghaseyo.	把架子固定在墙上。
+비비다	bibida	搓	눈을 비비지 마세요.	Nuneul bibiji maseyo.	不要搓眼睛。
+풀다	pulda	解开	이 밧줄은 풀기 어려워요.	I batjureun pulgi eoryeowoyo.	这条绳子很难解开。
+쌓다	ssata	堆	책을 여기에 쌓아도 돼요.	Chaegeul yeogie ssaado dwaeyo.	书可以堆在这儿。
+태우다	taeuda	烧	나무를 태워요.	Namureul taewoyo.	我们烧木头。
+## 变化与过程 🔄
+넓히다	neolhida	拓宽	길을 넓히려고 해요.	Gireul neolhiryeogo haeyo.	他们想拓宽马路。
+녹다	nokda	融化	눈이 녹기 시작했어요.	Nuni nokgi sijakhaesseoyo.	雪开始融化了。
+얼다	eolda	结冰	호수가 얼 수 있어요.	Hosuga eol su isseoyo.	湖水可能会结冰。
+사라지다	sarajida	消失	고양이가 사라졌어요.	Goyangiga sarajyeosseoyo.	猫消失了。
+나타나다	natanada	露面	그가 갑자기 나타날 수도 있어요.	Geuga gapjagi natanal sudo isseoyo.	他可能会突然露面。
+미루다	miruda	推迟	숙제를 내일로 미루지 마세요.	Sukjereul naeillo miruji maseyo.	别把作业拖到明天。
+취소하다	chwisohada	取消	예약을 취소하고 싶어요.	Yeyageul chwisohago sipeoyo.	我想取消预订。
+전환점	jeonhwanjeom	转折点	그건 제 인생의 전환점이었어요.	Geugeon je insaengui jeonhwanjeomieosseoyo.	那是我人生的转折点。
+## 形状与状态 1 📏
+뾰족하다	ppyojokhada	尖	연필이 뾰족해요.	Yeonpiri ppyojokhaeyo.	铅笔很尖。
+평평하다	pyeongpyeonghada	平	땅이 평평해요.	Ttangi pyeongpyeonghaeyo.	这里的地很平。
+비스듬하다	biseudeumhada	斜	그림이 비스듬해요.	Geurimi biseudeumhaeyo.	画挂斜了。
+구부러지다	gubureojida	弯曲	길이 오른쪽으로 구부러져요.	Giri oreunjjogeuro gubureojyeoyo.	路向右拐弯。
+투명하다	tumyeonghada	透明	물은 투명해요.	Mureun tumyeonghaeyo.	水是透明的。
+미끄럽다	mikkeureopda	滑	바닥이 미끄러워요.	Badagi mikkeureowoyo.	地板很滑。
+끈적하다	kkeunjeokhada	黏	제 손이 끈적해요.	Je soni kkeunjeokhaeyo.	我的手很黏。
+## 形状与状态 2 📏
+튼튼하다	teunteunhada	结实	이 의자는 튼튼해요.	I uijaneun teunteunhaeyo.	这把椅子很结实。
+깨지다	kkaejida	破碎	접시가 바닥에 떨어져서 깨졌어요.	Jeopsiga badage tteoreojyeoseo kkaejyeosseoyo.	盘子掉在地上碎了。
+빽빽하다	ppaekppaekhada	密	숲이 빽빽해요.	Supi ppaekppaekhaeyo.	这片森林很密。
+거꾸로	geokkuro	颠倒	그림이 거꾸로 걸렸어요.	Geurimi geokkuro geollyeosseoyo.	画挂颠倒了。
+가장자리	gajangjari	边缘	가장자리에 앉지 마세요.	Gajangjarie anji maseyo.	不要坐在边缘。
+구석	guseok	角落	의자는 구석에 있어요.	Uijaneun guseoge isseoyo.	椅子在角落里。
+구멍	gumeong	洞	양말에 구멍이 났어요.	Yangmare gumeongi nasseoyo.	袜子破了一个洞。
+## 时间表达 ⏰
+새벽	saebyeok	黎明	새벽에 출발해요.	Saebyeoge chulbalhaeyo.	我们黎明出发。
+해 질 녘	hae jil nyeok	黄昏	해 질 녘에 산책해요.	Hae jil nyeoke sanchaekhaeyo.	我黄昏的时候散步。
+일몰	ilmol	日落	일몰을 보러 가요.	Ilmoreul boreo gayo.	我们去看日落。
+자정	jajeong	午夜	자정까지 일했어요.	Jajeongkkaji ilhaesseoyo.	我工作到午夜。
+모레	more	后天	모레 만나요.	More mannayo.	我们后天见。
+그저께	geujeokke	前天	그저께 도착했어요.	Geujeokke dochakhaesseoyo.	我前天到的。
+십 년	sip nyeon	十年	십 년이 지났어요.	Sip nyeoni jinasseoyo.	十年过去了。
+시대	sidae	时代	새로운 시대예요.	Saeroun sidaeyeyo.	这是一个新时代。
+성수기	seongsugi	旺季	지금은 성수기예요.	Jigeumeun seongsugiyeyo.	现在是旺季。
+새해	saehae	新年	우리는 새해를 축하해요.	Urineun saehaereul chukhahaeyo.	我们庆祝新年。
+결혼기념일	gyeolhonginyeomil	结婚纪念日	결혼기념일에 여행을 갔어요.	Gyeolhonginyeomire yeohaengeul gasseoyo.	结婚纪念日我们去旅行了。
+## 抽象词 1 💭
+힘	him	力量	저는 힘이 없어요.	Jeoneun himi eopseoyo.	我没有力量了。
+균형	gyunhyeong	平衡	그녀는 균형을 잃었어요.	Geunyeoneun gyunhyeongeul ireosseoyo.	她失去了平衡。
+조화	johwa	和谐	이 색들은 조화를 이뤄요.	I saekdeureun johwareul irwoyo.	这些颜色很和谐。
+정의	jeongui	正义	우리는 정의를 원해요.	Urineun jeonguireul wonhaeyo.	我们要正义。
+명예	myeongye	荣誉	그건 큰 명예예요.	Geugeon keun myeongyeyeyo.	这是很大的荣誉。
+명성	myeongseong	名声	명성이 그를 바꿨어요.	Myeongseongi geureul bakkwosseoyo.	名声改变了他。
+특권	teukgwon	特权	교육은 특권이 아니에요.	Gyoyugeun teukgwoni anieyo.	教育不是特权。
+복수	boksu	报仇	그는 복수를 원해요.	Geuneun boksureul wonhaeyo.	他想报仇。
+폭력	pongnyeok	暴力	폭력은 답이 아니에요.	Pongnyeogeun dabi anieyo.	暴力不是答案。
+위협	wihyeop	威胁	그건 위협이에요?	Geugeon wihyeobieyo?	这是威胁吗？
+부재	bujae	缺席	그의 부재를 눈치챘어요.	Geuui bujaereul nunchichaesseoyo.	我注意到他缺席了。
+존재	jonjae	存在	그의 존재를 몰랐어요.	Geuui jonjaereul mollasseoyo.	我不知道他的存在。
+## 抽象词 2-1 🧮
+구조	gujo	结构	구조가 단순해요.	Gujoga dansunhaeyo.	结构很简单。
+시스템	siseutem	系统	새 시스템은 복잡해요.	Sae siseutemeun bokjaphaeyo.	新系统很复杂。
+요소	yoso	因素	중요한 요소가 하나 있어요.	Jungyohan yosoga hana isseoyo.	有一个重要的因素。
+기준	gijun	准则	가격이 유일한 기준은 아니에요.	Gagyeogi yuilhan gijuneun anieyo.	价格不是唯一的准则。
+한계	hangye	极限	저는 한계에 왔어요.	Jeoneun hangyee wasseoyo.	我到极限了。
+예외	yeoe	例外	이번만 예외예요.	Ibeonman yeoeyeyo.	这次是例外。
+역할	yeokhal	角色	제 역할은 작아요.	Je yeokhareun jagayo.	我的角色很小。
+## 抽象词 2-2 🧮
+우선	useon	优先	우리에게는 건강이 우선이에요.	Uriegeneun geongangi useonieyo.	对我们来说健康第一。
+장점	jangjeom	优势	큰 장점이 하나 있어요.	Keun jangjeomi hana isseoyo.	有一个很大的优势。
+단점	danjeom	劣势	단점은 가격이에요.	Danjeomeun gagyeogieyo.	劣势是价格。
+세부 사항	sebu sahang	细节	이 세부 사항은 중요해요.	I sebu sahangeun jungyohaeyo.	这个细节很重要。
+유래	yurae	来源	이 단어의 유래는 라틴어예요.	I daneoui yuraeneun ratineoyeyo.	这个词的来源是拉丁语。
+상징	sangjing	象征	비둘기는 평화의 상징이에요.	Bidulgineun pyeonghwaui sangjingieyo.	鸽子是和平的象征。
+흔적	heunjeok	痕迹	눈 위에 흔적이 있어요.	Nun wie heunjeogi isseoyo.	雪上有痕迹。
+## 程度与方式 🎯
+조심스럽게	josimseureopge	小心翼翼	조심스럽게 문을 열었어요.	Josimseureopge muneul yeoreosseoyo.	他小心翼翼地开了门。
+정확히	jeonghwakhi	恰好	정확히 열 개예요.	Jeonghwakhi yeol gaeyeyo.	恰好十个。
+점점	jeomjeom	越来越	점점 따뜻해져요.	Jeomjeom ttatteuthaejyeoyo.	天气越来越暖和。
+몰래	mollae	偷偷	그는 몰래 담배를 피워요.	Geuneun mollae dambaereul piwoyo.	他偷偷抽烟。
+솔직히	soljikhi	说实话	솔직히 잘 모르겠어요.	Soljikhi jal moreugesseoyo.	说实话，我不知道。
+다행히	dahaenghi	幸好	다행히 아무도 안 다쳤어요.	Dahaenghi amudo an dachyeosseoyo.	幸好没人受伤。
+불행히도	bulhaenghido	不幸	불행히도 그는 못 와요.	Bulhaenghido geuneun mot wayo.	很不幸，他来不了。
+틀림없이	teullimeopsi	必定	그는 틀림없이 올 거예요.	Geuneun teullimeopsi ol geoyeyo.	他必定会来。
+주로	juro	大多	저는 주로 집에서 일해요.	Jeoneun juro jibeseo ilhaeyo.	我大多在家工作。
+헛되이	heotdoei	白白	헛되이 기다렸어요.	Heotdoei gidaryeosseoyo.	我白白等了。
+소리 내어	sori naeeo	大声	소리 내어 읽으세요.	Sori naeeo ilgeuseyo.	请大声读。
+직접	jikjeop	亲自	사장이 직접 왔어요.	Sajangi jikjeop wasseoyo.	经理亲自来了。
+## 酒店与旅行 🏨
+로비	robi	大厅	로비에서 기다릴게요.	Robieseo gidarilgeyo.	我在大厅等你。
+프런트	peureonteu	前台	프런트에 물어보세요.	Peureonteue mureoboseyo.	请问前台。
+전망대	jeonmangdae	观景台	전망대에서 사진을 찍었어요.	Jeonmangdaeeseo sajineul jjigeosseoyo.	我们在观景台拍了照。
+여행사	yeohaengsa	旅行社	여행사에서 표를 샀어요.	Yeohaengsaeseo pyoreul sasseoyo.	我在旅行社买了票。
+입장료	ipjangnyo	门票	입장료는 얼마예요?	Ipjangnyoneun eolmayeyo?	门票多少钱？
+시차	sicha	时差	시차 때문에 피곤해요.	Sicha ttaemune pigonhaeyo.	因为时差，我很累。
+리조트	rijoteu	度假村	이 리조트는 비싸요.	I rijoteuneun bissayo.	这个度假村很贵。
+유람선	yuramseon	游船	유람선이 항구에 있어요.	Yuramseoni hanggue isseoyo.	游船在港口。
+사원	sawon	寺庙	이 사원은 천 년 됐어요.	I sawoneun cheon nyeon dwaesseoyo.	这座寺庙有一千年了。
+성당	seongdang	大教堂	성당이 정말 커요.	Seongdangi jeongmal keoyo.	大教堂真大。
+현지인	hyeonjiin	当地人	현지인에게 길을 물었어요.	Hyeonjiinege gireul mureosseoyo.	我向当地人问路。
+## 银行与文件 1 🏦
+신분증	sinbunjeung	身份证	신분증을 보여 주세요.	Sinbunjeungeul boyeo juseyo.	请出示身份证。
+증명서	jeungmyeongseo	证书	증명서가 필요해요.	Jeungmyeongseoga piryohaeyo.	我需要证书。
+신청서	sincheongseo	申请表	이 신청서를 작성하세요.	I sincheongseoreul jakseonghaseyo.	请填这张申请表。
+도장	dojang	印章	여기에 도장을 찍어 주세요.	Yeogie dojangeul jjigeo juseyo.	请在这里盖印章。
+현금 인출기	hyeongeum inchulgi	取款机	근처에 현금 인출기가 있어요?	Geuncheoe hyeongeum inchulgiga isseoyo?	附近有取款机吗？
+신용 카드	sinyong kadeu	信用卡	신용 카드로 낼게요.	Sinyong kadeuro naelgeyo.	我用信用卡付。
+계좌 번호	gyejwa beonho	账号	계좌 번호를 알려 주세요.	Gyejwa beonhoreul allyeo juseyo.	请告诉我账号。
+수수료	susuryo	手续费	수수료가 있어요?	Susuryoga isseoyo?	有手续费吗？
+## 银行与文件 2 🏦
+전기 요금 고지서	jeongi yogeum gojiseo	电费单	전기 요금 고지서가 왔어요.	Jeongi yogeum gojiseoga wasseoyo.	电费单到了。
+만료일	mallyoil	到期日	만료일을 확인하세요.	Mallyoireul hwaginhaseyo.	请看一下到期日。
+생년월일	saengnyeonworil	出生日期	생년월일을 쓰세요.	Saengnyeonworireul sseuseyo.	请写出生日期。
+국적	gukjeok	国籍	국적이 어디예요?	Gukjeogi eodiyeyo?	你是什么国籍？
+비자	bija	签证	비자가 필요해요?	Bijaga piryohaeyo?	需要签证吗？
+등기 우편	deunggi upyeon	挂号信	등기 우편을 보내고 싶어요.	Deunggi upyeoneul bonaego sipeoyo.	我想寄一封挂号信。
+우편함	upyeonham	信箱	우편함이 비어 있어요.	Upyeonhami bieo isseoyo.	信箱是空的。
+우체부	uchebu	邮递员	우체부가 매일 와요.	Uchebuga maeil wayo.	邮递员每天都来。
+## 事故与安全 1 🚨
+비상구	bisanggu	紧急出口	비상구가 어디예요?	Bisangguga eodiyeyo?	紧急出口在哪儿？
+소화기	sohwagi	灭火器	소화기는 복도에 있어요.	Sohwagineun bokdoe isseoyo.	灭火器在走廊里。
+소방차	sobangcha	消防车	소방차가 빨리 왔어요.	Sobangchaga ppalli wasseoyo.	消防车来得很快。
+폭발	pokbal	爆炸	큰 폭발이 있었어요.	Keun pokbari isseosseoyo.	发生了大爆炸。
+연기	yeongi	烟	연기가 많이 나요.	Yeongiga mani nayo.	冒了很多烟。
+불꽃	bulkkot	火焰	불꽃이 아주 높아요.	Bulkkochi aju nopayo.	火焰很高。
+독	dok	毒药	그건 독이에요!	Geugeon dogieyo!	那是毒药！
+## 事故与安全 2 🚨
+납치	napchi	绑架	경찰이 납치 사건을 조사해요.	Gyeongchari napchi sageoneul josahaeyo.	警察在调查绑架案。
+인질	injil	人质	인질이 풀려났어요.	Injiri pullyeonasseoyo.	人质被放了。
+수갑	sugap	手铐	경찰이 수갑을 채웠어요.	Gyeongchari sugabeul chaewosseoyo.	警察给他戴上了手铐。
+지문	jimun	指纹	경찰이 지문을 찾았어요.	Gyeongchari jimuneul chajasseoyo.	警察找到了指纹。
+감시 카메라	gamsi kamera	监控	감시 카메라가 모든 걸 봤어요.	Gamsi kameraga modeun geol bwasseoyo.	监控都拍下来了。
+구조대원	gujodaewon	救援人员	구조대원이 아이를 찾았어요.	Gujodaewoni aireul chajasseoyo.	救援人员找到了孩子。
+응급 처치	eunggeup cheochi	急救	응급 처치를 배웠어요.	Eunggeup cheochireul baewosseoyo.	我学过急救。
+## 药与症状 1 🧴
+연고	yeongo	药膏	연고를 바르세요.	Yeongoreul bareuseyo.	请涂药膏。
+항생제	hangsaengje	抗生素	의사가 항생제를 줬어요.	Uisaga hangsaengjereul jwosseoyo.	医生给我开了抗生素。
+진통제	jintongje	止痛药	진통제 있어요?	Jintongje isseoyo?	你有止痛药吗？
+단백질	danbaekjil	蛋白质	달걀에는 단백질이 많아요.	Dalgyareneun danbaekjiri manayo.	鸡蛋里有很多蛋白质。
+발진	baljin	皮疹	팔에 발진이 났어요.	Pare baljini nasseoyo.	我胳膊上起了皮疹。
+멍	meong	淤青	무릎에 멍이 들었어요.	Mureupe meongi deureosseoyo.	我膝盖上有淤青。
+화상	hwasang	烫伤	화상이 심하지 않아요.	Hwasangi simhaji anayo.	烫伤不严重。
+## 药与症状 2 🧴
+흉터	hyungteo	伤疤	얼굴에 흉터가 있어요.	Eolgure hyungteoga isseoyo.	他脸上有个伤疤。
+불면증	bulmyeonjeung	失眠	저는 불면증이 있어요.	Jeoneun bulmyeonjeungi isseoyo.	我常常失眠。
+우울증	uuljeung	抑郁症	우울증은 병이에요.	Uuljeungeun byeongieyo.	抑郁症是一种病。
+중독되다	jungdokdoeda	上瘾	게임에 중독되면 끊기 어려워요.	Geime jungdokdoemyeon kkeunki eoryeowoyo.	玩游戏上瘾了就很难戒掉。
+마취	machwi	麻醉	수술 전에 마취를 해요.	Susul jeone machwireul haeyo.	手术前要麻醉。
+주사기	jusagi	注射器	주사기는 한 번만 써요.	Jusagineun han beonman sseoyo.	注射器只能用一次。
+소아과 의사	soagwa uisa	儿科医生	아기를 소아과 의사에게 데려가요.	Agireul soagwa uisaege deryeogayo.	我带宝宝去看儿科医生。
+## 餐厅与用餐 1 🍽️
+종업원	jongeobwon	服务生	종업원을 불러 주세요.	Jongeobwoneul bulleo juseyo.	请叫一下服务生。
+전채	jeonchae	开胃菜	전채로 수프를 주세요.	Jeonchaero supeureul juseyo.	开胃菜我要汤。
+주요리	juyori	主菜	주요리는 생선이에요.	Juyorineun saengseonieyo.	主菜是鱼。
+특선 요리	teukseon yori	招牌菜	이건 이 집의 특선 요리예요.	Igeon i jibui teukseon yoriyeyo.	这是这家店的招牌菜。
+뷔페	bwipe	自助餐	아침 식사는 뷔페예요.	Achim siksaneun bwipeyeyo.	早餐是自助餐。
+단골	dangol	常客	저는 여기 단골이에요.	Jeoneun yeogi dangorieyo.	我是这儿的常客。
+냅킨	naepkin	餐巾	냅킨 하나 더 주세요.	Naepkin hana deo juseyo.	请再给我一张餐巾。
+## 餐厅与用餐 2 🍽️
+빨대	ppaldae	吸管	빨대 필요해요?	Ppaldae piryohaeyo?	你要吸管吗？
+이쑤시개	issusigae	牙签	이쑤시개 있어요?	Issusigae isseoyo?	有牙签吗？
+병따개	byeongttagae	开瓶器	병따개가 어디 있어요?	Byeongttagaega eodi isseoyo?	开瓶器在哪儿？
+통조림	tongjorim	罐头	통조림은 오래 가요.	Tongjorimeun orae gayo.	罐头能放很久。
+남은 음식	nameun eumsik	剩菜	남은 음식을 먹어요.	Nameun eumsigeul meogeoyo.	我们吃剩菜。
+식욕	sigyok	胃口	식욕이 없어요.	Sigyogi eopseoyo.	我没有胃口。
+한 입	han ip	一口	한 입만 먹어 봐도 돼요?	Han imman meogeo bwado dwaeyo?	我能尝一口吗？
+## 家务与问题 🔥
+전선	jeonseon	电线	전선을 만지지 마세요.	Jeonseoneul manjiji maseyo.	不要碰电线。
+콘센트	konsenteu	插座	콘센트가 어디 있어요?	Konsenteuga eodi isseoyo?	插座在哪儿？
+건전지	geonjeonji	电池	건전지를 갈아야 해요.	Geonjeonjireul garaya haeyo.	要换电池。
+수리	suri	修理	수리가 오래 걸려요.	Suriga orae geollyeoyo.	修理要很长时间。
+부품	bupum	零件	부품을 주문했어요.	Bupumeul jumunhaesseoyo.	我订了零件。
+사용 설명서	sayong seolmyeongseo	说明书	사용 설명서를 읽었어요?	Sayong seolmyeongseoreul ilgeosseoyo?	你看说明书了吗？
+톱	top	锯子	톱으로 나무를 잘라요.	Tobeuro namureul jallayo.	我用锯子锯木头。
+도끼	dokki	斧头	도끼는 무거워요.	Dokkineun mugeowoyo.	斧头很重。
+삽	sap	铁锹	삽으로 땅을 파요.	Sabeuro ttangeul payo.	我用铁锹挖土。
+페인트	peinteu	油漆	페인트 냄새가 나요.	Peinteu naemsaega nayo.	有油漆的味道。
+녹	nok	铁锈	문에 녹이 슬었어요.	Mune nogi seureosseoyo.	门上有铁锈。
+곰팡이	gompangi	霉	빵에 곰팡이가 생겼어요.	Ppange gompangiga saenggyeosseoyo.	面包长霉了。
+## 描述人物 1 🎭
+외향적이다	oehyangjeogida	外向	제 동생은 외향적이에요.	Je dongsaengeun oehyangjeogieyo.	我弟弟很外向。
+내성적이다	naeseongjeogida	内向	저는 내성적이에요.	Jeoneun naeseongjeogieyo.	我很内向。
+교양	gyoyang	教养	교양이 있는 사람이에요.	Gyoyangi inneun saramieyo.	他是个有教养的人。
+유능하다	yuneunghada	能干	새 상사는 유능해요.	Sae sangsaneun yuneunghaeyo.	新老板很能干。
+근육질	geunyukjil	肌肉发达	그 선수는 근육질이에요.	Geu seonsuneun geunyukjirieyo.	那个运动员很强壮。
+우아하다	uahada	优雅	이 정장은 정말 우아해요.	I jeongjangeun jeongmal uahaeyo.	这套西装很优雅。
+왼손잡이	oensonjabi	左撇子	저는 왼손잡이예요.	Jeoneun oensonjabiyeyo.	我是左撇子。
+## 描述人物 2 🎭
+미혼	mihon	未婚	그는 아직 미혼이에요.	Geuneun ajik mihonieyo.	他还是单身。
+부유하다	buyuhada	富裕	그의 아버지는 부유해요.	Geuui abeojineun buyuhaeyo.	他爸爸很富裕。
+노숙자	nosukja	流浪汉	노숙자가 역에서 자요.	Nosukjaga yeogeseo jayo.	流浪汉在车站睡觉。
+전문가	jeonmunga	专家	전문가에게 물어보세요.	Jeonmungaege mureoboseyo.	请问专家。
+초보자	choboja	初学者	저는 초보자예요.	Jeoneun chobojayeyo.	我是初学者。
+낙관적이다	nakgwanjeogida	乐观	그녀는 항상 낙관적이에요.	Geunyeoneun hangsang nakgwanjeogieyo.	她总是很乐观。
+비관적이다	bigwanjeogida	悲观	전문가는 비관적이에요.	Jeonmunganeun bigwanjeogieyo.	专家很悲观。
+## 描述情况 🌟
+완벽하다	wanbyeokhada	完美	이 계획은 완벽해요.	I gyehoegeun wanbyeokhaeyo.	这个计划很完美。
+끔찍하다	kkeumjjikhada	可怕	날씨가 끔찍해요.	Nalssiga kkeumjjikhaeyo.	天气真可怕。
+놀랍다	nollapda	惊人	결과가 놀라워요.	Gyeolgwaga nollawoyo.	结果很惊人。
+우스꽝스럽다	useukkwangseureopda	滑稽	그 모자는 우스꽝스러워요.	Geu mojaneun useukkwangseureowoyo.	那顶帽子很滑稽。
+신비롭다	sinbiropda	神秘	신비로운 이야기를 들었어요.	Sinbiroun iyagireul deureosseoyo.	我听了一个神秘的故事。
+전형적이다	jeonhyeongjeogida	典型	그건 전형적인 실수예요.	Geugeon jeonhyeongjeogin silsuyeyo.	那是典型的错误。
+독특하다	dokteukhada	独特	이 가구는 독특해요.	I gaguneun dokteukhaeyo.	这件家具很独特。
+급하다	geuphada	紧急	이건 급해요!	Igeon geuphaeyo!	这很紧急！
+빈자리	binjari	空位	빈자리 있어요?	Binjari isseoyo?	有空位吗？
+필수적이다	pilsujeogida	必不可少	물은 필수적이에요.	Mureun pilsujeogieyo.	水是必不可少的。
+영원하다	yeongwonhada	永恒	영원한 것은 없어요.	Yeongwonhan geoseun eopseoyo.	没有什么是永恒的。
+비공식	bigongsik	非正式	이건 비공식 정보예요.	Igeon bigongsik jeongboyeyo.	这是非正式的消息。
+## 学习与努力 🧑‍🏫
+과외 선생님	gwaoe seonsaengnim	家教	과외 선생님이 토요일에 와요.	Gwaoe seonsaengnimi toyoire wayo.	家教星期六来。
+어학원	eohagwon	语言学校	저는 어학원에 다녀요.	Jeoneun eohagwone danyeoyo.	我上语言学校。
+동사	dongsa	动词	이 동사는 불규칙해요.	I dongsaneun bulgyuchikhaeyo.	这个动词不规则。
+명사	myeongsa	名词	이 단어는 명사예요.	I daneoneun myeongsayeyo.	这个词是名词。
+형용사	hyeongyongsa	形容词	"예쁜"은 형용사예요.	"yeppeun"eun hyeongyongsayeyo.	“漂亮”是形容词。
+어휘	eohwi	词汇量	어휘를 늘리고 싶어요.	Eohwireul neulligo sipeoyo.	我想增加词汇量。
+억양	eogyang	口音	그는 프랑스 억양이 있어요.	Geuneun peurangseu eogyangi isseoyo.	他有法国口音。
+오타	ota	错别字	오타를 찾았어요.	Otareul chajasseoyo.	我发现了一个错字。
+백과사전	baekgwasajeon	百科全书	백과사전에서 찾아봤어요.	Baekgwasajeoneseo chajabwasseoyo.	我查了百科全书。
+받아쓰기	badasseugi	听写	내일 받아쓰기가 있어요.	Naeil badasseugiga isseoyo.	明天有听写。
+설문 조사	seolmun josa	问卷	설문 조사에 답해 주세요.	Seolmun josae daphae juseyo.	请回答这份问卷。
+자격증	jagyeokjeung	资格证	자격증을 따고 싶어요.	Jagyeokjeungeul ttago sipeoyo.	我想考资格证。
+## 决定与意志 🤔
+망설이다	mangseorida	犹豫	망설이지 마세요.	Mangseoriji maseyo.	请不要犹豫。
+포기하다	pogihada	放弃	지금 포기하면 안 돼요.	Jigeum pogihamyeon an dwaeyo.	现在不能放弃。
+따르다	ttareuda	遵守；跟随	안내원의 말을 따르세요.	Annaewonui mareul ttareuseyo.	请听从引导员的话。
+유혹	yuhok	诱惑	유혹이 너무 커요.	Yuhogi neomu keoyo.	诱惑太大了。
+의지	uiji	意志	그는 의지가 강해요.	Geuneun uijiga ganghaeyo.	他意志很强。
+야망	yamang	雄心	그녀는 야망이 커요.	Geunyeoneun yamangi keoyo.	她很有雄心。
+결심	gyeolsim	决心	새해 결심이 뭐예요?	Saehae gyeolsimi mwoyeyo?	你新年的决心是什么？
+위험을 무릅쓰다	wiheomeul mureupsseuda	冒险	가끔은 위험을 무릅써야 해요.	Gakkeumeun wiheomeul mureupsseoya haeyo.	有时候要冒着风险去做。
+## 健康生活 🧘
+요가	yoga	瑜伽	저는 아침에 요가를 해요.	Jeoneun achime yogareul haeyo.	我早上做瑜伽。
+명상	myeongsang	冥想	명상은 마음을 편하게 해요.	Myeongsangeun maeumeul pyeonhage haeyo.	冥想让人平静。
+조깅하다	joginghada	慢跑	저는 아침마다 공원에서 조깅해요.	Jeoneun achimmada gongwoneseo joginghaeyo.	我每天早上在公园慢跑。
+마사지	masaji	按摩	마사지를 받고 싶어요.	Masajireul batgo sipeoyo.	我想做按摩。
+호흡	hoheup	呼吸	호흡에 집중하세요.	Hoheube jipjunghaseyo.	请注意呼吸。
+맥박	maekbak	脉搏	간호사가 맥박을 재요.	Ganhosaga maekbageul jaeyo.	护士在量脉搏。
+칼로리	kallori	卡路里	케이크는 칼로리가 높아요.	Keikeuneun kalloriga nopayo.	蛋糕的卡路里很高。
+자세	jase	姿势	자세가 나쁘면 허리가 아파요.	Jasega nappeumyeon heoriga apayo.	姿势不好，腰会疼。
+땀	ttam	汗水	땀이 눈에 들어갔어요.	Ttami nune deureogasseoyo.	汗水进眼睛了。
+골다	golda	打（呼噜）	아버지는 코를 크게 골아요.	Abeojineun koreul keuge gorayo.	爸爸打呼噜很响。
+하품하다	hapumhada	打哈欠	학생들이 수업 중에 하품해요.	Haksaengdeuri sueop junge hapumhaeyo.	学生们上课时打哈欠。
+낮잠	natjam	午睡	낮잠을 자고 싶어요.	Natjameul jago sipeoyo.	我想睡个午睡。
+## 关系与交流 🕸️
+지인	jiin	熟人	그는 그냥 지인이에요.	Geuneun geunyang jiinieyo.	他只是个熟人。
+반 친구	ban chingu	同班同学	반 친구가 저를 도와줬어요.	Ban chinguga jeoreul dowajwosseoyo.	同班同学帮了我。
+룸메이트	rummeiteu	室友	룸메이트가 너무 시끄러워요.	Rummeiteuga neomu sikkeureowoyo.	室友太吵了。
+이별	ibyeol	分手	이별은 힘들어요.	Ibyeoreun himdeureoyo.	分手很痛苦。
+환영회	hwanyeonghoe	欢迎会	환영회는 금요일이에요.	Hwanyeonghoeneun geumyoirieyo.	欢迎会在星期五。
+주최자	juchoeja	主人	주최자에게 감사 인사를 했어요.	Juchoejaege gamsa insareul haesseoyo.	我向主人道了谢。
+모임	moim	聚会	모임은 우리 집에서 해요.	Moimeun uri jibeseo haeyo.	聚会在我家。
+소개팅	sogaeting	相亲	내일 소개팅이 있어요.	Naeil sogaetingi isseoyo.	我明天去相亲。
+질서	jilseo	秩序	경찰이 질서를 지켜요.	Gyeongchari jilseoreul jikyeoyo.	警察维持秩序。
+이웃 마을	iut maeul	邻村	그는 이웃 마을에 살아요.	Geuneun iut maeure sarayo.	他住在邻村。
+팀워크	timwokeu	团队合作	팀워크가 중요해요.	Timwokeuga jungyohaeyo.	团队合作很重要。
+## 材料与物质 🧱
+돌멩이	dolmengi	小石头	신발에 돌멩이가 들어갔어요.	Sinbare dolmengiga deureogasseoyo.	鞋里有个小石头。
+벽돌	byeokdol	砖	집은 벽돌로 지었어요.	Jibeun byeokdollo jieosseoyo.	房子是砖做的。
+시멘트	simenteu	水泥	시멘트가 마르고 있어요.	Simenteuga mareugo isseoyo.	水泥正在干。
+고무	gomu	橡胶	장화는 고무로 만들어요.	Janghwaneun gomuro mandeureoyo.	雨靴是橡胶做的。
+다이아몬드	daiamondeu	钻石	이 다이아몬드는 진짜예요?	I daiamondeuneun jinjjayeyo?	这颗钻石是真的吗？
+보석	boseok	宝石	이 보석은 할머니 거예요.	I boseogeun halmeoni geoyeyo.	这颗宝石是奶奶的。
+물방울	mulbangul	水滴	물방울이 떨어져요.	Mulbanguri tteoreojyeoyo.	水滴掉下来。
+거품	geopum	泡沫	맥주에 거품이 많아요.	Maekjue geopumi manayo.	啤酒有很多泡沫。
+화학 물질	hwahak muljil	化学品	이 화학 물질은 위험해요.	I hwahak muljireun wiheomhaeyo.	这种化学品很危险。
+가루	garu	粉末	이 가루를 물에 타세요.	I garureul mure taseyo.	把粉末放进水里。
+라벨	rabel	标签	라벨을 읽어 보세요.	Rabereul ilgeo boseyo.	请看标签。
+## 火车与出行 🚂
+승강장	seunggangjang	站台	기차는 삼 번 승강장이에요.	Gichaneun sam beon seunggangjangieyo.	火车在三号站台。
+급행열차	geuphaengyeolcha	快车	급행열차는 여기 안 서요.	Geuphaengyeolchaneun yeogi an seoyo.	快车不在这儿停。
+칸	kan	车厢；格子	다음 칸으로 가세요.	Daeum kaneuro gaseyo.	请去下一节车厢。
+철도	cheoldo	铁路	이 철도는 아주 오래됐어요.	I cheoldoneun aju oraedwaesseoyo.	这条铁路很古老。
+차장	chajang	检票员	차장이 표를 확인해요.	Chajangi pyoreul hwaginhaeyo.	检票员在查票。
+환승	hwanseung	换乘	두 번째 환승이 있어요.	Du beonjjae hwanseungi isseoyo.	还有第二次换乘。
+헬멧	helmet	头盔	헬멧을 쓰세요.	Helmeseul sseuseyo.	请戴头盔。
+헬리콥터	hellikopteo	直升机	헬리콥터가 산에 왔어요.	Hellikopteoga sane wasseoyo.	直升机飞到了山上。
+견인차	gyeonincha	拖车	견인차를 불러야 해요.	Gyeoninchareul bulleoya haeyo.	得叫拖车。
+지름길	jireumgil	近路	지름길을 알아요.	Jireumgireul arayo.	我知道一条近路。
+속도 제한	sokdo jehan	限速	여기는 속도 제한이 오십이에요.	Yeogineun sokdo jehani osibieyo.	这里限速五十。
+표지판	pyojipan	路牌	표지판을 못 봤어요.	Pyojipaneul mot bwasseoyo.	我没看到路牌。
+## 购物与消费 🧾
+가격표	gagyeokpyo	价签	가격표가 없어요.	Gagyeokpyoga eopseoyo.	没有价签。
+쇼핑 카트	syoping kateu	购物车	쇼핑 카트가 필요해요?	Syoping kateuga piryohaeyo?	需要购物车吗？
+상품권	sangpumgwon	购物卡	상품권을 받았어요.	Sangpumgwoneul badasseoyo.	我收到了购物卡。
+중고	junggo	二手	중고 가구를 싸게 샀어요.	Junggo gagureul ssage sasseoyo.	我便宜买了二手家具。
+주문	jumun	订单	주문이 도착했어요.	Jumuni dochakhaesseoyo.	订单到了。
+할부	halbu	分期付款	할부로 할 수 있어요?	Halburo hal su isseoyo?	可以分期付款吗？
+품절	pumjeol	售罄	이 책은 품절이에요.	I chaegeun pumjeorieyo.	这本书脱销了。
+쿠폰	kupon	优惠券	쿠폰이 있어요.	Kuponi isseoyo.	我有优惠券。
+개업	gaeeop	开业	개업에 많은 사람이 왔어요.	Gaeeobe maneun sarami wasseoyo.	开业的时候来了很多人。
+특가	teukga	特价	오늘만 특가로 팔아요.	Oneulman teukgaro parayo.	仅限今天特价出售。
+## 环境与地球 🌾
+생태계	saengtaegye	生态系统	숲은 하나의 생태계예요.	Supeun hanaui saengtaegyeyeyo.	森林是一个生态系统。
+멸종	myeoljong	灭绝	이 동물은 멸종 위기예요.	I dongmureun myeoljong wigiyeyo.	这种动物快灭绝了。
+온실가스	onsilgaseu	温室气体	이산화탄소는 온실가스예요.	Isanhwatansoneun onsilgaseuyeyo.	二氧化碳是温室气体。
+태양광 에너지	taeyanggwang eneoji	太阳能	우리 집은 태양광 에너지를 써요.	Uri jibeun taeyanggwang eneojireul sseoyo.	我们家用太阳能。
+원자력	wonjaryeok	核能	원자력은 논란이 많아요.	Wonjaryeogeun nollani manayo.	核能有很多争论。
+북극	bukgeuk	北极	북극은 아주 추워요.	Bukgeugeun aju chuwoyo.	北极非常冷。
+빙하	bingha	冰川	빙하가 녹고 있어요.	Binghaga nokgo isseoyo.	冰川正在融化。
+적도	jeokdo	赤道	적도는 항상 더워요.	Jeokdoneun hangsang deowoyo.	赤道总是很热。
+대기	daegi	大气	달에는 대기가 없어요.	Dareneun daegiga eopseoyo.	月球没有大气。
+쓰레기장	sseuregijang	垃圾场	이곳은 예전에 쓰레기장이었어요.	Igoseun yejeone sseuregijangieosseoyo.	这里以前是垃圾场。
+## 媒体与信息 🎤
+생방송	saengbangsong	直播	생방송이 곧 시작해요.	Saengbangsongi got sijakhaeyo.	直播马上开始。
+기자 회견	gija hoegyeon	记者会	기자 회견은 세 시예요.	Gija hoegyeoneun se siyeyo.	记者会三点开始。
+편집자	pyeonjipja	编辑	편집자가 글을 고쳤어요.	Pyeonjipjaga geureul gochyeosseoyo.	编辑改了文章。
+독자	dokja	读者	독자가 편지를 보냈어요.	Dokjaga pyeonjireul bonaesseoyo.	读者寄来了一封信。
+포스터	poseuteo	海报	벽에 포스터를 붙였어요.	Byeoge poseuteoreul butyeosseoyo.	我在墙上贴了海报。
+안내 책자	annae chaekja	小册子	안내 책자를 가져가세요.	Annae chaekjareul gajyeogaseyo.	请拿一本小册子。
+슬로건	seullogeon	口号	이 슬로건은 기억하기 쉬워요.	I seullogeoneun gieokhagi swiwoyo.	这个口号很好记。
+검열	geomyeol	审查	그 나라에는 검열이 있어요.	Geu naraeneun geomyeori isseoyo.	那个国家有审查。
+유명인	yumyeongin	名人	공항에서 유명인을 봤어요.	Gonghangeseo yumyeongineul bwasseoyo.	我在机场看到了名人。
+스캔들	seukaendeul	丑闻	이건 스캔들이에요!	Igeon seukaendeurieyo!	这是丑闻！
+## 节日与派对 🎉
+불꽃놀이	bulkkonnori	烟花	불꽃놀이를 보러 가요.	Bulkkonnorireul boreo gayo.	我们去看烟花。
+초대장	chodaejang	请柬	초대장을 받았어요?	Chodaejangeul badasseoyo?	你收到请柬了吗？
+퍼레이드	peoreideu	游行	퍼레이드가 거리를 지나가요.	Peoreideuga georireul jinagayo.	游行队伍走过街道。
+의상	uisang	戏服	재미있는 의상이네요!	Jaemiinneun uisangineyo!	这件戏服真有意思！
+가면	gamyeon	面具	모두 가면을 썼어요.	Modu gamyeoneul sseosseoyo.	大家都戴着面具。
+리본	ribon	丝带	선물에 빨간 리본이 있어요.	Seonmure ppalgan riboni isseoyo.	礼物上有红色的丝带。
+카니발	kanibal	狂欢节	카니발은 이월이에요.	Kanibareun iworieyo.	狂欢节在二月。
+마술사	masulsa	魔术师	마술사가 토끼를 꺼냈어요.	Masulsaga tokkireul kkeonaesseoyo.	魔术师变出了一只兔子。
+꼭두각시	kkokdugaksi	木偶	아이가 꼭두각시 인형을 가지고 놀아요.	Aiga kkokdugaksi inhyeongeul gajigo norayo.	孩子在玩木偶。
+## 走进童话 🐉
+용	yong	龙	용이 불을 뿜어요.	Yongi bureul ppumeoyo.	龙会喷火。
+요정	yojeong	仙女	요정이 소원을 들어줬어요.	Yojeongi sowoneul deureojwosseoyo.	仙女实现了她的愿望。
+마녀	manyeo	女巫	마녀는 숲에 살아요.	Manyeoneun supe sarayo.	女巫住在森林里。
+거인	geoin	巨人	거인은 산보다 커요.	Geoineun sanboda keoyo.	巨人比山还高。
+난쟁이	nanjaengi	小矮人	난쟁이마다 작은 침대가 있어요.	Nanjaengimada jageun chimdaega isseoyo.	每个小矮人都有一张小床。
+괴물	goemul	怪物	침대 밑에 괴물이 있어요!	Chimdae mite goemuri isseoyo!	床底下有怪物！
+흡혈귀	heuphyeolgwi	吸血鬼	흡혈귀는 마늘을 싫어해요.	Heuphyeolgwineun maneureul sireohaeyo.	吸血鬼讨厌大蒜。
+인어	ineo	美人鱼	인어가 노래를 해요.	Ineoga noraereul haeyo.	美人鱼在唱歌。
+마법	mabeop	魔法	이건 마법이에요!	Igeon mabeobieyo!	这是魔法！
+방패	bangpae	盾牌	방패가 그를 보호했어요.	Bangpaega geureul bohohaesseoyo.	盾牌保护了他。
+성	seong	城堡	성은 언덕 위에 있어요.	Seongeun eondeok wie isseoyo.	城堡在山坡上。
+왕좌	wangjwa	王座	왕이 왕좌에 앉아 있어요.	Wangi wangjwae anja isseoyo.	国王坐在王座上。
+## 图形与测量 📐
+각도	gakdo	角度	이 각도는 구십 도예요.	I gakdoneun gusip doyeyo.	这个角度是九十度。
+곡선	gokseon	曲线	곡선을 그리세요.	Gokseoneul geuriseyo.	请画一条曲线。
+직선	jikseon	直线	직선을 그리세요.	Jikseoneul geuriseyo.	请画一条直线。
+정육면체	jeongyungmyeonche	立方体	정육면체는 면이 여섯 개예요.	Jeongyungmyeoncheneun myeoni yeoseot gaeyeyo.	立方体有六个面。
+방정식	bangjeongsik	方程	이 방정식을 풀어 보세요.	I bangjeongsigeul pureo boseyo.	请解这个方程。
+너비	neobi	宽度	탁자 너비는 일 미터예요.	Takja neobineun il miteoyeyo.	桌子的宽度是一米。
+깊이	gipi	深度	호수의 깊이는 십 미터예요.	Hosuui gipineun sip miteoyeyo.	湖的深度是十米。
+높이	nopi	高度	탑의 높이가 얼마예요?	Tabui nopiga eolmayeyo?	塔的高度是多少？
+지름	jireum	直径	접시의 지름은 이십 센티미터예요.	Jeopsiui jireumeun isip sentimiteoyeyo.	盘子的直径是二十厘米。
+부피	bupi	体积	상자의 부피를 계산하세요.	Sangjaui bupireul gyesanhaseyo.	请计算盒子的体积。
+합계	hapgye	总和	합계는 백이에요.	Hapgyeneun baegieyo.	总和是一百。
+## 在动物园 🦜
+앵무새	aengmusae	鹦鹉	앵무새가 말을 해요.	Aengmusaega mareul haeyo.	鹦鹉会说话。
+백조	baekjo	天鹅	호수에 백조가 있어요.	Hosue baekjoga isseoyo.	湖上有一只天鹅。
+까마귀	kkamagwi	乌鸦	까마귀는 똑똑해요.	Kkamagwineun ttokttokhaeyo.	乌鸦很聪明。
+참새	chamsae	麻雀	참새가 빵을 먹어요.	Chamsaega ppangeul meogeoyo.	麻雀在吃面包。
+타조	tajo	鸵鸟	타조는 날 수 없어요.	Tajoneun nal su eopseoyo.	鸵鸟不会飞。
+햄스터	haemseuteo	仓鼠	햄스터를 키우고 싶어요.	Haemseuteoreul kiugo sipeoyo.	我想养一只仓鼠。
+고슴도치	goseumdochi	刺猬	정원에 고슴도치가 있어요.	Jeongwone goseumdochiga isseoyo.	花园里有一只刺猬。
+하마	hama	河马	하마가 입을 벌려요.	Hamaga ibeul beollyeoyo.	河马张开了嘴。
+코뿔소	koppulso	犀牛	코뿔소는 뿔이 있어요.	Koppulsoneun ppuri isseoyo.	犀牛有角。
+캥거루	kaenggeoru	袋鼠	캥거루가 높이 뛰어요.	Kaenggeoruga nopi ttwieoyo.	袋鼠跳得很高。
+고릴라	gorilla	大猩猩	고릴라는 힘이 세요.	Gorillaneun himi seyo.	大猩猩力气很大。
+표범	pyobeom	豹子	표범이 나무 위에 있어요.	Pyobeomi namu wie isseoyo.	豹子在树上。
+## 婴儿与育儿 🍼
+젖병	jeotbyeong	奶瓶	젖병이 어디 있어요?	Jeotbyeongi eodi isseoyo?	奶瓶在哪儿？
+아기 침대	agi chimdae	婴儿床	아기가 아기 침대에서 자요.	Agiga agi chimdaeeseo jayo.	宝宝睡在婴儿床里。
+자장가	jajangga	摇篮曲	엄마가 자장가를 불러요.	Eommaga jajanggareul bulleoyo.	妈妈在唱摇篮曲。
+미끄럼틀	mikkeureomteul	滑梯	미끄럼틀이 너무 높아요.	Mikkeureomteuri neomu nopayo.	滑梯太高了。
+입양	ibyang	领养	입양에는 시간이 걸려요.	Ibyangeneun sigani geollyeoyo.	领养需要时间。
+임신	imsin	怀孕	임신은 약 아홉 달이에요.	Imsineun yak ahop darieyo.	怀孕大约九个月。
+조산사	josansa	助产士	조산사가 곧 와요.	Josansaga got wayo.	助产士马上就来。
+버릇	beoreut	习惯；规矩	손톱을 무는 버릇이 있어요.	Sontobeul muneun beoreusi isseoyo.	我有咬指甲的习惯。
+돌보다	dolboda	照顾	아이를 돌보는 일은 힘들어요.	Aireul dolboneun ireun himdeureoyo.	照料孩子很累。
+유아	yua	幼儿	유아는 무료로 들어가요.	Yuaneun muryoro deureogayo.	幼儿免费入场。
+## 办公用品与会议 📎
+스테이플러	seuteipeulleo	订书机	스테이플러 좀 빌려주세요.	Seuteipeulleo jom billyeojuseyo.	请借我订书机。
+클립	keullip	回形针	종이를 클립으로 묶었어요.	Jongireul keullibeuro mukkeosseoyo.	我用回形针把纸夹住了。
+프로젝터	peurojekteo	投影仪	프로젝터를 켜 주세요.	Peurojekteoreul kyeo juseyo.	请打开投影仪。
+야근하다	yageunhada	加班	오늘 또 야근해요.	Oneul tto yageunhaeyo.	今天又要加班。
+교대 근무	gyodae geunmu	轮班	교대 근무는 힘들어요.	Gyodae geunmuneun himdeureoyo.	轮班很辛苦。
+사직서	sajikseo	辞职信	사직서를 책상 위에 놓았어요.	Sajikseoreul chaeksang wie noasseoyo.	我把辞职信放在了桌子上。
+연금	yeongeum	养老金	할머니는 연금을 받으세요.	Halmeonineun yeongeumeul badeuseyo.	奶奶每个月都有养老金。
+연수생	yeonsusaeng	实习生	연수생이 오늘 시작해요.	Yeonsusaengi oneul sijakhaeyo.	实习生今天开始上班。
+화이트보드	hwaiteubodeu	白板	화이트보드에 쓰세요.	Hwaiteubodeue sseuseyo.	请写在白板上。
+게시판	gesipan	布告栏	게시판을 보세요.	Gesipaneul boseyo.	请看布告栏。
+## 电子设备 🔌
+마이크	maikeu	麦克风	마이크가 켜져 있어요.	Maikeuga kyeojyeo isseoyo.	麦克风开着。
+케이블	keibeul	电线	케이블이 너무 짧아요.	Keibeuri neomu jjalbayo.	电线太短了。
+태블릿	taebeullit	平板电脑	태블릿으로 책을 읽어요.	Taebeulliseuro chaegeul ilgeoyo.	我用平板电脑看书。
+드론	deuron	无人机	드론이 집 위를 날아요.	Deuroni jip wireul narayo.	无人机在房子上面飞。
+검색 엔진	geomsaek enjin	搜索引擎	어떤 검색 엔진을 써요?	Eotteon geomsaek enjineul sseoyo?	你用哪个搜索引擎？
+이모티콘	imotikon	表情符号	그녀는 매번 이모티콘을 보내요.	Geunyeoneun maebeon imotikoneul bonaeyo.	她每次都发表情符号。
+로봇 청소기	robot cheongsogi	扫地机器人	로봇 청소기가 매일 청소해요.	Robot cheongsogiga maeil cheongsohaeyo.	扫地机器人每天打扫。
+신호	sinho	信号	여기는 신호가 안 잡혀요.	Yeogineun sinhoga an japhyeoyo.	这里没有信号。
+가상 현실	gasang hyeonsil	虚拟现实	가상 현실을 체험해 봤어요.	Gasang hyeonsireul cheheomhae bwasseoyo.	我体验过虚拟现实。
+## 大海与航行 ⛵
+선원	seonwon	水手	선원은 바다를 사랑해요.	Seonwoneun badareul saranghaeyo.	水手爱大海。
+돛	dot	帆	배의 돛은 하얀색이에요.	Baeui docheun hayansaegieyo.	船的帆是白色的。
+잠수함	jamsuham	潜水艇	잠수함이 깊은 바다에 있어요.	Jamsuhami gipeun badae isseoyo.	潜水艇在深海里。
+인명 구조원	inmyeong gujowon	救生员	인명 구조원이 아이를 구했어요.	Inmyeong gujowoni aireul guhaesseoyo.	救生员救了孩子。
+구명보트	gumyeongboteu	救生艇	구명보트에 타세요!	Gumyeongboteue taseyo!	快上救生艇！
+산호	sanho	珊瑚	산호가 아주 예뻐요.	Sanhoga aju yeppeoyo.	珊瑚很漂亮。
+조수	josu	潮水	조수가 들어오고 있어요.	Josuga deureoogo isseoyo.	潮水涨上来了。
+갈매기	galmaegi	海鸥	갈매기가 제 빵을 훔쳤어요.	Galmaegiga je ppangeul humchyeosseoyo.	海鸥偷了我的面包。
+카누	kanu	独木舟	카누를 타고 강을 내려갔어요.	Kanureul tago gangeul naeryeogasseoyo.	我们坐独木舟顺流而下。
+모래성	moraeseong	沙堡	아이들이 모래성을 만들어요.	Aideuri moraeseongeul mandeureoyo.	孩子们在堆沙堡。
+항해	hanghae	航行	긴 항해였어요.	Gin hanghaeyeosseoyo.	这是一次漫长的航行。
+## 小吃与甜点 1 🧇
+도넛	doneot	甜甜圈	도넛 하나 더 먹을래요?	Doneot hana deo meogeullaeyo?	再来一个甜甜圈吗？
+크루아상	keuruasang	羊角面包	아침에 크루아상을 먹어요.	Achime keuruasangeul meogeoyo.	我早饭吃羊角面包。
+생크림	saengkeurim	鲜奶油	생크림을 올려 드릴까요?	Saengkeurimeul ollyeo deurilkkayo?	要加鲜奶油吗？
+레모네이드	remoneideu	柠檬水	시원한 레모네이드 한 잔 주세요.	Siwonhan remoneideu han jan juseyo.	请给我一杯冰柠檬水。
+허브차	heobeucha	花草茶	자기 전에 허브차를 마셔요.	Jagi jeone heobeuchareul masyeoyo.	我睡前喝花草茶。
+밀크셰이크	milkeusyeikeu	奶昔	딸기 밀크셰이크로 할게요.	Ttalgi milkeusyeikeuro halgeyo.	我要草莓奶昔。
+팬케이크	paenkeikeu	煎饼	팬케이크를 만들어 줄게요.	Paenkeikeureul mandeureo julgeyo.	我给你做一张煎饼。
+## 小吃与甜点 2 🧇
+각얼음	gageoreum	冰块	음료수에 각얼음을 넣어요.	Eumnyosue gageoreumeul neoeoyo.	我在饮料里放一块冰块。
+오븐	obeun	烤箱	케이크는 오븐에 있어요.	Keikeuneun obeune isseoyo.	蛋糕在烤箱里。
+믹서기	mikseogi	搅拌机	믹서기에 과일을 넣으세요.	Mikseogie gwaireul neoeuseyo.	请把水果放进搅拌机。
+토스터	toseuteo	烤面包机	빵을 토스터에 넣으세요.	Ppangeul toseuteoe neoeuseyo.	请把面包放进烤面包机。
+앞치마	apchima	围裙	앞치마를 두르세요.	Apchimareul dureuseyo.	请系上围裙。
+식탁보	siktakbo	桌布	식탁보를 까세요.	Siktakboreul kkaseyo.	请铺上桌布。
+## 味道与口感 👅
+바삭하다	basakhada	酥脆	빵이 바삭해요.	Ppangi basakhaeyo.	面包很酥脆。
+기름지다	gireumjida	油腻	이 음식은 너무 기름져요.	I eumsigeun neomu gireumjyeoyo.	这个菜太油腻了。
+싱겁다	singgeopda	淡而无味	수프가 싱거워요.	Supeuga singgeowoyo.	汤淡而无味。
+날것	nalgeot	生的（食物）	생선이 아직 날것이에요.	Saengseoni ajik nalgeosieyo.	鱼还是生的。
+썩다	sseokda	腐烂	이 과일은 썩었어요.	I gwaireun sseogeosseoyo.	这个水果腐烂了。
+즙	jeup	汁	레몬 즙을 조금 넣으세요.	Remon jeubeul jogeum neoeuseyo.	请加一点柠檬汁。
+질기다	jilgida	咬不动	이 스테이크는 질겨요.	I seuteikeuneun jilgyeoyo.	这块牛排咬不动。
+풍미	pungmi	风味	이 커피는 풍미가 좋아요.	I keopineun pungmiga joayo.	这杯咖啡风味很好。
+## 人与人之间 🙌
+위로하다	wirohada	安慰	친구를 위로하고 싶어요.	Chingureul wirohago sipeoyo.	我想安慰朋友。
+격려하다	gyeongnyeohada	鼓励	선생님은 학생을 격려해야 해요.	Seonsaengnimeun haksaengeul gyeongnyeohaeya haeyo.	老师应该鼓励学生。
+칭찬하다	chingchanhada	夸奖	아이를 칭찬해야 해요.	Aireul chingchanhaeya haeyo.	应该夸奖孩子。
+비판하다	bipanhada	批评	비판하기는 쉬워요.	Bipanhagineun swiwoyo.	批评别人很容易。
+무시하다	musihada	不理	그를 무시하는 게 제일 좋아요.	Geureul musihaneun ge jeil joayo.	最好不理他。
+말을 끊다	mareul kkeunta	打断	말을 끊는 건 실례예요.	Mareul kkeunneun geon sillyeyeyo.	打断别人不礼貌。
+놀리다	nollida	取笑	그는 동생을 놀리는 걸 좋아해요.	Geuneun dongsaengeul nollineun geol joahaeyo.	他喜欢取笑弟弟。
+협박하다	hyeopbakhada	威胁	저를 협박하는 거예요?	Jeoreul hyeopbakhaneun geoyeyo?	你在威胁我吗？
+배신하다	baesinhada	背叛	친구를 배신할 수 없어요.	Chingureul baesinhal su eopseoyo.	我不能背叛朋友。
+속이다	sogida	欺骗	저를 속이려고 하지 마세요.	Jeoreul sogiryeogo haji maseyo.	别想欺骗我。
+## 动作与变化 🌀
+흡수하다	heupsuhada	吸收	이 수건은 물을 잘 흡수해요.	I sugeoneun mureul jal heupsuhaeyo.	这条毛巾能吸收很多水。
+수집	sujip	收集	동전 수집은 재미있어요.	Dongjeon sujibeun jaemiisseoyo.	收集硬币很有意思。
+무너지다	muneojida	倒塌	그 건물은 무너질 수 있어요.	Geu geonmureun muneojil su isseoyo.	那栋楼可能会倒塌。
+합치다	hapchida	结合	두 가지를 합칠 수 있어요.	Du gajireul hapchil su isseoyo.	可以把两种结合起来。
+폭발하다	pokbalhada	爆炸	폭발할 수 있으니 조심하세요!	Pokbalhal su isseuni josimhaseyo!	小心，可能会爆炸！
+뜨다	tteuda	漂浮	나무는 물에 떠요.	Namuneun mure tteoyo.	木头会浮在水上。
+흐르다	heureuda	流动	물은 흘러야 해요.	Mureun heulleoya haeyo.	水要流动。
+줄어들다	jureodeulda	缩小	이 스웨터는 줄어들 수 있어요.	I seuweteoneun jureodeul su isseoyo.	这件毛衣可能会缩水。
+쪼개다	jjogaeda	劈开	장작을 도끼로 쪼개요.	Jangjageul dokkiro jjogaeyo.	我用斧头劈柴。
+펼치다	pyeolchida	展开	지도를 탁자에 펼칠 수 있어요.	Jidoreul takjae pyeolchil su isseoyo.	可以把地图在桌上展开。
+새다	saeda	漏	지붕이 샐 수 있어요.	Jibungi sael su isseoyo.	屋顶可能会漏水。
+적응하다	jeogeunghada	适应	변화에 적응해야 해요.	Byeonhwae jeogeunghaeya haeyo.	得适应变化。
+## 出去玩 1 🎡
+놀이공원	norigongwon	游乐园	놀이공원에 가고 싶어요.	Norigongwone gago sipeoyo.	我想去游乐园。
+롤러코스터	rolleokoseuteo	过山车	롤러코스터는 무서워요.	Rolleokoseuteoneun museowoyo.	过山车很吓人。
+대관람차	daegwallamcha	摩天轮	대관람차에서 도시가 보여요.	Daegwallamchaeseo dosiga boyeoyo.	从摩天轮上能看到城市。
+수족관	sujokgwan	水族馆	수족관에서 상어를 봤어요.	Sujokgwaneseo sangeoreul bwasseoyo.	我们在水族馆看到了鲨鱼。
+자판기	japangi	自动售货机	자판기에서 물을 샀어요.	Japangieseo mureul sasseoyo.	我在自动售货机买了水。
+벼룩시장	byeoruksijang	跳蚤市场	벼룩시장에서 이 램프를 찾았어요.	Byeoruksijangeseo i raempeureul chajasseoyo.	我在跳蚤市场找到了这盏灯。
+쌍안경	ssangangyeong	望远镜	쌍안경으로 새를 봐요.	Ssangangyeongeuro saereul bwayo.	我用望远镜看鸟。
+## 出去玩 2 🎡
+선크림	seonkeurim	防晒霜	선크림을 바르세요.	Seonkeurimeul bareuseyo.	请涂防晒霜。
+선글라스	seongeullaseu	墨镜	선글라스가 잘 어울려요.	Seongeullaseuga jal eoullyeoyo.	墨镜很适合你。
+파라솔	parasol	遮阳伞	파라솔 아래에 앉아요.	Parasol araee anjayo.	我们坐在遮阳伞下吧。
+해먹	haemeok	吊床	해먹에서 잠들었어요.	Haemeogeseo jamdeureosseoyo.	我在吊床上睡着了。
+소풍	sopung	野餐	공원에서 소풍을 해요.	Gongwoneseo sopungeul haeyo.	我们在公园野餐吧。
+탈의실	taruisil	试衣间	탈의실이 어디예요?	Taruisiri eodiyeyo?	试衣间在哪儿？
+## 各种职业 👷
+심리학자	simnihakja	心理学家	심리학자와 이야기했어요.	Simnihakjawa iyagihaesseoyo.	我和心理学家谈过了。
+철학자	cheolhakja	哲学家	철학자는 질문을 많이 해요.	Cheolhakjaneun jilmuneul mani haeyo.	哲学家问很多问题。
+역사가	yeoksaga	历史学家	역사가는 과거를 연구해요.	Yeoksaganeun gwageoreul yeonguhaeyo.	历史学家研究过去。
+외교관	oegyogwan	外交官	외교관은 여러 나라에 살아요.	Oegyogwaneun yeoreo narae sarayo.	外交官在很多国家生活。
+경호원	gyeonghowon	保镖	배우에게 경호원이 있어요.	Baeuege gyeonghowoni isseoyo.	那个演员有保镖。
+열쇠공	yeolsoegong	锁匠	열쇠공을 불러야 해요.	Yeolsoegongeul bulleoya haeyo.	得叫锁匠。
+안경사	angyeongsa	配镜师	안경사가 제 안경을 가지고 있어요.	Angyeongsaga je angyeongeul gajigo isseoyo.	我的眼镜在配镜师那儿。
+번역가	beonyeokga	翻译家	이 책의 번역가는 누구예요?	I chaegui beonyeokganeun nuguyeyo?	这本书的翻译家是谁？
+사회자	sahoeja	主持人	사회자가 손님을 소개했어요.	Sahoejaga sonnimeul sogaehaesseoyo.	主持人介绍了嘉宾。
+코미디언	komidieon	喜剧演员	그 코미디언은 정말 웃겨요.	Geu komidieoneun jeongmal utgyeoyo.	那个喜剧演员真好笑。
+발명가	balmyeongga	发明家	발명가는 아이디어가 많아요.	Balmyeongganeun aidieoga manayo.	发明家有很多想法。
+투자자	tujaja	投资者	투자자를 찾고 있어요.	Tujajareul chatgo isseoyo.	我们在找投资者。
+## 物品的状态 1 🧱
+흐릿하다	heurithada	模糊	초상화가 흐릿해요.	Chosanghwaga heurithaeyo.	肖像很模糊。
+축축하다	chukchukhada	潮湿	지하실이 축축해요.	Jihasiri chukchukhaeyo.	地下室很潮湿。
+보이다	boida	看得见；看起来	여기서 바다가 보여요.	Yeogiseo badaga boyeoyo.	从这里看得见大海。
+똑같다	ttokgatda	一模一样	이 그림은 다른 것과 똑같아요.	I geurimeun dareun geotgwa ttokgatayo.	这幅画跟另一幅一模一样。
+방수	bangsu	防水	이 외투는 방수예요.	I oetuneun bangsuyeyo.	这件外套防水。
+가파르다	gapareuda	陡	길이 아주 가팔라요.	Giri aju gapallayo.	这条路很陡。
+텅 비다	teong bida	空荡荡	교실이 텅 비었어요.	Gyosiri teong bieosseoyo.	教室空荡荡的。
+## 物品的状态 2 🧱
+녹슬다	nokseulda	生锈	비를 맞으면 자전거가 녹슬어요.	Bireul majeumyeon jajeongeoga nokseureoyo.	自行车淋雨会生锈。
+먼지투성이	meonjituseongi	满是灰尘	가구가 먼지투성이예요.	Gaguga meonjituseongiyeyo.	家具上满是灰尘。
+어두침침하다	eoduchimchimhada	昏暗	복도가 어두침침해요.	Bokdoga eoduchimchimhaeyo.	走廊很昏暗。
+진흙투성이	jinheuktuseongi	满是泥	길이 진흙투성이예요.	Giri jinheuktuseongiyeyo.	路上满是泥。
+탄력	tallyeok	弹性	이 천은 탄력이 있어요.	I cheoneun tallyeogi isseoyo.	这种布有弹性。
+휴대용	hyudaeyong	便携式	이 기기는 휴대용이에요.	I gigineun hyudaeyongieyo.	这个设备是便携的。
+## 农场与田地 🚜
+비료	biryo	化肥	식물에 비료가 필요해요.	Singmure biryoga piryohaeyo.	植物需要化肥。
+헛간	heotgan	谷仓	말은 헛간에 있어요.	Mareun heotgane isseoyo.	马在谷仓里。
+온실	onsil	温室	온실에서 토마토를 길러요.	Onsireseo tomatoreul gilleoyo.	我们在温室里种西红柿。
+포도밭	podobat	葡萄园	포도밭을 걸었어요.	Podobateul georeosseoyo.	我们在葡萄园里散步。
+과수원	gwasuwon	果园	과수원에 사과나무가 많아요.	Gwasuwone sagwanamuga manayo.	果园里有很多苹果树。
+농약	nongyak	农药	이 채소에는 농약이 없어요.	I chaesoeneun nongyagi eopseoyo.	这些蔬菜没有农药。
+가축	gachuk	家畜	농부가 가축에게 먹이를 줘요.	Nongbuga gachugege meogireul jwoyo.	农民在喂家畜。
+벌집	beoljip	蜂窝	벌집에 가까이 가지 마세요!	Beoljibe gakkai gaji maseyo!	别靠近蜂窝！
+풍차	pungcha	风车	마을 근처에 풍차가 있어요.	Maeul geuncheoe pungchaga isseoyo.	村子附近有一座风车。
+시골길	sigolgil	乡间小路	시골길을 달렸어요.	Sigolgireul dallyeosseoyo.	我们沿着乡间小路开车。
+허수아비	heosuabi	稻草人	밭에 허수아비가 서 있어요.	Bate heosuabiga seo isseoyo.	田里站着一个稻草人。
+## 星星与实验室 🔭
+혜성	hyeseong	彗星	어젯밤에 혜성을 봤어요.	Eojetbame hyeseongeul bwasseoyo.	昨晚我看到了彗星。
+유성	yuseong	流星	유성이다! 소원을 빌어!	Yuseongida! Sowoneul bireo!	流星！快许愿！
+블랙홀	beullaekhol	黑洞	블랙홀은 아주 멀리 있어요.	Beullaekhoreun aju meolli isseoyo.	黑洞离我们很远。
+우주 정거장	uju jeonggeojang	空间站	우주 정거장에 여섯 명이 살아요.	Uju jeonggeojange yeoseot myeongi sarayo.	空间站里住着六个人。
+자석	jaseok	磁铁	냉장고에 자석이 붙어 있어요.	Naengjanggoe jaseogi buteo isseoyo.	冰箱上有一块磁铁。
+공식	gongsik	公式	공식을 외워야 해요.	Gongsigeul oewoya haeyo.	得背公式。
+수소	suso	氢气	수소는 가장 가벼워요.	Susoneun gajang gabyeowoyo.	氢气是最轻的。
+이산화탄소	isanhwatanso	二氧化碳	나무는 이산화탄소를 흡수해요.	Namuneun isanhwatansoreul heupsuhaeyo.	树木吸收二氧化碳。
+## 街头风景 🏙️
+교차로	gyocharo	十字路口	교차로에서 왼쪽으로 가세요.	Gyocharoeseo oenjjogeuro gaseyo.	在十字路口往左走。
+로터리	roteori	环岛	로터리에서 두 번째 출구예요.	Roteorieseo du beonjjae chulguyeyo.	在环岛走第二个出口。
+가로등	garodeung	路灯	가로등이 켜졌어요.	Garodeungi kyeojyeosseoyo.	路灯亮了。
+시청	sicheong	市政府	시청은 광장에 있어요.	Sicheongeun gwangjange isseoyo.	市政府在广场旁边。
+경찰서	gyeongchalseo	警察局	경찰서에 가야 해요.	Gyeongchalseoe gaya haeyo.	我得去警察局。
+소방서	sobangseo	消防站	아이들이 소방서를 구경했어요.	Aideuri sobangseoreul gugyeonghaesseoyo.	孩子们参观了消防站。
+기념비	ginyeombi	纪念碑	이 기념비는 백 년 됐어요.	I ginyeombineun baek nyeon dwaesseoyo.	这座纪念碑有一百年了。
+묘지	myoji	墓地	묘지는 아주 조용해요.	Myojineun aju joyonghaeyo.	墓地很安静。
+낙서	nakseo	涂鸦	벽에 낙서가 있어요.	Byeoge nakseoga isseoyo.	墙上有涂鸦。
+공사장	gongsajang	工地	공사장이 아주 시끄러워요.	Gongsajangi aju sikkeureowoyo.	工地很吵。
+## 手势与声音 🤸
+휘파람	hwiparam	口哨	누가 휘파람을 불고 있어요.	Nuga hwiparameul bulgo isseoyo.	有人在吹口哨。
+비명	bimyeong	尖叫	어디서 비명 소리가 들렸어요.	Eodiseo bimyeong soriga deullyeosseoyo.	不知哪里传来尖叫声。
+껴안다	kkyeoanda	拥抱	엄마를 껴안고 싶어요.	Eommareul kkyeoango sipeoyo.	我想拥抱妈妈。
+기도하다	gidohada	祈祷	할머니는 매일 기도하는 걸 좋아하세요.	Halmeonineun maeil gidohaneun geol joahaseyo.	奶奶喜欢每天祈祷。
+살금살금 걷다	salgeumsalgeum geotda	踮着脚走	살금살금 걸어야 해요.	Salgeumsalgeum georeoya haeyo.	我们要踮着脚走。
+서두르다	seodureuda	赶快	서둘러야 해요!	Seodulleoya haeyo!	得赶快！
+모방하다	mobanghada	模仿	아이들은 어른을 모방하는 걸 좋아해요.	Aideureun eoreuneul mobanghaneun geol joahaeyo.	孩子喜欢模仿大人。
+구조하다	gujohada	营救	그들은 고양이를 구조하고 싶어 해요.	Geudeureun goyangireul gujohago sipeo haeyo.	他们想营救小猫。
+참가하다	chamgahada	参加	저도 참가하고 싶어요.	Jeodo chamgahago sipeoyo.	我也想参加。
+## 谈谈性格 🧑‍🤝‍🧑
+야심	yasim	野心	그는 아주 야심이 있어요.	Geuneun aju yasimi isseoyo.	他很有野心。
+서투르다	seotureuda	笨手笨脚	저는 정말 서툴러요.	Jeoneun jeongmal seotulleoyo.	我真是笨手笨脚。
+사교적이다	sagyojeogida	善于交际	제 남동생은 사교적이에요.	Je namdongsaengeun sagyojeogieyo.	我弟弟善于交际。
+교활하다	gyohwalhada	狡猾	여우는 교활해요.	Yeouneun gyohwalhaeyo.	狐狸很狡猾。
+순진하다	sunjinhada	天真	그는 너무 순진해요.	Geuneun neomu sunjinhaeyo.	他太天真了。
+겁	geop	胆怯	저는 겁이 나서 도망쳤어요.	Jeoneun geobi naseo domangchyeosseoyo.	我害怕得逃跑了。
+예민하다	yeminhada	敏感	제 위는 예민해요.	Je wineun yeminhaeyo.	我的胃很敏感。
+신중하다	sinjunghada	谨慎	그는 돈에 신중해요.	Geuneun done sinjunghaeyo.	他花钱很谨慎。
+## 怎样与多少 🧭
+드물게	deumulge	很少	저는 드물게 텔레비전을 봐요.	Jeoneun deumulge tellebijeoneul bwayo.	我很少看电视。
+일부러	ilbureo	故意	일부러 그런 게 아니에요.	Ilbureo geureon ge anieyo.	我不是故意的。
+부분적으로	bubunjeogeuro	部分	그건 부분적으로 사실이에요.	Geugeon bubunjeogeuro sasirieyo.	这部分是真的。
+개인적으로	gaeinjeogeuro	就个人来说	개인적으로 저는 찬성이에요.	Gaeinjeogeuro jeoneun chanseongieyo.	就个人来说，我赞成。
+솔직히 말해서	soljikhi malhaeseo	说实话	솔직히 말해서 별로예요.	Soljikhi malhaeseo byeolloyeyo.	说实话，不太好。
+일시적으로	ilsijeogeuro	暂时	가게는 일시적으로 닫았어요.	Gageneun ilsijeogeuro dadasseoyo.	商店暂时关门。
+문자 그대로	munja geudaero	字面上	문자 그대로 받아들이지 마세요.	Munja geudaero badadeuriji maseyo.	不要只看字面上的意思。
+미리	miri	事先	미리 알려 주세요.	Miri allyeo juseyo.	请事先告诉我。
+어떻게든	eotteokedeun	不管怎样	어떻게든 해낼 거예요.	Eotteokedeun haenael geoyeyo.	不管怎样，我们会做到的。
+## 身体细节 🦴
+주근깨	jugeunkkae	雀斑	코에 주근깨가 하나 있어요.	Koe jugeunkkaega hana isseoyo.	我鼻子上有一颗雀斑。
+속눈썹	songnunsseop	睫毛	눈에 속눈썹이 들어갔어요.	Nune songnunsseobi deureogasseoyo.	睫毛掉进我眼睛里了。
+갈비뼈	galbippyeo	肋骨	갈비뼈가 부러졌어요.	Galbippyeoga bureojyeosseoyo.	我的肋骨断了。
+척추	cheokchu	脊椎	척추는 몸을 받쳐 줘요.	Cheokchuneun momeul batchyeo jwoyo.	脊椎支撑着身体。
+두개골	dugaegol	头骨	두개골은 뇌를 보호해요.	Dugaegoreun noereul bohohaeyo.	头骨保护大脑。
+주먹	jumeok	拳头	주먹을 쥐세요.	Jumeogeul jwiseyo.	请握紧拳头。
+손바닥	sonbadak	手掌	손바닥을 보여 주세요.	Sonbadageul boyeo juseyo.	请给我看看你的手掌。
+발가락	balgarak	脚趾	발가락을 부딪혔어요.	Balgarageul budichyeosseoyo.	我碰到脚趾了。
+발뒤꿈치	baldwikkumchi	脚后跟	발뒤꿈치가 아파요.	Baldwikkumchiga apayo.	我的脚后跟疼。
+혈관	hyeolgwan	血管	피는 혈관을 흘러요.	Pineun hyeolgwaneul heulleoyo.	血在血管里流动。
+콧구멍	kotgumeong	鼻孔	한쪽 콧구멍이 막혔어요.	Hanjjok kotgumeongi makhyeosseoyo.	一个鼻孔不通气。
+딸꾹질	ttalkkukjil	打嗝	딸꾹질이 나요.	Ttalkkukjiri nayo.	我在打嗝。
+## 疼痛与处理 🩹
+천식	cheonsik	哮喘	제 아들은 천식이 있어요.	Je adeureun cheonsigi isseoyo.	我儿子有哮喘。
+편두통	pyeondutong	偏头痛	오늘 편두통이 있어요.	Oneul pyeondutongi isseoyo.	我今天偏头痛。
+물집	muljip	水泡	발에 물집이 생겼어요.	Bare muljibi saenggyeosseoyo.	我脚上起了一个水泡。
+목발	mokbal	拐杖	목발이 없으면 못 걸어요.	Mokbari eopseumyeon mot georeoyo.	没有拐杖我走不了路。
+들것	deulgeot	担架	들것을 가져오세요!	Deulgeoseul gajyeooseyo!	快拿担架来！
+백신	baeksin	疫苗	새 백신이 나왔어요.	Sae baeksini nawasseoyo.	新疫苗出来了。
+시럽	sireop	糖浆	이 시럽은 기침에 좋아요.	I sireobeun gichime joayo.	这种糖浆能止咳。
+손톱깎이	sontopkkakki	指甲刀	손톱깎이 있어요?	Sontopkkakki isseoyo?	你有指甲刀吗？
+모기장	mogijang	蚊帐	모기장 안에서 자요.	Mogijang aneseo jayo.	我睡在蚊帐里。
+## 案件与线索 🕵️
+단서	danseo	线索	경찰이 단서를 찾았어요.	Gyeongchari danseoreul chajasseoyo.	警察找到了线索。
+알리바이	allibai	不在场证明	그는 알리바이가 있어요.	Geuneun allibaiga isseoyo.	他有不在场证明。
+몸값	momgap	赎金	그들은 몸값을 요구해요.	Geudeureun momgapseul yoguhaeyo.	他们要赎金。
+드릴	deuril	电钻	이웃에게 드릴을 빌렸어요.	Iusege deurireul billyeosseoyo.	我向邻居借了电钻。
+고리	gori	钩子	외투를 고리에 거세요.	Oetureul gorie geoseyo.	请把外套挂在钩子上。
+호스	hoseu	软管	호스로 정원에 물을 줘요.	Hoseuro jeongwone mureul jwoyo.	我用软管给花园浇水。
+굴뚝	gulttuk	烟囱	굴뚝에서 연기가 나와요.	Gulttugeseo yeongiga nawayo.	烟囱在冒烟。
+에스컬레이터	eseukeolleiteo	自动扶梯	에스컬레이터가 멈췄어요.	Eseukeolleiteoga meomchwosseoyo.	自动扶梯停了。
+십자말풀이	sipjamalpuri	填字游戏	할머니는 매일 십자말풀이를 하세요.	Halmeonineun maeil sipjamalpurireul haseyo.	奶奶每天玩填字游戏。
+스케이트보드	seukeiteubodeu	滑板	스케이트보드에서 넘어졌어요.	Seukeiteubodeueseo neomeojyeosseoyo.	我从滑板上摔下来了。
+구슬	guseul	弹珠	구슬이 굴러갔어요.	Guseuri gulleogasseoyo.	弹珠滚走了。
+리허설	riheoseol	彩排	리허설은 여섯 시예요.	Riheoseoreun yeoseot siyeyo.	彩排六点开始。
+## 荒野与人们 1 🌋
+초원	chowon	草原	말들이 초원을 달려요.	Maldeuri chowoneul dallyeoyo.	马在草原上奔跑。
+늪	neup	沼泽	늪에 악어가 있어요.	Neupe ageoga isseoyo.	沼泽里有鳄鱼。
+협곡	hyeopgok	峡谷	협곡이 아주 깊어요.	Hyeopgogi aju gipeoyo.	峡谷非常深。
+용암	yongam	熔岩	용암은 아주 뜨거워요.	Yongameun aju tteugeowoyo.	熔岩非常热。
+서리	seori	霜	풀 위에 서리가 있어요.	Pul wie seoriga isseoyo.	草上有霜。
+오아시스	oasiseu	绿洲	사막에서 오아시스를 찾았어요.	Samageseo oasiseureul chajasseoyo.	我们在沙漠里找到了绿洲。
+속어	sogeo	俚语	이 단어는 속어예요.	I daneoneun sogeoyeyo.	这个词是俚语。
+## 荒野与人们 2 🌋
+시민권	simingwon	国籍	그는 시민권을 신청했어요.	Geuneun simingwoneul sincheonghaesseoyo.	他申请了国籍。
+원어민	woneomin	母语者	선생님은 원어민이에요.	Seonsaengnimeun woneominieyo.	老师是母语者。
+조각가	jogakga	雕塑家	조각가는 돌로 작업해요.	Jogakganeun dollo jageophaeyo.	雕塑家用石头创作。
+광부	gwangbu	矿工	할아버지는 광부였어요.	Harabeojineun gwangbuyeosseoyo.	爷爷以前是矿工。
+양치기	yangchigi	牧羊人	양치기에게 개가 두 마리 있어요.	Yangchigiege gaega du mari isseoyo.	牧羊人有两只狗。
+수녀	sunyeo	修女	수녀가 아이들을 가르쳐요.	Sunyeoga aideureul gareuchyeoyo.	修女教孩子们。
