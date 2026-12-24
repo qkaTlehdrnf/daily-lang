@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.17.0';
+const APP_VERSION = '0.18.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.18.0', '레슨과 복습마다 예문 문제가 5개 이상 나와요. 문장의 뜻 고르기와 뜻에 맞는 문장 고르기가 번갈아 나옵니다', 'Every lesson and review now has at least 5 example sentence questions, alternating between choosing what a sentence means and choosing the sentence that matches a meaning', 'レッスンと復習のたびに例文の問題が5問以上出ます。文の意味を選ぶ問題と、意味に合う文を選ぶ問題が交互に出ます', 'Chaque leçon et chaque révision contient au moins 5 questions sur des phrases : choisir le sens d’une phrase, puis choisir la phrase qui correspond au sens', 'Jede Lektion und jede Wiederholung enthält jetzt mindestens 5 Satzaufgaben: abwechselnd die Bedeutung eines Satzes und den passenden Satz zu einer Bedeutung wählen', 'Cada lección y cada repaso tiene al menos 5 preguntas con frases: elegir qué significa una frase y elegir la frase que corresponde a un significado'],
   ['0.17.0', '단어가 두 배로 늘었어요! 여섯 언어 모두 약 1,200개에서 약 2,400개로, 새 단어마다 예문 2개씩. 새 단원은 기존 과정 뒤(HSK 4+·N3+·B2+)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words! All six languages go from about 1,200 to about 2,400 words, each new word with 2 example sentences. New units come after the existing course (HSK 4+, N3+, B2+), so your progress is unchanged', '単語が2倍になりました！6言語すべて約1,200語から約2,400語へ、新しい単語には例文が2つずつ付きます。新しいユニットは今までのコースの後（HSK 4+・N3+・B2+）に続くので、記録はそのままです', 'Deux fois plus de mots ! Les six langues passent d’environ 1 200 à environ 2 400 mots, avec 2 phrases d’exemple par nouveau mot. Les nouvelles unités suivent le parcours existant (HSK 4+, N3+, B2+) : vos progrès ne changent pas', 'Doppelt so viele Wörter! Alle sechs Sprachen wachsen von etwa 1.200 auf etwa 2.400 Wörter, jedes neue Wort mit 2 Beispielsätzen. Die neuen Lektionen folgen auf den bisherigen Kurs (HSK 4+, N3+, B2+), dein Lernstand bleibt erhalten', '¡El doble de palabras! Los seis idiomas pasan de unas 1200 a unas 2400 palabras, cada palabra nueva con 2 frases de ejemplo. Las unidades nuevas van después del curso actual (HSK 4+, N3+, B2+), así que tu progreso no cambia'],
   ['0.16.1', '설정의 "지금 업데이트 확인"에서 새 설치 파일이 필요하면 바로 받는 버튼이 나와요. 새 버전을 확인하지 못했을 때 "최신 버전"이라고 잘못 나오던 문제도 고쳤어요', '“Check for updates” in Settings now shows a download button when a new install file is needed, and no longer says “up to date” when the check failed', '設定の「アップデートを確認」で、新しいインストールファイルが必要なときはダウンロードボタンが出ます。確認に失敗したのに「最新です」と表示される問題も直しました', 'Dans les réglages, « Rechercher des mises à jour » affiche un bouton de téléchargement quand un nouveau fichier est nécessaire, et n’indique plus « à jour » si la vérification a échoué', '„Nach Updates suchen“ zeigt jetzt einen Download-Knopf, wenn eine neue Installationsdatei nötig ist, und meldet nicht mehr „aktuell“, wenn die Prüfung fehlgeschlagen ist', '«Buscar actualizaciones» muestra ahora un botón de descarga cuando hace falta un nuevo archivo, y ya no dice «al día» si la comprobación falló'],
   ['0.16.0', '학습 기록을 구글 드라이브나 OneDrive에 자동으로 동기화할 수 있어요(설정 → 클라우드 동기화). 폰을 바꾸거나 여러 기기에서 공부해도 기록이 합쳐져요. 이번엔 새 설치 파일(APK)이 필요해요', 'Sync your progress with Google Drive or OneDrive automatically (Settings → Cloud sync), so it follows you to a new phone or other devices. This update needs the new app file (APK)', 'Google ドライブや OneDrive に学習記録を自動同期できます(設定 → クラウド同期)。機種変更やほかの端末でも記録がまとまります。今回は新しいアプリファイル(APK)が必要です', 'Synchronisez vos progrès avec Google Drive ou OneDrive automatiquement (Réglages → Synchronisation cloud) : ils vous suivent sur un nouveau téléphone ou d’autres appareils. Cette mise à jour nécessite le nouveau fichier de l’appli (APK)', 'Synchronisiere deinen Lernstand automatisch mit Google Drive oder OneDrive (Einstellungen → Cloud-Sync), damit er dir auf ein neues Handy oder andere Geräte folgt. Dieses Update braucht die neue App-Datei (APK)', 'Sincroniza tu progreso con Google Drive u OneDrive automáticamente (Ajustes → Sincronización en la nube) para tenerlo en un móvil nuevo u otros dispositivos. Esta actualización necesita el nuevo archivo de la app (APK)'],
@@ -2820,6 +2821,36 @@ function mixReview(ex, lesson) {
   old.map(reviewExercise).forEach((e, i) => { e.mixed = true; ex.splice(Math.round(start + gap * i) + i, 0, e); });
   return { ex, mixed: old };
 }
+// 레슨·복습·연습마다 예문을 최소 5개는 풀게 합니다: 문장 보고(듣고) 뜻 고르기 ↔ 뜻에 맞는 문장 고르기를 번갈아.
+// 하루에 한 번만 공부해도 예문 5개 이상을 만나요. 모자란 만큼만 더하고, 한 세션 안에서 같은 문장은 두 번 내지 않습니다.
+const MIN_SENTENCES = 5;
+const SENTENCE_CHOICE = new Set(['sentenceMeaning', 'koSentence', 'listenSentence']);
+function ensureSentences(ex, ws) {
+  const mine = ex.filter(e => SENTENCE_CHOICE.has(e.mode));
+  let need = MIN_SENTENCES - mine.length;
+  if (need <= 0) return { ex, words: ws };
+  const used = new Set(mine.map(e => sentKey(e.w.ex))), extra = pickMixWords(ws, need), added = [], made = [];
+  const pool = shuffle(ws).concat(extra);
+  // 단어마다 하나씩 돌아가고, 단어가 적으면 같은 단어의 다른 예문으로 한 바퀴 더
+  for (let round = 0; round < MAX_EXAMPLES && need > 0; round++) {
+    for (const w of pool) {
+      if (need <= 0) break;
+      const s = pick((w.examples || []).filter(x => !used.has(sentKey(x.zh))));
+      if (!s) continue;
+      const mode = made.length % 2 ? 'koSentence' : 'sentenceMeaning';
+      const e = exChoice({ ...w, ex: s.zh, exReading: s.py, exMeaning: s.ko }, mode);
+      if (e.mode !== mode) continue;
+      used.add(sentKey(s.zh)); made.push(e); need--;
+      if (extra.includes(w) && !added.includes(w)) { added.push(w); e.mixed = true; }
+    }
+  }
+  // 고르게 끼워 넣되, 새 단어는 소개한 다음에만
+  made.forEach((e, i) => {
+    const intro = ex.findIndex(x => x.type === 'intro' && x.w.id === e.w.id);
+    ex.splice(Math.max(intro + 2, Math.round(ex.length * (i + 1) / (made.length + 1))), 0, e);
+  });
+  return { ex, words: ws.concat(added) };
+}
 // 복습: 기억이 약한 단어일수록 쉬운 방향, 강한 단어일수록 어려운 방향(직접 쓰기·문장)
 const EASY = ['meaning', 'word', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord', 'contextMeaning'];
 const HARD = ['koType', 'dictation', 'cloze', 'build', 'koSentence', 'listenSentence', 'type'];
@@ -3292,6 +3323,7 @@ function startSession(kind, lesson, pool, opt = {}) {
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else ({ ex, words: ws } = buildPractice());
   if (!ex.length) return home();
+  if (kind !== 'test') ({ ex, words: ws } = ensureSentences(ex, ws));
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
   if (kind === 'test') Object.assign(S, { target: opt.target, lives: (opt.test && opt.test.lives) || 1, wrong: 0 });
   step();
