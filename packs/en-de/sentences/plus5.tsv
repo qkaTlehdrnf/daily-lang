@@ -1,0 +1,541 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+die Vereinigten Staaten	Die Vereinigten Staaten sind mein Ziel fürs Studium.		I'm going to study in the United States.
+Kanada	Meine Tante lebt in Kanada.		My aunt lives in Canada.
+Mexiko	Wir sahen in Mexiko Pyramiden.		We saw pyramids in Mexico.
+Kuba	Wir haben auf Kuba die ganze Nacht getanzt.		We danced all night in Cuba.
+Brasilien	In Brasilien spricht man Portugiesisch.		They speak Portuguese in Brazil.
+Argentinien	Tango kommt aus Argentinien.		Tango comes from Argentina.
+Chile	Dieser Wein kommt aus Chile.		This wine is from Chile.
+Peru	Die Kartoffel stammt aus Peru.		Potatoes come from Peru.
+Kolumbien	Ich habe Freunde in Kolumbien.		I have friends in Colombia.
+Afrika	Löwen leben in Afrika.		Lions live in Africa.
+Ägypten	Ägypten ist sehr trocken.		Egypt is very dry.
+Marokko	Die Fähre fährt nach Marokko.		A ferry goes to Morocco.
+Kenia	In Kenia sahen wir Giraffen.		We saw giraffes in Kenya.
+Nigeria	Der Sänger kommt aus Nigeria.		The singer is from Nigeria.
+Südafrika	Im Juli ist in Südafrika Winter.		July is winter in South Africa.
+Australien	Ich habe ein Jahr in Australien gearbeitet.		I worked in Australia for a year.
+Neuseeland	Neuseeland ist sehr weit weg.		New Zealand is very far away.
+Englisch	Ich lerne Englisch.		I'm learning English.
+Chinesisch	Sprechen Sie Chinesisch?		Do you speak Chinese?
+Japanisch	Japanisch gefällt mir.		I like Japanese.
+Koreanisch	Wie sagt man das auf Koreanisch?		How do you say this in Korean?
+Französisch	Ich habe in der Schule Französisch gelernt.		I learned French at school.
+Deutsch	Ich spreche ein wenig Deutsch.		I speak a little German.
+Spanisch	Ich möchte Spanisch lernen.		I want to learn Spanish.
+Italienisch	Er spricht sehr gut Italienisch.		He speaks Italian very well.
+Russisch	Hast du mal Russisch gelernt?		Have you ever studied Russian?
+Arabisch	Meine Mutter spricht Arabisch.		My mother speaks Arabic.
+Portugiesisch	Ich lerne Portugiesisch mit Liedern.		I learn Portuguese from songs.
+Latein	Ärzte lernten früher Latein.		Doctors used to learn Latin.
+das Christentum	Ich las ein Buch über das Christentum.		I read a book about Christianity.
+der Buddhismus	Er interessiert sich für den Buddhismus.		He is interested in Buddhism.
+der Islam	Der Islam entstand im 7. Jahrhundert.		Islam began in the 7th century.
+der Hinduismus	Im Hinduismus sind Kühe heilig.		Cows are sacred in Hinduism.
+das Judentum	Das Judentum ist eine sehr alte Religion.		Judaism is a very old religion.
+der Papst	Heute wurde der Papst gewählt.		They elected the Pope today.
+das Erntedankfest	Das Erntedankfest ist an einem Donnerstag.		Thanksgiving is always on a Thursday.
+Halloween	Halloween ist am 31. Oktober.		Halloween is on October 31.
+der Weihnachtsbaum	Die Geschenke liegen unter dem Weihnachtsbaum.		The gifts are under the Christmas tree.
+der Weihnachtsmann	Kinder glauben an den Weihnachtsmann.		Kids believe in Santa Claus.
+der Valentinstag	Ich habe den Valentinstag vergessen!		I forgot Valentine's Day!
+das chinesische Neujahr	Meist ist das chinesische Neujahr im Februar.		Lunar New Year is usually in February.
+der Merkur	Der Merkur ist sehr klein.		Mercury is a tiny planet.
+die Venus	Die Venus ist sehr heiß.		Venus is extremely hot.
+der Jupiter	Der Jupiter hat viele Monde.		Jupiter has many moons.
+der Saturn	Ich sah den Saturn durchs Teleskop.		I saw Saturn through a telescope.
+die Milchstraße	Wir leben in der Milchstraße.		We live in the Milky Way.
+das Polarlicht	Wir fuhren nach Norden, um das Polarlicht zu sehen.		We went north to see the northern lights.
+der Horizont	Am Horizont ist ein Schiff.		I see a ship on the horizon.
+das Sonnenlicht	Das Zimmer hat viel Sonnenlicht.		The room gets lots of sunlight.
+das Mondlicht	Das Mondlicht scheint aufs Meer.		Moonlight shines on the sea.
+die Brise	Ich mag die Brise am Meer.		I love the sea breeze.
+der Schneesturm	Wir verliefen uns im Schneesturm.		We got lost in the blizzard.
+die Schneeflocke	Eine Schneeflocke fiel auf meine Nase.		A snowflake landed on my nose.
+der Tau	Der Tau machte meine Schuhe nass.		The dew made my shoes wet.
+die Hitzewelle	Trinken Sie viel bei einer Hitzewelle.		Drink a lot during a heat wave.
+die Regenzeit	In der Regenzeit trocknet nichts.		Nothing dries in the rainy season.
+der Chirurg	Dieser Chirurg ist berühmt.		This surgeon is famous.
+der Bibliothekar	Fragen Sie den Bibliothekar.		Ask the librarian.
+der Kassierer	Geben Sie dem Kassierer die Karte.		Give your card to the cashier.
+der Gärtner	Der Gärtner kommt montags.		The gardener comes on Mondays.
+die Putzkraft	Wir suchen eine Putzkraft.		We need a new cleaner.
+das Model	Das Model ist sehr groß.		The fashion model is very tall.
+der Sportler	Er ist ein großer Sportler.		He is a great athlete.
+der Musiker	Mein Freund ist Musiker.		My friend is a musician.
+der Tänzer	Ein Tänzer übt jeden Tag.		A dancer trains every day.
+der Politiker	Er ist ein ehrlicher Politiker.		She is an honest politician.
+der Ökonom	Er ist Ökonom bei einer Bank.		He is an economist at a bank.
+der Mathematiker	Er war ein großer Mathematiker.		He was a great mathematician.
+der Rezeptionist	Der Rezeptionist spricht drei Sprachen.		The receptionist speaks three languages.
+der Taxifahrer	Ich zeigte dem Taxifahrer die Adresse.		I showed the taxi driver the address.
+der Berater	Wir brauchen einen Berater.		We need a counselor.
+der Entdecker	Der Entdecker kam nie zurück.		The explorer never came back.
+der Pirat	Der Junge geht als Pirat.		The boy is dressed as a pirate.
+der Anführer	Wer ist der Anführer?		Who is the ringleader?
+der Bettler	Ein Bettler sitzt vor dem Bahnhof.		A beggar sits outside the station.
+der Adlige	Der Adlige hatte kein Geld.		He was a poor nobleman.
+die Schöpfkelle	Die Schöpfkelle ist heiß.		The ladle is hot.
+die Essstäbchen	Meine Essstäbchen sind heruntergefallen.		I dropped my chopsticks.
+der Becher	Mein Becher ist kaputt.		My mug broke.
+der Krug	Der Krug ist leer.		The pitcher is empty.
+die Waage	Die Waage ist kaputt.		The kitchen scale is broken.
+das Sieb	Ich brauche ein Sieb.		I need a strainer.
+der Trichter	Der Trichter ist zu klein.		The funnel is too small.
+das Nudelholz	Ich finde das Nudelholz nicht.		I can't find the rolling pin.
+die Frischhaltefolie	Die Frischhaltefolie ist alle.		We're out of plastic wrap.
+die Alufolie	Keine Alufolie in die Mikrowelle!		Never microwave aluminum foil.
+der Untersetzer	Dieser Untersetzer ist aus Holz.		This coaster is made of wood.
+der Gasherd	Wir haben einen Gasherd gekauft.		We bought a gas stove.
+der Reiskocher	Ohne Reiskocher kann ich nicht leben.		I can't live without my rice cooker.
+das Einmachglas	Ich bekomme das Einmachglas nicht auf.		I can't open this glass jar.
+die Thermosflasche	Ich habe die Thermosflasche zu Hause vergessen.		I left my thermos at home.
+die Notaufnahme	Wir warteten vier Stunden in der Notaufnahme.		We waited four hours in the emergency room.
+die Allergie	Im Frühling ist meine Allergie schlimmer.		My allergy is worse in spring.
+das Übergewicht	Übergewicht bei Kindern nimmt zu.		Obesity in children is rising.
+die Lebensmittelvergiftung	Im Sommer droht oft eine Lebensmittelvergiftung.		Food poisoning is common in summer.
+die Verstopfung	Ich habe seit drei Tagen Verstopfung.		I've had constipation for three days.
+der Durchfall	Bei Durchfall viel trinken!		Drink water if you have diarrhea.
+die Lungenentzündung	Eine Lungenentzündung ist gefährlich.		Pneumonia can be dangerous.
+die Demenz	Demenz betrifft das Gedächtnis.		Dementia affects memory.
+die Karies	Süßes verursacht Karies.		Candy can give you a cavity.
+das Gebiss	Das Gebiss liegt im Glas.		The dentures are in the glass.
+die Zahnspange	Ich hatte zwei Jahre eine Zahnspange.		I wore braces for two years.
+das Hörgerät	Mit dem Hörgerät höre ich gut.		I hear well with my hearing aid.
+die Kontaktlinse	Diese Kontaktlinse tut weh.		This contact lens hurts.
+die Schlaftablette	Tee ist besser als eine Schlaftablette.		Tea is better than a sleeping pill.
+ansteckend	Lachen ist ansteckend.		Laughter is contagious.
+die Pflege	Zu Hause bekommt er die Pflege.		He gets nursing care at home.
+der Aspekt	Die Sicherheit ist ein wichtiger Aspekt.		Safety is an important aspect.
+der Zusammenhang	Lernen Sie Wörter im Zusammenhang.		Learn words in context.
+der Zweck	Das Leben hat einen Zweck.		Life has a purpose.
+der Vorgang	Ich erkläre den Vorgang.		Let me explain the process.
+die Phase	Das ist nur eine Phase.		It's just a phase.
+das Hindernis	Geld ist das größte Hindernis.		Money is the biggest obstacle.
+die Kluft	Wir müssen die Kluft schließen.		We must close the gap.
+die Tendenz	Diese Tendenz wird anhalten.		This tendency will continue.
+die Grundlage	Wir brauchen eine solide Grundlage.		We need a solid foundation.
+das Ausmaß	Niemand kennt das Ausmaß des Problems.		No one knows the scale of the problem.
+die Notwendigkeit	Veränderung ist eine Notwendigkeit.		Change is a necessity.
+die Realität	Die Realität ist kein Film.		Reality is not a movie.
+die Verwirrung	Die Sitzung endete in Verwirrung.		The meeting ended in confusion.
+das Unheil	Wir sind dem Unheil entgangen.		We avoided a calamity.
+die Vergebung	Er bat um Vergebung.		He asked for forgiveness.
+die Würde	Sie ging mit Würde.		She left with dignity.
+das Kulturerbe	Wir müssen unser Kulturerbe schützen.		We must protect our heritage.
+das Benehmen	Wir lehren Kinder gutes Benehmen.		We teach children good manners.
+der erste Eindruck	Der erste Eindruck war falsch.		My first impression was wrong.
+die Versöhnung	Es ist Zeit für eine Versöhnung.		It's time for reconciliation.
+die Treue	Treue kann man nicht kaufen.		You can't buy loyalty.
+der Verrat	Sie verzieh den Verrat nie.		She never forgave the betrayal.
+der Klatsch	Das ist nur Klatsch.		It's just gossip.
+das Privatleben	Er spricht nie über sein Privatleben.		He never talks about his private life.
+die unerwiderte Liebe	Die unerwiderte Liebe tut weh.		Unrequited love hurts.
+das Zugehörigkeitsgefühl	Ein Team schafft ein Zugehörigkeitsgefühl.		A team gives a sense of belonging.
+der Ruf	Lügen ruinierten seinen Ruf.		Lies ruined his reputation.
+der Erzfeind	Der Held besiegt seinen Erzfeind.		The hero beats his archenemy.
+die Gleichgültigkeit	Seine Gleichgültigkeit überraschte mich.		His indifference surprised me.
+die Gastfreundschaft	Das Dorf ist für seine Gastfreundschaft bekannt.		The village is famous for its hospitality.
+ein Kinderspiel	Für mich ist das ein Kinderspiel.		For me, it's a piece of cake.
+die Zeit totschlagen	Womit kann ich die Zeit totschlagen?		I need something to kill time.
+im Handumdrehen	Das Jahr war im Handumdrehen vorbei.		The year passed in the blink of an eye.
+zwei Fliegen mit einer Klappe	Mit dem Rad schlage ich zwei Fliegen mit einer Klappe.		Cycling to work kills two birds with one stone.
+die Spitze des Eisbergs	Wir sehen nur die Spitze des Eisbergs.		We only see the tip of the iceberg.
+überglücklich	Ich bin überglücklich!		I'm over the moon!
+die Sackgasse	Die Gespräche stecken in einer Sackgasse.		The talks reached a dead end.
+die letzte Minute	Die letzte Minute hat alles geändert.		Our plans changed at the last minute.
+die Traumchance	Ich habe eine Traumchance verpasst.		I missed a golden opportunity.
+der Sündenbock	Ich bin nicht euer Sündenbock.		I won't be your scapegoat.
+der Teufelskreis	Wir müssen den Teufelskreis durchbrechen.		We must break the vicious circle.
+die Notlüge	Jeder benutzt manchmal eine Notlüge.		Everyone tells a white lie sometimes.
+das Taschentuch	Er trocknete die Tränen mit einem Taschentuch.		He wiped his tears with a handkerchief.
+der Geldbeutel	Mein Geldbeutel ist leer.		My coin purse is empty.
+der Schlüsselanhänger	Mein Schlüsselanhänger ist ein kleiner Bär.		My key ring is a little bear.
+das Feuerzeug	Das Feuerzeug funktioniert nicht.		This cigarette lighter doesn't work.
+das Streichholz	Ich habe nur noch ein Streichholz.		I have one match left.
+der Aschenbecher	Einen Aschenbecher, bitte.		Could I have an ashtray?
+die Zigarette	Haben Sie eine Zigarette?		Do you have a cigarette?
+die Lupe	Wir sahen die Ameise unter der Lupe.		We looked at an ant with a magnifying glass.
+die Armbanduhr	Papa schenkte mir eine Armbanduhr.		Dad gave me his wristwatch.
+das Armband	Mein Armband ist gerissen.		My bracelet broke.
+die Brosche	Sie trägt eine Brosche am Mantel.		She wore a brooch on her coat.
+die Sicherheitsnadel	Ich habe es mit einer Sicherheitsnadel befestigt.		I fixed it with a safety pin.
+der Spazierstock	Er hat seinen Spazierstock vergessen.		He forgot his walking stick.
+die Schlafmaske	Im Flugzeug bekam ich eine Schlafmaske.		They gave us a sleep mask on the plane.
+die Ohrstöpsel	Ohne Ohrstöpsel kann ich nicht schlafen.		I can't sleep without earplugs.
+das Megafon	Das Megafon ist zu laut.		The megaphone is too loud.
+die Sprühdose	Die Sprühdose ist leer.		The spray can is empty.
+das Verlängerungskabel	Das Verlängerungskabel ist zu kurz.		The extension cord is too short.
+der Thermostat	Der Thermostat ist kaputt.		The thermostat is broken.
+der Rauchmelder	Jedes Zimmer hat einen Rauchmelder.		Every room has a smoke detector.
+der Buntstift	Der Buntstift ist abgebrochen.		The colored pencil broke.
+der Bleistiftspitzer	Ich finde den Bleistiftspitzer nicht.		I can't find my pencil sharpener.
+der Textmarker	Mein gelber Textmarker ist leer.		My yellow highlighter is dry.
+das Federmäppchen	Ich habe mein Federmäppchen zu Hause vergessen.		I left my pencil case at home.
+die Kreide	Du hast Kreide an den Händen.		There's chalk on your hands.
+die Tafel	Ich kann die Tafel nicht sehen.		I can't see the blackboard.
+das Notizbuch	Ich brauche ein neues Notizbuch.		I need a new pocket notebook.
+das Tagebuch	Lies nicht mein Tagebuch!		Don't read my diary!
+der Klebezettel	Schreib die Nummer auf einen Klebezettel.		Write the number on a sticky note.
+die Anwesenheit	Der Lehrer prüft die Anwesenheit.		The teacher checks attendance.
+der Schulverweis	Ein Schulverweis ist selten.		Expulsion from school is rare.
+der Schulausflug	Der Schulausflug war toll.		The field trip was fun.
+die Schul-AG	Die Schul-AG trifft sich donnerstags.		The after-school club meets on Thursday.
+der Lieferwagen	Draußen steht ein weißer Lieferwagen.		There's a white van outside.
+der Motorroller	Mein Motorroller wurde gestohlen.		My motor scooter was stolen.
+das Elektroauto	Ich muss mein Elektroauto laden.		I need to charge my electric car.
+der Sportwagen	Ein Sportwagen ist teuer.		A sports car costs a lot.
+das Wohnmobil	Wir schlafen im Wohnmobil.		We sleep in the camper van.
+das Cabrio	Ich habe ein Cabrio gemietet.		I rented a convertible.
+das Dreirad	Mein erstes Dreirad war rot.		My first tricycle was red.
+der Scheinwerfer	Der Scheinwerfer ist zu hell.		That headlight is too bright.
+der Rückspiegel	Der Rückspiegel ist kaputt.		The rearview mirror is cracked.
+die Hupe	Die Hupe funktioniert nicht.		The car horn doesn't work.
+der Scheibenwischer	Ich brauche einen neuen Scheibenwischer.		I need a new windshield wiper.
+das Nummernschild	Das Auto hatte kein Nummernschild.		The car had no license plate.
+das Pedal	Tritt aufs Pedal!		Push the pedal!
+der Sattel	Stell den Sattel tiefer.		Lower the bike saddle.
+die Umleitung	Die Umleitung kostete uns eine halbe Stunde.		The detour cost us half an hour.
+die Panne	Die Panne kostete uns zwei Stunden.		The breakdown cost us two hours.
+der Seestern	Ein Seestern hat fünf Arme.		A starfish has five arms.
+die Alge	Eine Alge klebt an meinem Fuß.		There's seaweed on my foot.
+der Regenschauer	Es kommt ein Regenschauer.		A rain shower is expected.
+der Frost	Der Frost hat die Blumen zerstört.		The frost killed the flowers.
+die Böe	Eine Böe schlug die Tür zu.		A gust of wind slammed the door.
+die Kältewelle	In der Kältewelle froren die Rohre ein.		The pipes froze in the cold snap.
+unter null	Die Temperatur fiel unter null.		Temperatures fell below freezing.
+der Eiszapfen	Der Eiszapfen kann herunterfallen.		The icicle may fall.
+die Pfütze	Ich bin in eine Pfütze getreten.		I stepped in a puddle.
+schwül	Ich hasse es, wenn es schwül ist.		I hate muggy weather.
+das Dehnen	Dehnen ist gut für den Rücken.		Stretching is good for your back.
+der Liegestütz	Ich schaffe keinen Liegestütz.		I can't do a single push-up.
+der Sit-up	Ein Sit-up ist anstrengend.		A sit-up is hard work.
+die Hantel	Heb die Hantel langsam.		Lift the dumbbell slowly.
+das Krafttraining	Krafttraining stärkt die Knochen.		Strength training helps your bones.
+das Körperfett	Wir haben mein Körperfett gemessen.		We measured my body fat.
+die Kalorie	Jede Kalorie zählt.		Every calorie counts.
+der Nährstoff	Jeder Nährstoff hat eine Aufgabe.		Every nutrient has its role.
+das Kohlenhydrat	Auch Stärke ist ein Kohlenhydrat.		Starch is also a carbohydrate.
+die Ballaststoffe	Essen Sie mehr Ballaststoffe.		Eat more dietary fiber.
+der Blutzucker	Ich messe täglich meinen Blutzucker.		I check my blood sugar daily.
+die Überarbeitung	Überarbeitung ist gefährlich.		Overwork is dangerous.
+der Tiefschlaf	Er ist im Tiefschlaf.		He is in a sound sleep.
+die Körperhaltung	Achte auf deine Körperhaltung.		Improve your posture.
+die Perle	Diese Perle ist echt.		This pearl is real.
+der Rubin	In der Krone ist ein Rubin.		There's a ruby in the crown.
+der Smaragd	Sie trägt einen Ring mit einem Smaragd.		She wore an emerald ring.
+der Saphir	Er schenkte ihr einen Saphir.		He gave her a sapphire.
+die Jade	Diese Schale ist aus Jade.		This cup is made of jade.
+das Schmuckkästchen	Das Schmuckkästchen war leer.		The jewelry box was empty.
+türkis	Ihr Kleid ist türkis.		She wore a turquoise dress.
+beige	Die Wand ist beige.		The walls are beige.
+dunkelblau	Sein Anzug ist dunkelblau.		His suit is navy blue.
+lila	Das Zimmer ist lila.		The room is lavender.
+der Streifen	Mir gefällt der weiße Streifen.		I like the white stripe.
+kariert	Die Tischdecke ist kariert.		The tablecloth is checkered.
+gepunktet	Seine Krawatte ist gepunktet.		His tie has polka dots.
+verblichen	Das Plakat ist verblichen.		The poster is faded.
+der General	Sein Großvater war ein General.		His grandfather was a general.
+der Panzer	Im Museum steht ein alter Panzer.		The museum has an old army tank.
+die Kugel	Der Arzt entfernte die Kugel.		The doctor removed the bullet.
+die Kanone	In der Burg steht eine alte Kanone.		There's an old cannon in the castle.
+die Rüstung	Die Rüstung ist sehr schwer.		The armor is very heavy.
+der Speer	Der Speer ist spitz.		The spear is sharp.
+der Pfeil	Der Pfeil traf das Ziel.		The arrow hit the target.
+die Marine	Die Marine schickte zwei Schiffe.		The navy sent two ships.
+die Luftwaffe	Die Luftwaffe half bei der Rettung.		The air force helped the rescue.
+der Fallschirm	Er sprang mit dem Fallschirm.		He jumped with a parachute.
+das Gewehr	Das Gewehr ist geladen.		The rifle is loaded.
+die Streife	Die Streife fand das Kind.		The patrol found the lost child.
+der Veteran	Opa ist ein Veteran.		Grandpa is a war veteran.
+der Zivilist	Er ist ein Zivilist, kein Soldat.		He is a civilian, not a soldier.
+der Hinterhalt	Es war ein Hinterhalt!		It was an ambush!
+die Belagerung	Die Stadt überstand die Belagerung.		The city survived the siege.
+sich zurückziehen	Das Heer kann sich jetzt nicht zurückziehen.		The army can't retreat now.
+die Wehrpflicht	Die Wehrpflicht ist vorbei.		Conscription has ended.
+der Kampfjet	Der Kampfjet ist sehr laut.		The fighter jet is very loud.
+das Kriegsschiff	Das Kriegsschiff ist gesunken.		The warship sank.
+der Kamerad	Er ist ein alter Kamerad.		He is an old comrade.
+der Zauberstab	Ich habe keinen Zauberstab.		I don't have a magic wand.
+der Zaubertrank	Der Zaubertrank ist grün.		The potion is green.
+der Zombie	Ich fühle mich wie ein Zombie.		I feel like a zombie today.
+der Werwolf	Er verkleidete sich als Werwolf.		He dressed up as a werewolf.
+das Einhorn	Meine Tochter liebt das Einhorn.		My daughter loves the unicorn.
+der Phönix	Der Phönix ist ein Vogel aus alten Sagen.		The phoenix is a mythical bird.
+das Labyrinth	Dieser Markt ist ein Labyrinth.		This market is like a maze.
+die Unsterblichkeit	Unsterblichkeit kann ein Fluch sein.		Immortality could be a curse.
+die Prophezeiung	Er glaubte der Prophezeiung nicht.		He didn't believe the prophecy.
+die Unterwelt	Ein Hund bewacht die Unterwelt.		A dog guards the underworld.
+die Wiedergeburt	Im Film geht es um Wiedergeburt.		The film is about reincarnation.
+das Spukhaus	Im Park gibt es ein Spukhaus.		There's a haunted house at the park.
+die Zeitmaschine	Die Zeitmaschine brachte ihn in die Vergangenheit.		The time machine took him to the past.
+das Paralleluniversum	In einem Paralleluniversum bin ich reich.		I'm rich in a parallel universe.
+der Schutzgeist	Sie beteten zum Schutzgeist.		They prayed to the guardian spirit.
+die Hexenjagd	Viele starben in der Hexenjagd.		Many died in the witch hunt.
+der Jazz	In dieser Bar spielt man Jazz.		They play jazz in this bar.
+der Hip-Hop	Sie tanzt zu Hip-Hop.		She dances to hip-hop.
+die klassische Musik	Die klassische Musik ist nicht langweilig.		Classical music isn't boring.
+die Oper	Die Oper dauert drei Stunden.		The opera lasts three hours.
+das Volkslied	Das ist ein altes Volkslied.		It's an old folk song.
+die Nationalhymne	Bei der Nationalhymne stehen alle auf.		Everyone stands for the national anthem.
+das Duett	Das Duett war wunderschön.		The duet was beautiful.
+die Zugabe	Als Zugabe sang sie ein Lied.		She sang a song as an encore.
+die Harfe	Sie spielt Harfe.		She plays the harp.
+das Saxofon	Ich habe ein Saxofon gekauft.		I bought a new saxophone.
+das Akkordeon	Das Akkordeon ist schwer.		The accordion is heavy.
+die Mundharmonika	Kannst du Mundharmonika spielen?		Can you play the harmonica?
+die Blockflöte	Die Blockflöte ist leicht.		The recorder flute is easy.
+die Orgel	Er spielt Orgel.		He plays the pipe organ.
+der Akkord	Er spielt einen Akkord.		He plays a musical chord.
+die Oktave	Eine Oktave hat acht Töne.		An octave has eight notes.
+die Playlist	Ich liebe diese Playlist.		I love this playlist.
+der Konzertsaal	Ein neuer Konzertsaal wurde eröffnet.		A new concert hall opened.
+das Ballett	Wir haben uns ein Ballett angesehen.		We went to see a ballet.
+der Tango	Sie tanzten einen Tango.		They danced a tango.
+der Walzer	Ein Walzer hat drei Schläge.		A waltz has three beats.
+die Choreografie	Die Choreografie ist toll.		The choreography is amazing.
+die Science-Fiction	Das ist keine Science-Fiction.		This isn't science fiction.
+der Zeichentrickfilm	Das ist mein liebster Zeichentrickfilm.		It's my favorite animated film.
+die Liebeskomödie	Schon wieder eine Liebeskomödie!		Another romantic comedy!
+der Thriller	Er schreibt jedes Jahr einen Thriller.		He writes a thriller every year.
+der Western	Das ist ein klassischer Western.		It's a classic western film.
+die Wendung	Was für eine Wendung!		What a plot twist!
+das Happy End	Die Geschichte hat kein Happy End.		The story has no happy ending.
+die Seifenoper	Mein Leben ist eine Seifenoper.		My life is a soap opera.
+die Unterhaltungsshow	Diese Unterhaltungsshow ist lustig.		This variety show is funny.
+die Quizshow	Ich will in eine Quizshow.		I want to be on a quiz show.
+die Synchronisation	Untertitel sind besser als eine Synchronisation.		I prefer subtitles to dubbing.
+der Synchronsprecher	Er möchte Synchronsprecher werden.		He wants to be a voice actor.
+der Statist	Der Statist sagt nichts.		The film extra doesn't speak.
+der Stuntman	Der Stuntman hat einen gefährlichen Beruf.		A stuntman has a dangerous job.
+die Filmpremiere	Ich habe Karten für die Filmpremiere.		I got tickets to the movie premiere.
+der rote Teppich	Der rote Teppich ist bereit.		The red carpet is ready.
+die Werbepause	Die Werbepause ist zu lang.		The commercial break is too long.
+fegen	Wer will die Küche fegen?		Who will sweep the kitchen?
+abwischen	Ich muss meine Brille abwischen.		I need to wipe my glasses.
+abspülen	Du musst die Haare gut abspülen.		Rinse your hair well.
+einweichen	Ich will das Hemd einweichen.		I'll soak the shirt.
+schrubben	Ich musste den Boden schrubben.		I had to scrub the floor.
+polieren	Wir müssen den Boden polieren.		We must polish the floor.
+einstecken	Ich wollte die Lampe einstecken, aber ich vergaß es.		I forgot to plug in the lamp.
+den Stecker ziehen	Nachts sollte man beim Fernseher den Stecker ziehen.		Unplug the TV at night.
+ausschalten	Bitte die Handys ausschalten.		Switch off your phones.
+leiser stellen	Bitte den Fernseher leiser stellen.		Please turn down the TV.
+in Ordnung bringen	Wir wollen das Büro in Ordnung bringen.		Let's tidy up the office.
+zuknöpfen	Er kann sein Hemd zuknöpfen.		He can button up his shirt.
+auswringen	Kannst du den Lappen auswringen?		Can you wring out the cloth?
+überlaufen	Der Fluss könnte überlaufen.		The river may overflow.
+verschütten	Kinder verschütten oft Wasser.		Kids often spill water.
+festziehen	Ich muss den Gürtel festziehen.		I need to tighten my belt.
+lockern	Man muss die Schraube lockern.		Loosen the screws first.
+schärfen	Ein Koch muss seine Messer schärfen.		A cook must sharpen the knives.
+wiegen	Wir müssen die Koffer wiegen.		We have to weigh our bags.
+nachfüllen	Darf ich Ihr Glas nachfüllen?		Can I refill your glass?
+lüften	Man sollte die Küche lüften.		You should air out the kitchen.
+den Müll rausbringen	Ich wollte den Müll rausbringen, aber ich vergaß es.		I forgot to take out the trash.
+blinzeln	Das Licht lässt mich blinzeln.		Bright light makes me blink.
+zwinkern	Ich sah ihn zwinkern.		I saw him wink.
+die Stirn runzeln	Warum musst du immer die Stirn runzeln?		Why do you always frown?
+mit den Schultern zucken	Bitte nicht mit den Schultern zucken.		Don't shrug.
+frösteln	Der nasse Hund begann zu frösteln.		The wet dog started to shiver.
+erröten	Ich sah sie erröten.		I saw her blush.
+ohnmächtig werden	Bei Blut kann er ohnmächtig werden.		He may faint at the sight of blood.
+anstarren	Leute anstarren ist unhöflich.		It's rude to stare.
+einen Blick werfen	Ich will nur kurz einen Blick werfen.		I just want a glance.
+heimlich gucken	Er wollte nur heimlich gucken.		He wanted to peek.
+hinken	Die Wunde lässt ihn hinken.		He has a limp from his injury.
+hocken	Opa kann nicht mehr am Boden hocken.		My grandpa can't crouch.
+kuscheln	Sie will auf dem Sofa kuscheln.		She wants to cuddle on the sofa.
+ohrfeigen	Man darf kein Kind ohrfeigen.		Never slap a child.
+mit der Faust schlagen	Man darf niemanden mit der Faust schlagen.		Don't punch anyone.
+anstupsen	Du sollst mich nicht anstupsen!		Don't poke me!
+spucken	Sie können hier spucken.		You can spit here.
+die Augen zusammenkneifen	Zum Lesen muss er die Augen zusammenkneifen.		I have to squint to read it.
+einander	Sie kennen einander gut.		They know each other well.
+selbst	Man muss an sich selbst glauben.		One must believe in oneself.
+niemand	Niemand ist zu Hause.		Nobody is home.
+wer auch immer	Wer auch immer es ist, er muss zahlen.		Whoever it is must pay.
+was auch immer	Was auch immer da ist, er isst es.		He eats whatever he sees.
+wo auch immer	Wo auch immer du bist, ich komme mit.		I'll go wherever you go.
+jeder	Jeder mag ihn.		Everyone likes him.
+jemand	Jemand hat meinen Schirm genommen.		Someone took my umbrella.
+nichts	Er hat nichts gesagt.		He said nothing.
+beide	Beide haben recht.		Both are right.
+einer von beiden	Einer von beiden reicht.		Either one is fine.
+mehrere	Ich habe dort mehrere Freunde.		I have several friends there.
+ein paar	Wir brauchen ein paar Eier.		We need a couple of eggs.
+Dutzende	Ich habe Dutzende Bücher.		I have dozens of books.
+reichlich	Es gibt reichlich Essen.		There's plenty of food.
+Ersteres	Ersteres ist billiger.		The former is cheaper.
+Letzteres	Ich wähle Letzteres.		I choose the latter.
+ein gewisser	Ein gewisser Mut ist nötig.		You need a certain courage.
+einer nach dem anderen	Die Probleme kamen, eines nach dem anderen.		Problems came one after another.
+andere Leute	Er denkt immer an andere Leute.		He always thinks of others.
+anscheinend	Anscheinend ist der Laden zu.		Apparently, the shop closed.
+hoffentlich	Hoffentlich geht es ihm gut.		Hopefully, he is safe.
+vermutlich	Der Zug hat vermutlich Verspätung.		The train is presumably late.
+lediglich	Es ist lediglich ein Gerücht.		It's merely a rumor.
+ständig	Das Telefon klingelt ständig.		The phone constantly rings.
+gelegentlich	Ich sehe ihn gelegentlich.		I see him occasionally.
+jeweils	A und B kosten jeweils zehn und zwanzig Euro.		A and B cost ten and twenty euros respectively.
+ebenso	Ich denke ebenso.		I likewise think so.
+gründlich	Die Polizei hat alles gründlich geprüft.		The police checked it thoroughly.
+sanft	Sie hielt das Baby sanft im Arm.		She held the baby gently.
+entschieden	Ich glaube entschieden daran.		I firmly believe that.
+kurz gesagt	Wir haben, kurz gesagt, wenig geredet.		We talked briefly.
+automatisch	Es wird automatisch gespeichert.		It saves automatically.
+auswendig	Sie kennt die Nummer auswendig.		She knows the number by heart.
+Schritt für Schritt	Wir gehen Schritt für Schritt vor.		We go step by step.
+von Angesicht zu Angesicht	Sie saßen von Angesicht zu Angesicht.		They sat face to face.
+nebeneinander	Sie sind nebeneinander.		They are side by side.
+hin und her	Das Boot fährt hin und her.		The boat goes back and forth.
+von jetzt an	Sei von jetzt an vorsichtig.		Be careful from now on.
+bisher	Bisher sind drei Leute gekommen.		So far, three people have come.
+bestenfalls	Er wird bestenfalls Dritter.		He'll be third at best.
+im Durchschnitt	Frauen leben im Durchschnitt länger.		On average, women live longer.
+offen gesagt	Wir haben, offen gesagt, geredet.		We talked openly.
+die Haselnuss	Das Eichhörnchen versteckt eine Haselnuss.		The squirrel hid a hazelnut.
+die Kastanie	Ich fand im Wald eine Kastanie.		I picked up a chestnut in the forest.
+die Cashewnuss	Die Cashewnuss kommt aus Brasilien.		The cashew comes from Brazil.
+die Pistazie	Diese Pistazie geht nicht auf.		This pistachio won't open.
+die Rosine	Eine Rosine ist eine trockene Traube.		A raisin is a dried grape.
+die Aprikose	Ich habe eine Aprikose gegessen.		I ate an apricot.
+die Himbeere	Diese Himbeere ist sauer.		This raspberry is sour.
+die Grapefruit	Die Grapefruit ist bitter.		Grapefruit is a bit bitter.
+die Limette	Die Limette ist grün.		The lime is green.
+der Granatapfel	Ich habe einen reifen Granatapfel gekauft.		I bought a ripe pomegranate.
+die Kaki	Ich habe eine Kaki gegessen.		I ate a persimmon.
+die Papaya	Mir schmeckt die Papaya.		I like papaya.
+die Dattel	Nimm eine Dattel zum Kaffee.		Try a date palm fruit with coffee.
+die Preiselbeere	Der Saft ist rot: Da ist Preiselbeere drin.		I drink cranberry juice.
+die Zucchini	Wir haben eine Zucchini gegrillt.		We grilled a zucchini.
+der Spargel	Auf dem Teller liegt noch der Spargel.		There's asparagus left on the plate.
+der Sellerie	In der Suppe ist Sellerie.		Put some celery in the soup.
+der Lauch	Der Lauch ist gar.		The leek is cooked.
+die Rübe	Das Kaninchen frisst eine Rübe.		The rabbit ate a turnip.
+die Rote Bete	Ich habe Salat gemacht: Die Rote Bete ist frisch.		I made a beetroot salad.
+die Sojasprossen	Die Sojasprossen sind billig.		Bean sprouts are cheap.
+die Kichererbse	Eine Kichererbse ist rund.		A chickpea is round.
+die Erbse	Eine Erbse ist heruntergefallen.		A green pea fell.
+die Sojabohne	Die Sojabohne kommt aus Asien.		The soybean comes from Asia.
+die Lotuswurzel	Wir haben die Lotuswurzel frittiert.		We fried the lotus root.
+die Chilischote	Bitte ohne Chilischote.		No chili pepper, please.
+die Paprika	Rote Paprika ist süßer.		A red bell pepper is sweeter.
+die Miesmuschel	Wasch jede Miesmuschel gut.		Wash each mussel well.
+die Sardelle	Auf der Pizza liegt eine Sardelle.		There's anchovy on the pizza.
+der Kabeljau	Heute gibt es Kabeljau.		We're having cod today.
+der Aal	Der Aal ist teuer.		Eel is expensive.
+die Sardine	Die Sardine ist ein kleiner Fisch.		A sardine is a small fish.
+der Hering	Er hat einen Hering gefangen.		He caught a herring.
+die Jakobsmuschel	Die Jakobsmuschel ist zart.		The scallop is tender.
+der Speck	Brate den Speck knusprig.		Fry the bacon until crispy.
+das Kalbfleisch	Ich habe Kalbfleisch bestellt.		I ordered the veal.
+der Putenbraten	Der Putenbraten ist trocken.		The roast turkey is dry.
+das magere Fleisch	Wenig Fett hat das magere Fleisch.		Lean meat has little fat.
+das Trockenfleisch	Trockenfleisch hält lange.		Beef jerky lasts a long time.
+das Paprikapulver	Rot wird es durch Paprikapulver.		Paprika powder makes it red.
+der Safran	Der Reis ist gelb vom Safran.		The rice is yellow from saffron.
+der Rosmarin	Der Rosmarin duftet.		The rosemary smells good.
+der Thymian	Der Thymian wächst im Garten.		Thyme grows in our garden.
+die Gewürznelke	In den Glühwein kommt eine Gewürznelke.		Put a clove in the hot wine.
+die Erdnussbutter	Die Erdnussbutter ist alle.		We're out of peanut butter.
+der Ahornsirup	Ahornsirup kommt aus Kanada.		Maple syrup comes from Canada.
+der Kartoffelbrei	Das Baby mag Kartoffelbrei.		The baby likes mashed potatoes.
+das Müsli	Gieß Milch über das Müsli.		Pour milk on the cereal.
+das Trockenobst	Trockenobst ist süß.		Dried fruit is sweet.
+das Gelee	Das Gelee ist noch weich.		The jelly is still soft.
+die Kartoffelchips	Die Kartoffelchips sind salzig.		Potato chips are salty.
+das Popcorn	Das Popcorn riecht gut.		The popcorn smells good.
+die saure Sahne	Schlecht geworden ist die saure Sahne.		The sour cream has gone bad.
+das Wasabi	Bitte nicht so viel Wasabi.		Not too much wasabi, please.
+das Essen zum Mitnehmen	Das Essen zum Mitnehmen ist fertig.		The takeout is ready.
+das Tagesmenü	Beim Tagesmenü ist ein Getränk dabei.		The set menu includes a drink.
+vegan	Ist dieser Kuchen vegan?		Is this cake vegan?
+der Nachgeschmack	Der Wein hat einen guten Nachgeschmack.		The wine leaves a nice aftertaste.
+die Konsistenz	Die Konsistenz ist wie Fleisch.		The texture is like meat.
+die Portion	Eine Portion Pommes, bitte.		One portion of fries, please.
+das Fassbier	Fassbier schmeckt besser.		Draft beer tastes better.
+das Sprudelwasser	Ich mag kein Sprudelwasser.		I don't like sparkling water.
+der Kater	Wasser hilft gegen den Kater.		Water helps with a hangover.
+betrunken	Fahr nie betrunken Auto.		Never drive drunk.
+der Lieferservice	Der Lieferservice ist hier beliebt.		Food delivery is popular here.
+der Korkenzieher	Für den Wein brauchst du einen Korkenzieher.		You need a corkscrew for this wine.
+der Dosenöffner	Hast du einen Dosenöffner?		Do you have a can opener?
+das Lätzchen	Das Lätzchen ist schmutzig.		The baby bib is dirty.
+die Regierungspartei	Die Regierungspartei unterstützt das Gesetz.		The ruling party supports the law.
+die Koalition	Die Koalition ist zerbrochen.		The coalition collapsed.
+das Veto	Fünf Länder haben ein Veto.		Five countries have a veto.
+die Volksabstimmung	Das Ergebnis der Volksabstimmung ist da.		We have the result of the referendum.
+der Stimmzettel	Jeder Stimmzettel wurde gezählt.		Each ballot was counted.
+der Gouverneur	Der Gouverneur besuchte das Gebiet.		The governor visited the area.
+der Abgeordnete	Das ist der Abgeordnete.		That is the member of parliament.
+das Kabinett	Sie ist die Jüngste im Kabinett.		She is the youngest in the cabinet.
+die Amtsenthebung	Die Menschen forderten seine Amtsenthebung.		People demanded his impeachment.
+der Putsch	Der Putsch ist gescheitert.		The coup failed.
+die Ideologie	Ich lehne jede Ideologie ab.		I reject any ideology.
+der Kapitalismus	Der Kapitalismus beruht auf Wettbewerb.		Capitalism is based on competition.
+der Sozialismus	Wir lernen, wie der Sozialismus entstand.		We study the history of socialism.
+der Patriotismus	Das Lied ist voller Patriotismus.		The song is full of patriotism.
+der Feminismus	Ich las ein Buch über Feminismus.		I read a book on feminism.
+der Sprecher	Der Sprecher sagte nichts.		The spokesperson said nothing.
+die Delegation	Die Delegation hat zehn Mitglieder.		The delegation has ten members.
+die Amtseinführung	Tausende kamen zur Amtseinführung.		Thousands attended the inauguration.
+die absolute Mehrheit	Keine Partei hat die absolute Mehrheit.		No party has an absolute majority.
+der Lobbyist	Der Lobbyist traf einen Politiker.		The lobbyist met a politician.
+auf den Markt bringen	Wir wollen es im Frühling auf den Markt bringen.		We plan to launch in spring.
+expandieren	Man sollte nicht zu schnell expandieren.		It's risky to expand too fast.
+fusionieren	Die Firmen werden bald fusionieren.		The companies will soon merge.
+anwerben	Personal anwerben ist schwer.		It's hard to recruit staff.
+Personal abbauen	Wir wollen kein Personal abbauen.		We don't want to lay off staff.
+delegieren	Du musst mehr delegieren.		You need to delegate more.
+beaufsichtigen	Ich muss zwanzig Leute beaufsichtigen.		I have to supervise twenty people.
+koordinieren	Kannst du die Termine koordinieren?		Can you coordinate the schedule?
+umsetzen	Der Plan lässt sich schwer umsetzen.		This plan is hard to implement.
+brainstormen	Heute wollen wir brainstormen.		We met to brainstorm.
+sponsern	Möchten Sie das Konzert sponsern?		Will you sponsor our concert?
+pleitegehen	Viele Läden werden pleitegehen.		Many shops will go bankrupt.
+Kosten senken	Wie kann man Kosten senken?		How can we cut costs?
+priorisieren	Ich möchte meine Familie priorisieren.		I want to prioritize my family.
+verlegen	Ich muss meinen Termin verlegen.		I have to reschedule my appointment.
+optimieren	Sie will die Website optimieren.		She wants to optimize the site.
+die Gewinnschwelle	Wo liegt die Gewinnschwelle?		What is the break-even point?
+die Tagesordnung	Ich habe die Tagesordnung geschickt.		I emailed the agenda.
+der Geschäftsabschluss	Der Geschäftsabschluss dauerte einen Monat.		Closing the deal took a month.
+der Einbrecher	Die Polizei weiß nicht, wo der Einbrecher ist.		The police don't know where the burglar is.
+der Mörder	Wer ist der Mörder?		Who is the murderer?
+die Brandstiftung	Das Feuer war Brandstiftung.		The fire was arson.
+die Erpressung	Er wurde wegen Erpressung verhaftet.		He was arrested for blackmail.
+die Fälschung	Das Bild ist eine Fälschung.		The painting is a forgery.
+das Falschgeld	Er zahlte mit Falschgeld.		He paid with counterfeit money.
+der Gangster	Im Film spielt er einen Gangster.		He plays a gangster in the film.
+der Drogendealer	Der Drogendealer ist entkommen.		The drug dealer got away.
+die lebenslange Haft	Zu hart ist die lebenslange Haft.		A life sentence is too harsh.
+der Durchsuchungsbefehl	Man braucht einen Durchsuchungsbefehl.		You need a search warrant.
+das Verhör	Beim Verhör gestand er.		He confessed during the interrogation.
+der Serienmörder	Der Serienmörder wurde gefasst.		The serial killer was finally caught.
+der Überfall	Man wirft ihm vor: Der Überfall war sein Werk.		He was charged with assault.
+der Vandalismus	Das ist Vandalismus, keine Kunst.		This is vandalism, not art.
+der Ladendiebstahl	Ladendiebstahl ist eine Straftat.		Shoplifting is a crime.
+die Geldwäsche	Geldwäsche ist schwer zu beweisen.		Money laundering is hard to prove.
+die Fahrerflucht	Fahrerflucht ist eine Straftat.		A hit-and-run is a crime.
+der Schmuggler	Der Schmuggler versteckte sich auf einem Schiff.		The smuggler hid on a ship.
+der Gesuchte	Der Gesuchte wurde im Hotel gefunden.		They found the wanted man in a hotel.
+geistreich	Das ist ein geistreich erzählter Witz.		It's a witty joke.
+zerstreut	Ich bin zurzeit sehr zerstreut.		I'm so absent-minded lately.
+wählerisch	Dieser Kunde ist wählerisch.		This customer is picky.
+leichtgläubig	Sei nicht so leichtgläubig.		Don't be so gullible.
+wortkarg	Mein Vater ist eher wortkarg.		My father is quite taciturn.
+unkompliziert	Sie ist unkompliziert.		She is easygoing.
+rücksichtsvoll	Unser Nachbar ist rücksichtsvoll.		He is a considerate neighbor.
+skrupellos	Der Diktator war skrupellos.		The dictator was ruthless.
+leichtsinnig	Sei nicht so leichtsinnig.		Don't be so reckless.
+spontan	Er ist sehr spontan.		He is very spontaneous.
+exzentrisch	Ihr Stil ist exzentrisch.		She has an eccentric style.
+unentschlossen	Er ist noch unentschlossen.		He is still indecisive.
+aufgeschlossen	Man soll aufgeschlossen sein.		Try to be open-minded.
+engstirnig	Er ist ziemlich engstirnig.		He is narrow-minded.
+rebellisch	Er war in der Schule rebellisch.		He was a rebellious student.
+gehorsam	Als Kind war er gehorsam.		He was an obedient child.
+eingebildet	Dieser Mann ist wirklich eingebildet!		What a conceited man!
+geizig	Sei nicht geizig mit dem Trinkgeld.		Don't be stingy with the tip.
+lebhaft	Das Viertel ist sehr lebhaft.		It's a lively neighborhood.

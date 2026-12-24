@@ -1,0 +1,565 @@
+# B2+ ③ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+물가 상승	올해 물가 상승이 심해요.	Olhae mulga sangseungi simhaeyo.	今年はインフレがひどいです。
+불황	불황이 이 년 계속됐어요.	Bulhwangi i nyeon gyesokdwaesseoyo.	不況が二年続きました。
+번영	도시가 번영을 누렸어요.	Dosiga beonyeongeul nuryeosseoyo.	町は繁栄を楽しみました。
+적자	적자를 줄여야 해요.	Jeokjareul juryeoya haeyo.	赤字を減らさなければなりません。
+흑자	흑자를 어디에 쓸까요?	Heukjareul eodie sseulkkayo?	黒字を何に使いますか。
+보조금	보조금이 끝났어요.	Bojogeumi kkeunnasseoyo.	補助金が終わりました。
+독점	독점은 소비자에게 나빠요.	Dokjeomeun sobijaege nappayo.	独占は消費者に悪いです。
+소비자	이 법은 소비자를 보호해요.	I beobeun sobijareul bohohaeyo.	この法律は消費者を守ります。
+불평등	우리는 불평등과 싸워요.	Urineun bulpyeongdeunggwa ssawoyo.	私たちは不平等と戦います。
+생산성	오후에는 생산성이 떨어져요.	Ohueneun saengsanseongi tteoreojyeoyo.	午後は生産性が下がります。
+부족	의사 부족이 문제예요.	Uisa bujogi munjeyeyo.	医者の不足が問題です。
+안정	나는 안정을 원해요.	Naneun anjeongeul wonhaeyo.	私は安定が欲しいです。
+회복	모두 회복을 기다려요.	Modu hoebogeul gidaryeoyo.	みんな回復を待っています。
+세계화	세계화에는 장단점이 있어요.	Segyehwaeneun jangdanjeomi isseoyo.	グローバル化には長所と短所があります。
+무역	이 항구는 무역으로 유명해요.	I hangguneun muyeogeuro yumyeonghaeyo.	この港は貿易で有名です。
+관세	관세가 이십 퍼센트예요.	Gwansega isip peosenteuyeyo.	関税は二十パーセントです。
+파업	파업이 어제 끝났어요.	Paeobi eoje kkeunnasseoyo.	ストライキは昨日終わりました。
+노동조합	노동조합이 임금 인상을 요구해요.	Nodongjohabi imgeum insangeul yoguhaeyo.	労働組合が賃上げを求めています。
+임금	임금이 너무 낮아요.	Imgeumi neomu najayo.	賃金が低すぎます。
+빈부 격차	빈부 격차를 줄여야 해요.	Binbu gyeokchareul juryeoya haeyo.	貧富の差を減らすべきです。
+투자	이 투자는 위험해요.	I tujaneun wiheomhaeyo.	この投資は危険です。
+주주	그는 가장 큰 주주예요.	Geuneun gajang keun jujuyeyo.	彼は一番大きな株主です。
+배당금	올해 배당금은 작아요.	Olhae baedanggeumeun jagayo.	今年の配当は少ないです。
+채권	정부 채권을 샀어요.	Jeongbu chaegwoneul sasseoyo.	国の債券を買いました。
+자산	회사의 자산을 팔았어요.	Hoesaui jasaneul parasseoyo.	会社の資産を売りました。
+담보 대출	은행이 담보 대출을 거절했어요.	Eunhaengi dambo daechureul geojeolhaesseoyo.	銀行が住宅ローンを断りました。
+수익률	높은 수익률은 위험해요.	Nopeun suingnyureun wiheomhaeyo.	高い利回りは危険です。
+위험성	위험성이 별로 없어요.	Wiheomseongi byeollo eopseoyo.	リスクはあまりありません。
+연체	연체 때문에 전화가 왔어요.	Yeonche ttaemune jeonhwaga wasseoyo.	滞納で電話が来ました。
+채무자	은행이 채무자를 찾고 있어요.	Eunhaengi chaemujareul chatgo isseoyo.	銀行が債務者を探しています。
+신용	은행이 신용을 확인해요.	Eunhaengi sinyongeul hwaginhaeyo.	銀行が信用を調べます。
+저축	저축으로 차를 샀어요.	Jeochugeuro chareul sasseoyo.	貯金で車を買いました。
+지출	지출을 적어 두세요.	Jichureul jeogeo duseyo.	支出を書いておいてください。
+회계	회계는 어렵지만 쓸모 있어요.	Hoegyeneun eoryeopjiman sseulmo isseoyo.	会計は難しいけれど役に立ちます。
+감사	감사에서 문제가 나왔어요.	Gamsaeseo munjega nawasseoyo.	監査で問題が見つかりました。
+탈세	그는 탈세로 잡혔어요.	Geuneun talsero japhyeosseoyo.	彼は脱税で捕まりました。
+환급	환급은 언제 나와요?	Hwangeubeun eonje nawayo?	還付はいつですか。
+보험금	보험금이 아직 안 왔어요.	Boheomgeumi ajik an wasseoyo.	保険金がまだ来ません。
+기금	기금에 돈이 남았어요.	Gigeume doni namasseoyo.	基金にお金が残っています。
+판결	모두 판결에 놀랐어요.	Modu pangyeore nollasseoyo.	みんな判決に驚きました。
+피고	피고가 법정에 들어왔어요.	Pigoga beopjeonge deureowasseoyo.	被告が法廷に入りました。
+증언	증언이 거짓이었어요.	Jeungeoni geojisieosseoyo.	証言はうそでした。
+항소	항소는 받아들여지지 않았어요.	Hangsoneun badadeuryeojiji anasseoyo.	控訴は認められませんでした。
+소송	소송은 돈이 많이 들어요.	Sosongeun doni mani deureoyo.	訴訟はお金がかかります。
+배심원	저는 배심원으로 뽑혔어요.	Jeoneun baesimwoneuro ppophyeosseoyo.	私は陪審員に選ばれました。
+검사	검사는 증거를 보여 줬어요.	Geomsaneun jeunggeoreul boyeo jwosseoyo.	検察官は証拠を見せました。
+무죄	저는 그의 무죄를 믿어요.	Jeoneun geuui mujoereul mideoyo.	私は彼の無罪を信じます。
+처벌	그는 처벌을 두려워해요.	Geuneun cheobeoreul duryeowohaeyo.	彼は処罰を恐れています。
+사형	그녀는 사형에 반대해요.	Geunyeoneun sahyeonge bandaehaeyo.	彼女は死刑に反対です。
+가석방	가석방은 거절됐어요.	Gaseokbangeun geojeoldwaesseoyo.	仮釈放は認められませんでした。
+인권	인권은 모두의 것이에요.	Ingwoneun moduui geosieyo.	人権はみんなのものです。
+헌법	헌법이 자유를 보장해요.	Heonbeobi jayureul bojanghaeyo.	憲法が自由を保障します。
+위반	첫 번째 위반은 경고예요.	Cheot beonjjae wibaneun gyeonggoyeyo.	最初の違反は警告です。
+저작권	저작권을 존중해 주세요.	Jeojakgwoneul jonjunghae juseyo.	著作権を尊重してください。
+특허	회사가 특허를 신청했어요.	Hoesaga teukheoreul sincheonghaesseoyo.	会社が特許を申請しました。
+유언장	유언장은 서랍에 있어요.	Yueonjangeun seorabe isseoyo.	遺言書は引き出しにあります。
+법정	법정에서 사진을 찍지 마세요.	Beopjeongeseo sajineul jjikji maseyo.	法廷で写真を撮らないでください。
+합법적이다	합법적인 결정이었어요.	Hapbeopjeogin gyeoljeongieosseoyo.	その決定は合法的でした。
+공정하다	공정한 재판을 원해요.	Gongjeonghan jaepaneul wonhaeyo.	公正な裁判を求めます。
+면책	그는 면책 특권을 잃었어요.	Geuneun myeonchaek teukgwoneul ireosseoyo.	彼は免責の特権を失いました。
+민주주의	우리는 민주주의를 믿어요.	Urineun minjujuuireul mideoyo.	私たちは民主主義を信じます。
+독재	사람들은 독재에 맞섰어요.	Saramdeureun dokjaee matseosseoyo.	人々は独裁と戦いました。
+공화국	공화국에는 왕이 없어요.	Gonghwagugeneun wangi eopseoyo.	共和国に王はいません。
+대통령	누가 대통령이 될까요?	Nuga daetongnyeongi doelkkayo?	誰が大統領になりますか。
+총리	총리는 내일 파리에 가요.	Chongnineun naeil parie gayo.	首相は明日パリに行きます。
+정당	어느 정당을 지지해요?	Eoneu jeongdangeul jijihaeyo?	どの政党を支持しますか。
+야당	야당은 의석이 적어요.	Yadangeun uiseogi jeogeoyo.	野党は議席が少ないです。
+정책	새 정책은 효과가 있어요.	Sae jeongchaegeun hyogwaga isseoyo.	新しい政策は効果があります。
+개혁	개혁은 천천히 진행돼요.	Gaehyeogeun cheoncheonhi jinhaengdwaeyo.	改革はゆっくり進みます。
+예산안	예산안을 두고 싸웠어요.	Yesananeul dugo ssawosseoyo.	予算案をめぐって争いました。
+장관	그녀는 장관을 위해 일해요.	Geunyeoneun janggwaneul wihae ilhaeyo.	彼女は大臣のために働いています。
+부패	기자가 부패를 밝혔어요.	Gijaga bupaereul bakhyeosseoyo.	記者が汚職を暴きました。
+뇌물	뇌물은 불법이에요.	Noemureun bulbeobieyo.	賄賂は違法です。
+시위	시위는 평화로웠어요.	Siwineun pyeonghwarowosseoyo.	デモは平和的でした。
+여론	정부는 여론을 무시했어요.	Jeongbuneun yeoroneul musihaesseoyo.	政府は世論を無視しました。
+다수	다수가 항상 옳지는 않아요.	Dasuga hangsang olchineun anayo.	多数がいつも正しいわけではありません。
+소수	소수만 반대했어요.	Sosuman bandaehaesseoyo.	少数だけが反対しました。
+시민권 운동	시민권 운동에 대해 읽었어요.	Simingwon undonge daehae ilgeosseoyo.	公民権運動について読みました。
+투표소	투표소가 여섯 시에 닫아요.	Tupyosoga yeoseot sie dadayo.	投票所は六時に閉まります。
+선거 운동	선거 운동은 피곤해요.	Seongeo undongeun pigonhaeyo.	選挙運動は疲れます。
+관료주의	저는 관료주의가 싫어요.	Jeoneun gwallyojuuiga sireoyo.	私は官僚主義が嫌いです。
+외교	외교에는 인내가 필요해요.	Oegyoeneun innaega piryohaeyo.	外交には忍耐が必要です。
+동맹	동맹은 오래갔어요.	Dongmaengeun oraegasseoyo.	同盟は長く続きました。
+제재	제재가 경제에 타격을 줬어요.	Jejaega gyeongjee tagyeogeul jwosseoyo.	制裁が経済に打撃を与えました。
+휴전	두 쪽 다 휴전에 동의했어요.	Du jjok da hyujeone donguihaesseoyo.	双方が停戦に合意しました。
+침략	세계가 침략을 비난했어요.	Segyega chimnyageul binanhaesseoyo.	世界が侵略を非難しました。
+독립	오늘은 독립 기념일이에요.	Oneureun dongnip ginyeomirieyo.	今日は独立記念日です。
+식민지	식민지가 자유를 원했어요.	Singminjiga jayureul wonhaesseoyo.	植民地は自由を求めました。
+포로	할아버지는 포로였어요.	Harabeojineun poroyeosseoyo.	祖父は捕虜でした。
+첩보원	첩보원은 이름이 많아요.	Cheopbowoneun ireumi manayo.	スパイには名前がたくさんあります。
+전략	전략을 바꿔야 해요.	Jeollyageul bakkwoya haeyo.	戦略を変えなければなりません。
+전술	코치가 새 전술을 설명했어요.	Kochiga sae jeonsureul seolmyeonghaesseoyo.	コーチが新しい戦術を説明しました。
+국경 분쟁	국경 분쟁은 끝나지 않았어요.	Gukgyeong bunjaengeun kkeunnaji anasseoyo.	国境紛争は終わっていません。
+핵무기	핵무기가 없는 세상을 원해요.	Haengmugiga eomneun sesangeul wonhaeyo.	核兵器のない世界が欲しいです。
+전쟁 범죄	법원이 전쟁 범죄를 조사해요.	Beobwoni jeonjaeng beomjoereul josahaeyo.	裁判所が戦争犯罪を調べています。
+난민 캠프	그녀는 난민 캠프에서 일해요.	Geunyeoneun nanmin kaempeueseo ilhaeyo.	彼女は難民キャンプで働いています。
+중립	중립을 지키기는 어려워요.	Jungnibeul jikigineun eoryeowoyo.	中立を守るのは難しいです。
+봉쇄	봉쇄가 풀렸어요.	Bongswaega pullyeosseoyo.	封鎖が解かれました。
+주권	우리는 주권을 지킬 거예요.	Urineun jugwoneul jikil geoyeyo.	私たちは主権を守ります。
+정상 회담	정상 회담은 성공했어요.	Jeongsang hoedameun seonggonghaesseoyo.	首脳会談は成功しました。
+차별	그녀는 차별을 겪었어요.	Geunyeoneun chabyeoreul gyeokkeosseoyo.	彼女は差別を受けました。
+고정관념	고정관념을 버리세요.	Gojeonggwannyeomeul beoriseyo.	固定観念を捨ててください。
+인종차별	인종차별은 아직도 있어요.	Injongchabyeoreun ajikdo isseoyo.	人種差別はまだあります。
+양성평등	양성평등은 아직 멀었어요.	Yangseongpyeongdeungeun ajik meoreosseoyo.	男女平等はまだ遠いです。
+다양성	이 도시의 다양성이 좋아요.	I dosiui dayangseongi joayo.	この町の多様性が好きです。
+이민	이민에 대해 토론했어요.	Imine daehae toronhaesseoyo.	移民について話し合いました。
+고령화	고령화는 큰 문제예요.	Goryeonghwaneun keun munjeyeyo.	高齢化は大きな問題です。
+출산율	출산율을 어떻게 높일까요?	Chulsanyureul eotteoke nopilkkayo?	出生率をどう上げますか。
+복지	복지에 돈이 더 필요해요.	Bokjie doni deo piryohaeyo.	福祉にもっとお金が必要です。
+노숙	노숙은 누구에게나 일어날 수 있어요.	Nosugeun nuguegena ireonal su isseoyo.	路上生活は誰にでも起こり得ます。
+괴롭힘	괴롭힘은 장난이 아니에요.	Goerophimeun jangnani anieyo.	いじめは冗談ではありません。
+소외	소외는 건강에도 나빠요.	Sooeneun geongangedo nappayo.	孤立は健康にも悪いです。
+세대 차이	대화로 세대 차이를 줄여요.	Daehwaro sedae chaireul juryeoyo.	会話で世代間ギャップを減らします。
+중산층	그는 중산층 가정에서 자랐어요.	Geuneun jungsancheung gajeongeseo jarasseoyo.	彼は中流階級の家で育ちました。
+엘리트	엘리트만 이 모임에 와요.	Elliteuman i moime wayo.	エリートだけがこの会に来ます。
+특혜	그는 특혜를 받았어요.	Geuneun teukhyereul badasseoyo.	彼は優遇されました。
+봉사	봉사를 하면 마음이 따뜻해져요.	Bongsareul hamyeon maeumi ttatteuthaejyeoyo.	社会奉仕をすると心が温かくなります。
+연대	이웃들이 연대를 보여 줬어요.	Iutdeuri yeondaereul boyeo jwosseoyo.	近所の人が連帯を示しました。
+합의점	아직 합의점이 없어요.	Ajik habuijeomi eopseoyo.	まだ共通認識がありません。
+금기	금기가 하나씩 사라져요.	Geumgiga hanassik sarajyeoyo.	タブーが一つずつ消えています。
+가치관	여행이 제 가치관을 바꿨어요.	Yeohaengi je gachigwaneul bakkwosseoyo.	旅行が私の価値観を変えました。
+관습	관습을 따라야 하나요?	Gwanseubeul ttaraya hanayo?	習慣に従わなければなりませんか。
+언론	언론은 자유로워야 해요.	Eolloneun jayurowoya haeyo.	マスコミは自由であるべきです。
+가짜 뉴스	가짜 뉴스는 빨리 퍼져요.	Gajja nyuseuneun ppalli peojyeoyo.	フェイクニュースは早く広まります。
+사설	누가 이 사설을 썼어요?	Nuga i saseoreul sseosseoyo?	誰がこの社説を書きましたか。
+특파원	특파원이 전쟁 소식을 전했어요.	Teukpawoni jeonjaeng sosigeul jeonhaesseoyo.	特派員が戦争のニュースを伝えました。
+속보	속보를 듣고 놀랐어요.	Sokboreul deutgo nollasseoyo.	速報を聞いて驚きました。
+출처	이 글에는 출처가 없어요.	I geureneun chulcheoga eopseoyo.	この記事には出典がありません。
+편향	편향 없이 쓰려고 해요.	Pyeonhyang eopsi sseuryeogo haeyo.	偏りなく書こうとしています。
+선전	선전을 믿지 마세요.	Seonjeoneul mitji maseyo.	プロパガンダを信じないでください。
+구독자	구독자만 읽을 수 있어요.	Gudokjaman ilgeul su isseoyo.	購読者だけが読めます。
+시청률	시청률이 낮아서 끝났어요.	Sicheongnyuri najaseo kkeunnasseoyo.	視聴率が低くて終わりました。
+여론 조사	여론 조사가 틀렸어요.	Yeoron josaga teullyeosseoyo.	世論調査は間違っていました。
+인용문	인용문으로 글을 시작했어요.	Inyongmuneuro geureul sijakhaesseoyo.	引用文で書き始めました。
+요약본	요약본을 보내 주세요.	Yoyakboneul bonae juseyo.	要旨を送ってください。
+취재	취재는 이틀 걸렸어요.	Chwijaeneun iteul geollyeosseoyo.	取材に二日かかりました。
+사생활 침해	그 사진은 사생활 침해였어요.	Geu sajineun sasaenghwal chimhaeyeosseoyo.	その写真はプライバシーの侵害でした。
+헛소문	헛소문을 퍼뜨리지 마세요.	Heotsomuneul peotteuriji maseyo.	うわさを広めないでください。
+명예 훼손	명예 훼손은 심각한 문제예요.	Myeongye hwesoneun simgakhan munjeyeyo.	名誉毀損は深刻な問題です。
+언론의 자유	언론의 자유에도 한계가 있어요.	Eollonui jayuedo hangyega isseoyo.	言論の自由にも限界があります。
+수사	경찰이 수사를 시작했어요.	Gyeongchari susareul sijakhaesseoyo.	警察が捜査を始めました。
+체포	그의 체포 소식을 들었어요.	Geuui chepo sosigeul deureosseoyo.	彼の逮捕のニュースを聞きました。
+절도	가게에서 절도가 있었어요.	Gageeseo jeoldoga isseosseoyo.	店で窃盗がありました。
+강도	강도는 오 분 만에 끝났어요.	Gangdoneun o bun mane kkeunnasseoyo.	強盗は五分で終わりました。
+소매치기	소매치기가 지갑을 훔쳤어요.	Somaechigiga jigabeul humchyeosseoyo.	すりが財布を盗みました。
+사기꾼	사기꾼에게 속았어요.	Sagikkunege sogasseoyo.	詐欺師にだまされました。
+밀수	경찰이 밀수를 막았어요.	Gyeongchari milsureul magasseoyo.	警察が密輸を止めました。
+마약	가방에서 마약이 나왔어요.	Gabangeseo mayagi nawasseoyo.	かばんから麻薬が出ました。
+테러	테러에 대한 공포가 커요.	Tereoe daehan gongpoga keoyo.	テロへの恐怖が大きいです。
+인질극	인질극이 무사히 끝났어요.	Injilgeugi musahi kkeunnasseoyo.	人質事件は無事に終わりました。
+피의 흔적	피의 흔적은 중요한 단서예요.	Piui heunjeogeun jungyohan danseoyeyo.	血痕は重要な手がかりです。
+범죄 현장	형사가 범죄 현장을 살폈어요.	Hyeongsaga beomjoe hyeonjangeul salpyeosseoyo.	刑事が犯行現場を調べました。
+자백	자백을 듣고 놀랐어요.	Jabaegeul deutgo nollasseoyo.	自白を聞いて驚きました。
+동기	동기는 돈이었어요.	Donggineun donieosseoyo.	動機はお金でした。
+공범	공범이 모든 걸 말했어요.	Gongbeomi modeun geol malhaesseoyo.	共犯者が全部話しました。
+탈출	그는 탈출을 계획했어요.	Geuneun talchureul gyehoekhaesseoyo.	彼は脱出を計画しました。
+현상금	경찰이 현상금을 걸었어요.	Gyeongchari hyeonsanggeumeul georeosseoyo.	警察が懸賞金をかけました。
+가설	가설을 실험해 봤어요.	Gaseoreul silheomhae bwasseoyo.	仮説を確かめてみました。
+변수	날씨는 중요한 변수예요.	Nalssineun jungyohan byeonsuyeyo.	天気は大事な変数です。
+표본	물 표본을 모았어요.	Mul pyoboneul moasseoyo.	水の標本を集めました。
+통계	그녀는 통계를 가르쳐요.	Geunyeoneun tonggyereul gareuchyeoyo.	彼女は統計を教えています。
+관찰	그의 관찰은 정확했어요.	Geuui gwanchareun jeonghwakhaesseoyo.	彼の観察は正確でした。
+발견	그 발견이 세상을 바꿨어요.	Geu balgyeoni sesangeul bakkwosseoyo.	その発見が世界を変えました。
+돌파구	이건 암 치료의 돌파구예요.	Igeon am chiryoui dolpaguyeyo.	これはがん治療の突破口です。
+이론가	이론가는 실험을 안 해요.	Ironganeun silheomeul an haeyo.	理論家は実験をしません。
+분석	더 깊은 분석이 필요해요.	Deo gipeun bunseogi piryohaeyo.	もっと深い分析が必要です。
+측정	측정이 정확하지 않아요.	Cheukjeongi jeonghwakhaji anayo.	測定が正確ではありません。
+오차	오차를 줄여야 해요.	Ochareul juryeoya haeyo.	誤差を小さくしなければなりません。
+논문	이 논문은 어려워요.	I nonmuneun eoryeowoyo.	この論文は難しいです。
+복제	인간 복제는 금지됐어요.	Ingan bokjeneun geumjidwaesseoyo.	人間のクローンは禁止です。
+이론적이다	이론적인 문제일 뿐이에요.	Ironjeogin munjeil ppunieyo.	ただの理論的な問題です。
+증명	증명은 열 쪽이에요.	Jeungmyeongeun yeol jjogieyo.	証明は十ページです。
+현상	새로운 현상을 연구해요.	Saeroun hyeonsangeul yeonguhaeyo.	新しい現象を研究しています。
+패러다임	패러다임이 바뀌고 있어요.	Paereodaimi bakkwigo isseoyo.	パラダイムが変わっています。
+진단	진단이 틀렸을 수도 있어요.	Jindani teullyeosseul sudo isseoyo.	診断が間違いかもしれません。
+처방전	처방전을 잃어버렸어요.	Cheobangjeoneul ireobeoryeosseoyo.	処方箋をなくしました。
+염증	이 약은 염증을 줄여요.	I yageun yeomjeungeul juryeoyo.	この薬は炎症を抑えます。
+감염	상처에 감염이 생겼어요.	Sangcheoe gamyeomi saenggyeosseoyo.	傷から感染しました。
+전염병	전염병이 드디어 끝났어요.	Jeonyeombyeongi deudieo kkeunnasseoyo.	伝染病がやっと終わりました。
+면역	아기는 면역이 약해요.	Agineun myeonyeogi yakhaeyo.	赤ちゃんは免疫が弱いです。
+종양	의사가 종양을 제거했어요.	Uisaga jongyangeul jegeohaesseoyo.	医者が腫瘍を取りました。
+뇌졸중	뇌졸중 때는 시간이 중요해요.	Noejoljung ttaeneun sigani jungyohaeyo.	脳卒中の時は時間が大切です。
+심장마비	담배는 심장마비 위험을 높여요.	Dambaeneun simjangmabi wiheomeul nopyeoyo.	たばこは心臓発作の原因になります。
+골절	다리에 골절이 있어요.	Darie goljeori isseoyo.	足を骨折しています。
+깁스	내일 깁스를 풀어요.	Naeil gipseureul pureoyo.	明日ギプスを外します。
+엑스레이	엑스레이에는 문제가 없어요.	Ekseureieneun munjega eopseoyo.	レントゲンに問題はありません。
+수혈	수혈이 그를 살렸어요.	Suhyeori geureul sallyeosseoyo.	輸血が彼を救いました。
+이식	이식을 일 년 기다렸어요.	Isigeul il nyeon gidaryeosseoyo.	移植を一年待ちました。
+재활	매일 재활을 해요.	Maeil jaehwareul haeyo.	毎日リハビリをしています。
+만성	이 병은 만성이에요.	I byeongeun manseongieyo.	この病気は慢性です。
+치명적이다	실수가 치명적일 수 있어요.	Silsuga chimyeongjeogil su isseoyo.	ミスが致命的になることもあります。
+구급차	구급차가 오 분 만에 왔어요.	Gugeupchaga o bun mane wasseoyo.	救急車が五分で来ました。
+의료 기록	의료 기록은 비밀이에요.	Uiryo girogeun bimirieyo.	カルテは秘密です。
+동맥	동맥은 심장에서 피를 날라요.	Dongmaegeun simjangeseo pireul nallayo.	動脈は心臓から血を運びます。
+정맥	정맥이 파랗게 보여요.	Jeongmaegi parake boyeoyo.	静脈が青く見えます。
+호르몬	호르몬이 부족해요.	Horeumoni bujokhaeyo.	ホルモンが足りません。
+관절	수영은 관절에 좋아요.	Suyeongeun gwanjeore joayo.	水泳は関節にいいです。
+힘줄	힘줄은 근육과 뼈를 이어요.	Himjureun geunyukgwa ppyeoreul ieoyo.	腱は筋肉と骨をつなぎます。
+골반	골반 뼈가 아파요.	Golban ppyeoga apayo.	骨盤が痛いです。
+허벅지	자전거는 허벅지를 튼튼하게 해요.	Jajeongeoneun heobeokjireul teunteunhage haeyo.	自転車は太ももを鍛えます。
+종아리	종아리를 마사지했어요.	Jongarireul masajihaesseoyo.	ふくらはぎをマッサージしました。
+엉덩이	아기 엉덩이를 닦았어요.	Agi eongdeongireul dakkasseoyo.	赤ちゃんのお尻を拭きました。
+배꼽	배꼽 위에 점이 있어요.	Baekkop wie jeomi isseoyo.	へその上にほくろがあります。
+잇몸	잇몸이 부었어요.	Inmomi bueosseoyo.	歯ぐきがはれました。
+턱뼈	악어의 턱뼈는 강해요.	Ageoui teokppyeoneun ganghaeyo.	ワニの顎は強いです。
+눈꺼풀	눈꺼풀이 떨려요.	Nunkkeopuri tteollyeoyo.	まぶたがぴくぴくします。
+눈동자	고양이의 눈동자는 가늘어요.	Goyangiui nundongjaneun ganeureoyo.	猫の瞳は細いです。
+콧대	그는 콧대가 높아요.	Geuneun kotdaega nopayo.	彼は鼻筋が高いです。
+여드름	여드름을 짜지 마세요.	Yeodeureumeul jjaji maseyo.	にきびをつぶさないでください。
+기침 소리	크게 낸 기침 소리가 침묵을 깼어요.	Keuge naen gichim soriga chimmugeul kkaesseoyo.	咳払いが沈黙を破りました。
+무의식	무의식의 힘은 커요.	Muuisigui himeun keoyo.	無意識の力は大きいです。
+트라우마	그는 트라우마를 이겨 냈어요.	Geuneun teuraumareul igyeo naesseoyo.	彼はトラウマを乗り越えました。
+강박	강박 때문에 잠을 못 자요.	Gangbak ttaemune jameul mot jayo.	強迫観念で眠れません。
+공포증	공포증은 고칠 수 있어요.	Gongpojeungeun gochil su isseoyo.	恐怖症は治せます。
+불안감	운동이 불안감을 줄여요.	Undongi burangameul juryeoyo.	運動は不安感を減らします。
+자존감	그는 자존감이 낮아요.	Geuneun jajongami najayo.	彼は自尊心が低いです。
+정체성	십 대는 정체성을 찾아요.	Sip daeneun jeongcheseongeul chajayo.	十代はアイデンティティを探します。
+지능	돌고래는 지능이 높아요.	Dolgoraeneun jineungi nopayo.	イルカは知能が高いです。
+창의성	지루함은 창의성을 키워요.	Jiruhameun changuiseongeul kiwoyo.	退屈は創造性を育てます。
+직관	제 직관이 맞았어요.	Je jikgwani majasseoyo.	私の直感は正しかったです。
+동기 부여	돈만이 동기 부여는 아니에요.	Donmani donggi buyeoneun anieyo.	お金だけがモチベーションではありません。
+인식	시간에 대한 인식은 달라요.	Sigane daehan insigeun dallayo.	時間の知覚は人によって違います。
+환각	그건 환각이었을까요?	Geugeon hwangagieosseulkkayo?	あれは幻覚でしたか。
+심리 치료	심리 치료를 받고 있어요.	Simni chiryoreul batgo isseoyo.	心理療法を受けています。
+자아	자아를 내려놓으세요.	Jaareul naeryeonoeuseyo.	自我を捨ててください。
+습성	누구나 습성이 있어요.	Nuguna seupseongi isseoyo.	誰にでも癖があります。
+중독자	중독자에게 도움이 필요해요.	Jungdokjaege doumi piryohaeyo.	依存症の人には助けが必要です。
+질투심	그녀는 질투심을 숨겼어요.	Geunyeoneun jiltusimeul sumgyeosseoyo.	彼女は嫉妬を隠しました。
+분노	분노는 답이 아니에요.	Bunnoneun dabi anieyo.	怒りは答えではありません。
+슬픔	그녀의 눈에 슬픔이 있었어요.	Geunyeoui nune seulpeumi isseosseoyo.	彼女の目に悲しみがありました。
+기쁨	아이는 기쁨으로 뛰었어요.	Aineun gippeumeuro ttwieosseoyo.	子どもは喜びで跳ねました。
+황홀함	그는 황홀함에 눈을 감았어요.	Geuneun hwangholhame nuneul gamasseoyo.	彼は恍惚として目を閉じました。
+수치심	그는 수치심이 없어요.	Geuneun suchisimi eopseoyo.	彼には羞恥心がありません。
+원한	저는 원한이 없어요.	Jeoneun wonhani eopseoyo.	私に恨みはありません。
+증오	그의 말에는 증오가 가득했어요.	Geuui mareneun jeungoga gadeukhaesseoyo.	彼の言葉は憎しみに満ちていました。
+다정함	작은 다정함이 큰 힘이 돼요.	Jageun dajeonghami keun himi dwaeyo.	小さな優しさが力になります。
+애정	고양이에게 애정이 많아요.	Goyangiege aejeongi manayo.	猫に愛情があります。
+우울함	그 시에는 우울함이 있어요.	Geu sieneun uulhami isseoyo.	その詩には憂鬱があります。
+짜증	짜증을 숨길 수 없었어요.	Jjajeungeul sumgil su eopseosseoyo.	いらだちを隠せませんでした。
+실망감	그녀는 실망감을 감췄어요.	Geunyeoneun silmanggameul gamchwosseoyo.	彼女は失望を隠しました。
+만족감	그는 만족감에 웃었어요.	Geuneun manjokgame useosseoyo.	彼は満足感で笑いました。
+열등감	열등감을 버리는 게 좋아요.	Yeoldeunggameul beorineun ge joayo.	劣等感を捨てたほうがいいです。
+공감	그의 이야기에 공감이 갔어요.	Geuui iyagie gonggami gasseoyo.	彼の話に共感しました。
+긴장감	마지막까지 긴장감이 있었어요.	Majimakkkaji ginjanggami isseosseoyo.	最後まで緊張感がありました。
+겸손함	성공해도 겸손함을 잃지 마세요.	Seonggonghaedo gyeomsonhameul ilchi maseyo.	成功しても謙虚でいてください。
+성실하다	성실하게 말해 줘서 고마워요.	Seongsilhage malhae jwoseo gomawoyo.	誠実に話してくれてありがとう。
+엄격하다	엄격한 규칙이 있어요.	Eomgyeokhan gyuchigi isseoyo.	厳しい規則があります。
+완고하다	제 아들은 완고해요.	Je adeureun wangohaeyo.	私の息子は頑固です。
+충동적이다	충동적인 구매였어요.	Chungdongjeogin gumaeyeosseoyo.	衝動的な買い物でした。
+냉소적이다	왜 그렇게 냉소적이에요?	Wae geureoke naengsojeogieyo?	そんなに皮肉っぽいことを言わないで。
+허영심	허영심 때문에 비싼 차를 샀어요.	Heoyeongsim ttaemune bissan chareul sasseoyo.	虚栄心で高い車を買いました。
+이기심	그의 이기심에 지쳤어요.	Geuui igisime jichyeosseoyo.	彼の利己心に疲れました。
+건방지다	건방진 말을 하지 마세요.	Geonbangjin mareul haji maseyo.	生意気なことを言わないでください。
+다재다능하다	우리는 다재다능한 사람이 필요해요.	Urineun dajaedaneunghan sarami piryohaeyo.	多才な人が必要です。
+끈기	그의 끈기에 감동했어요.	Geuui kkeungie gamdonghaesseoyo.	彼の根気に感動しました。
+책임감	개를 키우면 책임감이 생겨요.	Gaereul kiumyeon chaegimgami saenggyeoyo.	犬を飼うと責任感が育ちます。
+유머 감각	유머 감각을 잃지 마세요.	Yumeo gamgageul ilchi maseyo.	ユーモアのセンスをなくさないでください。
+변덕	저는 변덕으로 여기 왔어요.	Jeoneun byeondeogeuro yeogi wasseoyo.	気まぐれでここに来ました。
+주장하다	그는 자기가 옳다고 주장해요.	Geuneun jagiga oltago jujanghaeyo.	自分が正しいと主張する人です。
+반박하다	그 주장을 반박하고 싶어요.	Geu jujangeul banbakhago sipeoyo.	その意見に反論するつもりです。
+암시하다	그는 떠난다고 암시하려는 것 같아요.	Geuneun tteonandago amsiharyeoneun geot gatayo.	彼は辞めるとほのめかすつもりです。
+강조하다	안전을 강조해야 해요.	Anjeoneul gangjohaeya haeyo.	安全を強調することが大切です。
+설득력	이 광고는 설득력이 부족해요.	I gwanggoneun seoldeungnyeogi bujokhaeyo.	この広告は説得力が足りません。
+반론	제 반론은 간단해요.	Je balloneun gandanhaeyo.	私の異論は簡単です。
+모순	인생은 모순으로 가득해요.	Insaengeun mosuneuro gadeukhaeyo.	人生は矛盾だらけです。
+논쟁	논쟁은 아직 끝나지 않았어요.	Nonjaengeun ajik kkeunnaji anasseoyo.	論争はまだ続いています。
+비꼼	그는 비꼼을 이해 못 해요.	Geuneun bikkomeul ihae mot haeyo.	彼は皮肉が分かりません。
+아이러니	그 글에는 아이러니가 가득해요.	Geu geureneun aireoniga gadeukhaeyo.	その文章はアイロニーに満ちています。
+과장	과장 없이 말해 주세요.	Gwajang eopsi malhae juseyo.	誇張しないで話してください。
+침묵하다	때로는 침묵하는 게 나아요.	Ttaeroneun chimmukhaneun ge naayo.	時には沈黙する方がいいです。
+속삭임	그녀의 목소리는 속삭임 같았어요.	Geunyeoui moksorineun soksagim gatasseoyo.	彼女の声はささやきのようでした。
+맹세	맹세를 깨면 안 돼요.	Maengsereul kkaemyeon an dwaeyo.	誓いを破ってはいけません。
+호소	평화를 위한 호소였어요.	Pyeonghwareul wihan hosoyeosseoyo.	平和への訴えでした。
+변명	좋은 변명이 없어요.	Joeun byeonmyeongi eopseoyo.	いい言い訳がありません。
+잡담	저는 잡담을 잘 못해요.	Jeoneun japdameul jal mothaeyo.	私は雑談が苦手です。
+말다툼	말다툼은 금방 끝났어요.	Maldatumeun geumbang kkeunnasseoyo.	口論はすぐ終わりました。
+발언	장관의 발언에 다들 화났어요.	Janggwanui bareone dadeul hwanasseoyo.	大臣の発言にみんな怒りました。
+별명	별명은 어떻게 생겼어요?	Byeolmyeongeun eotteoke saenggyeosseoyo?	そのあだ名はどこから来ましたか。
+추론	추론에 실수가 있어요.	Churone silsuga isseoyo.	推論に間違いがあります。
+전제	신뢰가 전제예요.	Silloega jeonjeyeyo.	信頼が前提です。
+관점	여행은 관점을 넓혀 줘요.	Yeohaengeun gwanjeomeul neolhyeo jwoyo.	旅は視点を広げます。
+통찰력	이 책은 깊은 통찰력을 줘요.	I chaegeun gipeun tongchallyeogeul jwoyo.	この本は深い洞察力をくれます。
+가정	잘못된 가정이었어요.	Jalmotdoen gajeongieosseoyo.	間違った仮定でした。
+딜레마	이건 도덕적 딜레마예요.	Igeon dodeokjeok dillemayeyo.	これは道徳的なジレンマです。
+망설임	그녀의 망설임이 보였어요.	Geunyeoui mangseorimi boyeosseoyo.	彼女のためらいが見えました。
+확신	저는 아직 확신이 없어요.	Jeoneun ajik hwaksini eopseoyo.	まだ確信がありません。
+의혹	그는 의혹을 부인했어요.	Geuneun uihogeul buinhaesseoyo.	彼は疑惑を否定しました。
+식견	독서로 식견을 넓혀요.	Dokseoro sikgyeoneul neolhyeoyo.	読書で見識を広げます。
+착각	그건 착각이에요.	Geugeon chakgagieyo.	それは錯覚です。
+상식	상식이 부족한 사람이네요.	Sangsigi bujokhan saramineyo.	常識のない人ですね。
+본질	이게 예술의 본질이에요.	Ige yesurui bonjirieyo.	これが芸術の本質です。
+우선순위	우선순위가 바뀌었어요.	Useonsunwiga bakkwieosseoyo.	優先順位が変わりました。
+교훈	이야기의 교훈은 간단해요.	Iyagiui gyohuneun gandanhaeyo.	物語の教訓は簡単です。
+잠재력	이 시장의 잠재력을 봤어요.	I sijangui jamjaeryeogeul bwasseoyo.	この市場の潜在能力を見ました。
+객관적이다	객관적인 기사였어요.	Gaekgwanjeogin gisayeosseoyo.	記事は客観的でした。
+주관적이다	제 의견은 주관적이에요.	Je uigyeoneun jugwanjeogieyo.	私の意見は主観的です。
+추상적이다	저는 추상적인 그림이 좋아요.	Jeoneun chusangjeogin geurimi joayo.	私は抽象的な絵が好きです。
+구체적이다	구체적인 계획이 있어야 해요.	Guchejeogin gyehoegi isseoya haeyo.	計画は具体的であるべきです。
+영향력	친구의 영향력은 강해요.	Chinguui yeonghyangnyeogeun ganghaeyo.	友達の影響力は強いです。
+진보	진보에는 대가가 있어요.	Jinboeneun daegaga isseoyo.	進歩には代償があります。
+쇠퇴	이 산업은 쇠퇴를 겪고 있어요.	I saneobeun soetoereul gyeokgo isseoyo.	この産業は衰退しています。
+확장	우주의 확장은 계속돼요.	Ujuui hwakjangeun gyesokdwaeyo.	宇宙の拡張は続いています。
+감소	판매 감소가 뚜렷해요.	Panmae gamsoga tturyeothaeyo.	売り上げの減少がはっきりしています。
+급증	수요 급증에 놀랐어요.	Suyo geupjeunge nollasseoyo.	需要の急増に驚きました。
+혁신	이 폰은 진짜 혁신이에요.	I poneun jinjja hyeoksinieyo.	この電話は本当の革新です。
+적응	동물의 적응은 놀라워요.	Dongmurui jeogeungeun nollawoyo.	動物の適応は驚きです。
+대체	우정은 대체 불가능해요.	Ujeongeun daeche bulganeunghaeyo.	友情に代用品はありません。
+개입	빠른 개입이 그를 살렸어요.	Ppareun gaeibi geureul sallyeosseoyo.	早い介入が彼を救いました。
+붕괴	우리는 붕괴를 막았어요.	Urineun bunggoereul magasseoyo.	崩壊を防ぎました。
+현대화	현대화에는 돈이 들어요.	Hyeondaehwaeneun doni deureoyo.	近代化にはお金がかかります。
+촉매	촉매가 반응을 빠르게 해요.	Chongmaega baneungeul ppareuge haeyo.	触媒は反応を速めます。
+연쇄 반응	연쇄 반응을 멈춰야 해요.	Yeonswae baneungeul meomchwoya haeyo.	連鎖反応を止めなければなりません。
+주인공	저는 주인공이 싫어요.	Jeoneun juingongi sireoyo.	私は主人公が嫌いです。
+수필	그의 수필은 재미있어요.	Geuui supireun jaemiisseoyo.	彼の随筆は面白いです。
+원고	원고는 내일까지예요.	Wongoneun naeilkkajiyeyo.	原稿は明日までです。
+서문	서문은 친구가 썼어요.	Seomuneun chinguga sseosseoyo.	序文は友達が書きました。
+문단	이 문단은 너무 길어요.	I mundaneun neomu gireoyo.	この段落は長すぎます。
+문체	저는 이 문체가 좋아요.	Jeoneun i munchega joayo.	私はこの文体が好きです。
+신화	그건 그저 신화예요.	Geugeon geujeo sinhwayeyo.	それはただの神話です。
+각본	각본이 약해요.	Gakboni yakhaeyo.	脚本が弱いです。
+운율	랩은 운율이 중요해요.	Raebeun unyuri jungyohaeyo.	ラップは韻が大切です。
+서사	서사가 너무 느려요.	Seosaga neomu neuryeoyo.	物語性はあるけれど遅すぎます。
+스케치	이 스케치는 비싸요.	I seukechineun bissayo.	このスケッチは高いです。
+캔버스	큰 캔버스를 샀어요.	Keun kaenbeoseureul sasseoyo.	大きいキャンバスを買いました。
+건축가	그녀의 오빠는 건축가예요.	Geunyeoui oppaneun geonchukgayeyo.	彼女の兄は建築家です。
+기둥	기둥 뒤에 숨었어요.	Gidung dwie sumeosseoyo.	柱の後ろに隠れました。
+돔	돔 위로 올라갔어요.	Dom wiro ollagasseoyo.	ドームの上に登りました。
+아치	이 아치는 천 년 됐어요.	I achineun cheon nyeon dwaesseoyo.	このアーチは千年前のものです。
+모자이크	로마 모자이크를 발견했어요.	Roma mojaikeureul balgyeonhaesseoyo.	ローマのモザイクが見つかりました。
+대칭	자연에도 대칭이 있어요.	Jayeonedo daechingi isseoyo.	自然にも対称があります。
+원근법	그림자가 원근법을 살려요.	Geurimjaga wongeunbeobeul sallyeoyo.	影は遠近法を強めます。
+교향곡	그는 교향곡을 썼어요.	Geuneun gyohyanggogeul sseosseoyo.	彼は交響曲を書きました。
+지휘자	지휘자는 젊어요.	Jihwijaneun jeolmeoyo.	指揮者は若いです。
+화음	화음을 넣어 노래했어요.	Hwaeumeul neoeo noraehaesseoyo.	和音をつけて歌いました。
+박자	박자를 놓쳤어요.	Bakjareul notchyeosseoyo.	拍子を外しました。
+악보	악보 없이 연주해요.	Akbo eopsi yeonjuhaeyo.	楽譜なしで弾きます。
+첼로	그녀는 첼로를 켜요.	Geunyeoneun chelloreul kyeoyo.	彼女はチェロを弾きます。
+트럼펫	트럼펫은 소리가 커요.	Teureompeseun soriga keoyo.	トランペットは音が大きいです。
+음반	이 음반은 희귀해요.	I eumbaneun huigwihaeyo.	このレコードは珍しいです。
+후렴	다 같이 후렴을 불러요!	Da gachi huryeomeul bulleoyo!	みんなでサビを歌いましょう。
+조연	저는 조연이 더 좋아요.	Jeoneun joyeoni deo joayo.	私は脇役の方が好きです。
+분장	분장이 정말 진짜 같아요.	Bunjangi jeongmal jinjja gatayo.	メイクが本物みたいです。
+무대 의상	그녀는 제 무대 의상을 만들어요.	Geunyeoneun je mudae uisangeul mandeureoyo.	彼女は私の衣装を作っています。
+특수 효과	특수 효과에 돈을 많이 썼어요.	Teuksu hyogwae doneul mani sseosseoyo.	特殊効果にお金をかけました。
+예고편	새 예고편 봤어요?	Sae yegopyeon bwasseoyo?	新しい予告編を見ましたか。
+속편	속편은 별로였어요.	Sokpyeoneun byeolloyeosseoyo.	続編はいまいちでした。
+박수갈채	큰 박수갈채 부탁드려요!	Keun baksugalchae butakdeuryeoyo!	大きな拍手喝采をお願いします。
+촬영	촬영은 내일 시작해요.	Chwaryeongeun naeil sijakhaeyo.	撮影は明日始まります。
+수도원	수도원에서 치즈를 만들어요.	Sudowoneseo chijeureul mandeureoyo.	修道院でチーズを作ります。
+사제	사제는 조용히 말했어요.	Sajeneun joyonghi malhaesseoyo.	神父は静かに話しました。
+스님	스님이 종을 쳤어요.	Seunimi jongeul chyeosseoyo.	お坊さんが鐘を鳴らしました。
+순례	그는 혼자 순례를 떠났어요.	Geuneun honja sullyereul tteonasseoyo.	彼は一人で巡礼に出ました。
+의식	의식은 밤에 시작돼요.	Uisigeun bame sijakdwaeyo.	儀式は夜に始まります。
+미덕	정직은 드문 미덕이에요.	Jeongjigeun deumun mideogieyo.	正直は珍しい美徳です。
+윤리	대학에서 윤리를 가르쳐요.	Daehageseo yullireul gareuchyeoyo.	大学で倫理を教えています。
+선과 악	선과 악은 늘 싸워요.	Seongwa ageun neul ssawoyo.	善悪はいつも戦っています。
+무신론자	무신론자도 성탄절을 즐겨요.	Musillonjado seongtanjeoreul jeulgyeoyo.	無神論者もクリスマスを祝います。
+축복	부모님의 축복을 받았어요.	Bumonimui chukbogeul badasseoyo.	両親の祝福を受けました。
+저주	공주가 저주를 풀었어요.	Gongjuga jeojureul pureosseoyo.	姫が呪いを解きました。
+황제	마지막 황제는 세 살이었어요.	Majimak hwangjeneun se sarieosseoyo.	最後の皇帝は三歳でした。
+봉기	왕은 봉기를 막았어요.	Wangeun bonggireul magasseoyo.	王は反乱を抑えました。
+왕조	새 왕조가 시작됐어요.	Sae wangjoga sijakdwaesseoyo.	新しい王朝が始まりました。
+문명	잃어버린 문명을 찾았어요.	Ireobeorin munmyeongeul chajasseoyo.	失われた文明を見つけました。
+발굴	발굴 중에 금이 나왔어요.	Balgul junge geumi nawasseoyo.	発掘で金が出ました。
+유물	유물을 만지지 마세요.	Yumureul manjiji maseyo.	遺物に触らないでください。
+요새	적이 요새를 포위했어요.	Jeogi yosaereul powihaesseoyo.	敵が要塞を囲みました。
+중세	중세의 삶은 힘들었어요.	Jungseui salmeun himdeureosseoyo.	中世の生活は大変でした。
+석기 시대	석기 시대에는 동굴에 살았어요.	Seokgi sidaeeneun donggure sarasseoyo.	石器時代の人は洞窟にいました。
+반도	우리는 반도를 돌았어요.	Urineun bandoreul dorasseoyo.	半島を回りました。
+해협	배로 해협을 건넜어요.	Baero haehyeobeul geonneosseoyo.	船で海峡を渡りました。
+고원	양들이 고원에서 살아요.	Yangdeuri gowoneseo sarayo.	羊が高原にいます。
+평야	평야에 밀이 자라요.	Pyeongyae miri jarayo.	平野で小麦が育ちます。
+골짜기	골짜기에 안개가 꼈어요.	Goljjagie angaega kkyeosseoyo.	谷に霧が出ました。
+산맥	산맥 위를 날았어요.	Sanmaek wireul narasseoyo.	山脈の上を飛びました。
+지류	지류가 말랐어요.	Jiryuga mallasseoyo.	支流が干上がりました。
+삼각주	강은 삼각주에서 끝나요.	Gangeun samgakjueseo kkeunnayo.	川は三角州で終わります。
+지층	지층에 뼈가 있어요.	Jicheunge ppyeoga isseoyo.	地層に骨があります。
+화석	이 화석은 물고기예요.	I hwaseogeun mulgogiyeyo.	この化石は魚です。
+광물	희귀한 광물을 찾고 있어요.	Huigwihan gwangmureul chatgo isseoyo.	珍しい鉱物を探しています。
+점토	점토가 아직 부드러워요.	Jeomtoga ajik budeureowoyo.	粘土はまだ柔らかいです。
+토양	토양이 너무 말랐어요.	Toyangi neomu mallasseoyo.	土壌が乾きすぎています。
+침식	침식이 절벽을 만들었어요.	Chimsigi jeolbyeogeul mandeureosseoyo.	浸食で崖ができました。
+샘물	숲에서 샘물을 찾았어요.	Supeseo saemmureul chajasseoyo.	森で泉を見つけました。
+열대 우림	열대 우림에는 비가 매일 와요.	Yeoldae urimeneun biga maeil wayo.	熱帯雨林では毎日雨が降ります。
+남극	남극에는 도시가 없어요.	Namgeugeneun dosiga eopseoyo.	南極に町はありません。
+쓰나미	쓰나미가 마을을 덮쳤어요.	Sseunamiga maeureul deopchyeosseoyo.	津波が村を襲いました。
+회오리바람	멀리서 회오리바람이 보였어요.	Meolliseo hoeoribarami boyeosseoyo.	遠くに竜巻が見えました。
+산사태	폭우가 산사태를 일으켰어요.	Poguga sansataereul ireukyeosseoyo.	大雨で土砂崩れが起きました。
+궤도	지구의 궤도는 둥글지 않아요.	Jiguui gwedoneun dunggeulji anayo.	地球の軌道は丸くありません。
+태양계	태양계는 아주 커요.	Taeyanggyeneun aju keoyo.	太陽系はとても大きいです。
+일식	맨눈으로 일식을 보지 마세요.	Maennuneuro ilsigeul boji maseyo.	日食を直接見ないでください。
+운석	이 돌은 운석이에요.	I doreun unseogieyo.	この石は隕石です。
+별자리	겨울에 이 별자리가 보여요.	Gyeoure i byeoljariga boyeoyo.	冬にこの星座が見えます。
+화성	로봇이 화성을 탐사해요.	Robosi hwaseongeul tamsahaeyo.	ロボットが火星を調べています。
+보름달	보름달이 뜨면 잠이 안 와요.	Boreumdari tteumyeon jami an wayo.	満月の夜は眠れません。
+속도	차의 속도를 재요.	Chaui sokdoreul jaeyo.	車の速度を測ります。
+마찰	얼음 위에는 마찰이 적어요.	Eoreum wieneun machari jeogeoyo.	氷の上は摩擦が少ないです。
+파장	색은 파장에 달려 있어요.	Saegeun pajange dallyeo isseoyo.	色は波長で決まります。
+입자	과학자들이 새 입자를 찾았어요.	Gwahakjadeuri sae ipjareul chajasseoyo.	科学者が新しい粒子を見つけました。
+분자	이 분자에는 원자가 셋 있어요.	I bunjaeneun wonjaga set isseoyo.	この分子には原子が三つあります。
+전자	원자가 전자를 하나 잃었어요.	Wonjaga jeonjareul hana ireosseoyo.	原子が電子を一つ失いました。
+방사선	태양은 방사선을 내보내요.	Taeyangeun bangsaseoneul naebonaeyo.	太陽は放射線を出します。
+진공	진공에서는 소리가 안 들려요.	Jingongeseoneun soriga an deullyeoyo.	真空では音が聞こえません。
+상대성 이론	아인슈타인이 상대성 이론을 만들었어요.	Ainsyutaini sangdaeseong ironeul mandeureosseoyo.	アインシュタインが相対性理論を作りました。
+우주 비행선	우주 비행선 안은 좁아요.	Uju bihaengseon aneun jobayo.	宇宙船の中は狭いです。
+단위	단위를 빠뜨렸어요.	Danwireul ppatteuryeosseoyo.	単位を忘れました。
+생물체	모든 생물체는 에너지가 필요해요.	Modeun saengmulcheneun eneojiga piryohaeyo.	どんな有機体にもエネルギーが必要です。
+돌연변이	바이러스에 돌연변이가 생겼어요.	Baireoseue doryeonbyeoniga saenggyeosseoyo.	ウイルスに突然変異が起きました。
+염색체	염색체에 유전자가 있어요.	Yeomsaekchee yujeonjaga isseoyo.	染色体に遺伝子があります。
+광합성	잎에서 광합성이 일어나요.	Ipeseo gwanghapseongi ireonayo.	葉で光合成が行われます。
+먹이 사슬	플라스틱이 먹이 사슬에 들어왔어요.	Peullaseutigi meogi saseure deureowasseoyo.	プラスチックが食物連鎖に入りました。
+포유류	포유류는 새끼에게 젖을 먹여요.	Poyuryuneun saekkiege jeojeul meogyeoyo.	哺乳類は子に乳を飲ませます。
+파충류	그는 파충류를 키워요.	Geuneun pachungnyureul kiwoyo.	彼は爬虫類を飼っています。
+공룡	이 공룡은 풀을 먹었어요.	I gongnyongeun pureul meogeosseoyo.	この恐竜は草を食べました。
+포식자	포식자가 밤에 사냥해요.	Posikjaga bame sanyanghaeyo.	捕食者は夜に狩りをします。
+먹잇감	쥐는 쉬운 먹잇감이에요.	Jwineun swiun meogitgamieyo.	ネズミは簡単な獲物です。
+서식지	우리는 이 서식지를 지켜야 해요.	Urineun i seosikjireul jikyeoya haeyo.	この生息地を守りましょう。
+멸종 위기종	멸종 위기종을 보호해요.	Myeoljong wigijongeul bohohaeyo.	絶滅危惧種を守ります。
+겨울잠	봄에 겨울잠이 끝나요.	Bome gyeouljami kkeunnayo.	春に冬眠が終わります。
+곰팡이균	곰팡이균은 습한 곳을 좋아해요.	Gompangigyuneun seuphan goseul joahaeyo.	菌類は湿った所が好きです。
+번식	이 책은 식물의 번식을 다뤄요.	I chaegeun singmurui beonsigeul darwoyo.	この本は植物の繁殖についてです。
+용액	용액을 천천히 저으세요.	Yongaegeul cheoncheonhi jeoeuseyo.	溶液をゆっくり混ぜてください。
+합금	이 합금은 아주 가벼워요.	I hapgeumeun aju gabyeowoyo.	この合金はとても軽いです。
+알루미늄	알루미늄은 재활용돼요.	Alluminyumeun jaehwaryongdwaeyo.	アルミニウムは再利用できます。
+납	이 가방은 납처럼 무거워요.	I gabangeun napcheoreom mugeowoyo.	このかばんは鉛のように重いです。
+대리석	대리석 바닥이 차가워요.	Daeriseok badagi chagawoyo.	大理石の床は冷たいです。
+콘크리트	콘크리트가 아직 안 굳었어요.	Konkeuriteuga ajik an gudeosseoyo.	コンクリートはまだ乾いていません。
+밀랍	뜨거운 밀랍을 조심하세요.	Tteugeoun millabeul josimhaseyo.	熱いろうに気をつけてください。
+증기	옛날 기차는 증기로 움직였어요.	Yennal gichaneun jeunggiro umjigyeosseoyo.	昔の汽車は蒸気で動きました。
+끓는점	산에서는 끓는점이 낮아요.	Saneseoneun kkeulleunjeomi najayo.	山の上では沸点が低いです。
+시험관	시험관에 물을 부으세요.	Siheomgwane mureul bueuseyo.	試験管に水を入れてください。
+질소	액체 질소는 아주 차가워요.	Aekche jilsoneun aju chagawoyo.	液体窒素はとても冷たいです。
+성분	이 성분은 해로워요.	I seongbuneun haerowoyo.	この成分は有害です。
+부식	페인트가 부식을 막아요.	Peinteuga busigeul magayo.	ペンキは腐食を防ぎます。
+섬유	채소에는 섬유가 많아요.	Chaesoeneun seomyuga manayo.	野菜には繊維が多いです。
+도금	이 팬은 도금이 얇아요.	I paeneun dogeumi yalbayo.	この鍋のめっきは薄いです。
+수정	동굴에서 큰 수정을 봤어요.	Donggureseo keun sujeongeul bwasseoyo.	洞窟で大きな水晶を見ました。
+판다	판다가 자고 있어요.	Pandaga jago isseoyo.	パンダが寝ています。
+수달	수달이 강에서 놀아요.	Sudari gangeseo norayo.	カワウソが川で遊びます。
+너구리	어젯밤에 너구리가 왔어요.	Eojetbame neoguriga wasseoyo.	昨夜タヌキが来ました。
+코알라	코알라가 나무에 매달려 있어요.	Koallaga namue maedallyeo isseoyo.	コアラが木につかまっています。
+치타	치타가 사슴을 쫓아요.	Chitaga saseumeul jjochayo.	チーターが鹿を追います。
+물개	물개가 공을 가지고 놀아요.	Mulgaega gongeul gajigo norayo.	アザラシがボールで遊びます。
+도마뱀	도마뱀이 꼬리를 잃었어요.	Domabaemi kkorireul ireosseoyo.	トカゲがしっぽをなくしました。
+달팽이	너는 달팽이처럼 느려.	Neoneun dalpaengicheoreom neuryeo.	カタツムリのように遅いです。
+지렁이	새가 지렁이를 먹었어요.	Saega jireongireul meogeosseoyo.	鳥がミミズを食べました。
+애벌레	애벌레는 나비가 돼요.	Aebeolleneun nabiga dwaeyo.	毛虫は蝶になります。
+잠자리	저는 잠자리를 잡았어요.	Jeoneun jamjarireul jabasseoyo.	トンボを捕まえました。
+바퀴벌레	저는 바퀴벌레가 제일 싫어요.	Jeoneun bakwibeollega jeil sireoyo.	ゴキブリが一番嫌いです。
+해파리	이 해파리는 빛이 나요.	I haeparineun bichi nayo.	このクラゲは光ります。
+바닷가재	바닷가재는 비싸요.	Badatgajaeneun bissayo.	ロブスターは高いです。
+공작	공원에 공작이 살아요.	Gongwone gongjagi sarayo.	公園にクジャクがいます。
+딱따구리	딱따구리 소리가 들려요?	Ttakttaguri soriga deullyeoyo?	キツツキの音が聞こえますか。
+황새	황새는 다리가 길어요.	Hwangsaeneun dariga gireoyo.	コウノトリは足が長いです。
+멧돼지	숲에서 멧돼지를 만났어요.	Supeseo metdwaejireul mannasseoyo.	森でイノシシに会いました。
+침팬지	침팬지가 우리를 보고 웃었어요.	Chimpaenjiga urireul bogo useosseoyo.	チンパンジーが笑いました。
+짐승	짐승 소리에 깼어요.	Jimseung sorie kkaesseoyo.	獣の声で目が覚めました。
+부리	새가 부리로 물어요.	Saega buriro mureoyo.	鳥がくちばしでかみます。
+털	여우는 겨울 털이 두꺼워요.	Yeouneun gyeoul teori dukkeowoyo.	狐の毛皮は冬に厚くなります。
+무리	코끼리는 무리로 살아요.	Kokkirineun muriro sarayo.	ゾウは群れで暮らします。
+참나무	참나무 아래에서 쉬었어요.	Chamnamu araeeseo swieosseoyo.	樫の木の下で休みました。
+버드나무	바람에 버드나무가 흔들려요.	Barame beodeunamuga heundeullyeoyo.	風で柳が揺れます。
+단풍나무	마당에 단풍나무를 심었어요.	Madange danpungnamureul simeosseoyo.	庭にもみじを植えました。
+벚꽃	이건 벚꽃이에요.	Igeon beotkkochieyo.	これは桜です。
+야자나무	야자나무 그늘에 앉았어요.	Yajanamu geuneure anjasseoyo.	ヤシの木の下に座りました。
+나무줄기	그는 나무줄기에 기댔어요.	Geuneun namujulgie gidaesseoyo.	彼は幹に寄りかかりました。
+나무껍질	벌레가 나무껍질 밑에 살아요.	Beollega namukkeopjil mite sarayo.	虫が樹皮の下にいます。
+꽃잎	꽃잎이 모두 하얘요.	Kkonnibi modu hayaeyo.	花びらはどれも白いです。
+꽃가루	벌이 꽃가루를 옮겨요.	Beori kkotgarureul omgyeoyo.	蜂が花粉を運びます。
+새싹	새싹에 물을 주세요.	Saessage mureul juseyo.	芽に水をあげてください。
+덤불	덤불에서 소리가 났어요.	Deombureseo soriga nasseoyo.	茂みで音がしました。
+잡초	잡초를 뽑아 주세요.	Japchoreul ppoba juseyo.	雑草を抜いてください。
+이끼	이끼는 부드러워요.	Ikkineun budeureowoyo.	苔は柔らかいです。
+난초	하얀 난초를 선물했어요.	Hayan nanchoreul seonmulhaesseoyo.	白い蘭を贈りました。
+백합	백합 한 송이 주세요.	Baekhap han songi juseyo.	百合を一本ください。
+라벤더	라벤더 향이 좋아요.	Rabendeo hyangi joayo.	ラベンダーはいい香りです。
+민트	민트는 빨리 자라요.	Minteuneun ppalli jarayo.	ミントは早く育ちます。
+바질	신선한 바질이 필요해요.	Sinseonhan bajiri piryohaeyo.	新鮮なバジルが必要です。
+파슬리	수프에 파슬리를 뿌려요.	Supeue paseullireul ppuryeoyo.	スープにパセリをかけます。
+계피	저는 계피 향을 좋아해요.	Jeoneun gyepi hyangeul joahaeyo.	シナモンの香りが好きです。
+바닐라	바닐라는 비싼 재료예요.	Banillaneun bissan jaeryoyeyo.	バニラは高い材料です。
+겨자	이 겨자는 아주 매워요.	I gyeojaneun aju maewoyo.	このマスタードは辛いです。
+마요네즈	감자튀김을 마요네즈에 찍어요.	Gamjatwigimeul mayonejeue jjigeoyo.	ポテトにマヨネーズをつけます。
+케첩	케첩 있어요?	Kecheop isseoyo?	ケチャップはありますか。
+올리브유	이 올리브유는 이탈리아산이에요.	I ollibeuyuneun italliasanieyo.	このオリーブオイルはイタリアのです。
+향신료	시장에서 향신료를 샀어요.	Sijangeseo hyangsillyoreul sasseoyo.	市場で香辛料を買いました。
+효모	효모가 오래됐어요.	Hyomoga oraedwaesseoyo.	酵母が古いです。
+반죽	반죽이 너무 질어요.	Banjugi neomu jireoyo.	生地がべたべたします。
+참깨	참깨 알레르기가 있어요.	Chamkkae allereugiga isseoyo.	ゴマのアレルギーがあります。
+아몬드	케이크 위에 아몬드가 있어요.	Keikeu wie amondeuga isseoyo.	ケーキにアーモンドがのっています。
+올리브	샐러드에 올리브가 있어요.	Saelleodeue ollibeuga isseoyo.	サラダにオリーブが入っています。
+아보카도	빵에 아보카도를 얹어 먹어요.	Ppange abokadoreul eonjeo meogeoyo.	パンにアボカドをのせます。
+키위	키위를 반으로 자르세요.	Kiwireul baneuro jareuseyo.	キウイを半分に切ってください。
+블루베리	이 블루베리는 셔요.	I beulluberineun syeoyo.	このブルーベリーは酸っぱいです。
+멜론	멜론을 반으로 잘랐어요.	Melloneul baneuro jallasseoyo.	メロンを半分に切りました。
+무화과	말린 무화과를 먹었어요.	Mallin muhwagwareul meogeosseoyo.	干したイチジクを食べました。
+상추	상추는 고기와 잘 어울려요.	Sangchuneun gogiwa jal eoullyeoyo.	レタスは肉によく合います。
+브로콜리	브로콜리를 삼 분 삶으세요.	Beurokollireul sam bun salmeuseyo.	ブロッコリーを三分ゆでます。
+콜리플라워	콜리플라워는 하얘요.	Kollipeullawoneun hayaeyo.	カリフラワーは白いです。
+무	이 무는 매워요.	I muneun maewoyo.	この大根は辛いです。
+고구마	이 고구마는 속이 주황색이에요.	I gogumaneun sogi juhwangsaegieyo.	サツマイモの中はオレンジ色です。
+렌틸콩	렌틸콩은 단백질이 많아요.	Rentilkongeun danbaekjiri manayo.	レンズ豆はたんぱく質が多いです。
+오트밀	오트밀은 싸고 건강해요.	Oteumireun ssago geonganghaeyo.	オートミールは安くて健康的です。
+두부	두부를 부쳤어요.	Dubureul buchyeosseoyo.	豆腐を焼きました。
+찌다	십 분 동안 쪄야 해요.	Sip bun dongan jjyeoya haeyo.	十分蒸す必要があります。
+다지다	양파를 다지면 눈물이 나요.	Yangpareul dajimyeon nunmuri nayo.	玉ねぎをみじん切りにすると涙が出ます。
+재우다	간장에 재우는 걸 좋아해요.	Ganjange jaeuneun geol joahaeyo.	醤油に漬けるのが好きです。
+젓다	숟가락으로 저으세요.	Sutgarageuro jeoeuseyo.	スプーンでかき混ぜるといいです。
+졸이다	약한 불에 졸이세요.	Yakhan bure joriseyo.	弱い火で煮込むのがコツです。
+껍질을 벗기다	사과 껍질을 벗길 필요 없어요.	Sagwa kkeopjireul beotgil piryo eopseoyo.	りんごの皮をむく必要はありません。
+갈다	당근을 갈아야 해요.	Danggeuneul garaya haeyo.	にんじんをすりおろすところです。
+훈제	훈제는 몇 시간 걸려요.	Hunjeneun myeot sigan geollyeoyo.	燻製は何時間もかかります。
+곁들임	어떤 곁들임을 드릴까요?	Eotteon gyeotdeurimeul deurilkkayo?	付け合わせは何にしますか。
+한 꼬집	설탕도 한 꼬집 넣어요.	Seoltangdo han kkojip neoeoyo.	砂糖もひとつまみ入れます。
+농구	농구 선수는 키가 커요.	Nonggu seonsuneun kiga keoyo.	バスケットボールの選手は背が高いです。
+체조	딸이 체조를 배워요.	Ttari chejoreul baewoyo.	娘が体操を習っています。
+펜싱	펜싱은 빠른 스포츠예요.	Pensingeun ppareun seupocheuyeyo.	フェンシングは速いスポーツです。
+양궁	양궁은 집중이 필요해요.	Yanggungeun jipjungi piryohaeyo.	アーチェリーは集中が必要です。
+탁구	그는 탁구를 잘 쳐요.	Geuneun takgureul jal chyeoyo.	彼は卓球が上手です。
+배드민턴	배드민턴은 생각보다 힘들어요.	Baedeuminteoneun saenggakboda himdeureoyo.	バドミントンは疲れます。
+서핑	이 해변은 서핑을 하기 좋아요.	I haebyeoneun seopingeul hagi joayo.	この海はサーフィンにいいです。
+다이빙	다이빙은 혼자 하면 위험해요.	Daibingeun honja hamyeon wiheomhaeyo.	一人でダイビングは危ないです。
+암벽 등반	주말마다 암벽 등반을 해요.	Jumalmada ambyeok deungbaneul haeyo.	週末にロッククライミングをします。
+승마	승마 수업을 신청했어요.	Seungma sueobeul sincheonghaesseoyo.	乗馬の教室に申し込みました。
+유도	아들이 유도를 해요.	Adeuri yudoreul haeyo.	息子が柔道をしています。
+태권도	어릴 때 태권도를 배웠어요.	Eoril ttae taegwondoreul baewosseoyo.	子どもの時テコンドーを習いました。
+결승전	우리는 결승전에서 졌어요.	Urineun gyeolseungjeoneseo jyeosseoyo.	決勝戦で負けました。
+무승부	무승부는 우리에게 충분해요.	Museungbuneun uriege chungbunhaeyo.	引き分けで十分です。
+연장전	연장전은 삼십 분이에요.	Yeonjangjeoneun samsip bunieyo.	延長戦は三十分です。
+반칙	심판이 반칙을 못 봤어요.	Simpani banchigeul mot bwasseoyo.	審判は反則を見ませんでした。
+골키퍼	새 골키퍼는 젊어요.	Sae golkipeoneun jeolmeoyo.	新しいゴールキーパーは若いです。
+상대	상대를 존중하세요.	Sangdaereul jonjunghaseyo.	相手チームを尊重しましょう。
+팬	팬이 모두 노래했어요.	Paeni modu noraehaesseoyo.	ファンはみんな歌いました。
+스트레칭	스트레칭은 십 분이면 돼요.	Seuteurechingeun sip bunimyeon dwaeyo.	ストレッチは十分でいいです。
+체력	달리기는 체력을 길러요.	Dalligineun cheryeogeul gilleoyo.	走ると体力がつきます。
+보드게임	이 보드게임은 네 명이 해요.	I bodeugeimeun ne myeongi haeyo.	このボードゲームは四人用です。
+숨바꼭질	아이들이 숨바꼭질을 해요.	Aideuri sumbakkokjireul haeyo.	子どもがかくれんぼをします。
+장난	누가 이런 장난을 했어요?	Nuga ireon jangnaneul haesseoyo?	誰がいたずらをしましたか。
+내기	내기에서 졌어요.	Naegieseo jyeosseoyo.	賭けに負けました。
+도박	그는 도박으로 집을 잃었어요.	Geuneun dobageuro jibeul ireosseoyo.	ギャンブルで家を失いました。
+복권	그는 매주 복권을 사요.	Geuneun maeju bokgwoneul sayo.	彼は毎週宝くじを買います。
+뜨개질	뜨개질은 마음을 편하게 해요.	Tteugaejireun maeumeul pyeonhage haeyo.	編み物は落ち着きます。
+원예	원예는 좋은 운동이에요.	Wonyeneun joeun undongieyo.	園芸はいい運動です。
+수집품	이건 제 수집품이에요.	Igeon je sujippumieyo.	これは私のコレクションです。
+여가	여가는 건강에 좋아요.	Yeoganeun geongange joayo.	余暇は健康にいいです。
+저글링	저글링은 연습이 필요해요.	Jeogeullingeun yeonseubi piryohaeyo.	ジャグリングには練習が必要です。
+오락실	오락실이 문을 닫았어요.	Oraksiri muneul dadasseoyo.	ゲームセンターが閉まりました。
+드라이버	이 드라이버는 너무 커요.	I deuraibeoneun neomu keoyo.	このドライバーは大きすぎます。
+렌치	렌치가 어디 있어요?	Renchiga eodi isseoyo?	レンチはどこですか。
+펜치	펜치가 필요해요.	Penchiga piryohaeyo.	ペンチが必要です。
+볼트	볼트가 풀렸어요.	Bolteuga pullyeosseoyo.	ボルトが緩んでいます。
+공구함	공구함을 가져올게요.	Gongguhameul gajyeoolgeyo.	工具箱を持ってきます。
+사포	사포가 다 닳았어요.	Sapoga da darasseoyo.	紙やすりがなくなりました。
+배관	배관이 얼었어요.	Baegwani eoreosseoyo.	配管が凍りました。
+퓨즈	퓨즈를 갈아야 해요.	Pyujeureul garaya haeyo.	ヒューズを替えます。
+벽지	벽지가 벗겨져요.	Byeokjiga beotgyeojyeoyo.	壁紙がはがれています。
+타일	파란 타일로 할게요.	Paran taillo halgeyo.	青いタイルにします。
+단열	단열은 난방비를 줄여요.	Danyeoreun nanbangbireul juryeoyo.	断熱で暖房代が減ります。
+난방	난방이 고장 났어요.	Nanbangi gojang nasseoyo.	暖房が壊れました。
+에어컨	에어컨을 꺼 주세요.	Eeokeoneul kkeo juseyo.	エアコンを消してください。
+열쇠 구멍	아이가 열쇠 구멍으로 봤어요.	Aiga yeolsoe gumeongeuro bwasseoyo.	子どもが鍵穴から見ました。
+자물쇠	자물쇠가 녹슬었어요.	Jamulsoega nokseureosseoyo.	錠がさびました。
+도면	도면에 실수가 있어요.	Domyeone silsuga isseoyo.	図面に間違いがあります。
+개조	부엌 개조를 계획해요.	Bueok gaejoreul gyehoekhaeyo.	台所のリフォームをします。

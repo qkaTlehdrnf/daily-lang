@@ -1,0 +1,539 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+미국	미국으로 유학 가요.	Migugeuro yuhak gayo.	Die Vereinigten Staaten sind mein Ziel fürs Studium.
+캐나다	이모가 캐나다에 살아요.	Imoga kaenadae sarayo.	Meine Tante lebt in Kanada.
+멕시코	멕시코에서 피라미드를 봤어요.	Meksikoeseo piramideureul bwasseoyo.	Wir sahen in Mexiko Pyramiden.
+쿠바	쿠바에서 밤새 춤췄어요.	Kubaeseo bamsae chumchwosseoyo.	Wir haben auf Kuba die ganze Nacht getanzt.
+브라질	브라질에서는 포르투갈어를 써요.	Beurajireseoneun poreutugareoreul sseoyo.	In Brasilien spricht man Portugiesisch.
+아르헨티나	탱고는 아르헨티나에서 왔어요.	Taenggoneun areuhentinaeseo wasseoyo.	Tango kommt aus Argentinien.
+칠레	이 포도주는 칠레에서 왔어요.	I podojuneun chilleeseo wasseoyo.	Dieser Wein kommt aus Chile.
+페루	감자는 페루에서 왔어요.	Gamjaneun perueseo wasseoyo.	Die Kartoffel stammt aus Peru.
+콜롬비아	콜롬비아에 친구가 있어요.	Kollombiae chinguga isseoyo.	Ich habe Freunde in Kolumbien.
+아프리카	사자는 아프리카에 살아요.	Sajaneun apeurikae sarayo.	Löwen leben in Afrika.
+이집트	이집트는 아주 건조해요.	Ijipteuneun aju geonjohaeyo.	Ägypten ist sehr trocken.
+모로코	배가 모로코로 가요.	Baega morokoro gayo.	Die Fähre fährt nach Marokko.
+케냐	케냐에서 기린을 봤어요.	Kenyaeseo girineul bwasseoyo.	In Kenia sahen wir Giraffen.
+나이지리아	그 가수는 나이지리아 출신이에요.	Geu gasuneun naijiria chulsinieyo.	Der Sänger kommt aus Nigeria.
+남아프리카	남아프리카는 칠월에 겨울이에요.	Namapeurikaneun chirwore gyeourieyo.	Im Juli ist in Südafrika Winter.
+호주	호주에서 일 년 일했어요.	Hojueseo il nyeon ilhaesseoyo.	Ich habe ein Jahr in Australien gearbeitet.
+뉴질랜드	뉴질랜드는 아주 멀어요.	Nyujillaendeuneun aju meoreoyo.	Neuseeland ist sehr weit weg.
+영어	영어를 배우고 있어요.	Yeongeoreul baeugo isseoyo.	Ich lerne Englisch.
+중국어	중국어를 할 줄 알아요?	Junggugeoreul hal jul arayo?	Sprechen Sie Chinesisch?
+일본어	저는 일본어가 좋아요.	Jeoneun ilboneoga joayo.	Japanisch gefällt mir.
+프랑스어	학교에서 프랑스어를 배웠어요.	Hakgyoeseo peurangseueoreul baewosseoyo.	Ich habe in der Schule Französisch gelernt.
+독일어	독일어를 조금 해요.	Dogireoreul jogeum haeyo.	Ich spreche ein wenig Deutsch.
+스페인어	스페인어를 배우고 싶어요.	Seupeineoreul baeugo sipeoyo.	Ich möchte Spanisch lernen.
+이탈리아어	그는 이탈리아어를 유창하게 해요.	Geuneun italliaeoreul yuchanghage haeyo.	Er spricht sehr gut Italienisch.
+러시아어	러시아어를 배운 적 있어요?	Reosiaeoreul baeun jeok isseoyo?	Hast du mal Russisch gelernt?
+아랍어	어머니는 아랍어를 하세요.	Eomeonineun arabeoreul haseyo.	Meine Mutter spricht Arabisch.
+포르투갈어	노래로 포르투갈어를 배워요.	Noraero poreutugareoreul baewoyo.	Ich lerne Portugiesisch mit Liedern.
+라틴어	의사들은 라틴어를 배웠어요.	Uisadeureun ratineoreul baewosseoyo.	Ärzte lernten früher Latein.
+기독교	기독교에 대한 책을 읽었어요.	Gidokgyoe daehan chaegeul ilgeosseoyo.	Ich las ein Buch über das Christentum.
+불교	그는 불교에 관심이 많아요.	Geuneun bulgyoe gwansimi manayo.	Er interessiert sich für den Buddhismus.
+이슬람교	이슬람교는 칠 세기에 생겼어요.	Iseullamgyoneun chil segie saenggyeosseoyo.	Der Islam entstand im 7. Jahrhundert.
+힌두교	힌두교에서 소는 신성해요.	Hindugyoeseo soneun sinseonghaeyo.	Im Hinduismus sind Kühe heilig.
+유대교	유대교는 아주 오래된 종교예요.	Yudaegyoneun aju oraedoen jonggyoyeyo.	Das Judentum ist eine sehr alte Religion.
+교황	새 교황이 뽑혔어요.	Sae gyohwangi ppophyeosseoyo.	Heute wurde der Papst gewählt.
+추수감사절	추수감사절은 목요일이에요.	Chusugamsajeoreun mogyoirieyo.	Das Erntedankfest ist an einem Donnerstag.
+핼러윈	핼러윈은 시월 삼십일 일이에요.	Haelleowineun siwol samsibil irieyo.	Halloween ist am 31. Oktober.
+크리스마스트리	선물은 크리스마스트리 아래 있어요.	Seonmureun keuriseumaseuteuri arae isseoyo.	Die Geschenke liegen unter dem Weihnachtsbaum.
+산타클로스	아이들은 산타클로스를 믿어요.	Aideureun santakeulloseureul mideoyo.	Kinder glauben an den Weihnachtsmann.
+밸런타인데이	밸런타인데이를 깜빡했어요!	Baelleontaindeireul kkamppakhaesseoyo!	Ich habe den Valentinstag vergessen!
+국경일	국경일에는 은행이 쉬어요.	Gukgyeongireneun eunhaengi swieoyo.	Am Feiertag sind die Banken zu.
+수성	수성은 아주 작아요.	Suseongeun aju jagayo.	Der Merkur ist sehr klein.
+금성	금성은 아주 뜨거워요.	Geumseongeun aju tteugeowoyo.	Die Venus ist sehr heiß.
+목성	목성에는 달이 많아요.	Mokseongeneun dari manayo.	Der Jupiter hat viele Monde.
+토성	망원경으로 토성을 봤어요.	Mangwongyeongeuro toseongeul bwasseoyo.	Ich sah den Saturn durchs Teleskop.
+은하수	우리는 은하수 안에 살아요.	Urineun eunhasu ane sarayo.	Wir leben in der Milchstraße.
+오로라	오로라를 보러 북쪽에 갔어요.	Ororareul boreo bukjjoge gasseoyo.	Wir fuhren nach Norden, um das Polarlicht zu sehen.
+지평선	지평선에 배가 보여요.	Jipyeongseone baega boyeoyo.	Am Horizont ist ein Schiff.
+달빛	달빛이 바다를 비춰요.	Dalbichi badareul bichwoyo.	Das Mondlicht scheint aufs Meer.
+산들바람	바다 산들바람이 좋아요.	Bada sandeulbarami joayo.	Ich mag die Brise am Meer.
+눈보라	눈보라 속에서 길을 잃었어요.	Nunbora sogeseo gireul ireosseoyo.	Wir verliefen uns im Schneesturm.
+눈송이	눈송이가 코에 떨어졌어요.	Nunsongiga koe tteoreojyeosseoyo.	Eine Schneeflocke fiel auf meine Nase.
+이슬	이슬에 신발이 젖었어요.	Iseure sinbari jeojeosseoyo.	Der Tau machte meine Schuhe nass.
+열파	열파에는 물을 많이 드세요.	Yeolpaeneun mureul mani deuseyo.	Trinken Sie viel bei einer Hitzewelle.
+장마	장마에는 빨래가 안 말라요.	Jangmaeneun ppallaega an mallayo.	In der Regenzeit trocknet nichts.
+소방관	아들은 소방관이 되고 싶어 해요.	Adeureun sobanggwani doego sipeo haeyo.	Mein Sohn will Feuerwehrmann werden.
+외과 의사	이 외과 의사는 유명해요.	I oegwa uisaneun yumyeonghaeyo.	Dieser Chirurg ist berühmt.
+사서	사서에게 물어보세요.	Saseoege mureoboseyo.	Fragen Sie den Bibliothekar.
+계산원	계산원에게 카드를 주세요.	Gyesanwonege kadeureul juseyo.	Geben Sie dem Kassierer die Karte.
+정원사	정원사는 월요일에 와요.	Jeongwonsaneun woryoire wayo.	Der Gärtner kommt montags.
+청소부	우리는 새 청소부를 구해요.	Urineun sae cheongsobureul guhaeyo.	Wir suchen eine Putzkraft.
+모델	모델은 키가 아주 커요.	Modereun kiga aju keoyo.	Das Model ist sehr groß.
+운동선수	그는 훌륭한 운동선수예요.	Geuneun hullyunghan undongseonsuyeyo.	Er ist ein großer Sportler.
+음악가	제 친구는 음악가예요.	Je chinguneun eumakgayeyo.	Mein Freund ist Musiker.
+댄서	댄서들은 매일 연습해요.	Daenseodeureun maeil yeonseuphaeyo.	Ein Tänzer übt jeden Tag.
+정치인	그 정치인은 정직해요.	Geu jeongchiineun jeongjikhaeyo.	Er ist ein ehrlicher Politiker.
+경제학자	그는 은행의 경제학자예요.	Geuneun eunhaengui gyeongjehakjayeyo.	Er ist Ökonom bei einer Bank.
+수학자	그는 훌륭한 수학자였어요.	Geuneun hullyunghan suhakjayeosseoyo.	Er war ein großer Mathematiker.
+접수원	접수원은 세 언어를 해요.	Jeopsuwoneun se eoneoreul haeyo.	Der Rezeptionist spricht drei Sprachen.
+택시 기사	택시 기사에게 주소를 보여 줬어요.	Taeksi gisaege jusoreul boyeo jwosseoyo.	Ich zeigte dem Taxifahrer die Adresse.
+상담사	상담사가 필요해요.	Sangdamsaga piryohaeyo.	Wir brauchen einen Berater.
+탐험가	탐험가는 돌아오지 않았어요.	Tamheomganeun doraoji anasseoyo.	Der Entdecker kam nie zurück.
+해적	아이가 해적 옷을 입었어요.	Aiga haejeok oseul ibeosseoyo.	Der Junge geht als Pirat.
+우두머리	우두머리는 누구예요?	Udumeorineun nuguyeyo?	Wer ist der Anführer?
+거지	거지가 역 앞에 앉아 있어요.	Geojiga yeok ape anja isseoyo.	Ein Bettler sitzt vor dem Bahnhof.
+귀족	그는 가난한 귀족이었어요.	Geuneun gananhan gwijogieosseoyo.	Der Adlige hatte kein Geld.
+국자	국자가 뜨거워요.	Gukjaga tteugeowoyo.	Die Schöpfkelle ist heiß.
+머그잔	제 머그잔이 깨졌어요.	Je meogeujani kkaejyeosseoyo.	Mein Becher ist kaputt.
+물병	물병이 비었어요.	Mulbyeongi bieosseoyo.	Der Krug ist leer.
+저울	저울이 고장 났어요.	Jeouri gojang nasseoyo.	Die Waage ist kaputt.
+체	체가 필요해요.	Chega piryohaeyo.	Ich brauche ein Sieb.
+깔때기	깔때기가 너무 작아요.	Kkalttaegiga neomu jagayo.	Der Trichter ist zu klein.
+밀대	밀대를 못 찾겠어요.	Mildaereul mot chatgesseoyo.	Ich finde das Nudelholz nicht.
+랩	랩이 다 떨어졌어요.	Raebi da tteoreojyeosseoyo.	Die Frischhaltefolie ist alle.
+포일	전자레인지에 포일을 넣지 마세요.	Jeonjareinjie poireul neochi maseyo.	Keine Alufolie in die Mikrowelle!
+컵받침	이 컵받침은 나무예요.	I keopbatchimeun namuyeyo.	Dieser Untersetzer ist aus Holz.
+가스레인지	가스레인지를 새로 샀어요.	Gaseureinjireul saero sasseoyo.	Wir haben einen Gasherd gekauft.
+밥솥	밥솥 없이는 못 살아요.	Bapsot eopsineun mot sarayo.	Ohne Reiskocher kann ich nicht leben.
+유리병	유리병을 못 열겠어요.	Yuribyeongeul mot yeolgesseoyo.	Ich bekomme das Einmachglas nicht auf.
+보온병	보온병을 집에 두고 왔어요.	Boonbyeongeul jibe dugo wasseoyo.	Ich habe die Thermosflasche zu Hause vergessen.
+응급실	응급실에서 네 시간 기다렸어요.	Eunggeupsireseo ne sigan gidaryeosseoyo.	Wir warteten vier Stunden in der Notaufnahme.
+알레르기	봄에는 알레르기가 심해요.	Bomeneun allereugiga simhaeyo.	Im Frühling ist meine Allergie schlimmer.
+비만	아이들의 비만이 늘고 있어요.	Aideurui bimani neulgo isseoyo.	Übergewicht bei Kindern nimmt zu.
+식중독	여름에는 식중독이 많아요.	Yeoreumeneun sikjungdogi manayo.	Im Sommer droht oft eine Lebensmittelvergiftung.
+변비	사흘째 변비예요.	Saheuljjae byeonbiyeyo.	Ich habe seit drei Tagen Verstopfung.
+설사	설사가 날 때는 물을 많이 드세요.	Seolsaga nal ttaeneun mureul mani deuseyo.	Bei Durchfall viel trinken!
+폐렴	폐렴은 위험할 수 있어요.	Pyeryeomeun wiheomhal su isseoyo.	Eine Lungenentzündung ist gefährlich.
+치매	치매는 기억에 영향을 줘요.	Chimaeneun gieoge yeonghyangeul jwoyo.	Demenz betrifft das Gedächtnis.
+충치	사탕은 충치를 만들어요.	Satangeun chungchireul mandeureoyo.	Süßes verursacht Karies.
+틀니	틀니는 컵 안에 있어요.	Teullineun keop ane isseoyo.	Das Gebiss liegt im Glas.
+교정기	교정기를 이 년 했어요.	Gyojeonggireul i nyeon haesseoyo.	Ich hatte zwei Jahre eine Zahnspange.
+보청기	보청기 덕분에 잘 들려요.	Bocheonggi deokbune jal deullyeoyo.	Mit dem Hörgerät höre ich gut.
+콘택트렌즈	이 콘택트렌즈는 아파요.	I kontaekteurenjeuneun apayo.	Diese Kontaktlinse tut weh.
+수면제	차가 수면제보다 나아요.	Chaga sumyeonjeboda naayo.	Tee ist besser als eine Schlaftablette.
+전염되다	웃음은 전염돼요.	Useumeun jeonyeomdwaeyo.	Lachen ist ansteckend.
+간병	그는 집에서 간병을 받아요.	Geuneun jibeseo ganbyeongeul badayo.	Zu Hause bekommt er die Pflege.
+측면	안전은 중요한 측면이에요.	Anjeoneun jungyohan cheungmyeonieyo.	Die Sicherheit ist ein wichtiger Aspekt.
+맥락	단어는 맥락 속에서 배우세요.	Daneoneun maengnak sogeseo baeuseyo.	Lernen Sie Wörter im Zusammenhang.
+목적	인생에는 목적이 있어요.	Insaengeneun mokjeogi isseoyo.	Das Leben hat einen Zweck.
+수단	다른 수단이 없어요.	Dareun sudani eopseoyo.	Wir haben kein anderes Mittel.
+의도	그의 의도를 모르겠어요.	Geuui uidoreul moreugesseoyo.	Ich kenne seine Absicht nicht.
+과정	전체 과정을 설명할게요.	Jeonche gwajeongeul seolmyeonghalgeyo.	Ich erkläre den Vorgang.
+단계	그건 잠깐의 단계일 뿐이에요.	Geugeon jamkkanui dangyeil ppunieyo.	Das ist nur eine Phase.
+장애물	돈이 가장 큰 장애물이에요.	Doni gajang keun jangaemurieyo.	Geld ist das größte Hindernis.
+격차	격차를 줄여야 해요.	Gyeokchareul juryeoya haeyo.	Wir müssen die Kluft schließen.
+경향	이 경향은 계속될 거예요.	I gyeonghyangeun gyesokdoel geoyeyo.	Diese Tendenz wird anhalten.
+기반	튼튼한 기반이 필요해요.	Teunteunhan gibani piryohaeyo.	Wir brauchen eine solide Grundlage.
+규모	문제의 규모를 아무도 몰라요.	Munjeui gyumoreul amudo mollayo.	Niemand kennt das Ausmaß des Problems.
+가능성	다른 가능성은 없어요?	Dareun ganeungseongeun eopseoyo?	Gibt es eine andere Möglichkeit?
+필요성	저는 변화의 필요성을 봐요.	Jeoneun byeonhwaui piryoseongeul bwayo.	Veränderung ist eine Notwendigkeit.
+현실	현실은 영화와 달라요.	Hyeonsireun yeonghwawa dallayo.	Die Realität ist kein Film.
+혼란	회의는 혼란 속에 끝났어요.	Hoeuineun hollan soge kkeunnasseoyo.	Die Sitzung endete in Verwirrung.
+재앙	재앙을 피할 수 있었어요.	Jaeangeul pihal su isseosseoyo.	Wir sind dem Unheil entgangen.
+희생	성공에는 희생이 필요해요.	Seonggongeneun huisaengi piryohaeyo.	Erfolg verlangt manches Opfer.
+용서	그는 용서를 빌었어요.	Geuneun yongseoreul bireosseoyo.	Er bat um Vergebung.
+존엄성	그녀는 존엄성을 지키며 떠났어요.	Geunyeoneun joneomseongeul jikimyeo tteonasseoyo.	Sie ging mit Würde.
+태도	긍정적인 태도가 도움이 돼요.	Geungjeongjeogin taedoga doumi dwaeyo.	Eine positive Haltung hilft.
+첫인상	제 첫인상은 틀렸어요.	Je cheodinsangeun teullyeosseoyo.	Der erste Eindruck war falsch.
+화해	이제 화해를 할 때가 됐어요.	Ije hwahaereul hal ttaega dwaesseoyo.	Es ist Zeit für eine Versöhnung.
+의리	의리는 돈으로 못 사요.	Uirineun doneuro mot sayo.	Treue kann man nicht kaufen.
+배신	그녀는 배신을 용서하지 않았어요.	Geunyeoneun baesineul yongseohaji anasseoyo.	Sie verzieh den Verrat nie.
+험담	그건 험담일 뿐이에요.	Geugeon heomdamil ppunieyo.	Das ist nur Klatsch.
+짝사랑	짝사랑은 아파요.	Jjaksarangeun apayo.	Die unerwiderte Liebe tut weh.
+소속감	팀은 소속감을 줘요.	Timeun sosokgameul jwoyo.	Ein Team schafft ein Zugehörigkeitsgefühl.
+평판	거짓말이 그의 평판을 망쳤어요.	Geojinmari geuui pyeongpaneul mangchyeosseoyo.	Lügen ruinierten seinen Ruf.
+앙숙	주인공이 앙숙을 이겨요.	Juingongi angsugeul igyeoyo.	Der Held besiegt seinen Erzfeind.
+동정심	동정심은 필요 없어요.	Dongjeongsimeun piryo eopseoyo.	Ich brauche kein Mitleid.
+무관심	그의 무관심에 놀랐어요.	Geuui mugwansime nollasseoyo.	Seine Gleichgültigkeit überraschte mich.
+환대	이 마을은 환대로 유명해요.	I maeureun hwandaero yumyeonghaeyo.	Das Dorf ist für seine Gastfreundschaft bekannt.
+식은 죽 먹기	저한테는 식은 죽 먹기예요.	Jeohanteneun sigeun juk meokgiyeyo.	Für mich ist das ein Kinderspiel.
+시간을 죽이다	시간을 죽일 게 필요해요.	Siganeul jugil ge piryohaeyo.	Womit kann ich die Zeit totschlagen?
+눈 깜짝할 사이에	일 년이 눈 깜짝할 사이에 지났어요.	Il nyeoni nun kkamjjakhal saie jinasseoyo.	Das Jahr war im Handumdrehen vorbei.
+일석이조	자전거 출근은 일석이조예요.	Jajeongeo chulgeuneun ilseogijoyeyo.	Mit dem Rad schlage ich zwei Fliegen mit einer Klappe.
+빙산의 일각	우리는 빙산의 일각만 봐요.	Urineun bingsanui ilgangman bwayo.	Wir sehen nur die Spitze des Eisbergs.
+비밀을 누설하다	비밀을 누설하기는 쉬워요.	Bimireul nuseolhagineun swiwoyo.	Man kann sich leicht verplappern.
+하늘을 날 것 같다	하늘을 날 것 같아요!	Haneureul nal geot gatayo!	Ich bin überglücklich!
+막다른 길	협상이 막다른 길에 이르렀어요.	Hyeopsangi makdareun gire ireureosseoyo.	Die Gespräche stecken in einer Sackgasse.
+마지막 순간	마지막 순간에 계획이 바뀌었어요.	Majimak sungane gyehoegi bakkwieosseoyo.	Die letzte Minute hat alles geändert.
+황금 기회	황금 기회를 놓쳤어요.	Hwanggeum gihoereul notchyeosseoyo.	Ich habe eine Traumchance verpasst.
+희생양	저는 희생양이 아니에요.	Jeoneun huisaengyangi anieyo.	Ich bin nicht euer Sündenbock.
+악순환	악순환을 끊어야 해요.	Aksunhwaneul kkeuneoya haeyo.	Wir müssen den Teufelskreis durchbrechen.
+선의의 거짓말	누구나 가끔 선의의 거짓말을 해요.	Nuguna gakkeum seonuiui geojinmareul haeyo.	Jeder benutzt manchmal eine Notlüge.
+용두사미	정말 용두사미였어요.	Jeongmal yongdusamiyeosseoyo.	So viel Langeweile am Schluss!
+손수건	그는 손수건으로 눈물을 닦았어요.	Geuneun sonsugeoneuro nunmureul dakkasseoyo.	Er trocknete die Tränen mit einem Taschentuch.
+동전 지갑	동전 지갑이 비었어요.	Dongjeon jigabi bieosseoyo.	Mein Geldbeutel ist leer.
+열쇠고리	이 열쇠고리는 곰 모양이에요.	I yeolsoegorineun gom moyangieyo.	Mein Schlüsselanhänger ist ein kleiner Bär.
+라이터	라이터가 안 돼요.	Raiteoga an dwaeyo.	Das Feuerzeug funktioniert nicht.
+성냥	성냥이 하나 남았어요.	Seongnyangi hana namasseoyo.	Ich habe nur noch ein Streichholz.
+재떨이	재떨이 좀 주세요.	Jaetteori jom juseyo.	Einen Aschenbecher, bitte.
+담배	담배 있어요?	Dambae isseoyo?	Haben Sie eine Zigarette?
+돋보기	돋보기로 개미를 봤어요.	Dotbogiro gaemireul bwasseoyo.	Wir sahen die Ameise unter der Lupe.
+손목시계	아버지가 손목시계를 주셨어요.	Abeojiga sonmoksigyereul jusyeosseoyo.	Papa schenkte mir eine Armbanduhr.
+팔찌	팔찌가 끊어졌어요.	Paljjiga kkeuneojyeosseoyo.	Mein Armband ist gerissen.
+브로치	브로치를 코트에 달았어요.	Beurochireul koteue darasseoyo.	Sie trägt eine Brosche am Mantel.
+옷핀	옷핀으로 고정했어요.	Otpineuro gojeonghaesseoyo.	Ich habe es mit einer Sicherheitsnadel befestigt.
+지팡이	그는 지팡이를 잊었어요.	Geuneun jipangireul ijeosseoyo.	Er hat seinen Spazierstock vergessen.
+안대	비행기에서 안대를 받았어요.	Bihaenggieseo andaereul badasseoyo.	Im Flugzeug bekam ich eine Schlafmaske.
+귀마개	귀마개 없이는 못 자요.	Gwimagae eopsineun mot jayo.	Ohne Ohrstöpsel kann ich nicht schlafen.
+확성기	확성기가 너무 시끄러워요.	Hwakseonggiga neomu sikkeureowoyo.	Das Megafon ist zu laut.
+스프레이	스프레이가 비었어요.	Seupeureiga bieosseoyo.	Die Sprühdose ist leer.
+연장선	연장선이 너무 짧아요.	Yeonjangseoni neomu jjalbayo.	Das Verlängerungskabel ist zu kurz.
+온도 조절기	온도 조절기가 고장 났어요.	Ondo jojeolgiga gojang nasseoyo.	Der Thermostat ist kaputt.
+연기 감지기	방마다 연기 감지기가 있어요.	Bangmada yeongi gamjigiga isseoyo.	Jedes Zimmer hat einen Rauchmelder.
+색연필	색연필이 부러졌어요.	Saengnyeonpiri bureojyeosseoyo.	Der Buntstift ist abgebrochen.
+연필깎이	연필깎이를 못 찾겠어요.	Yeonpilkkakkireul mot chatgesseoyo.	Ich finde den Bleistiftspitzer nicht.
+형광펜	노란 형광펜이 다 됐어요.	Noran hyeonggwangpeni da dwaesseoyo.	Mein gelber Textmarker ist leer.
+필통	필통을 집에 두고 왔어요.	Piltongeul jibe dugo wasseoyo.	Ich habe mein Federmäppchen zu Hause vergessen.
+분필	손에 분필이 묻었어요.	Sone bunpiri mudeosseoyo.	Du hast Kreide an den Händen.
+칠판	칠판이 잘 안 보여요.	Chilpani jal an boyeoyo.	Ich kann die Tafel nicht sehen.
+수첩	수첩을 새로 사야 해요.	Sucheobeul saero saya haeyo.	Ich brauche ein neues Notizbuch.
+일기	제 일기를 읽지 마세요!	Je ilgireul ikji maseyo!	Lies nicht mein Tagebuch!
+포스트잇	포스트잇에 번호를 적어 주세요.	Poseuteuise beonhoreul jeogeo juseyo.	Schreib die Nummer auf einen Klebezettel.
+출석	선생님이 출석을 불러요.	Seonsaengnimi chulseogeul bulleoyo.	Der Lehrer prüft die Anwesenheit.
+성적표	성적표가 별로예요.	Seongjeokpyoga byeolloyeyo.	Mein Zeugnis ist nicht gut.
+퇴학	퇴학은 드물어요.	Toehageun deumureoyo.	Ein Schulverweis ist selten.
+견학	견학이 정말 재미있었어요.	Gyeonhagi jeongmal jaemiisseosseoyo.	Der Schulausflug war toll.
+동아리	동아리는 목요일에 모여요.	Dongarineun mogyoire moyeoyo.	Die Schul-AG trifft sich donnerstags.
+승합차	하얀 승합차가 밖에 있어요.	Hayan seunghapchaga bakke isseoyo.	Draußen steht ein weißer Lieferwagen.
+스쿠터	스쿠터를 도둑맞았어요.	Seukuteoreul dodungmajasseoyo.	Mein Motorroller wurde gestohlen.
+전기차	전기차를 충전해야 해요.	Jeongichareul chungjeonhaeya haeyo.	Ich muss mein Elektroauto laden.
+스포츠카	스포츠카는 보험료가 비싸요.	Seupocheukaneun boheomnyoga bissayo.	Ein Sportwagen ist teuer.
+캠핑카	캠핑카에서 자요.	Kaempingkaeseo jayo.	Wir schlafen im Wohnmobil.
+오픈카	오픈카를 빌렸어요.	Opeunkareul billyeosseoyo.	Ich habe ein Cabrio gemietet.
+세발자전거	제 첫 세발자전거는 빨간색이었어요.	Je cheot sebaljajeongeoneun ppalgansaegieosseoyo.	Mein erstes Dreirad war rot.
+전조등	전조등이 너무 밝아요.	Jeonjodeungi neomu balgayo.	Der Scheinwerfer ist zu hell.
+백미러	백미러가 깨졌어요.	Baengmireoga kkaejyeosseoyo.	Der Rückspiegel ist kaputt.
+경적	경적이 고장 났어요.	Gyeongjeogi gojang nasseoyo.	Die Hupe funktioniert nicht.
+와이퍼	새 와이퍼가 필요해요.	Sae waipeoga piryohaeyo.	Ich brauche einen neuen Scheibenwischer.
+번호판	번호판이 없는 차였어요.	Beonhopani eomneun chayeosseoyo.	Das Auto hatte kein Nummernschild.
+페달	페달을 밟으세요!	Pedareul balbeuseyo!	Tritt aufs Pedal!
+안장	안장을 낮춰 주세요.	Anjangeul natchwo juseyo.	Stell den Sattel tiefer.
+체증	아침마다 체증이 있어요.	Achimmada chejeungi isseoyo.	Jeden Morgen ist hier Stau.
+우회로	우회로 때문에 삼십 분 늦었어요.	Uhoero ttaemune samsip bun neujeosseoyo.	Die Umleitung kostete uns eine halbe Stunde.
+고장	고장으로 두 시간을 잃었어요.	Gojangeuro du siganeul ireosseoyo.	Die Panne kostete uns zwei Stunden.
+바다표범	바다표범은 생선을 먹어요.	Badapyobeomeun saengseoneul meogeoyo.	Die Robbe frisst Fisch.
+불가사리	불가사리는 팔이 다섯 개예요.	Bulgasarineun pari daseot gaeyeyo.	Ein Seestern hat fünf Arme.
+해초	해초가 발에 붙었어요.	Haechoga bare buteosseoyo.	Eine Alge klebt an meinem Fuß.
+소나기	소나기가 올 거예요.	Sonagiga ol geoyeyo.	Es kommt ein Regenschauer.
+돌풍	돌풍이 문을 닫았어요.	Dolpungi muneul dadasseoyo.	Eine Böe schlug die Tür zu.
+폭염	폭염에는 물을 많이 드세요.	Pogyeomeneun mureul mani deuseyo.	Trinken Sie viel bei einer Hitzewelle.
+한파	한파로 수도관이 얼었어요.	Hanparo sudogwani eoreosseoyo.	In der Kältewelle froren die Rohre ein.
+일기예보	일기예보가 틀렸어요.	Ilgiyeboga teullyeosseoyo.	Der Wetterbericht war falsch.
+영하	기온이 영하로 떨어졌어요.	Gioni yeongharo tteoreojyeosseoyo.	Die Temperatur fiel unter null.
+고드름	고드름이 떨어질 수 있어요.	Godeureumi tteoreojil su isseoyo.	Der Eiszapfen kann herunterfallen.
+웅덩이	웅덩이를 밟았어요.	Ungdeongireul balbasseoyo.	Ich bin in eine Pfütze getreten.
+준비운동	준비운동은 십 분이면 돼요.	Junbiundongeun sip bunimyeon dwaeyo.	Das Aufwärmen dauert zehn Minuten.
+팔굽혀펴기	저는 팔굽혀펴기를 하나도 못 해요.	Jeoneun palguphyeopyeogireul hanado mot haeyo.	Ich schaffe keinen Liegestütz.
+윗몸 일으키기	윗몸 일으키기는 힘들어요.	Winmom ireukigineun himdeureoyo.	Ein Sit-up ist anstrengend.
+아령	아령을 천천히 드세요.	Aryeongeul cheoncheonhi deuseyo.	Heb die Hantel langsam.
+근력 운동	근력 운동은 뼈에도 좋아요.	Geullyeok undongeun ppyeoedo joayo.	Krafttraining stärkt die Knochen.
+지구력	수영은 지구력을 길러요.	Suyeongeun jiguryeogeul gilleoyo.	Schwimmen fördert die Ausdauer.
+체지방	체지방을 재 봤어요.	Chejibangeul jae bwasseoyo.	Wir haben mein Körperfett gemessen.
+영양소	영양소마다 역할이 있어요.	Yeongyangsomada yeokhari isseoyo.	Jeder Nährstoff hat eine Aufgabe.
+탄수화물	녹말도 탄수화물이에요.	Nongmaldo tansuhwamurieyo.	Auch Stärke ist ein Kohlenhydrat.
+섬유질	섬유질을 더 드세요.	Seomyujireul deo deuseyo.	Essen Sie mehr Ballaststoffe.
+혈당	매일 혈당을 재요.	Maeil hyeoldangeul jaeyo.	Ich messe täglich meinen Blutzucker.
+면역력	잠은 면역력을 높여요.	Jameun myeonyeongnyeogeul nopyeoyo.	Schlaf hilft der Abwehrkraft.
+과로	과로는 위험해요.	Gwaroneun wiheomhaeyo.	Überarbeitung ist gefährlich.
+숙면	그는 숙면 중이에요.	Geuneun sungmyeon jungieyo.	Er ist im Tiefschlaf.
+진주	이 진주는 진짜예요.	I jinjuneun jinjjayeyo.	Diese Perle ist echt.
+루비	왕관에 루비가 박혀 있어요.	Wanggwane rubiga bakhyeo isseoyo.	In der Krone ist ein Rubin.
+에메랄드	그녀는 에메랄드 반지를 꼈어요.	Geunyeoneun emeraldeu banjireul kkyeosseoyo.	Sie trägt einen Ring mit einem Smaragd.
+사파이어	그는 그녀에게 사파이어를 줬어요.	Geuneun geunyeoege sapaieoreul jwosseoyo.	Er schenkte ihr einen Saphir.
+옥	이 잔은 옥으로 만들었어요.	I janeun ogeuro mandeureosseoyo.	Diese Schale ist aus Jade.
+보석함	보석함이 비어 있었어요.	Boseokhami bieo isseosseoyo.	Das Schmuckkästchen war leer.
+청록색	청록색 드레스를 입었어요.	Cheongnoksaek deureseureul ibeosseoyo.	Ihr Kleid ist türkis.
+베이지색	벽은 베이지색이에요.	Byeogeun beijisaegieyo.	Die Wand ist beige.
+남색	그의 양복은 남색이에요.	Geuui yangbogeun namsaegieyo.	Sein Anzug ist dunkelblau.
+연보라색	방이 연보라색이에요.	Bangi yeonborasaegieyo.	Das Zimmer ist lila.
+체크무늬	이 식탁보는 체크무늬예요.	I siktakboneun chekeumunuiyeyo.	Die Tischdecke ist kariert.
+물방울무늬	물방울무늬 넥타이를 맸어요.	Mulbangulmunui nektaireul maesseoyo.	Seine Krawatte ist gepunktet.
+바래다	포스터가 바랬어요.	Poseuteoga baraesseoyo.	Das Plakat ist verblichen.
+장군	그의 할아버지는 장군이었어요.	Geuui harabeojineun janggunieosseoyo.	Sein Großvater war ein General.
+미사일	미사일을 발사했어요.	Misaireul balsahaesseoyo.	Sie haben eine Rakete abgefeuert.
+탱크	박물관에 옛날 탱크가 있어요.	Bangmulgwane yennal taengkeuga isseoyo.	Im Museum steht ein alter Panzer.
+총알	의사가 총알을 꺼냈어요.	Uisaga chongareul kkeonaesseoyo.	Der Arzt entfernte die Kugel.
+대포	성에 낡은 대포가 있어요.	Seonge nalgeun daepoga isseoyo.	In der Burg steht eine alte Kanone.
+갑옷	갑옷은 아주 무거워요.	Gaboseun aju mugeowoyo.	Die Rüstung ist sehr schwer.
+창	창이 뾰족해요.	Changi ppyojokhaeyo.	Der Speer ist spitz.
+활	활은 나무로 만들었어요.	Hwareun namuro mandeureosseoyo.	Der Bogen ist aus Holz.
+화살	화살이 과녁에 맞았어요.	Hwasari gwanyeoge majasseoyo.	Der Pfeil traf das Ziel.
+해군	해군이 배 두 척을 보냈어요.	Haeguni bae du cheogeul bonaesseoyo.	Die Marine schickte zwei Schiffe.
+공군	공군이 구조를 도왔어요.	Gongguni gujoreul dowasseoyo.	Die Luftwaffe half bei der Rettung.
+낙하산	낙하산을 메고 뛰어내렸어요.	Nakhasaneul mego ttwieonaeryeosseoyo.	Er sprang mit dem Fallschirm.
+소총	소총은 장전되어 있어요.	Sochongeun jangjeondoeeo isseoyo.	Das Gewehr ist geladen.
+순찰	순찰 중에 아이를 찾았어요.	Sunchal junge aireul chajasseoyo.	Die Streife fand das Kind.
+참전 용사	할아버지는 참전 용사예요.	Harabeojineun chamjeon yongsayeyo.	Opa ist ein Veteran.
+민간인	그는 군인이 아니라 민간인이에요.	Geuneun gunini anira minganinieyo.	Er ist ein Zivilist, kein Soldat.
+매복	그건 매복이었어요!	Geugeon maebogieosseoyo!	Es war ein Hinterhalt!
+포위	도시는 포위를 견뎠어요.	Dosineun powireul gyeondyeosseoyo.	Die Stadt überstand die Belagerung.
+후퇴하다	군대는 지금 후퇴할 수 없어요.	Gundaeneun jigeum hutoehal su eopseoyo.	Das Heer kann sich jetzt nicht zurückziehen.
+징병제	징병제는 끝났어요.	Jingbyeongjeneun kkeunnasseoyo.	Die Wehrpflicht ist vorbei.
+전투기	전투기 소리는 엄청나요.	Jeontugi sorineun eomcheongnayo.	Der Kampfjet ist sehr laut.
+군함	군함이 가라앉았어요.	Gunhami garaanjasseoyo.	Das Kriegsschiff ist gesunken.
+전우	그는 오랜 전우예요.	Geuneun oraen jeonuyeyo.	Er ist ein alter Kamerad.
+마법사	마법사가 문을 열었어요.	Mabeopsaga muneul yeoreosseoyo.	Der Zauberer öffnete die Tür.
+마법 지팡이	저는 마법 지팡이가 없어요.	Jeoneun mabeop jipangiga eopseoyo.	Ich habe keinen Zauberstab.
+물약	물약은 초록색이에요.	Mullyageun choroksaegieyo.	Der Zaubertrank ist grün.
+좀비	오늘 좀비 같아요.	Oneul jombi gatayo.	Ich fühle mich wie ein Zombie.
+늑대인간	그는 늑대인간으로 분장했어요.	Geuneun neukdaeinganeuro bunjanghaesseoyo.	Er verkleidete sich als Werwolf.
+유니콘	딸은 유니콘을 좋아해요.	Ttareun yunikoneul joahaeyo.	Meine Tochter liebt das Einhorn.
+불사조	불사조는 신화 속 새예요.	Bulsajoneun sinhwa sok saeyeyo.	Der Phönix ist ein Vogel aus alten Sagen.
+미로	이 시장은 미로 같아요.	I sijangeun miro gatayo.	Dieser Markt ist ein Labyrinth.
+불멸	불멸은 저주일 수도 있어요.	Bulmyeoreun jeojuil sudo isseoyo.	Unsterblichkeit kann ein Fluch sein.
+예언	그는 예언을 안 믿었어요.	Geuneun yeeoneul an mideosseoyo.	Er glaubte der Prophezeiung nicht.
+저승	개가 저승을 지켜요.	Gaega jeoseungeul jikyeoyo.	Ein Hund bewacht die Unterwelt.
+환생	영화는 환생에 관한 거예요.	Yeonghwaneun hwansaenge gwanhan geoyeyo.	Im Film geht es um Wiedergeburt.
+엘프	엘프는 숲에 살아요.	Elpeuneun supe sarayo.	Der Elf lebt im Wald.
+귀신의 집	놀이공원에 귀신의 집이 있어요.	Norigongwone gwisinui jibi isseoyo.	Im Park gibt es ein Spukhaus.
+타임머신	타임머신으로 과거에 갔어요.	Taimmeosineuro gwageoe gasseoyo.	Die Zeitmaschine brachte ihn in die Vergangenheit.
+평행 우주	평행 우주의 나는 부자예요.	Pyeonghaeng ujuui naneun bujayeyo.	In einem Paralleluniversum bin ich reich.
+수호신	수호신에게 빌었어요.	Suhosinege bireosseoyo.	Sie beteten zum Schutzgeist.
+마녀사냥	마녀사냥으로 많은 사람이 죽었어요.	Manyeosanyangeuro maneun sarami jugeosseoyo.	Viele starben in der Hexenjagd.
+재즈	이 바에서는 재즈를 연주해요.	I baeseoneun jaejeureul yeonjuhaeyo.	In dieser Bar spielt man Jazz.
+힙합	그녀는 힙합에 맞춰 춤춰요.	Geunyeoneun hiphabe matchwo chumchwoyo.	Sie tanzt zu Hip-Hop.
+클래식 음악	클래식 음악은 지루하지 않아요.	Keullaesik eumageun jiruhaji anayo.	Die klassische Musik ist nicht langweilig.
+오페라	이 오페라는 세 시간이에요.	I operaneun se siganieyo.	Die Oper dauert drei Stunden.
+민요	이건 오래된 민요예요.	Igeon oraedoen minyoyeyo.	Das ist ein altes Volkslied.
+국가	국가가 나오면 모두 일어나요.	Gukgaga naomyeon modu ireonayo.	Bei der Nationalhymne stehen alle auf.
+이중창	이중창이 아름다웠어요.	Ijungchangi areumdawosseoyo.	Das Duett war wunderschön.
+앙코르	그녀는 앙코르로 한 곡을 불렀어요.	Geunyeoneun angkoreuro han gogeul bulleosseoyo.	Als Zugabe sang sie ein Lied.
+하프	그녀는 하프를 연주해요.	Geunyeoneun hapeureul yeonjuhaeyo.	Sie spielt Harfe.
+색소폰	색소폰을 새로 샀어요.	Saeksoponeul saero sasseoyo.	Ich habe ein Saxofon gekauft.
+아코디언	아코디언은 무거워요.	Akodieoneun mugeowoyo.	Das Akkordeon ist schwer.
+하모니카	하모니카 불 줄 알아요?	Hamonika bul jul arayo?	Kannst du Mundharmonika spielen?
+리코더	리코더는 쉬워요.	Rikodeoneun swiwoyo.	Die Blockflöte ist leicht.
+오르간	그는 오르간 연주자예요.	Geuneun oreugan yeonjujayeyo.	Er spielt Orgel.
+옥타브	한 옥타브에는 여덟 음이 있어요.	Han oktabeueneun yeodeol eumi isseoyo.	Eine Oktave hat acht Töne.
+재생 목록	이 재생 목록 정말 좋아요.	I jaesaeng mongnok jeongmal joayo.	Ich liebe diese Playlist.
+공연장	새 공연장이 문을 열었어요.	Sae gongyeonjangi muneul yeoreosseoyo.	Ein neuer Konzertsaal wurde eröffnet.
+발레	발레 공연을 보러 갔어요.	Balle gongyeoneul boreo gasseoyo.	Wir haben uns ein Ballett angesehen.
+탱고	둘이 탱고를 췄어요.	Duri taenggoreul chwosseoyo.	Sie tanzten einen Tango.
+왈츠	왈츠는 세 박자예요.	Walcheuneun se bakjayeyo.	Ein Walzer hat drei Schläge.
+안무	안무가 정말 멋져요.	Anmuga jeongmal meotjyeoyo.	Die Choreografie ist toll.
+공상 과학	이건 공상 과학 소설이 아니에요.	Igeon gongsang gwahak soseori anieyo.	Das ist keine Science-Fiction.
+애니메이션	제가 제일 좋아하는 애니메이션이에요.	Jega jeil joahaneun aenimeisyeonieyo.	Das ist mein liebster Zeichentrickfilm.
+로맨틱 코미디	또 로맨틱 코미디예요!	Tto romaentik komidiyeyo!	Schon wieder eine Liebeskomödie!
+스릴러	그는 해마다 스릴러를 하나 써요.	Geuneun haemada seurilleoreul hana sseoyo.	Er schreibt jedes Jahr einen Thriller.
+서부 영화	이건 고전 서부 영화예요.	Igeon gojeon seobu yeonghwayeyo.	Das ist ein klassischer Western.
+반전	대단한 반전이네요!	Daedanhan banjeonineyo!	Was für eine Wendung!
+행복한 결말	이야기에 행복한 결말이 없어요.	Iyagie haengbokhan gyeolmari eopseoyo.	Die Geschichte hat kein Happy End.
+연속극	제 인생이 연속극 같아요.	Je insaengi yeonsokgeuk gatayo.	Mein Leben ist eine Seifenoper.
+예능 프로그램	이 예능 프로그램은 웃겨요.	I yeneung peurogeuraemeun utgyeoyo.	Diese Unterhaltungsshow ist lustig.
+퀴즈 프로그램	퀴즈 프로그램에 나가고 싶어요.	Kwijeu peurogeuraeme nagago sipeoyo.	Ich will in eine Quizshow.
+회	마지막 회를 놓쳤어요.	Majimak hoereul notchyeosseoyo.	Ich habe die letzte Folge verpasst.
+더빙	더빙보다 자막이 좋아요.	Deobingboda jamagi joayo.	Untertitel sind besser als eine Synchronisation.
+성우	그는 성우가 되고 싶어 해요.	Geuneun seonguga doego sipeo haeyo.	Er möchte Synchronsprecher werden.
+엑스트라	엑스트라는 말을 안 해요.	Ekseuteuraneun mareul an haeyo.	Der Statist sagt nichts.
+스턴트맨	스턴트맨은 위험한 일을 해요.	Seuteonteumaeneun wiheomhan ireul haeyo.	Der Stuntman hat einen gefährlichen Beruf.
+시사회	시사회 표를 얻었어요.	Sisahoe pyoreul eodeosseoyo.	Ich habe Karten für die Filmpremiere.
+레드카펫	레드카펫이 준비됐어요.	Redeukapesi junbidwaesseoyo.	Der rote Teppich ist bereit.
+광고 시간	광고 시간이 너무 길어요.	Gwanggo sigani neomu gireoyo.	Die Werbepause ist zu lang.
+쓸다	누가 부엌을 쓸 거예요?	Nuga bueokeul sseul geoyeyo?	Wer will die Küche fegen?
+헹구다	머리를 잘 헹궈야 해요.	Meorireul jal henggwoya haeyo.	Du musst die Haare gut abspülen.
+담그다	셔츠를 물에 담글 거예요.	Syeocheureul mure damgeul geoyeyo.	Ich will das Hemd einweichen.
+문질러 닦다	바닥을 문질러 닦아야 했어요.	Badageul munjilleo dakkaya haesseoyo.	Ich musste den Boden schrubben.
+광을 내다	바닥에 광을 내야 해요.	Badage gwangeul naeya haeyo.	Wir müssen den Boden polieren.
+플러그를 꽂다	램프 플러그를 꽂는 걸 잊었어요.	Raempeu peulleogeureul kkonneun geol ijeosseoyo.	Ich wollte die Lampe einstecken, aber ich vergaß es.
+플러그를 뽑다	밤에는 텔레비전 플러그를 뽑으세요.	Bameneun tellebijeon peulleogeureul ppobeuseyo.	Nachts sollte man beim Fernseher den Stecker ziehen.
+정돈하다	사무실을 정돈할 거예요.	Samusireul jeongdonhal geoyeyo.	Wir wollen das Büro in Ordnung bringen.
+뜯다	아이들이 선물을 뜯고 싶어 해요.	Aideuri seonmureul tteutgo sipeo haeyo.	Die Kinder wollen die Geschenke auspacken.
+단추를 채우다	그는 셔츠 단추를 채울 줄 알아요.	Geuneun syeocheu danchureul chaeul jul arayo.	Er kann sein Hemd zuknöpfen.
+넘치다	강이 넘칠 것 같아요.	Gangi neomchil geot gatayo.	Der Fluss könnte überlaufen.
+쏟다	아이들은 물을 자주 쏟아요.	Aideureun mureul jaju ssodayo.	Kinder verschütten oft Wasser.
+조이다	벨트를 조여야겠어요.	Belteureul joyeoyagesseoyo.	Ich muss den Gürtel festziehen.
+느슨하게 하다	나사를 느슨하게 하세요.	Nasareul neuseunhage haseyo.	Man muss die Schraube lockern.
+다시 채우다	잔을 다시 채워 드릴까요?	Janeul dasi chaewo deurilkkayo?	Darf ich Ihr Glas nachfüllen?
+환기하다	부엌을 환기하는 게 좋아요.	Bueokeul hwangihaneun ge joayo.	Man sollte die Küche lüften.
+내놓다	쓰레기 내놓는 걸 잊었어요.	Sseuregi naenonneun geol ijeosseoyo.	Ich wollte den Müll rausbringen, aber ich vergaß es.
+눈을 깜빡이다	빛 때문에 눈을 깜빡여요.	Bit ttaemune nuneul kkamppagyeoyo.	Das Licht lässt mich blinzeln.
+윙크하다	그가 윙크하는 걸 봤어요.	Geuga wingkeuhaneun geol bwasseoyo.	Ich sah ihn zwinkern.
+눈살을 찌푸리다	왜 항상 눈살을 찌푸려요?	Wae hangsang nunsareul jjipuryeoyo?	Warum musst du immer die Stirn runzeln?
+어깨를 으쓱하다	어깨를 으쓱하지 마세요.	Eokkaereul eusseukhaji maseyo.	Bitte nicht mit den Schultern zucken.
+떨리다	젖은 개의 몸이 떨리기 시작했어요.	Jeojeun gaeui momi tteolligi sijakhaesseoyo.	Der nasse Hund begann zu frösteln.
+얼굴을 붉히다	그녀가 얼굴을 붉히는 걸 봤어요.	Geunyeoga eolgureul bukhineun geol bwasseoyo.	Ich sah sie erröten.
+기절하다	그는 피를 보면 기절할 수 있어요.	Geuneun pireul bomyeon gijeolhal su isseoyo.	Bei Blut kann er ohnmächtig werden.
+빤히 보다	사람을 빤히 보는 건 무례해요.	Sarameul ppanhi boneun geon muryehaeyo.	Leute anstarren ist unhöflich.
+흘끗 보다	그냥 흘끗 보고 싶어요.	Geunyang heulkkeut bogo sipeoyo.	Ich will nur kurz einen Blick werfen.
+훔쳐보다	그는 훔쳐보고 싶어 했어요.	Geuneun humchyeobogo sipeo haesseoyo.	Er wollte nur heimlich gucken.
+다리를 절다	그는 상처 때문에 다리를 절어요.	Geuneun sangcheo ttaemune darireul jeoreoyo.	Die Wunde lässt ihn hinken.
+웅크리다	할아버지는 웅크리지 못하세요.	Harabeojineun ungkeuriji mothaseyo.	Opa kann nicht mehr am Boden hocken.
+뺨을 때리다	아이의 뺨을 때리면 안 돼요.	Aiui ppyameul ttaerimyeon an dwaeyo.	Man darf kein Kind ohrfeigen.
+주먹으로 치다	아무도 주먹으로 치면 안 돼요.	Amudo jumeogeuro chimyeon an dwaeyo.	Man darf niemanden mit der Faust schlagen.
+뱉다	여기에 침을 뱉어도 돼요.	Yeogie chimeul baeteodo dwaeyo.	Sie können hier spucken.
+눈을 가늘게 뜨다	눈을 가늘게 떠야 보여요.	Nuneul ganeulge tteoya boyeoyo.	Zum Lesen muss er die Augen zusammenkneifen.
+서로	그들은 서로 잘 알아요.	Geudeureun seoro jal arayo.	Sie kennen einander gut.
+스스로	스스로를 믿어야 해요.	Seuseuroreul mideoya haeyo.	Man muss an sich selbst glauben.
+누구든지	누구든지 돈을 내야 해요.	Nugudeunji doneul naeya haeyo.	Wer auch immer es ist, er muss zahlen.
+무엇이든	그는 무엇이든 먹어요.	Geuneun mueosideun meogeoyo.	Was auch immer da ist, er isst es.
+어디든지	당신이 가는 곳은 어디든지 가요.	Dangsini ganeun goseun eodideunji gayo.	Wo auch immer du bist, ich komme mit.
+누군가	누군가 제 우산을 가져갔어요.	Nugunga je usaneul gajyeogasseoyo.	Jemand hat meinen Schirm genommen.
+아무것도	그는 아무것도 말하지 않았어요.	Geuneun amugeotdo malhaji anasseoyo.	Er hat nichts gesagt.
+둘 다	둘 다 맞아요.	Dul da majayo.	Beide haben recht.
+둘 중 하나	둘 중 하나만 있으면 돼요.	Dul jung hanaman isseumyeon dwaeyo.	Einer von beiden reicht.
+몇몇	거기에 친구가 몇몇 있어요.	Geogie chinguga myeonmyeot isseoyo.	Ich habe dort mehrere Freunde.
+두어	달걀 두어 개가 필요해요.	Dalgyal dueo gaega piryohaeyo.	Wir brauchen ein paar Eier.
+수십	저는 책이 수십 권 있어요.	Jeoneun chaegi susip gwon isseoyo.	Ich habe Dutzende Bücher.
+충분히	음식이 충분히 많아요.	Eumsigi chungbunhi manayo.	Es gibt reichlich Essen.
+후자	저는 후자를 고를게요.	Jeoneun hujareul goreulgeyo.	Ich wähle Letzteres.
+차례차례	문제가 차례차례 생겼어요.	Munjega charyecharye saenggyeosseoyo.	Die Probleme kamen, eines nach dem anderen.
+다른 사람	그는 항상 다른 사람을 생각해요.	Geuneun hangsang dareun sarameul saenggakhaeyo.	Er denkt immer an andere Leute.
+듣자 하니	듣자 하니 가게가 문을 닫았대요.	Deutja hani gagega muneul dadatdaeyo.	Anscheinend ist der Laden zu.
+대략	대략 두 시간 걸려요.	Daeryak du sigan geollyeoyo.	Es dauert ungefähr zwei Stunden.
+단지	그건 단지 소문이에요.	Geugeon danji somunieyo.	Es ist lediglich ein Gerücht.
+끊임없이	전화가 끊임없이 울려요.	Jeonhwaga kkeunimeopsi ullyeoyo.	Das Telefon klingelt ständig.
+이따금	이따금 그를 만나요.	Ittageum geureul mannayo.	Ich sehe ihn gelegentlich.
+각각	두 가지는 각각 십 유로와 이십 유로예요.	Du gajineun gakgak sip yurowa isip yuroyeyo.	A und B kosten jeweils zehn und zwanzig Euro.
+마찬가지로	저도 마찬가지로 생각해요.	Jeodo machangajiro saenggakhaeyo.	Ich denke ebenso.
+철저히	경찰이 철저히 조사했어요.	Gyeongchari cheoljeohi josahaesseoyo.	Die Polizei hat alles gründlich geprüft.
+살며시	아기를 살며시 안았어요.	Agireul salmyeosi anasseoyo.	Sie hielt das Baby sanft im Arm.
+단호히	저는 단호히 그걸 믿어요.	Jeoneun danhohi geugeol mideoyo.	Ich glaube entschieden daran.
+간략히	우리는 간략히 이야기했어요.	Urineun gallyakhi iyagihaesseoyo.	Wir haben, kurz gesagt, wenig geredet.
+자동으로	자동으로 저장돼요.	Jadongeuro jeojangdwaeyo.	Es wird automatisch gespeichert.
+무작위로	이름을 무작위로 뽑았어요.	Ireumeul mujagwiro ppobasseoyo.	Die Namen werden zufällig gewählt.
+단계별로	단계별로 가요.	Dangyebyeollo gayo.	Wir gehen Schritt für Schritt vor.
+얼굴을 맞대고	얼굴을 맞대고 앉았어요.	Eolgureul matdaego anjasseoyo.	Sie saßen von Angesicht zu Angesicht.
+나란히	둘은 나란히 있어요.	Dureun naranhi isseoyo.	Sie sind nebeneinander.
+왔다 갔다	배가 왔다 갔다 해요.	Baega watda gatda haeyo.	Das Boot fährt hin und her.
+이제부터	이제부터 조심하세요.	Ijebuteo josimhaseyo.	Sei von jetzt an vorsichtig.
+지금까지	지금까지 세 명이 왔어요.	Jigeumkkaji se myeongi wasseoyo.	Bisher sind drei Leute gekommen.
+기껏해야	기껏해야 삼 등일 거예요.	Gikkeothaeya sam deungil geoyeyo.	Er wird bestenfalls Dritter.
+평균적으로	평균적으로 여자가 더 오래 살아요.	Pyeonggyunjeogeuro yeojaga deo orae sarayo.	Frauen leben im Durchschnitt länger.
+공공연히	우리는 공공연히 이야기했어요.	Urineun gonggongyeonhi iyagihaesseoyo.	Wir haben, offen gesagt, geredet.
+헤이즐넛	다람쥐가 헤이즐넛을 숨겼어요.	Daramjwiga heijeulleoseul sumgyeosseoyo.	Das Eichhörnchen versteckt eine Haselnuss.
+캐슈너트	캐슈너트는 브라질에서 왔어요.	Kaesyuneoteuneun beurajireseo wasseoyo.	Die Cashewnuss kommt aus Brasilien.
+피스타치오	이 피스타치오는 안 열려요.	I piseutachioneun an yeollyeoyo.	Diese Pistazie geht nicht auf.
+건포도	건포도는 말린 포도예요.	Geonpodoneun mallin podoyeyo.	Eine Rosine ist eine trockene Traube.
+살구	살구를 먹었어요.	Salgureul meogeosseoyo.	Ich habe eine Aprikose gegessen.
+라즈베리	이 라즈베리는 셔요.	I rajeuberineun syeoyo.	Diese Himbeere ist sauer.
+자몽	자몽은 써요.	Jamongeun sseoyo.	Die Grapefruit ist bitter.
+라임	라임은 초록색이에요.	Raimeun choroksaegieyo.	Die Limette ist grün.
+석류	익은 석류를 샀어요.	Igeun seongnyureul sasseoyo.	Ich habe einen reifen Granatapfel gekauft.
+감	감을 먹었어요.	Gameul meogeosseoyo.	Ich habe eine Kaki gegessen.
+파파야	저는 파파야가 좋아요.	Jeoneun papayaga joayo.	Mir schmeckt die Papaya.
+대추야자	커피와 함께 대추야자를 먹어요.	Keopiwa hamkke daechuyajareul meogeoyo.	Nimm eine Dattel zum Kaffee.
+크랜베리	크랜베리 주스를 마셔요.	Keuraenberi juseureul masyeoyo.	Der Saft ist rot: Da ist Preiselbeere drin.
+애호박	애호박을 구웠어요.	Aehobageul guwosseoyo.	Wir haben eine Zucchini gegrillt.
+아스파라거스	접시에 아스파라거스가 남았어요.	Jeopsie aseuparageoseuga namasseoyo.	Auf dem Teller liegt noch der Spargel.
+셀러리	국에 셀러리를 넣으세요.	Guge selleorireul neoeuseyo.	In der Suppe ist Sellerie.
+대파	대파가 익었어요.	Daepaga igeosseoyo.	Der Lauch ist gar.
+순무	토끼가 순무를 먹었어요.	Tokkiga sunmureul meogeosseoyo.	Das Kaninchen frisst eine Rübe.
+비트	비트 샐러드를 만들었어요.	Biteu saelleodeureul mandeureosseoyo.	Ich habe Salat gemacht: Die Rote Bete ist frisch.
+콩나물	콩나물은 싸고 맛있어요.	Kongnamureun ssago masisseoyo.	Die Sojasprossen sind billig.
+병아리콩	병아리콩은 둥글어요.	Byeongarikongeun dunggeureoyo.	Eine Kichererbse ist rund.
+완두콩	완두콩이 떨어졌어요.	Wandukongi tteoreojyeosseoyo.	Eine Erbse ist heruntergefallen.
+대두	대두는 아시아에서 왔어요.	Daeduneun asiaeseo wasseoyo.	Die Sojabohne kommt aus Asien.
+연근	연근을 튀겨 먹어요.	Yeongeuneul twigyeo meogeoyo.	Wir haben die Lotuswurzel frittiert.
+피망	빨간 피망이 더 달아요.	Ppalgan pimangi deo darayo.	Rote Paprika ist süßer.
+홍합	홍합을 하나씩 잘 씻으세요.	Honghabeul hanassik jal ssiseuseyo.	Wasch jede Miesmuschel gut.
+멸치	피자에 멸치가 있어요.	Pijae myeolchiga isseoyo.	Auf der Pizza liegt eine Sardelle.
+대구	오늘은 대구를 먹어요.	Oneureun daegureul meogeoyo.	Heute gibt es Kabeljau.
+장어	장어는 비싸요.	Jangeoneun bissayo.	Der Aal ist teuer.
+정어리	정어리는 작은 물고기예요.	Jeongeorineun jageun mulgogiyeyo.	Die Sardine ist ein kleiner Fisch.
+청어	그는 청어를 잡았어요.	Geuneun cheongeoreul jabasseoyo.	Er hat einen Hering gefangen.
+가리비	가리비가 부드러워요.	Garibiga budeureowoyo.	Die Jakobsmuschel ist zart.
+베이컨	베이컨을 바삭하게 구워요.	Beikeoneul basakhage guwoyo.	Brate den Speck knusprig.
+송아지 고기	송아지 고기를 시켰어요.	Songaji gogireul sikyeosseoyo.	Ich habe Kalbfleisch bestellt.
+칠면조 구이	칠면조 구이가 좀 퍽퍽해요.	Chilmyeonjo guiga jom peokpeokhaeyo.	Der Putenbraten ist trocken.
+살코기	살코기에는 지방이 적어요.	Salkogieneun jibangi jeogeoyo.	Wenig Fett hat das magere Fleisch.
+육포	육포는 오래 보관할 수 있어요.	Yukponeun orae bogwanhal su isseoyo.	Trockenfleisch hält lange.
+파프리카 가루	파프리카 가루는 빨간색을 내요.	Papeurika garuneun ppalgansaegeul naeyo.	Rot wird es durch Paprikapulver.
+사프란	사프란 때문에 밥이 노래요.	Sapeuran ttaemune babi noraeyo.	Der Reis ist gelb vom Safran.
+로즈메리	로즈메리 향이 좋아요.	Rojeumeri hyangi joayo.	Der Rosmarin duftet.
+백리향	정원에 백리향이 자라요.	Jeongwone baengnihyangi jarayo.	Der Thymian wächst im Garten.
+정향	따뜻한 와인에 정향을 넣어요.	Ttatteuthan waine jeonghyangeul neoeoyo.	In den Glühwein kommt eine Gewürznelke.
+땅콩버터	땅콩버터가 다 떨어졌어요.	Ttangkongbeoteoga da tteoreojyeosseoyo.	Die Erdnussbutter ist alle.
+메이플 시럽	메이플 시럽은 캐나다에서 와요.	Meipeul sireobeun kaenadaeseo wayo.	Ahornsirup kommt aus Kanada.
+으깬 감자	아기는 으깬 감자를 좋아해요.	Agineun eukkaen gamjareul joahaeyo.	Das Baby mag Kartoffelbrei.
+시리얼	시리얼에 우유를 부으세요.	Sirieore uyureul bueuseyo.	Gieß Milch über das Müsli.
+말린 과일	말린 과일은 달아요.	Mallin gwaireun darayo.	Trockenobst ist süß.
+젤리	젤리가 아직 물러요.	Jelliga ajik mulleoyo.	Das Gelee ist noch weich.
+감자칩	감자칩은 짜요.	Gamjachibeun jjayo.	Die Kartoffelchips sind salzig.
+팝콘	팝콘 냄새가 좋아요.	Papkon naemsaega joayo.	Das Popcorn riecht gut.
+사워크림	사워크림이 상했어요.	Sawokeurimi sanghaesseoyo.	Schlecht geworden ist die saure Sahne.
+고추냉이	고추냉이는 조금만 주세요.	Gochunaengineun jogeumman juseyo.	Bitte nicht so viel Wasabi.
+포장	포장 음식이 다 됐어요.	Pojang eumsigi da dwaesseoyo.	Das Essen zum Mitnehmen ist fertig.
+세트 메뉴	세트 메뉴에 음료가 포함돼요.	Seteu menyue eumnyoga pohamdwaeyo.	Beim Tagesmenü ist ein Getränk dabei.
+비건	이 케이크는 비건이에요?	I keikeuneun bigeonieyo?	Ist dieser Kuchen vegan?
+뒷맛	이 와인은 뒷맛이 좋아요.	I waineun dwinmasi joayo.	Der Wein hat einen guten Nachgeschmack.
+식감	식감이 고기 같아요.	Sikgami gogi gatayo.	Die Konsistenz ist wie Fleisch.
+인분	일 인분만 주세요.	Il inbunman juseyo.	Eine Portion Pommes, bitte.
+생맥주	생맥주가 더 맛있어요.	Saengmaekjuga deo masisseoyo.	Fassbier schmeckt besser.
+탄산수	탄산수를 안 좋아해요.	Tansansureul an joahaeyo.	Ich mag kein Sprudelwasser.
+숙취	숙취에는 물이 최고예요.	Sukchwieneun muri choegoyeyo.	Wasser hilft gegen den Kater.
+취하다	취한 채로 운전하지 마세요.	Chwihan chaero unjeonhaji maseyo.	Fahr nie betrunken Auto.
+음식 배달	여기는 음식 배달이 인기예요.	Yeogineun eumsik baedari ingiyeyo.	Der Lieferservice ist hier beliebt.
+코르크 따개	코르크 따개 없이는 와인을 못 열어요.	Koreukeu ttagae eopsineun waineul mot yeoreoyo.	Für den Wein brauchst du einen Korkenzieher.
+통조림 따개	통조림 따개 있어요?	Tongjorim ttagae isseoyo?	Hast du einen Dosenöffner?
+턱받이	턱받이가 더러워요.	Teokbajiga deoreowoyo.	Das Lätzchen ist schmutzig.
+여당	여당은 이 법을 지지해요.	Yeodangeun i beobeul jijihaeyo.	Die Regierungspartei unterstützt das Gesetz.
+연합 정부	연합 정부가 무너졌어요.	Yeonhap jeongbuga muneojyeosseoyo.	Die Koalition ist zerbrochen.
+거부권	다섯 나라가 거부권이 있어요.	Daseot naraga geobugwoni isseoyo.	Fünf Länder haben ein Veto.
+국민 투표	국민 투표 결과가 나왔어요.	Gungmin tupyo gyeolgwaga nawasseoyo.	Das Ergebnis der Volksabstimmung ist da.
+투표용지	투표용지를 하나하나 셌어요.	Tupyoyongjireul hanahana sesseoyo.	Jeder Stimmzettel wurde gezählt.
+주지사	주지사가 그 지역을 방문했어요.	Jujisaga geu jiyeogeul bangmunhaesseoyo.	Der Gouverneur besuchte das Gebiet.
+국회의원	저 사람이 국회의원이에요.	Jeo sarami gukhoeuiwonieyo.	Das ist der Abgeordnete.
+내각	그녀는 내각에서 제일 어려요.	Geunyeoneun naegageseo jeil eoryeoyo.	Sie ist die Jüngste im Kabinett.
+탄핵	사람들이 탄핵을 요구했어요.	Saramdeuri tanhaegeul yoguhaesseoyo.	Die Menschen forderten seine Amtsenthebung.
+쿠데타	쿠데타는 실패했어요.	Kudetaneun silpaehaesseoyo.	Der Putsch ist gescheitert.
+이념	저는 어떤 이념도 거부해요.	Jeoneun eotteon inyeomdo geobuhaeyo.	Ich lehne jede Ideologie ab.
+자본주의	자본주의는 경쟁을 바탕으로 해요.	Jabonjuuineun gyeongjaengeul batangeuro haeyo.	Der Kapitalismus beruht auf Wettbewerb.
+사회주의	사회주의의 역사를 공부해요.	Sahoejuuiui yeoksareul gongbuhaeyo.	Wir lernen, wie der Sozialismus entstand.
+애국심	이 노래는 애국심으로 가득해요.	I noraeneun aeguksimeuro gadeukhaeyo.	Das Lied ist voller Patriotismus.
+페미니즘	페미니즘에 관한 책을 읽었어요.	Peminijeume gwanhan chaegeul ilgeosseoyo.	Ich las ein Buch über Feminismus.
+대변인	대변인은 아무 말도 안 했어요.	Daebyeonineun amu maldo an haesseoyo.	Der Sprecher sagte nichts.
+대표단	대표단은 열 명이에요.	Daepyodaneun yeol myeongieyo.	Die Delegation hat zehn Mitglieder.
+취임식	취임식에 수천 명이 왔어요.	Chwiimsige sucheon myeongi wasseoyo.	Tausende kamen zur Amtseinführung.
+과반수	과반수인 당이 없어요.	Gwabansuin dangi eopseoyo.	Keine Partei hat die absolute Mehrheit.
+로비스트	로비스트가 정치인을 만났어요.	Robiseuteuga jeongchiineul mannasseoyo.	Der Lobbyist traf einen Politiker.
+출시하다	봄에 출시할 계획이에요.	Bome chulsihal gyehoegieyo.	Wir wollen es im Frühling auf den Markt bringen.
+확장하다	너무 빨리 확장하면 위험해요.	Neomu ppalli hwakjanghamyeon wiheomhaeyo.	Man sollte nicht zu schnell expandieren.
+합병하다	회사들이 곧 합병할 거예요.	Hoesadeuri got hapbyeonghal geoyeyo.	Die Firmen werden bald fusionieren.
+모집하다	직원을 모집하기가 어려워요.	Jigwoneul mojiphagiga eoryeowoyo.	Personal anwerben ist schwer.
+감원하다	감원하고 싶지 않아요.	Gamwonhago sipji anayo.	Wir wollen kein Personal abbauen.
+위임하다	더 많이 위임해야 해요.	Deo mani wiimhaeya haeyo.	Du musst mehr delegieren.
+감독하다	스무 명을 감독해야 해요.	Seumu myeongeul gamdokhaeya haeyo.	Ich muss zwanzig Leute beaufsichtigen.
+조율하다	일정을 조율할 수 있어요?	Iljeongeul joyulhal su isseoyo?	Kannst du die Termine koordinieren?
+실행하다	이 계획은 실행하기 어려워요.	I gyehoegeun silhaenghagi eoryeowoyo.	Der Plan lässt sich schwer umsetzen.
+브레인스토밍	오늘 브레인스토밍을 할 거예요.	Oneul beureinseutomingeul hal geoyeyo.	Heute wollen wir brainstormen.
+후원하다	콘서트를 후원해 주시겠어요?	Konseoteureul huwonhae jusigesseoyo?	Möchten Sie das Konzert sponsern?
+파산하다	많은 가게가 파산할 거예요.	Maneun gagega pasanhal geoyeyo.	Viele Läden werden pleitegehen.
+비용을 줄이다	어떻게 비용을 줄일 수 있어요?	Eotteoke biyongeul juril su isseoyo?	Wie kann man Kosten senken?
+우선순위를 두다	저는 가족에 우선순위를 두고 싶어요.	Jeoneun gajoge useonsunwireul dugo sipeoyo.	Ich möchte meine Familie priorisieren.
+최적화하다	그녀는 웹사이트를 최적화하고 싶어 해요.	Geunyeoneun wepsaiteureul choejeokhwahago sipeo haeyo.	Sie will die Website optimieren.
+손익분기점	손익분기점은 어디예요?	Sonikbungijeomeun eodiyeyo?	Wo liegt die Gewinnschwelle?
+안건	안건을 메일로 보냈어요.	Angeoneul meillo bonaesseoyo.	Ich habe die Tagesordnung geschickt.
+거래	거래 성사까지 한 달 걸렸어요.	Georae seongsakkaji han dal geollyeosseoyo.	Der Geschäftsabschluss dauerte einen Monat.
+빈집털이범	경찰은 빈집털이범이 어디 있는지 몰라요.	Gyeongchareun binjipteoribeomi eodi inneunji mollayo.	Die Polizei weiß nicht, wo der Einbrecher ist.
+살인범	누가 살인범일까요?	Nuga sarinbeomilkkayo?	Wer ist der Mörder?
+방화	그 불은 방화였어요.	Geu bureun banghwayeosseoyo.	Das Feuer war Brandstiftung.
+협박	그는 협박 때문에 체포됐어요.	Geuneun hyeopbak ttaemune chepodwaesseoyo.	Er wurde wegen Erpressung verhaftet.
+위조	이 그림은 위조예요.	I geurimeun wijoyeyo.	Das Bild ist eine Fälschung.
+위조지폐	그는 위조지폐로 돈을 냈어요.	Geuneun wijojipyero doneul naesseoyo.	Er zahlte mit Falschgeld.
+폭력배	영화에서 그는 폭력배예요.	Yeonghwaeseo geuneun pongnyeokbaeyeyo.	Im Film spielt er einen Gangster.
+마약상	마약상이 도망쳤어요.	Mayaksangi domangchyeosseoyo.	Der Drogendealer ist entkommen.
+보석금	판사가 보석금을 정했어요.	Pansaga boseokgeumeul jeonghaesseoyo.	Der Richter setzte die Kaution fest.
+종신형	종신형은 너무 가혹해요.	Jongsinhyeongeun neomu gahokhaeyo.	Zu hart ist die lebenslange Haft.
+집행 유예	집행 유예 기간은 이 년이에요.	Jiphaeng yuye giganeun i nyeonieyo.	Die Bewährung dauert zwei Jahre.
+수색 영장	수색 영장이 필요해요.	Susaek yeongjangi piryohaeyo.	Man braucht einen Durchsuchungsbefehl.
+심문	심문 중에 자백했어요.	Simmun junge jabaekhaesseoyo.	Beim Verhör gestand er.
+연쇄 살인범	연쇄 살인범이 마침내 잡혔어요.	Yeonswae sarinbeomi machimnae japhyeosseoyo.	Der Serienmörder wurde gefasst.
+폭행	그는 폭행 혐의를 받아요.	Geuneun pokhaeng hyeomuireul badayo.	Man wirft ihm vor: Der Überfall war sein Werk.
+기물 파손	이건 예술이 아니라 기물 파손이에요.	Igeon yesuri anira gimul pasonieyo.	Das ist Vandalismus, keine Kunst.
+가게 절도	가게 절도도 범죄예요.	Gage jeoldodo beomjoeyeyo.	Ladendiebstahl ist eine Straftat.
+돈세탁	돈세탁은 입증하기 어려워요.	Donsetageun ipjeunghagi eoryeowoyo.	Geldwäsche ist schwer zu beweisen.
+뺑소니	뺑소니는 범죄예요.	Ppaengsonineun beomjoeyeyo.	Fahrerflucht ist eine Straftat.
+밀수업자	밀수업자가 배에 숨었어요.	Milsueopjaga baee sumeosseoyo.	Der Schmuggler versteckte sich auf einem Schiff.
+수배범	수배범을 호텔에서 찾았어요.	Subaebeomeul hotereseo chajasseoyo.	Der Gesuchte wurde im Hotel gefunden.
+재치	재치 있는 농담이에요.	Jaechi inneun nongdamieyo.	Das ist ein geistreich erzählter Witz.
+깜빡	저는 요즘 깜빡 잘해요.	Jeoneun yojeum kkamppak jalhaeyo.	Ich bin zurzeit sehr zerstreut.
+까다롭다	이 손님은 까다로워요.	I sonnimeun kkadarowoyo.	Dieser Kunde ist wählerisch.
+속다	그렇게 잘 속지 마세요.	Geureoke jal sokji maseyo.	Sei nicht so leichtgläubig.
+참견	참견은 하고 싶지 않아요.	Chamgyeoneun hago sipji anayo.	Ich will nicht neugierig sein.
+과묵하다	아버지는 과묵하세요.	Abeojineun gwamukhaseyo.	Mein Vater ist eher wortkarg.
+느긋하다	그녀는 느긋해요.	Geunyeoneun neugeuthaeyo.	Sie ist unkompliziert.
+배려하다	그는 배려하는 이웃이에요.	Geuneun baeryeohaneun iusieyo.	Unser Nachbar ist rücksichtsvoll.
+무자비하다	독재자는 무자비했어요.	Dokjaejaneun mujabihaesseoyo.	Der Diktator war skrupellos.
+무모하다	너무 무모하게 굴지 마세요.	Neomu mumohage gulji maseyo.	Sei nicht so leichtsinnig.
+즉흥적이다	그는 아주 즉흥적이에요.	Geuneun aju jeukheungjeogieyo.	Er ist sehr spontan.
+지키다	제발 시간을 지켜 주세요.	Jebal siganeul jikyeo juseyo.	Bitte seien Sie pünktlich.
+별나다	그녀는 스타일이 별나요.	Geunyeoneun seutairi byeollayo.	Ihr Stil ist exzentrisch.
+우유부단하다	그는 아직 우유부단해요.	Geuneun ajik uyubudanhaeyo.	Er ist noch unentschlossen.
+열린 마음	열린 마음을 가지세요.	Yeollin maeumeul gajiseyo.	Man soll aufgeschlossen sein.
+속이 좁다	그는 속이 좁아요.	Geuneun sogi jobayo.	Er ist ziemlich engstirnig.
+반항적이다	그는 반항적인 학생이었어요.	Geuneun banhangjeogin haksaengieosseoyo.	Er war in der Schule rebellisch.
+순종적이다	그는 순종적인 아이였어요.	Geuneun sunjongjeogin aiyeosseoyo.	Als Kind war er gehorsam.
+잘난 체하다	정말 잘난 체하는 남자네요!	Jeongmal jallan chehaneun namjaneyo!	Dieser Mann ist wirklich eingebildet!
+인색하다	팁에 인색하게 굴지 마세요.	Tibe insaekhage gulji maseyo.	Sei nicht geizig mit dem Trinkgeld.
+활기차다	활기찬 동네예요.	Hwalgichan dongneyeyo.	Das Viertel ist sehr lebhaft.

@@ -36,6 +36,22 @@
     {
       "level": "HSK 4+ ②",
       "file": "plus2.tsv"
+    },
+    {
+      "level": "HSK 4+ ③",
+      "file": "plus3.tsv"
+    },
+    {
+      "level": "HSK 4+ ④",
+      "file": "plus4.tsv"
+    },
+    {
+      "level": "HSK 4+ ⑤",
+      "file": "plus5.tsv"
+    },
+    {
+      "level": "HSK 4+ ⑥",
+      "file": "plus6.tsv"
     }
   ],
   "sentences": [
@@ -44,7 +60,11 @@
     "sentences/hsk3.tsv",
     "sentences/hsk4.tsv",
     "sentences/plus1.tsv",
-    "sentences/plus2.tsv"
+    "sentences/plus2.tsv",
+    "sentences/plus3.tsv",
+    "sentences/plus4.tsv",
+    "sentences/plus5.tsv",
+    "sentences/plus6.tsv"
   ],
   "extraWords": "extra.txt",
   "strokes": "strokes.json"

@@ -1,0 +1,566 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+the United States	I'm going to study in the United States.		Me voy a estudiar a Estados Unidos.
+Canada	My aunt lives in Canada.		Mi tía vive en Canadá.
+Mexico	We saw pyramids in Mexico.		Vimos pirámides en México.
+Cuba	We danced all night in Cuba.		Bailamos toda la noche en Cuba.
+Brazil	They speak Portuguese in Brazil.		En Brasil hablan portugués.
+Argentina	Tango comes from Argentina.		El tango viene de Argentina.
+Chile	This wine is from Chile.		Este vino es de Chile.
+Peru	Potatoes come from Peru.		La patata viene de Perú.
+Colombia	I have friends in Colombia.		Tengo amigos en Colombia.
+Africa	Lions live in Africa.		Los leones viven en África.
+Egypt	Egypt is very dry.		Egipto es muy seco.
+Morocco	A ferry goes to Morocco.		Un barco va a Marruecos.
+Kenya	We saw giraffes in Kenya.		Vimos jirafas en Kenia.
+Nigeria	The singer is from Nigeria.		El cantante es de Nigeria.
+South Africa	July is winter in South Africa.		En julio es invierno en Sudáfrica.
+Australia	I worked in Australia for a year.		Trabajé un año en Australia.
+New Zealand	New Zealand is very far away.		Nueva Zelanda está muy lejos.
+Chinese	Do you speak Chinese?		¿Habla usted chino?
+Japanese	I like Japanese.		Me gusta el japonés.
+Korean	How do you say this in Korean?		¿Cómo se dice esto en coreano?
+German	I speak a little German.		Hablo un poco de alemán.
+Spanish	I want to learn Spanish.		Quiero aprender español.
+Italian	He speaks Italian very well.		Habla muy bien italiano.
+Russian	Have you ever studied Russian?		¿Has estudiado ruso?
+Arabic	My mother speaks Arabic.		Mi madre habla árabe.
+Portuguese	I learn Portuguese from songs.		Aprendo portugués con canciones.
+Latin	Doctors used to learn Latin.		Los médicos aprendían latín.
+Christianity	I read a book about Christianity.		Leí un libro sobre el cristianismo.
+Buddhism	He is interested in Buddhism.		Le interesa el budismo.
+Islam	Islam began in the 7th century.		El islam nació en el siglo VII.
+Hinduism	Cows are sacred in Hinduism.		La vaca es sagrada en el hinduismo.
+Judaism	Judaism is a very old religion.		El judaísmo es una religión muy antigua.
+the Pope	They elected the Pope today.		Eligieron al papa.
+Thanksgiving	Thanksgiving is always on a Thursday.		El Día de Acción de Gracias es en jueves.
+Halloween	Halloween is on October 31.		Halloween es el 31 de octubre.
+Christmas tree	The gifts are under the Christmas tree.		Los regalos están bajo el árbol de Navidad.
+Santa Claus	Kids believe in Santa Claus.		Los niños creen en Papá Noel.
+Valentine's Day	I forgot Valentine's Day!		¡Olvidé San Valentín!
+Lunar New Year	Lunar New Year is usually in February.		El Año Nuevo lunar suele ser en febrero.
+public holiday	Banks close on a public holiday.		El banco cierra cada día festivo.
+Mercury	Mercury is a tiny planet.		Mercurio es un planeta pequeño.
+Venus	Venus is extremely hot.		Venus es muy caliente.
+Jupiter	Jupiter has many moons.		Júpiter tiene muchas lunas.
+Saturn	I saw Saturn through a telescope.		Vi Saturno con un telescopio.
+the Milky Way	We live in the Milky Way.		Vivimos en la Vía Láctea.
+northern lights	We went north to see the northern lights.		Fuimos a ver la aurora boreal.
+horizon	I see a ship on the horizon.		Hay un barco en el horizonte.
+sunlight	The room gets lots of sunlight.		Entra mucha luz del sol en el cuarto.
+moonlight	Moonlight shines on the sea.		La luz de la luna ilumina el mar.
+breeze	I love the sea breeze.		Me gusta la brisa del mar.
+blizzard	We got lost in the blizzard.		Nos perdimos en la ventisca.
+snowflake	A snowflake landed on my nose.		Un copo de nieve cayó en mi nariz.
+dew	The dew made my shoes wet.		El rocío me mojó los zapatos.
+heat wave	Drink a lot during a heat wave.		Beba mucho en una ola de calor.
+rainy season	Nothing dries in the rainy season.		En la temporada de lluvias nada se seca.
+firefighter	My son wants to be a firefighter.		Mi hijo quiere ser bombero.
+surgeon	This surgeon is famous.		Este cirujano es famoso.
+librarian	Ask the librarian.		Pregunte al bibliotecario.
+cashier	Give your card to the cashier.		Dele la tarjeta al cajero.
+gardener	The gardener comes on Mondays.		El jardinero viene los lunes.
+cleaner	We need a new cleaner.		Buscamos un limpiador.
+athlete	He is a great athlete.		Es un gran deportista.
+musician	My friend is a musician.		Mi amigo es músico.
+dancer	A dancer trains every day.		Un bailarín ensaya cada día.
+politician	She is an honest politician.		Es un político honesto.
+economist	He is an economist at a bank.		Es economista en un banco.
+mathematician	He was a great mathematician.		Fue un gran matemático.
+receptionist	The receptionist speaks three languages.		El recepcionista habla tres idiomas.
+taxi driver	I showed the taxi driver the address.		Le enseñé la dirección al taxista.
+counselor	We need a counselor.		Necesitamos un asesor.
+explorer	The explorer never came back.		El explorador nunca volvió.
+pirate	The boy is dressed as a pirate.		El niño va vestido de pirata.
+ringleader	Who is the ringleader?		¿Quién es el cabecilla?
+beggar	A beggar sits outside the station.		Un mendigo está frente a la estación.
+nobleman	He was a poor nobleman.		Era un noble sin dinero.
+ladle	The ladle is hot.		El cucharón está caliente.
+chopsticks	I dropped my chopsticks.		Se me cayeron los palillos.
+mug	My mug broke.		Se rompió mi taza grande.
+pitcher	The pitcher is empty.		La jarra está vacía.
+kitchen scale	The kitchen scale is broken.		La báscula está rota.
+strainer	I need a strainer.		Necesito un colador.
+funnel	The funnel is too small.		El embudo es muy pequeño.
+rolling pin	I can't find the rolling pin.		No encuentro el rodillo.
+plastic wrap	We're out of plastic wrap.		No queda film transparente.
+aluminum foil	Never microwave aluminum foil.		No metas papel de aluminio en el microondas.
+coaster	This coaster is made of wood.		Este posavasos es de madera.
+gas stove	We bought a gas stove.		Compramos una cocina de gas.
+rice cooker	I can't live without my rice cooker.		No puedo vivir sin mi arrocera.
+glass jar	I can't open this glass jar.		No puedo abrir el tarro.
+thermos	I left my thermos at home.		Olvidé el termo en casa.
+emergency room	We waited four hours in the emergency room.		Esperamos cuatro horas en urgencias.
+allergy	My allergy is worse in spring.		Mi alergia empeora en primavera.
+obesity	Obesity in children is rising.		La obesidad infantil aumenta.
+food poisoning	Food poisoning is common in summer.		La intoxicación alimentaria es común en verano.
+constipation	I've had constipation for three days.		Llevo tres días con estreñimiento.
+diarrhea	Drink water if you have diarrhea.		Con diarrea, beba mucha agua.
+pneumonia	Pneumonia can be dangerous.		La neumonía puede ser grave.
+dementia	Dementia affects memory.		La demencia afecta la memoria.
+cavity	Candy can give you a cavity.		Los dulces causan caries.
+dentures	The dentures are in the glass.		La dentadura postiza está en el vaso.
+braces	I wore braces for two years.		Llevé aparato dental dos años.
+hearing aid	I hear well with my hearing aid.		Oigo bien con el audífono.
+contact lens	This contact lens hurts.		Esta lentilla me molesta.
+sleeping pill	Tea is better than a sleeping pill.		El té es mejor que un somnífero.
+contagious	Laughter is contagious.		La risa es contagiosa.
+nursing care	He gets nursing care at home.		Recibe cuidados en casa.
+aspect	Safety is an important aspect.		La seguridad es un aspecto importante.
+context	Learn words in context.		Aprenda las palabras en contexto.
+purpose	Life has a purpose.		La vida tiene un propósito.
+means	We have no other means.		No hay otro medio.
+intention	I don't know his intention.		No conozco su intención.
+process	Let me explain the process.		Le explico el proceso.
+phase	It's just a phase.		Es solo una fase.
+obstacle	Money is the biggest obstacle.		El dinero es el mayor obstáculo.
+gap	We must close the gap.		Hay que cerrar la brecha.
+tendency	This tendency will continue.		Esta tendencia seguirá.
+foundation	We need a solid foundation.		Hace falta un cimiento sólido.
+scale	No one knows the scale of the problem.		Nadie conoce la magnitud del problema.
+possibility	Is there another possibility?		¿Hay otra posibilidad?
+necessity	Change is a necessity.		El cambio es una necesidad.
+reality	Reality is not a movie.		La realidad no es una película.
+confusion	The meeting ended in confusion.		La reunión acabó en confusión.
+calamity	We avoided a calamity.		Evitamos una calamidad.
+sacrifice	Success takes sacrifice.		El éxito exige sacrificio.
+forgiveness	He asked for forgiveness.		Pidió perdón.
+dignity	She left with dignity.		Se fue con dignidad.
+heritage	We must protect our heritage.		Hay que proteger el patrimonio.
+attitude	A positive attitude helps.		Una actitud positiva ayuda.
+good manners	We teach children good manners.		Enseñamos a los niños buenos modales.
+first impression	My first impression was wrong.		La primera impresión fue falsa.
+reconciliation	It's time for reconciliation.		Es hora de la reconciliación.
+loyalty	You can't buy loyalty.		La lealtad no se compra.
+betrayal	She never forgave the betrayal.		Nunca perdonó la traición.
+gossip	It's just gossip.		Es solo un chisme.
+private life	He never talks about his private life.		No habla de su vida privada.
+unrequited love	Unrequited love hurts.		El amor no correspondido duele.
+sense of belonging	A team gives a sense of belonging.		El equipo da un sentido de pertenencia.
+reputation	Lies ruined his reputation.		Las mentiras arruinaron su reputación.
+archenemy	The hero beats his archenemy.		El héroe vence a su archienemigo.
+compassion	I don't need compassion.		No necesito compasión.
+indifference	His indifference surprised me.		Su indiferencia me sorprendió.
+hospitality	The village is famous for its hospitality.		El pueblo es famoso por su hospitalidad.
+a piece of cake	For me, it's a piece of cake.		Para mí es pan comido.
+kill time	I need something to kill time.		Necesito algo para matar el tiempo.
+in the blink of an eye	The year passed in the blink of an eye.		El año pasó en un abrir y cerrar de ojos.
+two birds with one stone	Cycling to work kills two birds with one stone.		Ir en bici son dos pájaros de un tiro.
+the tip of the iceberg	We only see the tip of the iceberg.		Solo vemos la punta del iceberg.
+spill the beans	It's easy to spill the beans.		Es fácil irse de la lengua.
+over the moon	I'm over the moon!		¡Estoy en la gloria!
+dead end	The talks reached a dead end.		Las negociaciones están en un callejón sin salida.
+last minute	Our plans changed at the last minute.		Todo cambió en el último momento.
+golden opportunity	I missed a golden opportunity.		Perdí una oportunidad de oro.
+scapegoat	I won't be your scapegoat.		No soy tu chivo expiatorio.
+vicious circle	We must break the vicious circle.		Hay que romper el círculo vicioso.
+white lie	Everyone tells a white lie sometimes.		Todos dicen alguna mentira piadosa.
+anticlimax	What an anticlimax!		¡Qué final decepcionante!
+handkerchief	He wiped his tears with a handkerchief.		Se secó las lágrimas con un pañuelo.
+coin purse	My coin purse is empty.		Mi monedero está vacío.
+key ring	My key ring is a little bear.		Mi llavero es un osito.
+cigarette lighter	This cigarette lighter doesn't work.		Este mechero no funciona.
+ashtray	Could I have an ashtray?		Un cenicero, por favor.
+cigarette	Do you have a cigarette?		¿Tiene un cigarrillo?
+magnifying glass	We looked at an ant with a magnifying glass.		Miramos la hormiga con la lupa.
+wristwatch	Dad gave me his wristwatch.		Papá me dio su reloj de pulsera.
+bracelet	My bracelet broke.		Se rompió mi pulsera.
+brooch	She wore a brooch on her coat.		Lleva un broche en el abrigo.
+safety pin	I fixed it with a safety pin.		Lo sujeté con un imperdible.
+walking stick	He forgot his walking stick.		Olvidó su bastón.
+sleep mask	They gave us a sleep mask on the plane.		En el avión me dieron un antifaz.
+earplugs	I can't sleep without earplugs.		No duermo sin tapones para los oídos.
+megaphone	The megaphone is too loud.		El megáfono suena muy fuerte.
+spray can	The spray can is empty.		El aerosol está vacío.
+dry battery	The dry battery is dead.		La pila está gastada.
+extension cord	The extension cord is too short.		El alargador es demasiado corto.
+thermostat	The thermostat is broken.		El termostato está roto.
+smoke detector	Every room has a smoke detector.		Cada cuarto tiene un detector de humo.
+colored pencil	The colored pencil broke.		Se rompió el lápiz de color.
+pencil sharpener	I can't find my pencil sharpener.		No encuentro el sacapuntas.
+highlighter	My yellow highlighter is dry.		Mi subrayador amarillo está seco.
+pencil case	I left my pencil case at home.		Dejé el estuche en casa.
+chalk	There's chalk on your hands.		Tienes tiza en las manos.
+blackboard	I can't see the blackboard.		No veo la pizarra.
+pocket notebook	I need a new pocket notebook.		Necesito una libreta nueva.
+diary	Don't read my diary!		¡No leas mi diario!
+sticky note	Write the number on a sticky note.		Escribe el número en una nota adhesiva.
+attendance	The teacher checks attendance.		El profesor controla la asistencia.
+report card	My report card isn't good.		Mi boletín de notas no es bueno.
+expulsion from school	Expulsion from school is rare.		La expulsión es poco común.
+field trip	The field trip was fun.		La excursión escolar fue divertida.
+after-school club	The after-school club meets on Thursday.		El club escolar se reúne los jueves.
+van	There's a white van outside.		Hay una furgoneta blanca fuera.
+motor scooter	My motor scooter was stolen.		Me robaron la escúter.
+electric car	I need to charge my electric car.		Tengo que cargar el coche eléctrico.
+sports car	A sports car costs a lot.		Un coche deportivo es caro.
+camper van	We sleep in the camper van.		Dormimos en la autocaravana.
+convertible	I rented a convertible.		Alquilé un descapotable.
+tricycle	My first tricycle was red.		Mi primer triciclo era rojo.
+headlight	That headlight is too bright.		Ese faro delantero brilla mucho.
+rearview mirror	The rearview mirror is cracked.		Se rompió el espejo retrovisor.
+car horn	The car horn doesn't work.		El claxon no funciona.
+windshield wiper	I need a new windshield wiper.		Necesito un limpiaparabrisas nuevo.
+license plate	The car had no license plate.		Falta la matrícula del coche.
+pedal	Push the pedal!		¡Pisa el pedal!
+bike saddle	Lower the bike saddle.		Baja el sillín.
+traffic jam	There's a traffic jam every morning.		Hay un atasco cada mañana.
+detour	The detour cost us half an hour.		El desvío nos costó media hora.
+breakdown	The breakdown cost us two hours.		La avería nos hizo perder dos horas.
+seal	The seal eats fish.		La foca come pescado.
+starfish	A starfish has five arms.		La estrella de mar tiene cinco brazos.
+seaweed	There's seaweed on my foot.		Tengo un alga en el pie.
+rain shower	A rain shower is expected.		Se espera un chaparrón.
+gust of wind	A gust of wind slammed the door.		Una ráfaga cerró la puerta.
+cold snap	The pipes froze in the cold snap.		La ola de frío congeló las tuberías.
+weather forecast	The weather forecast was wrong.		Falló el pronóstico del tiempo.
+below freezing	Temperatures fell below freezing.		La temperatura cayó bajo cero.
+icicle	The icicle may fall.		El carámbano puede caerse.
+puddle	I stepped in a puddle.		Pisé un charco.
+muggy	I hate muggy weather.		Odio el tiempo bochornoso.
+stretching	Stretching is good for your back.		Los estiramientos son buenos para la espalda.
+push-up	I can't do a single push-up.		No puedo hacer ni una flexión.
+sit-up	A sit-up is hard work.		Los abdominales son duros.
+dumbbell	Lift the dumbbell slowly.		Levanta la mancuerna despacio.
+strength training	Strength training helps your bones.		El entrenamiento de fuerza es bueno para los huesos.
+endurance	Swimming builds endurance.		Nadar mejora la resistencia física.
+body fat	We measured my body fat.		Medimos mi grasa corporal.
+calorie	Every calorie counts.		Cada caloría cuenta.
+nutrient	Every nutrient has its role.		Cada nutriente tiene su función.
+carbohydrate	Starch is also a carbohydrate.		El almidón también es un carbohidrato.
+dietary fiber	Eat more dietary fiber.		Coma más fibra.
+respiration	His respiration is slow.		Su respiración es lenta.
+blood sugar	I check my blood sugar daily.		Me mido el azúcar en sangre a diario.
+overwork	Overwork is dangerous.		El exceso de trabajo es peligroso.
+sound sleep	He is in a sound sleep.		Está en un sueño profundo.
+pearl	This pearl is real.		Esta perla es auténtica.
+ruby	There's a ruby in the crown.		Hay un rubí en la corona.
+emerald	She wore an emerald ring.		Lleva un anillo con una esmeralda.
+sapphire	He gave her a sapphire.		Le regaló un zafiro.
+jade	This cup is made of jade.		Esta copa es de jade.
+jewelry box	The jewelry box was empty.		El joyero estaba vacío.
+turquoise	She wore a turquoise dress.		Lleva un vestido turquesa.
+beige	The walls are beige.		La pared es beis.
+navy blue	His suit is navy blue.		Su traje es azul marino.
+stripe	I like the white stripe.		Me gusta la raya blanca.
+checkered	The tablecloth is checkered.		Es un mantel de cuadros.
+polka dots	His tie has polka dots.		Lleva una corbata de lunares.
+faded	The poster is faded.		El cartel está descolorido.
+general	His grandfather was a general.		Su abuelo era un general.
+missile	They fired a missile.		Lanzaron un misil.
+army tank	The museum has an old army tank.		El museo tiene un viejo tanque.
+bullet	The doctor removed the bullet.		El médico sacó la bala.
+cannon	There's an old cannon in the castle.		Hay un viejo cañón en el castillo.
+armor	The armor is very heavy.		La armadura pesa mucho.
+spear	The spear is sharp.		La lanza es puntiaguda.
+bow and arrow	The bow and arrow is made of wood.		El arco es de madera.
+arrow	The arrow hit the target.		La flecha dio en el blanco.
+navy	The navy sent two ships.		La marina envió dos barcos.
+air force	The air force helped the rescue.		La fuerza aérea ayudó en el rescate.
+parachute	He jumped with a parachute.		Saltó con un paracaídas.
+rifle	The rifle is loaded.		El rifle está cargado.
+patrol	The patrol found the lost child.		La patrulla encontró al niño.
+veteran	Grandpa is a war veteran.		El abuelo es un veterano.
+civilian	He is a civilian, not a soldier.		Es un civil, no un soldado.
+ambush	It was an ambush!		¡Era una emboscada!
+siege	The city survived the siege.		La ciudad resistió el asedio.
+retreat	The army can't retreat now.		El ejército no puede retirarse ahora.
+conscription	Conscription has ended.		El servicio militar se acabó.
+fighter jet	The fighter jet is very loud.		El avión de combate hace mucho ruido.
+warship	The warship sank.		El buque de guerra se hundió.
+comrade	He is an old comrade.		Es un viejo camarada.
+wizard	The wizard opened the door.		El mago abrió la puerta.
+magic wand	I don't have a magic wand.		No tengo una varita mágica.
+potion	The potion is green.		La poción es verde.
+zombie	I feel like a zombie today.		Hoy parezco un zombi.
+werewolf	He dressed up as a werewolf.		Se disfrazó de hombre lobo.
+unicorn	My daughter loves the unicorn.		A mi hija le encanta el unicornio.
+phoenix	The phoenix is a mythical bird.		El fénix es un ave mítica.
+maze	This market is like a maze.		Este mercado es un laberinto.
+immortality	Immortality could be a curse.		La inmortalidad puede ser una maldición.
+prophecy	He didn't believe the prophecy.		No creía en la profecía.
+underworld	A dog guards the underworld.		Un perro guarda el inframundo.
+reincarnation	The film is about reincarnation.		La película trata de la reencarnación.
+elf	An elf lives in the forest.		El elfo vive en el bosque.
+haunted house	There's a haunted house at the park.		Hay una casa encantada en el parque.
+time machine	The time machine took him to the past.		La máquina del tiempo lo llevó al pasado.
+parallel universe	I'm rich in a parallel universe.		Soy rico en un universo paralelo.
+guardian spirit	They prayed to the guardian spirit.		Rezaron al espíritu guardián.
+witch hunt	Many died in the witch hunt.		Muchas murieron en la caza de brujas.
+jazz	They play jazz in this bar.		En este bar tocan jazz.
+hip-hop	She dances to hip-hop.		Baila hip hop.
+classical music	Classical music isn't boring.		La música clásica no es aburrida.
+opera	The opera lasts three hours.		La ópera dura tres horas.
+folk song	It's an old folk song.		Es una antigua canción popular.
+national anthem	Everyone stands for the national anthem.		Todos de pie para el himno nacional.
+duet	The duet was beautiful.		El dúo fue precioso.
+encore	She sang a song as an encore.		Cantó una canción como bis.
+harp	She plays the harp.		Ella toca el arpa.
+saxophone	I bought a new saxophone.		Compré un saxofón nuevo.
+accordion	The accordion is heavy.		El acordeón pesa mucho.
+harmonica	Can you play the harmonica?		¿Sabes tocar la armónica?
+recorder flute	The recorder flute is easy.		La flauta dulce es fácil.
+pipe organ	He plays the pipe organ.		Toca el órgano de iglesia.
+musical chord	He plays a musical chord.		Toca un acorde.
+octave	An octave has eight notes.		Una octava tiene ocho notas.
+playlist	I love this playlist.		Me encanta esta lista de reproducción.
+concert hall	A new concert hall opened.		Abrieron una nueva sala de conciertos.
+ballet	We went to see a ballet.		Fuimos a ver un ballet.
+tango	They danced a tango.		Bailaron un tango.
+waltz	A waltz has three beats.		El vals tiene tres tiempos.
+choreography	The choreography is amazing.		La coreografía es genial.
+science fiction	This isn't science fiction.		Esto no es ciencia ficción.
+animated film	It's my favorite animated film.		Son mis dibujos animados favoritos.
+romantic comedy	Another romantic comedy!		¡Otra comedia romántica!
+thriller	He writes a thriller every year.		Escribe un thriller al año.
+western film	It's a classic western film.		Es una película del oeste clásica.
+plot twist	What a plot twist!		¡Qué giro inesperado!
+happy ending	The story has no happy ending.		La historia no tiene un final feliz.
+soap opera	My life is a soap opera.		Mi vida es una telenovela.
+variety show	This variety show is funny.		Este programa de variedades es gracioso.
+quiz show	I want to be on a quiz show.		Quiero ir a un concurso de televisión.
+episode	I missed the last episode.		Me perdí el último episodio.
+dubbing	I prefer subtitles to dubbing.		Prefiero subtítulos a doblaje.
+voice actor	He wants to be a voice actor.		Quiere ser actor de doblaje.
+film extra	The film extra doesn't speak.		El extra de cine no habla.
+stuntman	A stuntman has a dangerous job.		El doble de acción tiene un trabajo peligroso.
+movie premiere	I got tickets to the movie premiere.		Tengo entradas para el estreno.
+red carpet	The red carpet is ready.		La alfombra roja está lista.
+commercial break	The commercial break is too long.		La pausa publicitaria es muy larga.
+sweep	Who will sweep the kitchen?		¿Quién va a barrer la cocina?
+wipe	I need to wipe my glasses.		Tengo que limpiar con un trapo mis gafas.
+rinse	Rinse your hair well.		No olvides enjuagar el pelo.
+soak	I'll soak the shirt.		Voy a poner en remojo la camisa.
+scrub	I had to scrub the floor.		Tuve que fregar el suelo.
+polish	We must polish the floor.		Hay que sacar brillo al suelo.
+plug in	I forgot to plug in the lamp.		Olvidé enchufar la lámpara.
+unplug	Unplug the TV at night.		Conviene desenchufar la tele de noche.
+switch off	Switch off your phones.		Hay que apagar los móviles.
+turn down	Please turn down the TV.		Hay que bajar el volumen de la tele.
+tidy up	Let's tidy up the office.		Vamos a poner en orden la oficina.
+unwrap	The kids want to unwrap their gifts.		Los niños quieren desenvolver los regalos.
+button up	He can button up his shirt.		Ya sabe abrochar la camisa.
+wring out	Can you wring out the cloth?		¿Puedes escurrir el trapo?
+overflow	The river may overflow.		El río puede desbordarse.
+spill	Kids often spill water.		Los niños suelen derramar el agua.
+tighten	I need to tighten my belt.		Tengo que apretar el cinturón.
+loosen	Loosen the screws first.		Hay que aflojar el tornillo.
+sharpen	A cook must sharpen the knives.		Un cocinero debe afilar sus cuchillos.
+weigh	We have to weigh our bags.		Tenemos que pesar las maletas.
+refill	Can I refill your glass?		¿Le puedo rellenar el vaso?
+air out	You should air out the kitchen.		Conviene ventilar la cocina.
+take out the trash	I forgot to take out the trash.		Se me olvidó sacar la basura.
+blink	Bright light makes me blink.		La luz me hace parpadear.
+wink	I saw him wink.		Lo vi guiñar el ojo.
+frown	Why do you always frown?		¿Por qué fruncir siempre el ceño?
+shrug	Don't shrug.		No hay que encogerse de hombros.
+shiver	The wet dog started to shiver.		El perro mojado empezó a tiritar.
+blush	I saw her blush.		La vi sonrojarse.
+faint	He may faint at the sight of blood.		Puede desmayarse al ver sangre.
+stare	It's rude to stare.		Es de mala educación mirar fijamente.
+glance	I just want a glance.		Voy a echar un vistazo al menú.
+peek	He wanted to peek.		Quería espiar.
+stagger	I saw him stagger in the street.		Lo vi tambalearse en la calle.
+limp	He has a limp from his injury.		La herida le hace cojear.
+crouch	My grandpa can't crouch.		Mi abuelo no puede agacharse.
+cuddle	She wants to cuddle on the sofa.		Quiere acurrucarse en el sofá.
+slap	Never slap a child.		No hay que abofetear a un niño.
+punch	Don't punch anyone.		No debes dar un puñetazo a nadie.
+poke	Don't poke me!		¡No me tienes que dar un toque!
+spit	You can spit here.		Puede escupir aquí.
+squint	I have to squint to read it.		Tengo que entrecerrar los ojos para leer.
+each other	They know each other well.		Se conocen bien el uno al otro.
+oneself	One must believe in oneself.		Hay que creer en uno mismo.
+nobody	Nobody is home.		No hay nadie en casa.
+whoever	Whoever it is must pay.		Quienquiera que sea, tiene que pagar.
+whatever	He eats whatever he sees.		Come cualquier cosa.
+wherever	I'll go wherever you go.		Te sigo dondequiera que vayas.
+everyone	Everyone likes him.		Todo el mundo lo quiere.
+someone	Someone took my umbrella.		Alguien se llevó mi paraguas.
+nothing	He said nothing.		No dijo nada.
+both	Both are right.		Ambos tienen razón.
+either	Either one is fine.		Basta con uno de los dos.
+several	I have several friends there.		Tengo varios amigos allí.
+a couple of	We need a couple of eggs.		Necesitamos un par de huevos.
+dozens of	I have dozens of books.		Tengo decenas de libros.
+plenty of	There's plenty of food.		Hay comida de sobra.
+the former	The former is cheaper.		El primero de ambos es más barato.
+the latter	I choose the latter.		Elijo este último.
+a certain	You need a certain courage.		Hace falta cierto valor.
+one after another	Problems came one after another.		Los problemas llegan uno tras otro.
+others	He always thinks of others.		Siempre piensa en los demás.
+apparently	Apparently, the shop closed.		Al parecer, la tienda cerró.
+hopefully	Hopefully, he is safe.		Ojalá esté bien.
+presumably	The train is presumably late.		Seguramente el tren llega tarde.
+roughly	It takes roughly two hours.		Tarda más o menos dos horas.
+merely	It's merely a rumor.		Es meramente un rumor.
+constantly	The phone constantly rings.		El teléfono suena constantemente.
+occasionally	I see him occasionally.		Lo veo de vez en cuando.
+simultaneously	Both trains left simultaneously.		Los dos trenes salieron simultáneamente.
+respectively	A and B cost ten and twenty euros respectively.		A y B cuestan respectivamente diez y veinte euros.
+likewise	I likewise think so.		Asimismo, yo lo creo.
+thoroughly	The police checked it thoroughly.		La policía lo investigó a fondo.
+gently	She held the baby gently.		Tomó al bebé suavemente.
+firmly	I firmly believe that.		Lo creo firmemente.
+briefly	We talked briefly.		Hablamos brevemente.
+automatically	It saves automatically.		Se guarda automáticamente.
+by heart	She knows the number by heart.		Se sabe el número de memoria.
+at random	Names were chosen at random.		Los nombres se eligen al azar.
+step by step	We go step by step.		Vamos paso a paso.
+face to face	They sat face to face.		Se sentaron cara a cara.
+side by side	They are side by side.		Están uno al lado del otro.
+inside out	His socks are inside out.		El calcetín está del revés.
+back and forth	The boat goes back and forth.		El barco va de un lado a otro.
+from now on	Be careful from now on.		Ten cuidado de ahora en adelante.
+so far	So far, three people have come.		Hasta ahora han venido tres personas.
+at best	He'll be third at best.		Será tercero como mucho.
+on average	On average, women live longer.		De media, las mujeres viven más.
+openly	We talked openly.		Hablamos abiertamente.
+hazelnut	The squirrel hid a hazelnut.		La ardilla esconde una avellana.
+chestnut	I picked up a chestnut in the forest.		Encontré una castaña en el bosque.
+cashew	The cashew comes from Brazil.		El anacardo viene de Brasil.
+pistachio	This pistachio won't open.		Este pistacho no se abre.
+raisin	A raisin is a dried grape.		Una pasa es una uva seca.
+apricot	I ate an apricot.		Comí un albaricoque.
+raspberry	This raspberry is sour.		Esta frambuesa está ácida.
+grapefruit	Grapefruit is a bit bitter.		El pomelo es amargo.
+lime	The lime is green.		La lima es verde.
+pomegranate	I bought a ripe pomegranate.		Compré una granada madura.
+persimmon	I ate a persimmon.		Me comí un caqui.
+papaya	I like papaya.		Me gusta la papaya.
+date palm fruit	Try a date palm fruit with coffee.		Toma un dátil con el café.
+cranberry	I drink cranberry juice.		Bebo zumo de arándano rojo.
+zucchini	We grilled a zucchini.		Asamos un calabacín.
+asparagus	There's asparagus left on the plate.		Queda un espárrago en el plato.
+celery	Put some celery in the soup.		Pon apio en la sopa.
+leek	The leek is cooked.		El puerro está cocido.
+turnip	The rabbit ate a turnip.		El conejo se comió un nabo.
+beetroot	I made a beetroot salad.		Hice una ensalada de remolacha.
+bean sprouts	Bean sprouts are cheap.		Los brotes de soja son baratos.
+chickpea	A chickpea is round.		El garbanzo es redondo.
+green pea	A green pea fell.		Se cayó un guisante.
+soybean	The soybean comes from Asia.		La soja viene de Asia.
+lotus root	We fried the lotus root.		Freímos la raíz de loto.
+chili pepper	No chili pepper, please.		Sin chile, por favor.
+bell pepper	A red bell pepper is sweeter.		El pimiento rojo es más dulce.
+mussel	Wash each mussel well.		Lava bien cada mejillón.
+anchovy	There's anchovy on the pizza.		Hay una anchoa en la pizza.
+cod	We're having cod today.		Hoy hay bacalao.
+eel	Eel is expensive.		La anguila es cara.
+sardine	A sardine is a small fish.		La sardina es un pez pequeño.
+herring	He caught a herring.		Pescó un arenque.
+scallop	The scallop is tender.		La vieira está tierna.
+bacon	Fry the bacon until crispy.		Fríe el beicon.
+veal	I ordered the veal.		Pedí ternera.
+roast turkey	The roast turkey is dry.		El pavo asado está seco.
+lean meat	Lean meat has little fat.		La carne magra tiene poca grasa.
+beef jerky	Beef jerky lasts a long time.		La cecina se conserva mucho tiempo.
+paprika powder	Paprika powder makes it red.		El pimentón le da color rojo.
+saffron	The rice is yellow from saffron.		El arroz está amarillo por el azafrán.
+rosemary	The rosemary smells good.		El romero huele bien.
+thyme	Thyme grows in our garden.		El tomillo crece en el jardín.
+clove	Put a clove in the hot wine.		Pon un clavo de olor en el vino.
+peanut butter	We're out of peanut butter.		Se acabó la mantequilla de cacahuete.
+maple syrup	Maple syrup comes from Canada.		El jarabe de arce viene de Canadá.
+mashed potatoes	The baby likes mashed potatoes.		Al bebé le gusta el puré de patatas.
+cereal	Pour milk on the cereal.		Echa leche a los cereales.
+dried fruit	Dried fruit is sweet.		La fruta seca es dulce.
+jelly	The jelly is still soft.		La gelatina aún está blanda.
+potato chips	Potato chips are salty.		Las patatas de bolsa son saladas.
+popcorn	The popcorn smells good.		Las palomitas huelen bien.
+sour cream	The sour cream has gone bad.		La crema agria está mala.
+wasabi	Not too much wasabi, please.		Sin mucho wasabi, por favor.
+takeout	The takeout is ready.		La comida para llevar está lista.
+set menu	The set menu includes a drink.		El menú del día incluye bebida.
+vegan	Is this cake vegan?		¿Este pastel es vegano?
+aftertaste	The wine leaves a nice aftertaste.		El vino deja un buen regusto.
+texture	The texture is like meat.		La textura parece de carne.
+portion	One portion of fries, please.		Una ración de patatas, por favor.
+draft beer	Draft beer tastes better.		La cerveza de barril sabe mejor.
+sparkling water	I don't like sparkling water.		No me gusta el agua con gas.
+hangover	Water helps with a hangover.		El agua ayuda con la resaca.
+drunk	Never drive drunk.		Nunca conduzcas borracho.
+food delivery	Food delivery is popular here.		Aquí la comida a domicilio es popular.
+corkscrew	You need a corkscrew for this wine.		Para este vino hace falta un sacacorchos.
+can opener	Do you have a can opener?		¿Tienes un abrelatas?
+baby bib	The baby bib is dirty.		El babero está sucio.
+ruling party	The ruling party supports the law.		El partido gobernante apoya la ley.
+coalition	The coalition collapsed.		La coalición se rompió.
+veto	Five countries have a veto.		Cinco países tienen derecho a veto.
+referendum	We have the result of the referendum.		Ya hay resultado del referéndum.
+ballot	Each ballot was counted.		Contaron cada papeleta.
+governor	The governor visited the area.		El gobernador visitó la zona.
+member of parliament	That is the member of parliament.		Ese es el diputado.
+cabinet	She is the youngest in the cabinet.		Es la más joven del gabinete.
+impeachment	People demanded his impeachment.		La gente pedía su destitución.
+coup	The coup failed.		El golpe de Estado fracasó.
+ideology	I reject any ideology.		Rechazo toda ideología.
+capitalism	Capitalism is based on competition.		El capitalismo se basa en la competencia.
+socialism	We study the history of socialism.		Estudiamos la historia del socialismo.
+patriotism	The song is full of patriotism.		La canción está llena de patriotismo.
+feminism	I read a book on feminism.		Leí un libro sobre el feminismo.
+spokesperson	The spokesperson said nothing.		El portavoz no dijo nada.
+delegation	The delegation has ten members.		La delegación tiene diez miembros.
+inauguration	Thousands attended the inauguration.		Miles fueron a la toma de posesión.
+absolute majority	No party has an absolute majority.		Ningún partido tiene mayoría absoluta.
+lobbyist	The lobbyist met a politician.		El lobista vio a un político.
+launch	We plan to launch in spring.		Queremos lanzar el producto en primavera.
+expand	It's risky to expand too fast.		Es arriesgado expandirse tan rápido.
+merge	The companies will soon merge.		Las empresas van a fusionarse pronto.
+recruit staff	It's hard to recruit staff.		Es difícil reclutar personal.
+lay off	We don't want to lay off staff.		No queremos despedir personal.
+delegate	You need to delegate more.		Tienes que delegar más.
+supervise	I have to supervise twenty people.		Tengo que supervisar a veinte personas.
+coordinate	Can you coordinate the schedule?		¿Puedes coordinar las fechas?
+implement	This plan is hard to implement.		Este plan es difícil de implementar.
+brainstorm	We met to brainstorm.		Nos reunimos para hacer una lluvia de ideas.
+sponsor	Will you sponsor our concert?		¿Quiere patrocinar el concierto?
+go bankrupt	Many shops will go bankrupt.		Muchas tiendas van a quebrar.
+cut costs	How can we cut costs?		¿Cómo podemos reducir costes?
+prioritize	I want to prioritize my family.		Quiero priorizar a mi familia.
+reschedule	I have to reschedule my appointment.		Tengo que reprogramar mi cita.
+optimize	She wants to optimize the site.		Quiere optimizar la página web.
+break-even point	What is the break-even point?		¿Cuál es el punto de equilibrio?
+agenda	I emailed the agenda.		Mandé el orden del día.
+closing the deal	Closing the deal took a month.		El cierre del trato tardó un mes.
+burglar	The police don't know where the burglar is.		La policía no sabe dónde está el ladrón de casas.
+murderer	Who is the murderer?		¿Quién es el asesino?
+arson	The fire was arson.		Fue un incendio provocado.
+blackmail	He was arrested for blackmail.		Lo detuvieron por chantaje.
+forgery	The painting is a forgery.		El cuadro es una falsificación.
+counterfeit money	He paid with counterfeit money.		Pagó con dinero falso.
+gangster	He plays a gangster in the film.		En la película es un gánster.
+drug dealer	The drug dealer got away.		El traficante de drogas escapó.
+bail	The judge set bail.		El juez fijó la fianza.
+life sentence	A life sentence is too harsh.		La cadena perpetua es muy dura.
+probation	His probation lasts two years.		La libertad condicional dura dos años.
+search warrant	You need a search warrant.		Hace falta una orden de registro.
+interrogation	He confessed during the interrogation.		Confesó durante el interrogatorio.
+serial killer	The serial killer was finally caught.		Atraparon al asesino en serie.
+assault	He was charged with assault.		Lo acusan de agresión.
+vandalism	This is vandalism, not art.		Esto es vandalismo, no arte.
+shoplifting	Shoplifting is a crime.		El hurto en tiendas es delito.
+money laundering	Money laundering is hard to prove.		El blanqueo de dinero es difícil de probar.
+hit-and-run	A hit-and-run is a crime.		La fuga tras un accidente es delito.
+smuggler	The smuggler hid on a ship.		El contrabandista se escondió en un barco.
+wanted man	They found the wanted man in a hotel.		Encontraron al fugitivo en un hotel.
+witty	It's a witty joke.		Es un chiste ingenioso.
+absent-minded	I'm so absent-minded lately.		Estoy muy despistado últimamente.
+picky	This customer is picky.		Este cliente es quisquilloso.
+gullible	Don't be so gullible.		No seas tan crédulo.
+nosy	I don't want to be nosy.		No quiero ser entrometido.
+taciturn	My father is quite taciturn.		Mi padre es muy callado.
+easygoing	She is easygoing.		Ella es de trato fácil.
+considerate	He is a considerate neighbor.		Es un vecino considerado.
+ruthless	The dictator was ruthless.		El dictador era despiadado.
+reckless	Don't be so reckless.		No seas tan imprudente.
+spontaneous	He is very spontaneous.		Él es muy espontáneo.
+punctual	Please be punctual.		Sea puntual, por favor.
+eccentric	She has an eccentric style.		Tiene un estilo excéntrico.
+indecisive	He is still indecisive.		Todavía está indeciso.
+open-minded	Try to be open-minded.		Hay que ser de mente abierta.
+narrow-minded	He is narrow-minded.		Es muy estrecho de miras.
+rebellious	He was a rebellious student.		Era un alumno rebelde.
+obedient	He was an obedient child.		Era un niño obediente.
+conceited	What a conceited man!		¡Qué hombre tan engreído!
+stingy	Don't be stingy with the tip.		No seas tacaño con la propina.
+lively	It's a lively neighborhood.		Es un barrio lleno de vida.

@@ -1,0 +1,650 @@
+# B2+ ⑥ · coreano (es) — scripts/build-pairs.mjs 가 packs/en-ko/plus6.tsv + trans/ko/es/plus6.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## Adjetivos de grado y estado 1 🔎
+정밀하다	jeongmilhada	preciso	정밀한 숫자가 필요해요.	Jeongmilhan sutjaga piryohaeyo.	Hace falta un dato preciso.
+사소하다	sasohada	trivial	사소한 문제예요.	Sasohan munjeyeyo.	Es un problema trivial.
+결정적이다	gyeoljeongjeogida	crucial	이건 결정적인 순간이에요.	Igeon gyeoljeongjeogin sunganieyo.	Es un momento crucial.
+피할 수 없다	pihal su eopda	inevitable	변화는 피할 수 없어요.	Byeonhwaneun pihal su eopseoyo.	El cambio es inevitable.
+그럴듯하다	geureoldeuthada	verosímil	그럴듯한 설명이네요.	Geureoldeuthan seolmyeongineyo.	Es una explicación verosímil.
+애매하다	aemaehada	ambiguo	그의 메시지는 애매해요.	Geuui mesijineun aemaehaeyo.	Su mensaje es ambiguo.
+상호	sangho	mutuo	존경은 상호 간의 것이에요.	Jongyeongeun sangho ganui geosieyo.	El respeto es mutuo.
+의무적이다	uimujeogida	obligatorio	헬멧 착용은 의무적이에요.	Helmet chagyongeun uimujeogieyo.	El casco es obligatorio.
+선택	seontaek	la opción	이 수업은 선택이에요.	I sueobeun seontaegieyo.	Este curso es opcional.
+외딴	oettan	remoto	이곳은 외딴 마을이에요.	Igoseun oettan maeurieyo.	Este pueblo es remoto.
+부족하다	bujokhada	escasear	여기는 물이 부족해요.	Yeogineun muri bujokhaeyo.	Aquí el agua es un bien escaso.
+풍부하다	pungbuhada	abundante	여기는 물이 풍부해요.	Yeogineun muri pungbuhaeyo.	El agua es abundante aquí.
+광활하다	gwanghwalhada	vasto	광활한 사막이에요.	Gwanghwalhan samagieyo.	Es un vasto desierto.
+일회용	ilhoeyong	desechable	이건 일회용 컵이에요.	Igeon ilhoeyong keobieyo.	Es un vaso desechable.
+## Adjetivos de grado y estado 2 🔎
+비좁다	bijopda	estrecho	사무실이 비좁아요.	Samusiri bijobayo.	La oficina es estrecha.
+아늑하다	aneukhada	acogedor	방이 아늑해요.	Bangi aneukhaeyo.	El cuarto es acogedor.
+허름하다	heoreumhada	cutre	허름한 호텔에 묵었어요.	Heoreumhan hotere mugeosseoyo.	El hotel era cutre.
+호화롭다	hohwaropda	lujoso	호화로운 호텔이에요.	Hohwaroun hoterieyo.	Es un hotel lujoso.
+흉측하다	hyungcheukhada	horroroso	그 건물은 흉측해요.	Geu geonmureun hyungcheukhaeyo.	Ese edificio es horroroso.
+어색하다	eosaekhada	incómodo	어색한 침묵이 흘렀어요.	Eosaekhan chimmugi heulleosseoyo.	Hubo un silencio incómodo.
+선명하다	seonmyeonghada	vívido	색이 선명해요.	Saegi seonmyeonghaeyo.	El color es vívido.
+엄숙하다	eomsukhada	solemne	엄숙한 의식이었어요.	Eomsukhan uisigieosseoyo.	Fue un acto solemne.
+신성하다	sinseonghada	sagrado	이곳은 신성한 장소예요.	Igoseun sinseonghan jangsoyeyo.	Es un lugar sagrado.
+구식	gusik	anticuado	그의 방법은 구식이에요.	Geuui bangbeobeun gusigieyo.	Su método es anticuado.
+열대	yeoldae	el trópico	여기는 열대 기후예요.	Yeogineun yeoldae gihuyeyo.	Es un clima tropical.
+국내	gungnae	el interior del país	국내 항공편이에요.	Gungnae hanggongpyeonieyo.	Es un vuelo nacional.
+세계적이다	segyejeogida	mundial	이건 전 세계적인 문제예요.	Igeon jeon segyejeogin munjeyeyo.	Es un problema mundial.
+## Verbos clave 1 🔧
+습득하다	seupdeukhada	adquirir	새 기술을 습득하고 싶어요.	Sae gisureul seupdeukhago sipeoyo.	Quiero adquirir nuevas habilidades.
+소유하다	soyuhada	poseer	그는 섬을 소유하는 게 꿈이에요.	Geuneun seomeul soyuhaneun ge kkumieyo.	Sueña con poseer una isla.
+향상시키다	hyangsangsikida	potenciar	소금은 맛을 향상시켜요.	Sogeumeun maseul hyangsangsikyeoyo.	La sal ayuda a potenciar el sabor.
+소홀히 하다	soholhi hada	descuidar	건강을 소홀히 하지 마세요.	Geongangeul soholhi haji maseyo.	No debes descuidar tu salud.
+영감을 주다	yeonggameul juda	inspirar	선생님은 학생들에게 영감을 줘야 해요.	Seonsaengnimeun haksaengdeurege yeonggameul jwoya haeyo.	Un profesor debe inspirar a sus alumnos.
+닮다	damda	parecerse	그는 아버지를 닮기 시작했어요.	Geuneun abeojireul damgi sijakhaesseoyo.	Empieza a parecerse a su padre.
+의지하다	uijihada	depender de	사람들에게 의지할 수 있어요.	Saramdeurege uijihal su isseoyo.	Se puede depender de la gente.
+고집하다	gojiphada	insistir	고집할 필요 없어요.	Gojiphal piryo eopseoyo.	No hace falta insistir.
+금지하다	geumjihada	prohibir	휴대폰을 금지할 수 없어요.	Hyudaeponeul geumjihal su eopseoyo.	Es imposible prohibir los móviles.
+없애다	eopsaeda	eliminar	실수를 없애기는 어려워요.	Silsureul eopsaegineun eoryeowoyo.	Es difícil eliminar todos los errores.
+## Verbos clave 2 🔧
+초과하다	chogwahada	exceder	속도 제한을 초과하지 마세요.	Sokdo jehaneul chogwahaji maseyo.	No se debe exceder el límite.
+추구하다	chuguhada	perseguir	꿈을 추구하세요.	Kkumeul chuguhaseyo.	Hay que perseguir los sueños.
+극복하다	geukbokhada	superar	두려움을 극복해야 해요.	Duryeoumeul geukbokhaeya haeyo.	Tienes que superar el miedo.
+직면하다	jingmyeonhada	afrontar	문제에 직면해야 해요.	Munjee jingmyeonhaeya haeyo.	Hay que afrontar el problema.
+감추다	gamchuda	ocultar	진실을 감출 수 없어요.	Jinsireul gamchul su eopseoyo.	No se puede ocultar la verdad.
+폭로하다	pongnohada	revelar	비밀을 폭로할 거예요?	Bimireul pongnohal geoyeyo?	¿Vas a revelar el secreto?
+분명히 하다	bunmyeonghi hada	aclarar	한 가지를 분명히 하고 싶어요.	Han gajireul bunmyeonghi hago sipeoyo.	Quiero aclarar una cosa.
+분류하다	bullyuhada	clasificar	책을 주제별로 분류해요.	Chaegeul jujebyeollo bullyuhaeyo.	Hay que clasificar los libros por tema.
+기념하다	ginyeomhada	conmemorar	오늘 승리를 기념할 거예요.	Oneul seungnireul ginyeomhal geoyeyo.	Hoy vamos a conmemorar la victoria.
+## Lazos familiares 1 👨‍👩‍👧
+손주	sonju	el nieto	첫 손주가 태어났어요.	Cheot sonjuga taeeonasseoyo.	Nació nuestro primer nieto.
+장인어른	jangineoreun	el suegro	장인어른은 낚시를 좋아하세요.	Jangineoreuneun naksireul joahaseyo.	A mi suegro le gusta pescar.
+사위	sawi	el yerno	우리 사위는 의사예요.	Uri sawineun uisayeyo.	Nuestro yerno es médico.
+매형	maehyeong	el cuñado	매형이 차를 빌려줬어요.	Maehyeongi chareul billyeojwosseoyo.	Mi cuñado me prestó su coche.
+약혼자	yakhonja	el prometido	이 사람은 약혼자예요.	I sarameun yakhonjayeyo.	Este es el prometido.
+새어머니	saeeomeoni	la madrastra	새어머니는 친절하세요.	Saeeomeonineun chinjeolhaseyo.	Mi madrastra es amable.
+대모	daemo	la madrina	이모가 제 대모예요.	Imoga je daemoyeyo.	Mi tía es mi madrina.
+후손	huson	el descendiente	그는 왕의 후손이에요.	Geuneun wangui husonieyo.	Es un descendiente del rey.
+## Lazos familiares 2 👨‍👩‍👧
+상속인	sangsogin	el heredero	그는 유일한 상속인이에요.	Geuneun yuilhan sangsoginieyo.	Es el único heredero.
+배우자	baeuja	el cónyuge	배우자의 이름을 쓰세요.	Baeujaui ireumeul sseuseyo.	Escriba el nombre del cónyuge.
+독신	doksin	el soltero	그는 아직 독신이에요.	Geuneun ajik doksinieyo.	Sigue soltero.
+홀아비	horabi	el viudo	그는 몇 년째 홀아비예요.	Geuneun myeot nyeonjjae horabiyeyo.	Es viudo desde hace años.
+세쌍둥이	sessangdungi	los trillizos	그들은 세쌍둥이를 낳았어요.	Geudeureun sessangdungireul naasseoyo.	Tuvieron trillizos.
+가계도	gagyedo	el árbol genealógico	우리는 가계도를 그렸어요.	Urineun gagyedoreul geuryeosseoyo.	Dibujamos nuestro árbol genealógico.
+증조할아버지	jeungjoharabeoji	el bisabuelo	증조할아버지는 어부셨어요.	Jeungjoharabeojineun eobusyeosseoyo.	Mi bisabuelo era pescador.
+## Cuidar de un bebé 1 🍼
+공갈 젖꼭지	gonggal jeotkkokji	el chupete	공갈 젖꼭지를 어디 뒀어요?	Gonggal jeotkkokjireul eodi dwosseoyo?	¿Dónde está el chupete?
+요람	yoram	la cuna mecedora	아기가 요람에서 자요.	Agiga yorameseo jayo.	El bebé duerme en la cuna mecedora.
+이유식	iyusik	la papilla	이유식을 직접 만들어요.	Iyusigeul jikjeop mandeureoyo.	Hago la papilla en casa.
+모유	moyu	la leche materna	모유가 아기에게 좋아요.	Moyuga agiege joayo.	La leche materna es buena para el bebé.
+분유	bunyu	la leche en polvo	분유가 필요해요.	Bunyuga piryohaeyo.	Hace falta leche en polvo.
+딸랑이	ttallangi	el sonajero	아기가 딸랑이를 흔들어요.	Agiga ttallangireul heundeureoyo.	El bebé agita el sonajero.
+아기 변기	agi byeongi	el orinal	아이가 아기 변기에 앉아 있어요.	Aiga agi byeongie anja isseoyo.	Está sentada en el orinal.
+## Cuidar de un bebé 2 🍼
+젖니	jeonni	el diente de leche	젖니가 빠졌어요!	Jeonniga ppajyeosseoyo!	¡Se me cayó un diente de leche!
+출생증명서	chulsaengjeungmyeongseo	el certificado de nacimiento	출생증명서가 필요해요.	Chulsaengjeungmyeongseoga piryohaeyo.	Necesita el certificado de nacimiento.
+출산 휴가	chulsan hyuga	la baja por maternidad	그녀는 출산 휴가 중이에요.	Geunyeoneun chulsan hyuga jungieyo.	Está de baja por maternidad.
+어린이집	eorinijip	la guardería	아이를 어린이집에 맡겨요.	Aireul eorinijibe matgyeoyo.	Llevo a mi hijo a la guardería.
+위탁 부모	witak bumo	los padres de acogida	그는 위탁 부모와 살아요.	Geuneun witak bumowa sarayo.	Vive con ellos: son los padres de acogida.
+베이비 모니터	beibi moniteo	el vigilabebés	베이비 모니터로 아기 소리가 들려요.	Beibi moniteoro agi soriga deullyeoyo.	Oigo al bebé por el vigilabebés.
+## Materiales y partes del edificio 1 🧱
+비계	bigye	el andamio	집 앞에 비계가 있어요.	Jip ape bigyega isseoyo.	Hay un andamio delante de la casa.
+경첩	gyeongcheop	la bisagra	경첩이 삐걱거려요.	Gyeongcheobi ppigeokgeoryeoyo.	La bisagra chirría.
+들보	deulbo	la viga	들보가 지붕을 받쳐요.	Deulboga jibungeul batchyeoyo.	Una viga sostiene el techo.
+널빤지	neolppanji	la tabla	널빤지를 자르세요.	Neolppanjireul jareuseyo.	Corta esta tabla en dos.
+자갈	jagal	la grava	자갈 위를 걸었어요.	Jagal wireul georeosseoyo.	Caminamos sobre la grava.
+아스팔트	aseupalteu	el asfalto	여름에는 아스팔트가 뜨거워요.	Yeoreumeneun aseupalteuga tteugeowoyo.	El asfalto quema en verano.
+화강암	hwagangam	el granito	화강암은 매우 단단해요.	Hwagangameun maeu dandanhaeyo.	El granito es muy duro.
+철조망	cheoljomang	el alambre de púas	철조망을 조심하세요.	Cheoljomangeul josimhaseyo.	Cuidado con el alambre de púas.
+난간	nangan	la barandilla	난간을 잡으세요.	Nanganeul jabeuseyo.	Agárrese a la barandilla.
+천창	cheonchang	la claraboya	천창으로 별이 보여요.	Cheonchangeuro byeori boyeoyo.	Veo las estrellas por la claraboya.
+## Materiales y partes del edificio 2 🧱
+덧문	deonmun	la contraventana	밤에는 덧문을 닫아요.	Bameneun deonmuneul dadayo.	Cierra la contraventana de noche.
+빗물받이	binmulbaji	el canalón	빗물받이가 막혔어요.	Binmulbajiga makhyeosseoyo.	El canalón está atascado.
+문손잡이	munsonjabi	el pomo	문손잡이가 떨어졌어요.	Munsonjabiga tteoreojyeosseoyo.	Se cayó el pomo.
+문턱	munteok	el umbral	그녀는 문턱에 서 있었어요.	Geunyeoneun munteoge seo isseosseoyo.	Se quedó en el umbral.
+하수도	hasudo	la alcantarilla	열쇠가 하수도에 빠졌어요.	Yeolsoega hasudoe ppajyeosseoyo.	Se me cayeron las llaves en la alcantarilla.
+마루	maru	el parqué	마루가 삐걱거려요.	Maruga ppigeokgeoryeoyo.	El parqué cruje.
+불도저	buldojeo	la excavadora de empuje	불도저가 땅을 골라요.	Buldojeoga ttangeul gollayo.	La excavadora de empuje allana el terreno.
+줄자	julja	la cinta métrica	줄자로 창문을 재세요.	Juljaro changmuneul jaeseyo.	Mídelo con la cinta métrica.
+니스	niseu	el barniz	탁자에 니스를 칠했어요.	Takjae niseureul chilhaesseoyo.	Puse barniz a la mesa.
+## Instalaciones del hogar 1 🔌
+엘리베이터	ellibeiteo	el ascensor	엘리베이터가 고장 났어요.	Ellibeiteoga gojang nasseoyo.	El ascensor no funciona.
+샹들리에	syangdeullie	la lámpara de araña	홀에 큰 샹들리에가 걸려 있어요.	Hore keun syangdeulliega geollyeo isseoyo.	Hay una gran lámpara de araña en el salón.
+난로	nallo	la estufa	난로를 켜세요.	Nalloreul kyeoseyo.	Enciende la estufa.
+라디에이터	radieiteo	el radiador	라디에이터가 차가워요.	Radieiteoga chagawoyo.	El radiador está frío.
+보일러	boilleo	la caldera	보일러를 수리해야 해요.	Boilleoreul surihaeya haeyo.	Hay que arreglar la caldera.
+공기 청정기	gonggi cheongjeonggi	el purificador de aire	봄에는 공기 청정기를 켜요.	Bomeneun gonggi cheongjeonggireul kyeoyo.	Uso el purificador de aire en primavera.
+가습기	gaseupgi	el humidificador	겨울에는 가습기가 필요해요.	Gyeoureneun gaseupgiga piryohaeyo.	En invierno hace falta un humidificador.
+## Instalaciones del hogar 2 🔌
+온수기	onsugi	el calentador de agua	온수기가 안 돼요.	Onsugiga an dwaeyo.	No funciona el calentador de agua.
+전등 스위치	jeondeung seuwichi	el interruptor	전등 스위치는 문 옆에 있어요.	Jeondeung seuwichineun mun yeope isseoyo.	El interruptor está junto a la puerta.
+블라인드	beullaindeu	la persiana	블라인드를 내려 주세요.	Beullaindeureul naeryeo juseyo.	Baja la persiana, por favor.
+샤워기	syawogi	la alcachofa de la ducha	샤워기를 바꿨어요.	Syawogireul bakkwosseoyo.	Cambié la alcachofa de la ducha.
+도어록	doeorok	la cerradura electrónica	여기 전자 도어록이 있어요.	Yeogi jeonja doeorogi isseoyo.	Aquí está la cerradura electrónica.
+현관 매트	hyeongwan maeteu	el felpudo	현관 매트에 발을 닦으세요.	Hyeongwan maeteue bareul dakkeuseyo.	Límpiate los pies en el felpudo.
+건조대	geonjodae	el tendedero	빨래를 건조대에 널어요.	Ppallaereul geonjodaee neoreoyo.	Cuélgalo en el tendedero.
+## Higiene y maquillaje 1 🪥
+전기면도기	jeongimyeondogi	la afeitadora	저는 전기면도기를 써요.	Jeoneun jeongimyeondogireul sseoyo.	Uso una afeitadora.
+면봉	myeonbong	el bastoncillo	면봉을 귀에 넣지 마세요.	Myeonbongeul gwie neochi maseyo.	No te metas un bastoncillo en la oreja.
+치실	chisil	el hilo dental	매일 치실을 쓰세요.	Maeil chisireul sseuseyo.	Use hilo dental cada día.
+구강 청결제	gugang cheonggyeolje	el enjuague bucal	구강 청결제로 입을 헹궈요.	Gugang cheonggyeoljero ibeul henggwoyo.	Me enjuago con enjuague bucal.
+핀셋	pinset	las pinzas	핀셋으로 가시를 뺐어요.	Pinseseuro gasireul ppaesseoyo.	Saca la espina con las pinzas.
+데오드란트	deodeuranteu	el desodorante	매일 데오드란트를 써요.	Maeil deodeuranteureul sseoyo.	Uso desodorante cada día.
+린스	rinseu	el acondicionador	린스를 쓰면 머리가 부드러워요.	Rinseureul sseumyeon meoriga budeureowoyo.	El acondicionador suaviza el pelo.
+손 소독제	son sodokje	el gel desinfectante	입구에 손 소독제가 있어요.	Ipgue son sodokjega isseoyo.	Hay gel desinfectante en la entrada.
+물티슈	multisyu	la toallita húmeda	물티슈 한 장 주세요.	Multisyu han jang juseyo.	Dame una toallita húmeda.
+생리대	saengnidae	la compresa	생리대를 사야 해요.	Saengnidaereul saya haeyo.	Necesito una compresa.
+## Higiene y maquillaje 2 🪥
+머리끈	meorikkeun	la goma del pelo	머리끈 있어요?	Meorikkeun isseoyo?	¿Tienes una goma del pelo?
+머리핀	meoripin	la horquilla	그녀는 빨간 머리핀을 꽂았어요.	Geunyeoneun ppalgan meoripineul kkojasseoyo.	Lleva una horquilla roja.
+가발	gabal	la peluca	그건 가발이에요?	Geugeon gabarieyo?	¿Es una peluca?
+마스카라	maseukara	el rímel	마스카라가 번졌어요.	Maseukaraga beonjyeosseoyo.	Se me corrió el rímel.
+아이섀도	aisyaedo	la sombra de ojos	그녀는 파란 아이섀도를 해요.	Geunyeoneun paran aisyaedoreul haeyo.	Lleva sombra de ojos azul.
+마스크 팩	maseukeu paek	la mascarilla facial	일주일에 한 번 마스크 팩을 해요.	Iljuire han beon maseukeu paegeul haeyo.	Me pongo una mascarilla facial por semana.
+파마	pama	la permanente del pelo	파마를 하고 싶어요.	Pamareul hago sipeoyo.	Quiero hacerme la permanente del pelo.
+비듬	bideum	la caspa	비듬이 있어요.	Bideumi isseoyo.	Tengo caspa.
+민감성	mingamseong	sensible (piel)	저는 민감성 피부예요.	Jeoneun mingamseong pibuyeyo.	Tengo la piel sensible.
+## Juguetes y juegos 1 🪁
+곰 인형	gom inhyeong	el osito de peluche	그녀는 곰 인형을 안고 자요.	Geunyeoneun gom inhyeongeul ango jayo.	Duerme con su osito de peluche.
+블록	beullok	los bloques de construcción	블록으로 탑을 만들었어요.	Beullogeuro tabeul mandeureosseoyo.	Hice una torre con los bloques de construcción.
+팽이	paengi	la peonza	팽이가 빙글빙글 돌아요.	Paengiga binggeulbinggeul dorayo.	La peonza sigue girando.
+시소	siso	el balancín	두 아이가 시소를 타요.	Du aiga sisoreul tayo.	Dos niños están en el balancín.
+모래 놀이터	morae noriteo	el arenero	아이들이 모래 놀이터에서 놀아요.	Aideuri morae noriteoeseo norayo.	Los niños juegan en el arenero.
+트램펄린	teuraempeollin	la cama elástica	트램펄린에서 뛰었어요.	Teuraempeollineseo ttwieosseoyo.	Saltamos en la cama elástica.
+회전목마	hoejeonmongma	el tiovivo	회전목마를 타고 싶어요!	Hoejeonmongmareul tago sipeoyo!	¡Quiero montar en el tiovivo!
+눈사람	nunsaram	el muñeco de nieve	우리는 눈사람을 만들었어요.	Urineun nunsarameul mandeureosseoyo.	Hicimos un muñeco de nieve.
+## Juguetes y juegos 2 🪁
+눈싸움	nunssaum	la guerra de bolas de nieve	눈싸움을 하자!	Nunssaumeul haja!	¡Hagamos una guerra de bolas de nieve!
+썰매	sseolmae	el trineo	썰매를 타고 언덕을 내려갔어요.	Sseolmaereul tago eondeogeul naeryeogasseoyo.	Bajamos la colina en trineo.
+가위바위보	gawibawibo	piedra, papel o tijera	가위바위보로 정하자.	Gawibawiboro jeonghaja.	Vamos a jugar a piedra, papel o tijera.
+줄다리기	juldarigi	el tira y afloja	우리 반이 줄다리기에서 이겼어요.	Uri bani juldarigieseo igyeosseoyo.	Nuestra clase ganó el tira y afloja.
+보물찾기	bomulchatgi	la búsqueda del tesoro	생일에 보물찾기를 했어요.	Saengire bomulchatgireul haesseoyo.	Hicimos una búsqueda del tesoro en la fiesta.
+잰말놀이	jaenmallori	el trabalenguas	이 잰말놀이를 빨리 말해 보세요.	I jaenmallorireul ppalli malhae boseyo.	Di este trabalenguas muy rápido.
+종이비행기	jongibihaenggi	el avión de papel	종이비행기를 접었어요.	Jongibihaenggireul jeobeosseoyo.	Hice un avión de papel.
+## Viajes y alojamiento 1 🧳
+배낭여행	baenangyeohaeng	el viaje de mochilero	대학 때 배낭여행을 했어요.	Daehak ttae baenangyeohaengeul haesseoyo.	Hice un viaje de mochilero.
+호스텔	hoseutel	el albergue	호스텔에서 묵었어요.	Hoseutereseo mugeosseoyo.	Dormimos en un albergue.
+스위트룸	seuwiteurum	la suite	스위트룸을 예약했어요.	Seuwiteurumeul yeyakhaesseoyo.	Reservamos una suite.
+룸서비스	rumseobiseu	el servicio de habitaciones	룸서비스를 시켰어요.	Rumseobiseureul sikyeosseoyo.	Llamé al servicio de habitaciones.
+모닝콜	moningkol	la llamada despertador	일곱 시에 모닝콜 부탁해요.	Ilgop sie moningkol butakhaeyo.	Una llamada despertador a las siete, por favor.
+분실물 보관소	bunsilmul bogwanso	la oficina de objetos perdidos	분실물 보관소에 가 보세요.	Bunsilmul bogwansoe ga boseyo.	Vaya a la oficina de objetos perdidos.
+경유	gyeongyu	la escala	도쿄에서 경유가 있어요.	Dokyoeseo gyeongyuga isseoyo.	Tengo una escala en Tokio.
+직항	jikhang	el vuelo directo	직항이 있어요?	Jikhangi isseoyo?	¿Hay vuelo directo?
+탑승구	tapseunggu	la puerta de embarque	탑승구가 바뀌었어요.	Tapseungguga bakkwieosseoyo.	Cambió la puerta de embarque.
+창가 자리	changga jari	el asiento de ventanilla	창가 자리로 주세요.	Changga jariro juseyo.	Un asiento de ventanilla, por favor.
+## Viajes y alojamiento 2 🧳
+난기류	nangiryu	las turbulencias	난기류 때문에 무서웠어요.	Nangiryu ttaemune museowosseoyo.	Las turbulencias me dieron miedo.
+면세점	myeonsejeom	la tienda libre de impuestos	면세점에서 향수를 샀어요.	Myeonsejeomeseo hyangsureul sasseoyo.	Compré perfume en la tienda libre de impuestos.
+여행 가이드	yeohaeng gaideu	el guía turístico	여행 가이드가 우산을 들고 있어요.	Yeohaeng gaideuga usaneul deulgo isseoyo.	El guía turístico lleva un paraguas.
+여행 책자	yeohaeng chaekja	la guía de viaje	여행 책자에 이 식당이 나와요.	Yeohaeng chaekjae i sikdangi nawayo.	El restaurante sale en la guía de viaje.
+히치하이크	hichihaikeu	el autostop	히치하이크로 유럽을 건넜어요.	Hichihaikeuro yureobeul geonneosseoyo.	Cruzamos Europa en autostop.
+등산로	deungsallo	el sendero	등산로를 벗어나지 마세요.	Deungsalloreul beoseonaji maseyo.	No salga del sendero.
+야영장	yayeongjang	el camping	야영장이 호숫가에 있어요.	Yayeongjangi hosutgae isseoyo.	El camping está junto al lago.
+당일치기	dangilchigi	la excursión de un día	당일치기로 바다에 갔어요.	Dangilchigiro badae gasseoyo.	Hicimos una excursión de un día a la costa.
+여행자 보험	yeohaengja boheom	el seguro de viaje	여행자 보험을 들었어요?	Yeohaengja boheomeul deureosseoyo?	¿Tienes seguro de viaje?
+## Compras y dinero 1 🏷️
+아이쇼핑	aisyoping	mirar escaparates	아이쇼핑만 했어요.	Aisyopingman haesseoyo.	Solo quiero mirar escaparates.
+재고 정리 세일	jaego jeongni seil	la liquidación	재고 정리 세일이 시작됐어요.	Jaego jeongni seiri sijakdwaesseoyo.	Empezó la liquidación.
+신품	sinpum	flamante	이 트럭은 신품이에요.	I teureogeun sinpumieyo.	Este camión está flamante.
+배송비	baesongbi	los gastos de envío	배송비는 무료예요.	Baesongbineun muryoyeyo.	No hay gastos de envío.
+불량품	bullyangpum	el producto defectuoso	이건 불량품이에요.	Igeon bullyangpumieyo.	Es un producto defectuoso.
+바코드	bakodeu	el código de barras	바코드가 안 찍혀요.	Bakodeuga an jjikhyeoyo.	No se lee el código de barras.
+계산대	gyesandae	la caja	계산대가 어디예요?	Gyesandaega eodiyeyo?	¿Dónde está la caja?
+쇼핑백	syopingbaek	la bolsa de la compra	쇼핑백을 가져왔어요.	Syopingbaegeul gajyeowasseoyo.	Traje mi bolsa de la compra.
+재고	jaego	las existencias	그 사이즈는 재고가 없어요.	Geu saijeuneun jaegoga eopseoyo.	Esa talla está sin existencias.
+명품	myeongpum	los artículos de lujo	그녀는 명품만 사요.	Geunyeoneun myeongpumman sayo.	Solo compra artículos de lujo.
+마네킹	maneking	el maniquí	마네킹이 입은 옷이 좋아요.	Manekingi ibeun osi joayo.	Me gusta el vestido del maniquí.
+## Compras y dinero 2 🏷️
+반품 규정	banpum gyujeong	la política de devolución	반품 규정이 어떻게 되나요?	Banpum gyujeongi eotteoke doenayo?	¿Cuál es la política de devolución?
+통장	tongjang	la libreta de ahorros	통장을 새로 만들었어요.	Tongjangeul saero mandeureosseoyo.	Abrí una libreta de ahorros.
+인출	inchul	la retirada de dinero	인출에는 한도가 있어요.	Inchureneun handoga isseoyo.	La retirada de dinero tiene un límite.
+송금	songgeum	la transferencia	송금이 도착했어요?	Songgeumi dochakhaesseoyo?	¿Llegó la transferencia?
+담보	dambo	el aval	이 집이 담보예요.	I jibi damboyeyo.	La casa sirve de aval.
+보증인	bojeungin	el fiador	보증인이 누구예요?	Bojeungini nuguyeyo?	¿Quién es el fiador?
+사채업자	sachaeeopja	el usurero	사채업자에게 돈을 빌리지 마세요.	Sachaeeopjaege doneul billiji maseyo.	No pidas dinero a un usurero.
+용돈	yongdon	la paga	용돈을 다 썼어요.	Yongdoneul da sseosseoyo.	Me gasté toda la paga.
+기부	gibu	el donativo	기부 감사합니다.	Gibu gamsahamnida.	Gracias por su donativo.
+청구서	cheongguseo	la factura	청구서를 보내 주세요.	Cheongguseoreul bonae juseyo.	Mándeme la factura.
+부	bu	la riqueza	건강이 가장 큰 부예요.	Geongangi gajang keun buyeyo.	La salud es la mayor riqueza.
+## Vocabulario médico 1 🩺
+건강 검진	geongang geomjin	el chequeo médico	해마다 건강 검진을 받아요.	Haemada geongang geomjineul badayo.	Me hago un chequeo médico cada año.
+혈액 검사	hyeoraek geomsa	el análisis de sangre	혈액 검사가 필요해요.	Hyeoraek geomsaga piryohaeyo.	Necesita un análisis de sangre.
+초음파 검사	choeumpa geomsa	la ecografía	초음파 검사로 아기를 봤어요.	Choeumpa geomsaro agireul bwasseoyo.	Vimos al bebé en la ecografía.
+봉합	bonghap	los puntos de sutura	그는 다섯 바늘 봉합을 했어요.	Geuneun daseot baneul bonghabeul haesseoyo.	Le pusieron cinco puntos de sutura.
+중환자실	junghwanjasil	la unidad de cuidados intensivos	그는 아직 중환자실에 있어요.	Geuneun ajik junghwanjasire isseoyo.	Está en la unidad de cuidados intensivos.
+격리	gyeongni	la cuarentena	일주일 동안 격리를 했어요.	Iljuil dongan gyeongnireul haesseoyo.	Estuve en cuarentena una semana.
+독감	dokgam	la gripe	독감에 걸렸어요.	Dokgame geollyeosseoyo.	Tengo la gripe.
+수두	sudu	la varicela	딸이 수두에 걸렸어요.	Ttari sudue geollyeosseoyo.	Mi hija tiene varicela.
+홍역	hongyeok	el sarampión	그는 어릴 때 홍역을 앓았어요.	Geuneun eoril ttae hongyeogeul arasseoyo.	Tuvo el sarampión de niño.
+관절염	gwanjeoryeom	la artritis	할머니는 관절염이 있어요.	Halmeonineun gwanjeoryeomi isseoyo.	La abuela tiene artritis.
+염좌	yeomjwa	el esguince	그냥 염좌예요.	Geunyang yeomjwayeyo.	Es solo un esguince.
+## Vocabulario médico 2 🩺
+일사병	ilsabyeong	la insolación	일사병을 조심하세요.	Ilsabyeongeul josimhaseyo.	Cuidado con la insolación.
+뇌진탕	noejintang	la conmoción cerebral	선수가 뇌진탕을 입었어요.	Seonsuga noejintangeul ibeosseoyo.	El jugador tuvo una conmoción cerebral.
+혼수상태	honsusangtae	el coma	그녀는 혼수상태예요.	Geunyeoneun honsusangtaeyeyo.	Está en coma.
+혈액형	hyeoraekhyeong	el grupo sanguíneo	혈액형이 뭐예요?	Hyeoraekhyeongi mwoyeyo?	¿Cuál es su grupo sanguíneo?
+기증자	gijeungja	el donante	기증자가 누구예요?	Gijeungjaga nuguyeyo?	¿Quién es el donante?
+안약	anyak	el colirio	안약을 하루 세 번 넣으세요.	Anyageul haru se beon neoeuseyo.	Use el colirio tres veces al día.
+기침 시럽	gichim sireop	el jarabe para la tos	기침 시럽을 한 숟갈 드세요.	Gichim sireobeul han sutgal deuseyo.	Tome una cucharada de jarabe para la tos.
+구급상자	gugeupsangja	el botiquín	구급상자가 어디 있어요?	Gugeupsangjaga eodi isseoyo?	¿Dónde está el botiquín?
+복용량	bogyongnyang	la dosis	복용량을 넘기지 마세요.	Bogyongnyangeul neomgiji maseyo.	No supere la dosis.
+맹장염	maengjangyeom	la apendicitis	그녀는 맹장염을 앓았어요.	Geunyeoneun maengjangyeomeul arasseoyo.	Ella tuvo apendicitis.
+## La vida de oficina 1 🗂️
+화상 회의	hwasang hoeui	la videoconferencia	두 시에 화상 회의가 있어요.	Du sie hwasang hoeuiga isseoyo.	Tengo una videoconferencia a las dos.
+이름표	ireumpyo	la placa con el nombre	이름표를 달아 주세요.	Ireumpyoreul dara juseyo.	Lleve la placa con el nombre.
+사무용품	samuyongpum	el material de oficina	사무용품을 주문해야 해요.	Samuyongpumeul jumunhaeya haeyo.	Hay que pedir material de oficina.
+파쇄기	paswaegi	la trituradora de papel	그것을 파쇄기에 넣으세요.	Geugeoseul paswaegie neoeuseyo.	Mételo en la trituradora de papel.
+서류 캐비닛	seoryu kaebinit	el archivador	계약서는 서류 캐비닛에 있어요.	Gyeyakseoneun seoryu kaebinise isseoyo.	El contrato está en el archivador.
+명함	myeongham	la tarjeta de visita	제 명함입니다.	Je myeonghamimnida.	Aquí tiene mi tarjeta de visita.
+월급 명세서	wolgeup myeongseseo	la nómina	월급 명세서를 확인하세요.	Wolgeup myeongseseoreul hwaginhaseyo.	Revisa tu nómina.
+보너스	boneoseu	la bonificación	십이월에 보너스를 받아요.	Sibiwore boneoseureul badayo.	En diciembre nos dan una bonificación.
+임금 인상	imgeum insang	el aumento de sueldo	임금 인상을 부탁했어요.	Imgeum insangeul butakhaesseoyo.	Pedí un aumento de sueldo.
+수습 기간	suseup gigan	el período de prueba	수습 기간은 석 달이에요.	Suseup giganeun seok darieyo.	El período de prueba es de tres meses.
+## La vida de oficina 2 🗂️
+퇴직금	toejikgeum	la indemnización por despido	그는 퇴직금을 받았어요.	Geuneun toejikgeumeul badasseoyo.	Cobró la indemnización por despido.
+출퇴근	chultoegeun	el trayecto al trabajo	출퇴근에 두 시간 걸려요.	Chultoegeune du sigan geollyeoyo.	El trayecto al trabajo dura una hora.
+출퇴근 시간	chultoegeun sigan	la hora punta	출퇴근 시간에는 지하철이 붐벼요.	Chultoegeun siganeneun jihacheori bumbyeoyo.	El metro va lleno en la hora punta.
+아르바이트	areubaiteu	el trabajo a tiempo parcial	카페에서 아르바이트를 해요.	Kapeeseo areubaiteureul haeyo.	Tengo un trabajo a tiempo parcial en un café.
+프리랜서	peuriraenseo	el autónomo	그는 프리랜서예요.	Geuneun peuriraenseoyeyo.	Él es autónomo.
+기업가	gieopga	el empresario	그는 젊은 기업가예요.	Geuneun jeolmeun gieopgayeyo.	Es un joven empresario.
+부하 직원	buha jigwon	el subordinado	부하 직원이 아파요.	Buha jigwoni apayo.	Mi subordinado está enfermo.
+무역 박람회	muyeok bangnamhoe	la feria comercial	우리는 무역 박람회에서 만났어요.	Urineun muyeok bangnamhoeeseo mannasseoyo.	Nos vimos en la feria comercial.
+승인	seungin	la aprobación	상사의 승인이 필요해요.	Sangsaui seungini piryohaeyo.	Necesito la aprobación del jefe.
+## Artesanía y telas 1 🧶
+자수	jasu	el bordado	할머니는 자수를 좋아하세요.	Halmeonineun jasureul joahaseyo.	A la abuela le gusta el bordado.
+종이접기	jongijeopgi	la papiroflexia	일본에서 종이접기를 배웠어요.	Ilboneseo jongijeopgireul baewosseoyo.	Aprendí papiroflexia en Japón.
+서예	seoye	la caligrafía	서예를 배우고 있어요.	Seoyereul baeugo isseoyo.	Estoy aprendiendo caligrafía.
+재봉틀	jaebongteul	la máquina de coser	재봉틀로 이걸 만들었어요.	Jaebongteullo igeol mandeureosseoyo.	Lo hice con la máquina de coser.
+털실	teolsil	el ovillo de lana	고양이가 털실을 가지고 놀아요.	Goyangiga teolsireul gajigo norayo.	El gato juega con un ovillo de lana.
+벨벳	belbet	el terciopelo	벨벳은 부드러워요.	Belbeseun budeureowoyo.	El terciopelo es suave.
+리넨	rinen	el lino	여름에는 리넨이 시원해요.	Yeoreumeneun rineni siwonhaeyo.	El lino es fresco en verano.
+레이스	reiseu	el encaje	드레스에 레이스가 달렸어요.	Deureseue reiseuga dallyeosseoyo.	El vestido lleva encaje.
+헝겊 조각	heonggeop jogak	el parche	무릎에 헝겊 조각을 댔어요.	Mureupe heonggeop jogageul daesseoyo.	Le puso un parche en la rodilla.
+## Artesanía y telas 2 🧶
+이젤	ijel	el caballete	이젤에 그림이 있어요.	Ijere geurimi isseoyo.	Hay un cuadro en el caballete.
+수채화	suchaehwa	la acuarela	그녀는 수채화를 그려요.	Geunyeoneun suchaehwareul geuryeoyo.	Ella pinta una acuarela.
+유화	yuhwa	el óleo	거실에 유화가 걸려 있어요.	Geosire yuhwaga geollyeo isseoyo.	Hay un óleo en el salón.
+크레용	keureyong	la cera de colores	아이가 크레용으로 그려요.	Aiga keureyongeuro geuryeoyo.	El niño pinta con una cera de colores.
+가마	gama	el horno de cerámica	그릇이 가마 안에 있어요.	Geureusi gama ane isseoyo.	Los cuencos están en el horno de cerámica.
+스크랩북	seukeuraepbuk	el álbum de recortes	스크랩북에 표를 붙였어요.	Seukeuraepbuge pyoreul butyeosseoyo.	Pego la entrada en el álbum de recortes.
+조각칼	jogakkal	la gubia	그는 조각칼을 써요.	Geuneun jogakkareul sseoyo.	Usa una gubia.
+색종이	saekjongi	el papel de colores	색종이로 꽃을 만들어요.	Saekjongiro kkocheul mandeureoyo.	Haz una flor con papel de colores.
+## Bodas, fiestas y despedidas 1 💒
+웨딩드레스	wedingdeureseu	el vestido de novia	웨딩드레스가 눈부셔요.	Wedingdeureseuga nunbusyeoyo.	El vestido de novia es precioso.
+결혼반지	gyeolhonbanji	el anillo de boda	결혼반지를 잃어버렸어요!	Gyeolhonbanjireul ireobeoryeosseoyo!	¡Perdí mi anillo de boda!
+피로연	piroyeon	el banquete de boda	피로연은 호텔에서 해요.	Piroyeoneun hotereseo haeyo.	El banquete de boda es en un hotel.
+들러리	deulleori	el padrino de boda	형이 제 들러리예요.	Hyeongi je deulleoriyeyo.	Mi hermano es el padrino de boda.
+신부 들러리	sinbu deulleori	la dama de honor	신부 들러리는 분홍색을 입어요.	Sinbu deulleorineun bunhongsaegeul ibeoyo.	La dama de honor va de rosa.
+깜짝 파티	kkamjjak pati	la fiesta sorpresa	깜짝 파티를 준비했어요.	Kkamjjak patireul junbihaesseoyo.	Preparamos una fiesta sorpresa.
+집들이	jipdeuri	la fiesta de inauguración	토요일에 집들이를 해요.	Toyoire jipdeurireul haeyo.	El sábado es la fiesta de inauguración.
+손님 명단	sonnim myeongdan	la lista de invitados	당신은 손님 명단에 없어요.	Dangsineun sonnim myeongdane eopseoyo.	Usted no está en la lista de invitados.
+복장 규정	bokjang gyujeong	el código de vestimenta	복장 규정이 있어요?	Bokjang gyujeongi isseoyo?	¿Hay código de vestimenta?
+## Bodas, fiestas y despedidas 2 💒
+장례식장	jangnyesikjang	la funeraria	장례식장이 어디예요?	Jangnyesikjangi eodiyeyo?	¿Dónde está la funeraria?
+관	gwan	el ataúd	관 위에 꽃이 놓여 있어요.	Gwan wie kkochi noyeo isseoyo.	Hay flores en el ataúd.
+화환	hwahwan	la corona de flores	회사에서 화환을 보냈어요.	Hoesaeseo hwahwaneul bonaesseoyo.	La empresa mandó una corona de flores.
+조의	joui	el pésame	깊은 조의를 표합니다.	Gipeun jouireul pyohamnida.	Le doy mi más sentido pésame.
+부고	bugo	la esquela	신문에서 부고를 봤어요.	Sinmuneseo bugoreul bwasseoyo.	Leí su esquela en el periódico.
+재	jae	las cenizas	재를 바다에 뿌렸어요.	Jaereul badae ppuryeosseoyo.	Echaron las cenizas al mar.
+묘비	myobi	la lápida	묘비에 이름이 새겨져 있어요.	Myobie ireumi saegyeojyeo isseoyo.	Su nombre está en la lápida.
+추모	chumo	el homenaje	추모의 시간이에요.	Chumoui siganieyo.	Es un momento de homenaje.
+## Estados de ánimo 1 💓
+낙관	nakgwan	el optimismo	그의 낙관이 좋아요.	Geuui nakgwani joayo.	Me gusta su optimismo.
+비관	bigwan	el pesimismo	비관은 도움이 안 돼요.	Bigwaneun doumi an dwaeyo.	El pesimismo no ayuda.
+열정	yeoljeong	el entusiasmo	그녀는 열정이 넘쳐요.	Geunyeoneun yeoljeongi neomchyeoyo.	Está llena de entusiasmo.
+좌절감	jwajeolgam	la frustración	그녀는 좌절감에 울었어요.	Geunyeoneun jwajeolgame ureosseoyo.	Lloró de frustración.
+뉘우침	nwiuchim	el remordimiento	그는 뉘우침이 없었어요.	Geuneun nwiuchimi eopseosseoyo.	No mostró ningún remordimiento.
+감사하는 마음	gamsahaneun maeum	la gratitud	감사하는 마음을 전하고 싶어요.	Gamsahaneun maeumeul jeonhago sipeoyo.	Quiero mostrar mi gratitud.
+굴욕	guryok	la humillación	그건 큰 굴욕이었어요.	Geugeon keun guryogieosseoyo.	Fue una humillación.
+경멸	gyeongmyeol	el desprecio	그는 경멸의 눈빛으로 봤어요.	Geuneun gyeongmyeorui nunbicheuro bwasseoyo.	Me miró con desprecio.
+자부심	jabusim	el orgullo	딸은 제 자부심이에요.	Ttareun je jabusimieyo.	Mi hija es mi orgullo.
+## Estados de ánimo 2 💓
+지루함	jiruham	el aburrimiento	지루함에 죽겠어요.	Jiruhame jukgesseoyo.	Me muero de aburrimiento.
+고독	godok	la soledad	그는 고독을 즐겨요.	Geuneun godogeul jeulgyeoyo.	Le gusta la soledad.
+마음의 평화	maeumui pyeonghwa	la paz interior	제게는 마음의 평화가 중요해요.	Jegeneun maeumui pyeonghwaga jungyohaeyo.	La paz interior es importante para mí.
+번아웃	beonaut	el agotamiento laboral	그는 번아웃을 겪고 있어요.	Geuneun beonauseul gyeokgo isseoyo.	Él sufre agotamiento laboral.
+자제력	jajeryeok	el autocontrol	그는 자제력을 잃었어요.	Geuneun jajeryeogeul ireosseoyo.	Él perdió el autocontrol.
+결단력	gyeolttannyeok	la determinación	그녀의 결단력에 감탄했어요.	Geunyeoui gyeolttannyeoge gamtanhaesseoyo.	Admiro su determinación.
+기대감	gidaegam	la ilusión	아이들은 기대감에 차서 기다려요.	Aideureun gidaegame chaseo gidaryeoyo.	Los niños esperan con ilusión.
+원망	wonmang	el rencor	그는 아직 원망을 품고 있어요.	Geuneun ajik wonmangeul pumgo isseoyo.	Todavía guarda rencor.
+경외심	gyeongoesim	el asombro	우리는 경외심을 품고 산을 봤어요.	Urineun gyeongoesimeul pumgo saneul bwasseoyo.	Miramos la montaña con asombro.
+## Exámenes y vida escolar 1 🏫
+입학시험	iphaksiheom	el examen de ingreso	입학시험에 합격했어요!	Iphaksiheome hapgyeokhaesseoyo!	¡Aprobé el examen de ingreso!
+중간고사	junggangosa	el examen parcial	중간고사가 다음 주예요.	Junggangosaga daeum juyeyo.	El examen parcial es la semana que viene.
+구술시험	gusulsiheom	el examen oral	내일 구술시험이 있어요.	Naeil gusulsiheomi isseoyo.	Mañana es el examen oral.
+부정행위	bujeonghaengwi	la trampa	부정행위는 금지예요.	Bujeonghaengwineun geumjiyeyo.	Hacer trampa está prohibido.
+객관식 문제	gaekgwansik munje	la pregunta de opción múltiple	객관식 문제는 하나에 일 점이에요.	Gaekgwansik munjeneun hanae il jeomieyo.	Cada pregunta de opción múltiple vale un punto.
+교과서	gyogwaseo	el libro de texto	교과서 십 쪽을 펴세요.	Gyogwaseo sip jjogeul pyeoseyo.	Abran el libro de texto en la página diez.
+교환 학생	gyohwan haksaeng	el estudiante de intercambio	그는 교환 학생이에요.	Geuneun gyohwan haksaengieyo.	Es un estudiante de intercambio.
+신입생	sinipsaeng	el estudiante de primer año	그는 신입생이에요.	Geuneun sinipsaengieyo.	Es estudiante de primer año.
+동창	dongchang	el exalumno	동창이 학교에 왔어요.	Dongchangi hakgyoe wasseoyo.	Un exalumno vino a la escuela.
+캠퍼스	kaempeoseu	el campus	캠퍼스가 정말 넓어요.	Kaempeoseuga jeongmal neolbeoyo.	El campus es enorme.
+## Exámenes y vida escolar 2 🏫
+강의실	ganguisil	el aula magna	강의실이 꽉 찼어요.	Ganguisiri kkwak chasseoyo.	El aula magna está llena.
+학원	hagwon	la academia	학교 끝나고 학원에 가요.	Hakgyo kkeunnago hagwone gayo.	Después de clase voy a la academia.
+기숙 학교	gisuk hakgyo	el internado	그녀는 기숙 학교에 다녔어요.	Geunyeoneun gisuk hakgyoe danyeosseoyo.	Estudió en un internado.
+직업 학교	jigeop hakgyo	la escuela de formación profesional	그는 직업 학교에 다녀요.	Geuneun jigeop hakgyoe danyeoyo.	Él va a la escuela de formación profesional.
+대학원	daehagwon	el posgrado	대학원에 가고 싶어요.	Daehagwone gago sipeoyo.	Quiero hacer un posgrado.
+목차	mokcha	el índice	목차를 먼저 보세요.	Mokchareul meonjeo boseyo.	Mira primero el índice.
+부록	burok	el apéndice	부록에 지도가 있어요.	Buroge jidoga isseoyo.	Hay un mapa en el apéndice.
+용어집	yongeojip	el glosario	책 뒤에 용어집이 있어요.	Chaek dwie yongeojibi isseoyo.	Hay un glosario al final.
+단어 카드	daneo kadeu	la tarjeta de estudio	단어 카드로 외워요.	Daneo kadeuro oewoyo.	Estudio con una tarjeta de estudio por palabra.
+## Verbos de cocina 1 👩‍🍳
+거품 내다	geopum naeda	batir	달걀을 거품 내세요.	Dalgyareul geopum naeseyo.	Hay que batir los huevos.
+흩뿌리다	heutppurida	espolvorear	설탕을 흩뿌려야 해요.	Seoltangeul heutppuryeoya haeyo.	Hay que espolvorear azúcar.
+녹이다	nogida	disolver	설탕을 물에 녹이세요.	Seoltangeul mure nogiseyo.	Hay que disolver el azúcar.
+해동하다	haedonghada	descongelar	고기를 해동해야 해요.	Gogireul haedonghaeya haeyo.	Olvidé descongelar la carne.
+예열하다	yeyeolhada	precalentar	오븐을 예열해야 해요.	Obeuneul yeyeolhaeya haeyo.	Hay que precalentar el horno.
+으깨다	eukkaeda	machacar	바나나를 으깨야 해요.	Bananareul eukkaeya haeyo.	Hay que machacar el plátano.
+절이다	jeorida	encurtir	할머니는 오이를 절일 줄 아세요.	Halmeonineun oireul jeoril jul aseyo.	La abuela sabe encurtir pepinos.
+## Verbos de cocina 2 👩‍🍳
+발효하다	balhyohada	fermentar	반죽은 발효해야 해요.	Banjugeun balhyohaeya haeyo.	La masa tiene que fermentar.
+빻다	ppata	moler	커피콩을 빻을 거예요.	Keopikongeul ppaeul geoyeyo.	Voy a moler el café.
+데우다	deuda	recalentar	국을 다시 데울게요.	Gugeul dasi deulgeyo.	Voy a recalentar la sopa.
+차게 하다	chage hada	enfriar	와인을 차게 해야 해요.	Waineul chage haeya haeyo.	Hay que enfriar el vino.
+장식하다	jangsikhada	adornar	접시를 파슬리로 장식하세요.	Jeopsireul paseulliro jangsikhaseyo.	Puedes adornar el plato con perejil.
+숯불구이	sutbulgui	la parrillada a la brasa	고기를 숯불구이로 할 거예요.	Gogireul sutbulguiro hal geoyeyo.	Vamos a asar a la brasa la carne.
+## Verbos de la vida social 1 💬
+박수 치다	baksu chida	aplaudir	관객이 박수 치기 시작했어요.	Gwangaegi baksu chigi sijakhaesseoyo.	El público empezó a aplaudir.
+아첨하다	acheomhada	adular	그는 사장에게 아첨하기를 좋아해요.	Geuneun sajangege acheomhagireul joahaeyo.	Le gusta adular a su jefe.
+조롱하다	joronghada	burlarse	남을 조롱하지 마세요.	Nameul joronghaji maseyo.	No está bien burlarse de los demás.
+화해하다	hwahaehada	reconciliarse	그들은 화해하고 싶어 해요.	Geudeureun hwahaehago sipeo haeyo.	Quieren reconciliarse.
+청혼하다	cheonghonhada	pedir la mano	그는 오늘 청혼할 거예요.	Geuneun oneul cheonghonhal geoyeyo.	Hoy le va a pedir la mano.
+추파를 던지다	chupareul deonjida	coquetear	그는 모두에게 추파를 던지기 좋아해요.	Geuneun moduege chupareul deonjigi joahaeyo.	Le gusta coquetear con todos.
+바람피우다	barampiuda	ser infiel	그는 절대 바람피우지 않을 거예요.	Geuneun jeoldae barampiuji aneul geoyeyo.	Él nunca va a ser infiel.
+아이를 기르다	aireul gireuda	criar a un hijo	아이를 기르는 건 쉽지 않아요.	Aireul gireuneun geon swipji anayo.	No es fácil criar a un hijo.
+## Verbos de la vida social 2 💬
+어울려 놀다	eoullyeo nolda	pasar el rato	우리는 그냥 어울려 놀고 싶어요.	Urineun geunyang eoullyeo nolgo sipeoyo.	Solo queremos pasar el rato.
+연락하고 지내다	yeollakhago jinaeda	mantener el contacto	연락하고 지내야 해요!	Yeollakhago jinaeya haeyo!	¡Hay que mantener el contacto!
+배웅하다	baeunghada	despedir	공항에서 친구를 배웅할 거예요.	Gonghangeseo chingureul baeunghal geoyeyo.	Voy a despedir a mi amigo en el aeropuerto.
+데리러 가다	derireo gada	ir a recoger	언니를 데리러 가야 해요.	Eonnireul derireo gaya haeyo.	Tengo que ir a recoger a mi hermana.
+태워 주다	taewo juda	llevar en coche	차로 태워 줄 수 있어요.	Charo taewo jul su isseoyo.	Te puedo llevar en coche.
+우연히 만나다	uyeonhi mannada	toparse con	여기서 그를 우연히 만나기 쉬워요.	Yeogiseo geureul uyeonhi mannagi swiwoyo.	Es fácil toparse con él aquí.
+버릇없이 키우다	beoreuseopsi kiuda	malcriar	할머니는 손주를 버릇없이 키우세요.	Halmeonineun sonjureul beoreuseopsi kiuseyo.	A la abuela le gusta malcriar a los nietos.
+## Conducción y carretera 1 🚦
+후진하다	hujinhada	dar marcha atrás	천천히 후진해야 해요.	Cheoncheonhi hujinhaeya haeyo.	Hay que dar marcha atrás despacio.
+가속하다	gasokhada	acelerar	고속도로에서는 가속해야 해요.	Gosokdoroeseoneun gasokhaeya haeyo.	Hay que acelerar en la autopista.
+차선	chaseon	el carril	차선을 바꾸세요.	Chaseoneul bakkuseyo.	Cambie de carril.
+일방통행	ilbangtonghaeng	la calle de sentido único	여기는 일방통행이에요.	Yeogineun ilbangtonghaengieyo.	Es una calle de sentido único.
+속도위반	sokdowiban	el exceso de velocidad	속도위반으로 벌금을 냈어요.	Sokdowibaneuro beolgeumeul naesseoyo.	Me multaron por exceso de velocidad.
+음주 운전	eumju unjeon	la conducción en estado de ebriedad	음주 운전은 범죄예요.	Eumju unjeoneun beomjoeyeyo.	La conducción en estado de ebriedad es delito.
+졸음운전	joreumunjeon	la conducción con sueño	졸음운전은 위험해요.	Joreumunjeoneun wiheomhaeyo.	La conducción con sueño es peligrosa.
+## Conducción y carretera 2 🚦
+견인하다	gyeoninhada	remolcar	그들이 제 차를 견인할 거예요.	Geudeuri je chareul gyeoninhal geoyeyo.	Van a remolcar mi coche.
+펑크	peongkeu	el pinchazo	타이어에 펑크가 났어요.	Taieoe peongkeuga nasseoyo.	Tuve un pinchazo.
+교통 카드	gyotong kadeu	la tarjeta de transporte	교통 카드를 충전하세요.	Gyotong kadeureul chungjeonhaseyo.	Recargue su tarjeta de transporte.
+막차	makcha	el último tren	막차를 놓쳤어요.	Makchareul notchyeosseoyo.	Perdí el último tren.
+갓길	gatgil	el arcén	그는 갓길에 차를 세웠어요.	Geuneun gatgire chareul sewosseoyo.	Paró en el arcén.
+중고차	junggocha	el coche de segunda mano	중고차를 샀어요.	Junggochareul sasseoyo.	Compré un coche de segunda mano.
+## Geografía 1 🌊
+석호	seokho	la laguna	석호는 고요하고 파래요.	Seokhoneun goyohago paraeyo.	La laguna es tranquila y azul.
+분화구	bunhwagu	el cráter	분화구 안에 호수가 있어요.	Bunhwagu ane hosuga isseoyo.	Hay un lago en el cráter.
+모래 언덕	morae eondeok	la duna	모래 언덕에서 미끄러져 내려왔어요.	Morae eondeogeseo mikkeureojyeo naeryeowasseoyo.	Bajamos deslizándonos por la duna.
+빙산	bingsan	el iceberg	배가 빙산에 부딪쳤어요.	Baega bingsane buditchyeosseoyo.	El barco chocó con un iceberg.
+군도	gundo	el archipiélago	이 군도에는 섬이 백 개 있어요.	I gundoeneun seomi baek gae isseoyo.	El archipiélago tiene cien islas.
+강둑	gangduk	la orilla del río	강둑에 앉아 있었어요.	Gangduge anja isseosseoyo.	Nos sentamos en la orilla del río.
+소용돌이	soyongdori	el remolino	배가 소용돌이에 빨려 들어갔어요.	Baega soyongdorie ppallyeo deureogasseoyo.	El barco cayó en un remolino.
+고도	godo	la altitud	이 도시는 고도가 높아요.	I dosineun godoga nopayo.	La ciudad está a gran altitud.
+## Geografía 2 🌊
+위도	wido	la latitud	서울의 위도가 뭐예요?	Seourui widoga mwoyeyo?	¿Cuál es la latitud de Seúl?
+경도	gyeongdo	la longitud geográfica	경도로 시간대를 정해요.	Gyeongdoro sigandaereul jeonghaeyo.	La longitud geográfica determina la zona horaria.
+대도시	daedosi	la metrópoli	도쿄는 대도시예요.	Dokyoneun daedosiyeyo.	Tokio es una metrópoli.
+도	do	la provincia	이 도는 와인으로 유명해요.	I doneun waineuro yumyeonghaeyo.	La provincia es famosa por su vino.
+변두리	byeonduri	las afueras	우리는 변두리에 살아요.	Urineun byeondurie sarayo.	Vivimos en las afueras.
+만조	manjo	la marea alta	만조는 여섯 시예요.	Manjoneun yeoseot siyeyo.	La marea alta es a las seis.
+썰물	sseolmul	la marea baja	썰물 때 조개를 주워요.	Sseolmul ttae jogaereul juwoyo.	Buscamos conchas con la marea baja.
+## Herramientas y aparatos 1 🧰
+지렛대	jiretdae	la palanca de hierro	지렛대로 문을 열었어요.	Jiretdaero muneul yeoreosseoyo.	Abrió la puerta con una palanca de hierro.
+손수레	sonsure	la carretilla	손수레에 흙을 담으세요.	Sonsuree heulgeul dameuseyo.	Llena la carretilla de tierra.
+전기톱	jeongitop	la motosierra	전기톱으로 나무를 잘랐어요.	Jeongitobeuro namureul jallasseoyo.	Cortó el árbol con la motosierra.
+잔디 깎는 기계	jandi kkangneun gigye	el cortacésped	잔디 깎는 기계가 시끄러워요.	Jandi kkangneun gigyega sikkeureowoyo.	El cortacésped hace ruido.
+물뿌리개	mulppurigae	la regadera	물뿌리개에 물을 채우세요.	Mulppurigaee mureul chaeuseyo.	Llena la regadera.
+갈퀴	galkwi	el rastrillo	갈퀴로 낙엽을 모아요.	Galkwiro nagyeobeul moayo.	Junta las hojas con el rastrillo.
+쓰레받기	sseurebatgi	el recogedor	쓰레받기 좀 주세요.	Sseurebatgi jom juseyo.	Pásame el recogedor.
+고무장갑	gomujanggap	los guantes de goma	설거지할 때 고무장갑을 껴요.	Seolgeojihal ttae gomujanggabeul kkyeoyo.	Friego con guantes de goma.
+## Herramientas y aparatos 2 🧰
+보조 배터리	bojo baeteori	la batería externa	보조 배터리 있어요?	Bojo baeteori isseoyo?	¿Tienes una batería externa?
+어댑터	eodaepteo	el adaptador	영국에서는 어댑터가 필요해요.	Yeonggugeseoneun eodaepteoga piryohaeyo.	En Inglaterra hace falta un adaptador.
+삼각대	samgakdae	el trípode	밤에는 삼각대가 필요해요.	Bameneun samgakdaega piryohaeyo.	De noche hace falta un trípode.
+압정	apjeong	la chincheta	압정을 밟았어요!	Apjeongeul balbasseoyo!	¡Pisé una chincheta!
+고무줄	gomujul	la goma elástica	고무줄로 묶으세요.	Gomujullo mukkeuseyo.	Átalo con una goma elástica.
+순간접착제	sunganjeopchakje	el pegamento instantáneo	순간접착제로 컵을 붙였어요.	Sunganjeopchakjero keobeul butyeosseoyo.	Pegué la taza con pegamento instantáneo.
+톱밥	topbap	el serrín	바닥에 톱밥이 가득해요.	Badage topbabi gadeukhaeyo.	Hay serrín en el suelo.
+## Formas, cantidades y recipientes 1 🫧
+바구니	baguni	la cesta	과일이 바구니에 있어요.	Gwairi bagunie isseoyo.	La fruta está en la cesta.
+통	tong	el barril	와인은 통에서 익어요.	Waineun tongeseo igeoyo.	El vino envejece en barril.
+자루	jaru	el saco	쌀 한 자루를 샀어요.	Ssal han jarureul sasseoyo.	Compré un saco de arroz.
+튜브	tyubeu	el tubo	튜브를 끝까지 짜세요.	Tyubeureul kkeutkkaji jjaseyo.	Aprieta el tubo.
+빵 덩어리	ppang deongeori	la hogaza de pan	빵 덩어리를 하나 샀어요.	Ppang deongeorireul hana sasseoyo.	Compré una hogaza de pan.
+부스러기	buseureogi	la miga	턱에 부스러기가 묻었어요.	Teoge buseureogiga mudeosseoyo.	Tienes una miga en la barbilla.
+반점	banjeom	la mancha	개는 검은 반점이 있어요.	Gaeneun geomeun banjeomi isseoyo.	El perro tiene una mancha negra.
+나선	naseon	la espiral	껍데기가 나선 모양이에요.	Kkeopdegiga naseon moyangieyo.	La concha tiene forma de espiral.
+## Formas, cantidades y recipientes 2 🫧
+원통	wontong	el cilindro	캔은 원통 모양이에요.	Kaeneun wontong moyangieyo.	Una lata es un cilindro.
+피라미드	piramideu	la pirámide	이집트에서 피라미드를 봤어요.	Ijipteueseo piramideureul bwasseoyo.	Vimos una pirámide en Egipto.
+십자가	sipjaga	la cruz	벽에 십자가가 있어요.	Byeoge sipjagaga isseoyo.	Hay una cruz en la pared.
+별표	byeolpyo	el asterisco	별표를 누르세요.	Byeolpyoreul nureuseyo.	Pulse el asterisco.
+화살표	hwasalpyo	la señal de flecha	화살표를 따라가세요.	Hwasalpyoreul ttaragaseyo.	Siga la señal de flecha.
+한 줌	han jum	el puñado	쌀을 한 줌 넣으세요.	Ssareul han jum neoeuseyo.	Añade un puñado de arroz.
+한 모금	han mogeum	el sorbo	한 모금만요.	Han mogeummanyo.	Solo un sorbo, por favor.
+겹	gyeop	la capa	맨 위 겹은 크림이에요.	Maen wi gyeobeun keurimieyo.	La capa de arriba es de nata.
+## Móvil e internet 1 📱
+내리다	naerida	desplazarse hacia abajo	아래로 내려야 해요.	Araero naeryeoya haeyo.	Hay que desplazarse hacia abajo.
+입력하다	imnyeokhada	teclear	비밀번호를 입력해야 해요.	Bimilbeonhoreul imnyeokhaeya haeyo.	Hay que teclear la contraseña.
+삭제하다	sakjehada	borrar	사진을 삭제하지 마세요!	Sajineul sakjehaji maseyo!	¡No quiero borrar las fotos!
+로그아웃하다	rogeuauthada	cerrar sesión	로그아웃해야 해요.	Rogeuauthaeya haeyo.	Hay que cerrar sesión.
+설치하다	seolchihada	instalar	앱을 설치하세요.	Aebeul seolchihaseyo.	Hay que instalar la aplicación.
+다시 시작하다	dasi sijakhada	reiniciar	컴퓨터를 다시 시작해 보세요.	Keompyuteoreul dasi sijakhae boseyo.	Prueba a reiniciar el ordenador.
+차단하다	chadanhada	bloquear	이 번호를 차단할 거예요.	I beonhoreul chadanhal geoyeyo.	Voy a bloquear este número.
+음 소거	eum sogeo	el modo silencio	마이크는 음 소거를 해야 해요.	Maikeuneun eum sogeoreul haeya haeyo.	Hay que silenciar el micrófono.
+동기화하다	donggihwahada	sincronizar	휴대폰을 동기화하세요.	Hyudaeponeul donggihwahaseyo.	Hay que sincronizar el móvil.
+브라우저	beuraujeo	el navegador	다른 브라우저를 써 보세요.	Dareun beuraujeoreul sseo boseyo.	Prueba con otro navegador.
+## Móvil e internet 2 📱
+즐겨찾기	jeulgyeochatgi	el marcador	즐겨찾기를 추가하세요.	Jeulgyeochatgireul chugahaseyo.	Añade un marcador.
+비행기 모드	bihaenggi modeu	el modo avión	비행기 모드로 바꿔 주세요.	Bihaenggi modeuro bakkwo juseyo.	Active el modo avión.
+벨 소리	bel sori	el tono de llamada	벨 소리를 바꿨어요.	Bel sorireul bakkwosseoyo.	Cambié el tono de llamada.
+음성 사서함	eumseong saseoham	el buzón de voz	음성 사서함에 메시지를 남겼어요.	Eumseong saseohame mesijireul namgyeosseoyo.	Le dejé un mensaje en el buzón de voz.
+문자 메시지	munja mesiji	el mensaje de texto	문자 메시지 보냈어요.	Munja mesiji bonaesseoyo.	Te mandé un mensaje de texto.
+단체 채팅방	danche chaetingbang	el chat de grupo	단체 채팅방에 사진을 올렸어요.	Danche chaetingbange sajineul ollyeosseoyo.	Puse la foto en el chat de grupo.
+팟캐스트	patkaeseuteu	el pódcast	운전하면서 팟캐스트를 들어요.	Unjeonhamyeonseo patkaeseuteureul deureoyo.	Escucho un pódcast en el coche.
+인플루언서	inpeullueonseo	el influencer	그는 유명한 인플루언서예요.	Geuneun yumyeonghan inpeullueonseoyeyo.	Es un influencer famoso.
+터치스크린	teochiseukeurin	la pantalla táctil	터치스크린이 반응을 안 해요.	Teochiseukeurini baneungeul an haeyo.	La pantalla táctil no responde.
+## Más ideas abstractas-1 🧮
+역설	yeokseol	la paradoja	그건 역설이에요.	Geugeon yeokseorieyo.	Es una paradoja.
+원칙	wonchik	el principio moral	이건 원칙의 문제예요.	Igeon wonchigui munjeyeyo.	Es una cuestión de principio moral.
+능력	neungnyeok	la capacidad	그녀는 배우는 능력이 뛰어나요.	Geunyeoneun baeuneun neungnyeogi ttwieonayo.	Tiene gran capacidad de aprender.
+차질	chajil	el revés	작은 차질일 뿐이었어요.	Jageun chajiril ppunieosseoyo.	Solo fue un pequeño revés.
+성과	seonggwa	el desenlace	성과가 놀라워요.	Seonggwaga nollawoyo.	El desenlace fue sorprendente.
+허점	heojeom	el vacío legal	그는 법의 허점을 찾았어요.	Geuneun beobui heojeomeul chajasseoyo.	Encontró un vacío legal.
+이중 잣대	ijung jatdae	la doble moral	그건 이중 잣대예요.	Geugeon ijung jatdaeyeyo.	Eso es doble moral.
+최후의 수단	choehuui sudan	el último recurso	이것이 최후의 수단이에요.	Igeosi choehuui sudanieyo.	Este es el último recurso.
+사각지대	sagakjidae	el punto ciego	사각지대는 위험해요.	Sagakjidaeneun wiheomhaeyo.	El punto ciego es peligroso.
+우연	uyeon	la coincidencia	이런 우연이!	Ireon uyeoni!	¡Qué coincidencia!
+## Más ideas abstractas-2 🧮
+대조	daejo	el contraste	색의 대조가 아름다워요.	Saegui daejoga areumdawoyo.	Me gusta el contraste de colores.
+신뢰성	silloeseong	la credibilidad	그는 신뢰성을 잃었어요.	Geuneun silloeseongeul ireosseoyo.	Perdió toda credibilidad.
+결함	gyeolham	el defecto	계획에 결함이 있어요.	Gyehoege gyeolhami isseoyo.	Hay un defecto en tu plan.
+진실성	jinsilseong	la integridad	그는 진실성 있는 사람이에요.	Geuneun jinsilseong inneun saramieyo.	Es un hombre de gran integridad.
+자비	jabi	la piedad	왕은 자비를 베풀었어요.	Wangeun jabireul bepureosseoyo.	El rey tuvo piedad.
+예방 조치	yebang jochi	la precaución	이건 예방 조치일 뿐이에요.	Igeon yebang jochiil ppunieyo.	Es solo una precaución.
+종류	jongnyu	el surtido	이 가게는 종류가 많아요.	I gageneun jongnyuga manayo.	La tienda tiene un gran surtido.
+약점	yakjeom	la debilidad	초콜릿이 제 약점이에요.	Chokollisi je yakjeomieyo.	El chocolate es mi debilidad.
+비전	bijeon	la visión de futuro	회사에는 비전이 필요해요.	Hoesaeneun bijeoni piryohaeyo.	La empresa necesita una visión de futuro.
+특성	teukseong	el rasgo	정직은 좋은 특성이에요.	Jeongjigeun joeun teukseongieyo.	La honestidad es un buen rasgo.
+## Sociedad y activismo 1 🧑‍⚖️
+청원	cheongwon	la petición	청원에 서명했어요.	Cheongwone seomyeonghaesseoyo.	Firmé la petición.
+불매 운동	bulmae undong	el boicot	불매 운동이 시작됐어요.	Bulmae undongi sijakdwaesseoyo.	El boicot ha empezado.
+자선 행사	jaseon haengsa	el evento benéfico	학교에서 자선 행사를 했어요.	Hakgyoeseo jaseon haengsareul haesseoyo.	La escuela hizo un evento benéfico.
+모금	mogeum	la recaudación de fondos	모금이 잘되고 있어요.	Mogeumi jaldoego isseoyo.	La recaudación de fondos va bien.
+사회 계층	sahoe gyecheung	la clase social	사회 계층은 아직도 중요해요.	Sahoe gyecheungeun ajikdo jungyohaeyo.	La clase social todavía importa.
+혐오 발언	hyeomo bareon	el discurso de odio	혐오 발언은 금지돼 있어요.	Hyeomo bareoneun geumjidwae isseoyo.	El discurso de odio está prohibido.
+가정 폭력	gajeong pongnyeok	la violencia doméstica	가정 폭력은 범죄예요.	Gajeong pongnyeogeun beomjoeyeyo.	La violencia doméstica es un delito.
+성희롱	seonghuirong	el acoso sexual	이 법은 성희롱을 금지해요.	I beobeun seonghuirongeul geumjihaeyo.	La ley prohíbe el acoso sexual.
+동물권	dongmulgwon	los derechos de los animales	그녀는 동물권을 위해 싸워요.	Geunyeoneun dongmulgwoneul wihae ssawoyo.	Lucha por los derechos de los animales.
+## Sociedad y activismo 2 🧑‍⚖️
+한부모	hanbumo	la familia monoparental	여기서는 한부모가 도움을 받아요.	Yeogiseoneun hanbumoga doumeul badayo.	Aquí la familia monoparental recibe ayuda.
+은퇴	euntoe	la jubilación	은퇴를 기대하고 있어요.	Euntoereul gidaehago isseoyo.	Tengo ganas de la jubilación.
+재활원	jaehwarwon	el centro de rehabilitación	그는 재활원에 들어갔어요.	Geuneun jaehwarwone deureogasseoyo.	Entró en un centro de rehabilitación.
+정신 건강	jeongsin geongang	la salud mental	정신 건강도 중요해요.	Jeongsin geongangdo jungyohaeyo.	La salud mental también importa.
+일과 삶의 균형	ilgwa salmui gyunhyeong	la conciliación laboral	더 나은 일과 삶의 균형이 필요해요.	Deo naeun ilgwa salmui gyunhyeongi piryohaeyo.	Necesito una mejor conciliación laboral.
+도시화	dosihwa	la urbanización	도시화가 빨리 진행돼요.	Dosihwaga ppalli jinhaengdwaeyo.	La urbanización avanza rápido.
+인구 과잉	ingu gwaing	la superpoblación	인구 과잉은 큰 문제예요.	Ingu gwaingeun keun munjeyeyo.	La superpoblación es un gran problema.
+인력 부족	illyeok bujok	la escasez de mano de obra	여기는 인력 부족이 심해요.	Yeogineun illyeok bujogi simhaeyo.	Aquí hay escasez de mano de obra.
+두뇌 유출	dunoe yuchul	la fuga de cerebros	그 나라는 두뇌 유출을 걱정해요.	Geu naraneun dunoe yuchureul geokjeonghaeyo.	El país teme la fuga de cerebros.
+## Cara y aspecto 1 🙂
+점	jeom	el lunar	코 옆에 점이 있어요.	Ko yeope jeomi isseoyo.	Tiene un lunar cerca de la nariz.
+다크서클	dakeuseokeul	las ojeras	저는 다크서클이 있어요.	Jeoneun dakeuseokeuri isseoyo.	Tengo ojeras.
+광대뼈	gwangdaeppyeo	el pómulo	그는 광대뼈가 부러졌어요.	Geuneun gwangdaeppyeoga bureojyeosseoyo.	Se rompió el pómulo.
+말총머리	malchongmeori	la coleta	그녀는 말총머리를 했어요.	Geunyeoneun malchongmeorireul haesseoyo.	Lleva una coleta.
+흰머리	huinmeori	la cana	저기 흰머리가 있어요!	Jeogi huinmeoriga isseoyo!	¡Ahí hay una cana!
+구레나룻	gurenarut	las patillas	그는 긴 구레나룻이 있어요.	Geuneun gin gurenarusi isseoyo.	Lleva patillas largas.
+피어싱	pieosing	el piercing	그녀는 코에 피어싱을 했어요.	Geunyeoneun koe pieosingeul haesseoyo.	Lleva un piercing en la nariz.
+## Cara y aspecto 2 🙂
+선탠	seontaen	el bronceado	선탠이 예쁘네요!	Seontaeni yeppeuneyo!	¡Qué bonito bronceado!
+똥배	ttongbae	la barriga	그는 똥배가 있어요.	Geuneun ttongbaega isseoyo.	Tiene barriga.
+잘생기다	jalsaenggida	guapo	그는 정말 잘생겼어요.	Geuneun jeongmal jalsaenggyeosseoyo.	Es muy guapo.
+표정	pyojeong	la expresión de la cara	그의 표정이 바뀌었어요.	Geuui pyojeongi bakkwieosseoyo.	Cambió la expresión de la cara.
+몸짓	momjit	el gesto	아름다운 몸짓이었어요.	Areumdaun momjisieosseoyo.	Fue un bonito gesto.
+포커페이스	pokeopeiseu	la cara de póquer	그는 포커페이스예요.	Geuneun pokeopeiseuyeyo.	Tiene cara de póquer.
+도플갱어	dopeulgaengeo	el doble idéntico	당신의 도플갱어를 봤어요.	Dangsinui dopeulgaengeoreul bwasseoyo.	Ayer vi a tu doble idéntico.
+## Más ciencia 1 🧬
+유전학	yujeonhak	la genética	그녀는 유전학을 공부해요.	Geunyeoneun yujeonhageul gongbuhaeyo.	Estudia genética.
+항체	hangche	el anticuerpo	몸이 항체를 만들어요.	Momi hangchereul mandeureoyo.	El cuerpo crea un anticuerpo.
+줄기세포	julgisepo	la célula madre	줄기세포는 무엇이든 될 수 있어요.	Julgiseponeun mueosideun doel su isseoyo.	Una célula madre puede ser cualquier célula.
+효소	hyoso	la enzima	효소는 소화를 도와요.	Hyosoneun sohwareul dowayo.	Esta enzima ayuda a la digestión.
+신경 세포	singyeong sepo	la neurona	모든 신경 세포가 신호를 보내요.	Modeun singyeong sepoga sinhoreul bonaeyo.	Cada neurona envía señales.
+원자핵	wonjahaek	el núcleo	원자핵은 아주 작아요.	Wonjahaegeun aju jagayo.	El núcleo es diminuto.
+자기장	jagijang	el campo magnético	지구에는 자기장이 있어요.	Jigueneun jagijangi isseoyo.	La Tierra tiene un campo magnético.
+반도체	bandoche	el semiconductor	실리콘은 반도체예요.	Sillikoneun bandocheyeyo.	El silicio es un semiconductor.
+생명 공학	saengmyeong gonghak	la biotecnología	그는 생명 공학 회사에서 일해요.	Geuneun saengmyeong gonghak hoesaeseo ilhaeyo.	Trabaja en biotecnología.
+광년	gwangnyeon	el año luz	광년은 거리예요.	Gwangnyeoneun georiyeyo.	Un año luz es una distancia.
+## Más ciencia 2 🧬
+빅뱅	bikbaeng	la gran explosión	모든 것은 빅뱅으로 시작됐어요.	Modeun geoseun bikbaengeuro sijakdwaesseoyo.	Todo empezó con la gran explosión.
+무중력	mujungnyeok	la ingravidez	무중력에서는 떠다녀요.	Mujungnyeogeseoneun tteodanyeoyo.	En la ingravidez se flota.
+가속도	gasokdo	la aceleración	이 차는 가속도가 좋아요.	I chaneun gasokdoga joayo.	Este coche tiene buena aceleración.
+밀도	mildo	la densidad	기름은 물보다 밀도가 낮아요.	Gireumeun mulboda mildoga najayo.	El aceite tiene menor densidad que el agua.
+증발	jeungbal	la evaporación	열은 증발을 빠르게 해요.	Yeoreun jeungbareul ppareuge haeyo.	El calor acelera la evaporación.
+비커	bikeo	el vaso de precipitados	비커에 물을 부으세요.	Bikeoe mureul bueuseyo.	Echa agua en el vaso de precipitados.
+실험 가운	silheom gaun	la bata blanca	실험 가운을 입으세요.	Silheom gauneul ibeuseyo.	Póngase la bata blanca.
+우주 탐사선	uju tamsaseon	la sonda espacial	우주 탐사선이 화성에 도착했어요.	Uju tamsaseoni hwaseonge dochakhaesseoyo.	La sonda espacial llegó a Marte.
+양자 컴퓨터	yangja keompyuteo	el ordenador cuántico	양자 컴퓨터는 아주 빨라요.	Yangja keompyuteoneun aju ppallayo.	El ordenador cuántico es muy rápido.
+## Tiempo y discurso 1 ⏳
+이전에는	ijeoneneun	anteriormente	이전에는 여기가 학교였어요.	Ijeoneneun yeogiga hakgyoyeosseoyo.	Anteriormente, esto era una escuela.
+원래	wollae	originalmente	원래 이 집은 하얬어요.	Wollae i jibeun hayaesseoyo.	La casa era originalmente blanca.
+처음에는	cheoeumeneun	al principio	처음에는 어려웠어요.	Cheoeumeneun eoryeowosseoyo.	Al principio fue difícil.
+당장	dangjang	de inmediato	당장 이리 와!	Dangjang iri wa!	¡Ven de inmediato!
+장기적으로	janggijeogeuro	a la larga	장기적으로는 더 싸요.	Janggijeogeuroneun deo ssayo.	A la larga sale más barato.
+영영	yeongyeong	para siempre	그는 영영 떠났어요.	Geuneun yeongyeong tteonasseoyo.	Se fue para siempre.
+느닷없이	neudaseopsi	de repente	느닷없이 불이 꺼졌어요.	Neudaseopsi buri kkeojyeosseoyo.	De repente se fue la luz.
+난데없이	nandeeopsi	sin venir a cuento	그가 난데없이 전화했어요.	Geuga nandeeopsi jeonhwahaesseoyo.	Me llamó sin venir a cuento.
+나날이	nanari	día a día	그는 나날이 좋아지고 있어요.	Geuneun nanari joajigo isseoyo.	Mejora día a día.
+어느 정도	eoneu jeongdo	hasta cierto punto	어느 정도는 맞는 말이에요.	Eoneu jeongdoneun manneun marieyo.	Tienes razón hasta cierto punto.
+## Tiempo y discurso 2 ⏳
+대체로	daechero	en conjunto	대체로 만족해요.	Daechero manjokhaeyo.	En conjunto, estoy contento.
+요컨대	yokeondae	en resumen	요컨대 돈이 없어요.	Yokeondae doni eopseoyo.	En resumen, no hay dinero.
+말할 것도 없이	malhal geotdo eopsi	ni que decir tiene	말할 것도 없이 그가 이겼어요.	Malhal geotdo eopsi geuga igyeosseoyo.	Ni que decir tiene que ganó.
+엄밀히 말하면	eommilhi malhamyeon	en rigor	엄밀히 말하면 토마토는 과일이에요.	Eommilhi malhamyeon tomatoneun gwairieyo.	En rigor, el tomate es una fruta.
+무엇보다 먼저	mueotboda meonjeo	antes que nada	무엇보다 먼저, 감사합니다.	Mueotboda meonjeo, gamsahamnida.	Antes que nada, gracias.
+첫눈에	cheonnune	a primera vista	첫눈에는 쉬워 보여요.	Cheonnuneneun swiwo boyeoyo.	A primera vista parece fácil.
+늦어도	neujeodo	a más tardar	늦어도 금요일까지는 보내세요.	Neujeodo geumyoilkkajineun bonaeseyo.	Envíalo el viernes a más tardar.
+은밀히	eunmilhi	en secreto	둘은 은밀히 만났어요.	Dureun eunmilhi mannasseoyo.	Se vieron en secreto.
+하나씩	hanassik	uno por uno	하나씩 하세요.	Hanassik haseyo.	Hazlos uno por uno.
+## Bichos y animales salvajes 2-1 🦂
+메뚜기	mettugi	el saltamontes	메뚜기가 높이 뛰었어요.	Mettugiga nopi ttwieosseoyo.	El saltamontes saltó muy alto.
+귀뚜라미	gwitturami	el grillo	밤에 귀뚜라미가 울어요.	Bame gwitturamiga ureoyo.	Un grillo canta de noche.
+나방	nabang	la polilla	나방은 빛을 좋아해요.	Nabangeun bicheul joahaeyo.	La polilla vuela hacia la luz.
+무당벌레	mudangbeolle	la mariquita	무당벌레가 손에 앉았어요.	Mudangbeollega sone anjasseoyo.	Una mariquita se posó en mi mano.
+말벌	malbeol	la avispa	말벌에 쏘였어요.	Malbeore ssoyeosseoyo.	Me picó una avispa.
+벼룩	byeoruk	la pulga	우리 개에게 벼룩이 있어요.	Uri gaeege byeorugi isseoyo.	Mi perro tiene una pulga.
+진드기	jindeugi	la garrapata	진드기에 물렸어요.	Jindeugie mullyeosseoyo.	Me picó una garrapata.
+지네	jine	el ciempiés	지네는 다리가 많아요.	Jineneun dariga manayo.	El ciempiés tiene muchas patas.
+전갈	jeongal	el escorpión	전갈은 사막에 살아요.	Jeongareun samage sarayo.	El escorpión vive en el desierto.
+## Bichos y animales salvajes 2-2 🦂
+반딧불이	banditburi	la luciérnaga	반딧불이가 어둠 속에서 빛나요.	Banditburiga eodum sogeseo binnayo.	La luciérnaga brilla en la oscuridad.
+사마귀	samagwi	la mantis religiosa	사마귀가 파리를 잡았어요.	Samagwiga parireul jabasseoyo.	La mantis religiosa cazó una mosca.
+북극곰	bukgeukgom	el oso polar	북극곰은 얼음 위에 살아요.	Bukgeukgomeun eoreum wie sarayo.	El oso polar vive en el hielo.
+하이에나	haiena	la hiena	하이에나는 웃는 것 같아요.	Haienaneun unneun geot gatayo.	La hiena parece reírse.
+스컹크	seukeongkeu	la mofeta	스컹크는 냄새가 지독해요.	Seukeongkeuneun naemsaega jidokhaeyo.	La mofeta huele fatal.
+나무늘보	namuneulbo	el perezoso	나무늘보는 아주 느려요.	Namuneulboneun aju neuryeoyo.	El perezoso es muy lento.
+오리너구리	orineoguri	el ornitorrinco	오리너구리는 알을 낳아요.	Orineogurineun areul naayo.	El ornitorrinco pone huevos.
+해마	haema	el caballito de mar	해마는 천천히 헤엄쳐요.	Haemaneun cheoncheonhi heeomchyeoyo.	El caballito de mar nada despacio.
+호저	hojeo	el puercoespín	호저를 만지지 마세요!	Hojeoreul manjiji maseyo!	¡No toques el puercoespín!
+## Mascotas y cuerpo animal 🐶
+새끼 고양이	saekki goyangi	el gatito	새끼 고양이가 자고 있어요.	Saekki goyangiga jago isseoyo.	El gatito está dormido.
+병아리	byeongari	el pollito	병아리는 노란색이에요.	Byeongarineun noransaegieyo.	El pollito es amarillo.
+올챙이	olchaengi	el renacuajo	올챙이는 개구리가 돼요.	Olchaengineun gaeguriga dwaeyo.	El renacuajo se convierte en rana.
+목줄	mokjul	la correa	개에게 목줄을 하세요.	Gaeege mokjureul haseyo.	Lleve al perro con correa.
+개집	gaejip	la caseta del perro	개집을 만들었어요.	Gaejibeul mandeureosseoyo.	Papá construyó la caseta del perro.
+수조	sujo	la pecera	수조를 청소해야 해요.	Sujoreul cheongsohaeya haeyo.	Tengo que limpiar la pecera.
+발톱	baltop	la garra	독수리 발톱은 날카로워요.	Doksuri baltobeun nalkarowoyo.	La garra del águila es afilada.
+뿔	ppul	el cuerno	염소 뿔이 부러졌어요.	Yeomso ppuri bureojyeosseoyo.	La cabra se rompió un cuerno.
+발굽	balgup	la pezuña	말이 발굽을 다쳤어요.	Mari balgubeul dachyeosseoyo.	El caballo se hirió en la pezuña.
+갈기	galgi	la melena	사자의 갈기는 멋져요.	Sajaui galgineun meotjyeoyo.	El león tiene una gran melena.
+고양이 수염	goyangi suyeom	el bigote del gato	고양이 수염은 민감해요.	Goyangi suyeomeun mingamhaeyo.	El bigote del gato es sensible.
+송곳니	songgonni	el colmillo	뱀이 송곳니를 보였어요.	Baemi songgonnireul boyeosseoyo.	La serpiente enseñó un colmillo.
+## Flores y jardín 2 1 🌼
+데이지	deiji	la margarita	데이지를 꺾었어요.	Deijireul kkeokkeosseoyo.	Cortó una margarita.
+카네이션	kaneisyeon	el clavel	어머니께 카네이션을 드렸어요.	Eomeonikke kaneisyeoneul deuryeosseoyo.	Le regalé un clavel a mamá.
+민들레	mindeulle	el diente de león	아이가 민들레를 불어요.	Aiga mindeullereul bureoyo.	El niño sopla un diente de león.
+고사리	gosari	el helecho	고사리는 그늘에서 자라요.	Gosarineun geuneureseo jarayo.	El helecho crece a la sombra.
+담쟁이	damjaengi	la hiedra	담쟁이가 벽을 덮었어요.	Damjaengiga byeogeul deopeosseoyo.	La hiedra cubre la pared.
+네잎클로버	neipkeullobeo	el trébol de cuatro hojas	저기 네잎클로버가 있어요!	Jeogi neipkeullobeoga isseoyo!	¡Ahí hay un trébol de cuatro hojas!
+연꽃	yeonkkot	la flor de loto	연꽃은 물에서 자라요.	Yeonkkocheun mureseo jarayo.	La flor de loto crece en el agua.
+국화	gukhwa	el crisantemo	국화는 가을에 피어요.	Gukhwaneun gaeure pieoyo.	El crisantemo florece en otoño.
+## Flores y jardín 2 2 🌼
+수국	suguk	la hortensia	수국은 그늘을 좋아해요.	Sugugeun geuneureul joahaeyo.	La hortensia prefiere la sombra.
+양귀비	yanggwibi	la amapola	들판에 양귀비가 자라요.	Deulpane yanggwibiga jarayo.	Una amapola crece en el campo.
+꽃봉오리	kkotbongori	el capullo	꽃봉오리가 열렸어요.	Kkotbongoriga yeollyeosseoyo.	El capullo se abrió.
+그루터기	geuruteogi	el tocón	그루터기에 앉았어요.	Geuruteogie anjasseoyo.	Se sentó en un tocón.
+화단	hwadan	el macizo de flores	화단을 밟지 마세요.	Hwadaneul bapji maseyo.	No pises el macizo de flores.
+퇴비	toebi	el compost	퇴비를 흙에 섞으세요.	Toebireul heulge seokkeuseyo.	Mezcla el compost con la tierra.
+전지가위	jeonjigawi	las tijeras de podar	전지가위가 녹슬었어요.	Jeonjigawiga nokseureosseoyo.	Las tijeras de podar están oxidadas.
+## Tipos de personas 1 🦉
+책벌레	chaekbeolle	el ratón de biblioteca	그녀는 책벌레예요.	Geunyeoneun chaekbeolleyeyo.	Es un ratón de biblioteca.
+올빼미형 인간	olppaemihyeong ingan	el noctámbulo	저는 올빼미형 인간이에요.	Jeoneun olppaemihyeong inganieyo.	Soy un noctámbulo.
+아침형 인간	achimhyeong ingan	el madrugador	아버지는 아침형 인간이에요.	Abeojineun achimhyeong inganieyo.	Mi padre es muy madrugador.
+일중독자	iljungdokja	el adicto al trabajo	그는 일중독자예요.	Geuneun iljungdokjayeyo.	Es un adicto al trabajo.
+완벽주의자	wanbyeokjuuija	el perfeccionista	그는 완벽주의자예요.	Geuneun wanbyeokjuuijayeyo.	Es un perfeccionista.
+울보	ulbo	el llorón	울보라고 놀렸어요.	Ulborago nollyeosseoyo.	Lo llamaban llorón.
+따라쟁이	ttarajaengi	el copión	너는 따라쟁이야!	Neoneun ttarajaengiya!	¡Eres un copión!
+말썽꾸러기	malsseongkkureogi	el alborotador	그는 학교에서 말썽꾸러기였어요.	Geuneun hakgyoeseo malsseongkkureogiyeosseoyo.	En el colegio era un alborotador.
+## Tipos de personas 2 🦉
+수다쟁이	sudajaengi	el parlanchín	제 삼촌은 수다쟁이예요.	Je samchoneun sudajaengiyeyo.	Mi tío es un parlanchín.
+구두쇠	gudusoe	el tacaño	그 구두쇠는 절대 돈을 안 내요.	Geu gudusoeneun jeoldae doneul an naeyo.	Ese tacaño nunca paga.
+대식가	daesikga	el comilón	그는 대식가예요.	Geuneun daesikgayeyo.	Es un comilón.
+미식가	misikga	el sibarita	그는 진짜 미식가예요.	Geuneun jinjja misikgayeyo.	Es un verdadero sibarita.
+몽상가	mongsangga	el soñador	그는 몽상가예요.	Geuneun mongsanggayeyo.	Es un soñador.
+괴짜	goejja	el bicho raro	이웃은 괴짜예요.	Iuseun goejjayeyo.	Mi vecino es un bicho raro.
+신인	sinin	el novato	그는 아직 신인이에요.	Geuneun ajik sininieyo.	Todavía es un novato.
+약자	yakja	el menos favorito	모두가 약자를 응원해요.	Moduga yakjareul eungwonhaeyo.	Todos animan al menos favorito.
+## Partidos y torneos 1 🏅
+페널티 킥	peneolti kik	el penalti	심판이 페널티 킥을 줬어요.	Simpani peneolti kigeul jwosseoyo.	El árbitro pitó un penalti.
+오프사이드	opeusaideu	el fuera de juego	그건 오프사이드였어요!	Geugeon opeusaideuyeosseoyo!	¡Fue fuera de juego!
+코너킥	koneokik	el saque de esquina	코너킥에서 골이 나왔어요.	Koneokigeseo gori nawasseoyo.	Marcaron de un saque de esquina.
+자책골	jachaekgol	el autogol	수비수가 자책골을 넣었어요.	Subisuga jachaekgoreul neoeosseoyo.	El defensa marcó un autogol.
+하프 타임	hapeu taim	el descanso del partido	하프 타임에 물을 마셨어요.	Hapeu taime mureul masyeosseoyo.	En el descanso del partido bebieron agua.
+교체 선수	gyoche seonsu	el suplente	교체 선수가 들어왔어요.	Gyoche seonsuga deureowasseoyo.	Entró el suplente.
+이어달리기	ieodalligi	la carrera de relevos	우리가 이어달리기에서 이겼어요.	Uriga ieodalligieseo igyeosseoyo.	Ganamos la carrera de relevos.
+멀리뛰기	meollittwigi	el salto de longitud	그녀는 멀리뛰기를 해요.	Geunyeoneun meollittwigireul haeyo.	Practica el salto de longitud.
+높이뛰기	nopittwigi	el salto de altura	높이뛰기는 어려워요.	Nopittwigineun eoryeowoyo.	El salto de altura es difícil.
+단거리 달리기	dangeori dalligi	el esprint	그가 단거리 달리기에서 이겼어요.	Geuga dangeori dalligieseo igyeosseoyo.	Ganó el esprint.
+레슬링	reseulling	la lucha libre	그는 레슬링을 해요.	Geuneun reseullingeul haeyo.	Practica lucha libre.
+## Partidos y torneos 2 🏅
+당구	danggu	el billar	우리는 당구를 쳤어요.	Urineun danggureul chyeosseoyo.	Jugamos al billar.
+볼링	bolling	los bolos	금요일마다 볼링을 쳐요.	Geumyoilmada bollingeul chyeoyo.	Los viernes jugamos a los bolos.
+홈런	homneon	el jonrón	그가 홈런을 쳤어요!	Geuga homneoneul chyeosseoyo!	¡Bateó un jonrón!
+피겨 스케이팅	pigyeo seukeiting	el patinaje artístico	피겨 스케이팅 보는 걸 좋아해요.	Pigyeo seukeiting boneun geol joahaeyo.	Me gusta ver patinaje artístico.
+번지 점프	beonji jeompeu	el puenting	번지 점프를 해 봤어요?	Beonji jeompeureul hae bwasseoyo?	¿Has hecho puenting?
+스카이다이빙	seukaidaibing	el paracaidismo	그녀의 취미는 스카이다이빙이에요.	Geunyeoui chwimineun seukaidaibingieyo.	Su afición es el paracaidismo.
+금메달	geummedal	la medalla de oro	그녀가 금메달을 땄어요.	Geunyeoga geummedareul ttasseoyo.	Ganó la medalla de oro.
+트로피	teuropi	el trofeo	주장이 트로피를 들었어요.	Jujangi teuropireul deureosseoyo.	El capitán levantó el trofeo.
+도핑	doping	el dopaje	그는 도핑으로 퇴출됐어요.	Geuneun dopingeuro toechuldwaesseoyo.	Lo expulsaron por dopaje.
+스포츠맨십	seupocheumaensip	la deportividad	좋은 스포츠맨십을 보여 줬어요.	Joeun seupocheumaensibeul boyeo jwosseoyo.	Mostraron gran deportividad.
+## Economía e inversión 📉
+수요와 공급	suyowa gonggeup	la oferta y la demanda	가격은 수요와 공급이 정해요.	Gagyeogeun suyowa gonggeubi jeonghaeyo.	La oferta y la demanda deciden el precio.
+생활비	saenghwalbi	el coste de la vida	여기는 생활비가 비싸요.	Yeogineun saenghwalbiga bissayo.	El coste de la vida es alto aquí.
+구매력	gumaeryeok	el poder adquisitivo	구매력이 떨어졌어요.	Gumaeryeogi tteoreojyeosseoyo.	Bajó el poder adquisitivo.
+순이익	suniik	el beneficio neto	순이익이 두 배가 됐어요.	Suniigi du baega dwaesseoyo.	El beneficio neto se duplicó.
+고정비	gojeongbi	el coste fijo	임대료는 고정비예요.	Imdaeryoneun gojeongbiyeyo.	El alquiler es un coste fijo.
+연소득	yeonsodeuk	los ingresos anuales	연소득을 적어 주세요.	Yeonsodeugeul jeogeo juseyo.	Indique sus ingresos anuales.
+포트폴리오	poteupollio	la cartera de inversiones	포트폴리오를 확인하고 있어요.	Poteupollioreul hwaginhago isseoyo.	Estoy revisando mi cartera de inversiones.
+암호 화폐	amho hwapye	la criptomoneda	이 암호 화폐는 위험해요.	I amho hwapyeneun wiheomhaeyo.	Esta criptomoneda es arriesgada.
+무역 적자	muyeok jeokja	el déficit comercial	무역 적자가 커졌어요.	Muyeok jeokjaga keojyeosseoyo.	El déficit comercial aumentó.
+신용 등급	sinyong deunggeup	la calificación crediticia	신용 등급이 떨어졌어요.	Sinyong deunggeubi tteoreojyeosseoyo.	Bajó mi calificación crediticia.
+무이자	muija	sin intereses	이건 무이자 대출이에요.	Igeon muija daechurieyo.	Es un préstamo sin intereses.
+돼지 저금통	dwaeji jeogeumtong	la hucha	돼지 저금통에 동전을 넣어요.	Dwaeji jeogeumtonge dongjeoneul neoeoyo.	Mete las monedas en la hucha.

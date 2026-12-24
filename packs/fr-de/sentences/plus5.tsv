@@ -1,0 +1,541 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+die Vereinigten Staaten	Die Vereinigten Staaten sind mein Ziel fürs Studium.		Je pars étudier aux États-Unis.
+Kanada	Meine Tante lebt in Kanada.		Ma tante vit au Canada.
+Mexiko	Wir sahen in Mexiko Pyramiden.		On a vu des pyramides au Mexique.
+Kuba	Wir haben auf Kuba die ganze Nacht getanzt.		On a dansé toute la nuit à Cuba.
+Brasilien	In Brasilien spricht man Portugiesisch.		Le Brésil parle portugais.
+Argentinien	Tango kommt aus Argentinien.		Le tango vient d'Argentine.
+Chile	Dieser Wein kommt aus Chile.		Ce vin vient du Chili.
+Peru	Die Kartoffel stammt aus Peru.		La pomme de terre vient du Pérou.
+Kolumbien	Ich habe Freunde in Kolumbien.		J'ai des amis en Colombie.
+Afrika	Löwen leben in Afrika.		Les lions vivent en Afrique.
+Ägypten	Ägypten ist sehr trocken.		L'Égypte est très sèche.
+Marokko	Die Fähre fährt nach Marokko.		Un bateau va au Maroc.
+Kenia	In Kenia sahen wir Giraffen.		On a vu des girafes en visitant le Kenya.
+Nigeria	Der Sänger kommt aus Nigeria.		Ce chanteur vient du Nigeria.
+Südafrika	Im Juli ist in Südafrika Winter.		En juillet, c'est l'hiver en Afrique du Sud.
+Australien	Ich habe ein Jahr in Australien gearbeitet.		J'ai travaillé un an en Australie.
+Neuseeland	Neuseeland ist sehr weit weg.		La Nouvelle-Zélande est très loin.
+Englisch	Ich lerne Englisch.		J'apprends l'anglais.
+Chinesisch	Sprechen Sie Chinesisch?		Parlez-vous chinois ?
+Japanisch	Japanisch gefällt mir.		Le japonais me plaît.
+Koreanisch	Wie sagt man das auf Koreanisch?		Comment dit-on ça en coréen ?
+Französisch	Ich habe in der Schule Französisch gelernt.		J'ai appris le français à l'école.
+Deutsch	Ich spreche ein wenig Deutsch.		Je parle un peu allemand.
+Spanisch	Ich möchte Spanisch lernen.		Je veux apprendre l'espagnol.
+Italienisch	Er spricht sehr gut Italienisch.		Il parle très bien italien.
+Russisch	Hast du mal Russisch gelernt?		As-tu déjà étudié le russe ?
+Arabisch	Meine Mutter spricht Arabisch.		Ma mère parle arabe.
+Portugiesisch	Ich lerne Portugiesisch mit Liedern.		J'apprends le portugais en chansons.
+Latein	Ärzte lernten früher Latein.		Les médecins apprenaient le latin.
+das Christentum	Ich las ein Buch über das Christentum.		J'ai lu un livre sur le christianisme.
+der Buddhismus	Er interessiert sich für den Buddhismus.		Il s'intéresse au bouddhisme.
+der Islam	Der Islam entstand im 7. Jahrhundert.		L'islam est né au VIIe siècle.
+der Hinduismus	Im Hinduismus sind Kühe heilig.		La vache est sacrée dans l'hindouisme.
+das Judentum	Das Judentum ist eine sehr alte Religion.		Le judaïsme est une religion très ancienne.
+der Papst	Heute wurde der Papst gewählt.		On a élu le pape.
+das Erntedankfest	Das Erntedankfest ist an einem Donnerstag.		L'Action de grâce tombe un jeudi.
+Halloween	Halloween ist am 31. Oktober.		Halloween est le 31 octobre.
+der Weihnachtsbaum	Die Geschenke liegen unter dem Weihnachtsbaum.		Les cadeaux sont sous le sapin de Noël.
+der Weihnachtsmann	Kinder glauben an den Weihnachtsmann.		Les enfants croient au père Noël.
+der Valentinstag	Ich habe den Valentinstag vergessen!		J'ai oublié la Saint-Valentin !
+das chinesische Neujahr	Meist ist das chinesische Neujahr im Februar.		Le Nouvel An lunaire est souvent en février.
+der Merkur	Der Merkur ist sehr klein.		Mercure est une petite planète.
+die Venus	Die Venus ist sehr heiß.		Vénus est très chaude.
+der Jupiter	Der Jupiter hat viele Monde.		Jupiter a beaucoup de lunes.
+der Saturn	Ich sah den Saturn durchs Teleskop.		J'ai vu Saturne au télescope.
+die Milchstraße	Wir leben in der Milchstraße.		Nous vivons dans la Voie lactée.
+das Polarlicht	Wir fuhren nach Norden, um das Polarlicht zu sehen.		On est allés voir l'aurore boréale.
+der Horizont	Am Horizont ist ein Schiff.		Il y a un bateau à l'horizon.
+das Sonnenlicht	Das Zimmer hat viel Sonnenlicht.		Il y a beaucoup de lumière du soleil dans la chambre.
+das Mondlicht	Das Mondlicht scheint aufs Meer.		Le clair de lune éclaire la mer.
+die Brise	Ich mag die Brise am Meer.		J'aime la brise de mer.
+der Schneesturm	Wir verliefen uns im Schneesturm.		On s'est perdus dans la tempête de neige.
+die Schneeflocke	Eine Schneeflocke fiel auf meine Nase.		Un flocon de neige est tombé sur mon nez.
+der Tau	Der Tau machte meine Schuhe nass.		La rosée a mouillé mes chaussures.
+die Hitzewelle	Trinken Sie viel bei einer Hitzewelle.		Buvez beaucoup pendant la canicule.
+die Regenzeit	In der Regenzeit trocknet nichts.		Rien ne sèche à la saison des pluies.
+der Chirurg	Dieser Chirurg ist berühmt.		Ce chirurgien est célèbre.
+der Bibliothekar	Fragen Sie den Bibliothekar.		Demandez au bibliothécaire.
+der Kassierer	Geben Sie dem Kassierer die Karte.		Donnez la carte au caissier.
+der Gärtner	Der Gärtner kommt montags.		Le jardinier vient le lundi.
+die Putzkraft	Wir suchen eine Putzkraft.		On cherche un agent d'entretien.
+das Model	Das Model ist sehr groß.		Le mannequin est très grand.
+der Sportler	Er ist ein großer Sportler.		C'est un grand athlète.
+der Musiker	Mein Freund ist Musiker.		Mon ami est musicien.
+der Tänzer	Ein Tänzer übt jeden Tag.		Un danseur s'entraîne chaque jour.
+der Politiker	Er ist ein ehrlicher Politiker.		C'est un politicien honnête.
+der Ökonom	Er ist Ökonom bei einer Bank.		Il est économiste dans une banque.
+der Mathematiker	Er war ein großer Mathematiker.		C'était un grand mathématicien.
+der Rezeptionist	Der Rezeptionist spricht drei Sprachen.		Le réceptionniste parle trois langues.
+der Taxifahrer	Ich zeigte dem Taxifahrer die Adresse.		J'ai montré l'adresse au chauffeur de taxi.
+der Berater	Wir brauchen einen Berater.		Il nous faut un conseiller.
+der Entdecker	Der Entdecker kam nie zurück.		L'explorateur n'est jamais revenu.
+der Pirat	Der Junge geht als Pirat.		Le garçon est déguisé en pirate.
+der Anführer	Wer ist der Anführer?		Qui est le meneur ?
+der Bettler	Ein Bettler sitzt vor dem Bahnhof.		Un mendiant est assis devant la gare.
+der Adlige	Der Adlige hatte kein Geld.		C'était un noble sans argent.
+die Schöpfkelle	Die Schöpfkelle ist heiß.		La louche est chaude.
+die Essstäbchen	Meine Essstäbchen sind heruntergefallen.		Mes baguettes sont tombées.
+der Becher	Mein Becher ist kaputt.		Ma grande tasse est cassée.
+der Krug	Der Krug ist leer.		La carafe est vide.
+die Waage	Die Waage ist kaputt.		La balance est cassée.
+das Sieb	Ich brauche ein Sieb.		Il me faut une passoire.
+der Trichter	Der Trichter ist zu klein.		L'entonnoir est trop petit.
+das Nudelholz	Ich finde das Nudelholz nicht.		Je ne trouve pas le rouleau à pâtisserie.
+die Frischhaltefolie	Die Frischhaltefolie ist alle.		Il n'y a plus de film alimentaire.
+die Alufolie	Keine Alufolie in die Mikrowelle!		Pas de papier d'aluminium au micro-ondes !
+der Untersetzer	Dieser Untersetzer ist aus Holz.		Ce sous-verre est en bois.
+der Gasherd	Wir haben einen Gasherd gekauft.		On a acheté une cuisinière.
+der Reiskocher	Ohne Reiskocher kann ich nicht leben.		Je ne peux pas vivre sans cuiseur à riz.
+das Einmachglas	Ich bekomme das Einmachglas nicht auf.		Je n'arrive pas à ouvrir le bocal.
+die Thermosflasche	Ich habe die Thermosflasche zu Hause vergessen.		J'ai oublié ma bouteille thermos à la maison.
+die Notaufnahme	Wir warteten vier Stunden in der Notaufnahme.		On a attendu quatre heures aux urgences.
+die Allergie	Im Frühling ist meine Allergie schlimmer.		Mon allergie empire au printemps.
+das Übergewicht	Übergewicht bei Kindern nimmt zu.		L'obésité des enfants augmente.
+die Lebensmittelvergiftung	Im Sommer droht oft eine Lebensmittelvergiftung.		L'intoxication alimentaire est fréquente en été.
+die Verstopfung	Ich habe seit drei Tagen Verstopfung.		J'ai de la constipation depuis trois jours.
+der Durchfall	Bei Durchfall viel trinken!		En cas de diarrhée, buvez beaucoup.
+die Lungenentzündung	Eine Lungenentzündung ist gefährlich.		La pneumonie peut être grave.
+die Demenz	Demenz betrifft das Gedächtnis.		La démence touche la mémoire.
+die Karies	Süßes verursacht Karies.		Les bonbons causent la carie.
+das Gebiss	Das Gebiss liegt im Glas.		Le dentier est dans le verre.
+die Zahnspange	Ich hatte zwei Jahre eine Zahnspange.		J'ai porté un appareil dentaire deux ans.
+das Hörgerät	Mit dem Hörgerät höre ich gut.		J'entends bien avec mon appareil auditif.
+die Kontaktlinse	Diese Kontaktlinse tut weh.		Cette lentille de contact me fait mal.
+die Schlaftablette	Tee ist besser als eine Schlaftablette.		Une tisane vaut mieux qu'un somnifère.
+ansteckend	Lachen ist ansteckend.		Le rire est contagieux.
+die Pflege	Zu Hause bekommt er die Pflege.		Il reçoit des soins à domicile.
+der Aspekt	Die Sicherheit ist ein wichtiger Aspekt.		La sécurité est un aspect important.
+der Zusammenhang	Lernen Sie Wörter im Zusammenhang.		Apprenez les mots en contexte.
+der Zweck	Das Leben hat einen Zweck.		La vie a une finalité.
+der Vorgang	Ich erkläre den Vorgang.		J'explique le processus.
+die Phase	Das ist nur eine Phase.		Ce n'est qu'une phase.
+das Hindernis	Geld ist das größte Hindernis.		L'argent est le plus gros obstacle.
+die Kluft	Wir müssen die Kluft schließen.		Il faut réduire l'écart.
+die Tendenz	Diese Tendenz wird anhalten.		Cette tendance va durer.
+die Grundlage	Wir brauchen eine solide Grundlage.		Il faut un fondement solide.
+das Ausmaß	Niemand kennt das Ausmaß des Problems.		Personne ne connaît l'ampleur du problème.
+die Notwendigkeit	Veränderung ist eine Notwendigkeit.		Le changement est une nécessité.
+die Realität	Die Realität ist kein Film.		La réalité n'est pas un film.
+die Verwirrung	Die Sitzung endete in Verwirrung.		La réunion a fini dans la confusion.
+das Unheil	Wir sind dem Unheil entgangen.		On a évité une calamité.
+die Vergebung	Er bat um Vergebung.		Il a demandé pardon.
+die Würde	Sie ging mit Würde.		Elle est partie avec dignité.
+das Kulturerbe	Wir müssen unser Kulturerbe schützen.		Protégeons notre patrimoine.
+das Benehmen	Wir lehren Kinder gutes Benehmen.		On apprend aux enfants les bonnes manières.
+der erste Eindruck	Der erste Eindruck war falsch.		Ma première impression était fausse.
+die Versöhnung	Es ist Zeit für eine Versöhnung.		C'est l'heure de la réconciliation.
+die Treue	Treue kann man nicht kaufen.		La loyauté ne s'achète pas.
+der Verrat	Sie verzieh den Verrat nie.		Elle n'a pas pardonné la trahison.
+der Klatsch	Das ist nur Klatsch.		Ce n'est qu'un commérage.
+das Privatleben	Er spricht nie über sein Privatleben.		Il ne parle pas de sa vie privée.
+die unerwiderte Liebe	Die unerwiderte Liebe tut weh.		Un amour impossible fait mal.
+das Zugehörigkeitsgefühl	Ein Team schafft ein Zugehörigkeitsgefühl.		L'équipe crée un sentiment d'appartenance.
+der Ruf	Lügen ruinierten seinen Ruf.		Les mensonges ont ruiné sa réputation.
+der Erzfeind	Der Held besiegt seinen Erzfeind.		Le héros bat son ennemi juré.
+die Gleichgültigkeit	Seine Gleichgültigkeit überraschte mich.		Son indifférence m'a surpris.
+die Gastfreundschaft	Das Dorf ist für seine Gastfreundschaft bekannt.		Ce village est connu pour son hospitalité.
+ein Kinderspiel	Für mich ist das ein Kinderspiel.		Pour moi, c'est un jeu d'enfant.
+die Zeit totschlagen	Womit kann ich die Zeit totschlagen?		Il me faut quelque chose pour tuer le temps.
+im Handumdrehen	Das Jahr war im Handumdrehen vorbei.		L'année a passé en un clin d'œil.
+zwei Fliegen mit einer Klappe	Mit dem Rad schlage ich zwei Fliegen mit einer Klappe.		Le vélo, c'est d'une pierre deux coups.
+die Spitze des Eisbergs	Wir sehen nur die Spitze des Eisbergs.		On ne voit que la partie émergée de l'iceberg.
+überglücklich	Ich bin überglücklich!		Je suis aux anges !
+die Sackgasse	Die Gespräche stecken in einer Sackgasse.		Les discussions sont dans l'impasse.
+die letzte Minute	Die letzte Minute hat alles geändert.		Tout a changé à la dernière minute.
+die Traumchance	Ich habe eine Traumchance verpasst.		J'ai raté une occasion en or.
+der Sündenbock	Ich bin nicht euer Sündenbock.		Je ne suis pas ton bouc émissaire.
+der Teufelskreis	Wir müssen den Teufelskreis durchbrechen.		Il faut briser le cercle vicieux.
+die Notlüge	Jeder benutzt manchmal eine Notlüge.		Tout le monde dit parfois un pieux mensonge.
+das Taschentuch	Er trocknete die Tränen mit einem Taschentuch.		Il a séché ses larmes avec un mouchoir.
+der Geldbeutel	Mein Geldbeutel ist leer.		Mon porte-monnaie est vide.
+der Schlüsselanhänger	Mein Schlüsselanhänger ist ein kleiner Bär.		Mon porte-clés est un petit ours.
+das Feuerzeug	Das Feuerzeug funktioniert nicht.		Ce briquet ne marche pas.
+das Streichholz	Ich habe nur noch ein Streichholz.		Il me reste une allumette.
+der Aschenbecher	Einen Aschenbecher, bitte.		Un cendrier, s'il vous plaît.
+die Zigarette	Haben Sie eine Zigarette?		Vous avez une cigarette ?
+die Lupe	Wir sahen die Ameise unter der Lupe.		On a regardé la fourmi à la loupe.
+die Armbanduhr	Papa schenkte mir eine Armbanduhr.		Papa m'a donné sa montre.
+das Armband	Mein Armband ist gerissen.		Mon bracelet s'est cassé.
+die Brosche	Sie trägt eine Brosche am Mantel.		Elle porte une broche sur son manteau.
+die Sicherheitsnadel	Ich habe es mit einer Sicherheitsnadel befestigt.		J'ai mis une épingle à nourrice.
+der Spazierstock	Er hat seinen Spazierstock vergessen.		Il a oublié sa canne.
+die Schlafmaske	Im Flugzeug bekam ich eine Schlafmaske.		On m'a donné un masque de nuit.
+die Ohrstöpsel	Ohne Ohrstöpsel kann ich nicht schlafen.		Je ne dors pas sans bouchons d'oreilles.
+das Megafon	Das Megafon ist zu laut.		Le mégaphone est trop fort.
+die Sprühdose	Die Sprühdose ist leer.		La bombe aérosol est vide.
+das Verlängerungskabel	Das Verlängerungskabel ist zu kurz.		La rallonge est trop courte.
+der Thermostat	Der Thermostat ist kaputt.		Le thermostat est cassé.
+der Rauchmelder	Jedes Zimmer hat einen Rauchmelder.		Chaque pièce a un détecteur de fumée.
+der Buntstift	Der Buntstift ist abgebrochen.		Le crayon de couleur est cassé.
+der Bleistiftspitzer	Ich finde den Bleistiftspitzer nicht.		Je ne trouve pas mon taille-crayon.
+der Textmarker	Mein gelber Textmarker ist leer.		Mon surligneur jaune est sec.
+das Federmäppchen	Ich habe mein Federmäppchen zu Hause vergessen.		J'ai laissé ma trousse à la maison.
+die Kreide	Du hast Kreide an den Händen.		Tu as de la craie sur les mains.
+die Tafel	Ich kann die Tafel nicht sehen.		Je ne vois pas le tableau noir.
+das Notizbuch	Ich brauche ein neues Notizbuch.		Il me faut un nouveau carnet.
+das Tagebuch	Lies nicht mein Tagebuch!		Ne lis pas mon journal intime !
+der Klebezettel	Schreib die Nummer auf einen Klebezettel.		Écris le numéro sur un pense-bête.
+die Anwesenheit	Der Lehrer prüft die Anwesenheit.		On vérifie la présence en cours.
+der Schulverweis	Ein Schulverweis ist selten.		Le renvoi définitif est rare.
+der Schulausflug	Der Schulausflug war toll.		La sortie scolaire était géniale.
+die Schul-AG	Die Schul-AG trifft sich donnerstags.		Le club scolaire se réunit le jeudi.
+der Lieferwagen	Draußen steht ein weißer Lieferwagen.		Il y a une camionnette blanche dehors.
+der Motorroller	Mein Motorroller wurde gestohlen.		On m'a volé mon scooter.
+das Elektroauto	Ich muss mein Elektroauto laden.		Je dois charger ma voiture électrique.
+der Sportwagen	Ein Sportwagen ist teuer.		Une voiture de sport coûte cher.
+das Wohnmobil	Wir schlafen im Wohnmobil.		On dort dans le camping-car.
+das Cabrio	Ich habe ein Cabrio gemietet.		J'ai loué une décapotable.
+das Dreirad	Mein erstes Dreirad war rot.		Mon premier tricycle était rouge.
+der Scheinwerfer	Der Scheinwerfer ist zu hell.		Ce phare avant est trop fort.
+der Rückspiegel	Der Rückspiegel ist kaputt.		Le rétroviseur est cassé.
+die Hupe	Die Hupe funktioniert nicht.		Le klaxon ne marche pas.
+der Scheibenwischer	Ich brauche einen neuen Scheibenwischer.		Il me faut un nouvel essuie-glace.
+das Nummernschild	Das Auto hatte kein Nummernschild.		L'auto n'avait pas de plaque d'immatriculation.
+das Pedal	Tritt aufs Pedal!		Appuie sur la pédale !
+der Sattel	Stell den Sattel tiefer.		Baisse la selle.
+die Umleitung	Die Umleitung kostete uns eine halbe Stunde.		La déviation nous a coûté une demi-heure.
+die Panne	Die Panne kostete uns zwei Stunden.		La panne nous a coûté deux heures.
+der Seestern	Ein Seestern hat fünf Arme.		L'étoile de mer a cinq bras.
+die Alge	Eine Alge klebt an meinem Fuß.		J'ai une algue au pied.
+der Regenschauer	Es kommt ein Regenschauer.		Une averse est prévue.
+der Frost	Der Frost hat die Blumen zerstört.		Le givre a tué les fleurs.
+die Böe	Eine Böe schlug die Tür zu.		Une rafale a claqué la porte.
+die Kältewelle	In der Kältewelle froren die Rohre ein.		La vague de froid a gelé les tuyaux.
+unter null	Die Temperatur fiel unter null.		La température est tombée en dessous de zéro.
+der Eiszapfen	Der Eiszapfen kann herunterfallen.		Le glaçon suspendu peut tomber.
+die Pfütze	Ich bin in eine Pfütze getreten.		J'ai marché dans une flaque.
+schwül	Ich hasse es, wenn es schwül ist.		Je déteste ce temps lourd et humide.
+das Dehnen	Dehnen ist gut für den Rücken.		Les étirements sont bons pour le dos.
+der Liegestütz	Ich schaffe keinen Liegestütz.		Je ne peux pas faire une seule pompe.
+der Sit-up	Ein Sit-up ist anstrengend.		Les abdominaux, c'est dur.
+die Hantel	Heb die Hantel langsam.		Soulève l'haltère lentement.
+das Krafttraining	Krafttraining stärkt die Knochen.		La musculation renforce les os.
+das Körperfett	Wir haben mein Körperfett gemessen.		On a mesuré ma masse grasse.
+die Kalorie	Jede Kalorie zählt.		Chaque calorie compte.
+der Nährstoff	Jeder Nährstoff hat eine Aufgabe.		Chaque nutriment a son rôle.
+das Kohlenhydrat	Auch Stärke ist ein Kohlenhydrat.		L'amidon est aussi un glucide.
+die Ballaststoffe	Essen Sie mehr Ballaststoffe.		Mangez plus de fibres.
+der Blutzucker	Ich messe täglich meinen Blutzucker.		Je mesure ma glycémie chaque jour.
+die Überarbeitung	Überarbeitung ist gefährlich.		Le surmenage est dangereux.
+der Tiefschlaf	Er ist im Tiefschlaf.		Il est en plein sommeil profond.
+die Körperhaltung	Achte auf deine Körperhaltung.		Corrigez votre posture.
+die Perle	Diese Perle ist echt.		Cette perle est vraie.
+der Rubin	In der Krone ist ein Rubin.		Il y a un rubis dans la couronne.
+der Smaragd	Sie trägt einen Ring mit einem Smaragd.		Elle porte une bague avec une émeraude.
+der Saphir	Er schenkte ihr einen Saphir.		Il lui a offert un saphir.
+die Jade	Diese Schale ist aus Jade.		Cette coupe est en jade.
+das Schmuckkästchen	Das Schmuckkästchen war leer.		La boîte à bijoux était vide.
+türkis	Ihr Kleid ist türkis.		Elle porte une robe turquoise.
+beige	Die Wand ist beige.		Le mur est beige.
+dunkelblau	Sein Anzug ist dunkelblau.		Son costume est bleu marine.
+lila	Das Zimmer ist lila.		La chambre est mauve.
+der Streifen	Mir gefällt der weiße Streifen.		J'aime la rayure blanche.
+kariert	Die Tischdecke ist kariert.		C'est une nappe à carreaux.
+gepunktet	Seine Krawatte ist gepunktet.		Il porte une cravate à pois.
+verblichen	Das Plakat ist verblichen.		Le poster est délavé.
+der General	Sein Großvater war ein General.		Son grand-père était un général.
+der Panzer	Im Museum steht ein alter Panzer.		Le musée a un vieux char d'assaut.
+die Kugel	Der Arzt entfernte die Kugel.		Le médecin a retiré la balle de fusil.
+die Kanone	In der Burg steht eine alte Kanone.		Il y a un vieux canon au château.
+die Rüstung	Die Rüstung ist sehr schwer.		L'armure est très lourde.
+der Speer	Der Speer ist spitz.		La lance est pointue.
+der Pfeil	Der Pfeil traf das Ziel.		La flèche a touché la cible.
+die Marine	Die Marine schickte zwei Schiffe.		La marine a envoyé deux navires.
+die Luftwaffe	Die Luftwaffe half bei der Rettung.		L'armée de l'air a aidé les secours.
+der Fallschirm	Er sprang mit dem Fallschirm.		Il a sauté en parachute.
+das Gewehr	Das Gewehr ist geladen.		Le fusil est chargé.
+die Streife	Die Streife fand das Kind.		La patrouille a trouvé l'enfant.
+der Veteran	Opa ist ein Veteran.		Papi est un ancien combattant.
+der Zivilist	Er ist ein Zivilist, kein Soldat.		C'est un civil, pas un soldat.
+der Hinterhalt	Es war ein Hinterhalt!		C'était une embuscade !
+die Belagerung	Die Stadt überstand die Belagerung.		La ville a survécu au siège.
+sich zurückziehen	Das Heer kann sich jetzt nicht zurückziehen.		L'armée ne peut pas battre en retraite maintenant.
+die Wehrpflicht	Die Wehrpflicht ist vorbei.		Le service militaire est fini.
+der Kampfjet	Der Kampfjet ist sehr laut.		L'avion de chasse est très bruyant.
+das Kriegsschiff	Das Kriegsschiff ist gesunken.		Le navire de guerre a coulé.
+der Kamerad	Er ist ein alter Kamerad.		C'est un vieux camarade.
+der Zauberstab	Ich habe keinen Zauberstab.		Je n'ai pas de baguette magique.
+der Zaubertrank	Der Zaubertrank ist grün.		La potion est verte.
+der Zombie	Ich fühle mich wie ein Zombie.		Je suis un vrai zombie aujourd'hui.
+der Werwolf	Er verkleidete sich als Werwolf.		Il s'est déguisé en loup-garou.
+das Einhorn	Meine Tochter liebt das Einhorn.		Ma fille adore la licorne.
+der Phönix	Der Phönix ist ein Vogel aus alten Sagen.		Le phénix est un oiseau mythique.
+das Labyrinth	Dieser Markt ist ein Labyrinth.		Ce marché est un labyrinthe.
+die Unsterblichkeit	Unsterblichkeit kann ein Fluch sein.		L'immortalité peut être une malédiction.
+die Prophezeiung	Er glaubte der Prophezeiung nicht.		Il ne croyait pas à la prophétie.
+die Unterwelt	Ein Hund bewacht die Unterwelt.		Un chien garde les enfers.
+die Wiedergeburt	Im Film geht es um Wiedergeburt.		Le film parle de réincarnation.
+das Spukhaus	Im Park gibt es ein Spukhaus.		Il y a une maison hantée au parc.
+die Zeitmaschine	Die Zeitmaschine brachte ihn in die Vergangenheit.		La machine à remonter le temps l'emmène au passé.
+das Paralleluniversum	In einem Paralleluniversum bin ich reich.		Je suis riche dans un univers parallèle.
+der Schutzgeist	Sie beteten zum Schutzgeist.		Ils prient l'esprit protecteur.
+die Hexenjagd	Viele starben in der Hexenjagd.		Beaucoup sont mortes dans la chasse aux sorcières.
+der Jazz	In dieser Bar spielt man Jazz.		On joue du jazz dans ce bar.
+der Hip-Hop	Sie tanzt zu Hip-Hop.		Elle danse sur du hip-hop.
+die klassische Musik	Die klassische Musik ist nicht langweilig.		La musique classique n'est pas ennuyeuse.
+die Oper	Die Oper dauert drei Stunden.		L'opéra dure trois heures.
+das Volkslied	Das ist ein altes Volkslied.		C'est une vieille chanson traditionnelle.
+die Nationalhymne	Bei der Nationalhymne stehen alle auf.		Tout le monde se lève pour l'hymne national.
+das Duett	Das Duett war wunderschön.		Le duo était magnifique.
+die Zugabe	Als Zugabe sang sie ein Lied.		Elle a chanté une chanson en bis.
+die Harfe	Sie spielt Harfe.		Elle joue de la harpe.
+das Saxofon	Ich habe ein Saxofon gekauft.		J'ai acheté un saxophone.
+das Akkordeon	Das Akkordeon ist schwer.		L'accordéon est lourd.
+die Mundharmonika	Kannst du Mundharmonika spielen?		Tu joues de l'harmonica ?
+die Blockflöte	Die Blockflöte ist leicht.		La flûte à bec est facile.
+die Orgel	Er spielt Orgel.		Il joue de l'orgue.
+der Akkord	Er spielt einen Akkord.		Il joue un accord musical.
+die Oktave	Eine Oktave hat acht Töne.		Une octave compte huit notes.
+die Playlist	Ich liebe diese Playlist.		J'adore cette liste de lecture.
+der Konzertsaal	Ein neuer Konzertsaal wurde eröffnet.		Une nouvelle salle de concert a ouvert.
+das Ballett	Wir haben uns ein Ballett angesehen.		On est allés voir un ballet.
+der Tango	Sie tanzten einen Tango.		Ils ont dansé un tango.
+der Walzer	Ein Walzer hat drei Schläge.		La valse a trois temps.
+die Choreografie	Die Choreografie ist toll.		La chorégraphie est superbe.
+die Science-Fiction	Das ist keine Science-Fiction.		Ce n'est pas de la science-fiction.
+der Zeichentrickfilm	Das ist mein liebster Zeichentrickfilm.		C'est mon dessin animé préféré.
+die Liebeskomödie	Schon wieder eine Liebeskomödie!		Encore une comédie romantique !
+der Thriller	Er schreibt jedes Jahr einen Thriller.		Il écrit un thriller par an.
+der Western	Das ist ein klassischer Western.		C'est un western classique.
+die Wendung	Was für eine Wendung!		Quel retournement de situation !
+das Happy End	Die Geschichte hat kein Happy End.		L'histoire n'a pas de fin heureuse.
+die Seifenoper	Mein Leben ist eine Seifenoper.		Ma vie est un vrai feuilleton.
+die Unterhaltungsshow	Diese Unterhaltungsshow ist lustig.		Cette émission de variétés est drôle.
+die Quizshow	Ich will in eine Quizshow.		Je veux participer à un jeu télévisé.
+die Synchronisation	Untertitel sind besser als eine Synchronisation.		Je préfère les sous-titres au doublage.
+der Synchronsprecher	Er möchte Synchronsprecher werden.		Il veut être comédien de doublage.
+der Statist	Der Statist sagt nichts.		Le figurant ne parle pas.
+der Stuntman	Der Stuntman hat einen gefährlichen Beruf.		Le cascadeur a un métier dangereux.
+die Filmpremiere	Ich habe Karten für die Filmpremiere.		J'ai des billets pour l'avant-première.
+der rote Teppich	Der rote Teppich ist bereit.		Le tapis rouge est prêt.
+die Werbepause	Die Werbepause ist zu lang.		La coupure pub est trop longue.
+fegen	Wer will die Küche fegen?		Qui va balayer la cuisine ?
+abwischen	Ich muss meine Brille abwischen.		Je dois essuyer mes lunettes.
+abspülen	Du musst die Haare gut abspülen.		N'oublie pas de rincer tes cheveux.
+einweichen	Ich will das Hemd einweichen.		Je vais faire tremper la chemise.
+schrubben	Ich musste den Boden schrubben.		J'ai dû frotter le sol.
+polieren	Wir müssen den Boden polieren.		Il faut cirer le parquet.
+einstecken	Ich wollte die Lampe einstecken, aber ich vergaß es.		J'ai oublié de brancher la lampe.
+den Stecker ziehen	Nachts sollte man beim Fernseher den Stecker ziehen.		Il faut débrancher la télé la nuit.
+ausschalten	Bitte die Handys ausschalten.		Il faut éteindre les téléphones.
+leiser stellen	Bitte den Fernseher leiser stellen.		Il faut baisser le son de la télé.
+in Ordnung bringen	Wir wollen das Büro in Ordnung bringen.		On va mettre en ordre le bureau.
+zuknöpfen	Er kann sein Hemd zuknöpfen.		Il sait boutonner sa chemise.
+auswringen	Kannst du den Lappen auswringen?		Tu peux essorer le chiffon ?
+überlaufen	Der Fluss könnte überlaufen.		La rivière peut déborder.
+verschütten	Kinder verschütten oft Wasser.		Les enfants peuvent souvent renverser l'eau.
+festziehen	Ich muss den Gürtel festziehen.		Je dois serrer ma ceinture.
+lockern	Man muss die Schraube lockern.		Il faut desserrer la vis.
+schärfen	Ein Koch muss seine Messer schärfen.		Un chef doit aiguiser ses couteaux.
+wiegen	Wir müssen die Koffer wiegen.		On doit peser les valises.
+nachfüllen	Darf ich Ihr Glas nachfüllen?		Je peux remplir à nouveau votre verre ?
+lüften	Man sollte die Küche lüften.		Il faut aérer la cuisine.
+den Müll rausbringen	Ich wollte den Müll rausbringen, aber ich vergaß es.		J'ai oublié de sortir les poubelles.
+blinzeln	Das Licht lässt mich blinzeln.		La lumière me fait cligner des yeux.
+zwinkern	Ich sah ihn zwinkern.		Je l'ai vu faire un clin d'œil.
+die Stirn runzeln	Warum musst du immer die Stirn runzeln?		Pourquoi toujours froncer les sourcils ?
+mit den Schultern zucken	Bitte nicht mit den Schultern zucken.		Il ne faut pas hausser les épaules.
+frösteln	Der nasse Hund begann zu frösteln.		Le chien mouillé s'est mis à frissonner.
+erröten	Ich sah sie erröten.		Je l'ai vue rougir.
+ohnmächtig werden	Bei Blut kann er ohnmächtig werden.		Il peut s'évanouir à la vue du sang.
+anstarren	Leute anstarren ist unhöflich.		C'est impoli de dévisager les gens.
+einen Blick werfen	Ich will nur kurz einen Blick werfen.		Je veux juste jeter un coup d'œil.
+heimlich gucken	Er wollte nur heimlich gucken.		Il voulait épier.
+hinken	Die Wunde lässt ihn hinken.		Sa blessure le fait boiter.
+hocken	Opa kann nicht mehr am Boden hocken.		Mon grand-père ne peut pas s'accroupir.
+kuscheln	Sie will auf dem Sofa kuscheln.		Elle veut se blottir sur le canapé.
+ohrfeigen	Man darf kein Kind ohrfeigen.		Il ne faut jamais gifler un enfant.
+mit der Faust schlagen	Man darf niemanden mit der Faust schlagen.		Interdit de donner un coup de poing !
+anstupsen	Du sollst mich nicht anstupsen!		Arrête de me piquer du doigt !
+spucken	Sie können hier spucken.		Vous pouvez cracher ici.
+die Augen zusammenkneifen	Zum Lesen muss er die Augen zusammenkneifen.		Je dois plisser les yeux pour lire.
+einander	Sie kennen einander gut.		Ils se connaissent bien l'un l'autre.
+selbst	Man muss an sich selbst glauben.		Il faut croire en soi-même.
+niemand	Niemand ist zu Hause.		Il n'y a personne à la maison.
+wer auch immer	Wer auch immer es ist, er muss zahlen.		Quiconque entre doit payer.
+was auch immer	Was auch immer da ist, er isst es.		Il mange n'importe quoi.
+wo auch immer	Wo auch immer du bist, ich komme mit.		Avec toi, j'irai n'importe où.
+jeder	Jeder mag ihn.		Tout le monde l'aime.
+jemand	Jemand hat meinen Schirm genommen.		Quelqu'un a pris mon parapluie.
+nichts	Er hat nichts gesagt.		Il n'a rien dit.
+beide	Beide haben recht.		Vous avez raison tous les deux.
+einer von beiden	Einer von beiden reicht.		L'un des deux suffit.
+mehrere	Ich habe dort mehrere Freunde.		J'ai plusieurs amis là-bas.
+ein paar	Wir brauchen ein paar Eier.		Il faut deux ou trois œufs.
+Dutzende	Ich habe Dutzende Bücher.		J'ai des dizaines de livres.
+reichlich	Es gibt reichlich Essen.		Il y a largement assez à manger.
+Ersteres	Ersteres ist billiger.		Le premier des deux est moins cher.
+Letzteres	Ich wähle Letzteres.		Je choisis ce dernier.
+ein gewisser	Ein gewisser Mut ist nötig.		Il faut un certain courage.
+einer nach dem anderen	Die Probleme kamen, eines nach dem anderen.		Les problèmes arrivent l'un après l'autre.
+andere Leute	Er denkt immer an andere Leute.		Il pense toujours à autrui.
+anscheinend	Anscheinend ist der Laden zu.		Apparemment, le magasin est fermé.
+hoffentlich	Hoffentlich geht es ihm gut.		Il va bien, espérons-le.
+vermutlich	Der Zug hat vermutlich Verspätung.		Le train a sans doute du retard.
+lediglich	Es ist lediglich ein Gerücht.		C'est simplement une rumeur.
+ständig	Das Telefon klingelt ständig.		Le téléphone sonne constamment.
+gelegentlich	Ich sehe ihn gelegentlich.		Je le vois de temps à autre.
+jeweils	A und B kosten jeweils zehn und zwanzig Euro.		A et B coûtent respectivement dix et vingt euros.
+ebenso	Ich denke ebenso.		Je pense pareillement.
+gründlich	Die Polizei hat alles gründlich geprüft.		La police a tout examiné à fond.
+sanft	Sie hielt das Baby sanft im Arm.		Elle porte le bébé doucement.
+entschieden	Ich glaube entschieden daran.		J'y crois fermement.
+kurz gesagt	Wir haben, kurz gesagt, wenig geredet.		On a parlé brièvement.
+automatisch	Es wird automatisch gespeichert.		Ça s'enregistre automatiquement.
+auswendig	Sie kennt die Nummer auswendig.		Elle sait le numéro par cœur.
+Schritt für Schritt	Wir gehen Schritt für Schritt vor.		On avance étape par étape.
+von Angesicht zu Angesicht	Sie saßen von Angesicht zu Angesicht.		Ils sont assis face à face.
+nebeneinander	Sie sind nebeneinander.		Ils sont côte à côte.
+hin und her	Das Boot fährt hin und her.		Le bateau va de long en large.
+von jetzt an	Sei von jetzt an vorsichtig.		Dorénavant, sois prudent.
+bisher	Bisher sind drei Leute gekommen.		Jusqu'ici, trois personnes sont venues.
+bestenfalls	Er wird bestenfalls Dritter.		Il sera troisième, au mieux.
+im Durchschnitt	Frauen leben im Durchschnitt länger.		En moyenne, les femmes vivent plus longtemps.
+offen gesagt	Wir haben, offen gesagt, geredet.		On en a parlé ouvertement.
+die Haselnuss	Das Eichhörnchen versteckt eine Haselnuss.		L'écureuil cache une noisette.
+die Kastanie	Ich fand im Wald eine Kastanie.		J'ai ramassé une châtaigne en forêt.
+die Cashewnuss	Die Cashewnuss kommt aus Brasilien.		La noix de cajou vient du Brésil.
+die Pistazie	Diese Pistazie geht nicht auf.		Cette pistache ne s'ouvre pas.
+die Rosine	Eine Rosine ist eine trockene Traube.		Un raisin sec est un raisin séché.
+die Aprikose	Ich habe eine Aprikose gegessen.		J'ai mangé un abricot.
+die Himbeere	Diese Himbeere ist sauer.		Cette framboise est acide.
+die Grapefruit	Die Grapefruit ist bitter.		Le pamplemousse est amer.
+die Limette	Die Limette ist grün.		Le citron vert est vert.
+der Granatapfel	Ich habe einen reifen Granatapfel gekauft.		J'ai acheté une grenade mûre.
+die Kaki	Ich habe eine Kaki gegessen.		J'ai mangé un kaki.
+die Papaya	Mir schmeckt die Papaya.		J'aime la papaye.
+die Dattel	Nimm eine Dattel zum Kaffee.		Prends une datte avec le café.
+die Preiselbeere	Der Saft ist rot: Da ist Preiselbeere drin.		Je bois du jus de canneberge.
+die Zucchini	Wir haben eine Zucchini gegrillt.		On a grillé une courgette.
+der Spargel	Auf dem Teller liegt noch der Spargel.		Il reste une asperge dans le plat.
+der Sellerie	In der Suppe ist Sellerie.		Mets du céleri dans la soupe.
+der Lauch	Der Lauch ist gar.		Le poireau est cuit.
+die Rübe	Das Kaninchen frisst eine Rübe.		Le lapin mange un navet.
+die Rote Bete	Ich habe Salat gemacht: Die Rote Bete ist frisch.		J'ai fait une salade de betterave.
+die Sojasprossen	Die Sojasprossen sind billig.		Les germes de soja sont bon marché.
+die Kichererbse	Eine Kichererbse ist rund.		Le pois chiche est rond.
+die Erbse	Eine Erbse ist heruntergefallen.		Un petit pois est tombé.
+die Sojabohne	Die Sojabohne kommt aus Asien.		Le soja vient d'Asie.
+die Lotuswurzel	Wir haben die Lotuswurzel frittiert.		On a frit la racine de lotus.
+die Chilischote	Bitte ohne Chilischote.		Sans piment, s'il vous plaît.
+die Paprika	Rote Paprika ist süßer.		Le poivron rouge est plus doux.
+die Miesmuschel	Wasch jede Miesmuschel gut.		Lave bien chaque moule.
+die Sardelle	Auf der Pizza liegt eine Sardelle.		Il y a un anchois sur la pizza.
+der Kabeljau	Heute gibt es Kabeljau.		Aujourd'hui, on mange du cabillaud.
+der Aal	Der Aal ist teuer.		L'anguille coûte cher.
+die Sardine	Die Sardine ist ein kleiner Fisch.		La sardine est un petit poisson.
+der Hering	Er hat einen Hering gefangen.		Il a pêché un hareng.
+die Jakobsmuschel	Die Jakobsmuschel ist zart.		La coquille Saint-Jacques est tendre.
+der Speck	Brate den Speck knusprig.		Fais griller le bacon.
+das Kalbfleisch	Ich habe Kalbfleisch bestellt.		J'ai commandé du veau.
+der Putenbraten	Der Putenbraten ist trocken.		La dinde rôtie est sèche.
+das magere Fleisch	Wenig Fett hat das magere Fleisch.		La viande maigre a peu de graisse.
+das Trockenfleisch	Trockenfleisch hält lange.		La viande séchée se garde longtemps.
+das Paprikapulver	Rot wird es durch Paprikapulver.		Le paprika donne une couleur rouge.
+der Safran	Der Reis ist gelb vom Safran.		Le riz est jaune à cause du safran.
+der Rosmarin	Der Rosmarin duftet.		Le romarin sent bon.
+der Thymian	Der Thymian wächst im Garten.		Le thym pousse au jardin.
+die Gewürznelke	In den Glühwein kommt eine Gewürznelke.		Mets un clou de girofle dans le vin chaud.
+die Erdnussbutter	Die Erdnussbutter ist alle.		Il n'y a plus de beurre de cacahuète.
+der Ahornsirup	Ahornsirup kommt aus Kanada.		Le sirop d'érable vient du Canada.
+der Kartoffelbrei	Das Baby mag Kartoffelbrei.		Bébé aime la purée de pommes de terre.
+das Müsli	Gieß Milch über das Müsli.		Verse du lait sur les céréales.
+das Trockenobst	Trockenobst ist süß.		Le fruit sec est sucré.
+das Gelee	Das Gelee ist noch weich.		La gelée est encore molle.
+die Kartoffelchips	Die Kartoffelchips sind salzig.		Les chips sont salées.
+das Popcorn	Das Popcorn riecht gut.		Le pop-corn sent bon.
+die saure Sahne	Schlecht geworden ist die saure Sahne.		La crème aigre est périmée.
+das Wasabi	Bitte nicht so viel Wasabi.		Pas trop de wasabi, s'il vous plaît.
+das Essen zum Mitnehmen	Das Essen zum Mitnehmen ist fertig.		Le plat à emporter est prêt.
+das Tagesmenü	Beim Tagesmenü ist ein Getränk dabei.		Le menu du jour comprend une boisson.
+vegan	Ist dieser Kuchen vegan?		Ce gâteau est-il végétalien ?
+der Nachgeschmack	Der Wein hat einen guten Nachgeschmack.		Ce vin laisse un bon arrière-goût.
+die Konsistenz	Die Konsistenz ist wie Fleisch.		La texture ressemble à la viande.
+die Portion	Eine Portion Pommes, bitte.		Une portion de frites, s'il vous plaît.
+das Fassbier	Fassbier schmeckt besser.		La bière pression est meilleure.
+das Sprudelwasser	Ich mag kein Sprudelwasser.		Je n'aime pas l'eau gazeuse.
+der Kater	Wasser hilft gegen den Kater.		L'eau aide contre la gueule de bois.
+betrunken	Fahr nie betrunken Auto.		Ne conduisez jamais en étant ivre.
+der Lieferservice	Der Lieferservice ist hier beliebt.		La livraison de repas est populaire ici.
+der Korkenzieher	Für den Wein brauchst du einen Korkenzieher.		Il faut un tire-bouchon pour ce vin.
+der Dosenöffner	Hast du einen Dosenöffner?		Tu as un ouvre-boîte ?
+das Lätzchen	Das Lätzchen ist schmutzig.		Le bavoir est sale.
+die Regierungspartei	Die Regierungspartei unterstützt das Gesetz.		Le parti au pouvoir soutient la loi.
+die Koalition	Die Koalition ist zerbrochen.		La coalition s'est effondrée.
+das Veto	Fünf Länder haben ein Veto.		Cinq pays ont un droit de véto.
+die Volksabstimmung	Das Ergebnis der Volksabstimmung ist da.		On connaît le résultat du référendum.
+der Stimmzettel	Jeder Stimmzettel wurde gezählt.		Chaque bulletin de vote a été compté.
+der Gouverneur	Der Gouverneur besuchte das Gebiet.		Le gouverneur a visité la région.
+der Abgeordnete	Das ist der Abgeordnete.		C'est le député.
+das Kabinett	Sie ist die Jüngste im Kabinett.		C'est la plus jeune du cabinet ministériel.
+die Amtsenthebung	Die Menschen forderten seine Amtsenthebung.		Le peuple demandait sa destitution.
+der Putsch	Der Putsch ist gescheitert.		Le coup d'État a échoué.
+die Ideologie	Ich lehne jede Ideologie ab.		Je refuse toute idéologie.
+der Kapitalismus	Der Kapitalismus beruht auf Wettbewerb.		Le capitalisme repose sur la concurrence.
+der Sozialismus	Wir lernen, wie der Sozialismus entstand.		On étudie l'histoire du socialisme.
+der Patriotismus	Das Lied ist voller Patriotismus.		Cette chanson est pleine de patriotisme.
+der Feminismus	Ich las ein Buch über Feminismus.		J'ai lu un livre sur le féminisme.
+der Sprecher	Der Sprecher sagte nichts.		Le porte-parole n'a rien dit.
+die Delegation	Die Delegation hat zehn Mitglieder.		La délégation compte dix personnes.
+die Amtseinführung	Tausende kamen zur Amtseinführung.		Des milliers de gens sont venus à l'investiture.
+die absolute Mehrheit	Keine Partei hat die absolute Mehrheit.		Aucun parti n'a la majorité absolue.
+der Lobbyist	Der Lobbyist traf einen Politiker.		Le lobbyiste a rencontré un politicien.
+auf den Markt bringen	Wir wollen es im Frühling auf den Markt bringen.		On veut lancer le produit au printemps.
+expandieren	Man sollte nicht zu schnell expandieren.		Il est risqué de se développer trop vite.
+fusionieren	Die Firmen werden bald fusionieren.		Les entreprises vont bientôt fusionner.
+anwerben	Personal anwerben ist schwer.		Il est difficile de recruter du personnel.
+Personal abbauen	Wir wollen kein Personal abbauen.		On ne veut pas réduire les effectifs.
+delegieren	Du musst mehr delegieren.		Tu dois déléguer davantage.
+beaufsichtigen	Ich muss zwanzig Leute beaufsichtigen.		Je dois superviser vingt personnes.
+koordinieren	Kannst du die Termine koordinieren?		Tu peux coordonner le planning ?
+umsetzen	Der Plan lässt sich schwer umsetzen.		Ce plan est difficile à mettre en œuvre.
+brainstormen	Heute wollen wir brainstormen.		On s'est réunis pour faire un brainstorming.
+sponsern	Möchten Sie das Konzert sponsern?		Voulez-vous sponsoriser le concert ?
+pleitegehen	Viele Läden werden pleitegehen.		Beaucoup de magasins vont faire faillite.
+Kosten senken	Wie kann man Kosten senken?		Comment peut-on réduire les coûts ?
+priorisieren	Ich möchte meine Familie priorisieren.		Je veux donner la priorité à ma famille.
+verlegen	Ich muss meinen Termin verlegen.		Je dois reprogrammer mon rendez-vous.
+optimieren	Sie will die Website optimieren.		Elle veut optimiser le site.
+die Gewinnschwelle	Wo liegt die Gewinnschwelle?		Quel est le seuil de rentabilité ?
+die Tagesordnung	Ich habe die Tagesordnung geschickt.		J'ai envoyé l'ordre du jour.
+der Geschäftsabschluss	Der Geschäftsabschluss dauerte einen Monat.		La conclusion de l'affaire a pris un mois.
+der Einbrecher	Die Polizei weiß nicht, wo der Einbrecher ist.		La police ignore où est le cambrioleur.
+der Mörder	Wer ist der Mörder?		Qui est le meurtrier ?
+die Brandstiftung	Das Feuer war Brandstiftung.		C'était un incendie criminel.
+die Erpressung	Er wurde wegen Erpressung verhaftet.		Il a été arrêté pour chantage.
+die Fälschung	Das Bild ist eine Fälschung.		Ce tableau est une falsification.
+das Falschgeld	Er zahlte mit Falschgeld.		Il a payé avec de la fausse monnaie.
+der Gangster	Im Film spielt er einen Gangster.		Il joue un gangster dans le film.
+der Drogendealer	Der Drogendealer ist entkommen.		Le trafiquant de drogue s'est enfui.
+die lebenslange Haft	Zu hart ist die lebenslange Haft.		La prison à vie, c'est trop dur.
+der Durchsuchungsbefehl	Man braucht einen Durchsuchungsbefehl.		Il faut un mandat de perquisition.
+das Verhör	Beim Verhör gestand er.		Il a avoué pendant l'interrogatoire.
+der Serienmörder	Der Serienmörder wurde gefasst.		Le tueur en série a été arrêté.
+der Überfall	Man wirft ihm vor: Der Überfall war sein Werk.		Il est accusé d'agression.
+der Vandalismus	Das ist Vandalismus, keine Kunst.		C'est du vandalisme, pas de l'art.
+der Ladendiebstahl	Ladendiebstahl ist eine Straftat.		Le vol à l'étalage est un délit.
+die Geldwäsche	Geldwäsche ist schwer zu beweisen.		Le blanchiment d'argent est difficile à prouver.
+die Fahrerflucht	Fahrerflucht ist eine Straftat.		Le délit de fuite est un crime.
+der Schmuggler	Der Schmuggler versteckte sich auf einem Schiff.		Le contrebandier se cachait sur un bateau.
+der Gesuchte	Der Gesuchte wurde im Hotel gefunden.		On a trouvé l'homme recherché dans un hôtel.
+geistreich	Das ist ein geistreich erzählter Witz.		C'est un humour spirituel.
+zerstreut	Ich bin zurzeit sehr zerstreut.		Je suis distrait ces temps-ci.
+wählerisch	Dieser Kunde ist wählerisch.		Ce client est difficile à contenter.
+leichtgläubig	Sei nicht so leichtgläubig.		Ne sois pas si crédule.
+wortkarg	Mein Vater ist eher wortkarg.		Mon père est plutôt taciturne.
+unkompliziert	Sie ist unkompliziert.		Elle est facile à vivre.
+rücksichtsvoll	Unser Nachbar ist rücksichtsvoll.		C'est un voisin prévenant.
+skrupellos	Der Diktator war skrupellos.		Le dictateur était impitoyable.
+leichtsinnig	Sei nicht so leichtsinnig.		Ne sois pas si imprudent.
+spontan	Er ist sehr spontan.		Il est très spontané.
+exzentrisch	Ihr Stil ist exzentrisch.		Elle a un style excentrique.
+unentschlossen	Er ist noch unentschlossen.		Il est encore indécis.
+aufgeschlossen	Man soll aufgeschlossen sein.		Essaie d'être ouvert d'esprit.
+engstirnig	Er ist ziemlich engstirnig.		Il est vraiment borné.
+rebellisch	Er war in der Schule rebellisch.		C'était un élève rebelle.
+gehorsam	Als Kind war er gehorsam.		C'était un enfant obéissant.
+eingebildet	Dieser Mann ist wirklich eingebildet!		Quel homme prétentieux !
+geizig	Sei nicht geizig mit dem Trinkgeld.		Ne sois pas avare avec le pourboire.
+lebhaft	Das Viertel ist sehr lebhaft.		C'est un quartier plein de vie.

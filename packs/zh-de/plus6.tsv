@@ -1,0 +1,645 @@
+# B2+ ⑥ · 德语 (zh) — scripts/build-pairs.mjs 가 packs/ko-de/plus6.tsv + trans/de/zh/plus6.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 程度与状态形容词 1 🔎
+unbedeutend	/ˈʊnbəˌdɔɪ̯tn̩t/	微不足道	Das Problem ist unbedeutend.		这是微不足道的问题。
+entscheidend	/ɛnˈtʃaɪ̯dn̩t/	至关重要	Dieser Moment ist entscheidend.		这一刻至关重要。
+unvermeidlich	/ˈʊnfɛʁˌmaɪ̯tlɪç/	不可避免	Der Wandel ist unvermeidlich.		变化不可避免。
+plausibel	/plaʊ̯ˈziːbl̩/	貌似合理	Die Erklärung klingt plausibel.		这个解释貌似合理。
+mehrdeutig	/ˈmeːɐ̯dɔɪ̯tɪç/	模棱两可	Seine Nachricht ist mehrdeutig.		他的信息模棱两可。
+gegenseitig	/ˈɡeːɡn̩ˌzaɪ̯tɪç/	相互	Der Respekt ist gegenseitig.		尊重是相互的。
+obligatorisch	/obliɡaˈtoːʁɪʃ/	强制	Ein Helm ist obligatorisch.		戴头盔是强制的。
+abgelegen	/ˈapɡəˌleːɡn̩/	偏远	Das Dorf ist abgelegen.		这个村子很偏远。
+knapp	/knap/	稀缺	Hier ist das Wasser knapp.		这里水资源稀缺。
+reichhaltig	/ˈʁaɪ̯çhaltɪç/	丰富	Das Angebot an Wasser ist hier reichhaltig.		这里水很丰富。
+riesengroß	/ˈʁiːzənˌɡʁoːs/	辽阔	Die Wüste ist riesengroß.		辽阔的沙漠。
+robust	/ʁoˈbʊst/	结实	Das Möbel ist robust.		这件家具很结实。
+## 程度与状态形容词 2 🔎
+beengt	/bəˈɛŋt/	狭窄	Im Büro ist es beengt.		办公室很狭窄。
+gemütlich	/ɡəˈmyːtlɪç/	温馨	Das Zimmer ist gemütlich.		房间很温馨。
+schäbig	/ˈʃɛːbɪç/	破旧	Das Hotel war schäbig.		我们住在破旧的旅馆。
+luxuriös	/lʊksuˈʁi̯øːs/	豪华	Das Hotel ist luxuriös.		这是一家豪华的酒店。
+abscheulich	/ˈapˌʃɔɪ̯lɪç/	丑陋	Das Gebäude ist abscheulich.		那座楼很丑陋。
+peinlich	/ˈpaɪ̯nlɪç/	尴尬	Die Stille war peinlich.		一阵尴尬的沉默。
+feierlich	/ˈfaɪ̯ɐlɪç/	庄严	Die Zeremonie war feierlich.		那是庄严的仪式。
+heilig	/ˈhaɪ̯lɪç/	神圣	Dieser Ort ist heilig.		这里是神圣的地方。
+altmodisch	/ˈaltˌmoːdɪʃ/	过时	Seine Methode ist altmodisch.		他的方法过时了。
+tropisch	/ˈtʁoːpɪʃ/	热带	Das Klima ist tropisch.		这里是热带气候。
+inländisch	/ˈɪnˌlɛndɪʃ/	国内	Der Flug ist inländisch.		这是国内航班。
+weltweit	/ˈvɛltvaɪ̯t/	全球	Dieses Problem gibt es weltweit.		这是全球问题。
+## 核心动词 1 🔧
+erwerben	/ɛɐ̯ˈvɛʁbn̩/	获得	Ich will neue Fähigkeiten erwerben.		我想获得新技能。
+besitzen	/bəˈzɪtsn̩/	拥有	Er will eine Insel besitzen.		他梦想拥有一座岛。
+auftauchen	/ˈaʊ̯fˌtaʊ̯xn̩/	浮现	Neue Probleme können auftauchen.		新问题可能会浮现。
+durchmachen	/ˈdʊʁçˌmaxn̩/	经历	Er muss eine Operation durchmachen.		他要经历一次手术。
+vernachlässigen	/fɛɐ̯ˈnaxlɛsɪɡn̩/	忽视	Du darfst deine Gesundheit nicht vernachlässigen.		不要忽视健康。
+im Stich lassen	/ɪm ʃtɪç ˈlasn̩/	抛弃	Man darf einen Hund nicht im Stich lassen.		不要抛弃小狗。
+inspirieren	/ɪnspiˈʁiːʁən/	启发	Ein Lehrer sollte Schüler inspirieren.		老师应该启发学生。
+ähneln	/ˈɛːnəln/	长得像	Vater und Sohn ähneln sich.		他和爸爸越来越长得像。
+sich verlassen	/zɪç fɛɐ̯ˈlasn̩/	依赖	Auf Leute kann man sich verlassen.		人们是可以依赖的。
+darauf bestehen	/daˈʁaʊ̯f bəˈʃteːən/	坚持要	Man muss nicht darauf bestehen.		没有必要坚持要。
+verbieten	/fɛɐ̯ˈbiːtn̩/	禁止	Man kann Handys nicht verbieten.		不能禁止手机。
+## 核心动词 2 🔧
+ausschließen	/ˈaʊ̯sˌʃliːsn̩/	排除	Wir können das nicht ausschließen.		不能排除这种可能。
+beseitigen	/bəˈzaɪ̯tɪɡn̩/	消除	Man kann nicht alle Fehler beseitigen.		很难消除所有错误。
+überschreiten	/yːbɐˈʃʁaɪ̯tn̩/	超过	Man darf das Tempolimit nicht überschreiten.		不要超过限速。
+überwinden	/yːbɐˈvɪndn̩/	克服	Du musst deine Angst überwinden.		你要克服恐惧。
+konfrontieren	/kɔnfʁɔnˈtiːʁən/	面对	Man muss sich mit dem Problem konfrontieren.		我们必须面对问题。
+verheimlichen	/fɛɐ̯ˈhaɪ̯mlɪçn̩/	隐瞒	Man kann die Wahrheit nicht verheimlichen.		真相无法隐瞒。
+enthüllen	/ɛntˈhʏlən/	揭露	Willst du das Geheimnis enthüllen?		你会揭露这个秘密吗？
+klarstellen	/ˈklaʁʃtɛlən/	澄清	Ich möchte eine Sache klarstellen.		我想澄清一件事。
+einordnen	/ˈaɪ̯nˌʔɔʁdnən/	分类	Man kann Bücher nach Themen einordnen.		按主题给书分类。
+gedenken	/ɡəˈdɛŋkn̩/	纪念	Wir gedenken heute des Sieges.		我们今天要纪念胜利。
+## 家庭关系 1 👨‍👩‍👧
+das Enkelkind	/ˈɛŋkl̩ˌkɪnt/	孙子	Unser erstes Enkelkind ist da.		第一个孙子出生了。
+der Schwiegervater	/ˈʃviːɡɛʁˌfaːtɐ/	岳父	Mein Schwiegervater angelt gern.		我岳父喜欢钓鱼。
+der Schwiegersohn	/ˈʃviːɡɐˌzoːn/	女婿	Unser Schwiegersohn ist Arzt.		我女婿是医生。
+der Schwager	/ˈʃvaːɡɐ/	姐夫	Mein Schwager hat mir sein Auto geliehen.		姐夫把车借给我了。
+der Verlobte	/fɛɐ̯ˈloːptə/	未婚夫	Das ist der Verlobte.		这是未婚夫。
+die Stiefmutter	/ˈʃtiːfmʊtɐ/	继母	Meine Stiefmutter ist nett.		我的继母很和善。
+die Patin	/ˈpaːtɪn/	教母	Meine Tante ist meine Patin.		姨妈是我的教母。
+der Nachkomme	/ˈnaːxˌkɔmə/	后代	Er ist ein Nachkomme des Königs.		他是国王的后代。
+## 家庭关系 2 👨‍👩‍👧
+der Ehepartner	/ˈeːeːpaʁtnɐ/	配偶	Bitte schreiben Sie, wie der Ehepartner heißt.		请写配偶的姓名。
+der Junggeselle	/ˈjʊŋɡəˌzɛlə/	单身汉	Er ist noch Junggeselle.		他还是单身汉。
+der Witwer	/ˈvɪtvɐ/	鳏夫	Er ist seit Jahren Witwer.		他当鳏夫好几年了。
+die Drillinge	/ˈdʁɪlɪŋə/	三胞胎	Sie bekamen Drillinge.		他们生了三胞胎。
+der Stammbaum	/ˈʃtambaʊ̯m/	家谱	Wir haben unseren Stammbaum gezeichnet.		我们画了家谱。
+der Urgroßvater	/ˈʊʁɡʁoːsˌfaːtɐ/	曾祖父	Mein Urgroßvater war Fischer.		我曾祖父是渔夫。
+der Haushalt	/ˈhaʊ̯sˌhalt/	住户	Es ist ein Haushalt mit fünf Personen.		我们是五口人的住户。
+der Ernährer	/ɛɐ̯ˈnɛːʁɐ/	养家的人	In dieser Familie ist er der Ernährer.		他是养家的人。
+## 照顾宝宝 1 🍼
+der Schnuller	/ˈʃnʊlɐ/	安抚奶嘴	Wo ist der Schnuller?		安抚奶嘴放哪儿了？
+die Wiege	/ˈviːɡə/	摇篮	Das Baby schläft in der Wiege.		宝宝睡在摇篮里。
+der Babybrei	/ˈbeːbiˌbʁaɪ̯/	辅食	Ich koche den Babybrei selbst.		我自己做辅食。
+die Muttermilch	/ˈmʊtɐˌmɪlç/	母乳	Muttermilch ist gut für das Baby.		母乳对宝宝好。
+das Milchpulver	/ˈmɪlçpʊlvɐ/	奶粉	Wir brauchen Milchpulver.		我们需要奶粉。
+die Rassel	/ˈʁasl̩/	拨浪鼓	Das Baby schüttelt die Rassel.		宝宝摇着拨浪鼓。
+das Töpfchen	/ˈtœpfçn̩/	小马桶	Sie sitzt auf dem Töpfchen.		孩子坐在小马桶上。
+## 照顾宝宝 2 🍼
+der Milchzahn	/ˈmɪlçtsaːn/	乳牙	Mein Milchzahn ist raus!		乳牙掉了！
+die Geburtsurkunde	/ɡəˈbʊʁtzʊʁˌkʊndə/	出生证明	Sie brauchen eine Geburtsurkunde.		需要出生证明。
+der Mutterschutz	/ˈmʊtɐˌʃʊts/	产假	Sie ist im Mutterschutz.		她在休产假。
+die Krippe	/ˈkʁɪpə/	托儿所	Ich bringe meinen Sohn in die Krippe.		我把孩子送到托儿所。
+das Neugeborene	/ˈnɔɪ̯ɡəˌboːʁənə/	新生儿	Das Neugeborene schläft viel.		新生儿睡得很多。
+die Pflegeeltern	/ˈpfleːɡeːltɐn/	寄养父母	Er lebt bei Pflegeeltern.		他和寄养父母一起住。
+das Babyfon	/beːbiˈfoːn/	婴儿监视器	Ich höre das Baby im Babyfon.		我从婴儿监视器里听到宝宝的声音。
+## 建筑材料与结构 1 🧱
+das Gerüst	/ɡəˈʁʏst/	脚手架	Vor dem Haus steht ein Gerüst.		房子前面有脚手架。
+das Scharnier	/ʃaʁˈniːɐ̯/	合页	Das Scharnier quietscht.		合页吱吱响。
+der Balken	/ˈbalkn̩/	横梁	Ein Balken trägt das Dach.		横梁支撑着屋顶。
+das Brett	/bʁɛt/	木板	Säg das Brett durch.		把木板锯断。
+der Kies	/kiːs/	碎石	Wir gehen auf dem Kies.		我们走在碎石路上。
+der Asphalt	/asˈfalt/	沥青	Der Asphalt ist im Sommer heiß.		夏天沥青很烫。
+der Granit	/ɡʁaˈnɪt/	花岗岩	Granit ist sehr hart.		花岗岩非常硬。
+der Stacheldraht	/ˈʃtaxl̩ˌdʁaːt/	铁丝网	Vorsicht, Stacheldraht!		小心铁丝网。
+das Geländer	/ɡəˈlɛndɐ/	栏杆	Halten Sie sich am Geländer fest.		请扶好栏杆。
+das Dachfenster	/ˈdaxfɛnstɐ/	天窗	Durchs Dachfenster sehe ich Sterne.		从天窗能看到星星。
+## 建筑材料与结构 2 🧱
+der Fensterladen	/ˈfɛnstɐˌlaːdn̩/	百叶窗板	Mach nachts den Fensterladen zu.		晚上关上百叶窗板。
+die Dachrinne	/ˈdaxʁɪnə/	雨水槽	Die Dachrinne ist verstopft.		雨水槽堵了。
+die Türklinke	/ˈtyːɐ̯ˌklɪŋkə/	门把手	Die Türklinke ist abgefallen.		门把手掉了。
+die Schwelle	/ˈʃvɛlə/	门槛	Sie stand auf der Schwelle.		她站在门槛上。
+der Abwasserkanal	/ˈapˌvasɐkaˌnaːl/	下水道	Mein Schlüssel fiel in den Abwasserkanal.		钥匙掉进下水道了。
+das Parkett	/paʁˈkɛt/	木地板	Das Parkett knarrt.		木地板吱吱响。
+die Planierraupe	/ˈplaniːɐ̯ˌaʊ̯pə/	推土机	Die Planierraupe ebnet den Boden.		推土机把地推平。
+das Maßband	/ˈmaːsˌbant/	卷尺	Miss es mit dem Maßband.		用卷尺量窗户。
+der Lack	/lak/	清漆	Ich strich Lack auf den Tisch.		我给桌子上了清漆。
+## 家中设备 1 🔌
+der Kronleuchter	/ˈkʁɔnlɔɪ̯çtɐ/	水晶吊灯	Im Saal hängt ein großer Kronleuchter.		大厅里挂着大水晶吊灯。
+der Heizofen	/ˈhaɪ̯tsoːfn̩/	暖炉	Mach den Heizofen an.		打开暖炉。
+der Heizkörper	/ˈhaɪ̯tskœʁpɐ/	暖气片	Der Heizkörper ist kalt.		暖气片是凉的。
+der Heizkessel	/ˈhaɪ̯tskɛsl̩/	锅炉	Der Heizkessel muss repariert werden.		锅炉需要修理。
+der Luftreiniger	/ˈlʊfˌtʁaɪ̯nɪɡɐ/	空气净化器	Im Frühling läuft der Luftreiniger.		春天我开空气净化器。
+der Luftbefeuchter	/ˈlʊftbəˌfɔɪ̯çtɐ/	加湿器	Im Winter brauchen wir einen Luftbefeuchter.		冬天需要加湿器。
+der Boiler	/ˈbɔɪ̯lɐ/	热水器	Der Boiler funktioniert nicht.		热水器不工作了。
+## 家中设备 2 🔌
+der Lichtschalter	/ˈlɪçtʃaltɐ/	电灯开关	Der Lichtschalter ist neben der Tür.		电灯开关在门旁边。
+die Jalousie	/ʒaluˈziː/	百叶窗	Lass bitte die Jalousie herunter.		请把百叶窗放下来。
+der Duschkopf	/ˈduːʃkɔpf/	花洒	Ich habe den Duschkopf gewechselt.		我换了花洒。
+das elektronische Schloss	/elɛkˈtʁoːnɪʃə ʃlɔs/	电子门锁	Mein Code ist weg: Da ist das elektronische Schloss.		这里有电子门锁。
+die Fußmatte	/ˈfuːsˌmatə/	门垫	Tritt dir die Füße an der Fußmatte ab.		请在门垫上擦擦脚。
+der Wäscheständer	/ˈvɛʃɛˌʃtɛndɐ/	晾衣架	Häng es auf den Wäscheständer.		我把衣服挂在晾衣架上。
+## 卫生与化妆 1 🪥
+der Elektrorasierer	/eˈlɛktʁoʁaˌziːʁɐ/	电动剃须刀	Ich benutze einen Elektrorasierer.		我用电动剃须刀。
+das Wattestäbchen	/ˈvatɛˌʃtɛːbçn̩/	棉签	Kein Wattestäbchen ins Ohr stecken!		不要把棉签放进耳朵里。
+die Zahnseide	/ˈtsaːnzaɪ̯də/	牙线	Benutzen Sie täglich Zahnseide.		每天使用牙线。
+das Mundwasser	/ˈmʊndvasɐ/	漱口水	Ich spüle mit Mundwasser.		用漱口水漱口。
+die Pinzette	/pɪnˈtsɛtə/	镊子	Zieh den Splitter mit der Pinzette raus.		用镊子把刺拔出来吧。
+das Deo	/ˈdeːo/	止汗剂	Ich benutze jeden Tag Deo.		我每天用止汗剂。
+die Haarspülung	/ˈhaːɐ̯spyːlʊŋ/	护发素	Die Haarspülung macht das Haar weich.		用护发素头发会变软。
+das Desinfektionsgel	/ˈdeːzɪnfɛktsi̯ˌoːnsɡl̩/	洗手液	Am Eingang steht Desinfektionsgel.		入口有洗手液。
+das Feuchttuch	/ˈfɔɪ̯çtʊx/	湿巾	Gib mir ein Feuchttuch.		给我一张湿巾。
+die Damenbinde	/ˈdamənˌbɪndə/	卫生巾	Ich brauche eine Damenbinde.		我要买卫生巾。
+## 卫生与化妆 2 🪥
+das Haargummi	/ˈhaːɐ̯ˌɡʊmi/	发圈	Hast du ein Haargummi?		你有发圈吗？
+die Haarspange	/ˈhaːɐ̯ʃpaŋə/	发夹	Sie trägt eine rote Haarspange.		她戴着红色的发夹。
+die Perücke	/pəˈʁʏkə/	假发	Ist das eine Perücke?		那是假发吗？
+die Wimperntusche	/ˈvɪmpɛʁnˌtʊʃə/	睫毛膏	Meine Wimperntusche ist verlaufen.		睫毛膏花了。
+der Lidschatten	/ˈlɪtʃatn̩/	眼影	Sie trägt blauen Lidschatten.		她涂蓝色眼影。
+die Gesichtsmaske	/ɡəˈzɪçtsmaskə/	面膜	Einmal pro Woche mache ich eine Gesichtsmaske.		我每周敷一次面膜。
+die Dauerwelle	/ˈdaʊ̯ɐˌvɛlə/	烫发	Ich möchte eine Dauerwelle.		我想烫发。
+die Schuppen	/ˈʃʊpn̩/	头皮屑	Ich habe Schuppen.		我有头皮屑。
+die empfindliche Haut	/ɛmˈpfɪntlɪçə haʊ̯t/	敏感皮肤	Ich habe sie auch: die empfindliche Haut.		我是敏感皮肤。
+## 玩具与玩耍 1 🪁
+der Teddybär	/ˈtɛdiˌbɛːɐ̯/	泰迪熊	Sie schläft mit ihrem Teddybär.		她抱着泰迪熊睡觉。
+die Bauklötze	/ˈbaʊ̯klœtsə/	积木	Ich habe Bauklötze zu einem Turm gestapelt.		我用积木搭了一座塔。
+der Kreisel	/ˈkʁaɪ̯zl̩/	陀螺	Der Kreisel dreht sich noch.		陀螺转个不停。
+die Wippe	/ˈvɪpə/	跷跷板	Zwei Kinder sitzen auf der Wippe.		两个孩子玩跷跷板。
+der Sandkasten	/ˈzantkastn̩/	沙坑	Die Kinder spielen im Sandkasten.		孩子们在沙坑里玩。
+das Trampolin	/ˈtʁampoliːn/	蹦床	Wir sprangen auf dem Trampolin.		我们在蹦床上跳。
+das Karussell	/kaʁʊˈsɛl/	旋转木马	Ich will Karussell fahren!		我想坐旋转木马！
+der Schneemann	/ˈʃneːman/	雪人	Wir haben einen Schneemann gebaut.		我们堆了个雪人。
+## 玩具与玩耍 2 🪁
+die Schneeballschlacht	/ˈʃneːbalˌʃlaxt/	打雪仗	Machen wir eine Schneeballschlacht!		我们来打雪仗吧！
+der Schlitten	/ˈʃlɪtn̩/	雪橇	Wir fuhren mit dem Schlitten den Hang hinunter.		我们坐雪橇滑下山坡。
+Schere, Stein, Papier	/ˈʃeːʁə ʃtaɪ̯n paˈpiːɐ̯/	石头剪刀布	Spielen wir Schere, Stein, Papier!		用石头剪刀布决定吧。
+das Tauziehen	/ˈtaʊ̯ˌtsiːən/	拔河	Unsere Klasse hat beim Tauziehen gewonnen.		我们班拔河赢了。
+die Schatzsuche	/ˈʃatszuːxə/	寻宝游戏	Am Geburtstag gab es eine Schatzsuche.		生日会上玩了寻宝游戏。
+der Zungenbrecher	/ˈtsʊŋənˌbʁɛçɐ/	绕口令	Sag diesen Zungenbrecher ganz schnell.		把这个绕口令说快一点。
+der Papierflieger	/paˈpiːɐ̯ˌfliːɡɐ/	纸飞机	Ich habe einen Papierflieger gefaltet.		我折了一架纸飞机。
+## 旅行准备与住宿 1 🧳
+der Rucksackurlaub	/ˈʁʊkzaˌkʊʁlaʊ̯p/	背包旅行	Ich habe einen Rucksackurlaub gemacht.		大学时我去背包旅行。
+das Hostel	/ˈhɔstl̩/	青年旅舍	Wir haben in einem Hostel übernachtet.		我们住在青年旅舍。
+die Suite	/sviːt/	套房	Wir haben eine Suite gebucht.		我们订了套房。
+der Zimmerservice	/ˈtsɪmɐzɛʁˌviːs/	客房服务	Ich habe den Zimmerservice gerufen.		我叫了客房服务。
+der Weckruf	/ˈvɛkʁuːf/	叫醒服务	Einen Weckruf um sieben, bitte.		请七点叫醒服务。
+das Fundbüro	/ˈfʊntbyˌʁoː/	失物招领处	Gehen Sie zum Fundbüro.		去失物招领处看看。
+der Zwischenstopp	/ˈtsvɪʃn̩ˌstɔp/	转机	Ich habe einen Zwischenstopp in Tokio.		我在东京转机。
+der Direktflug	/ˈdiːʁɛktˌfluːk/	直飞	Gibt es einen Direktflug?		有直飞吗？
+das Gate	/ɡeɪt/	登机口	Das Gate hat sich geändert.		登机口变了。
+## 旅行准备与住宿 2 🧳
+der Fensterplatz	/ˈfɛnstɐˌplats/	靠窗座位	Einen Fensterplatz, bitte.		我要靠窗座位。
+die Turbulenzen	/tʊʁbuˈlɛntsn̩/	气流颠簸	Die Turbulenzen machten mir Angst.		气流颠簸让我害怕。
+der Duty-free-Shop	/djuːtiˈfʁiːˌʃɔp/	免税店	Ich kaufte Parfüm im Duty-free-Shop.		我在免税店买了香水。
+der Reiseleiter	/ˈʁaɪ̯zl̩ˌaɪ̯tɐ/	导游	Der Reiseleiter trägt einen Schirm.		导游举着雨伞。
+das Trampen	/ˈtʁɛmpn̩/	搭便车	Das Trampen durch Europa war toll.		我们搭便车穿过了欧洲。
+der Wanderweg	/ˈvandɐˌveːk/	登山路	Bleiben Sie auf dem Wanderweg.		不要离开登山路。
+der Campingplatz	/ˈkampɪŋˌplats/	露营地	Der Campingplatz liegt am See.		露营地在湖边。
+der Tagesausflug	/ˈtaɡəˌzaʊ̯sfluːk/	一日游	Wir machten einen Tagesausflug ans Meer.		我们去海边一日游。
+die Reiseversicherung	/ˈʁaɪ̯zəfɛɐ̯ˌzɪçəʁʊŋ/	旅行保险	Hast du eine Reiseversicherung?		你买旅行保险了吗？
+## 购物与钱 1 🏷️
+der Schaufensterbummel	/ˈʃaʊ̯fɛnstɐˌbʊməl/	逛街	Ich mache nur einen Schaufensterbummel.		我只是逛街。
+der Räumungsverkauf	/ˈʁɔɪ̯mʊŋsfɐˌkaʊ̯f/	清仓大甩卖	Der Räumungsverkauf hat begonnen.		清仓大甩卖开始了。
+nagelneu	/ˈnaːɡl̩ˈnɔɪ̯/	全新	Der Lastwagen ist nagelneu.		这辆卡车是全新的。
+die Versandkosten	/fɛɐ̯ˈzantkɔstn̩/	运费	Hier gibt es keine: Die Versandkosten entfallen.		免运费。
+der Strichcode	/ˈʃtʁɪçkoːdə/	条形码	Der Strichcode lässt sich nicht lesen.		条形码扫不出来。
+die Kasse	/ˈkasə/	收银台	Wo ist die Kasse?		收银台在哪儿？
+die Einkaufstasche	/ˈaɪ̯nˌkaʊ̯fstaʃə/	购物袋	Ich habe meine Einkaufstasche dabei.		我带了购物袋。
+nicht vorrätig	/nɪçt ˈfoːɐ̯ˌʁɛːtɪç/	缺货	Diese Größe ist nicht vorrätig.		这个尺码缺货。
+die Luxusware	/ˈlʊksʊsˌvaːʁə/	奢侈品	Sie kauft nur Luxusware.		她只买奢侈品。
+## 购物与钱 2 🏷️
+die Schaufensterpuppe	/ˈʃaʊ̯fɛnstɐˌpʊpə/	假人模特	Mir gefällt das Kleid der Schaufensterpuppe.		我喜欢假人模特身上的衣服。
+die Rückgabebedingungen	/ˈʁʏkɡaːbəbəˌdɪŋʊŋən/	退货政策	Wie sind die Rückgabebedingungen?		退货政策是什么？
+das Sparbuch	/ˈʃpaːɐ̯ˌbuːx/	存折	Ich habe ein Sparbuch eröffnet.		我办了新存折。
+die Abhebung	/ˈapˌheːbʊŋ/	取款	Die Abhebung ist auf 500 Euro begrenzt.		取款有限额。
+die Überweisung	/yːbɐˈvaɪ̯zʊŋ/	汇款	Ist die Überweisung angekommen?		汇款到了吗？
+der Bürge	/ˈbʏʁɡə/	担保人	Wer ist der Bürge?		担保人是谁？
+der Kredithai	/kʁeˈdiːtˌhaɪ̯/	放高利贷的	Leih dir nie Geld von einem Kredithai.		别向放高利贷的借钱。
+der Reichtum	/ˈʁaɪ̯çtuːm/	财富	Gesundheit ist der größte Reichtum.		健康是最大的财富。
+## 医学词汇 1 🩺
+die Vorsorgeuntersuchung	/ˈfoːɐ̯ˌzɔʁɡɔɪ̯ntɐˌzuːxʊŋ/	体检	Ich gehe jährlich zur Vorsorgeuntersuchung.		我每年做一次体检。
+der Bluttest	/ˈbluːtˌtɛst/	验血	Sie brauchen einen Bluttest.		您需要验血。
+der Ultraschall	/ˈʊltʁaˌʃal/	超声波检查	Wir sahen das Baby im Ultraschall.		超声波检查时看到了宝宝。
+die Naht	/naːt/	缝针	Die Naht hat fünf Stiche.		他的伤口缝针，缝了五针。
+die Intensivstation	/ɪntɛnzɪvstatsi̯ˈoːn/	重症监护室	Er liegt auf der Intensivstation.		他还在重症监护室。
+die Quarantäne	/ˈkvaʁanˌtɛːnə/	隔离	Ich war eine Woche in Quarantäne.		我隔离了一周。
+die Grippe	/ˈɡʁɪpə/	流感	Ich habe die Grippe.		我得了流感。
+die Windpocken	/ˈvɪntpɔkn̩/	水痘	Meine Tochter hat die Windpocken.		女儿得了水痘。
+die Masern	/ˈmaːzɐn/	麻疹	Er hatte als Kind die Masern.		他小时候得过麻疹。
+die Arthritis	/aʁˈtʁiːtɪs/	关节炎	Oma hat Arthritis.		奶奶有关节炎。
+die Verstauchung	/fɛɐ̯ˈʃtaʊ̯xʊŋ/	扭伤	Es ist nur eine Verstauchung.		只是扭伤。
+der Krampf	/kʁampf/	抽筋	Ich habe einen Krampf im Bein.		我的腿抽筋了。
+## 医学词汇 2 🩺
+der Hitzschlag	/ˈhɪtsʃlaːk/	中暑	Vorsicht vor einem Hitzschlag.		小心中暑。
+die Erfrierung	/ɛɐ̯ˈfʁiːʁʊŋ/	冻伤	Er hat eine Erfrierung am Zeh.		脚趾冻伤了。
+die Gehirnerschütterung	/ɡəˈhɪʁnʔɛɐ̯ˌʃʏtəʁʊŋ/	脑震荡	Der Spieler hatte eine Gehirnerschütterung.		球员得了脑震荡。
+das Koma	/ˈkoːma/	昏迷	Sie liegt im Koma.		她处于昏迷状态。
+die Blutgruppe	/ˈblʊtɡʁʊpə/	血型	Welche Blutgruppe haben Sie?		你是什么血型？
+der Spender	/ˈʃpɛndɐ/	捐献者	Wer ist der Spender?		捐献者是谁？
+die Augentropfen	/ˈaʊ̯ɡn̩ˌtʁɔpfn̩/	眼药水	Nehmen Sie die Augentropfen dreimal täglich.		眼药水每天滴三次。
+der Hustensaft	/ˈhʊstənˌzaft/	止咳糖浆	Nehmen Sie einen Löffel Hustensaft.		喝一勺止咳糖浆。
+der Verbandskasten	/fɛɐ̯ˈbantsˌkastn̩/	急救箱	Wo ist der Verbandskasten?		急救箱在哪儿？
+die Dosis	/ˈdoːzɪs/	剂量	Überschreiten Sie nicht die Dosis.		不要超过剂量。
+die Blinddarmentzündung	/ˈblɪndaʁˌmɛntsʏndʊŋ/	阑尾炎	Sie hatte eine Blinddarmentzündung.		她得过阑尾炎。
+## 办公室生活 1 🗂️
+die Videokonferenz	/viːdeːoːkɔnfeːɐ̯ˈɛnts/	视频会议	Um zwei habe ich eine Videokonferenz.		两点有视频会议。
+das Namensschild	/ˈnamənsˌʃɪlt/	名牌	Bitte tragen Sie Ihr Namensschild.		请戴上名牌。
+das Büromaterial	/bʏʁomateʁiˈaːl/	办公用品	Wir müssen Büromaterial bestellen.		要订办公用品了。
+der Aktenvernichter	/ˈaktənfɐnɪçtɐ/	碎纸机	Steck es in den Aktenvernichter.		把它放进碎纸机。
+der Aktenschrank	/ˈaktənˌʃʁaŋk/	文件柜	Der Vertrag ist im Aktenschrank.		合同在文件柜里。
+die Visitenkarte	/ˈviːziːˌtɛnkaʁtə/	名片	Hier ist meine Visitenkarte.		这是我的名片。
+die Gehaltsabrechnung	/ɡəˈhaltzaˌbʁɛçnʊŋ/	工资单	Prüf deine Gehaltsabrechnung.		看一下工资单。
+der Bonus	/ˈboːnʊs/	奖金	Im Dezember gibt es einen Bonus.		十二月我们有奖金。
+die Gehaltserhöhung	/ɡəˈhaltzɐˌhøːʊŋ/	加薪	Ich habe um eine Gehaltserhöhung gebeten.		我要求加薪。
+## 办公室生活 2 🗂️
+die Probezeit	/ˈpʁoːbəˌtsaɪ̯t/	试用期	Die Probezeit dauert drei Monate.		试用期三个月。
+die Abfindung	/ˈapˌfɪndʊŋ/	遣散费	Er bekam eine Abfindung.		他拿到了遣散费。
+der Arbeitsweg	/ˈaʁbaɪ̯ˌtsveːk/	通勤	Mein Arbeitsweg dauert eine Stunde.		我通勤要两个小时。
+die Stoßzeit	/ˈʃtoːsˌtsaɪ̯t/	高峰时间	In der Stoßzeit ist die U-Bahn voll.		高峰时间地铁很挤。
+der Nebenjob	/ˈneːbn̩ˌdʒɔp/	兼职	Ich habe einen Nebenjob im Café.		我在咖啡馆做兼职。
+der Freiberufler	/ˈfʁaɪ̯bəˌʁʊflɐ/	自由职业者	Er arbeitet als Freiberufler.		他是自由职业者。
+der Unternehmer	/ʊntɐˈneːmɐ/	企业家	Er ist ein junger Unternehmer.		他是年轻的企业家。
+der Untergebene	/ʊntɐˈɡeːbənə/	下属	Der Untergebene ist krank.		下属病了。
+die Messe	/ˈmɛsə/	展销会	Wir trafen uns auf der Messe.		我们是在展销会上认识的。
+## 手工与布料 1 🧶
+die Stickerei	/ʃtɪkeˈʁaɪ̯/	刺绣	Oma mag die Stickerei.		奶奶喜欢刺绣。
+das Origami	/oʁiˈɡaːmi/	折纸	Ich habe in Japan Origami gelernt.		我在日本学了折纸。
+die Kalligrafie	/kalɪɡʁaˈfiː/	书法	Ich lerne Kalligrafie.		我在学书法。
+die Nähmaschine	/ˈnɛːmaˌʃiːnə/	缝纫机	Ich habe es mit der Nähmaschine genäht.		这是我用缝纫机做的。
+das Garn	/ɡaʁn/	毛线	Die Katze spielt mit dem Garn.		猫在玩毛线。
+der Samt	/zamt/	天鹅绒	Samt fühlt sich weich an.		天鹅绒很柔软。
+das Leinen	/ˈlaɪ̯nən/	亚麻布	Leinen ist im Sommer kühl.		夏天亚麻布很凉快。
+der Flicken	/ˈflɪkn̩/	补丁	Auf dem Knie ist ein Flicken.		膝盖上打了补丁。
+## 手工与布料 2 🧶
+die Staffelei	/ʃtafəˈlaɪ̯/	画架	Auf der Staffelei steht ein Bild.		画架上有一幅画。
+das Aquarell	/akvaˈʁɛl/	水彩画	Sie malt ein Aquarell.		她画水彩画。
+das Ölgemälde	/ˈøːlɡəˌmɛːldə/	油画	Im Wohnzimmer hängt ein Ölgemälde.		客厅挂着一幅油画。
+der Wachsmalstift	/ˈvaxsmalˌstɪft/	蜡笔	Das Kind malt mit einem Wachsmalstift.		孩子用蜡笔画画。
+der Brennofen	/ˈbʁɛnoːfn̩/	窑	Die Schalen sind im Brennofen.		碗在窑里。
+das Sammelalbum	/ˈzaməˌlalbʊm/	剪贴簿	Ich klebe die Karte ins Sammelalbum.		我把票贴在剪贴簿里。
+das Schnitzmesser	/ˈʃnɪtsmɛsɐ/	雕刻刀	Er benutzt ein Schnitzmesser.		他用雕刻刀。
+das Buntpapier	/ˈbʊntpaˌpiːɐ̯/	彩纸	Bastel eine Blume aus Buntpapier.		用彩纸做花。
+## 婚礼与葬礼 1 💒
+das Brautkleid	/ˈbʁaʊ̯tklaɪ̯t/	婚纱	Das Brautkleid ist wunderschön.		婚纱真耀眼。
+der Ehering	/ˈeːəˌʁɪŋ/	结婚戒指	Ich habe meinen Ehering verloren!		我把结婚戒指弄丢了！
+die Hochzeitsfeier	/ˈhoːxˌtsaɪ̯tsˌfaɪ̯ɐ/	婚宴	Die Hochzeitsfeier ist im Hotel.		婚宴在酒店举行。
+der Trauzeuge	/ˈtʁaʊ̯ˌtsɔɪ̯ɡə/	伴郎	Mein Bruder ist mein Trauzeuge.		哥哥是我的伴郎。
+die Brautjungfer	/ˈbʁaʊ̯tjʊŋfɐ/	伴娘	Die Brautjungfer trägt Rosa.		伴娘穿粉色。
+die Überraschungsparty	/ˈuːbɪɹˌaʃəŋˌspaːti/	惊喜派对	Wir planten eine Überraschungsparty.		我们准备了惊喜派对。
+die Einweihungsparty	/ˈaɪ̯nveɪˌhʌŋspaːti/	乔迁派对	Am Samstag ist unsere Einweihungsparty.		星期六办乔迁派对。
+die Gästeliste	/ˈɡɛstəˌlɪstə/	宾客名单	Sie stehen nicht auf der Gästeliste.		你不在宾客名单上。
+die Kleiderordnung	/ˈklaɪ̯dəˌʁɔʁdnʊŋ/	着装要求	Gibt es eine Kleiderordnung?		有着装要求吗？
+## 婚礼与葬礼 2 💒
+das Konfetti	/kɔnˈfɛti/	彩色纸屑	Sie warfen Konfetti.		他们撒了彩色纸屑。
+das Bestattungsinstitut	/bəˈʃtatʊŋˌsɪnstiːˌtuːt/	殡仪馆	Wo ist das Bestattungsinstitut?		殡仪馆在哪儿？
+der Sarg	/zaʁk/	棺材	Auf dem Sarg liegen Blumen.		棺材上放着花。
+der Kranz	/kʁants/	花圈	Die Firma schickte einen Kranz.		公司送来了花圈。
+das Beileid	/ˈbaɪ̯laɪ̯t/	哀悼	Mein herzliches Beileid.		谨致深切哀悼。
+die Todesanzeige	/ˈtoːdəˌzantsaɪ̯ɡə/	讣告	Ich las die Todesanzeige in der Zeitung.		我在报上看到了讣告。
+die Feuerbestattung	/ˈfɔɪ̯ɐˌbɛstatʊŋ/	火葬	Er wünschte eine Feuerbestattung.		他希望火葬。
+die Asche	/ˈaʃə/	灰烬	Man streute die Asche ins Meer.		他们把灰烬撒进大海。
+der Grabstein	/ˈɡʁaːpˌʃtaɪ̯n/	墓碑	Sein Name steht auf dem Grabstein.		墓碑上刻着名字。
+## 心情与状态 1 💓
+der Optimismus	/ɔptiˈmɪsmʊs/	乐观	Ich mag seinen Optimismus.		我喜欢他的乐观。
+der Pessimismus	/pɛsiˈmɪsmʊs/	悲观	Pessimismus hilft nicht.		悲观没有用。
+die Begeisterung	/bəˈɡaɪ̯stəʁʊŋ/	热情	Sie ist voller Begeisterung.		她充满热情。
+der Frust	/fʁʊst/	挫折感	Sie weinte vor Frust.		挫折感让她哭了。
+die Demütigung	/ˈdeːmyːtɪɡʊŋ/	屈辱	Das war eine Demütigung.		那是巨大的屈辱。
+die Verachtung	/fɛɐ̯ˈaxtʊŋ/	轻蔑	Er sah mich mit Verachtung an.		他用轻蔑的眼神看我。
+der innere Frieden	/ˈɪnəʁə ˈfʁiːdn̩/	内心平静	Mir ist wichtig: der innere Frieden.		内心平静对我很重要。
+## 心情与状态 2 💓
+das Burnout	/ˈbœːɐ̯naʊ̯t/	职业倦怠	Er hat ein Burnout.		他有职业倦怠。
+die Selbstbeherrschung	/ˈzɛlpstbəˌhɛʁʃʊŋ/	自制力	Er verlor die Selbstbeherrschung.		他失去了自制力。
+das Selbstvertrauen	/ˈzɛlpstfɛʁˌtʁaʊ̯ən/	自信心	Ihr fehlt Selbstvertrauen.		她缺乏自信心。
+die Entschlossenheit	/ɛntˈʃlɔsənˌhaɪ̯t/	决心	Ich bewundere ihre Entschlossenheit.		我佩服她的决心。
+die Vorfreude	/ˈfoːɐ̯ˌfʁɔɪ̯də/	期待感	Die Vorfreude der Kinder ist groß.		孩子们充满期待感地等着。
+die Ehrfurcht	/ˈeːɐ̯fʊʁçt/	敬畏	Wir sahen den Berg voller Ehrfurcht an.		我们怀着敬畏看着大山。
+## 考试与校园生活 1 🏫
+die Aufnahmeprüfung	/ˈaʊ̯fˌnaːmɛˌpʁyːfʊŋ/	入学考试	Ich habe die Aufnahmeprüfung bestanden!		我通过了入学考试！
+die Zwischenprüfung	/ˈtsvɪʃənˌpʁyːfʊŋ/	期中考试	Die Zwischenprüfung ist nächste Woche.		下周期中考试。
+die mündliche Prüfung	/ˈmʏntlɪçə ˈpʁyːfʊŋ/	口试	Morgen ist die mündliche Prüfung.		明天有口试。
+das Schummeln	/ˈʃʊməln/	作弊	Schummeln ist verboten.		禁止作弊。
+die Multiple-Choice-Frage	/mʌltɪpl̩ˈtʃɔɪ̯sˌfʁaːɡə/	选择题	Jede Multiple-Choice-Frage zählt einen Punkt.		每道选择题一分。
+das Lehrbuch	/ˈleːɐ̯ˌbuːx/	课本	Schlagt das Lehrbuch auf Seite zehn auf.		打开课本第十页。
+der Austauschstudent	/ˈaʊ̯ˌstaʊ̯ʃstuːˌdɛnt/	交换生	Er ist Austauschstudent.		他是交换生。
+der Erstsemester	/ˈɛʁstˌzeːməstɐ/	新生	Er ist Erstsemester.		他是新生。
+der Ehemalige	/ˈeːəˌmaːlɪɡə/	校友	Der Ehemalige kam in die Schule.		一位校友来到学校。
+der Campus	/ˈkampʊs/	校园	Der Campus ist riesig.		校园非常大。
+## 考试与校园生活 2 🏫
+der Hörsaal	/ˈhøːɐ̯ˌzaːl/	阶梯教室	Der Hörsaal ist voll.		阶梯教室坐满了。
+die Nachhilfeschule	/ˈnaxhɪlˌfɛʃuːlə/	补习班	Nach der Schule gehe ich zur Nachhilfeschule.		我放学后去补习班。
+das Internat	/ɪntɐˈnaːt/	寄宿学校	Sie war im Internat.		她上过寄宿学校。
+die Berufsschule	/bəˈʁʊfsʃuːlə/	职业学校	Er geht auf die Berufsschule.		他上职业学校。
+das Masterstudium	/ˈmaːstɐˌʃtuːdi̯ʊm/	研究生院	Ich möchte ein Masterstudium machen.		我想上研究生院。
+das Inhaltsverzeichnis	/ˈɪnhaltsfɐˌtsaɪ̯çnɪs/	目录	Schau zuerst ins Inhaltsverzeichnis.		先看目录。
+der Anhang	/ˈanˌhaŋ/	附录	Im Anhang ist eine Karte.		附录里有地图。
+das Glossar	/ɡlɔˈsaːɐ̯/	词汇表	Hinten im Buch ist ein Glossar.		书后有词汇表。
+die Lernkarte	/ˈlɛʁnkaʁtə/	单词卡	Ich lerne mit einer Lernkarte pro Wort.		我用单词卡背单词。
+## 烹饪动词 1 👩‍🍳
+schlagen	/ˈʃlaːɡn̩/	打发	Du musst die Eier schlagen.		把鸡蛋打发。
+bestreuen	/bəˈʃtʁɔɪ̯ən/	撒上	Man muss es mit Zucker bestreuen.		要撒上糖。
+auflösen	/ˈaʊ̯fˌløːzn̩/	融化	Du musst den Zucker auflösen.		让糖在水里融化。
+auftauen	/ˈaʊ̯fˌtaʊ̯ən/	解冻	Ich muss das Fleisch auftauen.		肉要解冻。
+vorheizen	/ˈfoːɐ̯ˌhaɪ̯tsn̩/	预热	Man muss den Ofen vorheizen.		要先把烤箱预热。
+zerdrücken	/tsɛɐ̯ˈdʁʏkn̩/	捣碎	Man muss die Banane zerdrücken.		要把香蕉捣碎。
+anbraten	/ˈanˌbʁaːtn̩/	炒	Das Gemüse kurz anbraten.		大火炒蔬菜。
+frittieren	/fʁɪˈtiːʁən/	油炸	Man muss das Huhn frittieren.		要把鸡肉油炸一下。
+rösten	/ˈʁœstn̩/	烘烤	Man muss das Fleisch eine Stunde rösten.		把肉烘烤一个小时。
+## 烹饪动词 2 👩‍🍳
+einlegen	/ˈaɪ̯nˌleːɡn̩/	腌制	Oma kann Gurken einlegen.		奶奶会腌制黄瓜。
+gären	/ˈɡɛːʁən/	发酵	Der Teig muss gären.		面团需要发酵。
+mahlen	/ˈmaːlən/	磨碎	Ich will den Kaffee mahlen.		我来把咖啡豆磨碎。
+kalt stellen	/kalt ˈʃtɛlən/	冷却	Wir müssen den Wein kalt stellen.		要把酒冷却一下。
+füllen	/ˈfʏlən/	填馅	Ich will die Paprika füllen.		我要给辣椒填馅。
+garnieren	/ɡaʁˈniːʁən/	摆盘	Das Gericht mit Petersilie garnieren.		用香菜给菜摆盘。
+servieren	/zɛʁˈviːʁən/	端上	Man soll es heiß servieren.		趁热端上桌。
+auf Holzkohle grillen	/aʊ̯f ˈhɔltskoːlə ˈɡʁɪlən/	炭烤	Wir wollen das Fleisch auf Holzkohle grillen.		我们要炭烤牛肉。
+## 社交动词 1 💬
+applaudieren	/aplaʊ̯ˈdiːʁən/	鼓掌	Alle begannen zu applaudieren.		观众开始鼓掌。
+schmeicheln	/ˈʃmaɪ̯çl̩n/	拍马屁	Er will dem Chef schmeicheln.		他喜欢拍马屁讨好老板。
+verspotten	/fɛɐ̯ˈʃpɔtn̩/	嘲笑	Man soll andere nicht verspotten.		不要嘲笑别人。
+sich versöhnen	/zɪç fɛɐ̯ˈzøːnən/	和解	Sie wollen sich versöhnen.		他们想和解。
+Schluss machen	/ʃlʊs ˈmaxn̩/	分手	Ich will Schluss machen.		我想分手。
+einen Heiratsantrag machen	/ˌaɪ̯nən ˈhaɪ̯ʁaːtsˌʔantʁaːk ˈmaxn̩/	求婚	Er will heute einen Heiratsantrag machen.		他今天要求婚。
+flirten	/ˈflɪʁtn̩/	调情	Er will mit allen flirten.		他喜欢跟所有人调情。
+fremdgehen	/ˈfʁɛmdɡeːən/	出轨	Er würde nie fremdgehen.		他绝不会出轨。
+ein Kind großziehen	/aɪ̯n kɪnt ˈɡʁoːsˌtsiːən/	养育	Ein Kind großziehen ist nicht leicht.		养育孩子不容易。
+## 社交动词 2 💬
+sich kümmern	/zɪç ˈkʏmɐn/	照顾	Um den Hund will er sich kümmern.		他想照顾小狗。
+zusammen abhängen	/tsuˈzamən ˈapˌhɛŋən/	一起玩	Wir wollen nur zusammen abhängen.		我们只想一起玩。
+in Kontakt bleiben	/ɪn kɔnˈtakt ˈblaɪ̯bn̩/	保持联系	Wir müssen in Kontakt bleiben!		我们要保持联系！
+verabschieden	/fɛɐ̯ˈapˌʃiːdn̩/	送行	Ich will meinen Freund am Flughafen verabschieden.		我要去机场给朋友送行。
+abholen	/ˈapˌhoːlən/	去接	Ich muss meine Schwester abholen.		我得去接姐姐。
+mitnehmen	/ˈmɪtˌneːmən/	开车送	Ich kann dich mitnehmen.		我可以开车送你。
+zufällig treffen	/ˈtsuːˌfɛlɪç ˈtʁɛfn̩/	偶遇	Man kann ihn hier leicht zufällig treffen.		在这里很容易偶遇他。
+verwöhnen	/fɛɐ̯ˈvøːnən/	宠坏	Oma will ihre Enkel verwöhnen.		奶奶总是宠坏孙子。
+## 开车与道路 🚦
+rückwärtsfahren	/ˈʁʏkvɛʁtsfaːʁən/	倒车	Man muss langsam rückwärtsfahren.		要慢慢倒车。
+beschleunigen	/bəˈʃlɔɪ̯nɪɡn̩/	加速	Auf der Autobahn muss man beschleunigen.		在高速上要加速。
+bremsen	/ˈbʁɛmsn̩/	刹车	Er konnte nicht rechtzeitig bremsen.		他没来得及刹车。
+die Einbahnstraße	/ˈaɪ̯nˌbaːnsˌtʁaːsə/	单行道	Das ist eine Einbahnstraße.		这是单行道。
+die Geschwindigkeitsüberschreitung	/ɡəˈʃvɪndɪçˌkaɪ̯tzyːbɐˌʃʁaɪ̯tʊŋ/	超速	Wegen Geschwindigkeitsüberschreitung bekam ich eine Strafe.		我因超速被罚款。
+Alkohol am Steuer	/ˈalkohoːl am ˈʃtɔɪ̯ɐ/	酒驾	Alkohol am Steuer ist strafbar.		酒驾是犯罪。
+der Sekundenschlaf	/zeˈkʊndənˌʃlaːf/	疲劳驾驶	Der Sekundenschlaf ist gefährlich.		疲劳驾驶很危险。
+abschleppen	/ˈapˌʃlɛpn̩/	拖车	Sie wollen mein Auto abschleppen.		他们要拖车，拖走我的车。
+die Reifenpanne	/ˈʁaɪ̯fənˌpanə/	爆胎	Ich habe eine Reifenpanne.		我的车爆胎了。
+der letzte Zug	/ˈlɛtstə tsuːk/	末班车	Weg ist der letzte Zug.		我错过了末班车。
+der Standstreifen	/ˈʃtantstʁaɪ̯fn̩/	路肩	Er hielt auf dem Standstreifen.		他把车停在路肩上。
+der Gebrauchtwagen	/ɡəˈbʁaʊ̯xtvaːɡn̩/	二手车	Ich habe einen Gebrauchtwagen gekauft.		我买了一辆二手车。
+## 地理 1 🌊
+die Lagune	/laˈɡuːnə/	潟湖	Die Lagune ist ruhig und blau.		潟湖又平静又蓝。
+der Krater	/ˈkʁaːtɐ/	火山口	Im Krater ist ein See.		火山口里有个湖。
+die Düne	/ˈdyːnə/	沙丘	Wir rutschten die Düne hinunter.		我们从沙丘上滑下来。
+die Savanne	/zaˈvanə/	草原	Löwen leben in der Savanne.		狮子生活在草原上。
+der Eisberg	/ˈaɪ̯sbɛʁk/	冰山	Das Schiff rammte einen Eisberg.		船撞上了冰山。
+die Inselgruppe	/ˈɪnzəlˌɡʁʊpə/	群岛	Die Inselgruppe hat hundert Inseln.		这个群岛有一百个岛。
+das Flussufer	/ˈflʊsuːfɐ/	河岸	Wir saßen am Flussufer.		我们坐在河岸上。
+der Strudel	/ˈʃtʁuːdl̩/	漩涡	Das Boot geriet in einen Strudel.		船被卷进漩涡。
+## 地理 2 🌊
+der Breitengrad	/ˈbʁaɪ̯tənˌɡʁaːt/	纬度	Auf welchem Breitengrad liegt Seoul?		首尔的纬度是多少？
+der Längengrad	/ˈlɛŋənˌɡʁaːt/	经度	Der Längengrad bestimmt die Zeitzone.		时区由经度决定。
+die Halbkugel	/ˈhalpˌkuːɡl̩/	半球	Australien liegt auf der südlichen Halbkugel.		澳大利亚在南半球。
+der Zeitunterschied	/ˈtsaɪ̯ˌtʊntɐˌʃiːt/	时差	Der Zeitunterschied beträgt acht Stunden.		时差是八个小时。
+die Metropole	/metʁoˈpoːlə/	大都市	Tokio ist eine Metropole.		东京是大都市。
+die Provinz	/pʁoˈvɪnts/	省	Die Provinz ist für Wein bekannt.		这个省以葡萄酒闻名。
+der Stadtrand	/ˈʃtatʁant/	郊区	Wir wohnen am Stadtrand.		我们住在郊区。
+die Ebbe	/ˈɛbə/	退潮	Bei Ebbe suchen wir Muscheln.		退潮时去捡贝壳。
+## 工具与小器具 1 🧰
+das Brecheisen	/ˈbʁɛçaɪ̯zn̩/	撬棍	Er öffnete die Tür mit einem Brecheisen.		他用撬棍把门撬开了。
+die Schubkarre	/ˈʃʊpkaʁə/	手推车	Füll die Schubkarre mit Erde.		把土装进手推车。
+die Kettensäge	/ˈkɛtənˌzɛːɡə/	电锯	Er fällte den Baum mit der Kettensäge.		他用电锯锯树。
+der Rasenmäher	/ˈʁazənˌmɛːɐ/	割草机	Der Rasenmäher ist laut.		割草机很吵。
+die Gießkanne	/ˈɡiːskanə/	洒水壶	Füll die Gießkanne.		给洒水壶装满水。
+der Rechen	/ˈʁɛçn̩/	耙子	Harke das Laub mit dem Rechen.		用耙子把落叶耙在一起。
+das Kehrblech	/ˈkeːɐ̯blɛç/	簸箕	Gib mir das Kehrblech.		请递给我簸箕。
+die Gummihandschuhe	/ˈɡʊmiːˌantʃuːə/	橡胶手套	Beim Abwasch trage ich Gummihandschuhe.		洗碗时戴橡胶手套。
+## 工具与小器具 2 🧰
+die Powerbank	/ˈpaʊ̯ɐˌbɛŋk/	充电宝	Hast du eine Powerbank?		你有充电宝吗？
+der Reiseadapter	/ˈʁaɪ̯zəˌadaptɐ/	转换插头	In England braucht man einen Reiseadapter.		在英国需要转换插头。
+das Stativ	/ʃtaˈtiːf/	三脚架	Nachts braucht man ein Stativ.		晚上拍照需要三脚架。
+die Reißzwecke	/ˈʁaɪ̯stsvɛkə/	图钉	Ich bin auf eine Reißzwecke getreten!		我踩到了图钉！
+das Gummiband	/ˈɡʊmiˌbant/	橡皮筋	Binde es mit einem Gummiband zusammen.		用橡皮筋捆起来。
+der Sekundenkleber	/zeˈkʊndənˌkleːbɐ/	强力胶	Ich klebte die Tasse mit Sekundenkleber.		我用强力胶粘杯子。
+das Sägemehl	/ˈzɛːɡəˌmeːl/	锯末	Auf dem Boden liegt Sägemehl.		地上全是锯末。
+## 形状、数量与容器 1 🫧
+der Korb	/kɔʁp/	篮子	Das Obst ist im Korb.		水果在篮子里。
+das Fass	/fas/	木桶	Der Wein reift im Fass.		葡萄酒在木桶里陈化。
+der Sack	/zak/	麻袋	Ich kaufte einen Sack Reis.		我买了一麻袋大米。
+die Tube	/ˈtuːbə/	软管	Drück die Tube aus.		把软管挤干净。
+der Laib Brot	/laɪ̯p bʁoːt/	一条面包	Ich kaufte einen Laib Brot.		我买了一条面包。
+der Krümel	/ˈkʁyːməl/	碎屑	Da ist ein Krümel an deinem Kinn.		你下巴上有碎屑。
+die Spirale	/ʃpiˈʁaːlə/	螺旋	Die Muschel bildet eine Spirale.		这个壳是螺旋形的。
+der Zylinder	/tsiˈlɪndɐ/	圆筒	Eine Dose ist ein Zylinder.		罐头是圆筒形的。
+## 形状、数量与容器 2 🫧
+die Pyramide	/pyʁaˈmiːdə/	金字塔	In Ägypten sahen wir eine Pyramide.		我在埃及看了金字塔。
+das Kreuz	/kʁɔɪ̯ts/	十字架	An der Wand hängt ein Kreuz.		墙上有十字架。
+das Sternchen	/ˈʃtɛʁnçn̩/	星号	Drücken Sie das Sternchen.		请按星号。
+der Richtungspfeil	/ˈʁɪçtʊŋsˌpfaɪ̯l/	箭号	Folgen Sie dem Richtungspfeil.		请跟着箭号走。
+die Handvoll	/ˈhantˌfɔl/	一把	Gib eine Handvoll Reis dazu.		放一把米。
+der Schluck	/ʃlʊk/	一小口	Nur ein Schluck, bitte.		就一小口。
+die Schicht	/ʃɪçt/	层	Die obere Schicht ist aus Sahne.		最上面一层是奶油。
+## 智能手机与网络 1 📱
+scrollen	/ˈskʁɔlən/	往下滑	Du musst nach unten scrollen.		要往下滑。
+eintippen	/ˈaɪ̯nˌtɪpn̩/	输入	Man muss das Passwort eintippen.		必须输入密码。
+löschen	/ˈlœʃn̩/	删除	Du darfst die Fotos nicht löschen!		别删除照片！
+sich abmelden	/zɪç ˈapˌmɛldn̩/	退出登录	Man muss sich abmelden.		需要退出登录。
+installieren	/ɪnstaˈliːʁən/	安装	Du musst die App installieren.		请安装这个应用。
+neu starten	/nɔɪ̯ ˈʃtaʁtn̩/	重启	Du solltest den Computer neu starten.		重启一下电脑试试。
+blockieren	/blɔˈkiːʁən/	拉黑	Ich will diese Nummer blockieren.		我要把这个号码拉黑。
+stummschalten	/ˈʃtʊmʃaltn̩/	静音	Man muss das Mikrofon stummschalten.		要把麦克风静音。
+heranzoomen	/hɛˈʁanˌzuːmən/	放大	Kannst du das Foto heranzoomen?		把照片放大看看。
+synchronisieren	/zʏnkʁoniˈziːʁən/	同步	Du musst das Handy synchronisieren.		请同步你的手机。
+## 智能手机与网络 2 📱
+der Browser	/ˈbʁaʊ̯zɐ/	浏览器	Probier einen anderen Browser.		换个浏览器试试。
+das Lesezeichen	/ˈleːzeːˌtsaɪ̯çn̩/	书签	Füge ein Lesezeichen hinzu.		加个书签吧。
+der Flugmodus	/ˈfluːkˌmoːdʊs/	飞行模式	Schalten Sie den Flugmodus ein.		请打开飞行模式。
+der Klingelton	/ˈklɪŋəlˌtoːn/	铃声	Ich habe meinen Klingelton geändert.		我换了铃声。
+die Mailbox	/ˈmeːlbɔks/	语音信箱	Ich hinterließ eine Nachricht auf der Mailbox.		我在语音信箱留了言。
+die SMS	/ɛsʔɛmˈʔɛs/	短信	Ich habe dir eine SMS geschickt.		我给你发了短信。
+der Gruppenchat	/ˈɡʁʊpn̩ˌtʃɛt/	群聊	Ich habe das Foto in den Gruppenchat geschickt.		我把照片发到群聊里了。
+der Podcast	/ˈpɔtkaːst/	播客	Beim Fahren höre ich einen Podcast.		我开车时听播客。
+der Influencer	/ˈɪnfluːˌɛnkɐ/	网红	Er ist ein bekannter Influencer.		他是有名的网红。
+der Touchscreen	/ˈtʌtʃskɹiːn/	触摸屏	Der Touchscreen reagiert nicht.		触摸屏没反应。
+## 抽象概念 2 1 🧮
+das Paradox	/paʁaˈdɔks/	悖论	Das ist ein Paradox.		这是个悖论。
+das Prinzip	/pʁɪnˈtsiːp/	原则	Es geht mir ums Prinzip.		这是原则问题。
+der Rückschlag	/ˈʁʏkʃlaːk/	挫折	Es war nur ein kleiner Rückschlag.		只是个小挫折。
+das Endergebnis	/ˈɛndɐˌɡɛbnɪs/	成果	Das Endergebnis war überraschend.		成果令人惊讶。
+das Schlupfloch	/ˈʃlʊpflɔx/	漏洞	Er fand ein Schlupfloch im Gesetz.		他找到了法律的漏洞。
+die Doppelmoral	/dɔpəlmoˈʁaːl/	双重标准	Das ist Doppelmoral.		那是双重标准。
+der letzte Ausweg	/ˈlɛtstə ˈaʊ̯sˌveːk/	最后的办法	Das ist der letzte Ausweg.		这是最后的办法。
+der tote Winkel	/ˈtoːtə ˈvɪnkl̩/	盲区	Der tote Winkel ist gefährlich.		盲区很危险。
+die Last	/last/	负担	Ich will keine Last sein.		我不想成为负担。
+der Zufall	/ˈtsuːˌfal/	巧合	Was für ein Zufall!		真是巧合！
+## 抽象概念 2 2 🧮
+der Kontrast	/kɔnˈtʁast/	对比	Ich mag den Kontrast der Farben.		颜色的对比很美。
+die Glaubwürdigkeit	/ˈɡlaʊ̯bvʏʁdɪçkaɪ̯t/	可信度	Er hat seine Glaubwürdigkeit verloren.		他失去了可信度。
+die Auswirkung	/ˈaʊ̯sˌvɪʁkʊŋ/	冲击	Die Nachricht hatte eine große Auswirkung.		这个消息冲击很大。
+die Integrität	/ɪntɛɡʁiˈtɛːt/	正直诚信	Er ist ein Mann von Integrität.		他是个正直诚信的人。
+die Gnade	/ɡəˈnaːdə/	仁慈	Der König zeigte Gnade.		国王展现了仁慈。
+die Vorsichtsmaßnahme	/ˈfoːɐ̯zɪçtsmasˌnaːmə/	预防措施	Das ist nur eine Vorsichtsmaßnahme.		这只是预防措施。
+die Auswahl	/ˈaʊ̯sˌvaːl/	种类	Der Laden hat eine große Auswahl.		这家店种类很多。
+die Schwäche	/ˈʃvɛçə/	弱点	Schokolade ist meine Schwäche.		巧克力是我的弱点。
+die Vision	/viˈzi̯oːn/	愿景	Die Firma braucht eine Vision.		公司需要愿景。
+die Eigenschaft	/ˈaɪ̯ɡənˌʃaft/	特征	Ehrlichkeit ist eine gute Eigenschaft.		诚实是好的特征。
+## 社会议题与活动 1 🧑‍⚖️
+die Petition	/petiˈtsi̯oːn/	请愿书	Ich habe die Petition unterschrieben.		我在请愿书上签了名。
+der Boykott	/bɔɪ̯ˈkɔt/	抵制运动	Der Boykott hat begonnen.		抵制运动开始了。
+die Benefizveranstaltung	/bəˈneːfɪtsˌfeːʁanˌstaltʊŋ/	慈善活动	Die Schule machte eine Benefizveranstaltung.		学校举办了慈善活动。
+die Spendenaktion	/ʃpɛndənaktsi̯ˈoːn/	募捐	Die Spendenaktion läuft gut.		募捐进行得很顺利。
+die soziale Schicht	/zoˈtsi̯aːlə ʃɪçt/	社会阶层	Immer noch zählt die soziale Schicht.		社会阶层仍然很重要。
+die Hassrede	/ˈhasʁeːdə/	仇恨言论	Hassrede ist verboten.		仇恨言论是禁止的。
+die häusliche Gewalt	/ˈhɔɪ̯zlɪçə ɡəˈvalt/	家庭暴力	Strafbar ist die häusliche Gewalt immer.		家庭暴力是犯罪。
+die sexuelle Belästigung	/zɛksuˈɛlə bəˈlɛstɪɡʊŋ/	性骚扰	Das Gesetz verbietet die sexuelle Belästigung.		这条法律禁止性骚扰。
+die Tierrechte	/ˈtiːʁɛçtə/	动物权利	Sie kämpft für die Tierrechte.		她为动物权利奋斗。
+## 社会议题与活动 2 🧑‍⚖️
+der Alleinerziehende	/ˈalaɪ̯nɐˌtsiːəndə/	单亲	Hier bekommt der Alleinerziehende Hilfe.		单亲家庭在这里能得到帮助。
+der Ruhestand	/ˈʁuːəˌʃtant/	退休	Ich freue mich auf den Ruhestand.		我很期待退休。
+die Entzugsklinik	/ɛntˈtsuːkskliːˌnɪk/	戒毒所	Er ging in eine Entzugsklinik.		他进了戒毒所。
+die psychische Gesundheit	/ˈpsyːçɪʃə ɡəˈzʊnthaɪ̯t/	心理健康	Wichtig ist auch die psychische Gesundheit.		心理健康也很重要。
+die Work-Life-Balance	/ˌvœːɐ̯kˈlaɪ̯fˌbɛləns/	工作与生活的平衡	Ich brauche eine bessere Work-Life-Balance.		我需要更好的工作与生活的平衡。
+die Urbanisierung	/ʊʁbaniˈziːʁʊŋ/	城市化	Die Urbanisierung geht schnell voran.		城市化进展很快。
+die Überbevölkerung	/ˈyːbɐbəˌfœlkəʁʊŋ/	人口过剩	Überbevölkerung ist ein großes Problem.		人口过剩是个大问题。
+der Arbeitskräftemangel	/ˈaʁbaɪ̯tsˌkʁɛftəˌmaŋəl/	劳动力短缺	Hier herrscht Arbeitskräftemangel.		这里劳动力短缺。
+die Abwanderung von Fachkräften	/ˈapˌvandəʁʊŋ fɔn ˈfaxkʁɛftn̩/	人才流失	Das Land fürchtet die Abwanderung von Fachkräften.		这个国家担心人才流失。
+## 面部与外表 1 🙂
+der Leberfleck	/ˈleːbɐˌflɛk/	痣	Sie hat einen Leberfleck neben der Nase.		她鼻子旁边有颗痣。
+die Augenringe	/ˈaʊ̯ɡənˌʁɪŋə/	黑眼圈	Ich habe Augenringe.		我有黑眼圈。
+der Wangenknochen	/ˈvaŋənˌknɔxn̩/	颧骨	Er brach sich den Wangenknochen.		他颧骨骨折了。
+der Pferdeschwanz	/ˈpfɛʁdɛˌʃvants/	马尾辫	Sie trägt einen Pferdeschwanz.		她扎着马尾辫。
+das graue Haar	/ˈɡʁaʊ̯ə ˈhaːɐ̯/	白头发	Da ist es: das graue Haar!		那儿有一根白头发！
+die Koteletten	/kotəˈlɛtn̩/	鬓角	Er hat lange Koteletten.		他留着长鬓角。
+das Piercing	/ˈpiːɐ̯sɪŋ/	穿孔	Sie hat ein Piercing in der Nase.		她鼻子上有穿孔。
+die Sonnenbräune	/ˈzɔnənˌbʁɔɪ̯nə/	日光浴	Was für eine schöne Sonnenbräune!		你的日光浴晒得真漂亮！
+der Bierbauch	/ˈbiːɐ̯baʊ̯x/	啤酒肚	Er hat einen Bierbauch.		他有啤酒肚。
+## 面部与外表 2 🙂
+mollig	/ˈmɔlɪç/	丰满	Sie ist klein und mollig.		这只猫有点丰满。
+gut aussehend	/ɡuːt ˈaʊ̯sˌzeːənt/	英俊	Er ist wirklich gut aussehend.		他真英俊。
+das Babygesicht	/ˈbeɪbaɪ̯dʒˌsɪxt/	娃娃脸	Er hat ein Babygesicht.		他长着娃娃脸。
+der Gesichtsausdruck	/ɡəˈzɪçtzaʊ̯sˌdʁʊk/	表情	Sein Gesichtsausdruck änderte sich.		他的表情变了。
+die Geste	/ˈɡeːstə/	手势	Das war eine schöne Geste.		那是个美丽的手势。
+das Pokerface	/ˈpoːkɐˌfeːs/	扑克脸	Er hat ein Pokerface.		他有一张扑克脸。
+die breiten Schultern	/ˈbʁaɪ̯tn̩ ˈʃʊltɐn/	宽肩膀	Beim Schwimmen helfen die breiten Schultern.		宽肩膀对游泳有帮助。
+der Doppelgänger	/ˈdɔpəlˌɡɛŋɐ/	长得一样的人	Ich habe deinen Doppelgänger gesehen.		我看到了和你长得一样的人。
+## 科学进阶 1 🧬
+die Genetik	/ɡeˈneːtɪk/	遗传学	Sie studiert Genetik.		她学遗传学。
+der Antikörper	/ˈantiˌkœʁpɐ/	抗体	Der Körper bildet einen Antikörper.		身体会产生抗体。
+die Stammzelle	/ˈʃtamˌtsɛlə/	干细胞	Eine Stammzelle kann alles werden.		干细胞可以变成任何细胞。
+das Enzym	/ɛnˈtsyːm/	酶	Dieses Enzym hilft der Verdauung.		酶帮助消化。
+das Neuron	/ˈnɔɪ̯ʁoːn/	神经元	Jedes Neuron sendet Signale.		每个神经元都发送信号。
+der Atomkern	/aˈtoːmˌkɛʁn/	原子核	Der Atomkern ist winzig.		原子核非常小。
+das Magnetfeld	/ˈmaɡnɛtˌfɛlt/	磁场	Die Erde hat ein Magnetfeld.		地球有磁场。
+der Halbleiter	/ˈhalblaɪ̯tɐ/	半导体	Silizium ist ein Halbleiter.		硅是半导体。
+die Biotechnologie	/bɪotɛçnoloˈɡiː/	生物技术	Er arbeitet in der Biotechnologie.		他在生物技术公司工作。
+das Lichtjahr	/ˈlɪçtjaːɐ̯/	光年	Ein Lichtjahr ist eine Entfernung.		光年是一种距离。
+## 科学进阶 2 🧬
+der Urknall	/ˈuːɐ̯knal/	大爆炸	Alles begann mit dem Urknall.		一切始于大爆炸。
+die Schwerelosigkeit	/ˈʃveːʁəˌloːzɪçˌkaɪ̯t/	失重	In der Schwerelosigkeit schwebt man.		在失重中会漂浮。
+die Beschleunigung	/bəˈʃlɔɪ̯nɪɡʊŋ/	加速度	Das Auto hat eine gute Beschleunigung.		这辆车加速度很好。
+die Dichte	/ˈdɪçtə/	密度	Öl hat eine geringere Dichte als Wasser.		油的密度比水小。
+die Verdunstung	/fɛɐ̯ˈdʊnstʊŋ/	蒸发	Hitze beschleunigt die Verdunstung.		高温加快蒸发。
+das Becherglas	/ˈbɛçɐˌɡlaːs/	烧杯	Gieß das Wasser ins Becherglas.		往烧杯里倒水。
+der Laborkittel	/ˈlabɔʁˌkɪtl̩/	白大褂	Ziehen Sie den Laborkittel an.		请穿上白大褂。
+die Raumsonde	/ˈʁaʊ̯mzɔndə/	太空探测器	Die Raumsonde hat den Mars erreicht.		太空探测器到达了火星。
+der Quantencomputer	/ˈkvantənˌkɔmpuːtɐ/	量子计算机	Ein Quantencomputer ist sehr schnell.		量子计算机非常快。
+## 时间与话语衔接 1 ⏳
+ursprünglich	/ˈʊʁʃpʁʏŋlɪç/	本来	Das Haus war ursprünglich weiß.		这房子本来是白色的。
+anfangs	/ˈanˌfaŋs/	起初	Anfangs war es schwer.		起初很难。
+auf lange Sicht	/aʊ̯f ˈlaŋə zɪçt/	从长远来看	Auf lange Sicht ist es billiger.		从长远来看更便宜。
+auf einmal	/aʊ̯f ˈaɪ̯nˌmaːl/	突然间	Auf einmal ging das Licht aus.		突然间灯灭了。
+aus heiterem Himmel	/aʊ̯s ˈhaɪ̯təʁəm ˈhɪməl/	出乎意料	Er rief aus heiterem Himmel an.		他出乎意料地打来电话。
+von Tag zu Tag	/fɔn taːk tsuː taːk/	一天天地	Es geht ihm von Tag zu Tag besser.		他一天天地好起来。
+bis zu einem gewissen Grad	/bɪs tsuː ˌaɪ̯nəm ɡəˈvɪsn̩ ɡʁaːt/	在某种程度上	Du hast bis zu einem gewissen Grad recht.		在某种程度上你说得对。
+im Großen und Ganzen	/ɪm ˈɡʁoːsn̩ ʊnt ˈɡantsn̩/	总的来说	Im Großen und Ganzen bin ich zufrieden.		总的来说我很满意。
+## 时间与话语衔接 2 ⏳
+kurzum	/ˈkʊʁtsʊm/	总之	Kurzum, wir haben kein Geld.		总之，没有钱。
+selbstverständlich	/ˈzɛlpstfɛʁˌʃtɛntlɪç/	不用说	Selbstverständlich hat er gewonnen.		不用说，他赢了。
+streng genommen	/ʃtʁɛŋ ɡəˈnɔmən/	严格来说	Streng genommen ist die Tomate eine Frucht.		严格来说，番茄是水果。
+zuallererst	/ˈtsuːaləʁɐst/	首先	Zuallererst: vielen Dank!		首先，谢谢你。
+auf den ersten Blick	/aʊ̯f deːn ˈeːɐ̯stn̩ blɪk/	第一眼	Auf den ersten Blick ist es leicht.		第一眼看起来很容易。
+spätestens	/ˈʃpɛːtəstn̩s/	最晚	Schick es spätestens am Freitag.		最晚星期五寄出。
+im Geheimen	/ɪm ɡəˈhaɪ̯mən/	暗中	Sie trafen sich im Geheimen.		他们暗中见面。
+eins nach dem anderen	/aɪ̯ns naːx deːm ˈandəʁən/	一个一个地	Mach eins nach dem anderen.		一个一个地来。
+## 昆虫与野生动物 2 1 🦂
+der Grashüpfer	/ˈɡʁashʏpfɐ/	蚱蜢	Der Grashüpfer sprang hoch.		蚱蜢跳得很高。
+die Grille	/ˈɡʁɪlə/	蟋蟀	Nachts zirpt eine Grille.		夜里蟋蟀在叫。
+die Motte	/ˈmɔtə/	飞蛾	Die Motte fliegt zum Licht.		飞蛾喜欢光。
+der Marienkäfer	/ˈmaʁɪˌɛnkɛːfɐ/	瓢虫	Ein Marienkäfer sitzt auf meiner Hand.		瓢虫落在我手上。
+die Wespe	/ˈvɛspə/	黄蜂	Eine Wespe hat mich gestochen.		我被黄蜂蜇了。
+der Floh	/floː/	跳蚤	Mein Hund hat einen Floh.		我的狗身上有跳蚤。
+die Zecke	/ˈtsɛkə/	蜱虫	Eine Zecke hat mich gebissen.		我被蜱虫咬了。
+der Tausendfüßler	/ˈtaʊ̯zn̩tˌfʏslɐ/	蜈蚣	Der Tausendfüßler hat viele Beine.		蜈蚣有很多脚。
+der Skorpion	/skɔʁˈpi̯oːn/	蝎子	Der Skorpion lebt in der Wüste.		蝎子生活在沙漠里。
+## 昆虫与野生动物 2 2 🦂
+das Glühwürmchen	/ˈɡlyːvʏʁmçn̩/	萤火虫	Das Glühwürmchen leuchtet im Dunkeln.		萤火虫在黑暗中发光。
+die Gottesanbeterin	/ˈɡɔtəˌzanbətəˌʁɪn/	螳螂	Die Gottesanbeterin fing eine Fliege.		螳螂抓住了苍蝇。
+der Eisbär	/ˈaɪ̯sˌbɛːɐ̯/	北极熊	Der Eisbär lebt auf dem Eis.		北极熊生活在冰上。
+die Hyäne	/ˈhy̯ɛːnə/	鬣狗	Die Hyäne scheint zu lachen.		鬣狗好像在笑。
+das Stinktier	/ˈʃtɪŋkˌtiːɐ̯/	臭鼬	Das Stinktier stinkt furchtbar.		臭鼬非常臭。
+das Faultier	/ˈfaʊ̯lˌtiːɐ̯/	树懒	Das Faultier ist sehr langsam.		树懒非常慢。
+das Schnabeltier	/ˈʃnaːbl̩ˌtiːɐ̯/	鸭嘴兽	Das Schnabeltier legt Eier.		鸭嘴兽会下蛋。
+das Seepferdchen	/ˈzeːpfɐdçn̩/	海马	Das Seepferdchen schwimmt langsam.		海马游得很慢。
+das Stachelschwein	/ˈʃtaxəlˌʃvaɪ̯n/	豪猪	Fass das Stachelschwein nicht an!		别碰豪猪！
+## 宠物与动物身体 🐶
+der Welpe	/ˈvɛlpə/	小狗	Wir haben einen Welpen adoptiert.		我们领养了一只小狗。
+das Kätzchen	/ˈkɛtsçən/	小猫	Das Kätzchen schläft.		小猫在睡觉。
+das Küken	/ˈkyːkn̩/	小鸡	Das Küken ist gelb.		小鸡是黄色的。
+die Kaulquappe	/ˈkaʊ̯lkvapə/	蝌蚪	Die Kaulquappe wird ein Frosch.		蝌蚪会变成青蛙。
+die Leine	/ˈlaɪ̯nə/	牵引绳	Nehmen Sie den Hund an die Leine.		请给狗拴上牵引绳。
+die Hundehütte	/ˈhʊndəˌʏtə/	狗窝	Papa hat eine Hundehütte gebaut.		爸爸做了一个狗窝。
+die Kralle	/ˈkʁalə/	爪子	Die Kralle des Adlers ist spitz.		老鹰的爪子很尖。
+das Horn	/hɔʁn/	角	Die Ziege hat ein Horn verloren.		山羊断了一只角。
+der Huf	/huːf/	蹄子	Das Pferd hat sich am Huf verletzt.		马的蹄子受伤了。
+die Mähne	/ˈmɛːnə/	鬃毛	Der Löwe hat eine dichte Mähne.		狮子的鬃毛很漂亮。
+das Schnurrhaar	/ˈʃnʊʁhaːɐ̯/	胡须	Ein Schnurrhaar der Katze ist empfindlich.		猫的胡须很敏感。
+der Fangzahn	/ˈfaŋtsaːn/	獠牙	Die Schlange zeigte einen Fangzahn.		蛇露出了獠牙。
+## 花草与园艺 1 🌼
+das Gänseblümchen	/ˈɡɛnzɛˌblyːmçn̩/	雏菊	Sie pflückte ein Gänseblümchen.		她摘了一朵雏菊。
+die Nelke	/ˈnɛlkə/	康乃馨	Ich schenkte Mama eine Nelke.		我送了妈妈一朵康乃馨。
+der Löwenzahn	/ˈløːvn̩ˌtsaːn/	蒲公英	Das Kind pustet den Löwenzahn.		孩子在吹蒲公英。
+der Farn	/faʁn/	蕨菜	Der Farn wächst im Schatten.		蕨菜长在阴凉处。
+der Efeu	/ˈeːfɔɪ̯/	常春藤	Der Efeu bedeckt die Wand.		常春藤爬满了墙。
+das vierblättrige Kleeblatt	/ˈfiːɐ̯ˌblɛtʁɪɡə ˈkleːˌblat/	四叶草	Da ist das vierblättrige Kleeblatt!		那儿有四叶草！
+die Lotusblume	/ˈloːtʊsˌblʊmə/	莲花	Die Lotusblume wächst im Wasser.		莲花长在水里。
+die Chrysantheme	/kʁʏzanˈteːmə/	菊花	Die Chrysantheme blüht im Herbst.		菊花秋天开。
+## 花草与园艺 2 🌼
+die Hortensie	/hɔʁˈtɛnzi̯ə/	绣球花	Die Hortensie mag Schatten.		绣球花喜欢阴凉。
+der Mohn	/moːn/	罂粟	Auf dem Feld wächst der Mohn.		田野里长着罂粟。
+der Dorn	/dɔʁn/	刺	Ich habe mich an einem Dorn gestochen.		我被刺扎了。
+die Knospe	/ˈknɔspə/	花蕾	Die Knospe hat sich geöffnet.		花蕾开了。
+der Baumstumpf	/ˈbaʊ̯mstʊmpf/	树桩	Er saß auf einem Baumstumpf.		他坐在树桩上。
+das Blumenbeet	/ˈbluːmənˌbeːt/	花坛	Tritt nicht ins Blumenbeet.		别踩花坛。
+der Kompost	/ˈkɔmpɔst/	堆肥	Misch Kompost in die Erde.		把堆肥混进土里。
+die Gartenschere	/ˈɡaʁtɛnʃəʁə/	修枝剪	Die Gartenschere ist rostig.		修枝剪生锈了。
+## 各种各样的人 1 🦉
+die Leseratte	/ˈleːzəˌʁatə/	书虫	Sie ist eine echte Leseratte.		她是个书虫。
+der Nachtmensch	/ˈnaxtmɛnʃ/	夜猫子	Ich bin ein Nachtmensch.		我是夜猫子。
+der Frühaufsteher	/ˈfʁyːaʊ̯fˌʃteːɐ/	早起的人	Mein Vater ist ein Frühaufsteher.		爸爸是个早起的人。
+der Workaholic	/vœʁkəˈhɔlɪk/	工作狂	Er ist ein Workaholic.		他是工作狂。
+der Perfektionist	/pɛʁfɛktsi̯oˈnɪst/	完美主义者	Er ist ein Perfektionist.		他是完美主义者。
+die Heulsuse	/ˈhɔɪ̯lˌzuːzə/	爱哭鬼	Sie nannten ihn eine Heulsuse.		他们叫他爱哭鬼。
+der Nachmacher	/ˈnaxmaxɐ/	跟屁虫	Du bist ein Nachmacher!		你真是跟屁虫！
+der Unruhestifter	/ˈʊnˌʁuːɛˌstɪftɐ/	捣蛋鬼	In der Schule war er ein Unruhestifter.		他在学校是捣蛋鬼。
+## 各种各样的人 2 🦉
+die Plaudertasche	/ˈplaʊ̯dɐˌtaʃə/	话匣子	Mein Onkel ist eine Plaudertasche.		我叔叔是个话匣子。
+der Geizhals	/ˈɡaɪ̯tshaːls/	吝啬鬼	Der Geizhals zahlt nie.		那个吝啬鬼从来不付钱。
+der Vielfraß	/ˈfiːlˌfʁaːs/	大胃王	Er ist ein Vielfraß.		他是个大胃王。
+der Feinschmecker	/ˈfaɪ̯nˌʃmɛkɐ/	美食家	Er ist ein echter Feinschmecker.		他是真正的美食家。
+der Träumer	/ˈtʁɔɪ̯mɐ/	梦想家	Er ist ein Träumer.		他是个梦想家。
+der Sonderling	/ˈzɔndɐˌlɪŋ/	怪人	Mein Nachbar ist ein Sonderling.		我的邻居是个怪人。
+der Neuling	/ˈnɔɪ̯lɪŋ/	新人	Er ist noch ein Neuling.		他还是个新人。
+der Außenseiter	/ˈaʊ̯sənˌzaɪ̯tɐ/	弱者	Alle sind für den Außenseiter.		大家都为弱者加油。
+## 比赛与赛事 1 🏅
+der Elfmeter	/ɛlfˈmeːtɐ/	点球	Der Schiedsrichter gab einen Elfmeter.		裁判判了点球。
+das Abseits	/ˈapzaɪ̯ts/	越位	Das war Abseits!		那是越位！
+der Eckball	/ˈɛkbal/	角球	Das Tor fiel nach einem Eckball.		角球进了。
+das Eigentor	/ˈaɪ̯ɡn̩ˌtoːɐ̯/	乌龙球	Der Verteidiger schoss ein Eigentor.		后卫进了乌龙球。
+die Halbzeit	/ˈhalptsaɪ̯t/	中场休息	In der Halbzeit tranken sie Wasser.		中场休息时他们喝了水。
+der Ersatzspieler	/ɛɐ̯ˈzatsˌʃpiːlɐ/	替补队员	Der Ersatzspieler kam aufs Feld.		替补队员上场了。
+der Staffellauf	/ˈʃtafl̩ˌaʊ̯f/	接力赛	Wir haben den Staffellauf gewonnen.		我们赢了接力赛。
+der Weitsprung	/ˈvaɪ̯tʃpʁʊŋ/	跳远	Sie macht Weitsprung.		她练跳远。
+der Hochsprung	/ˈhoːxʃpʁʊŋ/	跳高	Der Hochsprung ist schwierig.		跳高很难。
+der Sprint	/ʃpʁɪnt/	短跑	Er hat den Sprint gewonnen.		他赢了短跑。
+das Ringen	/ˈʁɪŋən/	摔跤	Er macht Ringen.		他练摔跤。
+## 比赛与赛事 2 🏅
+das Billard	/ˈbɪljaʁt/	台球	Wir haben Billard gespielt.		我们打了台球。
+das Bowling	/ˈboːlɪŋ/	保龄球	Freitags gehen wir zum Bowling.		我们每周五打保龄球。
+der Homerun	/ˈhoːmʁan/	本垒打	Er schlug einen Homerun!		他打出了本垒打！
+der Eiskunstlauf	/ˈaɪ̯skʊnstˌlaʊ̯f/	花样滑冰	Ich sehe gern Eiskunstlauf.		我喜欢看花样滑冰。
+das Bungee-Jumping	/ˈbandʒiˌdʒampɪŋ/	蹦极	Hast du Bungee-Jumping probiert?		你玩过蹦极吗？
+das Fallschirmspringen	/ˈfalʃɪʁmˌʃpʁɪŋən/	跳伞	Ihr Hobby ist Fallschirmspringen.		她的爱好是跳伞。
+die Goldmedaille	/ˈɡɔltmeˌdaljə/	金牌	Sie gewann die Goldmedaille.		她得了金牌。
+der Pokal	/poˈkaːl/	奖杯	Der Kapitän hob den Pokal.		队长举起了奖杯。
+das Doping	/ˈdoːpɪŋ/	兴奋剂	Er wurde wegen Doping gesperrt.		他因使用兴奋剂被禁赛。
+die Fairness	/ˈfɛːɐ̯nɛs/	体育精神	Sie zeigten echte Fairness.		他们表现出了体育精神。
+## 经济与投资进阶 📉
+Angebot und Nachfrage	/ˈanɡəˌboːt ʊnt ˈnaːxˌfʁaːɡə/	供求	Angebot und Nachfrage bestimmen den Preis.		供求决定价格。
+die Lebenshaltungskosten	/ˈleːbn̩sˌhaltʊŋsˌkɔstn̩/	生活费	Die Lebenshaltungskosten sind hier hoch.		这里的生活费很高。
+die Kaufkraft	/ˈkaʊ̯fkʁaft/	购买力	Die Kaufkraft ist gesunken.		购买力下降了。
+der Nettogewinn	/ˈnɛtoɡəˌvɪn/	净利润	Der Nettogewinn hat sich verdoppelt.		净利润翻了一倍。
+die Fixkosten	/ˈfɪkskɔstn̩/	固定成本	Die Miete gehört zu den Fixkosten.		房租是固定成本。
+das Jahreseinkommen	/ˈjaːʁəsˌʔaɪ̯nkɔmən/	年收入	Geben Sie Ihr Jahreseinkommen an.		请填写年收入。
+das Portfolio	/pɔʁtˈfoːli̯o/	投资组合	Ich prüfe mein Portfolio.		我在看我的投资组合。
+die Kryptowährung	/ˈkʁʏptoːˌvɛːʁʊŋ/	加密货币	Diese Kryptowährung ist riskant.		这种加密货币有风险。
+das Handelsdefizit	/ˈhandl̩sˌdeːfitsɪt/	贸易逆差	Das Handelsdefizit ist gewachsen.		贸易逆差扩大了。
+zinslos	/ˈtsɪnsloːs/	无息	Dieser Kredit ist zinslos.		这是无息贷款。
+das Sparschwein	/ˈʃpaːɐ̯ˌʃvaɪ̯n/	存钱罐	Wirf die Münzen ins Sparschwein.		把硬币放进存钱罐。

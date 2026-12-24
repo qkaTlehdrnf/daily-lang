@@ -42,6 +42,22 @@
     {
       "level": "B2+ ②",
       "file": "plus2.tsv"
+    },
+    {
+      "level": "B2+ ③",
+      "file": "plus3.tsv"
+    },
+    {
+      "level": "B2+ ④",
+      "file": "plus4.tsv"
+    },
+    {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv"
+    },
+    {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv"
     }
   ],
   "sentences": [
@@ -50,7 +66,11 @@
     "sentences/b1.tsv",
     "sentences/b2.tsv",
     "sentences/plus1.tsv",
-    "sentences/plus2.tsv"
+    "sentences/plus2.tsv",
+    "sentences/plus3.tsv",
+    "sentences/plus4.tsv",
+    "sentences/plus5.tsv",
+    "sentences/plus6.tsv"
   ],
   "generated": true
 }
