@@ -71,6 +71,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-zh/hsk1.tsv": {
@@ -160,12 +161,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7477666
+   "size": 7509457
   },
   {
    "id": "en-zh",
@@ -237,6 +242,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/en-zh/hsk1.tsv": {
@@ -326,12 +332,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7421849
+   "size": 7453640
   },
   {
    "id": "es-zh",
@@ -403,6 +413,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-zh/hsk1.tsv": {
@@ -492,12 +503,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7452756
+   "size": 7484547
   },
   {
    "id": "fr-zh",
@@ -569,6 +584,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-zh/hsk1.tsv": {
@@ -658,12 +674,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7477990
+   "size": 7509781
   },
   {
    "id": "ja-zh",
@@ -735,6 +755,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-zh/hsk1.tsv": {
@@ -824,12 +845,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7540639
+   "size": 7572430
   },
   {
    "id": "ko-zh",
@@ -901,6 +926,7 @@
    ],
    "extraWords": "packs/ko-zh/extra.txt",
    "strokes": "packs/ko-zh/strokes.json",
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-zh/hsk1.tsv": {
      "sha": "baed0361d2ab65b86083e758a3dc113ff4003bda",
@@ -989,12 +1015,16 @@
     "packs/ko-zh/strokes.json": {
      "sha": "28dfa0a135153d7feb8ad4a252e42c9068517527",
      "size": 6349270
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4551,
    "units": 491,
    "sentenceCount": 10294,
-   "size": 7481736
+   "size": 7513527
   },
   {
    "id": "de-en",
@@ -1067,6 +1097,7 @@
     "packs/de-en/sentences/plus5.tsv",
     "packs/de-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-en/a1.tsv": {
@@ -1148,12 +1179,16 @@
     "packs/de-en/sentences/plus6.tsv": {
      "sha": "8c1d99a4e8c3aebdb7a05a5ff8657e3fd273aed8",
      "size": 44515
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 791503
+   "size": 823294
   },
   {
    "id": "es-en",
@@ -1226,6 +1261,7 @@
     "packs/es-en/sentences/plus5.tsv",
     "packs/es-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-en/a1.tsv": {
@@ -1307,12 +1343,16 @@
     "packs/es-en/sentences/plus6.tsv": {
      "sha": "65c48485de053324f00bbd83bbbe3f197a1c1001",
      "size": 43585
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 767707
+   "size": 799498
   },
   {
    "id": "fr-en",
@@ -1385,6 +1425,7 @@
     "packs/fr-en/sentences/plus5.tsv",
     "packs/fr-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-en/a1.tsv": {
@@ -1466,12 +1507,16 @@
     "packs/fr-en/sentences/plus6.tsv": {
      "sha": "c4bde50bb7fd6cdc463aac65dcf80de36d2f9b5f",
      "size": 44825
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 788646
+   "size": 820437
   },
   {
    "id": "ja-en",
@@ -1544,6 +1589,7 @@
     "packs/ja-en/sentences/plus5.tsv",
     "packs/ja-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-en/a1.tsv": {
@@ -1625,12 +1671,16 @@
     "packs/ja-en/sentences/plus6.tsv": {
      "sha": "02b0a2e0677243353e724a2334315d9c91cd7616",
      "size": 48973
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 846690
+   "size": 878481
   },
   {
    "id": "ko-en",
@@ -1703,6 +1753,7 @@
     "packs/ko-en/sentences/plus5.tsv",
     "packs/ko-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-en/a1.tsv": {
      "sha": "05398850ee25eb69d69d876f69e5bd28c1f0c86c",
@@ -1783,12 +1834,16 @@
     "packs/ko-en/sentences/plus6.tsv": {
      "sha": "93d5e51657cbfd920fade97d5094ed0bb25e3ee3",
      "size": 46116
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 796147
+   "size": 827938
   },
   {
    "id": "zh-en",
@@ -1861,6 +1916,7 @@
     "packs/zh-en/sentences/plus5.tsv",
     "packs/zh-en/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-en/a1.tsv": {
@@ -1942,12 +1998,16 @@
     "packs/zh-en/sentences/plus6.tsv": {
      "sha": "3a9b4879d105a47c9c5e4ed07a2800cebbd36077",
      "size": 40194
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4711,
    "units": 511,
    "sentenceCount": 9422,
-   "size": 705507
+   "size": 737298
   },
   {
    "id": "de-ja",
@@ -2010,6 +2070,7 @@
     "packs/de-ja/sentences/plus5.tsv",
     "packs/de-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-ja/n5.tsv": {
@@ -2083,12 +2144,16 @@
     "packs/de-ja/sentences/plus6.tsv": {
      "sha": "0d126b4f6a7a74e88b70d088342da34d6f616fba",
      "size": 84685
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1339506
+   "size": 1371297
   },
   {
    "id": "en-ja",
@@ -2151,6 +2216,7 @@
     "packs/en-ja/sentences/plus5.tsv",
     "packs/en-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/en-ja/n5.tsv": {
@@ -2224,12 +2290,16 @@
     "packs/en-ja/sentences/plus6.tsv": {
      "sha": "7fd03f4635bae9794ea58fc458dedcacd0d817f8",
      "size": 82291
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1284868
+   "size": 1316659
   },
   {
    "id": "es-ja",
@@ -2292,6 +2362,7 @@
     "packs/es-ja/sentences/plus5.tsv",
     "packs/es-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-ja/n5.tsv": {
@@ -2365,12 +2436,16 @@
     "packs/es-ja/sentences/plus6.tsv": {
      "sha": "02323f8a43a7e5a6a013814d78f6fee587c00cee",
      "size": 83800
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1315427
+   "size": 1347218
   },
   {
    "id": "fr-ja",
@@ -2433,6 +2508,7 @@
     "packs/fr-ja/sentences/plus5.tsv",
     "packs/fr-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-ja/n5.tsv": {
@@ -2506,12 +2582,16 @@
     "packs/fr-ja/sentences/plus6.tsv": {
      "sha": "1df18758edf5d25a156bf209a62718c2c37f54af",
      "size": 85006
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1335838
+   "size": 1367629
   },
   {
    "id": "ko-ja",
@@ -2574,6 +2654,7 @@
     "packs/ko-ja/sentences/plus5.tsv",
     "packs/ko-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-ja/n5.tsv": {
      "sha": "139a2b661cee4f9d117aeb63d46b67eb97c68404",
@@ -2646,12 +2727,16 @@
     "packs/ko-ja/sentences/plus6.tsv": {
      "sha": "398e60c6a4be688e0cdc93450bcf236d64b1e25a",
      "size": 86246
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1329982
+   "size": 1361773
   },
   {
    "id": "zh-ja",
@@ -2714,6 +2799,7 @@
     "packs/zh-ja/sentences/plus5.tsv",
     "packs/zh-ja/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-ja/n5.tsv": {
@@ -2787,12 +2873,16 @@
     "packs/zh-ja/sentences/plus6.tsv": {
      "sha": "b2bc84810364d16ff3aff3e08f76003792a28087",
      "size": 80504
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4606,
    "units": 500,
    "sentenceCount": 9212,
-   "size": 1249098
+   "size": 1280889
   },
   {
    "id": "de-fr",
@@ -2868,6 +2958,7 @@
     "packs/de-fr/sentences/plus5.tsv",
     "packs/de-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-fr/a1.tsv": {
@@ -2949,12 +3040,16 @@
     "packs/de-fr/sentences/plus6.tsv": {
      "sha": "af098511858b2e31e53ff07c8d42a6619914a7b6",
      "size": 46864
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 814406
+   "size": 846197
   },
   {
    "id": "en-fr",
@@ -3030,6 +3125,7 @@
     "packs/en-fr/sentences/plus5.tsv",
     "packs/en-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/en-fr/a1.tsv": {
@@ -3111,12 +3207,16 @@
     "packs/en-fr/sentences/plus6.tsv": {
      "sha": "d436db6ebf454d7e9d267556146ae8be8e2fbc5c",
      "size": 44590
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 762598
+   "size": 794389
   },
   {
    "id": "es-fr",
@@ -3192,6 +3292,7 @@
     "packs/es-fr/sentences/plus5.tsv",
     "packs/es-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-fr/a1.tsv": {
@@ -3273,12 +3374,16 @@
     "packs/es-fr/sentences/plus6.tsv": {
      "sha": "9c9ab14f7e3fc370af12c39c82b9d0fbe9a544a6",
      "size": 46090
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 791610
+   "size": 823401
   },
   {
    "id": "ja-fr",
@@ -3354,6 +3459,7 @@
     "packs/ja-fr/sentences/plus5.tsv",
     "packs/ja-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-fr/a1.tsv": {
@@ -3435,12 +3541,16 @@
     "packs/ja-fr/sentences/plus6.tsv": {
      "sha": "c6f5d271a69110558aa6113f5c5b4de522c5e653",
      "size": 51022
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 863821
+   "size": 895612
   },
   {
    "id": "ko-fr",
@@ -3516,6 +3626,7 @@
     "packs/ko-fr/sentences/plus5.tsv",
     "packs/ko-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-fr/a1.tsv": {
      "sha": "cca0b5ff6d34abde572d0967fbcb3c9b21ac5f09",
@@ -3596,12 +3707,16 @@
     "packs/ko-fr/sentences/plus6.tsv": {
      "sha": "59832104887923785e118e0bf5a2d0acaf769d6c",
      "size": 48328
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 814329
+   "size": 846120
   },
   {
    "id": "zh-fr",
@@ -3677,6 +3792,7 @@
     "packs/zh-fr/sentences/plus5.tsv",
     "packs/zh-fr/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-fr/a1.tsv": {
@@ -3758,12 +3874,16 @@
     "packs/zh-fr/sentences/plus6.tsv": {
      "sha": "6d0707ab4d16414a50da2a4af7180ac1c8a715c9",
      "size": 42822
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4535,
    "units": 498,
    "sentenceCount": 9070,
-   "size": 734442
+   "size": 766233
   },
   {
    "id": "en-de",
@@ -3838,6 +3958,7 @@
     "packs/en-de/sentences/plus5.tsv",
     "packs/en-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/en-de/a1.tsv": {
@@ -3919,12 +4040,16 @@
     "packs/en-de/sentences/plus6.tsv": {
      "sha": "910c15f8cea5c4383cc4fb344c8165157a50fe22",
      "size": 44625
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 785378
+   "size": 817169
   },
   {
    "id": "es-de",
@@ -3999,6 +4124,7 @@
     "packs/es-de/sentences/plus5.tsv",
     "packs/es-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-de/a1.tsv": {
@@ -4080,12 +4206,16 @@
     "packs/es-de/sentences/plus6.tsv": {
      "sha": "7b8f216f37e7f75ad3bfeeea88a47fcc04491333",
      "size": 46106
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 814051
+   "size": 845842
   },
   {
    "id": "fr-de",
@@ -4160,6 +4290,7 @@
     "packs/fr-de/sentences/plus5.tsv",
     "packs/fr-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-de/a1.tsv": {
@@ -4241,12 +4372,16 @@
     "packs/fr-de/sentences/plus6.tsv": {
      "sha": "3cc8d7e0fb00a82ad0a49d9556c6dc5d05ba3c4f",
      "size": 47245
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 833481
+   "size": 865272
   },
   {
    "id": "ja-de",
@@ -4321,6 +4456,7 @@
     "packs/ja-de/sentences/plus5.tsv",
     "packs/ja-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-de/a1.tsv": {
@@ -4402,12 +4538,16 @@
     "packs/ja-de/sentences/plus6.tsv": {
      "sha": "7d4f2f36852ef4cf1adcacad6f7e9ff377c7ebda",
      "size": 51140
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 885717
+   "size": 917508
   },
   {
    "id": "ko-de",
@@ -4482,6 +4622,7 @@
     "packs/ko-de/sentences/plus5.tsv",
     "packs/ko-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-de/a1.tsv": {
      "sha": "4dac0c22577497b3df6a165584e70c8b18a70383",
@@ -4562,12 +4703,16 @@
     "packs/ko-de/sentences/plus6.tsv": {
      "sha": "08f8f48934fef557bb2b0f5289d20acc095b75df",
      "size": 48350
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 835015
+   "size": 866806
   },
   {
    "id": "zh-de",
@@ -4642,6 +4787,7 @@
     "packs/zh-de/sentences/plus5.tsv",
     "packs/zh-de/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-de/a1.tsv": {
@@ -4723,12 +4869,16 @@
     "packs/zh-de/sentences/plus6.tsv": {
      "sha": "498ac7f0bafd1dee1f2ed44456268e56cb66d6c9",
      "size": 42778
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4526,
    "units": 492,
    "sentenceCount": 9052,
-   "size": 757713
+   "size": 789504
   },
   {
    "id": "de-es",
@@ -4804,6 +4954,7 @@
     "packs/de-es/sentences/plus5.tsv",
     "packs/de-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-es/a1.tsv": {
@@ -4885,12 +5036,16 @@
     "packs/de-es/sentences/plus6.tsv": {
      "sha": "88dbcb568ec65ed55149f631ec0dd2237b8c820c",
      "size": 46201
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 805053
+   "size": 836844
   },
   {
    "id": "en-es",
@@ -4966,6 +5121,7 @@
     "packs/en-es/sentences/plus5.tsv",
     "packs/en-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/en-es/a1.tsv": {
@@ -5047,12 +5203,16 @@
     "packs/en-es/sentences/plus6.tsv": {
      "sha": "dad30fa59e8ad66d910c6a5a4477ecd4444d45f7",
      "size": 43856
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 754409
+   "size": 786200
   },
   {
    "id": "fr-es",
@@ -5128,6 +5288,7 @@
     "packs/fr-es/sentences/plus5.tsv",
     "packs/fr-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-es/a1.tsv": {
@@ -5209,12 +5370,16 @@
     "packs/fr-es/sentences/plus6.tsv": {
      "sha": "8f2511e0b7f09054d90a67816f8c3b348ee82f52",
      "size": 46569
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 802783
+   "size": 834574
   },
   {
    "id": "ja-es",
@@ -5290,6 +5455,7 @@
     "packs/ja-es/sentences/plus5.tsv",
     "packs/ja-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-es/a1.tsv": {
@@ -5371,12 +5537,16 @@
     "packs/ja-es/sentences/plus6.tsv": {
      "sha": "cef70fda930452781fb80a601e4de424a11a2ecb",
      "size": 50345
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 852232
+   "size": 884023
   },
   {
    "id": "ko-es",
@@ -5452,6 +5622,7 @@
     "packs/ko-es/sentences/plus5.tsv",
     "packs/ko-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/ko-es/a1.tsv": {
      "sha": "748582603a33336e939b3b5e3b1fce801520ce9e",
@@ -5532,12 +5703,16 @@
     "packs/ko-es/sentences/plus6.tsv": {
      "sha": "c6fff7dff0ccb1cf008a8cfc0ff8c23cc1696c47",
      "size": 47681
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 804094
+   "size": 835885
   },
   {
    "id": "zh-es",
@@ -5613,6 +5788,7 @@
     "packs/zh-es/sentences/plus5.tsv",
     "packs/zh-es/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-es/a1.tsv": {
@@ -5694,12 +5870,16 @@
     "packs/zh-es/sentences/plus6.tsv": {
      "sha": "f2567ecd74b758da946b0532d4d06c934a2f4e2d",
      "size": 42133
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4477,
    "units": 486,
    "sentenceCount": 8954,
-   "size": 724527
+   "size": 756318
   },
   {
    "id": "de-ko",
@@ -5767,6 +5947,7 @@
     "packs/de-ko/sentences/plus5.tsv",
     "packs/de-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/de-ko/a1.tsv": {
@@ -5848,12 +6029,16 @@
     "packs/de-ko/sentences/plus6.tsv": {
      "sha": "c161106dd3521b09cdfd73ba524fbf65a5a75868",
      "size": 64881
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1125227
+   "size": 1157018
   },
   {
    "id": "en-ko",
@@ -5921,6 +6106,7 @@
     "packs/en-ko/sentences/plus5.tsv",
     "packs/en-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "files": {
     "packs/en-ko/a1.tsv": {
      "sha": "3aa79ba41e5bd039fc10b71ef183e64f94b34e3a",
@@ -6001,12 +6187,16 @@
     "packs/en-ko/sentences/plus6.tsv": {
      "sha": "41611643f9987f993357f45e927b8f33446694f1",
      "size": 62551
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1067807
+   "size": 1099598
   },
   {
    "id": "es-ko",
@@ -6074,6 +6264,7 @@
     "packs/es-ko/sentences/plus5.tsv",
     "packs/es-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/es-ko/a1.tsv": {
@@ -6155,12 +6346,16 @@
     "packs/es-ko/sentences/plus6.tsv": {
      "sha": "19ce2f7606f8c7c28766c8e9923fabb421fce90e",
      "size": 64052
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1100684
+   "size": 1132475
   },
   {
    "id": "fr-ko",
@@ -6228,6 +6423,7 @@
     "packs/fr-ko/sentences/plus5.tsv",
     "packs/fr-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/fr-ko/a1.tsv": {
@@ -6309,12 +6505,16 @@
     "packs/fr-ko/sentences/plus6.tsv": {
      "sha": "d08ccafd469e6ceed4768e868c5889a980372b2a",
      "size": 65271
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1121617
+   "size": 1153408
   },
   {
    "id": "ja-ko",
@@ -6382,6 +6582,7 @@
     "packs/ja-ko/sentences/plus5.tsv",
     "packs/ja-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/ja-ko/a1.tsv": {
@@ -6463,12 +6664,16 @@
     "packs/ja-ko/sentences/plus6.tsv": {
      "sha": "e0f41264b579a20002135b6eb447e55e851e1d9a",
      "size": 69097
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1175607
+   "size": 1207398
   },
   {
    "id": "zh-ko",
@@ -6536,6 +6741,7 @@
     "packs/zh-ko/sentences/plus5.tsv",
     "packs/zh-ko/sentences/plus6.tsv"
    ],
+   "phrases": "packs/phrases.tsv",
    "generated": true,
    "files": {
     "packs/zh-ko/a1.tsv": {
@@ -6617,12 +6823,16 @@
     "packs/zh-ko/sentences/plus6.tsv": {
      "sha": "ed52ded279bac98edac7afc08cbe233851bc65de",
      "size": 60804
+    },
+    "packs/phrases.tsv": {
+     "sha": "4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f",
+     "size": 31791
     }
    },
    "words": 4701,
    "units": 503,
    "sentenceCount": 9402,
-   "size": 1033552
+   "size": 1065343
   }
  ]
 }

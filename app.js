@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.20.0';
+const APP_VERSION = '0.21.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.21.0', '반복 문제에 "뜻을 보고 문장 고르기" 5지선다가 섞여 나와요. 보기마다 병음 같은 읽기와 🔊 발음이 붙고, 틀리면 맞힐 때까지 다시 나와요. 식당·호텔·택시·쇼핑·직장·약속·공항처럼 출장과 여행에서 바로 쓰는 문장 96개도 새로 넣었어요', 'Reviews now mix in “choose the sentence” questions with 5 choices. Every choice shows its reading and a 🔊 button, and a sentence you miss comes back until you get it right. Also new: 96 ready-to-use sentences for restaurants, hotels, taxis, shopping, work, appointments and airports', '復習に「意味に合う文を選ぶ」5択問題が混ざって出ます。選択肢ごとに読み方と🔊が付き、間違えると正解するまでまた出ます。レストラン・ホテル・タクシー・買い物・仕事・約束・空港ですぐ使える文も96個増えました', 'Les révisions contiennent maintenant des questions « choisir la phrase » à 5 choix. Chaque choix a un bouton 🔊, et une phrase ratée revient jusqu\'à la bonne réponse. Nouveau aussi : 96 phrases utiles au restaurant, à l\'hôtel, en taxi, pour les achats, le travail, les rendez-vous et l\'aéroport', 'In Wiederholungen kommen jetzt Fragen „Wähle den Satz“ mit 5 Antworten vor. Jede Antwort hat eine 🔊-Taste, und ein falsch beantworteter Satz kommt wieder, bis er stimmt. Neu sind auch 96 Sätze für Restaurant, Hotel, Taxi, Einkaufen, Arbeit, Verabredungen und Flughafen', 'Los repasos ahora incluyen preguntas de «elige la frase» con 5 opciones. Cada opción tiene un botón 🔊, y la frase que falles vuelve a salir hasta que aciertes. También hay 96 frases nuevas para restaurantes, hoteles, taxis, compras, trabajo, citas y aeropuertos', '复习中会穿插“看意思选句子”的五选一题。每个选项都有读音和🔊发音，答错的句子会反复出现，直到答对。还新增了96个餐厅、酒店、出租车、购物、工作、约会、机场等场景的实用句子'],
   ['0.20.0', '단어가 또 두 배로 늘었어요! 일곱 언어 모두 약 2,400개에서 약 4,500~4,700개로, 새 단어마다 예문 2개씩. 정치·법·의학·경제·과학·관용 표현까지 넓혔어요. 새 단원은 과정 맨 뒤(③~⑥)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words again! All seven languages go from about 2,400 to 4,500–4,700 words, each new word with 2 example sentences, now covering politics, law, medicine, business, science and set phrases. New units come at the end (③–⑥), so your progress is unchanged', '単語がまた2倍になりました！7言語すべて約2,400語から約4,500〜4,700語へ、新しい単語には例文が2つずつ付きます。政治・法律・医学・経済・科学・慣用表現まで広がりました。新しいユニットはコースの最後（③〜⑥）に続くので、記録はそのままです', 'Encore deux fois plus de mots ! Les sept langues passent d’environ 2 400 à 4 500–4 700 mots, avec 2 phrases d’exemple par nouveau mot : politique, droit, médecine, économie, sciences et expressions. Les nouvelles unités sont à la fin (③ à ⑥) : vos progrès ne changent pas', 'Noch einmal doppelt so viele Wörter! Alle sieben Sprachen wachsen von etwa 2.400 auf 4.500–4.700 Wörter, jedes neue Wort mit 2 Beispielsätzen: Politik, Recht, Medizin, Wirtschaft, Wissenschaft und feste Wendungen. Die neuen Lektionen stehen am Ende (③–⑥), dein Lernstand bleibt erhalten', '¡Otra vez el doble de palabras! Los siete idiomas pasan de unas 2400 a entre 4500 y 4700 palabras, cada palabra nueva con 2 frases de ejemplo: política, derecho, medicina, economía, ciencia y expresiones hechas. Las unidades nuevas van al final (③ a ⑥), así que tu progreso no cambia', '单词又翻了一倍！七种语言都从约2400个增加到约4500～4700个，每个新单词配2个例句，涵盖政治、法律、医学、经济、科学和惯用表达。新单元接在课程最后（③～⑥），学习记录保持不变'],
   ['0.19.0', '이제 일곱 언어 모두 서로 배울 수 있어요! 외국인을 위한 한국어 과정(영어·중국어·일본어·프랑스어·독일어·스페인어로 배우는 한국어, 단어 약 2,500개)과 중국어로 배우는 과정·중국어 화면이 생겼어요', 'Learn Korean! A new Korean course for English, Chinese, Japanese, French, German and Spanish speakers (about 2,500 words, with romanization). Chinese speakers can now use the app in Chinese and learn all six other languages', '韓国語が学べるようになりました！約2,500語、ローマ字の読み付きです。中国語で学ぶコースと中国語の画面も加わりました', 'Apprenez le coréen ! Un nouveau cours d’environ 2 500 mots, avec la romanisation. L’app est aussi disponible en chinois, avec des cours pour les sinophones', 'Lerne Koreanisch! Ein neuer Kurs mit etwa 2.500 Wörtern und Umschrift. Die App gibt es jetzt auch auf Chinesisch, mit Kursen für Chinesischsprachige', '¡Aprende coreano! Un curso nuevo de unas 2500 palabras, con romanización. La app también está en chino, con cursos para hablantes de chino', '现在可以用中文学习了！新增用中文学习韩语、英语、日语、法语、德语和西班牙语的课程，应用界面也有中文了'],
   ['0.18.0', '레슨과 복습마다 예문 문제가 5개 이상 나와요. 문장의 뜻 고르기와 뜻에 맞는 문장 고르기가 번갈아 나옵니다', 'Every lesson and review now has at least 5 example sentence questions, alternating between choosing what a sentence means and choosing the sentence that matches a meaning', 'レッスンと復習のたびに例文の問題が5問以上出ます。文の意味を選ぶ問題と、意味に合う文を選ぶ問題が交互に出ます', 'Chaque leçon et chaque révision contient au moins 5 questions sur des phrases : choisir le sens d’une phrase, puis choisir la phrase qui correspond au sens', 'Jede Lektion und jede Wiederholung enthält jetzt mindestens 5 Satzaufgaben: abwechselnd die Bedeutung eines Satzes und den passenden Satz zu einer Bedeutung wählen', 'Cada lección y cada repaso tiene al menos 5 preguntas con frases: elegir qué significa una frase y elegir la frase que corresponde a un significado'],
@@ -222,6 +223,7 @@ const UI_TEXT = {
     '{n}연속!': '{n} in a row!',
     '정답은': 'The answer is',
     '이 단어는 조금 뒤에 한 번 더 나와요.': 'You\'ll see this word again in a moment.',
+    '이 문장은 맞힐 때까지 다시 나와요.': 'You\'ll keep seeing this sentence until you get it right.',
     '계속': 'Continue',
     '레슨 완료!': 'Lesson complete!',
     '복습 완료!': 'Review complete!',
@@ -583,6 +585,7 @@ const UI_TEXT = {
     '{n}연속!': '{n}連続！',
     '정답은': '正解は',
     '이 단어는 조금 뒤에 한 번 더 나와요.': 'この単語は少しあとでもう一度出ます。',
+    '이 문장은 맞힐 때까지 다시 나와요.': 'この文は正解するまでまた出ます。',
     '계속': '続ける',
     '레슨 완료!': 'レッスン完了！',
     '복습 완료!': '復習完了！',
@@ -944,6 +947,7 @@ const UI_TEXT = {
     '{n}연속!': '{n} d\'affilée !',
     '정답은': 'La réponse est',
     '이 단어는 조금 뒤에 한 번 더 나와요.': 'Ce mot reviendra dans un instant.',
+    '이 문장은 맞힐 때까지 다시 나와요.': 'Cette phrase reviendra jusqu\'à la bonne réponse.',
     '계속': 'Continuer',
     '레슨 완료!': 'Leçon terminée !',
     '복습 완료!': 'Révision terminée !',
@@ -1305,6 +1309,7 @@ const UI_TEXT = {
     '{n}연속!': '{n} richtig in Folge!',
     '정답은': 'Die Antwort ist',
     '이 단어는 조금 뒤에 한 번 더 나와요.': 'Dieses Wort kommt gleich noch einmal.',
+    '이 문장은 맞힐 때까지 다시 나와요.': 'Dieser Satz kommt wieder, bis du ihn richtig hast.',
     '계속': 'Weiter',
     '레슨 완료!': 'Lektion geschafft!',
     '복습 완료!': 'Wiederholung geschafft!',
@@ -1666,6 +1671,7 @@ const UI_TEXT = {
     '{n}연속!': '¡{n} seguidas!',
     '정답은': 'La respuesta es',
     '이 단어는 조금 뒤에 한 번 더 나와요.': 'Esta palabra volverá a salir enseguida.',
+    '이 문장은 맞힐 때까지 다시 나와요.': 'Esta frase volverá a salir hasta que aciertes.',
     '계속': 'Continuar',
     '레슨 완료!': '¡Lección completada!',
     '복습 완료!': '¡Repaso completado!',
@@ -2027,6 +2033,7 @@ const UI_TEXT = {
     '{n}연속!': '连对 {n} 题！',
     '정답은': '正确答案是',
     '이 단어는 조금 뒤에 한 번 더 나와요.': '这个单词稍后会再出现一次。',
+    '이 문장은 맞힐 때까지 다시 나와요.': '这个句子会反复出现，直到答对为止。',
     '계속': '继续',
     '레슨 완료!': '课程完成！',
     '복습 완료!': '复习完成！',
@@ -2366,7 +2373,7 @@ const SCRIPTS = {
   latin: { readingName: '발음기호', wordName: '단어', readingQuiz: false, typing: 'spelling', spaced: true },
   hangul: { readingName: '로마자', wordName: '단어', readingQuiz: true, typing: 'hangul', spaced: true },
 };
-let allPacks = [], languages = [], lang = null, words = [], units = [], lexicon = new Map(), segMap = new Map();
+let allPacks = [], languages = [], lang = null, words = [], units = [], phrases = [], lexicon = new Map(), segMap = new Map();
 
 // 관사를 뗀 핵심 단어 (der Hund → Hund, l'eau → eau). 문장 속에서 단어를 찾을 때 씁니다.
 function coreOf(word) {
@@ -2717,7 +2724,27 @@ async function loadLanguage(fresh = true) {
   const extra = files[files.length - 1];
   if (extra) extra.split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(lexKey(w))) lexicon.set(lexKey(w), null); });
   attachExamples(files.slice(p.courses.length, files.length - 1).join('\n'));
+  // 실전 표현 파일이 아직 없으면(예전에 받은 팩) 표현 문제만 빠지고, 뒤에서 받으면(refreshPacks) 다시 읽습니다
+  phrases = p.phrases ? parsePhrases(await packFile(p.phrases).catch(() => '')) : [];
   return true;
+}
+/* 실전 표현: 식당·호텔·택시처럼 출장·여행에서 바로 쓰는 문장. 파일 하나(packs/phrases.tsv)에 일곱 언어가 같이 있어서
+   지금 팩의 두 언어 칸만 골라 씁니다. 문장 하나를 단어 하나처럼 다뤄서(word = 문장) 결과창·다시 보기를 그대로 씁니다. */
+const PHRASE_COL = { ko: 1, en: 3, ja: 4, fr: 6, de: 7, es: 8, zh: 9 };
+const PHRASE_READING = { ko: 2, ja: 5, zh: 10 };
+const PHRASE_TITLE = ['ko', 'en', 'ja', 'fr', 'de', 'es', 'zh'];
+function parsePhrases(text) {
+  const out = [];
+  let topic = '';
+  for (const raw of text.split('\n')) {
+    const c = raw.replace(/\r$/, '').split('\t');
+    if (raw.startsWith('## ')) { topic = `${c[0].split(' ').pop()} ${c[1 + PHRASE_TITLE.indexOf(lang.from)] || ''}`; continue; }
+    if (!raw.trim() || raw.startsWith('#')) continue;
+    const text = c[PHRASE_COL[lang.to]], meaning = c[PHRASE_COL[lang.from]], reading = c[PHRASE_READING[lang.to]] || '';
+    if (!text || !meaning) continue;
+    out.push({ id: `phrase:${c[0]}`, phrase: true, topic, word: text, core: text, reading, meaning, ex: text, exReading: reading, exMeaning: meaning });
+  }
+  return out;
 }
 const lexKey = s => (lang && lang.spaced ? s.toLowerCase() : s);
 /* 단어마다 예문 여러 개: ① 단어 파일의 대표 예문 ② sentences/*.tsv의 추가 예문 ③ 다른 단어의 예문 중 이 단어가 들어간 것.
@@ -2781,7 +2808,7 @@ function withExample(w, needWord = false, blank = false) {
   const e = pick(pool);
   return { ...w, ex: e.zh, exReading: e.py, exMeaning: e.ko };
 }
-const byId = id => words.find(w => w.id === id);
+const byId = id => words.find(w => w.id === id) || phrases.find(x => x.id === id);
 
 /* 단원 하나 = 레슨 6개 (쉬운 인식 → 떠올리기 → 직접 만들어 내기 순서) */
 const LESSON_KINDS = [
@@ -3161,6 +3188,13 @@ function distractors(w, n, key, sound = false) {
   for (const { x } of top) { if (!out.some(y => clashes(x, y, key, sound))) out.push(x); if (out.length >= n) break; }
   return out;
 }
+// 실전 표현의 보기: 같은 주제, 같은 말투(묻는 말끼리)를 먼저
+function phraseDistractors(w, n) {
+  const asks = s => /[?？か]。?$/.test(s);
+  return phrases.filter(x => x.id !== w.id && !clashes(x, w, 'ex'))
+    .map(x => ({ x, sc: Math.random() * 2 + (x.topic === w.topic ? 1 : 0) + (asks(x.ex) === asks(w.ex) ? 1 : 0) }))
+    .sort((a, b) => b.sc - a.sc).slice(0, n).map(o => o.x);
+}
 // 문제 방향 이름 (화면 위쪽에 작게 표시)
 function modeLabel(mode) {
   const T = lang.name, R = lang.readingName, N = tr('한국어'), H = lang.script === 'hanzi' ? tr('한자') : T, L_ = tr('듣기'), S_ = tr('문장');
@@ -3225,9 +3259,10 @@ function exChoice(w, mode) {
   }
   if (mode === 'sentenceMeaning' || mode === 'listenSentence' || mode === 'koSentence') {
     if (w.ex) {
-      const key = mode === 'koSentence' ? 'ex' : 'exMeaning';
-      const ds = distractors(w, 3, key);
-      if (ds.length === 3) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => opt(x[key], x[key], mode === 'koSentence' ? 'zh sent' : 'sent')), answer: w[key] };
+      // 뜻에 맞는 문장 고르기는 5지선다. 보기마다 읽기(병음 등)와 🔊가 붙습니다
+      const pickSentence = mode === 'koSentence', key = pickSentence ? 'ex' : 'exMeaning', n = pickSentence ? 4 : 3;
+      const ds = w.phrase ? phraseDistractors(w, n) : distractors(w, n, key);
+      if (ds.length === n) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => (pickSentence ? { ...opt(x.ex, x.ex, 'zh sent'), reading: x.exReading } : opt(x[key], x[key], 'sent'))), answer: w[key] };
     }
     mode = 'meaning';
   }
@@ -3338,6 +3373,32 @@ function mixReview(ex, lesson) {
   const start = Math.min(2, ex.length), gap = (ex.length - start) / old.length;
   old.map(reviewExercise).forEach((e, i) => { e.mixed = true; ex.splice(Math.round(start + gap * i) + i, 0, e); });
   return { ex, mixed: old };
+}
+/* 반복 문제(레슨에 섞는 복습·복습·연습)에 "뜻을 보고 문장 고르기"를 끼웁니다.
+   전에 배운 단어의 예문 1개 + 출장·여행 실전 표현 1~2개. 표현도 단어처럼 기억 모델로 복습 날을 정합니다(L().phrases).
+   아직 배운 단어가 없는 첫 레슨에는 넣지 않습니다. */
+function pickPhrases(n) {
+  const p = L().phrases || {}, t = dayKey();
+  const seen = phrases.filter(x => p[x.id]);
+  const due = seen.filter(x => p[x.id].due <= t).sort((a, b) => mixScore(p[b.id], t) - mixScore(p[a.id], t));
+  const rest = seen.filter(x => p[x.id].due > t).sort((a, b) => recall(p[a.id], t) - recall(p[b.id], t));
+  const fresh = shuffle(phrases.filter(x => !p[x.id]));
+  // 두 개 이상 낼 때 한 자리는 새 표현에 남겨서, 복습이 밀려도 새 표현을 계속 만나게
+  const back = due.slice(0, n > 1 && fresh.length ? n - 1 : n);
+  return back.concat(fresh, due.slice(back.length), rest).slice(0, n);
+}
+function mixSentencePicks(ex, old, n) {
+  if (!old.length) return ex;
+  const used = new Set(ex.filter(e => e.w && SENTENCE_KINDS.has(e.mode)).map(e => sentKey(e.w.ex)));
+  const made = pickPhrases(n).map(x => exChoice(x, 'koSentence'));
+  for (const w of shuffle(old)) {
+    const s = pick((w.examples || []).filter(x => !used.has(sentKey(x.zh))));
+    const e = s && exChoice({ ...w, ex: s.zh, exReading: s.py, exMeaning: s.ko }, 'koSentence');
+    if (e && e.mode === 'koSentence') { e.mixed = true; made.push(e); break; }
+  }
+  const start = Math.min(2, ex.length), gap = (ex.length - start) / Math.max(1, made.length);
+  shuffle(made).forEach((e, i) => ex.splice(Math.round(start + gap * (i + 0.5)) + i, 0, e));
+  return ex;
 }
 // 레슨·복습·연습마다 예문을 최소 5개는 풀게 합니다: 문장 보고(듣고) 뜻 고르기 ↔ 뜻에 맞는 문장 고르기를 번갈아.
 // 하루에 한 번만 공부해도 예문 5개 이상을 만나요. 모자란 만큼만 더하고, 한 세션 안에서 같은 문장은 두 번 내지 않습니다.
@@ -3834,12 +3895,12 @@ function showBootProgress(p, d, t) {
 let S = null;
 function startSession(kind, lesson, pool, opt = {}) {
   let ex, ws;
-  if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); ex = m.ex; ws = lesson.words.concat(m.mixed); }
-  else if (kind === 'review') ({ ex, words: ws } = buildReview(pool || words));
+  if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); ex = mixSentencePicks(m.ex, m.mixed, 1); ws = lesson.words.concat(m.mixed); }
+  else if (kind === 'review') { ({ ex, words: ws } = buildReview(pool || words)); mixSentencePicks(ex, ws, 2); }
   else if (kind === 'focus') ({ ex, words: ws } = buildFocus(pool || words, opt.modes, opt.first));
   else if (kind === 'weakSent') { ({ ex, words: ws } = buildWeakSentences(opt.list)); kind = 'focus'; }
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
-  else ({ ex, words: ws } = buildPractice());
+  else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
   if (kind !== 'test') ({ ex, words: ws } = ensureSentences(ex, ws));
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
@@ -3856,7 +3917,7 @@ function header(e = S.ex[S.i]) {
       ${S.kind === 'test' ? `<span class="combo" title="${tr('남은 기회')}">❤️ ${Math.max(0, S.lives - S.wrong)}</span>` : S.combo >= 3 ? `<span class="combo">🔥${S.combo}</span>` : ''}
       ${S.kind !== 'test' && seenWords().length && (!e || e.type !== 'intro') ? `<button class="btn-icon" id="peek" aria-label="${tr('앞에서 본 단어 다시 보기')}">📖</button>` : ''}
     </div>
-    ${label ? `<span class="mode-tag">${S.kind === 'test' ? `⏩ ${tr('실력 테스트')} · ` : ''}${e.mixed ? `🔁 ${tr('복습')} · ` : ''}${esc(label)}</span>` : ''}`;
+    ${label ? `<span class="mode-tag">${S.kind === 'test' ? `⏩ ${tr('실력 테스트')} · ` : ''}${e.w && e.w.phrase ? `${esc(e.w.topic)} · ` : ''}${e.mixed ? `🔁 ${tr('복습')} · ` : ''}${esc(label)}</span>` : ''}`;
 }
 // 이번 세션에서 앞서 나온 단어들 (지금 문제의 단어는 답이 보이지 않게 뺍니다)
 function seenWords() {
@@ -3985,7 +4046,10 @@ function showChoice(e) {
     ${header(e)}
     <section class="card word-card">${prompts[e.mode]}</section>
     <div class="options ${grid ? 'grid2' : ''}">
-      ${e.options.map(o => `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}</button>`).join('')}
+      ${e.options.map(o => {
+        const b = `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}${o.reading ? `<span class="opt-py">${esc(o.reading)}</span>` : ''}</button>`;
+        return e.mode === 'koSentence' && canSpeak() ? `<div class="option-row">${b}<button class="btn-icon speak" data-say="${esc(o.v)}" aria-label="${tr('듣기')}">🔊</button></div>` : b;
+      }).join('')}
     </div>
     <div class="spacer"></div>
   `);
@@ -4301,6 +4365,7 @@ function showWrite(e) {
 
 const AUTO_NEXT_MS = 1000;
 function result(ok, w, opt = {}) {
+  let untilRight = false;
   S.total++;
   trackSkill(S.ex[S.i] && S.ex[S.i].mode, ok);
   trackWeak(S.ex[S.i] && S.ex[S.i].mode, ok, w);
@@ -4313,9 +4378,11 @@ function result(ok, w, opt = {}) {
     } else {
     // 틀린 단어는 다른 방향으로 한 번 더 묻습니다.
     const cur = S.ex[S.i] && S.ex[S.i].mode;
+    untilRight = cur === 'koSentence';
+    // 뜻에 맞는 문장 고르기는 같은 문장을 맞힐 때까지 다시 냅니다(보기는 새로 섞어서).
     const again = (opt.sentence ? ['build', 'cloze', 'sentenceMeaning'] : ['meaning', 'word', 'listen', 'listenMeaning', 'pinyinWord']).filter(m => m !== cur);
     // 끝까지 미루지 않고 3~5문제 뒤에 다시 (짧은 간격으로 한 번 더 떠올리기)
-    S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, makeEx(w, pick(again)));
+    S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, untilRight ? { ...exChoice(w, 'koSentence'), mixed: S.ex[S.i].mixed } : makeEx(w, pick(again)));
     }
   }
   // 맞혔든 틀렸든 정답의 발음을 한 번 더 들려줍니다
@@ -4330,11 +4397,11 @@ function result(ok, w, opt = {}) {
       <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `❌ ${tr('정답은')}`}</p>
       ${opt.sentence
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
-           <p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`
+           ${w.phrase ? '' : `<p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`}`
         : `<p class="result-head"><span class="zh result-zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
-      ${ok || S.kind === 'test' ? '' : `<p class="small">${tr('이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
+      ${ok || S.kind === 'test' ? '' : `<p class="small">${tr(untilRight ? '이 문장은 맞힐 때까지 다시 나와요.' : '이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
       <button class="btn-block" id="cont">${tr('계속')}${auto ? '<i class="auto-bar"></i>' : ''}</button>
     </div>`;
   document.body.appendChild(panel);
@@ -4364,6 +4431,9 @@ function result(ok, w, opt = {}) {
 function gradeWords(s) {
   const p = L().words, t = dayKey();
   s.words.forEach(w => { p[w.id] = updateMemory(p[w.id], !s.missed.has(w.id), t); });
+  // 실전 표현은 단어 수·통계에 섞이지 않게 따로 둡니다
+  const ps = new Set(s.ex.filter(e => e.w && e.w.phrase).map(e => e.w.id));
+  if (ps.size) { const q = L().phrases || (L().phrases = {}); ps.forEach(id => { q[id] = updateMemory(q[id], !s.missed.has(id), t); }); }
 }
 
 function addXp(gain) {
@@ -4671,9 +4741,11 @@ function trackWeak(mode, ok, w) {
   if (!mode || !w || !w.id || !lang || mode === 'match' || mode === 'intro') return;
   const wk = L().weak || (L().weak = { words: {}, sents: {} });
   const t = dayKey();
-  const c = wk.words[w.id] || (wk.words[w.id] = { n: 0, x: 0, m: {} });
-  c.n++;
-  if (!ok) { c.x++; c.lw = t; c.m[mode] = (c.m[mode] || 0) + 1; }
+  if (!w.phrase) {  // 실전 표현은 문장 기록에만
+    const c = wk.words[w.id] || (wk.words[w.id] = { n: 0, x: 0, m: {} });
+    c.n++;
+    if (!ok) { c.x++; c.lw = t; c.m[mode] = (c.m[mode] || 0) + 1; }
+  }
   if (SENTENCE_KINDS.has(mode) && w.ex) {
     const sc = wk.sents[w.ex] || (wk.sents[w.ex] = { id: w.id, r: w.exReading || '', k: w.exMeaning || '', n: 0, x: 0 });
     sc.n++;
@@ -4698,6 +4770,7 @@ function buildWeakSentences(list) {
   const kinds = ['build', 'sentenceMeaning', 'cloze', 'listenSentence', 'koSentence'];
   const ex = [], used = [];
   list.forEach((x, i) => {
+    if (x.w.phrase) { ex.push(exChoice(x.w, 'koSentence')); return; }
     const w = { ...x.w, ex: x.text, exReading: x.c.r, exMeaning: x.c.k, examples: [] };
     used.push(x.w);
     ex.push(makeEx(w, kinds[i % kinds.length]));
@@ -5009,8 +5082,8 @@ function mergeStates(a, b) {
   for (const [id, lb] of Object.entries(b.langs || {})) {
     const la = out.langs[id] || (out.langs[id] = {});
     for (const [k, v] of Object.entries(lb)) {
-      if (k === 'words') {
-        const w = la.words || (la.words = {});
+      if (k === 'words' || k === 'phrases') {
+        const w = la[k] || (la[k] = {});
         for (const [wid, c] of Object.entries(v || {})) if (!w[wid] || newerCard(c, w[wid])) w[wid] = c;
       } else if (k === 'lessons') {
         const ls = la.lessons || (la.lessons = {});

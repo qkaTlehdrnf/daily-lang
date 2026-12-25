@@ -67,5 +67,6 @@
     "sentences/plus6.tsv"
   ],
   "extraWords": "extra.txt",
-  "strokes": "strokes.json"
+  "strokes": "strokes.json",
+  "phrases": "../phrases.tsv"
 }

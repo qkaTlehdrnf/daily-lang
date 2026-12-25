@@ -230,6 +230,9 @@ button:disabled { opacity: .45; cursor: default; }
 .cloze.zh, .option.zh { font-family: var(--zh); }
 .option.sent { text-align: left; font-size: 16px; line-height: 1.45; }
 .option.zh.sent { font-size: 19px; }
+.option .opt-py { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; color: var(--muted); word-break: normal; }
+.option-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: stretch; }
+.option-row .speak { min-width: 52px; }
 .option.tone-opt { font-size: 18px; }
 .option.ox { font-size: 20px; padding: 18px 8px; }
 .option.py { font-size: 20px; }
