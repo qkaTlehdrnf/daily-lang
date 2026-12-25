@@ -1,0 +1,566 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+the United States	I'm going to study in the United States.		アメリカに留学します。
+Canada	My aunt lives in Canada.		おばがカナダに住んでいます。
+Mexico	We saw pyramids in Mexico.		メキシコでピラミッドを見ました。
+Cuba	We danced all night in Cuba.		キューバで一晩中踊りました。
+Brazil	They speak Portuguese in Brazil.		ブラジルではポルトガル語を話します。
+Argentina	Tango comes from Argentina.		タンゴはアルゼンチンの踊りです。
+Chile	This wine is from Chile.		このワインはチリのです。
+Peru	Potatoes come from Peru.		じゃがいもはペルーから来ました。
+Colombia	I have friends in Colombia.		コロンビアに友達がいます。
+Africa	Lions live in Africa.		ライオンはアフリカにいます。
+Egypt	Egypt is very dry.		エジプトはとても乾いています。
+Morocco	A ferry goes to Morocco.		船がモロッコに行きます。
+Kenya	We saw giraffes in Kenya.		ケニアでキリンを見ました。
+Nigeria	The singer is from Nigeria.		その歌手はナイジェリアの人です。
+South Africa	July is winter in South Africa.		南アフリカは七月が冬です。
+Australia	I worked in Australia for a year.		オーストラリアで一年働きました。
+New Zealand	New Zealand is very far away.		ニュージーランドはとても遠いです。
+Chinese	Do you speak Chinese?		中国語が話せますか。
+Japanese	I like Japanese.		日本語が好きです。
+Korean	How do you say this in Korean?		これは韓国語で何と言いますか。
+German	I speak a little German.		ドイツ語を少し話します。
+Spanish	I want to learn Spanish.		スペイン語を習いたいです。
+Italian	He speaks Italian very well.		彼はイタリア語が上手です。
+Russian	Have you ever studied Russian?		ロシア語を習ったことがありますか。
+Arabic	My mother speaks Arabic.		母はアラビア語を話します。
+Portuguese	I learn Portuguese from songs.		歌でポルトガル語を学びます。
+Latin	Doctors used to learn Latin.		昔の医者はラテン語を学びました。
+Christianity	I read a book about Christianity.		キリスト教の本を読みました。
+Buddhism	He is interested in Buddhism.		彼は仏教に興味があります。
+Islam	Islam began in the 7th century.		イスラム教は七世紀に生まれました。
+Hinduism	Cows are sacred in Hinduism.		ヒンドゥー教では牛が大切です。
+Judaism	Judaism is a very old religion.		ユダヤ教はとても古い宗教です。
+the Pope	They elected the Pope today.		新しいローマ教皇が決まりました。
+Thanksgiving	Thanksgiving is always on a Thursday.		感謝祭は木曜日です。
+Halloween	Halloween is on October 31.		ハロウィンは十月三十一日です。
+Christmas tree	The gifts are under the Christmas tree.		プレゼントはクリスマスツリーの下です。
+Santa Claus	Kids believe in Santa Claus.		子どもはサンタクロースを信じます。
+Valentine's Day	I forgot Valentine's Day!		バレンタインデーを忘れました。
+Lunar New Year	Lunar New Year is usually in February.		旧正月はたいてい二月です。
+public holiday	Banks close on a public holiday.		祝日は銀行が休みです。
+Mercury	Mercury is a tiny planet.		水星はとても小さいです。
+Venus	Venus is extremely hot.		金星はとても熱いです。
+Jupiter	Jupiter has many moons.		木星には月が多いです。
+Saturn	I saw Saturn through a telescope.		望遠鏡で土星を見ました。
+the Milky Way	We live in the Milky Way.		私たちは天の川の中に住んでいます。
+northern lights	We went north to see the northern lights.		オーロラを見に北へ行きました。
+horizon	I see a ship on the horizon.		地平線に船が見えます。
+sunlight	The room gets lots of sunlight.		部屋に日光が入ります。
+moonlight	Moonlight shines on the sea.		月明かりが海を照らします。
+breeze	I love the sea breeze.		海のそよ風が好きです。
+blizzard	We got lost in the blizzard.		吹雪で道に迷いました。
+snowflake	A snowflake landed on my nose.		雪の結晶が鼻に落ちました。
+dew	The dew made my shoes wet.		露で靴がぬれました。
+heat wave	Drink a lot during a heat wave.		熱波の時は水を飲んでください。
+rainy season	Nothing dries in the rainy season.		梅雨は洗濯物が乾きません。
+firefighter	My son wants to be a firefighter.		息子は消防士になりたいです。
+surgeon	This surgeon is famous.		この外科医は有名です。
+librarian	Ask the librarian.		司書に聞いてください。
+cashier	Give your card to the cashier.		レジ係にカードを渡します。
+gardener	The gardener comes on Mondays.		庭師は月曜日に来ます。
+cleaner	We need a new cleaner.		清掃員を探しています。
+athlete	He is a great athlete.		彼はいいスポーツ選手です。
+musician	My friend is a musician.		友達は音楽家です。
+dancer	A dancer trains every day.		ダンサーは毎日練習します。
+politician	She is an honest politician.		その政治家は正直です。
+economist	He is an economist at a bank.		彼は銀行の経済学者です。
+mathematician	He was a great mathematician.		彼は偉大な数学者でした。
+receptionist	The receptionist speaks three languages.		受付係は三つの言葉ができます。
+taxi driver	I showed the taxi driver the address.		タクシー運転手に住所を見せました。
+counselor	We need a counselor.		相談員が必要です。
+explorer	The explorer never came back.		探検家は戻りませんでした。
+pirate	The boy is dressed as a pirate.		子どもが海賊の服を着ました。
+ringleader	Who is the ringleader?		親分は誰ですか。
+beggar	A beggar sits outside the station.		物乞いが駅の前にいます。
+nobleman	He was a poor nobleman.		彼は貧しい貴族でした。
+ladle	The ladle is hot.		おたまが熱いです。
+chopsticks	I dropped my chopsticks.		箸が落ちました。
+mug	My mug broke.		マグカップが割れました。
+pitcher	The pitcher is empty.		水差しは空です。
+kitchen scale	The kitchen scale is broken.		はかりが壊れました。
+strainer	I need a strainer.		ざるが必要です。
+funnel	The funnel is too small.		じょうごが小さすぎます。
+rolling pin	I can't find the rolling pin.		めん棒が見つかりません。
+plastic wrap	We're out of plastic wrap.		ラップがなくなりました。
+aluminum foil	Never microwave aluminum foil.		レンジにアルミホイルはだめです。
+coaster	This coaster is made of wood.		このコースターは木です。
+gas stove	We bought a gas stove.		新しいガスコンロを買いました。
+rice cooker	I can't live without my rice cooker.		炊飯器がないと困ります。
+glass jar	I can't open this glass jar.		瓶が開きません。
+thermos	I left my thermos at home.		水筒を家に忘れました。
+emergency room	We waited four hours in the emergency room.		救急外来で四時間待ちました。
+allergy	My allergy is worse in spring.		春はアレルギーがひどいです。
+obesity	Obesity in children is rising.		子どもの肥満が増えています。
+food poisoning	Food poisoning is common in summer.		夏は食中毒が多いです。
+constipation	I've had constipation for three days.		三日も便秘です。
+diarrhea	Drink water if you have diarrhea.		下痢の時は水を飲みます。
+pneumonia	Pneumonia can be dangerous.		肺炎は危ないです。
+dementia	Dementia affects memory.		認知症は記憶に影響します。
+cavity	Candy can give you a cavity.		あめは虫歯の原因です。
+dentures	The dentures are in the glass.		入れ歯はコップの中です。
+braces	I wore braces for two years.		歯の矯正は二年かかります。
+hearing aid	I hear well with my hearing aid.		補聴器でよく聞こえます。
+contact lens	This contact lens hurts.		このコンタクトレンズは痛いです。
+sleeping pill	Tea is better than a sleeping pill.		お茶は睡眠薬よりいいです。
+contagious	Laughter is contagious.		笑いはうつりやすいです。
+nursing care	He gets nursing care at home.		彼は家で看護を受けています。
+aspect	Safety is an important aspect.		安全は大切な側面です。
+context	Learn words in context.		言葉は文脈で覚えましょう。
+purpose	Life has a purpose.		人生には目的があります。
+means	We have no other means.		他に手段がありません。
+intention	I don't know his intention.		彼の意図が分かりません。
+process	Let me explain the process.		過程を説明します。
+phase	It's just a phase.		これはただの段階です。
+obstacle	Money is the biggest obstacle.		お金が一番の障害です。
+gap	We must close the gap.		格差を減らすべきです。
+tendency	This tendency will continue.		この傾向は続きます。
+foundation	We need a solid foundation.		しっかりした土台が必要です。
+scale	No one knows the scale of the problem.		問題の規模は誰も知りません。
+possibility	Is there another possibility?		他の可能性はありませんか。
+necessity	Change is a necessity.		変化の必要性が分かります。
+reality	Reality is not a movie.		現実は映画と違います。
+confusion	The meeting ended in confusion.		会議は混乱の中で終わりました。
+calamity	We avoided a calamity.		災いを避けました。
+sacrifice	Success takes sacrifice.		成功には犠牲が必要です。
+forgiveness	He asked for forgiveness.		彼は許しを求めました。
+dignity	She left with dignity.		彼女は尊厳を持って去りました。
+heritage	We must protect our heritage.		遺産を守りましょう。
+attitude	A positive attitude helps.		前向きな態度は役に立ちます。
+good manners	We teach children good manners.		子どもに礼儀を教えます。
+first impression	My first impression was wrong.		私の第一印象は間違いでした。
+reconciliation	It's time for reconciliation.		そろそろ仲直りしましょう。
+loyalty	You can't buy loyalty.		忠誠はお金で買えません。
+betrayal	She never forgave the betrayal.		彼女は裏切りを許しませんでした。
+gossip	It's just gossip.		それはただの噂話です。
+private life	He never talks about his private life.		彼は私生活を話しません。
+unrequited love	Unrequited love hurts.		片思いはつらいです。
+sense of belonging	A team gives a sense of belonging.		チームに一体感があります。
+reputation	Lies ruined his reputation.		うそで評判が落ちました。
+archenemy	The hero beats his archenemy.		英雄が天敵に勝ちます。
+compassion	I don't need compassion.		思いやりは要りません。
+indifference	His indifference surprised me.		彼の無関心に驚きました。
+hospitality	The village is famous for its hospitality.		この村はおもてなしで有名です。
+a piece of cake	For me, it's a piece of cake.		そんなの朝飯前です。
+kill time	I need something to kill time.		暇をつぶす本が欲しいです。
+in the blink of an eye	The year passed in the blink of an eye.		一年があっという間に過ぎました。
+two birds with one stone	Cycling to work kills two birds with one stone.		自転車なら一石二鳥です。
+the tip of the iceberg	We only see the tip of the iceberg.		見えるのは氷山の一角だけです。
+spill the beans	It's easy to spill the beans.		秘密を漏らすのは簡単です。
+over the moon	I'm over the moon!		私は有頂天です！
+dead end	The talks reached a dead end.		話し合いは行き止まりです。
+last minute	Our plans changed at the last minute.		土壇場で予定が変わりました。
+golden opportunity	I missed a golden opportunity.		絶好の機会を逃しました。
+scapegoat	I won't be your scapegoat.		私は身代わりではありません。
+vicious circle	We must break the vicious circle.		悪循環を断ちましょう。
+white lie	Everyone tells a white lie sometimes.		誰でも時々罪のないうそをつきます。
+anticlimax	What an anticlimax!		本当に竜頭蛇尾でした。
+handkerchief	He wiped his tears with a handkerchief.		ハンカチで涙をふきました。
+coin purse	My coin purse is empty.		小銭入れが空です。
+key ring	My key ring is a little bear.		このキーホルダーはクマの形です。
+cigarette lighter	This cigarette lighter doesn't work.		ライターがつきません。
+ashtray	Could I have an ashtray?		灰皿をください。
+cigarette	Do you have a cigarette?		たばこがありますか。
+magnifying glass	We looked at an ant with a magnifying glass.		虫眼鏡でアリを見ました。
+wristwatch	Dad gave me his wristwatch.		父が腕時計をくれました。
+bracelet	My bracelet broke.		ブレスレットが切れました。
+brooch	She wore a brooch on her coat.		ブローチをコートにつけました。
+safety pin	I fixed it with a safety pin.		安全ピンで留めました。
+walking stick	He forgot his walking stick.		彼は杖を忘れました。
+sleep mask	They gave us a sleep mask on the plane.		飛行機でアイマスクをもらいました。
+earplugs	I can't sleep without earplugs.		耳栓がないと眠れません。
+megaphone	The megaphone is too loud.		拡声器がうるさいです。
+spray can	The spray can is empty.		スプレーが空です。
+dry battery	The dry battery is dead.		乾電池が切れました。
+extension cord	The extension cord is too short.		延長コードが短すぎます。
+thermostat	The thermostat is broken.		温度調節器が壊れました。
+smoke detector	Every room has a smoke detector.		各部屋に火災報知器があります。
+colored pencil	The colored pencil broke.		色鉛筆が折れました。
+pencil sharpener	I can't find my pencil sharpener.		鉛筆削りが見つかりません。
+highlighter	My yellow highlighter is dry.		黄色の蛍光ペンが出ません。
+pencil case	I left my pencil case at home.		筆箱を家に忘れました。
+chalk	There's chalk on your hands.		手にチョークがついています。
+blackboard	I can't see the blackboard.		黒板がよく見えません。
+pocket notebook	I need a new pocket notebook.		新しい手帳が欲しいです。
+diary	Don't read my diary!		私の日記を読まないで。
+sticky note	Write the number on a sticky note.		付箋に番号を書いてください。
+attendance	The teacher checks attendance.		先生が出席を取ります。
+report card	My report card isn't good.		成績表がよくありません。
+expulsion from school	Expulsion from school is rare.		退学は珍しいです。
+field trip	The field trip was fun.		見学は楽しかったです。
+after-school club	The after-school club meets on Thursday.		クラブ活動は木曜日にあります。
+van	There's a white van outside.		白いワゴン車が外にいます。
+motor scooter	My motor scooter was stolen.		スクーターを盗まれました。
+electric car	I need to charge my electric car.		電気自動車を充電します。
+sports car	A sports car costs a lot.		スポーツカーは高いです。
+camper van	We sleep in the camper van.		キャンピングカーで寝ます。
+convertible	I rented a convertible.		オープンカーを借りました。
+tricycle	My first tricycle was red.		最初の三輪車は赤でした。
+headlight	That headlight is too bright.		ヘッドライトが明るすぎます。
+rearview mirror	The rearview mirror is cracked.		バックミラーが割れました。
+car horn	The car horn doesn't work.		クラクションが鳴りません。
+windshield wiper	I need a new windshield wiper.		新しいワイパーが要ります。
+license plate	The car had no license plate.		車にナンバープレートがありませんでした。
+pedal	Push the pedal!		ペダルを踏んでください。
+bike saddle	Lower the bike saddle.		サドルを下げてください。
+traffic jam	There's a traffic jam every morning.		毎朝渋滞があります。
+detour	The detour cost us half an hour.		回り道で三十分遅れました。
+breakdown	The breakdown cost us two hours.		故障で二時間を失いました。
+seal	The seal eats fish.		アザラシは魚を食べます。
+starfish	A starfish has five arms.		ヒトデは腕が五本あります。
+seaweed	There's seaweed on my foot.		海藻が足につきました。
+rain shower	A rain shower is expected.		にわか雨が来るでしょう。
+gust of wind	A gust of wind slammed the door.		突風でドアが閉まりました。
+cold snap	The pipes froze in the cold snap.		寒波で水道が凍りました。
+weather forecast	The weather forecast was wrong.		天気予報は外れました。
+below freezing	Temperatures fell below freezing.		気温が氷点下になりました。
+icicle	The icicle may fall.		つららが落ちるかもしれません。
+puddle	I stepped in a puddle.		水たまりに入りました。
+muggy	I hate muggy weather.		じめじめした日は嫌いです。
+stretching	Stretching is good for your back.		ストレッチは腰にいいです。
+push-up	I can't do a single push-up.		腕立て伏せが一回もできません。
+sit-up	A sit-up is hard work.		腹筋運動はつらいです。
+dumbbell	Lift the dumbbell slowly.		ダンベルをゆっくり上げてください。
+strength training	Strength training helps your bones.		筋トレは骨にもいいです。
+endurance	Swimming builds endurance.		水泳は持久力をつけます。
+body fat	We measured my body fat.		体脂肪を測りました。
+calorie	Every calorie counts.		どのカロリーも大事です。
+nutrient	Every nutrient has its role.		どの栄養素にも役割があります。
+carbohydrate	Starch is also a carbohydrate.		でんぷんも炭水化物です。
+dietary fiber	Eat more dietary fiber.		食物繊維をもっと取りましょう。
+respiration	His respiration is slow.		彼の呼吸は遅いです。
+blood sugar	I check my blood sugar daily.		毎日血糖値を測ります。
+overwork	Overwork is dangerous.		過労は危ないです。
+sound sleep	He is in a sound sleep.		彼は熟睡しています。
+pearl	This pearl is real.		この真珠は本物です。
+ruby	There's a ruby in the crown.		王冠にルビーがあります。
+emerald	She wore an emerald ring.		彼女はエメラルドの指輪をしています。
+sapphire	He gave her a sapphire.		彼は彼女にサファイアをあげました。
+jade	This cup is made of jade.		この杯は翡翠です。
+jewelry box	The jewelry box was empty.		宝石箱は空でした。
+turquoise	She wore a turquoise dress.		彼女は青緑色のドレスを着ています。
+beige	The walls are beige.		壁はベージュです。
+navy blue	His suit is navy blue.		彼のスーツは紺色です。
+stripe	I like the white stripe.		白い縞模様が好きです。
+checkered	The tablecloth is checkered.		このテーブルクロスはチェック柄です。
+polka dots	His tie has polka dots.		彼は水玉模様のネクタイをしています。
+faded	The poster is faded.		色あせたポスターです。
+general	His grandfather was a general.		祖父は将軍でした。
+missile	They fired a missile.		ミサイルを発射しました。
+army tank	The museum has an old army tank.		博物館に古い戦車があります。
+bullet	The doctor removed the bullet.		医者が弾丸を取り出しました。
+cannon	There's an old cannon in the castle.		城に古い大砲があります。
+armor	The armor is very heavy.		鎧はとても重いです。
+spear	The spear is sharp.		槍は鋭いです。
+bow and arrow	The bow and arrow is made of wood.		弓は木でできています。
+arrow	The arrow hit the target.		矢が的に当たりました。
+navy	The navy sent two ships.		海軍が船を二つ送りました。
+air force	The air force helped the rescue.		空軍が救助を手伝いました。
+parachute	He jumped with a parachute.		パラシュートで飛び降りました。
+rifle	The rifle is loaded.		ライフルに弾が入っています。
+patrol	The patrol found the lost child.		パトロール中に子どもを見つけました。
+veteran	Grandpa is a war veteran.		祖父は退役軍人です。
+civilian	He is a civilian, not a soldier.		彼は兵士ではなく民間人です。
+ambush	It was an ambush!		それは待ち伏せでした。
+siege	The city survived the siege.		町は包囲に耐えました。
+retreat	The army can't retreat now.		軍隊は今撤退することができません。
+conscription	Conscription has ended.		徴兵制は終わりました。
+fighter jet	The fighter jet is very loud.		戦闘機の音は大きいです。
+warship	The warship sank.		軍艦が沈みました。
+comrade	He is an old comrade.		彼は昔からの戦友です。
+wizard	The wizard opened the door.		魔法使いがドアを開けました。
+magic wand	I don't have a magic wand.		魔法の杖はありません。
+potion	The potion is green.		魔法の薬は緑色です。
+zombie	I feel like a zombie today.		今日はゾンビみたいです。
+werewolf	He dressed up as a werewolf.		彼は狼男の格好をしました。
+unicorn	My daughter loves the unicorn.		娘はユニコーンが好きです。
+phoenix	The phoenix is a mythical bird.		不死鳥は神話の鳥です。
+maze	This market is like a maze.		この市場は迷路のようです。
+immortality	Immortality could be a curse.		不死は呪いかもしれません。
+prophecy	He didn't believe the prophecy.		彼は予言を信じませんでした。
+underworld	A dog guards the underworld.		犬があの世を守っています。
+reincarnation	The film is about reincarnation.		映画は生まれ変わりの話です。
+elf	An elf lives in the forest.		エルフは森に住んでいます。
+haunted house	There's a haunted house at the park.		公園にお化け屋敷があります。
+time machine	The time machine took him to the past.		タイムマシンで彼は過去に行きました。
+parallel universe	I'm rich in a parallel universe.		並行世界の私はお金持ちです。
+guardian spirit	They prayed to the guardian spirit.		守り神にお願いしました。
+witch hunt	Many died in the witch hunt.		魔女狩りの歴史は悲しいです。
+jazz	They play jazz in this bar.		この店はジャズを演奏します。
+hip-hop	She dances to hip-hop.		彼女はヒップホップで踊ります。
+classical music	Classical music isn't boring.		クラシック音楽は退屈ではありません。
+opera	The opera lasts three hours.		このオペラは三時間です。
+folk song	It's an old folk song.		これは古い民謡です。
+national anthem	Everyone stands for the national anthem.		国歌の時はみんな立ちます。
+duet	The duet was beautiful.		デュエットはきれいでした。
+encore	She sang a song as an encore.		彼女はアンコールで一曲歌いました。
+harp	She plays the harp.		彼女はハープを弾きます。
+saxophone	I bought a new saxophone.		新しいサックスを買いました。
+accordion	The accordion is heavy.		アコーディオンは重いです。
+harmonica	Can you play the harmonica?		ハーモニカを吹けますか。
+recorder flute	The recorder flute is easy.		リコーダーは簡単です。
+pipe organ	He plays the pipe organ.		彼はオルガンを弾きます。
+musical chord	He plays a musical chord.		彼は和音を一つ弾きます。
+octave	An octave has eight notes.		一オクターブには音が八つあります。
+playlist	I love this playlist.		このプレイリストは最高です。
+concert hall	A new concert hall opened.		新しいコンサートホールができました。
+ballet	We went to see a ballet.		バレエを見に行きました。
+tango	They danced a tango.		二人でタンゴを踊りました。
+waltz	A waltz has three beats.		ワルツは三拍子です。
+choreography	The choreography is amazing.		振り付けがすてきです。
+science fiction	This isn't science fiction.		これはSFではありません。
+animated film	It's my favorite animated film.		一番好きなアニメです。
+romantic comedy	Another romantic comedy!		またラブコメディーですか。
+thriller	He writes a thriller every year.		彼は毎年スリラーを書きます。
+western film	It's a classic western film.		これは有名な西部劇です。
+plot twist	What a plot twist!		すごいどんでん返しですね！
+happy ending	The story has no happy ending.		ハッピーエンドではありません。
+soap opera	My life is a soap opera.		私の人生は連続ドラマのようです。
+variety show	This variety show is funny.		このバラエティー番組は面白いです。
+quiz show	I want to be on a quiz show.		クイズ番組に出たいです。
+episode	I missed the last episode.		最後の一話を見逃しました。
+dubbing	I prefer subtitles to dubbing.		吹き替えより字幕がいいです。
+voice actor	He wants to be a voice actor.		彼は声優になりたいです。
+film extra	The film extra doesn't speak.		エキストラは話しません。
+stuntman	A stuntman has a dangerous job.		スタントマンは危ない仕事です。
+movie premiere	I got tickets to the movie premiere.		試写会の券をもらいました。
+red carpet	The red carpet is ready.		レッドカーペットの準備ができました。
+commercial break	The commercial break is too long.		コマーシャルが長すぎます。
+sweep	Who will sweep the kitchen?		台所を掃くのは誰ですか。
+wipe	I need to wipe my glasses.		眼鏡をふき取る必要があります。
+rinse	Rinse your hair well.		髪をよくすすぐといいです。
+soak	I'll soak the shirt.		シャツを水に浸すつもりです。
+scrub	I had to scrub the floor.		床をこする必要がありました。
+polish	We must polish the floor.		床を磨く必要があります。
+plug in	I forgot to plug in the lamp.		ランプをコンセントに差すのを忘れました。
+unplug	Unplug the TV at night.		夜はテレビのコンセントを抜くといいです。
+switch off	Switch off your phones.		携帯の電源を切るべきです。
+turn down	Please turn down the TV.		テレビの音を下げるといいです。
+tidy up	Let's tidy up the office.		事務所を整頓する予定です。
+unwrap	The kids want to unwrap their gifts.		子どもは贈り物を開封するのが好きです。
+button up	He can button up his shirt.		彼はシャツのボタンをかけることができます。
+wring out	Can you wring out the cloth?		雑巾を絞ることができますか。
+overflow	The river may overflow.		川があふれる恐れがあります。
+spill	Kids often spill water.		子どもはよく水をこぼすんです。
+tighten	I need to tighten my belt.		ベルトを締める必要があります。
+loosen	Loosen the screws first.		ねじを緩める必要があります。
+sharpen	A cook must sharpen the knives.		料理人は包丁を研ぐ必要があります。
+weigh	We have to weigh our bags.		かばんの重さを量る必要があります。
+refill	Can I refill your glass?		コップに水を補充することができますか。
+air out	You should air out the kitchen.		台所を換気するといいです。
+take out the trash	I forgot to take out the trash.		ごみを出すのを忘れました。
+blink	Bright light makes me blink.		光が強くてまばたきするんです。
+wink	I saw him wink.		彼がウインクするのを見ました。
+frown	Why do you always frown?		なぜいつも眉をひそめるのですか。
+shrug	Don't shrug.		肩をすくめるのはやめてください。
+shiver	The wet dog started to shiver.		ぬれた犬が震えるのを見ました。
+blush	I saw her blush.		彼女が赤面するのを見ました。
+faint	He may faint at the sight of blood.		彼は血を見ると気絶するかもしれません。
+stare	It's rude to stare.		人をじろじろ見るのは失礼です。
+glance	I just want a glance.		ちらっと見るだけでいいです。
+peek	He wanted to peek.		彼はのぞくつもりでした。
+stagger	I saw him stagger in the street.		彼が通りでよろめくのを見ました。
+limp	He has a limp from his injury.		けがで足を引きずるんです。
+crouch	My grandpa can't crouch.		祖父はしゃがむことができません。
+cuddle	She wants to cuddle on the sofa.		ソファで寄り添うのが好きです。
+slap	Never slap a child.		子どもを平手打ちするのはだめです。
+punch	Don't punch anyone.		誰も殴るべきではありません。
+poke	Don't poke me!		つつくのはやめてください！
+spit	You can spit here.		ここにつばを吐くことができます。
+squint	I have to squint to read it.		目を細めると見えます。
+each other	They know each other well.		彼らは互いによく知っています。
+oneself	One must believe in oneself.		自らを信じるべきです。
+nobody	Nobody is home.		家には誰もいません。
+whoever	Whoever it is must pay.		誰でもお金を払うべきです。
+whatever	He eats whatever he sees.		彼は何でも食べます。
+wherever	I'll go wherever you go.		あなたとならどこでも行きます。
+everyone	Everyone likes him.		みんな彼が好きです。
+someone	Someone took my umbrella.		誰かが私の傘を持って行きました。
+nothing	He said nothing.		彼は何も言いませんでした。
+both	Both are right.		両方正しいです。
+either	Either one is fine.		どちらかでいいです。
+several	I have several friends there.		そこに友達がいくつかの学校にいます。
+a couple of	We need a couple of eggs.		卵が二、三個要ります。
+dozens of	I have dozens of books.		本が数十冊あります。
+plenty of	There's plenty of food.		ご飯はたっぷりあります。
+the former	The former is cheaper.		前者のほうが安いです。
+the latter	I choose the latter.		後者を選びます。
+a certain	You need a certain courage.		ある程度の勇気が必要です。
+one after another	Problems came one after another.		次々と問題が起きました。
+others	He always thinks of others.		彼はいつも他人のことを考えます。
+apparently	Apparently, the shop closed.		どうやら店は閉まったようです。
+hopefully	Hopefully, he is safe.		願わくば無事でいてほしいです。
+presumably	The train is presumably late.		おそらく電車が遅れています。
+roughly	It takes roughly two hours.		おおよそ二時間かかります。
+merely	It's merely a rumor.		それは単にうわさです。
+constantly	The phone constantly rings.		電話が絶えず鳴ります。
+occasionally	I see him occasionally.		たまに彼に会います。
+simultaneously	Both trains left simultaneously.		電車が一斉に出ました。
+respectively	A and B cost ten and twenty euros respectively.		AとBはそれぞれ十ユーロと二十ユーロです。
+likewise	I likewise think so.		私も同様に思います。
+thoroughly	The police checked it thoroughly.		警察が徹底的に調べました。
+gently	She held the baby gently.		赤ちゃんをそっと抱きました。
+firmly	I firmly believe that.		断固としてそれを信じます。
+briefly	We talked briefly.		手短に話しました。
+automatically	It saves automatically.		自動で保存されます。
+by heart	She knows the number by heart.		番号を暗記してください。
+at random	Names were chosen at random.		無作為に名前を引きました。
+step by step	We go step by step.		一歩ずつ進みましょう。
+face to face	They sat face to face.		面と向かって座りました。
+side by side	They are side by side.		二人は並んでいます。
+inside out	His socks are inside out.		靴下が裏返しになっています。
+back and forth	The boat goes back and forth.		船が行ったり来たりします。
+from now on	Be careful from now on.		これから気をつけてください。
+so far	So far, three people have come.		今のところ三人来ました。
+at best	He'll be third at best.		せいぜい三位でしょう。
+on average	On average, women live longer.		平均して女性のほうが長生きです。
+openly	We talked openly.		公然と話しました。
+hazelnut	The squirrel hid a hazelnut.		リスがヘーゼルナッツを隠しました。
+chestnut	I picked up a chestnut in the forest.		山で栗を拾いました。
+cashew	The cashew comes from Brazil.		カシューナッツはブラジルから来ました。
+pistachio	This pistachio won't open.		このピスタチオは開きません。
+raisin	A raisin is a dried grape.		干しぶどうは干したぶどうです。
+apricot	I ate an apricot.		あんずを食べました。
+raspberry	This raspberry is sour.		このラズベリーは酸っぱいです。
+grapefruit	Grapefruit is a bit bitter.		グレープフルーツは苦いです。
+lime	The lime is green.		ライムは緑色です。
+pomegranate	I bought a ripe pomegranate.		熟したざくろを買いました。
+persimmon	I ate a persimmon.		柿を食べました。
+papaya	I like papaya.		パパイヤが好きです。
+date palm fruit	Try a date palm fruit with coffee.		コーヒーとデーツが合います。
+cranberry	I drink cranberry juice.		クランベリージュースを飲みます。
+zucchini	We grilled a zucchini.		ズッキーニを焼きました。
+asparagus	There's asparagus left on the plate.		皿にアスパラガスが残っています。
+celery	Put some celery in the soup.		スープにセロリを入れます。
+leek	The leek is cooked.		長ねぎが煮えました。
+turnip	The rabbit ate a turnip.		ウサギがかぶを食べました。
+beetroot	I made a beetroot salad.		ビーツのサラダを作りました。
+bean sprouts	Bean sprouts are cheap.		もやしは安いです。
+chickpea	A chickpea is round.		ひよこ豆は丸いです。
+green pea	A green pea fell.		えんどう豆が落ちました。
+soybean	The soybean comes from Asia.		大豆はアジアから来ました。
+lotus root	We fried the lotus root.		れんこんを揚げます。
+chili pepper	No chili pepper, please.		唐辛子を入れないでください。
+bell pepper	A red bell pepper is sweeter.		赤いピーマンは甘いです。
+mussel	Wash each mussel well.		ムール貝をよく洗ってください。
+anchovy	There's anchovy on the pizza.		ピザにいわしの稚魚があります。
+cod	We're having cod today.		今日はたらを食べます。
+eel	Eel is expensive.		うなぎは高いです。
+sardine	A sardine is a small fish.		いわしは小さい魚です。
+herring	He caught a herring.		彼はにしんを釣りました。
+scallop	The scallop is tender.		ホタテは柔らかいです。
+bacon	Fry the bacon until crispy.		ベーコンをかりかりに焼きます。
+veal	I ordered the veal.		子牛の肉を頼みました。
+roast turkey	The roast turkey is dry.		七面鳥の肉はぱさぱさです。
+lean meat	Lean meat has little fat.		赤身は脂が少ないです。
+beef jerky	Beef jerky lasts a long time.		ビーフジャーキーは長持ちします。
+paprika powder	Paprika powder makes it red.		パプリカ粉で赤くなります。
+saffron	The rice is yellow from saffron.		サフランでご飯が黄色いです。
+rosemary	The rosemary smells good.		ローズマリーの香りが好きです。
+thyme	Thyme grows in our garden.		庭にタイムの葉があります。
+clove	Put a clove in the hot wine.		ワインにクローブを入れます。
+peanut butter	We're out of peanut butter.		ピーナッツバターがありません。
+maple syrup	Maple syrup comes from Canada.		メープルシロップはカナダから来ます。
+mashed potatoes	The baby likes mashed potatoes.		赤ちゃんはマッシュポテトが好きです。
+cereal	Pour milk on the cereal.		シリアルに牛乳をかけます。
+dried fruit	Dried fruit is sweet.		ドライフルーツは甘いです。
+jelly	The jelly is still soft.		ゼリーはまだ柔らかいです。
+potato chips	Potato chips are salty.		ポテトチップスは塩辛いです。
+popcorn	The popcorn smells good.		ポップコーンはいいにおいがします。
+sour cream	The sour cream has gone bad.		サワークリームが腐りました。
+wasabi	Not too much wasabi, please.		わさびは少しにしてください。
+takeout	The takeout is ready.		テイクアウトができました。
+set menu	The set menu includes a drink.		定食には飲み物が付きます。
+vegan	Is this cake vegan?		このケーキは完全菜食主義者も食べられますか。
+aftertaste	The wine leaves a nice aftertaste.		このワインは後味がいいです。
+texture	The texture is like meat.		食感が肉に似ています。
+portion	One portion of fries, please.		一人前だけください。
+draft beer	Draft beer tastes better.		生ビールのほうがおいしいです。
+sparkling water	I don't like sparkling water.		炭酸水は好きではありません。
+hangover	Water helps with a hangover.		二日酔いには水がいいです。
+drunk	Never drive drunk.		酔ったまま運転しないでください。
+food delivery	Food delivery is popular here.		ここでは出前が人気です。
+corkscrew	You need a corkscrew for this wine.		コルク抜きがないと開きません。
+can opener	Do you have a can opener?		缶切りはありますか。
+baby bib	The baby bib is dirty.		よだれかけが汚れています。
+ruling party	The ruling party supports the law.		与党はこの法律を支持しています。
+coalition	The coalition collapsed.		連立政権が終わりました。
+veto	Five countries have a veto.		五つの国に拒否権があります。
+referendum	We have the result of the referendum.		国民投票の結果が出ました。
+ballot	Each ballot was counted.		投票用紙を全部数えました。
+governor	The governor visited the area.		知事がその地域を訪れました。
+member of parliament	That is the member of parliament.		あの人が国会議員です。
+cabinet	She is the youngest in the cabinet.		彼女は内閣で一番若いです。
+impeachment	People demanded his impeachment.		人々が弾劾を求めました。
+coup	The coup failed.		クーデターは失敗しました。
+ideology	I reject any ideology.		どんなイデオロギーも嫌いです。
+capitalism	Capitalism is based on competition.		資本主義は競争が基本です。
+socialism	We study the history of socialism.		社会主義の歴史を学びます。
+patriotism	The song is full of patriotism.		この歌は愛国心でいっぱいです。
+feminism	I read a book on feminism.		フェミニズムの本を読みました。
+spokesperson	The spokesperson said nothing.		報道官は何も言いませんでした。
+delegation	The delegation has ten members.		代表団は十人です。
+inauguration	Thousands attended the inauguration.		就任式に数千人が来ました。
+absolute majority	No party has an absolute majority.		過半数を取った党はありません。
+lobbyist	The lobbyist met a politician.		ロビイストが議員に会いました。
+launch	We plan to launch in spring.		春に発売する計画です。
+expand	It's risky to expand too fast.		急に拡大するのは危険です。
+merge	The companies will soon merge.		会社はもうすぐ合併する予定です。
+recruit staff	It's hard to recruit staff.		スタッフを募集するのは大変です。
+lay off	We don't want to lay off staff.		人員を削減するつもりはありません。
+delegate	You need to delegate more.		もっと人に任せるべきです。
+supervise	I have to supervise twenty people.		二十人を監督する必要があります。
+coordinate	Can you coordinate the schedule?		日程を調整することができますか。
+implement	This plan is hard to implement.		この計画を実行するのは難しいです。
+brainstorm	We met to brainstorm.		アイデアを出し合うために集まりました。
+sponsor	Will you sponsor our concert?		コンサートを後援することができますか。
+go bankrupt	Many shops will go bankrupt.		多くの店が倒産するでしょう。
+cut costs	How can we cut costs?		どうやって経費を削るのですか。
+prioritize	I want to prioritize my family.		家族を優先するつもりです。
+reschedule	I have to reschedule my appointment.		予約の日程を変更する必要があります。
+optimize	She wants to optimize the site.		彼女はサイトを最適化するつもりです。
+break-even point	What is the break-even point?		損益分岐点はどこですか。
+agenda	I emailed the agenda.		議題を送りました。
+closing the deal	Closing the deal took a month.		取引成立まで一か月かかりました。
+burglar	The police don't know where the burglar is.		警察は空き巣がどこにいるか知りません。
+murderer	Who is the murderer?		殺人犯は誰ですか。
+arson	The fire was arson.		あの火事は放火でした。
+blackmail	He was arrested for blackmail.		彼はゆすりで捕まりました。
+forgery	The painting is a forgery.		この絵は偽造です。
+counterfeit money	He paid with counterfeit money.		彼は偽札で払いました。
+gangster	He plays a gangster in the film.		彼は暴力団員の役です。
+drug dealer	The drug dealer got away.		麻薬密売人が逃げました。
+bail	The judge set bail.		裁判官が保釈金を決めました。
+life sentence	A life sentence is too harsh.		終身刑は厳しすぎます。
+probation	His probation lasts two years.		執行猶予は二年です。
+search warrant	You need a search warrant.		捜索令状が必要です。
+interrogation	He confessed during the interrogation.		取り調べで自白しました。
+serial killer	The serial killer was finally caught.		連続殺人犯が捕まりました。
+assault	He was charged with assault.		彼は暴行の疑いがあります。
+vandalism	This is vandalism, not art.		これは芸術ではなく器物損壊です。
+shoplifting	Shoplifting is a crime.		万引きは犯罪です。
+money laundering	Money laundering is hard to prove.		マネーロンダリングは立証が難しいです。
+hit-and-run	A hit-and-run is a crime.		ひき逃げは犯罪です。
+smuggler	The smuggler hid on a ship.		密輸業者が船にいました。
+wanted man	They found the wanted man in a hotel.		指名手配犯はホテルで見つかりました。
+witty	It's a witty joke.		機知に富む冗談です。
+absent-minded	I'm so absent-minded lately.		最近忘れっぽいです。
+picky	This customer is picky.		この客は好みがうるさいです。
+gullible	Don't be so gullible.		だまされやすい人にならないでください。
+nosy	I don't want to be nosy.		おせっかいな人になりたくありません。
+taciturn	My father is quite taciturn.		父は無口なほうです。
+easygoing	She is easygoing.		彼女はおおらかです。
+considerate	He is a considerate neighbor.		彼は思いやりのある隣人です。
+ruthless	The dictator was ruthless.		独裁者は容赦ない人でした。
+reckless	Don't be so reckless.		無謀なことはしないでください。
+spontaneous	He is very spontaneous.		彼は気ままな人です。
+punctual	Please be punctual.		時間に正確な人でいてください。
+eccentric	She has an eccentric style.		風変わりなスタイルです。
+indecisive	He is still indecisive.		彼はまだ優柔不断な人です。
+open-minded	Try to be open-minded.		心が広い人になってください。
+narrow-minded	He is narrow-minded.		彼は心が狭いです。
+rebellious	He was a rebellious student.		反抗的な生徒でした。
+obedient	He was an obedient child.		彼は従順な子でした。
+conceited	What a conceited man!		なんてうぬぼれた人でしょう！
+stingy	Don't be stingy with the tip.		チップにけちな人は嫌いです。
+lively	It's a lively neighborhood.		活発な町です。

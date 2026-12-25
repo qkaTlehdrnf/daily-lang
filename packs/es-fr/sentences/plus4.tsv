@@ -1,0 +1,485 @@
+# B2+ ④ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+l'algorithme	Cet algorithme est plus rapide.		Este algoritmo es más rápido.
+la base de données	La base de données est en panne.		La base de datos no funciona.
+le serveur informatique	Redémarrez le serveur informatique.		Reinicie el servidor.
+le programmeur	On cherche un programmeur.		Buscamos un programador.
+le bogue	Ce bogue est difficile à corriger.		Este error informático es difícil de arreglar.
+le système d'exploitation	Le nouveau système d'exploitation est sorti.		Salió el nuevo sistema operativo.
+la sauvegarde	La sauvegarde nous a sauvés.		La copia de seguridad nos salvó.
+la mémoire vive	J'ai ajouté de la mémoire vive.		Compré más memoria RAM.
+la puce	La puce est cassée.		El chip está roto.
+l'utilisateur	Un utilisateur s'est plaint.		Un usuario se quejó.
+l'icône	L'icône a disparu.		El icono desapareció.
+le stockage en ligne	Mon stockage en ligne est plein.		La nube digital está llena.
+la capture d'écran	J'ai fait une capture d'écran.		Hice una captura de pantalla.
+l'automatisation	L'automatisation prendra-t-elle nos emplois ?		¿La automatización nos quitará el trabajo?
+la reconnaissance faciale	La reconnaissance faciale a échoué.		Falló el reconocimiento facial.
+l'appli de traduction	Essaie sans l'appli de traduction.		Inténtalo sin traductor automático.
+le chiffrement	Cette appli utilise le chiffrement.		Esta app usa cifrado.
+les données personnelles	Des données personnelles ont été volées.		Robaron datos personales.
+la connexion	Allez à la page de connexion.		Vaya a la página de inicio de sesión.
+le pourriel	Je reçois un pourriel par jour.		Recibo correo basura cada día.
+l'hameçonnage	C'était de l'hameçonnage.		Fue una suplantación de identidad.
+le logiciel malveillant	Ce fichier est un logiciel malveillant.		Este archivo es un programa malicioso.
+le pare-feu	Le pare-feu a bloqué le site.		El cortafuegos bloqueó la página.
+le cyberharcèlement	L'école doit stopper le cyberharcèlement.		La escuela debe frenar el ciberacoso.
+l'essai gratuit	Commencez l'essai gratuit.		Empiece la prueba gratuita.
+la machine	La machine s'est arrêtée.		La máquina se paró.
+l'engrenage	Il y a un petit engrenage dans la montre.		Hay un engranaje en el reloj.
+le ressort	Le ressort s'étire.		El muelle se estira.
+la grue	Il y a une grue sur le chantier.		Hay una grúa en la obra.
+la pelleteuse	Mon fils adore la pelleteuse.		A mi hijo le gusta la excavadora.
+la pompe	Tu as une pompe ?		¿Tienes una bomba de agua?
+le générateur	L'hôpital a un générateur.		El hospital tiene un generador.
+la centrale électrique	On construit une centrale électrique.		Construyen una central eléctrica.
+le barrage	Ce barrage est très haut.		La presa hidráulica es muy alta.
+l'énergie éolienne	L'île utilise l'énergie éolienne.		La isla usa energía eólica.
+la tension électrique	Vérifiez d'abord la tension électrique.		Compruebe primero el voltaje.
+le circuit électrique	On a fait un circuit électrique simple.		Hicimos un circuito sencillo.
+l'efficacité	L'efficacité du moteur est bonne.		La eficiencia del motor es alta.
+le prototype	Ce n'est qu'un prototype.		Es solo un prototipo.
+la chaîne de montage	La chaîne de montage s'est arrêtée.		La cadena de montaje se paró.
+la cargaison	La cargaison a disparu.		La carga desapareció.
+le conteneur	On met le conteneur sur le bateau.		Suben el contenedor al barco.
+le pétrolier	Le pétrolier est énorme.		El petrolero es enorme.
+le yacht	On a fait la fête sur le yacht.		Hicimos una fiesta en el yate.
+le train à grande vitesse	Le train à grande vitesse est confortable.		El tren de alta velocidad es cómodo.
+le tramway	Le tramway passe toutes les dix minutes.		El tranvía pasa cada diez minutos.
+le téléphérique	La vue du téléphérique est superbe.		La vista desde el teleférico es genial.
+le ferry	On a raté le dernier ferry.		Perdimos el último ferri.
+le portique	Le portique ne s'ouvre pas.		El torno no se abre.
+le péage	Le péage a augmenté.		Subió el peaje.
+la contravention	Il n'a pas payé la contravention.		No pagó la multa de tráfico.
+le permis de conduire	Votre permis de conduire, s'il vous plaît.		Su carné de conducir, por favor.
+la chaîne logistique	La guerre a coupé la chaîne logistique.		La guerra cortó la cadena de suministro.
+le directeur général	Le nouveau directeur général a 40 ans.		El nuevo director ejecutivo tiene 40 años.
+la filiale	Ils ont vendu la filiale.		Vendieron la filial.
+la fusion	Beaucoup sont partis après la fusion.		Muchos se fueron tras la fusión.
+la jeune pousse	Une jeune pousse a besoin d'argent.		Una empresa emergente necesita dinero.
+la part de marché	Leur part de marché est de 30 %.		Su cuota de mercado es del 30 %.
+la campagne publicitaire	On prépare une campagne publicitaire.		Preparamos una campaña publicitaria.
+la marque déposée	Nous avons enregistré la marque déposée.		Registramos la marca registrada.
+la rentabilité	La rentabilité n'est pas tout.		La rentabilidad no lo es todo.
+le chiffre d'affaires	Quel est le chiffre d'affaires ?		¿Cómo va la facturación este año?
+la perte	C'est une grosse perte.		Es una pérdida enorme.
+la vente aux enchères	La vente aux enchères commence à midi.		La subasta empieza a mediodía.
+la vente en gros	Il fait de la vente en gros.		Se dedica a la venta al por mayor.
+le CV	Un CV d'une page suffit.		Basta un currículum de una página.
+la lettre de motivation	Ta lettre de motivation est trop longue.		Tu carta de presentación es muy larga.
+le postulant	On a choisi le meilleur postulant.		Elegimos al mejor aspirante.
+l'offre d'emploi	Il n'y a pas d'offre d'emploi.		No hay ninguna oferta de empleo.
+l'employeur	Un bon employeur écoute.		Un buen empleador escucha.
+le licenciement	Elle craint le licenciement.		Teme el despido.
+le télétravail	Vendredi, c'est le télétravail.		El viernes hay teletrabajo.
+le voyage d'affaires	Le voyage d'affaires est annulé.		Cancelaron el viaje de negocios.
+le successeur	Mon successeur est très capable.		Mi sucesor es muy capaz.
+l'expertise	Ce travail exige de l'expertise.		Este trabajo exige pericia.
+la charge de travail	Partageons la charge de travail.		Repartamos la carga de trabajo.
+errer	Il ne faut pas errer en forêt.		No debes vagar por el bosque.
+poursuivre	Il faut poursuivre ses rêves.		Hay que perseguir los sueños.
+défiler	Nous allons défiler jusqu'à la place.		Vamos a desfilar hasta la plaza.
+pencher	Évitez de pencher la bouteille.		No debe inclinar la botella.
+trembler	Elle s'est mise à trembler de peur.		Ella empezó a temblar de miedo.
+tituber	Je l'ai vu tituber dans la rue.		Lo vi tambalearse en la calle.
+se faufiler	Le chat sait se faufiler partout.		El gato sabe colarse por todas partes.
+se disperser	Les nuages vont se disperser.		Las nubes van a dispersarse.
+se rassembler	Les étudiants vont se rassembler ici.		Los alumnos van a reunirse aquí.
+reculer	L'armée a dû reculer.		El ejército tuvo que retroceder.
+avancer	Nous ne pouvons plus avancer.		No podemos avanzar más.
+passer voir	Tu peux passer voir l'appartement quand tu veux.		Puedes pasar a ver el piso cuando quieras.
+foncer	Il ne faut pas foncer sans réfléchir.		No hay que lanzarse sin pensar.
+saisir	Le bébé veut tout saisir.		El bebé quiere agarrar todo.
+presser	Peux-tu presser trois oranges ?		¿Puedes exprimir tres naranjas?
+montrer du doigt	L'enfant aime montrer du doigt la lune.		Al niño le gusta señalar la luna.
+caresser	Il veut caresser le cheval.		Quiere acariciar al caballo.
+frapper à la porte	J'entends frapper à la porte.		Oigo llamar a la puerta.
+pincer	Ne va pas pincer ton frère.		No debes pellizcar a tu hermano.
+chatouiller	Arrête de me chatouiller !		¡Deja de hacer cosquillas!
+tordre	Arrête de me tordre le bras !		¡Deja de torcer mi brazo!
+balancer	Il voulait balancer ses vieilles lettres.		Quiso arrojar las cartas viejas.
+remettre	Il va remettre les clés demain.		Va a entregar las llaves mañana.
+fouiller	Il ne faut pas fouiller dans mes affaires.		No debes rebuscar en mis cosas.
+tâtonner	Il a fallu tâtonner longtemps.		Hubo que tantear mucho tiempo.
+pétrir	J'aime pétrir le pain.		Me gusta amasar pan.
+renforcer	Cet exercice va renforcer le dos.		Este ejercicio va a reforzar la espalda.
+affaiblir	Le scandale va affaiblir le gouvernement.		El escándalo va a debilitar al gobierno.
+stimuler	Il faut stimuler l'économie.		Hay que estimular la economía.
+favoriser	Il faut favoriser la croissance.		Hay que fomentar el crecimiento.
+entraver	Rien ne peut entraver ce projet.		Nada puede obstaculizar el plan.
+restreindre	Il doit restreindre le sel.		Debe restringir la sal.
+enlever	Il faut enlever les graines.		Hay que eliminar las semillas.
+détruire	Il ne faut pas détruire les preuves.		No se deben destruir las pruebas.
+déclencher	Les noix peuvent déclencher une allergie.		Las nueces pueden provocar alergia.
+empirer	Le temps va empirer.		El tiempo va a empeorar.
+restaurer	On va restaurer le château.		Quieren restaurar el castillo.
+maintenir	Je ne peux pas maintenir ce rythme.		No puedo mantener este ritmo.
+agrandir	On peut agrandir le texte.		Se puede ampliar el texto.
+indemniser	L'assurance va nous indemniser.		El seguro nos va a indemnizar.
+ajuster	On doit ajuster le plan.		Tenemos que ajustar el plan.
+remarquable	C'est une œuvre remarquable.		Es un trabajo destacado.
+nul	Le temps est nul.		Hace un tiempo pésimo.
+impressionnant	Le paysage est impressionnant.		La vista es impresionante.
+approprié	Attends le moment approprié.		Espera el momento apropiado.
+injuste	Le monde est parfois injuste.		El mundo a veces es injusto.
+indispensable	Il est indispensable à l'équipe.		Él es imprescindible en el equipo.
+raisonnable	C'est un projet raisonnable.		Es un plan razonable.
+absurde	Le prix est absurde.		Es un precio absurdo.
+controversé	Le projet de loi est encore controversé.		El proyecto de ley aún es polémico.
+subtil	C'est un goût subtil.		Es un sabor sutil.
+complexe	C'est un problème complexe.		Es un problema complejo.
+cohérent	Il faut être cohérent.		Hay que ser coherente.
+fascinant	Quel récit fascinant !		¡Qué relato tan fascinante!
+désagréable	Cet homme est désagréable.		Ese hombre es desagradable.
+banal	C'est un humour banal.		Es un chiste trillado.
+ovale	Le miroir est ovale.		El espejo es ovalado.
+émoussé	Un couteau émoussé est dangereux.		Un cuchillo desafilado es peligroso.
+souple	Le yoga rend le corps souple.		El yoga hace el cuerpo flexible.
+cabossé	Le chemin est cabossé.		El camino está lleno de baches.
+serré	Mon programme est serré.		Mi horario está muy ajustado.
+svelte	Il est resté svelte.		Se mantiene esbelto.
+potelé	J'étais un enfant potelé.		De niño era regordete.
+pieds nus	Les enfants jouent pieds nus.		El niño juega descalzo.
+nu	Le roi est nu !		¡El rey está desnudo!
+en lambeaux	Le vieux portait des habits en lambeaux.		El viejo iba andrajoso.
+éblouissant	Elle a un sourire éblouissant.		Tiene un brillo deslumbrante en la sonrisa.
+feuilleté	J'aime le pain feuilleté.		Me gusta el pan hojaldrado.
+intact	Le château est encore intact.		El castillo sigue intacto.
+avarié	Le lait est avarié.		El vaso tiene un olor podrido.
+touffu	Le bois de l'île est touffu.		El bosque de la isla es frondoso.
+considérablement	Il s'est considérablement amélioré.		Ha mejorado considerablemente.
+relativement	C'est relativement calme ici.		Aquí está relativamente tranquilo.
+excessivement	C'est excessivement cher.		Es excesivamente caro.
+particulièrement	C'est particulièrement important.		Es particularmente importante.
+uniquement	On prend uniquement l'argent liquide.		Aceptamos únicamente efectivo.
+généralement	C'est généralement vrai.		Eso es generalmente cierto.
+peu à peu	Peu à peu, il fait nuit.		Poco a poco se hizo de noche.
+sur-le-champ	Le médicament a agi sur-le-champ.		El remedio hizo efecto al instante.
+pour toujours	Rien ne dure pour toujours.		Nada dura para siempre.
+volontairement	Il est parti volontairement.		Se fue voluntariamente.
+en même temps	Je ne peux pas tout faire en même temps.		No puedo hacer dos cosas al mismo tiempo.
+à plusieurs reprises	Il a appelé à plusieurs reprises.		Llamó repetidamente.
+en théorie	En théorie, c'est facile.		En teoría parece fácil.
+de justesse	On a évité l'accident de justesse.		Evitamos el accidente por los pelos.
+volontiers	J'irai volontiers.		Iré con mucho gusto.
+à contrecœur	Elle a payé à contrecœur.		Pagó a regañadientes.
+la clause	La clause a été supprimée.		Quitaron la cláusula.
+le renouvellement	N'oubliez pas le renouvellement.		No olvide la renovación.
+l'assurance vie	Ai-je besoin d'une assurance vie ?		¿Necesito un seguro de vida?
+l'assurance auto	Ne roulez pas sans assurance auto.		No conduzca sin seguro del coche.
+les dommages-intérêts	La société doit des dommages-intérêts.		La empresa debe pagar una indemnización.
+le courtier	Nous avons payé le courtier.		Pagamos al corredor.
+le notaire	Le notaire est en vacances.		El notario está de vacaciones.
+la propriété	Respectez la propriété des autres.		Respete la propiedad ajena.
+l'autorisation	Mon autorisation a expiré.		Mi permiso ha caducado.
+la paperasse	J'ai fini la paperasse.		Terminé el papeleo.
+les conditions générales	Acceptez les conditions générales.		Acepte las condiciones generales.
+la photocopie	Faites une photocopie.		Haga una fotocopia.
+l'inscription	L'inscription finit vendredi.		La inscripción termina el viernes.
+le doctorat	Mon doctorat a pris cinq ans.		Mi doctorado duró cinco años.
+le séminaire	Vingt personnes ont suivi le séminaire.		Veinte personas fueron al seminario.
+le colloque	Je parle à un colloque.		Hablo en un congreso.
+les frais de scolarité	Mes parents paient les frais de scolarité.		Mis padres pagan la matrícula.
+la remise des diplômes	La remise des diplômes est en juin.		La ceremonia de graduación es en junio.
+la note de bas de page	Chaque page a une note de bas de page.		Hay una nota al pie en cada página.
+la bibliographie	Il manque la bibliographie.		Falta la bibliografía.
+le plagiat	Il a été renvoyé pour plagiat.		Lo echaron por plagio.
+le doyen	Je voudrais voir le doyen.		Quiero ver al decano.
+l'assistant	Le nouvel assistant n'est pas encore là.		Aún no hay un nuevo asistente.
+l'examen final	J'ai peur de l'examen final.		Me asusta el examen final.
+la grammaire	Parler compte plus que la grammaire.		Hablar importa más que la gramática.
+la voyelle	Cette voyelle est courte.		Esta vocal es corta.
+la consonne	La dernière consonne est muette.		La última consonante es muda.
+la syllabe	Lisez chaque syllabe.		Lee cada sílaba despacio.
+la prononciation	Quelle est la prononciation de ce mot ?		¿Cuál es la pronunciación de esta palabra?
+l'intonation	L'intonation change le sens.		La entonación cambia el sentido.
+l'adverbe	Où place-t-on l'adverbe ?		¿Dónde va el adverbio?
+la préposition	Il manque une préposition.		Aquí falta una preposición.
+le pluriel	Ce mot n'a pas de pluriel.		Esta palabra no tiene plural.
+le temps verbal	C'est un temps verbal du passé.		Es un tiempo verbal del pasado.
+le synonyme	Ce n'est pas un synonyme exact.		No es un sinónimo exacto.
+le contraire	Trouvez le contraire.		Busque lo contrario.
+l'expression idiomatique	On ne traduit pas une expression idiomatique mot à mot.		Una frase hecha no se traduce palabra por palabra.
+l'emprunt linguistique	Cet emprunt linguistique vient de l'anglais.		Ese extranjerismo viene del inglés.
+bilingue	On cherche une école bilingue.		Buscamos un colegio bilingüe.
+la langue des signes	Elle parle la langue des signes.		Ella habla la lengua de signos.
+l'alphabet	Le russe a un autre alphabet.		El ruso tiene otro alfabeto.
+l'écriture manuscrite	Ce n'est pas mon écriture manuscrite.		Esta no es mi letra a mano.
+le nombre pair	Choisissez un nombre pair.		Elija un número par.
+le nombre impair	Choisissez un nombre impair.		Elija un número impar.
+la virgule décimale	0,5 s'écrit avec une virgule décimale.		0,5 es un número decimal.
+la géométrie	C'est un problème de géométrie.		Es un problema de geometría.
+l'algèbre	J'ai un devoir d'algèbre.		Tengo deberes de álgebra.
+la probabilité	La probabilité de gagner est faible.		La probabilidad de ganar es baja.
+le ratio	Quel est le ratio hommes-femmes ?		¿Cuál es la proporción de hombres y mujeres?
+le rectangle	Le drapeau est un rectangle.		La bandera es un rectángulo.
+le cône	J'ai fait un cône en papier.		Hice un cono de papel.
+la diagonale	La diagonale est plus longue.		La diagonal es más larga.
+la ligne parallèle	Cette ligne parallèle est fausse.		Esta línea paralela está mal.
+le périmètre	Calculez le périmètre.		Calcule el perímetro.
+la superficie	La superficie de l'île est petite.		La superficie de la isla es pequeña.
+le calcul	J'ai fait un calcul rapide.		Hice un cálculo rápido.
+l'estimation	L'estimation était trop basse.		La estimación era muy baja.
+l'infini	Les nombres vont vers l'infini.		Los números van hasta el infinito.
+le double	Il gagne le double.		Él gana el doble.
+la botte	Une botte de fleurs, s'il vous plaît.		Un manojo de flores, por favor.
+la paire	Il manque une paire de chaussures.		Falta un par de zapatos.
+le reste	Où est le reste de l'argent ?		¿Dónde está el resto del dinero?
+divers	Il a eu divers emplois.		Tuvo diversos trabajos.
+la quinzaine	On est restés une quinzaine.		Estuvimos una quincena.
+le trimestre	On paie chaque trimestre.		Pagamos cada trimestre.
+l'année bissextile	Une année bissextile a 366 jours.		Un año bisiesto tiene 366 días.
+le fuseau horaire	Quel est ton fuseau horaire ?		¿En qué zona horaria estás?
+du jour au lendemain	Il a neigé du jour au lendemain.		Nevó de la noche a la mañana.
+pour l'instant	Pour l'instant, tout va bien.		Por el momento, todo va bien.
+tôt ou tard	Tôt ou tard, il faudra choisir.		Tarde o temprano hay que decidir.
+depuis toujours	Il y a un marché ici depuis toujours.		Aquí hay un mercado desde siempre.
+à cette époque	J'étais étudiant à cette époque.		En aquel entonces yo era estudiante.
+pile à l'heure	On est arrivés pile à l'heure.		Llegamos a las seis en punto.
+un jour sur deux	À prendre un jour sur deux.		Tómelo un día sí y otro no.
+jour et nuit	Les médecins travaillent jour et nuit.		Hay médicos las veinticuatro horas.
+la période de transition	La période de transition dure un an.		El período de transición dura un año.
+le délai de grâce	Le délai de grâce est terminé.		El plazo de gracia terminó.
+néanmoins	Néanmoins, nous avons gagné.		Sin embargo, ganamos.
+en revanche	En revanche, l'hiver est froid.		En cambio, el invierno es frío.
+autrement dit	Autrement dit, c'est non.		En otras palabras, no.
+par conséquent	Par conséquent, c'est faux.		Por consiguiente, es falso.
+concernant	Concernant l'argent, pas de souci.		Respecto al dinero, no hay problema.
+sauf	Tout le monde est venu, sauf toi.		Vinieron todos, salvo tú.
+tant que	Tant que je suis en forme, ça va.		Seré feliz siempre que tenga salud.
+afin que	Écris-le afin que tu ne l'oublies pas.		Apúntalo para que no se te olvide.
+en fin de compte	En fin de compte, on est tous humains.		Al fin y al cabo, todos somos humanos.
+au cas où	Voici mon numéro, au cas où.		Toma mi número, por si acaso.
+le jean	Je mets un jean tous les jours.		Llevo vaqueros cada día.
+le short	Le short est interdit.		No se admiten pantalones cortos.
+le pyjama	Mon nouveau pyjama est doux.		Mi pijama nuevo es suave.
+le sous-vêtement	J'ai oublié mon sous-vêtement.		Olvidé la ropa interior.
+les bottes	J'ai acheté des bottes en cuir.		Compré botas de cuero.
+les sandales	J'ai du sable dans mes sandales.		Tengo arena en las sandalias.
+les pantoufles	Où sont mes pantoufles ?		¿Dónde están mis zapatillas de casa?
+les baskets	Ces baskets sont confortables.		Estas deportivas son cómodas.
+les talons hauts	Elle a couru en talons hauts.		Corrió con tacones.
+le lacet	Mon lacet a cassé.		Se me rompió el cordón.
+la fermeture éclair	Ta fermeture éclair est ouverte.		Llevas la cremallera abierta.
+la capuche	Cette veste a une capuche.		Esta chaqueta tiene capucha.
+le cintre	Il me faut un autre cintre.		Necesito otra percha.
+le repassage	Papa fait le repassage.		Papá se ocupa del planchado.
+la retouche	La retouche prend trois jours.		El arreglo de ropa tarda tres días.
+le baume à lèvres	J'ai encore perdu mon baume à lèvres.		Perdí otra vez el bálsamo labial.
+le vernis à ongles	Mon vernis à ongles n'est pas sec.		El esmalte de uñas no está seco.
+la teinture	La teinture abîme les cheveux.		El tinte daña el pelo.
+la frange	Ma frange me tombe dans les yeux.		El flequillo me tapa los ojos.
+la tresse	Elle a une longue tresse.		Lleva una trenza larga.
+la moustache	Il a rasé sa moustache.		Se afeitó el bigote.
+le sèche-cheveux	Le sèche-cheveux est bruyant.		El secador hace mucho ruido.
+le reflet	Le chat a peur de son reflet.		El gato teme su reflejo.
+la crème hydratante	Cette crème hydratante est sans parfum.		Esta crema hidratante no huele.
+le bain moussant	Les enfants adorent le bain moussant.		A los niños les gusta el baño de espuma.
+la chirurgie esthétique	La chirurgie esthétique coûte cher.		La cirugía estética es cara.
+le steak	Ce steak est tendre.		Este bistec está tierno.
+la pizza	La pizza est froide.		La pizza está fría.
+le hamburger	Ce hamburger est trop gros.		Esta hamburguesa es enorme.
+les frites	Je peux avoir des frites ?		¿Me das patatas fritas?
+les spaghettis	Les enfants adorent les spaghettis.		A los niños les gustan los espaguetis.
+le ravioli chinois	Le ravioli chinois est chaud.		La empanadilla quema.
+le sushi	Ce sushi est frais.		Este sushi está fresco.
+le curry	Le curry est meilleur le lendemain.		El curry está mejor al día siguiente.
+l'omelette	L'omelette a brûlé.		La tortilla se quemó.
+l'œuf dur	Je mange un œuf dur le matin.		Desayuno un huevo duro.
+le bouillon	Un bouillon chaud aide contre le rhume.		Un caldo caliente va bien para el resfriado.
+le ragoût	Un ragoût, c'est parfait en hiver.		En invierno apetece un estofado.
+la tourte	Tu veux de la tourte ?		¿Quieres empanada?
+le flan	Qui a mangé mon flan ?		¿Quién se comió mi flan?
+le panier-repas	J'ai oublié mon panier-repas dans le bus.		Olvidé la fiambrera en el bus.
+la cuisine de rue	As-tu goûté la cuisine de rue ?		¿Probaste la comida callejera?
+l'eau minérale	Où est l'eau minérale ?		¿Dónde está el agua mineral?
+la boisson gazeuse	Cette boisson gazeuse est très sucrée.		Un refresco tiene mucho azúcar.
+la bière	Cette bière est sans alcool.		Esta cerveza no tiene alcohol.
+le whisky	Ce whisky a douze ans.		Este whisky tiene doce años.
+le cocktail	Je te prépare un cocktail.		Te preparo un cóctel.
+la rizière	On remplit la rizière d'eau.		Llenan de agua el arrozal.
+l'irrigation	L'irrigation a doublé la récolte.		El riego duplicó la cosecha.
+biologique	Ce pain est biologique.		Este pan es ecológico.
+le ranch	Il a grandi dans un ranch.		Creció en un rancho.
+le foin	J'aime l'odeur du foin.		Me gusta el olor del heno.
+le coq	Le coq m'a réveillé.		Me despertó el gallo.
+le veau	Le veau boit du lait.		El ternero bebe leche.
+l'écurie	Je nettoie l'écurie.		Limpio el establo.
+la faucille	La faucille est très coupante.		La hoz está muy afilada.
+l'insecte nuisible	Ce scarabée est un insecte nuisible.		Este insecto es una plaga.
+la céréale	Cette céréale pousse vite.		Este cereal crece rápido.
+le jeune arbre	Le jeune arbre a besoin d'eau.		El árbol joven necesita agua.
+le milieu rural	Il y a peu de médecins en milieu rural.		Hay pocos médicos en la zona rural.
+le changement climatique	Il faut freiner le changement climatique.		Hay que frenar el cambio climático.
+le réchauffement climatique	Le réchauffement climatique m'inquiète.		Me preocupa el calentamiento global.
+l'énergie renouvelable	L'énergie renouvelable devient moins chère.		La energía renovable es más barata.
+le combustible fossile	Ce combustible fossile va disparaître.		Este combustible fósil se va a acabar.
+les émissions de carbone	L'avion crée des émissions de carbone.		Los aviones causan emisiones de carbono.
+la déforestation	Stoppons la déforestation !		¡Paremos la deforestación!
+la biodiversité	Protégeons la biodiversité.		Protejamos la biodiversidad.
+la pluie acide	La pluie acide a abîmé la statue.		La lluvia ácida dañó la estatua.
+le smog	Le smog est fort aujourd'hui.		Hoy hay mucho esmog.
+les eaux usées	Ici, on nettoie les eaux usées.		Aquí limpian las aguas residuales.
+le sac en plastique	La tortue a mangé un sac en plastique.		La tortuga comió una bolsa de plástico.
+le parc national	Le feu est interdit dans le parc national.		En el parque nacional está prohibido el fuego.
+écologique	Cette voiture est écologique.		Este coche es respetuoso con el medio ambiente.
+l'eau potable	Ce n'est pas de l'eau potable.		Esto no es agua potable.
+les économies d'énergie	Cette lampe permet des économies d'énergie.		Esta bombilla ayuda al ahorro de energía.
+l'évacuation	L'évacuation a pris une heure.		La evacuación duró una hora.
+la panne de courant	La panne de courant a duré toute la nuit.		El apagón duró toda la noche.
+le feu de forêt	Une cigarette a causé le feu de forêt.		Un cigarrillo causó el incendio forestal.
+la famine	La famine a fait beaucoup de morts.		Muchos murieron en la hambruna.
+l'alarme	Éteignez l'alarme.		Apague la alarma.
+les dégâts	La tempête a fait des dégâts.		La tormenta causó daños.
+les décombres	Il faut enlever les décombres.		Hay que quitar los escombros.
+le nombre de morts	On ignore le nombre de morts.		No se sabe el número de muertos.
+la personne disparue	La personne disparue était vivante.		El desaparecido estaba vivo.
+les vivres de secours	On a des vivres de secours pour trois jours.		Hay provisiones de emergencia para tres días.
+l'exercice d'évacuation	Ce n'est pas un exercice d'évacuation !		¡Esto no es un simulacro!
+déclarer	Ils vont déclarer le résultat demain.		Van a declarar el resultado mañana.
+supplier	Il a dû supplier pour être pardonné.		Tuvo que suplicar perdón.
+rassurer	Le médecin a voulu nous rassurer.		El médico nos quiso tranquilizar.
+consulter	Il faut consulter sa femme.		Hay que consultar a la esposa.
+dissuader	Essaie de la dissuader de partir.		Intenta disuadir a tu hermana de irse.
+approuver	Le parlement va approuver le budget.		El parlamento va a aprobar el presupuesto.
+ordonner	Le général va ordonner l'attaque.		El general va a ordenar el ataque.
+témoigner	Je ne veux pas témoigner.		No quiero testificar.
+accuser	On va l'accuser de vol.		Lo van a acusar de robo.
+se rappeler	On aime se rappeler ce voyage.		Solemos recordar con cariño aquel viaje.
+esquiver la question	N'essaie pas d'esquiver la question.		No intentes esquivar la pregunta.
+se confier	Elle voulait se confier à moi.		Quiso sincerarse conmigo.
+rabâcher	Il aime rabâcher.		Siempre me va a regañar.
+dénigrer	Des collègues aiment dénigrer les autres.		A mis colegas les gusta hablar mal de otros.
+trinquer	On va trinquer au champagne.		Vamos a brindar con champán.
+méditer	Il aime méditer seul.		Le gusta reflexionar solo.
+spéculer	Inutile de spéculer.		No sirve de nada suponer.
+sous-estimer	On a tendance à sous-estimer le prix.		Solemos subestimar el coste.
+surestimer	Il ne faut pas surestimer le danger.		No hay que sobrestimar el peligro.
+distinguer	Il faut distinguer le vrai du faux.		Hay que distinguir lo real de lo falso.
+associer	À quoi peut-on associer le rouge ?		¿Con qué podemos asociar el rojo?
+signifier	Le silence peut signifier oui.		El silencio puede significar un sí.
+tenir compte	On doit tenir compte de son âge.		Debemos tener en cuenta su edad.
+rêvasser	Il ne faut pas rêvasser en classe.		No hay que soñar despierto en clase.
+s'obstiner	Il a tendance à s'obstiner.		Suele empeñarse en ello.
+déchiffrer	On a réussi à déchiffrer le code.		Lograron descifrar el código.
+prouver	Il est difficile de prouver cette théorie.		Es difícil demostrar esta teoría.
+se réjouir	Il est trop tôt pour se réjouir.		Es pronto para alegrarse.
+être en deuil	Elle va être en deuil longtemps.		Va a estar de luto mucho tiempo.
+se calmer	Il faut respirer et se calmer.		Hay que respirar y calmarse.
+haïr	On peut haïr son travail.		Se puede detestar el trabajo.
+respecter	Tu dois respecter ton père.		Debes respetar a tu padre.
+mépriser	Certains semblent mépriser l'argent.		Algunos parecen despreciar el dinero.
+désirer	On peut désirer une vie meilleure.		Se puede anhelar una vida mejor.
+tourmenter	Arrête de tourmenter le chat.		Deja de atormentar al gato.
+surprendre	Il ne faut pas surprendre le cheval.		No vayas a asustar al caballo.
+émouvoir	Il a su émouvoir le public.		Supo conmover al público.
+décevoir	Il ne faut pas décevoir l'équipe.		No debes decepcionar al equipo.
+séduire	La pub cherche à nous séduire.		La publicidad nos quiere seducir.
+divertir	Comment divertir les invités ?		¿Cómo podemos entretener a los invitados?
+la commode	Cette commode était à mamie.		Esta cómoda era de la abuela.
+le fauteuil	Ce fauteuil est confortable.		Este sillón es cómodo.
+le matelas	J'ai acheté un nouveau matelas.		Compré un colchón nuevo.
+le drap	Il y a un drap propre dans l'armoire.		Hay una sábana limpia en el armario.
+le réfrigérateur	Mets le lait au réfrigérateur.		Pon la leche en el frigorífico.
+le congélateur	Le congélateur est plein.		El congelador está lleno.
+le lave-vaisselle	Le lave-vaisselle fait gagner du temps.		El lavavajillas ahorra tiempo.
+l'éponge	Cette éponge est sale.		Esta esponja está sucia.
+le torchon	Ce torchon est mouillé.		Este paño de cocina está mojado.
+la serpillière	Où est la serpillière ?		¿Dónde está la fregona?
+le papier toilette	Achète du papier toilette.		Compra papel higiénico.
+la cuvette des toilettes	J'ai nettoyé la cuvette des toilettes.		Limpié el inodoro.
+le vestibule	Quelqu'un est dans le vestibule.		Hay alguien en el recibidor.
+le débarras	Il faut ranger le débarras.		Hay que ordenar el trastero.
+le déménagement	Un déménagement, c'est fatigant.		Una mudanza cansa mucho.
+la colocation	La colocation est moins chère.		Un piso compartido es más barato.
+la passerelle	On voit les trains de la passerelle.		Desde la pasarela se ven los trenes.
+la piste cyclable	Ne te gare pas sur la piste cyclable.		No aparques en el carril bici.
+l'arrêt de bus	J'ai attendu à l'arrêt de bus.		Esperé en la parada de autobús.
+les toilettes publiques	Les toilettes publiques sont payantes.		El baño público es de pago.
+le centre commercial	Un centre commercial a ouvert.		Abrió un nuevo centro comercial.
+le grand magasin	Il y a des soldes au grand magasin.		Hay rebajas en los grandes almacenes.
+le stand	Ce stand ouvre la nuit.		Este puesto callejero abre de noche.
+le bidonville	On a construit une école dans le bidonville.		Hicieron una escuela en el barrio marginal.
+le quartier résidentiel	Roulez doucement dans le quartier résidentiel.		Conduzca despacio en la zona residencial.
+la zone industrielle	La zone industrielle est vide la nuit.		El polígono industrial está vacío de noche.
+l'orphelinat	On a donné des livres à l'orphelinat.		Donamos libros al orfanato.
+la maison de retraite	On a chanté à la maison de retraite.		Cantamos en la residencia de ancianos.
+l'égout	L'égout est bouché.		El desagüe está atascado.
+la file d'attente	Mettez-vous dans la file d'attente.		Póngase a la cola.
+l'ouïe	Il a perdu l'ouïe.		Perdió el oído.
+l'odorat	L'ours a un bon odorat.		El oso tiene buen olfato.
+la digestion	La digestion prend quatre heures.		La digestión dura cuatro horas.
+le teint	Elle a un beau teint.		Tiene la tez muy bonita.
+la fossette	Il a une fossette au menton.		Tiene un hoyuelo en la barbilla.
+myope	Mon fils est myope.		Mi hijo es miope.
+la fatigue	Un bain chasse la fatigue.		Un baño quita el cansancio.
+le vertige	Ce remède donne le vertige.		Este remedio causa mareo.
+la démangeaison	La crème calme la démangeaison.		La crema calma el picor.
+la courbature	Une courbature passe en deux jours.		Las agujetas duran dos días.
+la nausée	Le bateau me donne la nausée.		El barco me da náuseas.
+droitier	Mon fils est droitier.		Mi hijo es diestro.
+les réflexes	L'alcool ralentit les réflexes.		El alcohol frena los reflejos.
+l'écho	Tu entends l'écho ?		¿Oyes el eco?
+le vacarme	Les enfants font un vacarme.		Los niños arman jaleo.
+grincer	L'escalier se met à grincer.		La escalera suele chirriar.
+aboyer	J'ai entendu un chien aboyer.		Oí ladrar a un perro.
+bruisser	Le vent fait bruisser les arbres.		El viento hace crujir los árboles.
+le fracas	Le fracas m'a fait peur.		El estruendo me asustó.
+le volume sonore	Le volume sonore est trop fort.		Hay un volumen alto aquí.
+l'ombre	Le chat poursuit une ombre.		El gato persigue su sombra.
+l'ombrage	L'ombrage est frais et agréable.		La sombra del árbol es fresca y agradable.
+scintiller	J'ai vu ses yeux scintiller.		Vi centellear sus ojos.
+briller	Le sol doit briller.		El suelo debe relucir.
+clignoter	J'ai vu l'écran clignoter.		Vi parpadear la pantalla.
+l'obscurité	Je ne vois rien dans l'obscurité.		No veo nada en la oscuridad.
+le projecteur	Le projecteur est trop fort.		El foco es muy fuerte.
+le laser	Ce laser coupe l'acier.		Este láser corta acero.
+le fredonnement	Son fredonnement m'agace.		Su tarareo me molesta.
+la puberté	La voix change à la puberté.		La voz cambia en la pubertad.
+l'âge mûr	L'âge mûr n'est pas si mal.		La mediana edad no está mal.
+les fiançailles	Ils ont rompu leurs fiançailles.		Rompieron el compromiso matrimonial.
+la vie conjugale	Leur vie conjugale dure depuis 30 ans.		Su matrimonio dura ya 30 años.
+l'ex-mari	Son ex-mari a appelé.		Llamó su exmarido.
+le beau-père	Je m'entends bien avec mon beau-père.		Me llevo bien con mi padrastro.
+le parrain	Mon parrain m'a offert une montre.		Mi padrino me regaló un reloj.
+le parent éloigné	Un parent éloigné vient demain.		Mañana viene un pariente.
+la fratrie	La fratrie est venue : tous les quatre.		Vinieron los cuatro hermanos.
+l'aîné	L'aîné aide les autres.		El primogénito ayuda a los demás.
+l'espérance de vie	Quelle est l'espérance de vie d'un chien ?		¿Cuál es la esperanza de vida de un perro?
+le bon souvenir	J'ai un bon souvenir de ce voyage.		Tengo un buen recuerdo de ese viaje.
+le premier anniversaire	On a fêté son premier anniversaire.		Celebramos su primer cumpleaños.
+l'Asie	Je veux voyager en Asie.		Quiero viajar por Asia.
+la Corée du Sud	La Corée du Sud est belle en automne.		Corea del Sur es bonita en otoño.
+la Corée du Nord	Es-tu déjà allé en Corée du Nord ?		¿Has estado en Corea del Norte?
+la Chine	J'ai vécu un an en Chine.		Viví un año en China.
+le Japon	Au printemps, je visite le Japon.		En primavera voy a Japón.
+la Mongolie	J'ai fait du cheval en visitant la Mongolie.		Monté a caballo en Mongolia.
+l'Inde	Un jour, je verrai l'Inde.		Algún día iré a la India.
+la Thaïlande	J'ai vu des éléphants en visitant la Thaïlande.		Vi elefantes en Tailandia.
+le Vietnam	Mon cousin habite au Vietnam.		Mi primo vive en Vietnam.
+les Philippines	J'ai appris l'anglais en visitant les Philippines.		Estudié inglés en Filipinas.
+l'Indonésie	Il pleut beaucoup en Indonésie.		Llueve mucho en Indonesia.
+Singapour	J'ai changé d'avion à Singapour.		Cambié de avión en Singapur.
+la Turquie	On a passé une semaine en Turquie.		Pasamos una semana en Turquía.
+l'Iran	J'ai un ami qui vient de l'Iran.		Tengo un amigo de Irán.
+Israël	On a pris l'avion pour Israël.		Volamos a Israel.
+l'Arabie saoudite	Il travaille en Arabie saoudite.		Trabaja en Arabia Saudí.
+l'Europe	L'Europe a beaucoup de vieilles villes.		Europa tiene muchas ciudades antiguas.
+le Royaume-Uni	J'ai étudié en visitant le Royaume-Uni.		Estudié en el Reino Unido.
+la France	L'an dernier, on a visité la France.		El año pasado fuimos a Francia.
+l'Allemagne	Je veux travailler en Allemagne.		Quiero trabajar en Alemania.
+l'Espagne	Le soleil de l'Espagne me manque.		Echo de menos el sol de España.
+l'Italie	L'Italie ressemble à une botte.		Italia parece una bota.
+le Portugal	Ils ont choisi le Portugal pour y vivre.		Se mudaron a Portugal.
+la Suisse	On a skié en Suisse.		Esquiamos en Suiza.
+l'Autriche	On a passé l'hiver en Autriche.		Pasamos el invierno en Austria.
+les Pays-Bas	Les Pays-Bas sont très plats.		Los Países Bajos son muy llanos.
+la Belgique	La Belgique a trois langues officielles.		Bélgica tiene tres lenguas oficiales.
+la Pologne	La Pologne est froide en hiver.		En Polonia hace frío en invierno.
+la Russie	La Russie a de longs hivers.		En Rusia los inviernos son largos.
+l'Ukraine	Elle vient d'Ukraine.		Ella es de Ucrania.
+la Suède	La Suède a beaucoup de forêts.		Suecia tiene muchos bosques.
+la Norvège	On a visité la Norvège en hiver.		Visitamos Noruega en invierno.
+le Danemark	Le Danemark est au nord de l'Allemagne.		Dinamarca está al norte de Alemania.
+la Finlande	La Finlande est connue pour ses écoles.		Finlandia es famosa por sus escuelas.
+la Grèce	Les Jeux viennent de la Grèce.		Los Juegos nacieron en Grecia.
+l'Irlande	J'ai travaillé en Irlande.		Trabajé en Irlanda.

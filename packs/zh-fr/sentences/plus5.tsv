@@ -1,0 +1,550 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+les États-Unis	Je pars étudier aux États-Unis.		我去美国留学。
+le Canada	Ma tante vit au Canada.		我姨妈住在加拿大。
+le Mexique	On a vu des pyramides au Mexique.		我在墨西哥看到了金字塔。
+Cuba	On a dansé toute la nuit à Cuba.		我们在古巴跳了一夜舞。
+le Brésil	Le Brésil parle portugais.		巴西说葡萄牙语。
+l'Argentine	Le tango vient d'Argentine.		探戈来自阿根廷。
+le Chili	Ce vin vient du Chili.		这瓶葡萄酒产自智利。
+le Pérou	La pomme de terre vient du Pérou.		土豆来自秘鲁。
+la Colombie	J'ai des amis en Colombie.		我在哥伦比亚有朋友。
+l'Afrique	Les lions vivent en Afrique.		狮子生活在非洲。
+l'Égypte	L'Égypte est très sèche.		埃及非常干燥。
+le Maroc	Un bateau va au Maroc.		有船去摩洛哥。
+le Kenya	On a vu des girafes en visitant le Kenya.		我在肯尼亚看到了长颈鹿。
+le Nigeria	Ce chanteur vient du Nigeria.		那位歌手来自尼日利亚。
+l'Afrique du Sud	En juillet, c'est l'hiver en Afrique du Sud.		南非七月是冬天。
+l'Australie	J'ai travaillé un an en Australie.		我在澳大利亚工作了一年。
+la Nouvelle-Zélande	La Nouvelle-Zélande est très loin.		新西兰很远。
+l'anglais	J'apprends l'anglais.		我在学英语。
+le chinois	Parlez-vous chinois ?		你会说中文吗？
+le japonais	Le japonais me plaît.		我喜欢日语。
+le coréen	Comment dit-on ça en coréen ?		这个用韩语怎么说？
+le français	J'ai appris le français à l'école.		我在学校学过法语。
+l'allemand	Je parle un peu allemand.		我会一点德语。
+l'espagnol	Je veux apprendre l'espagnol.		我想学西班牙语。
+l'italien	Il parle très bien italien.		他意大利语说得很流利。
+le russe	As-tu déjà étudié le russe ?		你学过俄语吗？
+l'arabe	Ma mère parle arabe.		我妈妈说阿拉伯语。
+le portugais	J'apprends le portugais en chansons.		我通过歌曲学葡萄牙语。
+le latin	Les médecins apprenaient le latin.		医生以前要学拉丁语。
+le christianisme	J'ai lu un livre sur le christianisme.		我读了一本关于基督教的书。
+le bouddhisme	Il s'intéresse au bouddhisme.		他对佛教很感兴趣。
+l'islam	L'islam est né au VIIe siècle.		伊斯兰教产生于七世纪。
+l'hindouisme	La vache est sacrée dans l'hindouisme.		在印度教中牛是神圣的。
+le judaïsme	Le judaïsme est une religion très ancienne.		犹太教是很古老的宗教。
+le pape	On a élu le pape.		选出了新教皇。
+l'Action de grâce	L'Action de grâce tombe un jeudi.		感恩节是星期四。
+Halloween	Halloween est le 31 octobre.		万圣节是十月三十一日。
+le sapin de Noël	Les cadeaux sont sous le sapin de Noël.		礼物在圣诞树下。
+le père Noël	Les enfants croient au père Noël.		孩子们相信有圣诞老人。
+la Saint-Valentin	J'ai oublié la Saint-Valentin !		我忘了情人节！
+le Nouvel An lunaire	Le Nouvel An lunaire est souvent en février.		春节一般在二月。
+le jour férié	La banque ferme chaque jour férié.		国庆节银行休息。
+Mercure	Mercure est une petite planète.		水星很小。
+Vénus	Vénus est très chaude.		金星非常热。
+Jupiter	Jupiter a beaucoup de lunes.		木星有很多卫星。
+Saturne	J'ai vu Saturne au télescope.		我用望远镜看到了土星。
+la Voie lactée	Nous vivons dans la Voie lactée.		我们生活在银河里。
+l'aurore boréale	On est allés voir l'aurore boréale.		我们去北方看极光。
+l'horizon	Il y a un bateau à l'horizon.		地平线上能看到船。
+la lumière du soleil	Il y a beaucoup de lumière du soleil dans la chambre.		房间里阳光很好。
+le clair de lune	Le clair de lune éclaire la mer.		月光照着大海。
+la brise	J'aime la brise de mer.		我喜欢海边的微风。
+la tempête de neige	On s'est perdus dans la tempête de neige.		我们在暴风雪中迷路了。
+le flocon de neige	Un flocon de neige est tombé sur mon nez.		雪花落在我鼻子上。
+la rosée	La rosée a mouillé mes chaussures.		露水打湿了鞋。
+la canicule	Buvez beaucoup pendant la canicule.		热浪来了要多喝水。
+la saison des pluies	Rien ne sèche à la saison des pluies.		雨季衣服干不了。
+le chirurgien	Ce chirurgien est célèbre.		这位外科医生很有名。
+le bibliothécaire	Demandez au bibliothécaire.		问问图书管理员。
+le caissier	Donnez la carte au caissier.		把卡给收银员。
+le jardinier	Le jardinier vient le lundi.		园丁星期一来。
+l'agent d'entretien	On cherche un agent d'entretien.		我们在找新的清洁工。
+le mannequin	Le mannequin est très grand.		这个模特很高。
+l'athlète	C'est un grand athlète.		他是优秀的运动员。
+le musicien	Mon ami est musicien.		我朋友是音乐家。
+le danseur	Un danseur s'entraîne chaque jour.		舞蹈演员每天练习。
+le politicien	C'est un politicien honnête.		那位政治家很诚实。
+l'économiste	Il est économiste dans une banque.		他是银行的经济学家。
+le mathématicien	C'était un grand mathématicien.		他是伟大的数学家。
+le réceptionniste	Le réceptionniste parle trois langues.		前台接待会说三种语言。
+le chauffeur de taxi	J'ai montré l'adresse au chauffeur de taxi.		我给出租车司机看了地址。
+l'explorateur	L'explorateur n'est jamais revenu.		探险家没有回来。
+le pirate	Le garçon est déguisé en pirate.		孩子穿着海盗的衣服。
+le meneur	Qui est le meneur ?		头目是谁？
+le mendiant	Un mendiant est assis devant la gare.		乞丐坐在车站前。
+le noble	C'était un noble sans argent.		他是个穷贵族。
+la louche	La louche est chaude.		汤勺很烫。
+les baguettes	Mes baguettes sont tombées.		一根筷子掉了。
+la grande tasse	Ma grande tasse est cassée.		我的马克杯碎了。
+la carafe	La carafe est vide.		水壶是空的。
+la balance	La balance est cassée.		秤坏了。
+la passoire	Il me faut une passoire.		我需要一个筛子。
+l'entonnoir	L'entonnoir est trop petit.		漏斗太小了。
+le rouleau à pâtisserie	Je ne trouve pas le rouleau à pâtisserie.		我找不到擀面杖。
+le film alimentaire	Il n'y a plus de film alimentaire.		保鲜膜用完了。
+le papier d'aluminium	Pas de papier d'aluminium au micro-ondes !		不要把铝箔放进微波炉。
+le sous-verre	Ce sous-verre est en bois.		这个杯垫是木头的。
+la cuisinière	On a acheté une cuisinière.		我们买了新煤气灶。
+le cuiseur à riz	Je ne peux pas vivre sans cuiseur à riz.		没有电饭锅我活不了。
+le bocal	Je n'arrive pas à ouvrir le bocal.		我打不开玻璃罐。
+la bouteille thermos	J'ai oublié ma bouteille thermos à la maison.		我把保温杯忘在家里了。
+les urgences	On a attendu quatre heures aux urgences.		我在急诊室等了四个小时。
+l'allergie	Mon allergie empire au printemps.		春天我过敏很严重。
+l'obésité	L'obésité des enfants augmente.		儿童肥胖在增加。
+l'intoxication alimentaire	L'intoxication alimentaire est fréquente en été.		夏天食物中毒多。
+la constipation	J'ai de la constipation depuis trois jours.		我便秘三天了。
+la diarrhée	En cas de diarrhée, buvez beaucoup.		腹泻时要多喝水。
+la pneumonie	La pneumonie peut être grave.		肺炎可能很危险。
+la démence	La démence touche la mémoire.		痴呆症会影响记忆。
+la carie	Les bonbons causent la carie.		糖果会引起蛀牙。
+le dentier	Le dentier est dans le verre.		假牙在杯子里。
+l'appareil dentaire	J'ai porté un appareil dentaire deux ans.		我戴了两年牙套。
+l'appareil auditif	J'entends bien avec mon appareil auditif.		有了助听器，我听得很清楚。
+la lentille de contact	Cette lentille de contact me fait mal.		这副隐形眼镜让我眼睛疼。
+le somnifère	Une tisane vaut mieux qu'un somnifère.		茶比安眠药好。
+contagieux	Le rire est contagieux.		笑也有传染性。
+les soins	Il reçoit des soins à domicile.		他在家接受护理。
+l'aspect	La sécurité est un aspect important.		安全是一个重要的方面。
+le contexte	Apprenez les mots en contexte.		在语境中学习单词。
+la finalité	La vie a une finalité.		人生有目的。
+l'intention	J'ignore son intention.		我不明白他的意图。
+le processus	J'explique le processus.		我来说明整个过程。
+la phase	Ce n'est qu'une phase.		那只是一个阶段。
+l'obstacle	L'argent est le plus gros obstacle.		钱是最大的障碍。
+l'écart	Il faut réduire l'écart.		我们要缩小差距。
+le fondement	Il faut un fondement solide.		需要坚实的基础。
+l'ampleur	Personne ne connaît l'ampleur du problème.		没有人知道问题的规模。
+la nécessité	Le changement est une nécessité.		我看到了改变的必要性。
+la confusion	La réunion a fini dans la confusion.		会议在混乱中结束。
+la calamité	On a évité une calamité.		我们避免了灾难。
+le sacrifice	Le succès demande un sacrifice.		成功需要牺牲。
+la dignité	Elle est partie avec dignité.		她有尊严地离开了。
+le patrimoine	Protégeons notre patrimoine.		要保护我们的遗产。
+l'attitude	Une attitude positive aide.		积极的态度很有帮助。
+les bonnes manières	On apprend aux enfants les bonnes manières.		我们教孩子礼貌。
+la première impression	Ma première impression était fausse.		我的第一印象是错的。
+la réconciliation	C'est l'heure de la réconciliation.		该和好了。
+la loyauté	La loyauté ne s'achète pas.		忠诚是买不到的。
+la trahison	Elle n'a pas pardonné la trahison.		她没有原谅背叛。
+le commérage	Ce n'est qu'un commérage.		那只是闲话。
+la vie privée	Il ne parle pas de sa vie privée.		他不谈自己的隐私生活。
+l'amour impossible	Un amour impossible fait mal.		单恋很痛苦。
+le sentiment d'appartenance	L'équipe crée un sentiment d'appartenance.		团队给人归属感。
+la réputation	Les mensonges ont ruiné sa réputation.		谎言毁了他的名声。
+l'ennemi juré	Le héros bat son ennemi juré.		英雄打败了死对头。
+la compassion	Je n'ai pas besoin de compassion.		我不需要同情心。
+l'indifférence	Son indifférence m'a surpris.		他的冷漠让我吃惊。
+l'hospitalité	Ce village est connu pour son hospitalité.		这个村子以热情款待闻名。
+un jeu d'enfant	Pour moi, c'est un jeu d'enfant.		对我来说是小菜一碟。
+tuer le temps	Il me faut quelque chose pour tuer le temps.		需要点东西消磨时间。
+en un clin d'œil	L'année a passé en un clin d'œil.		一年转眼之间就过去了。
+d'une pierre deux coups	Le vélo, c'est d'une pierre deux coups.		骑车上班一举两得。
+la partie émergée de l'iceberg	On ne voit que la partie émergée de l'iceberg.		我们只看到冰山一角。
+vendre la mèche	Il est facile de vendre la mèche.		人很容易泄露秘密。
+aux anges	Je suis aux anges !		我高兴极了！
+l'impasse	Les discussions sont dans l'impasse.		谈判走进了死胡同。
+la dernière minute	Tout a changé à la dernière minute.		最后一刻计划变了。
+l'occasion en or	J'ai raté une occasion en or.		我错过了千载难逢的机会。
+le bouc émissaire	Je ne suis pas ton bouc émissaire.		我不是替罪羊。
+le cercle vicieux	Il faut briser le cercle vicieux.		要打破恶性循环。
+le pieux mensonge	Tout le monde dit parfois un pieux mensonge.		每个人有时都会说善意的谎言。
+le mouchoir	Il a séché ses larmes avec un mouchoir.		他用手帕擦眼泪。
+le porte-monnaie	Mon porte-monnaie est vide.		零钱包空了。
+le porte-clés	Mon porte-clés est un petit ours.		这个钥匙扣是小熊形状。
+le briquet	Ce briquet ne marche pas.		这个打火机坏了。
+l'allumette	Il me reste une allumette.		我只剩一根火柴了。
+le cendrier	Un cendrier, s'il vous plaît.		请给我烟灰缸。
+la cigarette	Vous avez une cigarette ?		你有香烟吗？
+la loupe	On a regardé la fourmi à la loupe.		我们用放大镜看蚂蚁。
+la montre	Papa m'a donné sa montre.		爸爸给了我一块手表。
+le bracelet	Mon bracelet s'est cassé.		手镯断了。
+la broche	Elle porte une broche sur son manteau.		她把胸针别在大衣上。
+l'épingle à nourrice	J'ai mis une épingle à nourrice.		我用别针固定了。
+la canne	Il a oublié sa canne.		他忘了拿拐杖。
+le masque de nuit	On m'a donné un masque de nuit.		飞机上发了眼罩。
+les bouchons d'oreilles	Je ne dors pas sans bouchons d'oreilles.		没有耳塞我睡不着。
+le mégaphone	Le mégaphone est trop fort.		扩音器太吵了。
+la bombe aérosol	La bombe aérosol est vide.		喷雾用完了。
+la rallonge	La rallonge est trop courte.		接线板的线太短。
+le thermostat	Le thermostat est cassé.		温控器坏了。
+le détecteur de fumée	Chaque pièce a un détecteur de fumée.		每个房间都有烟雾报警器。
+le crayon de couleur	Le crayon de couleur est cassé.		彩色铅笔断了。
+le taille-crayon	Je ne trouve pas mon taille-crayon.		我找不到转笔刀。
+le surligneur	Mon surligneur jaune est sec.		黄色荧光笔没水了。
+la trousse	J'ai laissé ma trousse à la maison.		我把笔袋忘在家里了。
+la craie	Tu as de la craie sur les mains.		你手上有粉笔灰。
+le tableau noir	Je ne vois pas le tableau noir.		我看不清黑板。
+le carnet	Il me faut un nouveau carnet.		我该买新的小本子了。
+le journal intime	Ne lis pas mon journal intime !		别看我的日记！
+le pense-bête	Écris le numéro sur un pense-bête.		请把号码写在便利贴上。
+la présence en cours	On vérifie la présence en cours.		老师在检查出勤。
+le bulletin scolaire	Mon bulletin scolaire n'est pas bon.		成绩单不太好。
+le renvoi définitif	Le renvoi définitif est rare.		开除学籍很少见。
+la sortie scolaire	La sortie scolaire était géniale.		参观学习真有意思。
+le club scolaire	Le club scolaire se réunit le jeudi.		社团星期四活动。
+la camionnette	Il y a une camionnette blanche dehors.		外面有一辆白色面包车。
+le scooter	On m'a volé mon scooter.		小型摩托车被偷了。
+la voiture électrique	Je dois charger ma voiture électrique.		电动汽车需要充电。
+la voiture de sport	Une voiture de sport coûte cher.		跑车保险很贵。
+le camping-car	On dort dans le camping-car.		我们睡在房车里。
+la décapotable	J'ai loué une décapotable.		我租了一辆敞篷车。
+le tricycle	Mon premier tricycle était rouge.		我的第一辆三轮车是红色的。
+le phare avant	Ce phare avant est trop fort.		车灯太亮了。
+le rétroviseur	Le rétroviseur est cassé.		后视镜碎了。
+le klaxon	Le klaxon ne marche pas.		喇叭坏了。
+l'essuie-glace	Il me faut un nouvel essuie-glace.		我需要新的雨刮器。
+la plaque d'immatriculation	L'auto n'avait pas de plaque d'immatriculation.		那辆车没有车牌。
+la pédale	Appuie sur la pédale !		踩踏板！
+la selle	Baisse la selle.		请把鞍座调低。
+la déviation	La déviation nous a coûté une demi-heure.		绕行路让我们晚了半小时。
+la panne	La panne nous a coûté deux heures.		车抛锚了，我们耽误了两个小时。
+le hibou	Il y a un hibou dans l'arbre.		树上有只猫头鹰。
+l'étoile de mer	L'étoile de mer a cinq bras.		海星有五条手臂。
+l'algue	J'ai une algue au pied.		海草粘在我脚上了。
+l'averse	Une averse est prévue.		会有阵雨。
+le blizzard	On s'est perdus dans le blizzard.		我们在暴风雪中迷了路。
+la rafale	Une rafale a claqué la porte.		一阵狂风把门关上了。
+la vague de froid	La vague de froid a gelé les tuyaux.		寒潮把水管冻住了。
+les prévisions météo	Les prévisions météo étaient fausses.		天气预报错了。
+en dessous de zéro	La température est tombée en dessous de zéro.		气温降到了零下。
+le glaçon suspendu	Le glaçon suspendu peut tomber.		冰柱可能会掉下来。
+la flaque	J'ai marché dans une flaque.		我踩到了水坑。
+lourd et humide	Je déteste ce temps lourd et humide.		我讨厌潮湿的天气。
+les étirements	Les étirements sont bons pour le dos.		拉伸对腰很好。
+les abdominaux	Les abdominaux, c'est dur.		仰卧起坐很累。
+l'haltère	Soulève l'haltère lentement.		慢慢举起哑铃。
+la musculation	La musculation renforce les os.		力量训练对骨头也好。
+la masse grasse	On a mesuré ma masse grasse.		我测了体脂。
+la calorie	Chaque calorie compte.		每个卡路里都重要。
+le nutriment	Chaque nutriment a son rôle.		每种营养都有作用。
+le glucide	L'amidon est aussi un glucide.		淀粉也是碳水化合物。
+les fibres	Mangez plus de fibres.		多吃膳食纤维。
+la glycémie	Je mesure ma glycémie chaque jour.		我每天量血糖。
+le surmenage	Le surmenage est dangereux.		过劳很危险。
+le sommeil profond	Il est en plein sommeil profond.		他正在熟睡。
+la perle	Cette perle est vraie.		这颗珍珠是真的。
+le rubis	Il y a un rubis dans la couronne.		王冠上镶着红宝石。
+l'émeraude	Elle porte une bague avec une émeraude.		她戴着绿宝石戒指。
+le saphir	Il lui a offert un saphir.		他送给她一颗蓝宝石。
+le jade	Cette coupe est en jade.		这个杯子是玉石做的。
+la boîte à bijoux	La boîte à bijoux était vide.		首饰盒是空的。
+turquoise	Elle porte une robe turquoise.		她穿着青绿色的裙子。
+beige	Le mur est beige.		墙是米色的。
+bleu marine	Son costume est bleu marine.		他的西装是深蓝色的。
+mauve	La chambre est mauve.		房间是淡紫色的。
+la rayure	J'aime la rayure blanche.		我喜欢白色的条纹。
+à carreaux	C'est une nappe à carreaux.		这块桌布是格子的。
+à pois	Il porte une cravate à pois.		他系着圆点领带。
+délavé	Le poster est délavé.		海报褪色了。
+le général	Son grand-père était un général.		他爷爷是将军。
+le missile	Ils ont tiré un missile.		他们发射了导弹。
+le char d'assaut	Le musée a un vieux char d'assaut.		博物馆里有一辆老坦克。
+la balle de fusil	Le médecin a retiré la balle de fusil.		医生取出了子弹。
+le canon	Il y a un vieux canon au château.		城堡里有一门旧大炮。
+l'armure	L'armure est très lourde.		盔甲非常重。
+la lance	La lance est pointue.		长矛很尖。
+l'arc	L'arc est en bois.		弓箭是用木头做的。
+la flèche	La flèche a touché la cible.		箭头射中了靶子。
+la marine	La marine a envoyé deux navires.		海军派了两艘船。
+l'armée de l'air	L'armée de l'air a aidé les secours.		空军帮助了救援。
+le parachute	Il a sauté en parachute.		他背着降落伞跳了下去。
+le fusil	Le fusil est chargé.		步枪上了子弹。
+la patrouille	La patrouille a trouvé l'enfant.		巡逻时找到了孩子。
+l'ancien combattant	Papi est un ancien combattant.		爷爷是老兵。
+le civil	C'est un civil, pas un soldat.		他是平民，不是士兵。
+l'embuscade	C'était une embuscade !		那是埋伏！
+battre en retraite	L'armée ne peut pas battre en retraite maintenant.		军队现在不能撤退。
+le service militaire	Le service militaire est fini.		兵役制度结束了。
+l'avion de chasse	L'avion de chasse est très bruyant.		战斗机的声音很大。
+le navire de guerre	Le navire de guerre a coulé.		军舰沉没了。
+le camarade	C'est un vieux camarade.		他是我的老战友。
+le sorcier	Le sorcier a ouvert la porte.		巫师打开了门。
+la baguette magique	Je n'ai pas de baguette magique.		我没有魔杖。
+la potion	La potion est verte.		魔药是绿色的。
+le zombie	Je suis un vrai zombie aujourd'hui.		我今天像个僵尸。
+le loup-garou	Il s'est déguisé en loup-garou.		他扮成了狼人。
+la licorne	Ma fille adore la licorne.		女儿喜欢独角兽。
+le phénix	Le phénix est un oiseau mythique.		凤凰是神话里的鸟。
+le labyrinthe	Ce marché est un labyrinthe.		这个市场像迷宫。
+l'immortalité	L'immortalité peut être une malédiction.		长生不老也可能是诅咒。
+la prophétie	Il ne croyait pas à la prophétie.		他不相信那个预言。
+les enfers	Un chien garde les enfers.		一条狗守着阴间。
+la réincarnation	Le film parle de réincarnation.		这部电影讲的是转世。
+l'elfe	L'elfe vit dans la forêt.		精灵住在森林里。
+la maison hantée	Il y a une maison hantée au parc.		游乐园里有鬼屋。
+la machine à remonter le temps	La machine à remonter le temps l'emmène au passé.		他乘时光机回到了过去。
+l'univers parallèle	Je suis riche dans un univers parallèle.		平行宇宙的我是富人。
+l'esprit protecteur	Ils prient l'esprit protecteur.		他们向守护神祈祷。
+la chasse aux sorcières	Beaucoup sont mortes dans la chasse aux sorcières.		很多人死于猎巫。
+le jazz	On joue du jazz dans ce bar.		这家酒吧演奏爵士乐。
+le hip-hop	Elle danse sur du hip-hop.		她跟着嘻哈音乐跳舞。
+la musique classique	La musique classique n'est pas ennuyeuse.		古典音乐不无聊。
+l'opéra	L'opéra dure trois heures.		这部歌剧长三个小时。
+la chanson traditionnelle	C'est une vieille chanson traditionnelle.		这是一首古老的民歌。
+l'hymne national	Tout le monde se lève pour l'hymne national.		奏国歌时大家都站起来。
+le duo	Le duo était magnifique.		二重唱很美。
+le bis	Elle a chanté une chanson en bis.		她返场时唱了一首歌。
+la harpe	Elle joue de la harpe.		她弹竖琴。
+le saxophone	J'ai acheté un saxophone.		我买了新萨克斯。
+l'accordéon	L'accordéon est lourd.		手风琴很重。
+l'harmonica	Tu joues de l'harmonica ?		你会吹口琴吗？
+la flûte à bec	La flûte à bec est facile.		竖笛很容易。
+l'orgue	Il joue de l'orgue.		他是管风琴演奏者。
+l'accord musical	Il joue un accord musical.		他弹了一个和弦。
+l'octave	Une octave compte huit notes.		一个八度有八个音。
+la liste de lecture	J'adore cette liste de lecture.		这个播放列表真好。
+la salle de concert	Une nouvelle salle de concert a ouvert.		新音乐厅开放了。
+le ballet	On est allés voir un ballet.		我们去看了芭蕾舞。
+le tango	Ils ont dansé un tango.		他们跳了探戈。
+la valse	La valse a trois temps.		华尔兹是三拍子。
+la chorégraphie	La chorégraphie est superbe.		编舞真棒。
+la science-fiction	Ce n'est pas de la science-fiction.		这不是科幻小说。
+le dessin animé	C'est mon dessin animé préféré.		这是我最喜欢的动画片。
+la comédie romantique	Encore une comédie romantique !		又是爱情喜剧！
+le thriller	Il écrit un thriller par an.		他每年写一部惊悚片。
+le western	C'est un western classique.		这是经典的西部片。
+le retournement de situation	Quel retournement de situation !		好一个剧情反转！
+la fin heureuse	L'histoire n'a pas de fin heureuse.		这个故事不是大团圆。
+le feuilleton	Ma vie est un vrai feuilleton.		我的生活像肥皂剧。
+l'émission de variétés	Cette émission de variétés est drôle.		这个综艺节目很搞笑。
+le jeu télévisé	Je veux participer à un jeu télévisé.		我想参加问答节目。
+l'épisode	J'ai raté le dernier épisode.		我错过了最后一集。
+le doublage	Je préfère les sous-titres au doublage.		比起配音，我更喜欢字幕。
+le comédien de doublage	Il veut être comédien de doublage.		他想当配音演员。
+le figurant	Le figurant ne parle pas.		群众演员不说话。
+le cascadeur	Le cascadeur a un métier dangereux.		替身演员的工作很危险。
+l'avant-première	J'ai des billets pour l'avant-première.		我拿到了首映式的票。
+le tapis rouge	Le tapis rouge est prêt.		红毯准备好了。
+la coupure pub	La coupure pub est trop longue.		广告时间太长了。
+balayer	Qui va balayer la cuisine ?		谁来扫地打扫厨房？
+essuyer	Je dois essuyer mes lunettes.		我要把眼镜擦干净。
+rincer	N'oublie pas de rincer tes cheveux.		头发要冲洗干净。
+faire tremper	Je vais faire tremper la chemise.		我要把衬衫浸泡一下。
+cirer	Il faut cirer le parquet.		要把地板擦亮。
+brancher	J'ai oublié de brancher la lampe.		我忘了给灯插上电源。
+débrancher	Il faut débrancher la télé la nuit.		晚上要把电视拔掉插头。
+éteindre	Il faut éteindre les téléphones.		手机必须关掉。
+baisser le son	Il faut baisser le son de la télé.		请把电视声音调低。
+mettre en ordre	On va mettre en ordre le bureau.		我们要把办公室整理好。
+déballer	Les enfants veulent déballer les cadeaux.		孩子们想拆开礼物。
+boutonner	Il sait boutonner sa chemise.		他会自己扣上扣子。
+essorer	Tu peux essorer le chiffon ?		你能把抹布拧干吗？
+déborder	La rivière peut déborder.		河水可能会溢出来。
+renverser	Les enfants peuvent souvent renverser l'eau.		孩子们常把水弄洒。
+serrer	Je dois serrer ma ceinture.		我得把腰带拧紧一点。
+desserrer	Il faut desserrer la vis.		把螺丝松开。
+aiguiser	Un chef doit aiguiser ses couteaux.		厨师要会把刀磨快。
+peser	On doit peser les valises.		行李需要称重。
+remplir à nouveau	Je peux remplir à nouveau votre verre ?		要给您加满吗？
+aérer	Il faut aérer la cuisine.		厨房要开窗通风。
+sortir les poubelles	J'ai oublié de sortir les poubelles.		我忘了倒垃圾。
+cligner des yeux	La lumière me fait cligner des yeux.		光太强，我一直眨眼。
+faire un clin d'œil	Je l'ai vu faire un clin d'œil.		我看见他使眼色。
+froncer les sourcils	Pourquoi toujours froncer les sourcils ?		你为什么总是皱眉？
+hausser les épaules	Il ne faut pas hausser les épaules.		别耸肩。
+frissonner	Le chien mouillé s'est mis à frissonner.		淋湿的狗开始发抖。
+rougir	Je l'ai vue rougir.		我看见她脸红。
+s'évanouir	Il peut s'évanouir à la vue du sang.		他看到血就会昏倒。
+dévisager	C'est impoli de dévisager les gens.		盯着看别人很不礼貌。
+jeter un coup d'œil	Je veux juste jeter un coup d'œil.		我只想瞥一眼。
+épier	Il voulait épier.		他想偷看。
+boiter	Sa blessure le fait boiter.		他受了伤，瘸着走。
+s'accroupir	Mon grand-père ne peut pas s'accroupir.		爷爷不能蹲下。
+se blottir	Elle veut se blottir sur le canapé.		她想在沙发上依偎着。
+gifler	Il ne faut jamais gifler un enfant.		绝不能对孩子打耳光。
+donner un coup de poing	Interdit de donner un coup de poing !		不许挥拳打人。
+piquer du doigt	Arrête de me piquer du doigt !		不要戳我！
+cracher	Vous pouvez cracher ici.		您可以在这里吐口水。
+plisser les yeux	Je dois plisser les yeux pour lire.		我要眯着眼才看得清。
+l'un l'autre	Ils se connaissent bien l'un l'autre.		他们互相很了解。
+soi-même	Il faut croire en soi-même.		要亲自去相信自己。
+quiconque	Quiconque entre doit payer.		无论谁都要付钱。
+n'importe quoi	Il mange n'importe quoi.		他无论什么都吃。
+n'importe où	Avec toi, j'irai n'importe où.		无论哪里我都跟你去。
+tout le monde	Tout le monde l'aime.		大家都喜欢他。
+quelqu'un	Quelqu'un a pris mon parapluie.		有人拿走了我的伞。
+rien	Il n'a rien dit.		他什么也没说。
+tous les deux	Vous avez raison tous les deux.		两个都对。
+l'un des deux	L'un des deux suffit.		其中一个就行。
+plusieurs	J'ai plusieurs amis là-bas.		我在那儿有好几个朋友。
+deux ou trois	Il faut deux ou trois œufs.		需要两三个鸡蛋。
+des dizaines de	J'ai des dizaines de livres.		我有几十本书。
+largement assez	Il y a largement assez à manger.		有足够多的食物。
+le premier des deux	Le premier des deux est moins cher.		前者更便宜。
+ce dernier	Je choisis ce dernier.		我选后者。
+un certain	Il faut un certain courage.		需要某个程度的勇气。
+l'un après l'autre	Les problèmes arrivent l'un après l'autre.		问题一个接一个地出现。
+autrui	Il pense toujours à autrui.		他总是为别人着想。
+apparemment	Apparemment, le magasin est fermé.		听说那家店关门了。
+espérons-le	Il va bien, espérons-le.		但愿他平安。
+sans doute	Le train a sans doute du retard.		火车想必晚点了。
+à peu près	Ça prend à peu près deux heures.		大致需要两个小时。
+simplement	C'est simplement une rumeur.		那仅仅是谣言。
+constamment	Le téléphone sonne constamment.		电话不断地响。
+de temps à autre	Je le vois de temps à autre.		我偶尔见到他。
+simultanément	Les deux trains sont partis simultanément.		两列火车同时开走了。
+respectivement	A et B coûtent respectivement dix et vingt euros.		A和B分别是十欧元和二十欧元。
+pareillement	Je pense pareillement.		我同样地认为。
+à fond	La police a tout examiné à fond.		警察彻底地调查了。
+doucement	Elle porte le bébé doucement.		她轻轻地抱着宝宝。
+fermement	J'y crois fermement.		我坚决地相信这一点。
+brièvement	On a parlé brièvement.		我们简要地谈了谈。
+automatiquement	Ça s'enregistre automatiquement.		文件会自动保存。
+par cœur	Elle sait le numéro par cœur.		我把号码背下来了。
+au hasard	Les noms sont tirés au hasard.		名字是随机抽的。
+étape par étape	On avance étape par étape.		我们一步一步来。
+face à face	Ils sont assis face à face.		他们面对面坐着。
+côte à côte	Ils sont côte à côte.		两个人并排着。
+de long en large	Le bateau va de long en large.		船来来回回地开。
+dorénavant	Dorénavant, sois prudent.		从今以后要小心。
+jusqu'ici	Jusqu'ici, trois personnes sont venues.		到目前为止来了三个人。
+au mieux	Il sera troisième, au mieux.		他最多也就第三名。
+en moyenne	En moyenne, les femmes vivent plus longtemps.		女性平均寿命更长。
+ouvertement	On en a parlé ouvertement.		我们公开地谈了谈。
+la noisette	L'écureuil cache une noisette.		松鼠把榛子藏起来了。
+la châtaigne	J'ai ramassé une châtaigne en forêt.		我们在树林里捡栗子。
+la noix de cajou	La noix de cajou vient du Brésil.		腰果来自巴西。
+la pistache	Cette pistache ne s'ouvre pas.		这颗开心果打不开。
+le raisin sec	Un raisin sec est un raisin séché.		葡萄干是晒干的葡萄。
+l'abricot	J'ai mangé un abricot.		我吃了一个杏子。
+la framboise	Cette framboise est acide.		这颗树莓很酸。
+le pamplemousse	Le pamplemousse est amer.		葡萄柚有点苦。
+le citron vert	Le citron vert est vert.		青柠是绿色的。
+la grenade	J'ai acheté une grenade mûre.		我买了一个熟石榴。
+le kaki	J'ai mangé un kaki.		我吃了一个柿子。
+la papaye	J'aime la papaye.		我喜欢木瓜。
+la datte	Prends une datte avec le café.		我喝咖啡时吃椰枣。
+la canneberge	Je bois du jus de canneberge.		我喝蔓越莓汁。
+la courgette	On a grillé une courgette.		我们烤了西葫芦。
+l'asperge	Il reste une asperge dans le plat.		盘子里还有芦笋。
+le céleri	Mets du céleri dans la soupe.		汤里放点芹菜。
+le poireau	Le poireau est cuit.		大葱熟了。
+le navet	Le lapin mange un navet.		兔子吃了萝卜。
+la betterave	J'ai fait une salade de betterave.		我做了甜菜沙拉。
+les germes de soja	Les germes de soja sont bon marché.		豆芽又便宜又好吃。
+le pois chiche	Le pois chiche est rond.		鹰嘴豆是圆的。
+le petit pois	Un petit pois est tombé.		一颗豌豆掉了。
+le soja	Le soja vient d'Asie.		大豆来自亚洲。
+la racine de lotus	On a frit la racine de lotus.		把莲藕炸着吃。
+le piment	Sans piment, s'il vous plaît.		请不要放辣椒。
+le poivron	Le poivron rouge est plus doux.		红青椒更甜。
+la moule	Lave bien chaque moule.		把每个贻贝都洗干净。
+l'anchois	Il y a un anchois sur la pizza.		披萨上有鳀鱼。
+le cabillaud	Aujourd'hui, on mange du cabillaud.		今天吃鳕鱼。
+l'anguille	L'anguille coûte cher.		鳗鱼很贵。
+la sardine	La sardine est un petit poisson.		沙丁鱼是小鱼。
+le hareng	Il a pêché un hareng.		他钓到了一条鲱鱼。
+la coquille Saint-Jacques	La coquille Saint-Jacques est tendre.		扇贝很嫩。
+le bacon	Fais griller le bacon.		把培根煎得脆脆的。
+la dinde rôtie	La dinde rôtie est sèche.		火鸡肉有点干。
+la viande maigre	La viande maigre a peu de graisse.		瘦肉脂肪少。
+la viande séchée	La viande séchée se garde longtemps.		牛肉干可以放很久。
+le paprika	Le paprika donne une couleur rouge.		红椒粉让菜变红。
+le safran	Le riz est jaune à cause du safran.		米饭因为藏红花变黄了。
+le romarin	Le romarin sent bon.		迷迭香很香。
+le thym	Le thym pousse au jardin.		花园里长着百里香。
+le clou de girofle	Mets un clou de girofle dans le vin chaud.		热红酒里放丁香。
+le beurre de cacahuète	Il n'y a plus de beurre de cacahuète.		花生酱吃完了。
+le sirop d'érable	Le sirop d'érable vient du Canada.		枫糖浆来自加拿大。
+la purée de pommes de terre	Bébé aime la purée de pommes de terre.		宝宝喜欢土豆泥。
+les céréales	Verse du lait sur les céréales.		往麦片里倒牛奶。
+le fruit sec	Le fruit sec est sucré.		果干很甜。
+la gelée	La gelée est encore molle.		果冻还很软。
+les chips	Les chips sont salées.		薯片很咸。
+le pop-corn	Le pop-corn sent bon.		爆米花真香。
+la crème aigre	La crème aigre est périmée.		酸奶油坏了。
+le wasabi	Pas trop de wasabi, s'il vous plaît.		请少放点芥末。
+le plat à emporter	Le plat à emporter est prêt.		外卖好了。
+le menu du jour	Le menu du jour comprend une boisson.		套餐包括饮料。
+végétalien	Ce gâteau est-il végétalien ?		这个蛋糕是纯素食者能吃的吗？
+l'arrière-goût	Ce vin laisse un bon arrière-goût.		这种酒回味很好。
+la texture	La texture ressemble à la viande.		口感像肉一样。
+la portion	Une portion de frites, s'il vous plaît.		请给我一人份。
+la bière pression	La bière pression est meilleure.		扎啤更好喝。
+l'eau gazeuse	Je n'aime pas l'eau gazeuse.		我不喜欢气泡水。
+la gueule de bois	L'eau aide contre la gueule de bois.		宿醉时要多喝水。
+ivre	Ne conduisez jamais en étant ivre.		喝醉了不要开车。
+la livraison de repas	La livraison de repas est populaire ici.		这里很流行送餐。
+le tire-bouchon	Il faut un tire-bouchon pour ce vin.		没有开瓶钻打不开酒。
+l'ouvre-boîte	Tu as un ouvre-boîte ?		有开罐器吗？
+le bavoir	Le bavoir est sale.		围嘴脏了。
+le parti au pouvoir	Le parti au pouvoir soutient la loi.		执政党支持这项法律。
+la coalition	La coalition s'est effondrée.		联合政府垮台了。
+le véto	Cinq pays ont un droit de véto.		五个国家有否决权。
+le référendum	On connaît le résultat du référendum.		全民公投的结果出来了。
+le bulletin de vote	Chaque bulletin de vote a été compté.		每张选票都数了。
+le gouverneur	Le gouverneur a visité la région.		州长访问了那个地区。
+le député	C'est le député.		那个人是议员。
+le cabinet ministériel	C'est la plus jeune du cabinet ministériel.		她是内阁里最年轻的。
+la destitution	Le peuple demandait sa destitution.		人们要求弹劾他。
+le coup d'État	Le coup d'État a échoué.		政变失败了。
+l'idéologie	Je refuse toute idéologie.		我拒绝任何意识形态。
+le capitalisme	Le capitalisme repose sur la concurrence.		资本主义以竞争为基础。
+le socialisme	On étudie l'histoire du socialisme.		我在学社会主义的历史。
+le patriotisme	Cette chanson est pleine de patriotisme.		这首歌充满爱国心。
+le féminisme	J'ai lu un livre sur le féminisme.		我读了一本关于女权主义的书。
+le porte-parole	Le porte-parole n'a rien dit.		发言人什么也没说。
+la délégation	La délégation compte dix personnes.		代表团有十个人。
+l'investiture	Des milliers de gens sont venus à l'investiture.		几千人参加了就职典礼。
+la majorité absolue	Aucun parti n'a la majorité absolue.		没有一个党拥有过半数。
+le lobbyiste	Le lobbyiste a rencontré un politicien.		说客会见了政治家。
+lancer	On veut lancer le produit au printemps.		计划春天推出。
+se développer	Il est risqué de se développer trop vite.		扩展太快有风险。
+fusionner	Les entreprises vont bientôt fusionner.		两家公司很快要合并。
+recruter	Il est difficile de recruter du personnel.		招聘员工很难。
+réduire les effectifs	On ne veut pas réduire les effectifs.		我们不想裁员。
+déléguer	Tu dois déléguer davantage.		你应该多委派任务。
+superviser	Je dois superviser vingt personnes.		我要监督二十个人。
+coordonner	Tu peux coordonner le planning ?		你能协调一下日程吗？
+mettre en œuvre	Ce plan est difficile à mettre en œuvre.		这个计划很难实施。
+faire un brainstorming	On s'est réunis pour faire un brainstorming.		他们聚在一起头脑风暴。
+sponsoriser	Voulez-vous sponsoriser le concert ?		您愿意赞助音乐会吗？
+faire faillite	Beaucoup de magasins vont faire faillite.		很多商店会破产。
+réduire les coûts	Comment peut-on réduire les coûts ?		怎样才能削减成本？
+donner la priorité	Je veux donner la priorité à ma famille.		我想排优先顺序，家人第一。
+reprogrammer	Je dois reprogrammer mon rendez-vous.		我的预约得改期。
+optimiser	Elle veut optimiser le site.		她想优化网站。
+le seuil de rentabilité	Quel est le seuil de rentabilité ?		盈亏平衡点在哪里？
+l'ordre du jour	J'ai envoyé l'ordre du jour.		我把议程发到邮箱了。
+la conclusion de l'affaire	La conclusion de l'affaire a pris un mois.		花了一个月才成交。
+le cambrioleur	La police ignore où est le cambrioleur.		警察不知道入室小偷在哪儿。
+le meurtrier	Qui est le meurtrier ?		谁是杀人犯？
+l'incendie criminel	C'était un incendie criminel.		那场火是有人纵火。
+le chantage	Il a été arrêté pour chantage.		他因敲诈被捕。
+la falsification	Ce tableau est une falsification.		这幅画是伪造的。
+la fausse monnaie	Il a payé avec de la fausse monnaie.		他用假钞付了钱。
+le gangster	Il joue un gangster dans le film.		他在电影里演黑帮分子。
+le trafiquant de drogue	Le trafiquant de drogue s'est enfui.		毒贩逃走了。
+la prison à vie	La prison à vie, c'est trop dur.		无期徒刑太重了。
+le sursis	Le sursis dure deux ans.		缓刑两年。
+le mandat de perquisition	Il faut un mandat de perquisition.		需要搜查令。
+l'interrogatoire	Il a avoué pendant l'interrogatoire.		他在审讯中招认了。
+le tueur en série	Le tueur en série a été arrêté.		连环杀手终于落网。
+l'agression	Il est accusé d'agression.		他涉嫌殴打他人。
+le vandalisme	C'est du vandalisme, pas de l'art.		这不是艺术，是故意毁物。
+le blanchiment d'argent	Le blanchiment d'argent est difficile à prouver.		洗钱很难证明。
+le délit de fuite	Le délit de fuite est un crime.		肇事逃逸是犯罪。
+le contrebandier	Le contrebandier se cachait sur un bateau.		走私犯藏在船上。
+l'homme recherché	On a trouvé l'homme recherché dans un hôtel.		通缉犯在酒店里被找到了。
+spirituel	C'est un humour spirituel.		这是个机智的笑话。
+distrait	Je suis distrait ces temps-ci.		我最近很健忘。
+difficile à contenter	Ce client est difficile à contenter.		这位客人很挑剔。
+crédule	Ne sois pas si crédule.		别那么容易上当。
+taciturne	Mon père est plutôt taciturne.		爸爸沉默寡言。
+facile à vivre	Elle est facile à vivre.		她很随和。
+prévenant	C'est un voisin prévenant.		他是个体贴的邻居。
+impitoyable	Le dictateur était impitoyable.		独裁者十分无情。
+imprudent	Ne sois pas si imprudent.		别太鲁莽。
+spontané	Il est très spontané.		他很随性。
+ponctuel	Soyez ponctuel, s'il vous plaît.		请务必守时。
+excentrique	Elle a un style excentrique.		她的风格很古怪。
+indécis	Il est encore indécis.		他还是优柔寡断。
+ouvert d'esprit	Essaie d'être ouvert d'esprit.		要思想开放一点。
+borné	Il est vraiment borné.		他很小心眼。
+rebelle	C'était un élève rebelle.		他曾是个叛逆的学生。
+obéissant	C'était un enfant obéissant.		他是个听话的孩子。
+prétentieux	Quel homme prétentieux !		真是个自大的人！
+avare	Ne sois pas avare avec le pourboire.		给小费别小气。
+plein de vie	C'est un quartier plein de vie.		这是个热闹活泼的街区。

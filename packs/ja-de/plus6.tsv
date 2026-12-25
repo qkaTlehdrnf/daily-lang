@@ -1,0 +1,645 @@
+# B2+ ⑥ · ドイツ語 (ja) — scripts/build-pairs.mjs 가 packs/ko-de/plus6.tsv + trans/de/ja/plus6.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 程度と状態の形容詞 1 🔎
+unbedeutend	/ˈʊnbəˌdɔɪ̯tn̩t/	ささいな	Das Problem ist unbedeutend.		ささいな問題です。
+entscheidend	/ɛnˈtʃaɪ̯dn̩t/	決定的な	Dieser Moment ist entscheidend.		決定的な瞬間です。
+unvermeidlich	/ˈʊnfɛʁˌmaɪ̯tlɪç/	避けられない	Der Wandel ist unvermeidlich.		変化は避けられないものです。
+plausibel	/plaʊ̯ˈziːbl̩/	もっともらしい	Die Erklärung klingt plausibel.		もっともらしい説明ですね。
+mehrdeutig	/ˈmeːɐ̯dɔɪ̯tɪç/	あいまいな	Seine Nachricht ist mehrdeutig.		あいまいなメッセージです。
+gegenseitig	/ˈɡeːɡn̩ˌzaɪ̯tɪç/	相互の	Der Respekt ist gegenseitig.		相互の尊敬があります。
+obligatorisch	/obliɡaˈtoːʁɪʃ/	義務的な	Ein Helm ist obligatorisch.		ヘルメットは義務的なものです。
+abgelegen	/ˈapɡəˌleːɡn̩/	人里離れた	Das Dorf ist abgelegen.		ここは人里離れた村です。
+knapp	/knap/	乏しい	Hier ist das Wasser knapp.		水が乏しい国です。
+reichhaltig	/ˈʁaɪ̯çhaltɪç/	豊かな	Das Angebot an Wasser ist hier reichhaltig.		水が豊かな所です。
+riesengroß	/ˈʁiːzənˌɡʁoːs/	広大な	Die Wüste ist riesengroß.		広大な砂漠です。
+robust	/ʁoˈbʊst/	丈夫な	Das Möbel ist robust.		丈夫な家具です。
+## 程度と状態の形容詞 2 🔎
+beengt	/bəˈɛŋt/	窮屈な	Im Büro ist es beengt.		窮屈な事務所です。
+gemütlich	/ɡəˈmyːtlɪç/	居心地のいい	Das Zimmer ist gemütlich.		居心地のいい部屋です。
+schäbig	/ˈʃɛːbɪç/	ぼろぼろの	Das Hotel war schäbig.		ぼろぼろのホテルでした。
+luxuriös	/lʊksuˈʁi̯øːs/	豪華な	Das Hotel ist luxuriös.		豪華なホテルです。
+abscheulich	/ˈapˌʃɔɪ̯lɪç/	醜い	Das Gebäude ist abscheulich.		醜い建物です。
+peinlich	/ˈpaɪ̯nlɪç/	気まずい	Die Stille war peinlich.		気まずい沈黙でした。
+feierlich	/ˈfaɪ̯ɐlɪç/	厳かな	Die Zeremonie war feierlich.		厳かな式でした。
+heilig	/ˈhaɪ̯lɪç/	神聖な	Dieser Ort ist heilig.		ここは神聖な場所です。
+altmodisch	/ˈaltˌmoːdɪʃ/	時代遅れの	Seine Methode ist altmodisch.		時代遅れの方法です。
+tropisch	/ˈtʁoːpɪʃ/	熱帯の	Das Klima ist tropisch.		熱帯の気候です。
+inländisch	/ˈɪnˌlɛndɪʃ/	国内の	Der Flug ist inländisch.		国内の便です。
+weltweit	/ˈvɛltvaɪ̯t/	世界的な	Dieses Problem gibt es weltweit.		世界的な問題です。
+## 重要な動詞 1 🔧
+erwerben	/ɛɐ̯ˈvɛʁbn̩/	習得する	Ich will neue Fähigkeiten erwerben.		新しい技術を習得するつもりです。
+besitzen	/bəˈzɪtsn̩/	所有する	Er will eine Insel besitzen.		島を所有するのが夢です。
+auftauchen	/ˈaʊ̯fˌtaʊ̯xn̩/	浮かび上がる	Neue Probleme können auftauchen.		問題が浮かび上がることもあります。
+durchmachen	/ˈdʊʁçˌmaxn̩/	経る	Er muss eine Operation durchmachen.		彼は手術を経る必要があります。
+vernachlässigen	/fɛɐ̯ˈnaxlɛsɪɡn̩/	おろそかにする	Du darfst deine Gesundheit nicht vernachlässigen.		健康をおろそかにするな。
+im Stich lassen	/ɪm ʃtɪç ˈlasn̩/	見捨てる	Man darf einen Hund nicht im Stich lassen.		犬を見捨てるべきではありません。
+inspirieren	/ɪnspiˈʁiːʁən/	刺激を与える	Ein Lehrer sollte Schüler inspirieren.		先生は生徒に刺激を与えるべきです。
+ähneln	/ˈɛːnəln/	似る	Vater und Sohn ähneln sich.		彼は父に似るようになりました。
+sich verlassen	/zɪç fɛɐ̯ˈlasn̩/	頼る	Auf Leute kann man sich verlassen.		人に頼ることができます。
+darauf bestehen	/daˈʁaʊ̯f bəˈʃteːən/	言い張る	Man muss nicht darauf bestehen.		言い張る必要はありません。
+verbieten	/fɛɐ̯ˈbiːtn̩/	禁じる	Man kann Handys nicht verbieten.		携帯を禁じることはできません。
+## 重要な動詞 2 🔧
+ausschließen	/ˈaʊ̯sˌʃliːsn̩/	除外する	Wir können das nicht ausschließen.		可能性を除外することはできません。
+beseitigen	/bəˈzaɪ̯tɪɡn̩/	取り除く	Man kann nicht alle Fehler beseitigen.		間違いを全部取り除くのは難しいです。
+überschreiten	/yːbɐˈʃʁaɪ̯tn̩/	上回る	Man darf das Tempolimit nicht überschreiten.		制限を上回るのはだめです。
+überwinden	/yːbɐˈvɪndn̩/	克服する	Du musst deine Angst überwinden.		恐怖を克服する必要があります。
+konfrontieren	/kɔnfʁɔnˈtiːʁən/	直面する	Man muss sich mit dem Problem konfrontieren.		問題に直面する必要があります。
+verheimlichen	/fɛɐ̯ˈhaɪ̯mlɪçn̩/	隠し通す	Man kann die Wahrheit nicht verheimlichen.		真実を隠し通すことはできません。
+enthüllen	/ɛntˈhʏlən/	明かす	Willst du das Geheimnis enthüllen?		秘密を明かす時が来ました。
+klarstellen	/ˈklaʁʃtɛlən/	明確にする	Ich möchte eine Sache klarstellen.		一つ明確にするべきことがあります。
+einordnen	/ˈaɪ̯nˌʔɔʁdnən/	分類する	Man kann Bücher nach Themen einordnen.		本をテーマで分類することができます。
+gedenken	/ɡəˈdɛŋkn̩/	記念する	Wir gedenken heute des Sieges.		今日勝利を記念する予定です。
+## 家族と親戚 1 👨‍👩‍👧
+das Enkelkind	/ˈɛŋkl̩ˌkɪnt/	孫	Unser erstes Enkelkind ist da.		初めての孫が生まれました。
+der Schwiegervater	/ˈʃviːɡɛʁˌfaːtɐ/	義理の父	Mein Schwiegervater angelt gern.		義理の父は釣りが好きです。
+der Schwiegersohn	/ˈʃviːɡɐˌzoːn/	婿	Unser Schwiegersohn ist Arzt.		うちの婿は医者です。
+der Schwager	/ˈʃvaːɡɐ/	義理の兄	Mein Schwager hat mir sein Auto geliehen.		義理の兄が車を貸してくれました。
+der Verlobte	/fɛɐ̯ˈloːptə/	婚約者	Das ist der Verlobte.		こちらは婚約者です。
+die Stiefmutter	/ˈʃtiːfmʊtɐ/	継母	Meine Stiefmutter ist nett.		継母は優しいです。
+die Patin	/ˈpaːtɪn/	代母	Meine Tante ist meine Patin.		おばが私の代母です。
+der Nachkomme	/ˈnaːxˌkɔmə/	子孫	Er ist ein Nachkomme des Königs.		彼は王の子孫です。
+## 家族と親戚 2 👨‍👩‍👧
+der Ehepartner	/ˈeːeːpaʁtnɐ/	配偶者	Bitte schreiben Sie, wie der Ehepartner heißt.		配偶者の名前を書いてください。
+der Junggeselle	/ˈjʊŋɡəˌzɛlə/	独身男性	Er ist noch Junggeselle.		彼はまだ独身男性です。
+der Witwer	/ˈvɪtvɐ/	やもめ	Er ist seit Jahren Witwer.		彼は何年もやもめです。
+die Drillinge	/ˈdʁɪlɪŋə/	三つ子	Sie bekamen Drillinge.		三つ子が生まれました。
+der Stammbaum	/ˈʃtambaʊ̯m/	家系図	Wir haben unseren Stammbaum gezeichnet.		家系図を作りました。
+der Urgroßvater	/ˈʊʁɡʁoːsˌfaːtɐ/	曽祖父	Mein Urgroßvater war Fischer.		曽祖父は漁師でした。
+der Haushalt	/ˈhaʊ̯sˌhalt/	世帯	Es ist ein Haushalt mit fünf Personen.		五人の世帯です。
+der Ernährer	/ɛɐ̯ˈnɛːʁɐ/	稼ぎ手	In dieser Familie ist er der Ernährer.		彼が稼ぎ手です。
+## 赤ちゃんの世話 1 🍼
+der Schnuller	/ˈʃnʊlɐ/	おしゃぶり	Wo ist der Schnuller?		おしゃぶりはどこですか。
+die Wiege	/ˈviːɡə/	揺りかご	Das Baby schläft in der Wiege.		赤ちゃんが揺りかごで寝ています。
+der Babybrei	/ˈbeːbiˌbʁaɪ̯/	離乳食	Ich koche den Babybrei selbst.		離乳食を作ります。
+die Muttermilch	/ˈmʊtɐˌmɪlç/	母乳	Muttermilch ist gut für das Baby.		母乳は赤ちゃんにいいです。
+das Milchpulver	/ˈmɪlçpʊlvɐ/	粉ミルク	Wir brauchen Milchpulver.		粉ミルクが必要です。
+die Rassel	/ˈʁasl̩/	がらがら	Das Baby schüttelt die Rassel.		赤ちゃんががらがらを振ります。
+das Töpfchen	/ˈtœpfçn̩/	おまる	Sie sitzt auf dem Töpfchen.		子どもがおまるに座っています。
+## 赤ちゃんの世話 2 🍼
+der Milchzahn	/ˈmɪlçtsaːn/	乳歯	Mein Milchzahn ist raus!		乳歯が抜けました。
+die Geburtsurkunde	/ɡəˈbʊʁtzʊʁˌkʊndə/	出生証明書	Sie brauchen eine Geburtsurkunde.		出生証明書が必要です。
+der Mutterschutz	/ˈmʊtɐˌʃʊts/	産休	Sie ist im Mutterschutz.		彼女は産休中です。
+die Krippe	/ˈkʁɪpə/	保育園	Ich bringe meinen Sohn in die Krippe.		子どもを保育園に預けます。
+das Neugeborene	/ˈnɔɪ̯ɡəˌboːʁənə/	新生児	Das Neugeborene schläft viel.		新生児はよく寝ます。
+die Pflegeeltern	/ˈpfleːɡeːltɐn/	里親	Er lebt bei Pflegeeltern.		彼は里親と暮らしています。
+das Babyfon	/beːbiˈfoːn/	ベビーモニター	Ich höre das Baby im Babyfon.		ベビーモニターで赤ちゃんの声が聞こえます。
+## 建築の材料と部分 1 🧱
+das Gerüst	/ɡəˈʁʏst/	足場	Vor dem Haus steht ein Gerüst.		家の前に足場があります。
+das Scharnier	/ʃaʁˈniːɐ̯/	ちょうつがい	Das Scharnier quietscht.		ちょうつがいがきしみます。
+der Balken	/ˈbalkn̩/	梁	Ein Balken trägt das Dach.		梁が屋根を支えます。
+das Brett	/bʁɛt/	板	Säg das Brett durch.		板を切ってください。
+der Kies	/kiːs/	砂利	Wir gehen auf dem Kies.		砂利の道を歩きました。
+der Asphalt	/asˈfalt/	アスファルト	Der Asphalt ist im Sommer heiß.		夏のアスファルトは熱いです。
+der Granit	/ɡʁaˈnɪt/	御影石	Granit ist sehr hart.		御影石はとても硬いです。
+der Stacheldraht	/ˈʃtaxl̩ˌdʁaːt/	有刺鉄線	Vorsicht, Stacheldraht!		有刺鉄線に注意してください。
+das Geländer	/ɡəˈlɛndɐ/	手すり	Halten Sie sich am Geländer fest.		手すりにつかまってください。
+das Dachfenster	/ˈdaxfɛnstɐ/	天窓	Durchs Dachfenster sehe ich Sterne.		天窓から星が見えます。
+## 建築の材料と部分 2 🧱
+der Fensterladen	/ˈfɛnstɐˌlaːdn̩/	雨戸	Mach nachts den Fensterladen zu.		夜は雨戸を閉めます。
+die Dachrinne	/ˈdaxʁɪnə/	雨どい	Die Dachrinne ist verstopft.		雨どいが詰まりました。
+die Türklinke	/ˈtyːɐ̯ˌklɪŋkə/	取っ手	Die Türklinke ist abgefallen.		取っ手が取れました。
+die Schwelle	/ˈʃvɛlə/	敷居	Sie stand auf der Schwelle.		彼女は敷居の所に立っていました。
+der Abwasserkanal	/ˈapˌvasɐkaˌnaːl/	下水道	Mein Schlüssel fiel in den Abwasserkanal.		鍵が下水道に落ちました。
+das Parkett	/paʁˈkɛt/	フローリング	Das Parkett knarrt.		フローリングがきしみます。
+die Planierraupe	/ˈplaniːɐ̯ˌaʊ̯pə/	ブルドーザー	Die Planierraupe ebnet den Boden.		ブルドーザーが地面を平らにします。
+das Maßband	/ˈmaːsˌbant/	巻き尺	Miss es mit dem Maßband.		巻き尺で窓を測ります。
+der Lack	/lak/	ニス	Ich strich Lack auf den Tisch.		机にニスを塗りました。
+## 家の設備 1 🔌
+der Kronleuchter	/ˈkʁɔnlɔɪ̯çtɐ/	シャンデリア	Im Saal hängt ein großer Kronleuchter.		ホールに大きなシャンデリアがあります。
+der Heizofen	/ˈhaɪ̯tsoːfn̩/	ストーブ	Mach den Heizofen an.		ストーブをつけてください。
+der Heizkörper	/ˈhaɪ̯tskœʁpɐ/	放熱器	Der Heizkörper ist kalt.		放熱器が冷たいです。
+der Heizkessel	/ˈhaɪ̯tskɛsl̩/	ボイラー	Der Heizkessel muss repariert werden.		ボイラーを直す必要があります。
+der Luftreiniger	/ˈlʊfˌtʁaɪ̯nɪɡɐ/	空気清浄機	Im Frühling läuft der Luftreiniger.		空気清浄機をつけます。
+der Luftbefeuchter	/ˈlʊftbəˌfɔɪ̯çtɐ/	加湿器	Im Winter brauchen wir einen Luftbefeuchter.		冬は加湿器が必要です。
+der Boiler	/ˈbɔɪ̯lɐ/	給湯器	Der Boiler funktioniert nicht.		給湯器が動きません。
+## 家の設備 2 🔌
+der Lichtschalter	/ˈlɪçtʃaltɐ/	照明スイッチ	Der Lichtschalter ist neben der Tür.		照明スイッチはドアの横です。
+die Jalousie	/ʒaluˈziː/	ブラインド	Lass bitte die Jalousie herunter.		ブラインドを下ろしてください。
+der Duschkopf	/ˈduːʃkɔpf/	シャワーヘッド	Ich habe den Duschkopf gewechselt.		シャワーヘッドを替えました。
+das elektronische Schloss	/elɛkˈtʁoːnɪʃə ʃlɔs/	電子錠	Mein Code ist weg: Da ist das elektronische Schloss.		ここに電子錠があります。
+die Fußmatte	/ˈfuːsˌmatə/	玄関マット	Tritt dir die Füße an der Fußmatte ab.		玄関マットで足をふいてください。
+der Wäscheständer	/ˈvɛʃɛˌʃtɛndɐ/	物干し台	Häng es auf den Wäscheständer.		物干し台に洗濯物を干します。
+## 衛生と化粧 1 🪥
+der Elektrorasierer	/eˈlɛktʁoʁaˌziːʁɐ/	電気かみそり	Ich benutze einen Elektrorasierer.		電気かみそりを使います。
+das Wattestäbchen	/ˈvatɛˌʃtɛːbçn̩/	綿棒	Kein Wattestäbchen ins Ohr stecken!		綿棒を耳に入れないでください。
+die Zahnseide	/ˈtsaːnzaɪ̯də/	デンタルフロス	Benutzen Sie täglich Zahnseide.		毎日デンタルフロスを使ってください。
+das Mundwasser	/ˈmʊndvasɐ/	うがい薬	Ich spüle mit Mundwasser.		うがい薬で口をすすぎます。
+die Pinzette	/pɪnˈtsɛtə/	毛抜き	Zieh den Splitter mit der Pinzette raus.		毛抜きでとげを抜きます。
+das Deo	/ˈdeːo/	制汗剤	Ich benutze jeden Tag Deo.		毎日制汗剤を使います。
+die Haarspülung	/ˈhaːɐ̯spyːlʊŋ/	リンス	Die Haarspülung macht das Haar weich.		リンスをすると髪が柔らかいです。
+das Desinfektionsgel	/ˈdeːzɪnfɛktsi̯ˌoːnsɡl̩/	手の消毒液	Am Eingang steht Desinfektionsgel.		入口に手の消毒液があります。
+das Feuchttuch	/ˈfɔɪ̯çtʊx/	ウェットティッシュ	Gib mir ein Feuchttuch.		ウェットティッシュを一枚ください。
+die Damenbinde	/ˈdamənˌbɪndə/	生理用ナプキン	Ich brauche eine Damenbinde.		生理用ナプキンを買います。
+## 衛生と化粧 2 🪥
+das Haargummi	/ˈhaːɐ̯ˌɡʊmi/	ヘアゴム	Hast du ein Haargummi?		ヘアゴムを持っていますか。
+die Haarspange	/ˈhaːɐ̯ʃpaŋə/	ヘアピン	Sie trägt eine rote Haarspange.		彼女は赤いヘアピンをしています。
+die Perücke	/pəˈʁʏkə/	かつら	Ist das eine Perücke?		それはかつらですか。
+die Wimperntusche	/ˈvɪmpɛʁnˌtʊʃə/	マスカラ	Meine Wimperntusche ist verlaufen.		マスカラがにじみました。
+der Lidschatten	/ˈlɪtʃatn̩/	アイシャドー	Sie trägt blauen Lidschatten.		彼女は青いアイシャドーをしています。
+die Gesichtsmaske	/ɡəˈzɪçtsmaskə/	フェイスパック	Einmal pro Woche mache ich eine Gesichtsmaske.		週に一回フェイスパックをします。
+die Dauerwelle	/ˈdaʊ̯ɐˌvɛlə/	パーマ	Ich möchte eine Dauerwelle.		パーマをかけたいです。
+die Schuppen	/ˈʃʊpn̩/	ふけ	Ich habe Schuppen.		ふけがあります。
+die empfindliche Haut	/ɛmˈpfɪntlɪçə haʊ̯t/	敏感肌	Ich habe sie auch: die empfindliche Haut.		私は敏感肌です。
+## おもちゃと遊び 1 🪁
+der Teddybär	/ˈtɛdiˌbɛːɐ̯/	くまのぬいぐるみ	Sie schläft mit ihrem Teddybär.		彼女はくまのぬいぐるみと寝ます。
+die Bauklötze	/ˈbaʊ̯klœtsə/	積み木	Ich habe Bauklötze zu einem Turm gestapelt.		積み木で塔を作りました。
+der Kreisel	/ˈkʁaɪ̯zl̩/	こま	Der Kreisel dreht sich noch.		こまが回っています。
+die Wippe	/ˈvɪpə/	シーソー	Zwei Kinder sitzen auf der Wippe.		二人でシーソーに乗ります。
+der Sandkasten	/ˈzantkastn̩/	砂場	Die Kinder spielen im Sandkasten.		子どもが砂場で遊びます。
+das Trampolin	/ˈtʁampoliːn/	トランポリン	Wir sprangen auf dem Trampolin.		トランポリンで跳びました。
+das Karussell	/kaʁʊˈsɛl/	メリーゴーラウンド	Ich will Karussell fahren!		メリーゴーラウンドに乗りたいです。
+der Schneemann	/ˈʃneːman/	雪だるま	Wir haben einen Schneemann gebaut.		雪だるまを作りました。
+## おもちゃと遊び 2 🪁
+die Schneeballschlacht	/ˈʃneːbalˌʃlaxt/	雪合戦	Machen wir eine Schneeballschlacht!		雪合戦をしよう。
+der Schlitten	/ˈʃlɪtn̩/	そり	Wir fuhren mit dem Schlitten den Hang hinunter.		そりで丘を滑りました。
+Schere, Stein, Papier	/ˈʃeːʁə ʃtaɪ̯n paˈpiːɐ̯/	じゃんけん	Spielen wir Schere, Stein, Papier!		じゃんけんで決めましょう。
+das Tauziehen	/ˈtaʊ̯ˌtsiːən/	綱引き	Unsere Klasse hat beim Tauziehen gewonnen.		綱引きで勝ちました。
+die Schatzsuche	/ˈʃatszuːxə/	宝探し	Am Geburtstag gab es eine Schatzsuche.		誕生日に宝探しをしました。
+der Zungenbrecher	/ˈtsʊŋənˌbʁɛçɐ/	早口言葉	Sag diesen Zungenbrecher ganz schnell.		早口言葉を言ってみて。
+der Papierflieger	/paˈpiːɐ̯ˌfliːɡɐ/	紙飛行機	Ich habe einen Papierflieger gefaltet.		紙飛行機を折りました。
+## 旅行と宿 1 🧳
+der Rucksackurlaub	/ˈʁʊkzaˌkʊʁlaʊ̯p/	バックパック旅行	Ich habe einen Rucksackurlaub gemacht.		学生の時にバックパック旅行をしました。
+das Hostel	/ˈhɔstl̩/	ホステル	Wir haben in einem Hostel übernachtet.		ホステルに泊まりました。
+die Suite	/sviːt/	スイートルーム	Wir haben eine Suite gebucht.		スイートルームを予約しました。
+der Zimmerservice	/ˈtsɪmɐzɛʁˌviːs/	ルームサービス	Ich habe den Zimmerservice gerufen.		ルームサービスを頼みました。
+der Weckruf	/ˈvɛkʁuːf/	モーニングコール	Einen Weckruf um sieben, bitte.		七時にモーニングコールをお願いします。
+das Fundbüro	/ˈfʊntbyˌʁoː/	忘れ物センター	Gehen Sie zum Fundbüro.		忘れ物センターに行ってください。
+der Zwischenstopp	/ˈtsvɪʃn̩ˌstɔp/	乗り継ぎ	Ich habe einen Zwischenstopp in Tokio.		東京で乗り継ぎがあります。
+der Direktflug	/ˈdiːʁɛktˌfluːk/	直行便	Gibt es einen Direktflug?		直行便はありますか。
+das Gate	/ɡeɪt/	搭乗口	Das Gate hat sich geändert.		搭乗口が変わりました。
+## 旅行と宿 2 🧳
+der Fensterplatz	/ˈfɛnstɐˌplats/	窓側の席	Einen Fensterplatz, bitte.		窓側の席をお願いします。
+die Turbulenzen	/tʊʁbuˈlɛntsn̩/	乱気流	Die Turbulenzen machten mir Angst.		乱気流で怖かったです。
+der Duty-free-Shop	/djuːtiˈfʁiːˌʃɔp/	免税店	Ich kaufte Parfüm im Duty-free-Shop.		免税店で香水を買いました。
+der Reiseleiter	/ˈʁaɪ̯zl̩ˌaɪ̯tɐ/	旅行ガイド	Der Reiseleiter trägt einen Schirm.		旅行ガイドが傘を持っています。
+das Trampen	/ˈtʁɛmpn̩/	ヒッチハイク	Das Trampen durch Europa war toll.		ヒッチハイクでヨーロッパを旅しました。
+der Wanderweg	/ˈvandɐˌveːk/	登山道	Bleiben Sie auf dem Wanderweg.		登山道から出ないでください。
+der Campingplatz	/ˈkampɪŋˌplats/	キャンプ場	Der Campingplatz liegt am See.		キャンプ場は湖のそばです。
+der Tagesausflug	/ˈtaɡəˌzaʊ̯sfluːk/	日帰り旅行	Wir machten einen Tagesausflug ans Meer.		海へ日帰り旅行をしました。
+die Reiseversicherung	/ˈʁaɪ̯zəfɛɐ̯ˌzɪçəʁʊŋ/	旅行保険	Hast du eine Reiseversicherung?		旅行保険に入りましたか。
+## 買い物とお金 1 🏷️
+der Schaufensterbummel	/ˈʃaʊ̯fɛnstɐˌbʊməl/	ウインドーショッピング	Ich mache nur einen Schaufensterbummel.		ウインドーショッピングだけです。
+der Räumungsverkauf	/ˈʁɔɪ̯mʊŋsfɐˌkaʊ̯f/	在庫一掃セール	Der Räumungsverkauf hat begonnen.		在庫一掃セールが始まりました。
+nagelneu	/ˈnaːɡl̩ˈnɔɪ̯/	新品	Der Lastwagen ist nagelneu.		このトラックは新品です。
+die Versandkosten	/fɛɐ̯ˈzantkɔstn̩/	送料	Hier gibt es keine: Die Versandkosten entfallen.		送料は無料です。
+der Strichcode	/ˈʃtʁɪçkoːdə/	バーコード	Der Strichcode lässt sich nicht lesen.		バーコードが読めません。
+die Kasse	/ˈkasə/	レジ	Wo ist die Kasse?		レジはどこですか。
+die Einkaufstasche	/ˈaɪ̯nˌkaʊ̯fstaʃə/	買い物袋	Ich habe meine Einkaufstasche dabei.		買い物袋を持ってきました。
+nicht vorrätig	/nɪçt ˈfoːɐ̯ˌʁɛːtɪç/	在庫切れ	Diese Größe ist nicht vorrätig.		そのサイズは在庫切れです。
+die Luxusware	/ˈlʊksʊsˌvaːʁə/	高級品	Sie kauft nur Luxusware.		彼女は高級品しか買いません。
+## 買い物とお金 2 🏷️
+die Schaufensterpuppe	/ˈʃaʊ̯fɛnstɐˌpʊpə/	マネキン	Mir gefällt das Kleid der Schaufensterpuppe.		マネキンの服が好きです。
+die Rückgabebedingungen	/ˈʁʏkɡaːbəbəˌdɪŋʊŋən/	返品規則	Wie sind die Rückgabebedingungen?		返品規則を教えてください。
+das Sparbuch	/ˈʃpaːɐ̯ˌbuːx/	通帳	Ich habe ein Sparbuch eröffnet.		通帳を作りました。
+die Abhebung	/ˈapˌheːbʊŋ/	引き出し	Die Abhebung ist auf 500 Euro begrenzt.		引き出しには限度があります。
+die Überweisung	/yːbɐˈvaɪ̯zʊŋ/	送金	Ist die Überweisung angekommen?		送金は届きましたか。
+der Bürge	/ˈbʏʁɡə/	保証人	Wer ist der Bürge?		保証人は誰ですか。
+der Kredithai	/kʁeˈdiːtˌhaɪ̯/	高利貸し	Leih dir nie Geld von einem Kredithai.		高利貸しから借りないでください。
+der Reichtum	/ˈʁaɪ̯çtuːm/	富	Gesundheit ist der größte Reichtum.		健康が一番の富です。
+## 医療の言葉 1 🩺
+die Vorsorgeuntersuchung	/ˈfoːɐ̯ˌzɔʁɡɔɪ̯ntɐˌzuːxʊŋ/	健康診断	Ich gehe jährlich zur Vorsorgeuntersuchung.		毎年健康診断を受けます。
+der Bluttest	/ˈbluːtˌtɛst/	血液検査	Sie brauchen einen Bluttest.		血液検査が必要です。
+der Ultraschall	/ˈʊltʁaˌʃal/	超音波検査	Wir sahen das Baby im Ultraschall.		超音波検査で赤ちゃんを見ました。
+die Naht	/naːt/	縫合	Die Naht hat fünf Stiche.		五針の縫合をしました。
+die Intensivstation	/ɪntɛnzɪvstatsi̯ˈoːn/	集中治療室	Er liegt auf der Intensivstation.		彼は集中治療室にいます。
+die Quarantäne	/ˈkvaʁanˌtɛːnə/	隔離	Ich war eine Woche in Quarantäne.		一週間隔離されました。
+die Grippe	/ˈɡʁɪpə/	インフルエンザ	Ich habe die Grippe.		インフルエンザにかかりました。
+die Windpocken	/ˈvɪntpɔkn̩/	水ぼうそう	Meine Tochter hat die Windpocken.		娘が水ぼうそうになりました。
+die Masern	/ˈmaːzɐn/	はしか	Er hatte als Kind die Masern.		彼は子どもの時はしかにかかりました。
+die Arthritis	/aʁˈtʁiːtɪs/	関節炎	Oma hat Arthritis.		祖母は関節炎です。
+die Verstauchung	/fɛɐ̯ˈʃtaʊ̯xʊŋ/	捻挫	Es ist nur eine Verstauchung.		ただの捻挫です。
+der Krampf	/kʁampf/	こむら返り	Ich habe einen Krampf im Bein.		足にこむら返りが起きました。
+## 医療の言葉 2 🩺
+der Hitzschlag	/ˈhɪtsʃlaːk/	熱中症	Vorsicht vor einem Hitzschlag.		熱中症に気をつけてください。
+die Erfrierung	/ɛɐ̯ˈfʁiːʁʊŋ/	凍傷	Er hat eine Erfrierung am Zeh.		足の指が凍傷になりました。
+die Gehirnerschütterung	/ɡəˈhɪʁnʔɛɐ̯ˌʃʏtəʁʊŋ/	脳震とう	Der Spieler hatte eine Gehirnerschütterung.		選手が脳震とうを起こしました。
+das Koma	/ˈkoːma/	昏睡状態	Sie liegt im Koma.		彼女は昏睡状態です。
+die Blutgruppe	/ˈblʊtɡʁʊpə/	血液型	Welche Blutgruppe haben Sie?		血液型は何ですか。
+der Spender	/ˈʃpɛndɐ/	提供者	Wer ist der Spender?		提供者は誰ですか。
+die Augentropfen	/ˈaʊ̯ɡn̩ˌtʁɔpfn̩/	目薬	Nehmen Sie die Augentropfen dreimal täglich.		目薬を一日三回さします。
+der Hustensaft	/ˈhʊstənˌzaft/	せき止めシロップ	Nehmen Sie einen Löffel Hustensaft.		せき止めシロップを一さじ飲んでください。
+der Verbandskasten	/fɛɐ̯ˈbantsˌkastn̩/	救急箱	Wo ist der Verbandskasten?		救急箱はどこですか。
+die Dosis	/ˈdoːzɪs/	服用量	Überschreiten Sie nicht die Dosis.		服用量を超えないでください。
+die Blinddarmentzündung	/ˈblɪndaʁˌmɛntsʏndʊŋ/	盲腸炎	Sie hatte eine Blinddarmentzündung.		彼女は盲腸炎になりました。
+## オフィスの毎日 1 🗂️
+die Videokonferenz	/viːdeːoːkɔnfeːɐ̯ˈɛnts/	ビデオ会議	Um zwei habe ich eine Videokonferenz.		二時にビデオ会議があります。
+das Namensschild	/ˈnamənsˌʃɪlt/	名札	Bitte tragen Sie Ihr Namensschild.		名札をつけてください。
+das Büromaterial	/bʏʁomateʁiˈaːl/	事務用品	Wir müssen Büromaterial bestellen.		事務用品を注文します。
+der Aktenvernichter	/ˈaktənfɐnɪçtɐ/	シュレッダー	Steck es in den Aktenvernichter.		それをシュレッダーに入れてください。
+der Aktenschrank	/ˈaktənˌʃʁaŋk/	書類棚	Der Vertrag ist im Aktenschrank.		契約書は書類棚にあります。
+die Visitenkarte	/ˈviːziːˌtɛnkaʁtə/	名刺	Hier ist meine Visitenkarte.		私の名刺です。
+die Gehaltsabrechnung	/ɡəˈhaltzaˌbʁɛçnʊŋ/	給与明細	Prüf deine Gehaltsabrechnung.		給与明細を見てください。
+der Bonus	/ˈboːnʊs/	ボーナス	Im Dezember gibt es einen Bonus.		十二月にボーナスが出ます。
+die Gehaltserhöhung	/ɡəˈhaltzɐˌhøːʊŋ/	昇給	Ich habe um eine Gehaltserhöhung gebeten.		昇給をお願いしました。
+## オフィスの毎日 2 🗂️
+die Probezeit	/ˈpʁoːbəˌtsaɪ̯t/	試用期間	Die Probezeit dauert drei Monate.		試用期間は三か月です。
+die Abfindung	/ˈapˌfɪndʊŋ/	退職金	Er bekam eine Abfindung.		彼は退職金をもらいました。
+der Arbeitsweg	/ˈaʁbaɪ̯ˌtsveːk/	通勤	Mein Arbeitsweg dauert eine Stunde.		通勤に二時間かかります。
+die Stoßzeit	/ˈʃtoːsˌtsaɪ̯t/	ラッシュアワー	In der Stoßzeit ist die U-Bahn voll.		ラッシュアワーは地下鉄が混みます。
+der Nebenjob	/ˈneːbn̩ˌdʒɔp/	アルバイト	Ich habe einen Nebenjob im Café.		喫茶店でアルバイトをしています。
+der Freiberufler	/ˈfʁaɪ̯bəˌʁʊflɐ/	フリーランス	Er arbeitet als Freiberufler.		彼はフリーランスです。
+der Unternehmer	/ʊntɐˈneːmɐ/	起業家	Er ist ein junger Unternehmer.		彼は若い起業家です。
+der Untergebene	/ʊntɐˈɡeːbənə/	部下	Der Untergebene ist krank.		部下が病気です。
+die Messe	/ˈmɛsə/	見本市	Wir trafen uns auf der Messe.		見本市で会いました。
+## 手芸と布 1 🧶
+die Stickerei	/ʃtɪkeˈʁaɪ̯/	刺しゅう	Oma mag die Stickerei.		祖母は刺しゅうが好きです。
+das Origami	/oʁiˈɡaːmi/	折り紙	Ich habe in Japan Origami gelernt.		日本で折り紙を習いました。
+die Kalligrafie	/kalɪɡʁaˈfiː/	書道	Ich lerne Kalligrafie.		書道を習っています。
+die Nähmaschine	/ˈnɛːmaˌʃiːnə/	ミシン	Ich habe es mit der Nähmaschine genäht.		これはミシンで作りました。
+das Garn	/ɡaʁn/	毛糸	Die Katze spielt mit dem Garn.		猫が毛糸で遊びます。
+der Samt	/zamt/	ベルベット	Samt fühlt sich weich an.		ベルベットは柔らかいです。
+das Leinen	/ˈlaɪ̯nən/	麻の布	Leinen ist im Sommer kühl.		夏は麻の布が涼しいです。
+der Flicken	/ˈflɪkn̩/	つぎ当て	Auf dem Knie ist ein Flicken.		膝につぎ当てをしました。
+## 手芸と布 2 🧶
+die Staffelei	/ʃtafəˈlaɪ̯/	画架	Auf der Staffelei steht ein Bild.		画架に絵があります。
+das Aquarell	/akvaˈʁɛl/	水彩画	Sie malt ein Aquarell.		彼女は水彩画を描きます。
+das Ölgemälde	/ˈøːlɡəˌmɛːldə/	油絵	Im Wohnzimmer hängt ein Ölgemälde.		居間に油絵があります。
+der Wachsmalstift	/ˈvaxsmalˌstɪft/	クレヨン	Das Kind malt mit einem Wachsmalstift.		子どもがクレヨンで描きます。
+der Brennofen	/ˈbʁɛnoːfn̩/	窯	Die Schalen sind im Brennofen.		器は窯の中です。
+das Sammelalbum	/ˈzaməˌlalbʊm/	スクラップブック	Ich klebe die Karte ins Sammelalbum.		スクラップブックに券を貼ります。
+das Schnitzmesser	/ˈʃnɪtsmɛsɐ/	彫刻刀	Er benutzt ein Schnitzmesser.		彼は彫刻刀を使います。
+das Buntpapier	/ˈbʊntpaˌpiːɐ̯/	色紙	Bastel eine Blume aus Buntpapier.		色紙で花を作ります。
+## 結婚式と葬式 1 💒
+das Brautkleid	/ˈbʁaʊ̯tklaɪ̯t/	ウェディングドレス	Das Brautkleid ist wunderschön.		ウェディングドレスがすてきです。
+der Ehering	/ˈeːəˌʁɪŋ/	結婚指輪	Ich habe meinen Ehering verloren!		結婚指輪をなくしました。
+die Hochzeitsfeier	/ˈhoːxˌtsaɪ̯tsˌfaɪ̯ɐ/	披露宴	Die Hochzeitsfeier ist im Hotel.		披露宴はホテルでします。
+der Trauzeuge	/ˈtʁaʊ̯ˌtsɔɪ̯ɡə/	新郎の付添人	Mein Bruder ist mein Trauzeuge.		兄が新郎の付添人です。
+die Brautjungfer	/ˈbʁaʊ̯tjʊŋfɐ/	新婦の付添人	Die Brautjungfer trägt Rosa.		新婦の付添人はピンクの服です。
+die Überraschungsparty	/ˈuːbɪɹˌaʃəŋˌspaːti/	サプライズパーティー	Wir planten eine Überraschungsparty.		サプライズパーティーを計画しました。
+die Einweihungsparty	/ˈaɪ̯nveɪˌhʌŋspaːti/	引っ越し祝い	Am Samstag ist unsere Einweihungsparty.		土曜日に引っ越し祝いをします。
+die Gästeliste	/ˈɡɛstəˌlɪstə/	招待客リスト	Sie stehen nicht auf der Gästeliste.		あなたは招待客リストにいません。
+die Kleiderordnung	/ˈklaɪ̯dəˌʁɔʁdnʊŋ/	服装規定	Gibt es eine Kleiderordnung?		服装規定はありますか。
+## 結婚式と葬式 2 💒
+das Konfetti	/kɔnˈfɛti/	紙吹雪	Sie warfen Konfetti.		紙吹雪をまきました。
+das Bestattungsinstitut	/bəˈʃtatʊŋˌsɪnstiːˌtuːt/	葬儀場	Wo ist das Bestattungsinstitut?		葬儀場はどこですか。
+der Sarg	/zaʁk/	棺	Auf dem Sarg liegen Blumen.		棺の上に花があります。
+der Kranz	/kʁants/	花輪	Die Firma schickte einen Kranz.		会社から花輪が届きました。
+das Beileid	/ˈbaɪ̯laɪ̯t/	お悔やみ	Mein herzliches Beileid.		お悔やみを申し上げます。
+die Todesanzeige	/ˈtoːdəˌzantsaɪ̯ɡə/	死亡記事	Ich las die Todesanzeige in der Zeitung.		新聞で死亡記事を見ました。
+die Feuerbestattung	/ˈfɔɪ̯ɐˌbɛstatʊŋ/	火葬	Er wünschte eine Feuerbestattung.		彼は火葬を望みました。
+die Asche	/ˈaʃə/	灰	Man streute die Asche ins Meer.		灰を海にまきました。
+der Grabstein	/ˈɡʁaːpˌʃtaɪ̯n/	墓石	Sein Name steht auf dem Grabstein.		墓石に名前があります。
+## 心の状態 1 💓
+der Optimismus	/ɔptiˈmɪsmʊs/	楽観	Ich mag seinen Optimismus.		彼の楽観がうらやましいです。
+der Pessimismus	/pɛsiˈmɪsmʊs/	悲観	Pessimismus hilft nicht.		悲観は役に立ちません。
+die Begeisterung	/bəˈɡaɪ̯stəʁʊŋ/	熱意	Sie ist voller Begeisterung.		彼女は熱意があります。
+der Frust	/fʁʊst/	挫折感	Sie weinte vor Frust.		彼女は挫折感で泣きました。
+die Demütigung	/ˈdeːmyːtɪɡʊŋ/	屈辱	Das war eine Demütigung.		それは屈辱でした。
+die Verachtung	/fɛɐ̯ˈaxtʊŋ/	軽蔑	Er sah mich mit Verachtung an.		彼は軽蔑の目で私を見ました。
+der innere Frieden	/ˈɪnəʁə ˈfʁiːdn̩/	心の平和	Mir ist wichtig: der innere Frieden.		私には心の平和が大切です。
+## 心の状態 2 💓
+das Burnout	/ˈbœːɐ̯naʊ̯t/	燃え尽き症候群	Er hat ein Burnout.		彼は燃え尽き症候群です。
+die Selbstbeherrschung	/ˈzɛlpstbəˌhɛʁʃʊŋ/	自制心	Er verlor die Selbstbeherrschung.		彼は自制心を失いました。
+das Selbstvertrauen	/ˈzɛlpstfɛʁˌtʁaʊ̯ən/	自信	Ihr fehlt Selbstvertrauen.		彼女は自信が足りません。
+die Entschlossenheit	/ɛntˈʃlɔsənˌhaɪ̯t/	決意	Ich bewundere ihre Entschlossenheit.		彼女の決意は固いです。
+die Vorfreude	/ˈfoːɐ̯ˌfʁɔɪ̯də/	期待	Die Vorfreude der Kinder ist groß.		子どもたちは期待して待っています。
+die Ehrfurcht	/ˈeːɐ̯fʊʁçt/	畏敬	Wir sahen den Berg voller Ehrfurcht an.		私たちは畏敬の目で山を見ました。
+## 試験と学校生活 1 🏫
+die Aufnahmeprüfung	/ˈaʊ̯fˌnaːmɛˌpʁyːfʊŋ/	入学試験	Ich habe die Aufnahmeprüfung bestanden!		入学試験に合格しました。
+die Zwischenprüfung	/ˈtsvɪʃənˌpʁyːfʊŋ/	中間テスト	Die Zwischenprüfung ist nächste Woche.		来週は中間テストです。
+die mündliche Prüfung	/ˈmʏntlɪçə ˈpʁyːfʊŋ/	口頭試験	Morgen ist die mündliche Prüfung.		明日は口頭試験です。
+das Schummeln	/ˈʃʊməln/	カンニング	Schummeln ist verboten.		カンニングは禁止です。
+die Multiple-Choice-Frage	/mʌltɪpl̩ˈtʃɔɪ̯sˌfʁaːɡə/	選択問題	Jede Multiple-Choice-Frage zählt einen Punkt.		選択問題は一問一点です。
+das Lehrbuch	/ˈleːɐ̯ˌbuːx/	教科書	Schlagt das Lehrbuch auf Seite zehn auf.		教科書の十ページを開いてください。
+der Austauschstudent	/ˈaʊ̯ˌstaʊ̯ʃstuːˌdɛnt/	交換留学生	Er ist Austauschstudent.		彼は交換留学生です。
+der Erstsemester	/ˈɛʁstˌzeːməstɐ/	新入生	Er ist Erstsemester.		彼は新入生です。
+der Ehemalige	/ˈeːəˌmaːlɪɡə/	卒業生	Der Ehemalige kam in die Schule.		卒業生が学校に来ました。
+der Campus	/ˈkampʊs/	キャンパス	Der Campus ist riesig.		キャンパスはとても広いです。
+## 試験と学校生活 2 🏫
+der Hörsaal	/ˈhøːɐ̯ˌzaːl/	講義室	Der Hörsaal ist voll.		講義室はいっぱいです。
+die Nachhilfeschule	/ˈnaxhɪlˌfɛʃuːlə/	塾	Nach der Schule gehe ich zur Nachhilfeschule.		放課後、塾に行きます。
+das Internat	/ɪntɐˈnaːt/	全寮制の学校	Sie war im Internat.		彼女は全寮制の学校に通いました。
+die Berufsschule	/bəˈʁʊfsʃuːlə/	専門学校	Er geht auf die Berufsschule.		彼は専門学校に通っています。
+das Masterstudium	/ˈmaːstɐˌʃtuːdi̯ʊm/	大学院	Ich möchte ein Masterstudium machen.		大学院に行きたいです。
+das Inhaltsverzeichnis	/ˈɪnhaltsfɐˌtsaɪ̯çnɪs/	目次	Schau zuerst ins Inhaltsverzeichnis.		まず目次を見てください。
+der Anhang	/ˈanˌhaŋ/	付録	Im Anhang ist eine Karte.		付録に地図があります。
+das Glossar	/ɡlɔˈsaːɐ̯/	用語集	Hinten im Buch ist ein Glossar.		本の後ろに用語集があります。
+die Lernkarte	/ˈlɛʁnkaʁtə/	単語カード	Ich lerne mit einer Lernkarte pro Wort.		単語カードで覚えます。
+## 料理の動詞 1 👩‍🍳
+schlagen	/ˈʃlaːɡn̩/	泡立てる	Du musst die Eier schlagen.		卵を泡立てるのは大変です。
+bestreuen	/bəˈʃtʁɔɪ̯ən/	振りかける	Man muss es mit Zucker bestreuen.		砂糖を振りかける必要があります。
+auflösen	/ˈaʊ̯fˌløːzn̩/	溶かす	Du musst den Zucker auflösen.		砂糖を水に溶かすと甘くなります。
+auftauen	/ˈaʊ̯fˌtaʊ̯ən/	解凍する	Ich muss das Fleisch auftauen.		肉を解凍するのを忘れました。
+vorheizen	/ˈfoːɐ̯ˌhaɪ̯tsn̩/	予熱する	Man muss den Ofen vorheizen.		オーブンを予熱する必要があります。
+zerdrücken	/tsɛɐ̯ˈdʁʏkn̩/	つぶす	Man muss die Banane zerdrücken.		バナナをつぶす必要があります。
+anbraten	/ˈanˌbʁaːtn̩/	炒める	Das Gemüse kurz anbraten.		野菜を炒めるだけです。
+frittieren	/fʁɪˈtiːʁən/	揚げる	Man muss das Huhn frittieren.		鶏肉を揚げる必要があります。
+rösten	/ˈʁœstn̩/	オーブンで焼く	Man muss das Fleisch eine Stunde rösten.		肉を一時間オーブンで焼くこと。
+## 料理の動詞 2 👩‍🍳
+einlegen	/ˈaɪ̯nˌleːɡn̩/	漬ける	Oma kann Gurken einlegen.		祖母はきゅうりを漬けるのが上手です。
+gären	/ˈɡɛːʁən/	発酵する	Der Teig muss gären.		生地は発酵する必要があります。
+mahlen	/ˈmaːlən/	ひく	Ich will den Kaffee mahlen.		コーヒー豆をひくつもりです。
+kalt stellen	/kalt ˈʃtɛlən/	冷やす	Wir müssen den Wein kalt stellen.		ワインを冷やす必要があります。
+füllen	/ˈfʏlən/	詰め物をする	Ich will die Paprika füllen.		ピーマンに詰め物をするつもりです。
+garnieren	/ɡaʁˈniːʁən/	盛り付ける	Das Gericht mit Petersilie garnieren.		パセリで盛り付けるといいです。
+servieren	/zɛʁˈviːʁən/	食卓に出す	Man soll es heiß servieren.		熱いうちに食卓に出すといいです。
+auf Holzkohle grillen	/aʊ̯f ˈhɔltskoːlə ˈɡʁɪlən/	炭火で焼く	Wir wollen das Fleisch auf Holzkohle grillen.		肉を炭火で焼くつもりです。
+## 人づきあいの動詞 1 💬
+applaudieren	/aplaʊ̯ˈdiːʁən/	拍手する	Alle begannen zu applaudieren.		観客が拍手を始めました。
+schmeicheln	/ˈʃmaɪ̯çl̩n/	お世辞を言う	Er will dem Chef schmeicheln.		彼は社長にお世辞を言うのが好きです。
+verspotten	/fɛɐ̯ˈʃpɔtn̩/	あざける	Man soll andere nicht verspotten.		人をあざけるのはよくありません。
+sich versöhnen	/zɪç fɛɐ̯ˈzøːnən/	和解する	Sie wollen sich versöhnen.		二人は和解するつもりです。
+Schluss machen	/ʃlʊs ˈmaxn̩/	別れる	Ich will Schluss machen.		別れるつもりです。
+einen Heiratsantrag machen	/ˌaɪ̯nən ˈhaɪ̯ʁaːtsˌʔantʁaːk ˈmaxn̩/	プロポーズする	Er will heute einen Heiratsantrag machen.		彼は今日プロポーズするつもりです。
+flirten	/ˈflɪʁtn̩/	口説く	Er will mit allen flirten.		彼は誰でも口説くのが好きです。
+fremdgehen	/ˈfʁɛmdɡeːən/	浮気する	Er würde nie fremdgehen.		彼は浮気する人ではありません。
+ein Kind großziehen	/aɪ̯n kɪnt ˈɡʁoːsˌtsiːən/	子どもを育てる	Ein Kind großziehen ist nicht leicht.		子どもを育てるのは大変です。
+## 人づきあいの動詞 2 💬
+sich kümmern	/zɪç ˈkʏmɐn/	世話をする	Um den Hund will er sich kümmern.		彼は犬の世話をするつもりです。
+zusammen abhängen	/tsuˈzamən ˈapˌhɛŋən/	一緒に過ごす	Wir wollen nur zusammen abhängen.		ただ一緒に過ごすだけでいいです。
+in Kontakt bleiben	/ɪn kɔnˈtakt ˈblaɪ̯bn̩/	連絡を取り合う	Wir müssen in Kontakt bleiben!		連絡を取り合うのが大事です！
+verabschieden	/fɛɐ̯ˈapˌʃiːdn̩/	見送る	Ich will meinen Freund am Flughafen verabschieden.		空港で友達を見送る予定です。
+abholen	/ˈapˌhoːlən/	迎えに行く	Ich muss meine Schwester abholen.		姉を迎えに行く必要があります。
+mitnehmen	/ˈmɪtˌneːmən/	車で送る	Ich kann dich mitnehmen.		車で送るよ。
+zufällig treffen	/ˈtsuːˌfɛlɪç ˈtʁɛfn̩/	ばったり会う	Man kann ihn hier leicht zufällig treffen.		ここでは彼にばったり会うことが多いです。
+verwöhnen	/fɛɐ̯ˈvøːnən/	甘やかす	Oma will ihre Enkel verwöhnen.		祖母は孫を甘やかすのが好きです。
+## 運転と道路 🚦
+rückwärtsfahren	/ˈʁʏkvɛʁtsfaːʁən/	バックする	Man muss langsam rückwärtsfahren.		ゆっくりバックする必要があります。
+beschleunigen	/bəˈʃlɔɪ̯nɪɡn̩/	加速する	Auf der Autobahn muss man beschleunigen.		高速道路では加速する必要があります。
+bremsen	/ˈbʁɛmsn̩/	ブレーキをかける	Er konnte nicht rechtzeitig bremsen.		彼はブレーキをかけるのが遅かったです。
+die Einbahnstraße	/ˈaɪ̯nˌbaːnsˌtʁaːsə/	一方通行	Das ist eine Einbahnstraße.		ここは一方通行です。
+die Geschwindigkeitsüberschreitung	/ɡəˈʃvɪndɪçˌkaɪ̯tzyːbɐˌʃʁaɪ̯tʊŋ/	スピード違反	Wegen Geschwindigkeitsüberschreitung bekam ich eine Strafe.		スピード違反で罰金を払いました。
+Alkohol am Steuer	/ˈalkohoːl am ˈʃtɔɪ̯ɐ/	飲酒運転	Alkohol am Steuer ist strafbar.		飲酒運転は犯罪です。
+der Sekundenschlaf	/zeˈkʊndənˌʃlaːf/	居眠り運転	Der Sekundenschlaf ist gefährlich.		居眠り運転は危険です。
+abschleppen	/ˈapˌʃlɛpn̩/	レッカー移動する	Sie wollen mein Auto abschleppen.		私の車をレッカー移動するそうです。
+die Reifenpanne	/ˈʁaɪ̯fənˌpanə/	パンク	Ich habe eine Reifenpanne.		車がパンクしました。
+der letzte Zug	/ˈlɛtstə tsuːk/	終電	Weg ist der letzte Zug.		終電に乗り遅れました。
+der Standstreifen	/ˈʃtantstʁaɪ̯fn̩/	路肩	Er hielt auf dem Standstreifen.		彼は路肩に車を止めました。
+der Gebrauchtwagen	/ɡəˈbʁaʊ̯xtvaːɡn̩/	中古車	Ich habe einen Gebrauchtwagen gekauft.		中古車を買いました。
+## 地理と地形 1 🌊
+die Lagune	/laˈɡuːnə/	潟	Die Lagune ist ruhig und blau.		潟は静かで青いです。
+der Krater	/ˈkʁaːtɐ/	噴火口	Im Krater ist ein See.		噴火口に湖があります。
+die Düne	/ˈdyːnə/	砂丘	Wir rutschten die Düne hinunter.		砂丘を滑りました。
+die Savanne	/zaˈvanə/	草原	Löwen leben in der Savanne.		ライオンは草原にいます。
+der Eisberg	/ˈaɪ̯sbɛʁk/	氷山	Das Schiff rammte einen Eisberg.		船が氷山にぶつかりました。
+die Inselgruppe	/ˈɪnzəlˌɡʁʊpə/	諸島	Die Inselgruppe hat hundert Inseln.		この諸島には島が百あります。
+das Flussufer	/ˈflʊsuːfɐ/	川岸	Wir saßen am Flussufer.		川岸に座りました。
+der Strudel	/ˈʃtʁuːdl̩/	渦	Das Boot geriet in einen Strudel.		船が渦に巻き込まれました。
+## 地理と地形 2 🌊
+der Breitengrad	/ˈbʁaɪ̯tənˌɡʁaːt/	緯度	Auf welchem Breitengrad liegt Seoul?		ソウルの緯度は何度ですか。
+der Längengrad	/ˈlɛŋənˌɡʁaːt/	経度	Der Längengrad bestimmt die Zeitzone.		経度で時間帯が決まります。
+die Halbkugel	/ˈhalpˌkuːɡl̩/	半球	Australien liegt auf der südlichen Halbkugel.		オーストラリアは南半球にあります。
+der Zeitunterschied	/ˈtsaɪ̯ˌtʊntɐˌʃiːt/	時差	Der Zeitunterschied beträgt acht Stunden.		時差は八時間です。
+die Metropole	/metʁoˈpoːlə/	大都市	Tokio ist eine Metropole.		東京は大都市です。
+die Provinz	/pʁoˈvɪnts/	県	Die Provinz ist für Wein bekannt.		この県はワインで有名です。
+der Stadtrand	/ˈʃtatʁant/	町の外れ	Wir wohnen am Stadtrand.		町の外れに住んでいます。
+die Ebbe	/ˈɛbə/	干潮	Bei Ebbe suchen wir Muscheln.		干潮の時に貝を拾います。
+## 道具と機器 1 🧰
+das Brecheisen	/ˈbʁɛçaɪ̯zn̩/	バール	Er öffnete die Tür mit einem Brecheisen.		バールでドアを開けました。
+die Schubkarre	/ˈʃʊpkaʁə/	手押し車	Füll die Schubkarre mit Erde.		手押し車に土を入れます。
+die Kettensäge	/ˈkɛtənˌzɛːɡə/	チェーンソー	Er fällte den Baum mit der Kettensäge.		チェーンソーで木を切りました。
+der Rasenmäher	/ˈʁazənˌmɛːɐ/	芝刈り機	Der Rasenmäher ist laut.		芝刈り機がうるさいです。
+die Gießkanne	/ˈɡiːskanə/	じょうろ	Füll die Gießkanne.		じょうろに水を入れます。
+der Rechen	/ˈʁɛçn̩/	熊手	Harke das Laub mit dem Rechen.		熊手で落ち葉を集めます。
+das Kehrblech	/ˈkeːɐ̯blɛç/	ちり取り	Gib mir das Kehrblech.		ちり取りを取ってください。
+die Gummihandschuhe	/ˈɡʊmiːˌantʃuːə/	ゴム手袋	Beim Abwasch trage ich Gummihandschuhe.		皿を洗う時ゴム手袋をします。
+## 道具と機器 2 🧰
+die Powerbank	/ˈpaʊ̯ɐˌbɛŋk/	モバイルバッテリー	Hast du eine Powerbank?		モバイルバッテリーを持っていますか。
+der Reiseadapter	/ˈʁaɪ̯zəˌadaptɐ/	変換プラグ	In England braucht man einen Reiseadapter.		イギリスでは変換プラグが要ります。
+das Stativ	/ʃtaˈtiːf/	三脚	Nachts braucht man ein Stativ.		夜は三脚が必要です。
+die Reißzwecke	/ˈʁaɪ̯stsvɛkə/	画びょう	Ich bin auf eine Reißzwecke getreten!		画びょうを踏みました。
+das Gummiband	/ˈɡʊmiˌbant/	輪ゴム	Binde es mit einem Gummiband zusammen.		輪ゴムで留めてください。
+der Sekundenkleber	/zeˈkʊndənˌkleːbɐ/	瞬間接着剤	Ich klebte die Tasse mit Sekundenkleber.		瞬間接着剤でカップを直しました。
+das Sägemehl	/ˈzɛːɡəˌmeːl/	おがくず	Auf dem Boden liegt Sägemehl.		床におがくずがあります。
+## 形・量・入れ物 1 🫧
+der Korb	/kɔʁp/	かご	Das Obst ist im Korb.		果物がかごにあります。
+das Fass	/fas/	樽	Der Wein reift im Fass.		ワインを樽で寝かせます。
+der Sack	/zak/	袋	Ich kaufte einen Sack Reis.		米を一袋買いました。
+die Tube	/ˈtuːbə/	チューブ	Drück die Tube aus.		チューブを最後まで絞ります。
+der Laib Brot	/laɪ̯p bʁoːt/	食パン一斤	Ich kaufte einen Laib Brot.		食パン一斤を買いました。
+der Krümel	/ˈkʁyːməl/	くず	Da ist ein Krümel an deinem Kinn.		あごにくずがついています。
+die Spirale	/ʃpiˈʁaːlə/	らせん	Die Muschel bildet eine Spirale.		貝がらはらせんの形です。
+der Zylinder	/tsiˈlɪndɐ/	円筒	Eine Dose ist ein Zylinder.		缶は円筒の形です。
+## 形・量・入れ物 2 🫧
+die Pyramide	/pyʁaˈmiːdə/	ピラミッド	In Ägypten sahen wir eine Pyramide.		エジプトでピラミッドを見ました。
+das Kreuz	/kʁɔɪ̯ts/	十字架	An der Wand hängt ein Kreuz.		壁に十字架があります。
+das Sternchen	/ˈʃtɛʁnçn̩/	星印	Drücken Sie das Sternchen.		星印を押してください。
+der Richtungspfeil	/ˈʁɪçtʊŋsˌpfaɪ̯l/	矢印	Folgen Sie dem Richtungspfeil.		矢印のとおりに進んでください。
+die Handvoll	/ˈhantˌfɔl/	一つかみ	Gib eine Handvoll Reis dazu.		米を一つかみ入れます。
+der Schluck	/ʃlʊk/	一口	Nur ein Schluck, bitte.		一口だけください。
+die Schicht	/ʃɪçt/	層	Die obere Schicht ist aus Sahne.		上の層はクリームです。
+## スマホとネット 1 📱
+scrollen	/ˈskʁɔlən/	スクロールする	Du musst nach unten scrollen.		下にスクロールする必要があります。
+eintippen	/ˈaɪ̯nˌtɪpn̩/	入力する	Man muss das Passwort eintippen.		暗証番号を入力する必要があります。
+löschen	/ˈlœʃn̩/	削除する	Du darfst die Fotos nicht löschen!		写真を削除するな!
+sich abmelden	/zɪç ˈapˌmɛldn̩/	ログアウトする	Man muss sich abmelden.		ログアウトする必要があります。
+installieren	/ɪnstaˈliːʁən/	インストールする	Du musst die App installieren.		アプリをインストールする必要があります。
+neu starten	/nɔɪ̯ ˈʃtaʁtn̩/	再起動する	Du solltest den Computer neu starten.		パソコンを再起動すると直ります。
+blockieren	/blɔˈkiːʁən/	ブロックする	Ich will diese Nummer blockieren.		この番号をブロックするつもりです。
+stummschalten	/ˈʃtʊmʃaltn̩/	ミュートにする	Man muss das Mikrofon stummschalten.		マイクをミュートにする必要があります。
+heranzoomen	/hɛˈʁanˌzuːmən/	ズームする	Kannst du das Foto heranzoomen?		写真をズームすると見えます。
+synchronisieren	/zʏnkʁoniˈziːʁən/	同期する	Du musst das Handy synchronisieren.		携帯を同期する必要があります。
+## スマホとネット 2 📱
+der Browser	/ˈbʁaʊ̯zɐ/	ブラウザ	Probier einen anderen Browser.		別のブラウザを試してください。
+das Lesezeichen	/ˈleːzeːˌtsaɪ̯çn̩/	ブックマーク	Füge ein Lesezeichen hinzu.		ブックマークを追加してください。
+der Flugmodus	/ˈfluːkˌmoːdʊs/	機内モード	Schalten Sie den Flugmodus ein.		機内モードにしてください。
+der Klingelton	/ˈklɪŋəlˌtoːn/	着信音	Ich habe meinen Klingelton geändert.		着信音を変えました。
+die Mailbox	/ˈmeːlbɔks/	留守番電話	Ich hinterließ eine Nachricht auf der Mailbox.		留守番電話にメッセージを残しました。
+die SMS	/ɛsʔɛmˈʔɛs/	ショートメール	Ich habe dir eine SMS geschickt.		ショートメールを送りました。
+der Gruppenchat	/ˈɡʁʊpn̩ˌtʃɛt/	グループチャット	Ich habe das Foto in den Gruppenchat geschickt.		グループチャットに写真を送りました。
+der Podcast	/ˈpɔtkaːst/	ポッドキャスト	Beim Fahren höre ich einen Podcast.		運転中にポッドキャストを聞きます。
+der Influencer	/ˈɪnfluːˌɛnkɐ/	インフルエンサー	Er ist ein bekannter Influencer.		彼は有名なインフルエンサーです。
+der Touchscreen	/ˈtʌtʃskɹiːn/	タッチパネル	Der Touchscreen reagiert nicht.		タッチパネルが反応しません。
+## 抽象的な言葉 その二 1 🧮
+das Paradox	/paʁaˈdɔks/	逆説	Das ist ein Paradox.		それは逆説です。
+das Prinzip	/pʁɪnˈtsiːp/	原則	Es geht mir ums Prinzip.		これは原則の問題です。
+der Rückschlag	/ˈʁʏkʃlaːk/	つまずき	Es war nur ein kleiner Rückschlag.		小さなつまずきにすぎません。
+das Endergebnis	/ˈɛndɐˌɡɛbnɪs/	成果	Das Endergebnis war überraschend.		成果は驚くものでした。
+das Schlupfloch	/ˈʃlʊpflɔx/	抜け穴	Er fand ein Schlupfloch im Gesetz.		法律の抜け穴を見つけました。
+die Doppelmoral	/dɔpəlmoˈʁaːl/	二重基準	Das ist Doppelmoral.		それは二重基準です。
+der letzte Ausweg	/ˈlɛtstə ˈaʊ̯sˌveːk/	最後の手段	Das ist der letzte Ausweg.		これが最後の手段です。
+der tote Winkel	/ˈtoːtə ˈvɪnkl̩/	死角	Der tote Winkel ist gefährlich.		死角は危険です。
+die Last	/last/	負担	Ich will keine Last sein.		負担になりたくありません。
+der Zufall	/ˈtsuːˌfal/	偶然	Was für ein Zufall!		偶然ですね。
+## 抽象的な言葉 その二 2 🧮
+der Kontrast	/kɔnˈtʁast/	対照	Ich mag den Kontrast der Farben.		色の対照がきれいです。
+die Glaubwürdigkeit	/ˈɡlaʊ̯bvʏʁdɪçkaɪ̯t/	信頼性	Er hat seine Glaubwürdigkeit verloren.		彼は信頼性を失いました。
+die Auswirkung	/ˈaʊ̯sˌvɪʁkʊŋ/	衝撃	Die Nachricht hatte eine große Auswirkung.		その知らせの衝撃は大きかったです。
+die Integrität	/ɪntɛɡʁiˈtɛːt/	誠実さ	Er ist ein Mann von Integrität.		彼は誠実さのある人です。
+die Gnade	/ɡəˈnaːdə/	慈悲	Der König zeigte Gnade.		王は慈悲を見せました。
+die Vorsichtsmaßnahme	/ˈfoːɐ̯zɪçtsmasˌnaːmə/	予防策	Das ist nur eine Vorsichtsmaßnahme.		これは予防策です。
+die Auswahl	/ˈaʊ̯sˌvaːl/	品ぞろえ	Der Laden hat eine große Auswahl.		この店は品ぞろえがいいです。
+die Schwäche	/ˈʃvɛçə/	弱点	Schokolade ist meine Schwäche.		甘い物が私の弱点です。
+die Vision	/viˈzi̯oːn/	展望	Die Firma braucht eine Vision.		会社には展望が必要です。
+die Eigenschaft	/ˈaɪ̯ɡənˌʃaft/	特性	Ehrlichkeit ist eine gute Eigenschaft.		正直はいい特性です。
+## 社会問題と活動 1 🧑‍⚖️
+die Petition	/petiˈtsi̯oːn/	嘆願書	Ich habe die Petition unterschrieben.		嘆願書に署名しました。
+der Boykott	/bɔɪ̯ˈkɔt/	不買運動	Der Boykott hat begonnen.		不買運動が始まりました。
+die Benefizveranstaltung	/bəˈneːfɪtsˌfeːʁanˌstaltʊŋ/	チャリティーイベント	Die Schule machte eine Benefizveranstaltung.		学校でチャリティーイベントをしました。
+die Spendenaktion	/ʃpɛndənaktsi̯ˈoːn/	募金	Die Spendenaktion läuft gut.		募金はうまくいっています。
+die soziale Schicht	/zoˈtsi̯aːlə ʃɪçt/	社会階層	Immer noch zählt die soziale Schicht.		社会階層は今も大切です。
+die Hassrede	/ˈhasʁeːdə/	ヘイトスピーチ	Hassrede ist verboten.		ヘイトスピーチは禁止です。
+die häusliche Gewalt	/ˈhɔɪ̯zlɪçə ɡəˈvalt/	家庭内暴力	Strafbar ist die häusliche Gewalt immer.		家庭内暴力は犯罪です。
+die sexuelle Belästigung	/zɛksuˈɛlə bəˈlɛstɪɡʊŋ/	セクハラ	Das Gesetz verbietet die sexuelle Belästigung.		この法律はセクハラを禁止しています。
+die Tierrechte	/ˈtiːʁɛçtə/	動物の権利	Sie kämpft für die Tierrechte.		彼女は動物の権利のために戦っています。
+## 社会問題と活動 2 🧑‍⚖️
+der Alleinerziehende	/ˈalaɪ̯nɐˌtsiːəndə/	ひとり親	Hier bekommt der Alleinerziehende Hilfe.		ここではひとり親が支援をもらえます。
+der Ruhestand	/ˈʁuːəˌʃtant/	引退	Ich freue mich auf den Ruhestand.		引退が楽しみです。
+die Entzugsklinik	/ɛntˈtsuːkskliːˌnɪk/	リハビリ施設	Er ging in eine Entzugsklinik.		彼はリハビリ施設に入りました。
+die psychische Gesundheit	/ˈpsyːçɪʃə ɡəˈzʊnthaɪ̯t/	心の健康	Wichtig ist auch die psychische Gesundheit.		心の健康も大切です。
+die Work-Life-Balance	/ˌvœːɐ̯kˈlaɪ̯fˌbɛləns/	仕事と生活のバランス	Ich brauche eine bessere Work-Life-Balance.		もっといい仕事と生活のバランスが必要です。
+die Urbanisierung	/ʊʁbaniˈziːʁʊŋ/	都市化	Die Urbanisierung geht schnell voran.		都市化が進んでいます。
+die Überbevölkerung	/ˈyːbɐbəˌfœlkəʁʊŋ/	人口過剰	Überbevölkerung ist ein großes Problem.		人口過剰は大きな問題です。
+der Arbeitskräftemangel	/ˈaʁbaɪ̯tsˌkʁɛftəˌmaŋəl/	人手不足	Hier herrscht Arbeitskräftemangel.		ここは人手不足です。
+die Abwanderung von Fachkräften	/ˈapˌvandəʁʊŋ fɔn ˈfaxkʁɛftn̩/	頭脳流出	Das Land fürchtet die Abwanderung von Fachkräften.		その国は頭脳流出を心配しています。
+## 顔と見た目 1 🙂
+der Leberfleck	/ˈleːbɐˌflɛk/	ほくろ	Sie hat einen Leberfleck neben der Nase.		鼻の横にほくろがあります。
+die Augenringe	/ˈaʊ̯ɡənˌʁɪŋə/	目のクマ	Ich habe Augenringe.		目のクマがあります。
+der Wangenknochen	/ˈvaŋənˌknɔxn̩/	ほお骨	Er brach sich den Wangenknochen.		彼はほお骨を折りました。
+der Pferdeschwanz	/ˈpfɛʁdɛˌʃvants/	ポニーテール	Sie trägt einen Pferdeschwanz.		彼女はポニーテールです。
+das graue Haar	/ˈɡʁaʊ̯ə ˈhaːɐ̯/	白髪	Da ist es: das graue Haar!		そこに白髪がありますよ！
+die Koteletten	/kotəˈlɛtn̩/	もみあげ	Er hat lange Koteletten.		彼はもみあげが長いです。
+das Piercing	/ˈpiːɐ̯sɪŋ/	ピアスの穴	Sie hat ein Piercing in der Nase.		彼女は鼻にピアスの穴があります。
+die Sonnenbräune	/ˈzɔnənˌbʁɔɪ̯nə/	日焼け	Was für eine schöne Sonnenbräune!		きれいな日焼けですね！
+der Bierbauch	/ˈbiːɐ̯baʊ̯x/	ビール腹	Er hat einen Bierbauch.		彼はビール腹です。
+## 顔と見た目 2 🙂
+mollig	/ˈmɔlɪç/	ぽっちゃりした	Sie ist klein und mollig.		ちょっとぽっちゃりした猫です。
+gut aussehend	/ɡuːt ˈaʊ̯sˌzeːənt/	ハンサムな	Er ist wirklich gut aussehend.		彼はハンサムな人です。
+das Babygesicht	/ˈbeɪbaɪ̯dʒˌsɪxt/	童顔	Er hat ein Babygesicht.		彼は童顔です。
+der Gesichtsausdruck	/ɡəˈzɪçtzaʊ̯sˌdʁʊk/	表情	Sein Gesichtsausdruck änderte sich.		彼の表情が変わりました。
+die Geste	/ˈɡeːstə/	身ぶり	Das war eine schöne Geste.		美しい身ぶりでした。
+das Pokerface	/ˈpoːkɐˌfeːs/	ポーカーフェイス	Er hat ein Pokerface.		彼はポーカーフェイスです。
+die breiten Schultern	/ˈbʁaɪ̯tn̩ ˈʃʊltɐn/	広い肩幅	Beim Schwimmen helfen die breiten Schultern.		広い肩幅は水泳に役立ちます。
+der Doppelgänger	/ˈdɔpəlˌɡɛŋɐ/	そっくりさん	Ich habe deinen Doppelgänger gesehen.		あなたのそっくりさんを見ました。
+## 科学を深く 1 🧬
+die Genetik	/ɡeˈneːtɪk/	遺伝学	Sie studiert Genetik.		彼女は遺伝学を学んでいます。
+der Antikörper	/ˈantiˌkœʁpɐ/	抗体	Der Körper bildet einen Antikörper.		体が抗体を作ります。
+die Stammzelle	/ˈʃtamˌtsɛlə/	幹細胞	Eine Stammzelle kann alles werden.		幹細胞は何にでもなれます。
+das Enzym	/ɛnˈtsyːm/	酵素	Dieses Enzym hilft der Verdauung.		酵素は消化を助けます。
+das Neuron	/ˈnɔɪ̯ʁoːn/	神経細胞	Jedes Neuron sendet Signale.		どの神経細胞も信号を送ります。
+der Atomkern	/aˈtoːmˌkɛʁn/	原子核	Der Atomkern ist winzig.		原子核はとても小さいです。
+das Magnetfeld	/ˈmaɡnɛtˌfɛlt/	磁場	Die Erde hat ein Magnetfeld.		地球には磁場があります。
+der Halbleiter	/ˈhalblaɪ̯tɐ/	半導体	Silizium ist ein Halbleiter.		シリコンは半導体です。
+die Biotechnologie	/bɪotɛçnoloˈɡiː/	バイオ技術	Er arbeitet in der Biotechnologie.		彼はバイオ技術の会社で働いています。
+das Lichtjahr	/ˈlɪçtjaːɐ̯/	光年	Ein Lichtjahr ist eine Entfernung.		光年は距離です。
+## 科学を深く 2 🧬
+der Urknall	/ˈuːɐ̯knal/	ビッグバン	Alles begann mit dem Urknall.		すべてはビッグバンで始まりました。
+die Schwerelosigkeit	/ˈʃveːʁəˌloːzɪçˌkaɪ̯t/	無重力	In der Schwerelosigkeit schwebt man.		無重力では体が浮きます。
+die Beschleunigung	/bəˈʃlɔɪ̯nɪɡʊŋ/	加速度	Das Auto hat eine gute Beschleunigung.		この車は加速度がいいです。
+die Dichte	/ˈdɪçtə/	密度	Öl hat eine geringere Dichte als Wasser.		油は水より密度が低いです。
+die Verdunstung	/fɛɐ̯ˈdʊnstʊŋ/	蒸発	Hitze beschleunigt die Verdunstung.		熱は蒸発を早めます。
+das Becherglas	/ˈbɛçɐˌɡlaːs/	ビーカー	Gieß das Wasser ins Becherglas.		ビーカーに水を入れます。
+der Laborkittel	/ˈlabɔʁˌkɪtl̩/	白衣	Ziehen Sie den Laborkittel an.		白衣を着てください。
+die Raumsonde	/ˈʁaʊ̯mzɔndə/	宇宙探査機	Die Raumsonde hat den Mars erreicht.		宇宙探査機が火星に着きました。
+der Quantencomputer	/ˈkvantənˌkɔmpuːtɐ/	量子コンピューター	Ein Quantencomputer ist sehr schnell.		量子コンピューターはとても速いです。
+## 時と流れの言葉 1 ⏳
+ursprünglich	/ˈʊʁʃpʁʏŋlɪç/	もともと	Das Haus war ursprünglich weiß.		もともと白い家でした。
+anfangs	/ˈanˌfaŋs/	最初は	Anfangs war es schwer.		最初は難しかったです。
+auf lange Sicht	/aʊ̯f ˈlaŋə zɪçt/	長い目で見れば	Auf lange Sicht ist es billiger.		長い目で見れば安いです。
+auf einmal	/aʊ̯f ˈaɪ̯nˌmaːl/	いきなり	Auf einmal ging das Licht aus.		いきなり電気が消えました。
+aus heiterem Himmel	/aʊ̯s ˈhaɪ̯təʁəm ˈhɪməl/	突如	Er rief aus heiterem Himmel an.		突如彼から電話がありました。
+von Tag zu Tag	/fɔn taːk tsuː taːk/	日に日に	Es geht ihm von Tag zu Tag besser.		彼は日に日によくなっています。
+bis zu einem gewissen Grad	/bɪs tsuː ˌaɪ̯nəm ɡəˈvɪsn̩ ɡʁaːt/	ある程度	Du hast bis zu einem gewissen Grad recht.		ある程度は正しいです。
+im Großen und Ganzen	/ɪm ˈɡʁoːsn̩ ʊnt ˈɡantsn̩/	概して	Im Großen und Ganzen bin ich zufrieden.		概して満足しています。
+## 時と流れの言葉 2 ⏳
+kurzum	/ˈkʊʁtsʊm/	要するに	Kurzum, wir haben kein Geld.		要するにお金がありません。
+selbstverständlich	/ˈzɛlpstfɛʁˌʃtɛntlɪç/	言うまでもなく	Selbstverständlich hat er gewonnen.		言うまでもなく彼が勝ちました。
+streng genommen	/ʃtʁɛŋ ɡəˈnɔmən/	厳密に言うと	Streng genommen ist die Tomate eine Frucht.		厳密に言うとトマトは果物です。
+zuallererst	/ˈtsuːaləʁɐst/	まず初めに	Zuallererst: vielen Dank!		まず初めにありがとうございます。
+auf den ersten Blick	/aʊ̯f deːn ˈeːɐ̯stn̩ blɪk/	一目で	Auf den ersten Blick ist es leicht.		一目では簡単に見えます。
+spätestens	/ˈʃpɛːtəstn̩s/	遅くても	Schick es spätestens am Freitag.		遅くても金曜日です。
+im Geheimen	/ɪm ɡəˈhaɪ̯mən/	こっそり	Sie trafen sich im Geheimen.		二人はこっそり会いました。
+eins nach dem anderen	/aɪ̯ns naːx deːm ˈandəʁən/	一つずつ	Mach eins nach dem anderen.		一つずつやりましょう。
+## 虫と野生動物2 1 🦂
+der Grashüpfer	/ˈɡʁashʏpfɐ/	バッタ	Der Grashüpfer sprang hoch.		バッタが高く跳びました。
+die Grille	/ˈɡʁɪlə/	コオロギ	Nachts zirpt eine Grille.		夜にコオロギが鳴きます。
+die Motte	/ˈmɔtə/	蛾	Die Motte fliegt zum Licht.		蛾は光が好きです。
+der Marienkäfer	/ˈmaʁɪˌɛnkɛːfɐ/	テントウムシ	Ein Marienkäfer sitzt auf meiner Hand.		テントウムシが手に止まりました。
+die Wespe	/ˈvɛspə/	スズメバチ	Eine Wespe hat mich gestochen.		スズメバチに刺されました。
+der Floh	/floː/	ノミ	Mein Hund hat einen Floh.		うちの犬にノミがいます。
+die Zecke	/ˈtsɛkə/	ダニ	Eine Zecke hat mich gebissen.		ダニにかまれました。
+der Tausendfüßler	/ˈtaʊ̯zn̩tˌfʏslɐ/	ムカデ	Der Tausendfüßler hat viele Beine.		ムカデは足が多いです。
+der Skorpion	/skɔʁˈpi̯oːn/	サソリ	Der Skorpion lebt in der Wüste.		サソリは砂漠にいます。
+## 虫と野生動物2 2 🦂
+das Glühwürmchen	/ˈɡlyːvʏʁmçn̩/	ホタル	Das Glühwürmchen leuchtet im Dunkeln.		ホタルが暗い所で光ります。
+die Gottesanbeterin	/ˈɡɔtəˌzanbətəˌʁɪn/	カマキリ	Die Gottesanbeterin fing eine Fliege.		カマキリがハエを捕まえました。
+der Eisbär	/ˈaɪ̯sˌbɛːɐ̯/	ホッキョクグマ	Der Eisbär lebt auf dem Eis.		ホッキョクグマは氷の上にいます。
+die Hyäne	/ˈhy̯ɛːnə/	ハイエナ	Die Hyäne scheint zu lachen.		ハイエナは笑っているみたいです。
+das Stinktier	/ˈʃtɪŋkˌtiːɐ̯/	スカンク	Das Stinktier stinkt furchtbar.		スカンクはとても臭いです。
+das Faultier	/ˈfaʊ̯lˌtiːɐ̯/	ナマケモノ	Das Faultier ist sehr langsam.		ナマケモノはとても遅いです。
+das Schnabeltier	/ˈʃnaːbl̩ˌtiːɐ̯/	カモノハシ	Das Schnabeltier legt Eier.		カモノハシは卵を産みます。
+das Seepferdchen	/ˈzeːpfɐdçn̩/	タツノオトシゴ	Das Seepferdchen schwimmt langsam.		タツノオトシゴはゆっくり泳ぎます。
+das Stachelschwein	/ˈʃtaxəlˌʃvaɪ̯n/	ヤマアラシ	Fass das Stachelschwein nicht an!		ヤマアラシに触らないで。
+## ペットと動物の体 🐶
+der Welpe	/ˈvɛlpə/	子犬	Wir haben einen Welpen adoptiert.		子犬をもらいました。
+das Kätzchen	/ˈkɛtsçən/	子猫	Das Kätzchen schläft.		子猫が寝ています。
+das Küken	/ˈkyːkn̩/	ひよこ	Das Küken ist gelb.		ひよこは黄色いです。
+die Kaulquappe	/ˈkaʊ̯lkvapə/	オタマジャクシ	Die Kaulquappe wird ein Frosch.		オタマジャクシはカエルになります。
+die Leine	/ˈlaɪ̯nə/	リード	Nehmen Sie den Hund an die Leine.		犬にリードをつけてください。
+die Hundehütte	/ˈhʊndəˌʏtə/	犬小屋	Papa hat eine Hundehütte gebaut.		犬小屋を作りました。
+die Kralle	/ˈkʁalə/	かぎ爪	Die Kralle des Adlers ist spitz.		ワシのかぎ爪は鋭いです。
+das Horn	/hɔʁn/	角	Die Ziege hat ein Horn verloren.		ヤギの角が折れました。
+der Huf	/huːf/	ひづめ	Das Pferd hat sich am Huf verletzt.		馬がひづめをけがしました。
+die Mähne	/ˈmɛːnə/	たてがみ	Der Löwe hat eine dichte Mähne.		ライオンのたてがみは立派です。
+das Schnurrhaar	/ˈʃnʊʁhaːɐ̯/	ひげ	Ein Schnurrhaar der Katze ist empfindlich.		猫のひげは敏感です。
+der Fangzahn	/ˈfaŋtsaːn/	牙	Die Schlange zeigte einen Fangzahn.		ヘビが牙を見せました。
+## 草花と庭2 1 🌼
+das Gänseblümchen	/ˈɡɛnzɛˌblyːmçn̩/	ヒナギク	Sie pflückte ein Gänseblümchen.		ヒナギクを摘みました。
+die Nelke	/ˈnɛlkə/	カーネーション	Ich schenkte Mama eine Nelke.		母にカーネーションをあげました。
+der Löwenzahn	/ˈløːvn̩ˌtsaːn/	タンポポ	Das Kind pustet den Löwenzahn.		子どもがタンポポを吹いています。
+der Farn	/faʁn/	ワラビ	Der Farn wächst im Schatten.		ワラビは日陰で育ちます。
+der Efeu	/ˈeːfɔɪ̯/	ツタ	Der Efeu bedeckt die Wand.		ツタが壁を覆っています。
+das vierblättrige Kleeblatt	/ˈfiːɐ̯ˌblɛtʁɪɡə ˈkleːˌblat/	四つ葉のクローバー	Da ist das vierblättrige Kleeblatt!		そこに四つ葉のクローバーがあります！
+die Lotusblume	/ˈloːtʊsˌblʊmə/	ハスの花	Die Lotusblume wächst im Wasser.		ハスの花は水の中で育ちます。
+die Chrysantheme	/kʁʏzanˈteːmə/	菊	Die Chrysantheme blüht im Herbst.		菊は秋に咲きます。
+## 草花と庭2 2 🌼
+die Hortensie	/hɔʁˈtɛnzi̯ə/	アジサイ	Die Hortensie mag Schatten.		アジサイは日陰が好きです。
+der Mohn	/moːn/	ケシ	Auf dem Feld wächst der Mohn.		野原にケシが生えています。
+der Dorn	/dɔʁn/	とげ	Ich habe mich an einem Dorn gestochen.		とげが刺さりました。
+die Knospe	/ˈknɔspə/	つぼみ	Die Knospe hat sich geöffnet.		つぼみが開きました。
+der Baumstumpf	/ˈbaʊ̯mstʊmpf/	切り株	Er saß auf einem Baumstumpf.		切り株に座りました。
+das Blumenbeet	/ˈbluːmənˌbeːt/	花壇	Tritt nicht ins Blumenbeet.		花壇に入らないでください。
+der Kompost	/ˈkɔmpɔst/	堆肥	Misch Kompost in die Erde.		堆肥を土に混ぜます。
+die Gartenschere	/ˈɡaʁtɛnʃəʁə/	剪定ばさみ	Die Gartenschere ist rostig.		剪定ばさみがさびました。
+## いろいろな人 1 🦉
+die Leseratte	/ˈleːzəˌʁatə/	本の虫	Sie ist eine echte Leseratte.		彼女は本の虫です。
+der Nachtmensch	/ˈnaxtmɛnʃ/	夜型	Ich bin ein Nachtmensch.		私は夜型です。
+der Frühaufsteher	/ˈfʁyːaʊ̯fˌʃteːɐ/	朝型	Mein Vater ist ein Frühaufsteher.		父は朝型です。
+der Workaholic	/vœʁkəˈhɔlɪk/	仕事中毒	Er ist ein Workaholic.		彼は仕事中毒です。
+der Perfektionist	/pɛʁfɛktsi̯oˈnɪst/	完璧主義者	Er ist ein Perfektionist.		彼は完璧主義者です。
+die Heulsuse	/ˈhɔɪ̯lˌzuːzə/	泣き虫	Sie nannten ihn eine Heulsuse.		みんな彼を泣き虫と呼びました。
+der Nachmacher	/ˈnaxmaxɐ/	真似っ子	Du bist ein Nachmacher!		この真似っ子！
+der Unruhestifter	/ˈʊnˌʁuːɛˌstɪftɐ/	いたずらっ子	In der Schule war er ein Unruhestifter.		彼は学校でいたずらっ子でした。
+## いろいろな人 2 🦉
+die Plaudertasche	/ˈplaʊ̯dɐˌtaʃə/	おしゃべりな人	Mein Onkel ist eine Plaudertasche.		おじはおしゃべりな人です。
+der Geizhals	/ˈɡaɪ̯tshaːls/	けち	Der Geizhals zahlt nie.		あのけちは絶対に払いません。
+der Vielfraß	/ˈfiːlˌfʁaːs/	大食い	Er ist ein Vielfraß.		彼は大食いです。
+der Feinschmecker	/ˈfaɪ̯nˌʃmɛkɐ/	グルメ	Er ist ein echter Feinschmecker.		彼は本物のグルメです。
+der Träumer	/ˈtʁɔɪ̯mɐ/	夢見る人	Er ist ein Träumer.		彼は夢見る人です。
+der Sonderling	/ˈzɔndɐˌlɪŋ/	変わり者	Mein Nachbar ist ein Sonderling.		隣の人は変わり者です。
+der Neuling	/ˈnɔɪ̯lɪŋ/	新人	Er ist noch ein Neuling.		彼はまだ新人です。
+der Außenseiter	/ˈaʊ̯sənˌzaɪ̯tɐ/	弱者	Alle sind für den Außenseiter.		みんな弱者を応援します。
+## 試合と大会 1 🏅
+der Elfmeter	/ɛlfˈmeːtɐ/	ペナルティーキック	Der Schiedsrichter gab einen Elfmeter.		審判がペナルティーキックを出しました。
+das Abseits	/ˈapzaɪ̯ts/	オフサイド	Das war Abseits!		今のはオフサイドです。
+der Eckball	/ˈɛkbal/	コーナーキック	Das Tor fiel nach einem Eckball.		コーナーキックから点が入りました。
+das Eigentor	/ˈaɪ̯ɡn̩ˌtoːɐ̯/	オウンゴール	Der Verteidiger schoss ein Eigentor.		守備の選手がオウンゴールをしました。
+die Halbzeit	/ˈhalptsaɪ̯t/	ハーフタイム	In der Halbzeit tranken sie Wasser.		ハーフタイムに水を飲みました。
+der Ersatzspieler	/ɛɐ̯ˈzatsˌʃpiːlɐ/	控えの選手	Der Ersatzspieler kam aufs Feld.		控えの選手が入りました。
+der Staffellauf	/ˈʃtafl̩ˌaʊ̯f/	リレー	Wir haben den Staffellauf gewonnen.		リレーで勝ちました。
+der Weitsprung	/ˈvaɪ̯tʃpʁʊŋ/	走り幅跳び	Sie macht Weitsprung.		彼女は走り幅跳びをしています。
+der Hochsprung	/ˈhoːxʃpʁʊŋ/	走り高跳び	Der Hochsprung ist schwierig.		走り高跳びは難しいです。
+der Sprint	/ʃpʁɪnt/	短距離走	Er hat den Sprint gewonnen.		彼が短距離走で勝ちました。
+das Ringen	/ˈʁɪŋən/	レスリング	Er macht Ringen.		彼はレスリングをしています。
+## 試合と大会 2 🏅
+das Billard	/ˈbɪljaʁt/	ビリヤード	Wir haben Billard gespielt.		ビリヤードをしました。
+das Bowling	/ˈboːlɪŋ/	ボウリング	Freitags gehen wir zum Bowling.		金曜日にボウリングをします。
+der Homerun	/ˈhoːmʁan/	ホームラン	Er schlug einen Homerun!		彼がホームランを打ちました。
+der Eiskunstlauf	/ˈaɪ̯skʊnstˌlaʊ̯f/	フィギュアスケート	Ich sehe gern Eiskunstlauf.		フィギュアスケートを見るのが好きです。
+das Bungee-Jumping	/ˈbandʒiˌdʒampɪŋ/	バンジージャンプ	Hast du Bungee-Jumping probiert?		バンジージャンプをしたことがありますか。
+das Fallschirmspringen	/ˈfalʃɪʁmˌʃpʁɪŋən/	スカイダイビング	Ihr Hobby ist Fallschirmspringen.		彼女の趣味はスカイダイビングです。
+die Goldmedaille	/ˈɡɔltmeˌdaljə/	金メダル	Sie gewann die Goldmedaille.		彼女が金メダルを取りました。
+der Pokal	/poˈkaːl/	トロフィー	Der Kapitän hob den Pokal.		キャプテンがトロフィーを持ち上げました。
+das Doping	/ˈdoːpɪŋ/	ドーピング	Er wurde wegen Doping gesperrt.		彼はドーピングで出場禁止になりました。
+die Fairness	/ˈfɛːɐ̯nɛs/	スポーツマンシップ	Sie zeigten echte Fairness.		彼らはいいスポーツマンシップを見せました。
+## 経済と投資を深く 📉
+Angebot und Nachfrage	/ˈanɡəˌboːt ʊnt ˈnaːxˌfʁaːɡə/	需要と供給	Angebot und Nachfrage bestimmen den Preis.		価格は需要と供給で決まります。
+die Lebenshaltungskosten	/ˈleːbn̩sˌhaltʊŋsˌkɔstn̩/	生活費	Die Lebenshaltungskosten sind hier hoch.		ここは生活費が高いです。
+die Kaufkraft	/ˈkaʊ̯fkʁaft/	購買力	Die Kaufkraft ist gesunken.		購買力が下がりました。
+der Nettogewinn	/ˈnɛtoɡəˌvɪn/	純利益	Der Nettogewinn hat sich verdoppelt.		純利益が二倍になりました。
+die Fixkosten	/ˈfɪkskɔstn̩/	固定費	Die Miete gehört zu den Fixkosten.		家賃は固定費です。
+das Jahreseinkommen	/ˈjaːʁəsˌʔaɪ̯nkɔmən/	年収	Geben Sie Ihr Jahreseinkommen an.		年収を書いてください。
+das Portfolio	/pɔʁtˈfoːli̯o/	ポートフォリオ	Ich prüfe mein Portfolio.		ポートフォリオを見直しています。
+die Kryptowährung	/ˈkʁʏptoːˌvɛːʁʊŋ/	暗号資産	Diese Kryptowährung ist riskant.		この暗号資産は危ないです。
+das Handelsdefizit	/ˈhandl̩sˌdeːfitsɪt/	貿易赤字	Das Handelsdefizit ist gewachsen.		貿易赤字が増えました。
+zinslos	/ˈtsɪnsloːs/	無利子	Dieser Kredit ist zinslos.		これは無利子のローンです。
+das Sparschwein	/ˈʃpaːɐ̯ˌʃvaɪ̯n/	貯金箱	Wirf die Münzen ins Sparschwein.		貯金箱にお金を入れます。

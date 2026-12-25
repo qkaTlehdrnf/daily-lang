@@ -1,0 +1,632 @@
+# HSK 4+ ① · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+谈判	谈判需要时间。	Tánpàn xūyào shíjiān.	Il faut du temps pour négocier.
+协议	现在还没有协议。	Xiànzài hái méiyǒu xiéyì.	Il n'y a pas encore d'accord.
+妥协	这是一个很好的妥协。	Zhè shì yí ge hěn hǎo de tuǒxié.	C'est un bon compromis.
+条款	这个条款太难了。	Zhège tiáokuǎn tài nán le.	Cette condition est trop dure.
+提议	他拒绝了我的提议。	Tā jùjué le wǒ de tíyì.	Il a refusé ma proposition.
+签字	在哪儿签字？	Zài nǎr qiānzì?	Où est la signature ?
+合作	他不想合作。	Tā bù xiǎng hézuò.	Il ne veut pas coopérer.
+伙伴	我在找伙伴。	Wǒ zài zhǎo huǒbàn.	Je cherche un partenaire.
+利益	他只想自己的利益。	Tā zhǐ xiǎng zìjǐ de lìyì.	Il ne pense qu'à son intérêt.
+让步	有时候要让步。	Yǒushíhou yào ràngbù.	Il faut parfois céder.
+冲突	冲突变严重了。	Chōngtū biàn yánzhòng le.	Le conflit s'est aggravé.
+调解	她想调解两个人的问题。	Tā xiǎng tiáojiě liǎng ge rén de wèntí.	Elle veut arbitrer entre eux.
+部门	我们部门很小。	Wǒmen bùmén hěn xiǎo.	Notre service est petit.
+总部	我明天去总部。	Wǒ míngtiān qù zǒngbù.	Demain, je vais au siège.
+分公司	分公司在车站附近。	Fēngōngsī zài chēzhàn fùjìn.	La succursale est près de la gare.
+秘书	秘书现在很忙。	Mìshū xiànzài hěn máng.	Le secrétaire est occupé.
+实习生	实习生每天来得很早。	Shíxíshēng měi tiān lái de hěn zǎo.	Le stagiaire arrive tôt tous les jours.
+创始人	他是这家公司的创始人。	Tā shì zhè jiā gōngsī de chuàngshǐrén.	Il est le fondateur de cette société.
+人员	我们人员不够。	Wǒmen rényuán bú gòu.	Il manque du personnel.
+业务	他很了解业务。	Tā hěn liǎojiě yèwù.	Il connaît bien les tâches.
+会议记录	谁写会议记录？	Shéi xiě huìyì jìlù?	Qui écrit le compte rendu ?
+工作时间	工作时间是几点到几点？	Gōngzuò shíjiān shì jǐ diǎn dào jǐ diǎn?	Quels sont les horaires de travail ?
+带薪假	带薪假很重要。	Dàixīnjià hěn zhòngyào.	Les congés payés sont importants.
+解雇	我们不能解雇他。	Wǒmen bù néng jiěgù tā.	On ne peut pas le licencier.
+股票	他买了一只股票。	Tā mǎi le yì zhī gǔpiào.	Il a acheté une action.
+利息	我得付利息。	Wǒ děi fù lìxī.	Je dois payer les intérêts.
+房地产	房地产很贵。	Fángdìchǎn hěn guì.	L'immobilier est cher.
+汇率	汇率是多少？	Huìlǜ shì duōshao?	Quel est le taux de change ?
+纸币	这张纸币是假的。	Zhè zhāng zhǐbì shì jiǎ de.	Ce billet est faux.
+硬币	这枚硬币很旧。	Zhè méi yìngbì hěn jiù.	Cette pièce de monnaie est ancienne.
+保险箱	钱在保险箱里。	Qián zài bǎoxiǎnxiāng li.	L'argent est dans le coffre-fort.
+破产	公司避免了破产。	Gōngsī bìmiǎn le pòchǎn.	La société a évité la faillite.
+财产	她的财产非常多。	Tā de cáichǎn fēicháng duō.	Sa fortune est énorme.
+汇款	这里可以汇款吗？	Zhèlǐ kěyǐ huìkuǎn ma?	Puis-je faire un virement ici ?
+会计	我哥哥是会计。	Wǒ gēge shì kuàijì.	Mon frère est comptable.
+房东	我给房东打电话。	Wǒ gěi fángdōng dǎ diànhuà.	Je vais appeler le propriétaire.
+房客	我在找房客。	Wǒ zài zhǎo fángkè.	Je cherche un locataire.
+押金	我拿回了押金。	Wǒ ná huí le yājīn.	J'ai récupéré la caution.
+单间	这个单间很亮。	Zhège dānjiān hěn liàng.	Ce studio est lumineux.
+阳台	阳台很大。	Yángtái hěn dà.	Le balcon est grand.
+地下室	自行车在地下室。	Zìxíngchē zài dìxiàshì.	Le vélo est dans la cave.
+阁楼	阁楼夏天很热。	Gélóu xiàtiān hěn rè.	Le grenier est chaud en été.
+天花板	天花板是白色的。	Tiānhuābǎn shì báisè de.	Le plafond est blanc.
+走廊	走廊很长。	Zǒuláng hěn cháng.	Le couloir est long.
+车库	请关上车库的门。	Qǐng guān shang chēkù de mén.	Fermez la porte du garage, s'il vous plaît.
+篱笆	狗跳过了篱笆。	Gǒu tiào guò le líba.	Le chien a sauté par-dessus la clôture.
+门铃	你听到门铃了吗？	Nǐ tīngdào ménlíng le ma?	As-tu entendu la sonnette ?
+法院	我明天得去法院。	Wǒ míngtiān děi qù fǎyuàn.	Je dois aller au palais de justice demain.
+嫌疑人	嫌疑人逃跑了。	Xiányírén táopǎo le.	Le suspect s'est enfui.
+受害者	我们要帮助受害者。	Wǒmen yào bāngzhù shòuhàizhě.	Il faut aider la victime.
+谋杀	这本书讲的是一起谋杀。	Zhè běn shū jiǎng de shì yìqǐ móushā.	Ce livre parle d'un meurtre.
+罚款	罚款很高。	Fákuǎn hěn gāo.	L'amende est élevée.
+诈骗	小心诈骗。	Xiǎoxīn zhàpiàn.	Attention à l'escroquerie.
+非法	这在这里非法吗？	Zhè zài zhèlǐ fēifǎ ma?	Est-ce illégal ici ?
+合法	那合法吗？	Nà héfǎ ma?	Est-ce que c'est légal ?
+起诉	你可以起诉。	Nǐ kěyǐ qǐsù.	Vous pouvez porter plainte.
+辩护	谁为我辩护？	Shéi wèi wǒ biànhù?	Qui va me défendre ?
+坦白	你应该坦白。	Nǐ yīnggāi tǎnbái.	Tu dois avouer.
+侦探	我想当侦探。	Wǒ xiǎng dāng zhēntàn.	Je veux devenir détective.
+大使	我和大使谈过话。	Wǒ hé dàshǐ tán guò huà.	J'ai parlé avec l'ambassadeur.
+国会	国会前面有很多人。	Guóhuì qiánmiàn yǒu hěn duō rén.	Il y a beaucoup de monde devant le parlement.
+市长	新市长是女的。	Xīn shìzhǎng shì nǚ de.	Le nouveau maire est une femme.
+候选人	她是一个好候选人。	Tā shì yí ge hǎo hòuxuǎnrén.	Elle est un bon candidat.
+独裁者	那个独裁者很残忍。	Nàge dúcáizhě hěn cánrěn.	Le dictateur était cruel.
+革命	革命改变了一切。	Gémìng gǎibiàn le yíqiè.	La révolution a tout changé.
+条约	这个条约很重要。	Zhège tiáoyuē hěn zhòngyào.	Ce traité est important.
+国旗	国旗是红色和白色的。	Guóqí shì hóngsè hé báisè de.	Le drapeau est rouge et blanc.
+难民	那个难民需要一个家。	Nàge nànmín xūyào yí ge jiā.	Le réfugié a besoin d'une maison.
+示威者	示威者在喊。	Shìwēizhě zài hǎn.	Le manifestant a crié.
+演讲	我得准备演讲。	Wǒ děi zhǔnbèi yǎnjiǎng.	Je dois préparer un discours.
+军人	我爷爷是军人。	Wǒ yéye shì jūnrén.	Mon grand-père était soldat.
+军队	军队进了城市。	Jūnduì jìn le chéngshì.	L'armée est entrée dans la ville.
+武器	他没有武器。	Tā méiyǒu wǔqì.	Il n'avait pas d'arme.
+枪	警察有枪。	Jǐngchá yǒu qiāng.	Le policier a un pistolet.
+炸弹	他们找到了一颗旧炸弹。	Tāmen zhǎodào le yì kē jiù zhàdàn.	Ils ont trouvé une vieille bombe.
+敌人	敌人很近。	Dírén hěn jìn.	L'ennemi est proche.
+战斗	很多人在战斗中死了。	Hěn duō rén zài zhàndòu zhōng sǐ le.	Beaucoup de gens sont morts dans la bataille.
+胜利	那是一场大胜利。	Nà shì yì chǎng dà shènglì.	C'était une grande victoire.
+失利	那次失利很痛苦。	Nà cì shīlì hěn tòngkǔ.	La défaite a été douloureuse.
+攻击	这只狗可能会攻击人。	Zhè zhī gǒu kěnéng huì gōngjī rén.	Ce chien peut attaquer.
+投降	我们不会投降。	Wǒmen bú huì tóuxiáng.	Nous n'allons pas nous rendre.
+英雄	每个孩子都喜欢英雄。	Měi ge háizi dōu xǐhuan yīngxióng.	Tous les enfants aiment un héros.
+肌肉	心脏是肌肉。	Xīnzàng shì jīròu.	Le cœur est un muscle.
+肺	医生在听肺的声音。	Yīshēng zài tīng fèi de shēngyīn.	Le médecin écoute le poumon.
+肝脏	喝酒对肝脏不好。	Hējiǔ duì gānzàng bù hǎo.	L'alcool est mauvais pour le foie.
+肾脏	她需要一个肾脏。	Tā xūyào yí ge shènzàng.	Elle a besoin d'un rein.
+神经	这条神经通到胳膊。	Zhè tiáo shénjīng tōngdào gēbo.	Ce nerf va jusqu'au bras.
+细胞	我用显微镜看了细胞。	Wǒ yòng xiǎnwēijìng kàn le xìbāo.	J'ai vu une cellule au microscope.
+胳膊肘	我撞到了胳膊肘。	Wǒ zhuàngdào le gēbozhǒu.	Je me suis cogné le coude.
+手腕	她的手腕很细。	Tā de shǒuwàn hěn xì.	Elle a le poignet fin.
+脚踝	脚踝还疼。	Jiǎohuái hái téng.	Ma cheville me fait encore mal.
+大拇指	宝宝在吃大拇指。	Bǎobao zài chī dàmǔzhǐ.	Le bébé suce son pouce.
+指甲	指甲太长了。	Zhǐjiǎ tài cháng le.	L'ongle est trop long.
+额头	他的额头很宽。	Tā de étóu hěn kuān.	Il a le front large.
+脸颊	脸颊红红的。	Liǎnjiá hónghóng de.	La joue est rouge.
+下巴	我下巴疼。	Wǒ xiàbā téng.	J'ai mal au menton.
+嘴唇	我咬了嘴唇。	Wǒ yǎo le zuǐchún.	Je me suis mordu la lèvre.
+舌头	请伸出舌头。	Qǐng shēnchū shétou.	Montrez-moi la langue.
+眉毛	她抬了抬眉毛。	Tā tái le tái méimáo.	Elle a levé un sourcil.
+手术室	不能进手术室。	Bù néng jìn shǒushùshì.	On ne peut pas entrer dans le bloc opératoire.
+候诊室	候诊室满了。	Hòuzhěnshì mǎn le.	La salle d'attente est pleine.
+绷带	绷带太紧了。	Bēngdài tài jǐn le.	Le bandage est trop serré.
+创可贴	我在伤口上贴了创可贴。	Wǒ zài shāngkǒu shang tiē le chuàngkětiē.	J'ai mis un pansement sur la plaie.
+轮椅	我帮你推轮椅。	Wǒ bāng nǐ tuī lúnyǐ.	Je vais pousser le fauteuil roulant.
+病毒	病毒传播得很快。	Bìngdú chuánbō de hěn kuài.	Le virus se propage vite.
+细菌	肥皂能杀死细菌。	Féizào néng shāsǐ xìjūn.	Le savon tue le microbe.
+癌症	癌症发现得很早。	Áizhèng fāxiàn de hěn zǎo.	On a trouvé le cancer tôt.
+糖尿病	糖尿病不能多吃糖。	Tángniàobìng bù néng duō chī táng.	Les sucreries sont mauvaises pour le diabète.
+血压	血压很高。	Xuèyā hěn gāo.	La tension est élevée.
+怀孕	我姐姐怀孕了。	Wǒ jiějie huáiyùn le.	Ma sœur est enceinte.
+呕吐	孩子开始呕吐。	Háizi kāishǐ ǒutù.	L'enfant a commencé à vomir.
+打喷嚏	我要打喷嚏了。	Wǒ yào dǎ pēntì le.	Je vais éternuer.
+体温计	体温计显示三十八度。	Tǐwēnjì xiǎnshì sānshíbā dù.	Le thermomètre indique 38 degrés.
+副作用	犯困是副作用。	Fànkùn shì fùzuòyòng.	La somnolence est un effet secondaire.
+勺子	我用勺子吃。	Wǒ yòng sháozi chī.	Je mange avec une cuillère.
+叉子	有叉子吗？	Yǒu chāzi ma?	Avez-vous une fourchette ?
+菜刀	小心菜刀。	Xiǎoxīn càidāo.	Fais attention au couteau.
+碟子	碟子上有面包。	Diézi shang yǒu miànbāo.	Il y a du pain sur l'assiette.
+大碗	这个大碗是空的。	Zhège dàwǎn shì kōng de.	Ce bol est vide.
+锅	用锅烧水。	Yòng guō shāo shuǐ.	Je fais bouillir de l'eau dans la casserole.
+平底锅	这个平底锅很重。	Zhège píngdǐguō hěn zhòng.	Cette poêle est lourde.
+水壶	我买了新水壶。	Wǒ mǎi le xīn shuǐhú.	J'ai acheté une nouvelle bouilloire.
+微波炉	微波炉坏了。	Wēibōlú huài le.	Le micro-ondes est en panne.
+案板	案板是木头做的。	Ànbǎn shì mùtou zuò de.	La planche à découper est en bois.
+盖子	盖子打不开。	Gàizi dǎ bù kāi.	Le couvercle ne s'ouvre pas.
+托盘	托盘很重。	Tuōpán hěn zhòng.	Le plateau est lourd.
+水池	水池堵了。	Shuǐchí dǔ le.	L'évier est bouché.
+水龙头	水龙头漏水。	Shuǐlóngtóu lòushuǐ.	Le robinet fuit.
+黄瓜	我在沙拉里放黄瓜。	Wǒ zài shālā li fàng huánggua.	Je mets du concombre dans la salade.
+卷心菜	我做卷心菜汤。	Wǒ zuò juǎnxīncài tāng.	Je fais une soupe au chou.
+菠菜	孩子不喜欢菠菜。	Háizi bù xǐhuan bōcài.	L'enfant déteste les épinards.
+蘑菇	我在森林里找到了蘑菇。	Wǒ zài sēnlín li zhǎodào le mógu.	J'ai trouvé un champignon dans la forêt.
+茄子	茄子是紫色的。	Qiézi shì zǐsè de.	L'aubergine est violette.
+南瓜	我喜欢南瓜汤。	Wǒ xǐhuan nánguā tāng.	J'aime la soupe à la citrouille.
+玉米	鸡在吃玉米。	Jī zài chī yùmǐ.	Le poulet mange du maïs.
+豆子	我种了一颗豆子。	Wǒ zhòng le yì kē dòuzi.	J'ai planté un haricot.
+大蒜	请不要放大蒜。	Qǐng bú yào fàng dàsuàn.	Pas d'ail, s'il vous plaît.
+姜	姜对感冒好。	Jiāng duì gǎnmào hǎo.	Le gingembre est bon contre le rhume.
+小麦	他种小麦。	Tā zhòng xiǎomài.	Il cultive du blé.
+花生	吃一颗花生吧。	Chī yì kē huāshēng ba.	Prends une cacahuète.
+桃子	我要一个桃子。	Wǒ yào yí ge táozi.	Une pêche, s'il vous plaît.
+梨	这个梨还很硬。	Zhège lí hái hěn yìng.	Cette poire est encore dure.
+樱桃	这颗樱桃很酸。	Zhè kē yīngtáo hěn suān.	Cette cerise est acide.
+柠檬	我在茶里放柠檬。	Wǒ zài chá li fàng níngméng.	Je mets du citron dans mon thé.
+菠萝	比萨上有菠萝。	Bǐsà shang yǒu bōluó.	Il y a de l'ananas sur la pizza.
+芒果	我喝芒果汁。	Wǒ hē mángguǒzhī.	Je bois du jus de mangue.
+李子	你要吃李子吗？	Nǐ yào chī lǐzi ma?	Tu veux une prune ?
+椰子	椰子怎么打开？	Yēzi zěnme dǎkāi?	Comment ouvre-t-on une noix de coco ?
+核桃	松鼠在吃核桃。	Sōngshǔ zài chī hétao.	L'écureuil mange une noix.
+种子	这颗种子很小。	Zhè kē zhǒngzi hěn xiǎo.	Cette graine est très petite.
+果皮	果皮很厚。	Guǒpí hěn hòu.	La peau du fruit est épaisse.
+熟	这个瓜还没熟。	Zhège guā hái méi shú.	Ce melon n'est pas encore mûr.
+醋	醋的味道很重。	Cù de wèidao hěn zhòng.	L'odeur du vinaigre est forte.
+酱油	酱油用完了。	Jiàngyóu yòng wán le.	Il n'y a plus de sauce soja.
+蜂蜜	蜜蜂酿蜂蜜。	Mìfēng niàng fēngmì.	Les abeilles font du miel.
+果酱	奶奶在做果酱。	Nǎinai zài zuò guǒjiàng.	Mamie fait de la confiture.
+曲奇	这块曲奇很脆。	Zhè kuài qūqí hěn cuì.	Ce biscuit est croustillant.
+糖果	我给了孩子糖果。	Wǒ gěi le háizi tángguǒ.	J'ai donné un bonbon à l'enfant.
+冰淇淋	冰淇淋在融化。	Bīngqílín zài rónghuà.	La glace fond.
+香槟	香槟很凉。	Xiāngbīn hěn liáng.	Le champagne est frais.
+葡萄酒	这瓶葡萄酒很贵。	Zhè píng pútáojiǔ hěn guì.	Ce vin est cher.
+橙汁	没有橙汁了。	Méiyǒu chéngzhī le.	Il n'y a pas de jus d'orange.
+酸奶	酸奶在冰箱里。	Suānnǎi zài bīngxiāng li.	Le yaourt est dans le frigo.
+难吃	没有盐很难吃。	Méiyǒu yán hěn nánchī.	Sans sel, c'est fade.
+虾	我对虾过敏。	Wǒ duìxiā guòmǐn.	Je suis allergique à la crevette.
+螃蟹	我在海边看到了螃蟹。	Wǒ zài hǎibiān kàndào le pángxiè.	J'ai vu un crabe sur la plage.
+鱿鱼	我喜欢炸鱿鱼。	Wǒ xǐhuan zhà yóuyú.	J'aime le calamar frit.
+三文鱼	三文鱼是粉色的。	Sānwényú shì fěnsè de.	Le saumon est rose.
+金枪鱼	金枪鱼游得很快。	Jīnqiāngyú yóu de hěn kuài.	Le thon nage vite.
+生蚝	这个生蚝很新鲜。	Zhège shēngháo hěn xīnxiān.	Cette huître est fraîche.
+香肠	香肠很咸。	Xiāngcháng hěn xián.	La saucisse est salée.
+火腿	请把火腿切薄一点儿。	Qǐng bǎ huǒtuǐ qiē báo yìdiǎnr.	Coupez le jambon finement, s'il vous plaît.
+火鸡	火鸡比鸡大。	Huǒjī bǐ jī dà.	La dinde est plus grosse que le poulet.
+鱼刺	鱼刺卡在喉咙里了。	Yúcì kǎ zài hóulóng li le.	J'ai une arête dans la gorge.
+素食者	素食者不吃肉。	Sùshízhě bù chī ròu.	Un végétarien ne mange pas de viande.
+扫帚	我用扫帚扫地。	Wǒ yòng sàozhou sǎodì.	Je balaie le sol avec un balai.
+水桶	水桶有个洞。	Shuǐtǒng yǒu ge dòng.	Il y a un trou dans le seau.
+抹布	抹布很脏。	Mābù hěn zāng.	Le chiffon est sale.
+锤子	锤子太重了。	Chuízi tài zhòng le.	Le marteau est trop lourd.
+钉子	我踩到了钉子。	Wǒ cǎi dào le dīngzi.	J'ai marché sur un clou.
+螺丝	把螺丝拧紧。	Bǎ luósī nǐngjǐn.	Serre la vis.
+剪刀	剪刀不快。	Jiǎndāo bú kuài.	Les ciseaux ne coupent pas.
+梯子	他从梯子上摔下来了。	Tā cóng tīzi shang shuāi xiàlái le.	Il est tombé de l'échelle.
+绳子	绳子断了。	Shéngzi duàn le.	La corde a cassé.
+胶水	我用胶水粘好了。	Wǒ yòng jiāoshuǐ zhān hǎo le.	Je l'ai réparé avec de la colle.
+灯泡	灯泡坏了。	Dēngpào huài le.	L'ampoule a grillé.
+手电筒	太黑了，需要手电筒。	Tài hēi le, xūyào shǒudiàntǒng.	Il fait noir, il faut une lampe de poche.
+开关	按一下开关。	Àn yíxià kāiguān.	Appuie sur l'interrupteur.
+枕头	我买了新枕头。	Wǒ mǎi le xīn zhěntou.	J'ai acheté un nouvel oreiller.
+毯子	这条毯子很暖和。	Zhè tiáo tǎnzi hěn nuǎnhuo.	Cette couverture est chaude.
+被子	被子在地上。	Bèizi zài dìshang.	La couette est par terre.
+窗帘	窗帘是蓝色的。	Chuānglián shì lánsè de.	Le rideau est bleu.
+地毯	得清洁地毯。	Děi qīngjié dìtǎn.	Il faut nettoyer le tapis.
+抽屉	抽屉打不开。	Chōuti dǎ bù kāi.	Le tiroir ne s'ouvre pas.
+架子	架子是空的。	Jiàzi shì kōng de.	L'étagère est vide.
+衣柜	大衣在衣柜里。	Dàyī zài yīguì li.	Le manteau est dans l'armoire.
+闹钟	我把闹钟定在七点。	Wǒ bǎ nàozhōng dìng zài qī diǎn.	J'ai mis le réveil à sept heures.
+相框	我把照片放进了相框。	Wǒ bǎ zhàopiàn fàngjìn le xiāngkuāng.	J'ai mis la photo dans un cadre.
+花瓶	谁打破了花瓶？	Shéi dǎpò le huāpíng?	Qui a cassé le vase ?
+电风扇	电风扇声音很大。	Diànfēngshàn shēngyīn hěn dà.	Le ventilateur est bruyant.
+浴缸	我家没有浴缸。	Wǒ jiā méiyǒu yùgāng.	Nous n'avons pas de baignoire.
+毛衣	这件毛衣很暖和。	Zhè jiàn máoyī hěn nuǎnhuo.	Ce pull est chaud.
+背心	背心太小了。	Bèixīn tài xiǎo le.	Le gilet est trop petit.
+西装	这套西装很适合你。	Zhè tào xīzhuāng hěn shìhé nǐ.	Le costume te va bien.
+领带	红领带很好看。	Hóng lǐngdài hěn hǎokàn.	La cravate rouge est jolie.
+皮带	这条皮带是皮的。	Zhè tiáo pídài shì pí de.	Cette ceinture est en cuir.
+手套	这是你的手套吗？	Zhè shì nǐ de shǒutào ma?	C'est ton gant ?
+围巾	这条围巾很软。	Zhè tiáo wéijīn hěn ruǎn.	Cette écharpe est douce.
+扣子	你能帮我缝扣子吗？	Nǐ néng bāng wǒ féng kòuzi ma?	Peux-tu recoudre le bouton ?
+口袋	口袋破了个洞。	Kǒudài pò le ge dòng.	J'ai un trou dans la poche.
+袖子	袖子上有污点。	Xiùzi shang yǒu wūdiǎn.	Il y a une tache sur la manche.
+项链	这条项链是银的。	Zhè tiáo xiàngliàn shì yín de.	Ce collier est en argent.
+耳环	我找到耳环了！	Wǒ zhǎodào ěrhuán le!	J'ai trouvé la boucle d'oreille !
+戒指	这个戒指很贵。	Zhège jièzhǐ hěn guì.	Cette bague est chère.
+布料	我得再买点儿布料。	Wǒ děi zài mǎi diǎnr bùliào.	Je dois acheter plus de tissu.
+棉	棉的夏天穿很好。	Mián de xiàtiān chuān hěn hǎo.	Le coton est bien pour l'été.
+皮革	这是真的皮革吗？	Zhè shì zhēn de pígé ma?	C'est du vrai cuir ?
+丝绸	这条裙子是丝绸的。	Zhè tiáo qúnzi shì sīchóu de.	Cette robe est en soie.
+羊毛	这是纯羊毛。	Zhè shì chún yángmáo.	C'est de la pure laine.
+针	针扎到了我的手。	Zhēn zhā dào le wǒ de shǒu.	Je me suis piqué la main avec une aiguille.
+线	有红色的线吗？	Yǒu hóngsè de xiàn ma?	As-tu du fil rouge ?
+缝	奶奶教我缝衣服。	Nǎinai jiāo wǒ féng yīfu.	Mamie m'a appris à coudre.
+污点	这是咖啡的污点。	Zhè shì kāfēi de wūdiǎn.	C'est une tache de café.
+时尚	时尚变得很快。	Shíshàng biàn de hěn kuài.	La mode change vite.
+花纹	花纹太复杂了。	Huāwén tài fùzá le.	Le motif est trop compliqué.
+条纹	这只猫有条纹。	Zhè zhī māo yǒu tiáowén.	Ce chat est rayé.
+宽松	我喜欢宽松的衣服。	Wǒ xǐhuan kuānsōng de yīfu.	J'aime un pull bien ample.
+化妆	我不化妆。	Wǒ bú huàzhuāng.	Je ne porte pas de maquillage.
+口红	这支口红多少钱？	Zhè zhī kǒuhóng duōshao qián?	Combien coûte ce rouge à lèvres ?
+香水	我喷了太多香水。	Wǒ pēn le tài duō xiāngshuǐ.	J'ai mis trop de parfum.
+梳子	梳子在包里。	Shūzi zài bāo li.	Le peigne est dans le sac.
+牙刷	我忘了带牙刷。	Wǒ wàng le dài yáshuā.	J'ai oublié ma brosse à dents.
+洗发水	这个洗发水很香。	Zhège xǐfàshuǐ hěn xiāng.	Ce shampooing sent bon.
+刮胡子	他不喜欢刮胡子。	Tā bù xǐhuan guā húzi.	Il n'aime pas se raser.
+胡子	胡子是白的。	Húzi shì bái de.	Sa barbe est blanche.
+秃头	他三十岁就秃头了。	Tā sānshí suì jiù tūtóu le.	Il était chauve à trente ans.
+卷发	宝宝是卷发。	Bǎobao shì juǎnfà.	Le bébé est tout bouclé.
+皱纹	有皱纹很自然。	Yǒu zhòuwén hěn zìrán.	Une ride, c'est naturel.
+纹身	纹身疼吗？	Wénshēn téng ma?	Un tatouage, ça fait mal ?
+狐狸	狐狸的尾巴很长。	Húli de wěiba hěn cháng.	Le renard a une longue queue.
+狼	狼跟狗很像。	Láng gēn gǒu hěn xiàng.	Le loup ressemble au chien.
+鹿	鹿吃草。	Lù chī cǎo.	Le cerf mange de l'herbe.
+长颈鹿	长颈鹿吃叶子。	Chángjǐnglù chī yèzi.	La girafe mange des feuilles.
+斑马	斑马是黑白的。	Bānmǎ shì hēibái de.	Le zèbre est noir et blanc.
+骆驼	我骑过骆驼。	Wǒ qí guò luòtuo.	Je suis déjà monté sur un chameau.
+松鼠	公园里有松鼠。	Gōngyuán li yǒu sōngshǔ.	Il y a un écureuil dans le parc.
+青蛙	青蛙跳进了水里。	Qīngwā tiàojìn le shuǐ li.	La grenouille a sauté dans l'eau.
+乌龟	乌龟活得很久。	Wūguī huódé hěn jiǔ.	La tortue vit longtemps.
+鳄鱼	鳄鱼有很多牙齿。	Èyú yǒu hěn duō yáchǐ.	Le crocodile a beaucoup de dents.
+蝙蝠	洞里有蝙蝠。	Dòng li yǒu biānfú.	Il y a une chauve-souris dans la grotte.
+尾巴	我踩到了猫的尾巴。	Wǒ cǎi dào le māo de wěiba.	J'ai marché sur la queue du chat.
+鲸鱼	我从船上看到了鲸鱼。	Wǒ cóng chuán shang kàndào le jīngyú.	J'ai vu une baleine depuis le bateau.
+海豚	海豚跳起来了！	Hǎitún tiào qǐlai le!	Le dauphin a sauté !
+鲨鱼	鲨鱼过来了！	Shāyú guòlái le!	Le requin s'approche !
+章鱼	章鱼躲在石头下面。	Zhāngyú duǒ zài shítou xiàmiàn.	La pieuvre s'est cachée sous un rocher.
+企鹅	这只企鹅很可爱。	Zhè zhī qǐ'é hěn kě'ài.	Ce pingouin est mignon.
+老鹰	老鹰的眼睛很好。	Lǎoyīng de yǎnjing hěn hǎo.	L'aigle a de bons yeux.
+猫头鹰	晚上能听到猫头鹰的声音。	Wǎnshang néng tīngdào māotóuyīng de shēngyīn.	J'entends une chouette la nuit.
+鸽子	屋顶上有一只鸽子。	Wūdǐng shang yǒu yì zhī gēzi.	Il y a un pigeon sur le toit.
+翅膀	翅膀很漂亮。	Chìbǎng hěn piàoliang.	L'aile est belle.
+羽毛	我捡到了一根白羽毛。	Wǒ jiǎn dào le yì gēn bái yǔmáo.	J'ai ramassé une plume blanche.
+鸟窝	鸟窝里有三个蛋。	Niǎowō li yǒu sān ge dàn.	Il y a trois œufs dans le nid.
+贝壳	这个贝壳很漂亮。	Zhège bèiké hěn piàoliang.	Ce coquillage est joli.
+蚂蚁	蚂蚁很小。	Mǎyǐ hěn xiǎo.	La fourmi est très petite.
+蜜蜂	蜜蜂在花上。	Mìfēng zài huā shang.	L'abeille est sur la fleur.
+蜘蛛	蜘蛛不是昆虫。	Zhīzhū bú shì kūnchóng.	L'araignée n'est pas un insecte.
+蝴蝶	蝴蝶飞走了。	Húdié fēi zǒu le.	Le papillon s'est envolé.
+蚊子	我被蚊子咬了。	Wǒ bèi wénzi yǎo le.	Un moustique m'a piqué.
+苍蝇	我打死了苍蝇。	Wǒ dǎsǐ le cāngying.	J'ai attrapé la mouche.
+农场	农场里有很多动物。	Nóngchǎng li yǒu hěn duō dòngwù.	Il y a beaucoup d'animaux à la ferme.
+山羊	用山羊奶做奶酪。	Yòng shānyáng nǎi zuò nǎilào.	On fait du fromage avec le lait de la chèvre.
+驴	驴在驮东西。	Lǘ zài tuó dōngxi.	L'âne porte la charge.
+收获	收获从秋天开始。	Shōuhuò cóng qiūtiān kāishǐ.	La récolte commence en automne.
+种树	春天可以种树。	Chūntiān kěyǐ zhòng shù.	On peut planter un arbre au printemps.
+拖拉机	拖拉机很吵。	Tuōlājī hěn chǎo.	Le tracteur est bruyant.
+根	根需要水。	Gēn xūyào shuǐ.	La racine a besoin d'eau.
+树枝	树枝断了。	Shùzhī duàn le.	La branche s'est cassée.
+玫瑰	玫瑰有刺。	Méigui yǒu cì.	Une rose a des épines.
+向日葵	向日葵是黄色的。	Xiàngrìkuí shì huángsè de.	Le tournesol est jaune.
+郁金香	我要一朵红色的郁金香。	Wǒ yào yì duǒ hóngsè de yùjīnxiāng.	Une tulipe rouge, s'il vous plaît.
+花束	这个花束是给妈妈的。	Zhège huāshù shì gěi māma de.	Ce bouquet est pour maman.
+松树	松树冬天也是绿的。	Sōngshù dōngtiān yě shì lǜ de.	Le pin est vert même en hiver.
+竹子	竹子长得很快。	Zhúzi zhǎng de hěn kuài.	Le bambou pousse vite.
+仙人掌	不要碰仙人掌。	Bú yào pèng xiānrénzhǎng.	Ne touche pas le cactus.
+草坪	该剪草坪了。	Gāi jiǎn cǎopíng le.	Je dois tondre la pelouse.
+开花	这棵树四月开花。	Zhè kē shù sì yuè kāihuā.	Cet arbre peut fleurir en avril.
+花盆	窗边有个花盆。	Chuāng biān yǒu ge huāpén.	Il y a un pot de fleurs près de la fenêtre.
+瀑布	我听到瀑布的声音。	Wǒ tīngdào pùbù de shēngyīn.	J'entends la cascade.
+山洞	这个山洞很古老。	Zhège shāndòng hěn gǔlǎo.	Cette grotte est très ancienne.
+悬崖	从悬崖上能看到大海。	Cóng xuányá shang néng kàndào dàhǎi.	On voit la mer depuis la falaise.
+沙漠	沙漠里几乎没有水。	Shāmò li jīhū méiyǒu shuǐ.	Il n'y a presque pas d'eau dans le désert.
+岩石	岩石很滑。	Yánshí hěn huá.	Le rocher est glissant.
+泥	猪喜欢泥。	Zhū xǐhuan ní.	Les cochons aiment la boue.
+灰尘	灰尘让我咳嗽。	Huīchén ràng wǒ késou.	La poussière me fait tousser.
+山顶	山顶上有雪。	Shāndǐng shang yǒu xuě.	Il y a de la neige au sommet.
+大陆	非洲大陆很热。	Fēizhōu dàlù hěn rè.	L'Afrique est un continent chaud.
+海岸	海岸很美。	Hǎi'àn hěn měi.	La côte est belle.
+山坡	山坡不高。	Shānpō bù gāo.	La colline n'est pas haute.
+泉水	我们在森林里找到了泉水。	Wǒmen zài sēnlín li zhǎodào le quánshuǐ.	Nous avons trouvé une source dans la forêt.
+火山	火山爆发了。	Huǒshān bàofā le.	Le volcan est entré en éruption.
+地震	地震的时候房子在晃。	Dìzhèn de shíhou fángzi zài huǎng.	Le tremblement de terre a secoué la maison.
+洪水	去年有一场大洪水。	Qùnián yǒu yì chǎng dà hóngshuǐ.	Il y a eu une grande inondation l'an dernier.
+干旱	干旱对农民很不好。	Gānhàn duì nóngmín hěn bù hǎo.	La sécheresse est dure pour les fermiers.
+雷声	你听到雷声了吗？	Nǐ tīngdào léishēng le ma?	As-tu entendu le tonnerre ?
+闪电	闪电击中了一棵树。	Shǎndiàn jī zhòng le yì kē shù.	Un éclair a frappé un arbre.
+大雾	今天早上有大雾。	Jīntiān zǎoshang yǒu dàwù.	Il y avait du brouillard ce matin.
+彩虹	彩虹很美。	Cǎihóng hěn měi.	L'arc-en-ciel est beau.
+毛毛雨	只是毛毛雨，不用伞。	Zhǐshì máomáoyǔ, bú yòng sǎn.	C'est juste de la bruine, pas besoin de parapluie.
+冰雹	昨天下了冰雹。	Zuótiān xià le bīngbáo.	Il y a eu de la grêle hier.
+雪崩	雪崩埋了村子。	Xuěbēng mái le cūnzi.	L'avalanche a touché le village.
+避难所	去避难所！	Qù bìnànsuǒ!	Allez à l'abri !
+幸存者	幸存者需要水。	Xìngcúnzhě xūyào shuǐ.	Le survivant a besoin d'eau.
+废墟	那片废墟很古老。	Nà piàn fèixū hěn gǔlǎo.	La ruine est très ancienne.
+轮子	自行车的轮子弯了。	Zìxíngchē de lúnzi wān le.	La roue du vélo est tordue.
+轮胎	新轮胎很贵。	Xīn lúntāi hěn guì.	Un pneu neuf est cher.
+发动机	发动机的声音很奇怪。	Fādòngjī de shēngyīn hěn qíguài.	Le moteur fait un bruit étrange.
+刹车	刹车不灵了。	Shāchē bù líng le.	Le frein ne marche pas.
+方向盘	方向盘在左边。	Fāngxiàngpán zài zuǒbian.	Le volant est à gauche.
+安全带	安全带能救命。	Ānquándài néng jiùmìng.	La ceinture de sécurité sauve des vies.
+汽油	汽油又涨价了。	Qìyóu yòu zhǎngjià le.	L'essence a encore augmenté.
+卡车	他开卡车。	Tā kāi kǎchē.	Il conduit un camion.
+摩托车	你会骑摩托车吗？	Nǐ huì qí mótuōchē ma?	Sais-tu conduire une moto ?
+超车	他想超车。	Tā xiǎng chāochē.	Il veut nous dépasser.
+隧道	我们穿过隧道。	Wǒmen chuān guò suìdào.	Nous passons par le tunnel.
+飞行员	我想当飞行员。	Wǒ xiǎng dāng fēixíngyuán.	Je veux devenir pilote.
+空姐	我姐姐是空姐。	Wǒ jiějie shì kōngjiě.	Ma sœur est hôtesse de l'air.
+乘客	最后一个乘客上来了。	Zuìhòu yí ge chéngkè shànglái le.	Le dernier passager est à bord.
+登机牌	我丢了登机牌。	Wǒ diū le dēngjīpái.	J'ai perdu ma carte d'embarquement.
+降落	飞机可以在这里降落。	Fēijī kěyǐ zài zhèlǐ jiàngluò.	L'avion peut atterrir ici.
+跑道	跑道很短。	Pǎodào hěn duǎn.	La piste est courte.
+过道	我更喜欢过道的座位。	Wǒ gèng xǐhuan guòdào de zuòwèi.	Je préfère le côté couloir.
+船长	我想跟船长说话。	Wǒ xiǎng gēn chuánzhǎng shuōhuà.	Je veux parler au capitaine.
+灯塔	我们走到灯塔吧。	Wǒmen zǒu dào dēngtǎ ba.	Marchons jusqu'au phare.
+锚	锚很重。	Máo hěn zhòng.	L'ancre est très lourde.
+救生衣	救生衣在座位下面。	Jiùshēngyī zài zuòwèi xiàmiàn.	Le gilet de sauvetage est sous le siège.
+晕船	有晕船的药吗？	Yǒu yùnchuán de yào ma?	Avez-vous quelque chose contre le mal de mer ?
+幼儿园	幼儿园九点开门。	Yòuryuán jiǔ diǎn kāimén.	La maternelle ouvre à neuf heures.
+小学	她在小学教书。	Tā zài xiǎoxué jiāoshū.	Elle enseigne à l'école primaire.
+高中	我很想念高中。	Wǒ hěn xiǎngniàn gāozhōng.	Le lycée me manque.
+校服	我不喜欢校服。	Wǒ bù xǐhuan xiàofú.	Je n'aime pas l'uniforme.
+课程表	我把课程表丢了。	Wǒ bǎ kèchéngbiǎo diū le.	J'ai perdu mon emploi du temps.
+课间休息	课间休息十分钟。	Kèjiān xiūxi shí fēn zhōng.	La récréation dure dix minutes.
+食堂	食堂很便宜。	Shítáng hěn piányi.	La cantine n'est pas chère.
+宿舍	宿舍很吵。	Sùshè hěn chǎo.	Le dortoir est bruyant.
+抄	请抄这个句子。	Qǐng chāo zhège jùzi.	Il faut copier cette phrase.
+划线	我喜欢在重要的地方划线。	Wǒ xǐhuan zài zhòngyào de dìfang huàxiàn.	J'aime souligner les parties importantes.
+笔记	我的笔记在哪儿？	Wǒ de bǐjì zài nǎr?	Où sont mes notes ?
+橡皮	橡皮在桌子下面。	Xiàngpí zài zhuōzi xiàmiàn.	La gomme est sous le bureau.
+尺子	这把尺子三十厘米。	Zhè bǎ chǐzi sānshí límǐ.	Cette règle fait 30 centimètres.
+本子	我买了一个新本子。	Wǒ mǎi le yí ge xīn běnzi.	J'ai acheté un nouveau cahier.
+信封	信封是空的。	Xìnfēng shì kōng de.	L'enveloppe est vide.
+邮票	这张邮票很珍贵。	Zhè zhāng yóupiào hěn zhēnguì.	Ce timbre est rare.
+明信片	这张明信片很漂亮。	Zhè zhāng míngxìnpiàn hěn piàoliang.	La carte postale est jolie.
+日历	我写在日历上。	Wǒ xiě zài rìlì shang.	Je vais le noter sur le calendrier.
+计算器	计算器坏了。	Jìsuànqì huài le.	La calculatrice est cassée.
+打印机	新打印机很快。	Xīn dǎyìnjī hěn kuài.	La nouvelle imprimante est rapide.
+胶带	我们还需要胶带。	Wǒmen hái xūyào jiāodài.	Il faut plus de ruban adhésif.
+物理	他教物理。	Tā jiāo wùlǐ.	Il enseigne la physique.
+化学	我在大学学化学。	Wǒ zài dàxué xué huàxué.	J'ai étudié la chimie à l'université.
+生物学	我在看生物学的书。	Wǒ zài kàn shēngwùxué de shū.	Je lis un livre de biologie.
+原子	原子组成一切。	Yuánzi zǔchéng yíqiè.	L'atome est la base de tout.
+氧气	山上氧气少。	Shān shang yǎngqì shǎo.	Il y a peu d'oxygène en montagne.
+煤气	你关煤气了吗？	Nǐ guān méiqì le ma?	As-tu fermé le gaz ?
+重力	因为重力，苹果会掉下来。	Yīnwèi zhònglì, píngguǒ huì diào xiàlái.	La pomme tombe à cause de la gravité.
+显微镜	这台显微镜很贵。	Zhè tái xiǎnwēijìng hěn guì.	Ce microscope est cher.
+实验室	不要在实验室吃东西。	Bú yào zài shíyànshì chī dōngxi.	Ne mangez pas dans le labo.
+进化	这是一本关于进化的书。	Zhè shì yì běn guānyú jìnhuà de shū.	C'est un livre sur l'évolution des espèces.
+基因	科学家发现了新的基因。	Kēxuéjiā fāxiàn le xīn de jīyīn.	Des scientifiques ont trouvé un nouveau gène.
+液体	这是什么液体？	Zhè shì shénme yètǐ?	Qu'est-ce que ce liquide ?
+宇航员	我儿子想当宇航员。	Wǒ érzi xiǎng dāng yǔhángyuán.	Mon fils veut devenir astronaute.
+火箭	火箭明天出发。	Huǒjiàn míngtiān chūfā.	La fusée part demain.
+卫星	月球是地球的卫星。	Yuèqiú shì dìqiú de wèixīng.	La Lune est un satellite de la Terre.
+银河	银河里有很多星星。	Yínhé li yǒu hěn duō xīngxing.	Il y a beaucoup d'étoiles dans la galaxie.
+外星人	外星人是绿色的。	Wàixīngrén shì lǜsè de.	L'extraterrestre est vert.
+望远镜	我生日收到了望远镜。	Wǒ shēngrì shōudào le wàngyuǎnjìng.	J'ai eu un télescope pour mon anniversaire.
+加上	他会把数字加上。	Tā huì bǎ shùzì jiāshàng.	Il sait ajouter des nombres.
+乘以	孩子在学乘以十。	Háizi zài xué chéngyǐ shí.	L'enfant apprend à multiplier.
+除以	除以一个大数更难。	Chúyǐ yí ge dà shǔ gèng nán.	C'est plus difficile de diviser.
+平均	比平均高。	Bǐ píngjūn gāo.	C'est au-dessus de la moyenne.
+百分比	百分比很高。	Bǎifēnbǐ hěn gāo.	Le pourcentage est élevé.
+三角形	三角形有三条边。	Sānjiǎoxíng yǒu sān tiáo biān.	Un triangle a trois côtés.
+圆圈	孩子在画圆圈。	Háizi zài huà yuánquān.	L'enfant dessine un cercle.
+女演员	她想当女演员。	Tā xiǎng dāng nǚyǎnyuán.	Elle veut devenir actrice.
+主角	谁是主角？	Shéi shì zhǔjué?	Qui a le rôle principal ?
+恐怖片	这部恐怖片真可怕。	Zhè bù kǒngbùpiàn zhēn kěpà.	Ce film d'horreur fait vraiment peur.
+喜剧	那部喜剧不好笑。	Nà bù xǐjù bù hǎo xiào.	Cette comédie n'est pas drôle.
+纪录片	你看那部纪录片了吗？	Nǐ kàn nà bù jìlùpiàn le ma?	As-tu vu le documentaire ?
+漫画	这本漫画很有意思。	Zhè běn mànhuà hěn yǒu yìsi.	Cette bande dessinée est amusante.
+字幕	请打开字幕。	Qǐng dǎkāi zìmù.	Mets les sous-titres, s'il te plaît.
+频道	这个频道只有新闻。	Zhège píndào zhǐyǒu xīnwén.	Cette chaîne de télé ne montre que des infos.
+遥控器	遥控器没电了。	Yáokòngqì méi diàn le.	La télécommande n'a plus de piles.
+录	怎么录视频？	Zěnme lù shìpín?	Comment enregistrer une vidéo ?
+剧情	我没看懂剧情。	Wǒ méi kàn dǒng jùqíng.	Je n'ai pas compris l'intrigue.
+钢琴	钢琴在客厅里。	Gāngqín zài kètīng li.	Le piano est dans le salon.
+吉他	这把吉他很旧。	Zhè bǎ jítā hěn jiù.	Cette guitare est vieille.
+小提琴	小提琴很难。	Xiǎotíqín hěn nán.	Le violon est difficile.
+鼓	孩子在打鼓。	Háizi zài dǎgǔ.	L'enfant tape sur le tambour.
+笛子	笛子很轻。	Dízi hěn qīng.	La flûte est légère.
+合唱团	合唱团很棒。	Héchàngtuán hěn bàng.	La chorale était magnifique.
+节奏	节奏太快了。	Jiézòu tài kuài le.	Le rythme est trop rapide.
+旋律	那个旋律一直在我脑子里。	Nàge xuánlǜ yìzhí zài wǒ nǎozi li.	La mélodie me reste dans la tête.
+作曲家	你最喜欢的作曲家是谁？	Nǐ zuì xǐhuan de zuòqǔjiā shì shéi?	Quel est ton compositeur préféré ?
+歌词	歌词很美。	Gēcí hěn měi.	Les paroles sont belles.
+音箱	我买了新音箱。	Wǒ mǎi le xīn yīnxiāng.	J'ai acheté un nouveau haut-parleur.
+耳机	这副耳机声音很好。	Zhè fù ěrjī shēngyīn hěn hǎo.	Ces écouteurs ont un bon son.
+文学	我想看韩国文学。	Wǒ xiǎng kàn Hánguó wénxué.	Je veux lire de la littérature coréenne.
+童话	那只是童话。	Nà zhǐshì tónghuà.	Ce n'est qu'un conte de fées.
+传说	那个传说很古老。	Nàge chuánshuō hěn gǔlǎo.	La légende est très ancienne.
+段落	这个段落太长了。	Zhège duànluò tài cháng le.	Ce paragraphe est trop long.
+章节	我再看一个章节。	Wǒ zài kàn yí ge zhāngjié.	Je lis encore un chapitre.
+出版社	我在出版社工作。	Wǒ zài chūbǎnshè gōngzuò.	Je travaille dans une maison d'édition.
+诗人	他是诗人，也是画家。	Tā shì shīrén, yě shì huàjiā.	Il est poète et peintre.
+主题	我们换个主题吧。	Wǒmen huàn ge zhǔtí ba.	Changeons de thème.
+引用	我用一句引用开始。	Wǒ yòng yí jù yǐnyòng kāishǐ.	Je commence par une citation.
+草稿	我写完草稿了。	Wǒ xiě wán cǎogǎo le.	J'ai fini le brouillon.
+概括	很难用一句话概括。	Hěn nányòng yí jù huà gàikuò.	C'est difficile à résumer en une phrase.
+拼写	英语的拼写很难。	Yīngyǔ de pīnxiě hěn nán.	L'orthographe anglaise est difficile.
+画笔	我需要更细的画笔。	Wǒ xūyào gèng xì de huàbǐ.	J'ai besoin d'un pinceau plus fin.
+颜料	没有蓝色的颜料了。	Méiyǒu lánsè de yánliào le.	Il n'y a plus de peinture bleue.
+肖像	他画了我的肖像。	Tā huà le wǒ de xiàoxiàng.	Il a peint mon portrait.
+雕像	那座雕像很有名。	Nà zuò diāoxiàng hěn yǒumíng.	La statue est célèbre.
+杰作	他留下了一部杰作。	Tā liú xià le yí bù jiézuò.	Il a laissé un chef-d'œuvre.
+画廊	她开了一家画廊。	Tā kāi le yì jiā huàláng.	Elle a ouvert une galerie d'art.
+陶瓷	我在学做陶瓷。	Wǒ zài xué zuò táocí.	J'apprends la poterie.
+设计	我更喜欢这个设计。	Wǒ gèng xǐhuan zhège shèjì.	Je préfère ce design.
+镜头	不要摸镜头。	Bú yào mō jìngtóu.	Ne touche pas l'objectif photo.
+摄影师	他是婚礼摄影师。	Tā shì hūnlǐ shèyǐngshī.	Il est photographe de mariage.
+黑白	老电影是黑白的。	Lǎo diànyǐng shì hēibái de.	Les vieux films étaient en noir et blanc.
+涂颜色	你可以给这朵花涂颜色。	Nǐ kěyǐ gěi zhè duǒ huā tú yánsè.	Tu peux colorier cette fleur.
+排球	排球很好玩儿。	Páiqiú hěn hǎowánr.	Le volley est amusant.
+拳击	他在练拳击。	Tā zài liàn quánjī.	Il fait de la boxe.
+滑雪	滑雪是很贵的运动。	Huáxuě shì hěn guì de yùndòng.	Le ski coûte cher.
+滑冰	滑冰很难。	Huábīng hěn nán.	Le patinage est difficile.
+马拉松	马拉松有四十二公里。	Mǎlāsōng yǒu sìshí'èr gōnglǐ.	Le marathon fait 42 kilomètres.
+奥运会	我在看奥运会。	Wǒ zài kàn Àoyùnhuì.	Je regarde les Jeux olympiques.
+奖牌	奖牌很重。	Jiǎngpái hěn zhòng.	La médaille est lourde.
+冠军	冠军输了！	Guànjūn shū le!	Le champion a perdu !
+裁判	裁判错了。	Cáipàn cuò le.	L'arbitre s'est trompé.
+体育场	新体育场很大。	Xīn tǐyùchǎng hěn dà.	Le nouveau stade est très grand.
+纪录	那个世界纪录很久了。	Nàge shìjiè jìlù hěn jiǔ le.	Ce record du monde est ancien.
+加油	你会为我加油吗？	Nǐ huì wèi wǒ jiāyóu ma?	Tu vas m'encourager ?
+露营	露营很好玩儿。	Lùyíng hěn hǎowánr.	Le camping, c'est amusant.
+帐篷	帐篷湿了。	Zhàngpéng shī le.	La tente est mouillée.
+睡袋	别忘了睡袋。	Bié wàng le shuìdài.	N'oublie pas ton sac de couchage.
+篝火	篝火灭了。	Gōuhuǒ miè le.	Le feu de camp s'est éteint.
+指南针	我们需要指南针。	Wǒmen xūyào zhǐnánzhēn.	Il nous faut une boussole.
+钓鱼	钓鱼需要耐心。	Diàoyú xūyào nàixīn.	La pêche à la ligne demande de la patience.
+猎人	猎人有两只狗。	Lièrén yǒu liǎng zhī gǒu.	Le chasseur a deux chiens.
+小路	小路很窄。	Xiǎolù hěn zhǎi.	Le sentier est étroit.
+冒险	他喜欢冒险。	Tā xǐhuan màoxiǎn.	Il aime l'aventure.
+探索	我们可以探索山洞。	Wǒmen kěyǐ tànsuǒ shāndòng.	Nous pouvons explorer la grotte.
+游泳池	游泳池的水很凉。	Yóuyǒngchí de shuǐ hěn liáng.	La piscine est froide.
+泳衣	这件泳衣太小了。	Zhè jiàn yǒngyī tài xiǎo le.	Ce maillot de bain est trop petit.
+娃娃	这个娃娃是奶奶的。	Zhège wáwa shì nǎinai de.	Cette poupée était à ma grand-mère.
+拼图	我拼完拼图了！	Wǒ pīn wán pīntú le!	J'ai fini le puzzle !
+国际象棋	爷爷教我国际象棋。	Yéye jiāo wǒ guójì xiàngqí.	Papi m'a appris les échecs.
+骰子	骰子去哪儿了？	Tóuzi qù nǎr le?	Où est le dé ?
+气球	我要红色的气球。	Wǒ yào hóngsè de qìqiú.	Je veux le ballon de baudruche rouge.
+风筝	我们在公园放风筝。	Wǒmen zài gōngyuán fàng fēngzhēng.	On fait voler un cerf-volant au parc.
+秋千	秋千坏了。	Qiūqiān huài le.	La balançoire est cassée.
+游乐场	游乐场在那边。	Yóulèchǎng zài nàbiān.	L'aire de jeux est là-bas.
+魔术	孩子们喜欢魔术。	Háizimen xǐhuan móshù.	Les enfants aiment la magie.
+马戏团	我小时候去过马戏团。	Wǒ xiǎoshíhou qù guò mǎxìtuán.	Je suis allé au cirque quand j'étais petit.
+小丑	我怕小丑。	Wǒ pà xiǎochǒu.	J'ai peur du clown.
+谜语	这个谜语太容易了。	Zhège míyǔ tài róngyì le.	Cette devinette est trop facile.
+躲	躲在哪儿好呢？	Duǒ zài nǎr hǎo ne?	Où se cacher ?
+谦虚	成功了也要谦虚。	Chénggōng le yě yào qiānxū.	Reste modeste, même avec le succès.
+忠诚	他是忠诚的朋友。	Tā shì zhōngchéng de péngyou.	C'est un ami loyal.
+勤奋	那个学生很勤奋。	Nàge xuésheng hěn qínfèn.	Cet élève est travailleur.
+好奇心	出于好奇心，我打开了箱子。	Chūyú hàoqíxīn, wǒ dǎkāi le xiāngzi.	J'ai ouvert la boîte par curiosité.
+勇气	他的勇气让人佩服。	Tā de yǒngqì ràng rén pèifú.	Son courage est incroyable.
+智慧	她的话里有智慧。	Tā dehuà li yǒu zhìhuì.	Il y a de la sagesse dans ses mots.
+好心	好心不用花钱。	Hǎoxīn bú yòng huā qián.	La gentillesse ne coûte rien.
+天赋	光有天赋不够。	Guāng yǒu tiānfù bú gòu.	Le talent ne suffit pas.
+天才	我不是天才。	Wǒ bú shì tiāncái.	Je ne suis pas un génie.
+迷人	这个村子很迷人。	Zhège cūnzi hěn mírén.	Ce village est charmant.
+现实	这个计划不现实。	Zhège jìhuà bú xiànshí.	Ce plan n'est pas réaliste.
+固执	别那么固执。	Bié nàme gùzhí.	Ne sois pas si têtu.
+残忍	世界有时候很残忍。	Shìjiè yǒushíhou hěn cánrěn.	Le monde est parfois cruel.
+贪婪	不要贪婪。	Bú yào tānlán.	Ne sois pas avide.
+傲慢	听起来很傲慢。	Tīng qǐlai hěn àomàn.	Ça semblait arrogant.
+大意	他开车很大意。	Tā kāichē hěn dàyi.	Il est négligent au volant.
+胆小鬼	我不是胆小鬼。	Wǒ bú shì dǎnxiǎoguǐ.	Je ne suis pas un lâche.
+骗子	没人相信骗子。	Méi rén xiāngxìn piànzi.	Personne ne croit un menteur.
+善变	我儿子常常很善变。	Wǒ érzi chángcháng hěn shànbiàn.	Mon fils est souvent capricieux.
+冷漠	别装得那么冷漠。	Bié zhuāngdé nàme lěngmò.	Ne fais pas l'indifférent.
+好斗	你为什么这么好斗？	Nǐ wèishénme zhème hàodòu?	Pourquoi es-tu si agressif ?
+话多	他喝了酒就话多。	Tā hē le jiǔ jiù huà duō.	Il devient bavard quand il boit.
+吹牛	我不想吹牛。	Wǒ bù xiǎng chuīniú.	Je ne veux pas me vanter.
+恐惧	我在他眼里看到了恐惧。	Wǒ zài tā yǎn li kàndào le kǒngjù.	J'ai vu la terreur dans ses yeux.
+绝望	他在绝望中唱歌。	Tā zài juéwàng zhōng chànggē.	Il chantait dans le désespoir.
+热爱	她带着热爱说话。	Tā dài zhe rè ài shuōhuà.	Elle parle avec passion.
+乡愁	乡愁会过去的。	Xiāngchóu huì guòqù de.	Le mal du pays passe.
+赞叹	大家赞叹地看着。	Dàjiā zàntàn de kàn zhe.	Tout le monde regardait avec admiration.
+安心	她安心得哭了。	Tā ānxīn de kū le.	Elle a pleuré de soulagement.
+厌恶	我感到厌恶。	Wǒ gǎndào yànwù.	Je ressens du dégoût.
+同情心	我对那只狗有同情心。	Wǒ duì nà zhī gǒu yǒu tóngqíngxīn.	J'ai de la pitié pour ce chien.
+悲剧	故事以悲剧结束。	Gùshi yǐ bēijù jiéshù.	L'histoire finit en tragédie.
+奇迹	我们需要奇迹。	Wǒmen xūyào qíjì.	Il nous faut un miracle.
+噩梦	那次旅行是一场噩梦。	Nà cì lǚxíng shì yì chǎng èmèng.	Le voyage a été un cauchemar.
+微笑	他微笑着回答。	Tā wēixiào zhe huídá.	Il a répondu avec un sourire.
+记性	她记性特别好。	Tā jìxìng tèbié hǎo.	Sa mémoire est incroyable.
+逻辑	我不懂你的逻辑。	Wǒ bù dǒng nǐ de luójí.	Je ne comprends pas ta logique.
+本能	那只是本能。	Nà zhǐshì běnnéng.	C'est juste l'instinct.
+良心	他没有良心。	Tā méiyǒu liángxīn.	Il n'a pas de conscience.
+灵魂	音乐对灵魂有好处。	Yīnyuè duì línghún yǒu hǎochù.	La musique est bonne pour l'âme.
+哲学	这是我的人生哲学。	Zhè shì wǒ de rénshēng zhéxué.	C'est ma philosophie de vie.
+概念	请解释这个概念。	Qǐng jiěshì zhège gàiniàn.	Expliquez le concept, s'il vous plaît.
+偏见	请不带偏见地听。	Qǐng bú dài piānjiàn de tīng.	Écoutez sans préjugé.
+幻想	不要抱有幻想。	Bú yào bàoyǒu huànxiǎng.	Ne vis pas dans une illusion.
+注意力	这个工作需要注意力。	Zhège gōngzuò xūyào zhùyìlì.	Ce travail demande de l'attention.
+发誓	他要在法庭上发誓。	Tā yào zài fǎtíng shang fāshì.	Il doit jurer au tribunal.
+表白	表白需要勇气。	Biǎobái xūyào yǒngqì.	Il faut du courage pour déclarer sa flamme.
+夸奖	这是夸奖。	Zhè shì kuājiǎng.	C'est un compliment.
+侮辱	我不接受侮辱。	Wǒ bù jiēshòu wǔrǔ.	Je n'accepte aucune insulte.
+责备	妈妈会责备我的。	Māma huì zébèi wǒ de.	Maman va me gronder.
+抱怨	他总是抱怨。	Tā zǒngshì bàoyuàn.	Il a toujours une plainte.
+喊叫	我气得想喊叫。	Wǒ qì de xiǎng hǎnjiào.	J'étais si en colère que je voulais hurler.
+嘟囔	我听到有人嘟囔。	Wǒ tīngdào yǒu rén dūnang.	J'ai entendu quelqu'un marmonner.
+暗示	我明白了你的暗示。	Wǒ míngbai le nǐ de ànshì.	J'ai compris l'indice.
+演示	演示非常好。	Yǎnshì fēicháng hǎo.	La présentation était très bien.
+比喻	这是个好比喻。	Zhè shì ge hǎo bǐyù.	C'est une bonne métaphore.
+谚语	这句谚语是什么意思？	Zhè jù yànyǔ shì shénme yìsi?	Que veut dire ce proverbe ?
+口译员	她儿子是口译员。	Tā érzi shì kǒuyìyuán.	Son fils est interprète.
+母语	你的母语是什么？	Nǐ de mǔyǔ shì shénme?	Quelle est ta langue maternelle ?
+方言	这种方言很难听懂。	Zhè zhǒng fāngyán hěn nán tīngdǒng.	Ce dialecte est difficile à comprendre.
+爬	宝宝开始爬了。	Bǎobao kāishǐ pá le.	Le bébé a commencé à ramper.
+滑倒	小心别滑倒。	Xiǎoxīn bié huádào.	Attention à ne pas glisser.
+跌倒	你可能会被石头绊得跌倒。	Nǐ kěnéng huì bèi shítou bàn de diēdǎo.	Tu pourrais trébucher sur la pierre.
+翻过来	要把鱼翻过来。	Yào bǎ yú fān guòlái.	Tu dois retourner le poisson.
+拥抱	我可以拥抱你吗？	Wǒ kěyǐ yōngbào nǐ ma?	Je peux te faire un câlin ?
+吻	我记得第一个吻。	Wǒ jìde dì-yī ge wěn.	Je me souviens de mon premier baiser.
+掌声	请给点儿掌声！	Qǐng gěi diǎnr zhǎngshēng!	Des applaudissements, s'il vous plaît !
+嚼	这个肉很难嚼。	Zhège ròu hěn nán jiáo.	Cette viande est difficile à mâcher.
+咽	这个药很容易咽。	Zhège yào hěn róngyì yàn.	Ce comprimé est facile à avaler.
+舔	不要舔盘子。	Bú yào tiǎn pánzi.	Il ne faut pas lécher l'assiette.
+挠	小心，猫会挠人。	Xiǎoxīn, māo huì náo rén.	Le chat peut gratter.
+跪	在国王面前要跪下。	Zài guówáng miàn qián yào guì xià.	Il faut s'agenouiller devant le roi.
+窒息	我觉得要窒息了。	Wǒ juéde yào zhìxī le.	J'ai cru m'étouffer.
+祖父母	我常去看祖父母。	Wǒ cháng qù kàn zǔfùmǔ.	Je rends souvent visite à mes grands-parents.
+堂兄	他是我堂兄。	Tā shì wǒ tángxiōng.	C'est mon cousin.
+侄子	我给侄子买了书。	Wǒ gěi zhízi mǎi le shū.	J'ai acheté un livre à mon neveu.
+侄女	今天是我侄女的生日。	Jīntiān shì wǒ zhínǚ de shēngrì.	C'est l'anniversaire de ma nièce.
+舅舅	舅舅来机场接我。	Jiùjiu lái jīchǎng jiē wǒ.	Mon oncle vient à l'aéroport.
+姑姑	姑姑一个人住。	Gūgu yí ge rén zhù.	Ma tante vit seule.
+双胞胎	这对双胞胎长得一样。	Zhè duì shuāngbāotāi zhǎng de yíyàng.	Les jumeaux se ressemblent.
+独生子	独生子有时候很孤单。	Dúshēngzi yǒushíhou hěn gūdān.	Un enfant unique est parfois seul.
+婆婆	婆婆明天来。	Pópo míngtiān lái.	Ma belle-mère vient demain.
+儿媳	她和儿媳关系很好。	Tā hé érxí guānxi hěn hǎo.	Elle s'entend bien avec sa belle-fille.
+祖先	这是我们祖先的房子。	Zhè shì wǒmen zǔxiān de fángzi.	C'est la maison de notre ancêtre.
+孤儿	他们收养了那个孤儿。	Tāmen shōuyǎng le nàge gū'ér.	Ils ont adopté l'orphelin.
+寡妇	那个寡妇一个人住。	Nàge guǎfù yí ge rén zhù.	La veuve vit seule.
+诞生	生命的诞生是奇迹。	Shēngmìng de dànshēng shì qíjì.	La naissance est un miracle.
+婴儿	婴儿睡得很多。	Yīng'ér shuì de hěn duō.	Un nourrisson dort beaucoup.
+尿布	尿布用完了。	Niàobù yòng wán le.	Il n'y a plus une seule couche.
+婴儿车	宝宝在婴儿车里睡觉。	Bǎobao zài yīng'érchē li shuìjiào.	Le bébé dort dans la poussette.
+童年	我记得我的童年。	Wǒ jìde wǒ de tóngnián.	Je me souviens de mon enfance.
+青少年	青少年需要很多睡眠。	Qīngshàonián xūyào hěn duō shuìmián.	Un adolescent a besoin de beaucoup de sommeil.
+成年人	这部电影是给成年人看的。	Zhè bù diànyǐng shì gěi chéngniánrén kàn de.	Ce film est pour un adulte.
+老人	老人慢慢地走。	Lǎorén mànmàn de zǒu.	Le vieillard marche lentement.
+新娘	新娘在哭。	Xīnniáng zài kū.	La mariée pleure.
+新郎	新郎迟到了！	Xīnláng chídào le!	Le marié est en retard !
+蜜月	蜜月很完美。	Mìyuè hěn wánměi.	La lune de miel était parfaite.
+葬礼	很多人来参加葬礼。	Hěn duō rén lái cānjiā zànglǐ.	Beaucoup de gens sont venus à l'enterrement.
+坟墓	他们找到了国王的坟墓。	Tāmen zhǎodào le guówáng de fénmù.	Ils ont trouvé la tombe d'un roi.
+遗产	他们因为遗产吵架。	Tāmen yīnwèi yíchǎn chǎojià.	Ils se sont disputés pour l'héritage.
+神	他是大海的神。	Tā shì dàhǎi de shén.	C'est le dieu de la mer.
+天堂	有天堂吗？	Yǒu tiāntáng ma?	Est-ce que le paradis existe ?
+地狱	夏天的地铁像地狱。	Xiàtiān de dìtiě xiàng dìyù.	Le métro en été, c'est l'enfer.
+天使	天使有翅膀。	Tiānshǐ yǒu chìbǎng.	Un ange a des ailes.
+魔鬼	魔鬼是红色的。	Móguǐ shì hóngsè de.	Le diable est rouge.
+鬼	你见过鬼吗？	Nǐ jiàn guò guǐ ma?	As-tu déjà vu un fantôme ?
+祈祷	是祈祷的时间了。	Shì qídǎo de shíjiān le.	C'est l'heure de la prière.
+和尚	和尚在敲钟。	Héshang zài qiāo zhōng.	Le moine sonne la cloche.
+神父	我跟神父谈过。	Wǒ gēn shénfu tán guò.	J'ai parlé au prêtre.
+圣经	这本圣经很旧。	Zhè běn Shèngjīng hěn jiù.	Cette Bible est très ancienne.
+圣诞节	圣诞节你做什么？	Shèngdànjié nǐ zuò shénme?	Que fais-tu à Noël ?
+复活节	复活节在春天。	Fùhuójié zài chūntiān.	Pâques est au printemps.
+迷信	我不相信迷信。	Wǒ bù xiāngxìn míxìn.	Je ne crois pas à la superstition.
+命运	命运可以改变吗？	Mìngyùn kěyǐ gǎibiàn ma?	Peut-on changer le destin ?
+国王	那位国王很年轻。	Nà wèi guówáng hěn niánqīng.	Le roi était très jeune.
+女王	我想见女王。	Wǒ xiǎng jiàn nǚwáng.	Je veux rencontrer la reine.
+王子	那个王子很孤单。	Nàge wángzǐ hěn gūdān.	Le prince est seul.
+公主	我女儿想当公主。	Wǒ nǚ'ér xiǎng dāng gōngzhǔ.	Ma fille veut être une princesse.
+王国	王国存在了一百年。	Wángguó cúnzài le yì bǎi nián.	Le royaume a duré cent ans.
+帝国	那是一个强大的帝国。	Nà shì yí ge qiángdà de dìguó.	C'était un empire puissant.
+奴隶	我不是你的奴隶。	Wǒ bú shì nǐ de núlì.	Je ne suis pas ton esclave.
+王冠	谁偷了王冠？	Shéi tōu le wángguān?	Qui a volé la couronne ?
+宝藏	我们找到宝藏了！	Wǒmen zhǎodào bǎozàng le!	Nous avons trouvé le trésor !
+剑	他拔出了剑。	Tā báchū le jiàn.	Il a tiré son épée.
+骑士	骑士遵守了诺言。	Qíshì zūnshǒu le nuòyán.	Le chevalier a tenu parole.
+考古学家	我以前想当考古学家。	Wǒ yǐqián xiǎng dāng kǎogǔxuéjiā.	Je voulais devenir archéologue.
+键盘	这个键盘很安静。	Zhège jiànpán hěn ānjìng.	Ce clavier est silencieux.
+鼠标	我需要新鼠标。	Wǒ xūyào xīn shǔbiāo.	J'ai besoin d'une nouvelle souris.
+笔记本电脑	我在咖啡馆用笔记本电脑工作。	Wǒ zài kāfēiguǎn yòng bǐjìběn diànnǎo gōngzuò.	Je travaille sur mon ordinateur portable au café.
+文件夹	文件夹是空的。	Wénjiànjiā shì kōng de.	Le dossier est vide.
+链接	链接打不开。	Liànjiē dǎ bù kāi.	Le lien ne marche pas.
+用户名	这个用户名已经有了。	Zhège yònghùmíng yǐjīng yǒu le.	Ce nom d'utilisateur est déjà pris.
+黑客	黑客只是开玩笑。	Hēikè zhǐshì kāi wánxiào.	Le pirate informatique s'amusait.
+更新	更新要很长时间。	Gēngxīn yào hěn chángshíjiān.	La mise à jour prend du temps.
+设置	可以在设置里改语言。	Kěyǐ zài shèzhì li gǎi yǔyán.	On peut changer la langue dans les paramètres.
+拷贝	你能拷贝一下吗？	Nǐ néng kǎobèi yíxià ma?	Peux-tu faire une copie ?
+充电器	我把充电器忘在酒店了。	Wǒ bǎ chōngdiànqì wàng zài jiǔdiàn le.	J'ai oublié mon chargeur à l'hôtel.
+推送	来了一条新推送。	Lái le yì tiáo xīn tuīsòng.	Tu as une nouvelle notification.
+网店	她开了一家网店。	Tā kāi le yì jiā wǎngdiàn.	Elle a ouvert une boutique en ligne.
+出口	大米出口减少了。	Dàmǐ chūkǒu jiǎnshǎo le.	L'exportation de riz a baissé.
+进口	水果禁止进口。	Shuǐguǒ jìnzhǐ jìnkǒu.	L'importation de fruits est interdite.
+仓库	他在仓库工作。	Tā zài cāngkù gōngzuò.	Il travaille dans un entrepôt.
+原料	原料不够。	Yuánliào bú gòu.	Il manque de la matière première.
+石油	他们发现了石油。	Tāmen fāxiàn le shíyóu.	Ils ont découvert du pétrole.
+煤	煤会污染空气。	Méi huì wūrǎn kōngqì.	Le charbon pollue l'air.
+电	我们要省电。	Wǒmen yào shěngdiàn.	Il faut économiser l'électricité.
+钢铁	钢铁很坚固。	Gāngtiě hěn jiāngù.	L'acier est très solide.
+铜	小偷把铜偷走了。	Xiǎotōu bǎ tóng tōuzǒu le.	Le voleur a volé du cuivre.
+供应	供应不够。	Gōngyìng bú gòu.	L'approvisionnement est insuffisant.
+需求	夏天需求会增加。	Xiàtiān xūqiú huì zēngjiā.	La demande augmente en été.
+对手	对手赢了。	Duìshǒu yíng le.	Le rival a gagné.
+厨师	他是一位很棒的厨师。	Tā shì yí wèi hěn bàng de chúshī.	C'est un excellent cuisinier.
+面包师	面包师在烤面包。	Miànbāoshī zài kǎomiànbāo.	Le boulanger fait du pain.
+肉店老板	肉店老板在磨刀。	Ròudiàn lǎobǎn zài módāo.	Le boucher aiguise son couteau.
+理发师	我的理发师很热情。	Wǒ de lǐfàshī hěn rèqíng.	Ma coiffeuse est gentille.
+裁缝	我认识一个好裁缝。	Wǒ rènshi yí ge hǎo cáifeng.	Je connais un bon tailleur.
+修理工	我叫了修理工。	Wǒ jiào le xiūlǐgōng.	J'ai appelé un mécanicien.
+水管工	请水管工很贵。	Qǐng shuǐguǎngōng hěn guì.	Le plombier est cher.
+电工	我们需要电工。	Wǒmen xūyào diàngōng.	Il nous faut un électricien.
+木匠	我爷爷是木匠。	Wǒ yéye shì mùjiang.	Mon grand-père était menuisier.
+渔夫	渔夫抓到了一条大鱼。	Yúfū zhuādào le yì tiáo dà yú.	Le pêcheur a pris un gros poisson.
+药剂师	药剂师推荐了这个药。	Yàojìshī tuījiàn le zhège yào.	Le pharmacien a recommandé ce médicament.
+兽医	兽医很爱动物。	Shòuyī hěn ài dòngwù.	Le vétérinaire aime les animaux.
+保安	晚上有保安。	Wǎnshang yǒu bǎo'ān.	Il y a un vigile la nuit.
+保姆	孩子们喜欢保姆。	Háizimen xǐhuan bǎomǔ.	Les enfants aiment la nounou.

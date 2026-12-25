@@ -1,0 +1,632 @@
+# B2+ ① · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+negotiate	It takes time to negotiate.		Hace falta tiempo para pactar.
+agreement	There is no agreement yet.		Todavía no hay acuerdo.
+compromise	This is a good compromise.		Es un buen término medio.
+condition	That condition is too hard.		Esa condición es muy dura.
+proposal	He refused my proposal.		Rechazó mi oferta.
+signature	Where is the signature?		¿Dónde está la firma?
+cooperate	He doesn't want to cooperate.		No quiere cooperar.
+partner	I'm looking for a partner.		Busco un socio.
+interest	He only thinks of his own interest.		Solo piensa en su propio interés.
+give in	Sometimes you have to give in.		A veces hay que ceder.
+conflict	The conflict got worse.		El choque fue a peor.
+mediate	She wants to mediate between them.		Ella quiere mediar entre los dos.
+department	Our department is small.		Nuestro departamento es pequeño.
+headquarters	I'm going to headquarters tomorrow.		Mañana voy a la sede.
+branch	The branch is near the station.		La sucursal está cerca de la estación.
+secretary	The secretary is busy now.		La secretaria está ocupada.
+intern	The intern comes early every day.		El becario llega temprano todos los días.
+founder	He is the founder of this company.		Es el fundador de esta empresa.
+staff	We are short of staff.		Falta personal.
+duties	He knows the duties well.		Conoce bien las funciones.
+minutes	Who is writing the minutes?		¿Quién escribe el acta?
+working hours	What are your working hours?		¿Cómo es la jornada laboral?
+paid leave	Paid leave is important.		Las vacaciones pagadas son importantes.
+stock	He bought one stock.		Compró una acción.
+interest on savings	I have to pay interest on savings.		Tengo que pagar los intereses.
+real estate	Real estate is expensive.		Un inmueble es caro.
+exchange rate	What is the exchange rate?		¿Cuál es el tipo de cambio?
+banknote	This banknote is fake.		Este billete es falso.
+coin	This coin is old.		Esta moneda es antigua.
+vault	The money is in the vault.		El dinero está en la caja fuerte.
+bankruptcy	The company avoided bankruptcy.		La empresa evitó la quiebra.
+fortune	Her fortune is huge.		Su fortuna es enorme.
+transfer money	Can I transfer money here?		¿Puedo hacer una transferencia aquí?
+accountant	My brother is an accountant.		Mi hermano es contable.
+landlord	I'll call the landlord.		Voy a llamar al casero.
+tenant	I'm looking for a tenant.		Busco un inquilino.
+deposit	I got the deposit back.		Me devolvieron la fianza.
+studio	This studio is bright.		Este estudio es luminoso.
+balcony	The balcony is big.		El balcón es grande.
+basement	The bicycle is in the basement.		La bicicleta está en el sótano.
+attic	The attic is hot in summer.		El ático es caluroso en verano.
+ceiling	The ceiling is white.		El techo es blanco.
+hallway	The hallway is long.		El pasillo es largo.
+garage	Please close the garage door.		Cierre la puerta del garaje, por favor.
+fence	The dog jumped over the fence.		El perro saltó la valla.
+doorbell	Did you hear the doorbell?		¿Oíste el timbre?
+courthouse	I have to go to the courthouse tomorrow.		Mañana tengo que ir al juzgado.
+suspect	The suspect ran away.		El sospechoso huyó.
+victim	We must help the victim.		Hay que ayudar a la víctima.
+murder	This book is about a murder.		Este libro trata de un asesinato.
+fine	The fine is high.		La multa es alta.
+fraud	Beware of fraud.		Cuidado con la estafa.
+illegal	Is it illegal here?		¿Es ilegal aquí?
+legal	Is that legal?		¿Eso es legal?
+sue	You can sue.		Usted puede demandar.
+defend	Who will defend me?		¿Quién me va a defender?
+confess	You should confess.		Debes confesar.
+detective	I want to be a detective.		Quiero ser detective.
+ambassador	I spoke with the ambassador.		Hablé con el embajador.
+embassy	The embassy is closed today.		La embajada está cerrada hoy.
+parliament	There are many people in front of parliament.		Hay mucha gente delante del parlamento.
+mayor	The new mayor is a woman.		El nuevo alcalde es una mujer.
+candidate	She is a good candidate.		Ella es un buen candidato.
+dictator	The dictator was cruel.		El dictador era cruel.
+revolution	The revolution changed everything.		La revolución lo cambió todo.
+treaty	This treaty is important.		Este tratado es importante.
+flag	The flag is red and white.		La bandera es roja y blanca.
+refugee	The refugee needs a home.		El refugiado necesita un hogar.
+protester	The protester shouted.		El manifestante gritó.
+speech	I have to prepare a speech.		Tengo que preparar un discurso.
+soldier	My grandfather was a soldier.		Mi abuelo era soldado.
+army	The army entered the city.		El ejército entró en la ciudad.
+weapon	He had no weapon.		No tenía arma.
+gun	The police officer has a gun.		El policía tiene una pistola.
+bomb	They found an old bomb.		Encontraron una bomba vieja.
+enemy	The enemy is near.		El enemigo está cerca.
+battle	Many people died in the battle.		Mucha gente murió en la batalla.
+victory	It was a big victory.		Fue una gran victoria.
+defeat	The defeat was painful.		La derrota fue dolorosa.
+attack	This dog can attack.		Este perro puede atacar.
+surrender	We will not surrender.		No vamos a rendirnos.
+hero	Every child loves a hero.		A todos los niños les gusta un héroe.
+muscle	The heart is a muscle.		El corazón es un músculo.
+lung	The doctor is listening to the lung.		El médico escucha el pulmón.
+liver	Alcohol is bad for the liver.		El alcohol es malo para el hígado.
+kidney	She needs a kidney.		Ella necesita un riñón.
+nerve	This nerve goes to the arm.		Este nervio llega hasta el brazo.
+cell	I saw a cell under the microscope.		Vi una célula en el microscopio.
+elbow	I hit my elbow.		Me golpeé el codo.
+wrist	She has a thin wrist.		Ella tiene la muñeca fina.
+ankle	My ankle still hurts.		Todavía me duele el tobillo.
+thumb	The baby is sucking a thumb.		El bebé se chupa el pulgar.
+fingernail	The fingernail is too long.		La uña está muy larga.
+forehead	He has a wide forehead.		Tiene la frente ancha.
+cheek	One cheek is red.		La mejilla está roja.
+chin	My chin hurts.		Me duele la barbilla.
+lip	I bit my lip.		Me mordí el labio.
+tongue	Show me your tongue.		Enséñeme la lengua.
+eyebrow	She raised an eyebrow.		Ella levantó una ceja.
+operating room	You can't enter the operating room.		No se puede entrar en el quirófano.
+waiting room	The waiting room is full.		La sala de espera está llena.
+bandage	The bandage is too tight.		La venda está muy apretada.
+band-aid	I put a band-aid on the cut.		Me puse una tirita en la herida.
+wheelchair	I'll push the wheelchair.		Yo empujo la silla de ruedas.
+virus	The virus spreads fast.		El virus se propaga rápido.
+germ	Soap kills the germ.		El jabón mata el germen.
+cancer	They found the cancer early.		Encontraron el cáncer pronto.
+diabetes	Sweets are bad for diabetes.		Los dulces son malos para la diabetes.
+blood pressure	The blood pressure is high.		La tensión arterial es alta.
+pregnant	My sister is pregnant.		Mi hermana está embarazada.
+vomit	The child started to vomit.		El niño empezó a vomitar.
+sneeze	I have to sneeze.		Voy a estornudar.
+thermometer	The thermometer says 38 degrees.		El termómetro marca 38 grados.
+side effect	Sleepiness is a side effect.		El sueño es un efecto secundario.
+spoon	I eat with a spoon.		Como con una cuchara.
+fork	Do you have a fork?		¿Tiene un tenedor?
+knife	Be careful with the knife.		Ten cuidado con el cuchillo.
+plate	There is bread on the plate.		Hay pan en el plato.
+bowl	This bowl is empty.		Este cuenco está vacío.
+pot	I boil water in the pot.		Hiervo agua en la olla.
+frying pan	This frying pan is heavy.		Esta sartén es pesada.
+kettle	I bought a new kettle.		Compré una tetera nueva.
+microwave	The microwave is broken.		El microondas está roto.
+cutting board	The cutting board is made of wood.		La tabla de cortar es de madera.
+lid	The lid won't open.		La tapa no se abre.
+tray	The tray is heavy.		La bandeja pesa mucho.
+sink	The sink is clogged.		El fregadero está atascado.
+faucet	The faucet is leaking.		El grifo gotea.
+cucumber	I put cucumber in the salad.		Pongo pepino en la ensalada.
+cabbage	I'm making cabbage soup.		Hago sopa de repollo.
+spinach	The child hates spinach.		El niño odia la espinaca.
+mushroom	I found a mushroom in the forest.		Encontré una seta en el bosque.
+eggplant	The eggplant is purple.		La berenjena es morada.
+pumpkin	I like pumpkin soup.		Me gusta la sopa de calabaza.
+corn	The chicken is eating corn.		El pollo come maíz.
+bean	I planted a bean.		Planté un frijol.
+garlic	No garlic, please.		Sin ajo, por favor.
+ginger	Ginger is good for a cold.		El jengibre es bueno para el resfriado.
+wheat	He grows wheat.		Cultiva trigo.
+peanut	Have a peanut.		Toma un cacahuete.
+peach	One peach, please.		Un melocotón, por favor.
+pear	This pear is still hard.		Esta pera todavía está dura.
+cherry	This cherry is sour.		Esta cereza está ácida.
+lemon	I put lemon in my tea.		Pongo limón en el té.
+pineapple	There is pineapple on the pizza.		Hay piña en la pizza.
+mango	I drink mango juice.		Bebo zumo de mango.
+plum	Do you want a plum?		¿Quieres una ciruela?
+coconut	How do you open a coconut?		¿Cómo se abre un coco?
+walnut	The squirrel is eating a walnut.		La ardilla come una nuez.
+seed	This seed is very small.		Esta semilla es muy pequeña.
+peel	The peel is thick.		La cáscara es gruesa.
+ripe	This melon isn't ripe yet.		Este melón todavía no está maduro.
+vinegar	The smell of vinegar is strong.		El olor del vinagre es fuerte.
+soy sauce	We're out of soy sauce.		Se acabó la salsa de soja.
+honey	Bees make honey.		Las abejas hacen miel.
+jam	Grandma is making jam.		La abuela hace mermelada.
+cookie	This cookie is crispy.		Esta galleta está crujiente.
+candy	I gave the child some candy.		Le di un caramelo al niño.
+chocolate	The chocolate melted.		El chocolate se derritió.
+ice cream	The ice cream is melting.		El helado se está derritiendo.
+champagne	The champagne is cold.		El champán está frío.
+wine	This wine is expensive.		Este vino es caro.
+orange juice	There is no orange juice.		No hay zumo de naranja.
+yogurt	The yogurt is in the fridge.		El yogur está en la nevera.
+tasteless	Without salt it's tasteless.		Sin sal está soso.
+shrimp	I have a shrimp allergy.		Soy alérgico a la gamba.
+crab	I saw a crab on the beach.		Vi un cangrejo en la playa.
+squid	I like fried squid.		Me gusta el calamar frito.
+salmon	Salmon is pink.		El salmón es rosado.
+tuna	The tuna swims fast.		El atún nada rápido.
+oyster	This oyster is fresh.		Esta ostra está fresca.
+sausage	The sausage is salty.		La salchicha está salada.
+ham	Please slice the ham thinly.		Corte el jamón fino, por favor.
+lamb	The lamb is tender.		El cordero está tierno.
+turkey	A turkey is bigger than a chicken.		El pavo es más grande que el pollo.
+fishbone	A fishbone is stuck in my throat.		Tengo una espina en la garganta.
+vegetarian	A vegetarian doesn't eat meat.		Un vegetariano no come carne.
+broom	I sweep the floor with a broom.		Barro el suelo con la escoba.
+bucket	There is a hole in the bucket.		Hay un agujero en el cubo.
+rag	The rag is dirty.		El trapo está sucio.
+hammer	The hammer is too heavy.		El martillo pesa demasiado.
+nail	I stepped on a nail.		Pisé un clavo.
+screw	Tighten the screw.		Aprieta el tornillo.
+scissors	The scissors don't cut.		Las tijeras no cortan.
+ladder	He fell off the ladder.		Se cayó de la escalera de mano.
+rope	The rope broke.		Se rompió la cuerda.
+glue	I fixed it with glue.		Lo pegué con pegamento.
+light bulb	The light bulb burned out.		Se fundió la bombilla.
+flashlight	It's dark; we need a flashlight.		Está oscuro, necesitamos una linterna.
+switch	Press the switch.		Pulsa el interruptor.
+pillow	I bought a new pillow.		Compré una almohada nueva.
+blanket	This blanket is warm.		Esta manta es cálida.
+quilt	The quilt is on the floor.		El edredón está en el suelo.
+curtain	The curtain is blue.		La cortina es azul.
+carpet	We have to clean the carpet.		Hay que limpiar la alfombra.
+drawer	The drawer won't open.		El cajón no se abre.
+shelf	The shelf is empty.		El estante está vacío.
+closet	The coat is in the closet.		El abrigo está en el armario.
+alarm clock	I set the alarm clock for seven.		Puse el despertador a las siete.
+picture frame	I put the photo in a picture frame.		Puse la foto en un marco.
+vase	Who broke the vase?		¿Quién rompió el florero?
+fan	The fan is loud.		El ventilador hace ruido.
+bathtub	We don't have a bathtub.		No tenemos bañera.
+sweater	This sweater is warm.		Este jersey es cálido.
+vest	The vest is too small.		El chaleco es demasiado pequeño.
+suit	The suit looks good on you.		El traje te queda bien.
+tie	The red tie is nice.		La corbata roja es bonita.
+belt	This belt is leather.		Este cinturón es de cuero.
+glove	Is this your glove?		¿Es tu guante?
+scarf	This scarf is soft.		Esta bufanda es suave.
+button	Can you sew on the button?		¿Puedes coser el botón?
+pocket	There is a hole in my pocket.		Tengo un agujero en el bolsillo.
+sleeve	There is a stain on the sleeve.		Hay una mancha en la manga.
+necklace	This necklace is silver.		Este collar es de plata.
+earring	I found the earring!		¡Encontré el pendiente!
+fabric	I have to buy more fabric.		Tengo que comprar más tela.
+cotton	Cotton is good for summer.		El algodón es bueno para el verano.
+leather	Is this real leather?		¿Es cuero de verdad?
+silk	This dress is silk.		Este vestido es de seda.
+wool	This is pure wool.		Es pura lana.
+needle	I pricked my hand with a needle.		Me pinché la mano con la aguja.
+thread	Do you have red thread?		¿Tienes hilo rojo?
+sew	Grandma taught me to sew.		La abuela me enseñó a coser.
+stain	It's a coffee stain.		Es una mancha de café.
+fashion	Fashion changes fast.		La moda cambia rápido.
+pattern	The pattern is too complicated.		El estampado es demasiado complicado.
+striped	This cat is striped.		Este gato es a rayas.
+loose	I like loose clothes.		Me gusta un jersey holgado.
+makeup	I don't wear makeup.		No llevo maquillaje.
+lipstick	How much is this lipstick?		¿Cuánto cuesta este pintalabios?
+perfume	I put on too much perfume.		Me puse demasiado perfume.
+comb	The comb is in the bag.		El peine está en el bolso.
+toothbrush	I forgot my toothbrush.		Olvidé el cepillo de dientes.
+toothpaste	Please buy toothpaste.		Compra pasta de dientes, por favor.
+shampoo	This shampoo smells nice.		Este champú huele bien.
+shave	He doesn't like to shave.		No le gusta afeitarse.
+beard	His beard is white.		Su barba es blanca.
+bald	He was bald at thirty.		A los treinta ya era calvo.
+curly	The baby's hair is curly.		El bebé tiene el pelo rizado.
+wrinkle	A wrinkle is natural.		Una arruga es algo natural.
+tattoo	Does a tattoo hurt?		¿Duele un tatuaje?
+fox	The fox has a long tail.		El zorro tiene la cola larga.
+wolf	A wolf looks like a dog.		El lobo se parece al perro.
+deer	The deer eats grass.		El ciervo come hierba.
+giraffe	The giraffe eats leaves.		La jirafa come hojas.
+zebra	The zebra is black and white.		La cebra es blanca y negra.
+camel	I have ridden a camel.		He montado en un camello.
+squirrel	There is a squirrel in the park.		Hay una ardilla en el parque.
+frog	The frog jumped into the water.		La rana saltó al agua.
+turtle	A turtle lives a long time.		La tortuga vive mucho tiempo.
+crocodile	The crocodile has many teeth.		El cocodrilo tiene muchos dientes.
+bat	There is a bat in the cave.		Hay un murciélago en la cueva.
+tail	I stepped on the cat's tail.		Le pisé la cola al gato.
+whale	I saw a whale from the boat.		Vi una ballena desde el barco.
+dolphin	The dolphin jumped!		¡El delfín saltó!
+shark	The shark is coming closer!		¡El tiburón se acerca!
+octopus	The octopus hid under a rock.		El pulpo se escondió bajo una roca.
+penguin	This penguin is cute.		Este pingüino es mono.
+eagle	The eagle has good eyes.		El águila tiene buena vista.
+owl	I hear an owl at night.		De noche oigo un búho.
+pigeon	There is a pigeon on the roof.		Hay una paloma en el tejado.
+wing	The wing is beautiful.		El ala es bonita.
+feather	I picked up a white feather.		Recogí una pluma blanca.
+nest	There are three eggs in the nest.		Hay tres huevos en el nido.
+seashell	This seashell is pretty.		Esta concha es bonita.
+ant	The ant is very small.		La hormiga es muy pequeña.
+bee	The bee is on the flower.		La abeja está en la flor.
+spider	A spider is not an insect.		La araña no es un insecto.
+butterfly	The butterfly flew away.		La mariposa se fue volando.
+mosquito	A mosquito bit me.		Me picó un mosquito.
+housefly	I caught the housefly.		Atrapé la mosca.
+farm	There are many animals on the farm.		Hay muchos animales en la granja.
+goat	They make cheese from goat milk.		Con la leche de la cabra se hace queso.
+donkey	The donkey carries the load.		El burro lleva la carga.
+harvest	The harvest starts in autumn.		La cosecha empieza en otoño.
+plant a tree	You can plant a tree in spring.		En primavera se puede plantar un árbol.
+tractor	The tractor is noisy.		El tractor hace mucho ruido.
+root	The root needs water.		La raíz necesita agua.
+twig	The twig broke.		La rama se rompió.
+rose	A rose has thorns.		Una rosa tiene espinas.
+sunflower	The sunflower is yellow.		El girasol es amarillo.
+tulip	One red tulip, please.		Un tulipán rojo, por favor.
+bouquet	This bouquet is for Mom.		Este ramo es para mamá.
+pine	The pine is green in winter too.		El pino es verde también en invierno.
+bamboo	Bamboo grows fast.		El bambú crece rápido.
+cactus	Don't touch the cactus.		No toques el cactus.
+lawn	I have to mow the lawn.		Tengo que cortar el césped.
+bloom	This tree can bloom in April.		Este árbol puede florecer en abril.
+flowerpot	There is a flowerpot by the window.		Hay una maceta junto a la ventana.
+waterfall	I can hear the waterfall.		Oigo la cascada.
+cave	This cave is very old.		Esta cueva es muy antigua.
+cliff	You can see the sea from the cliff.		Desde el acantilado se ve el mar.
+rock	The rock is slippery.		La roca está resbaladiza.
+mud	Pigs like mud.		A los cerdos les gusta el barro.
+dust	The dust makes me cough.		El polvo me hace toser.
+summit	There is snow on the summit.		Hay nieve en la cima.
+continent	Africa is a hot continent.		África es un continente cálido.
+coast	The coast is beautiful.		El litoral es bonito.
+hill	The hill is not high.		La loma no es alta.
+water source	We found a water source in the forest.		Encontramos un manantial en el bosque.
+rainbow	The rainbow is beautiful.		El arco iris es bonito.
+drizzle	It's just drizzle; no umbrella needed.		Es solo llovizna, no hace falta paraguas.
+hail	There was hail yesterday.		Ayer hubo granizo.
+avalanche	The avalanche hit the village.		La avalancha golpeó el pueblo.
+shelter	Go to the shelter!		¡Vaya al refugio!
+survivor	The survivor needs water.		El superviviente necesita agua.
+ruins	The ruins are very old.		La ruina es muy antigua.
+wheel	The bicycle wheel is bent.		La rueda de la bicicleta está torcida.
+tire	A new tire is expensive.		Un neumático nuevo es caro.
+engine	The engine sounds strange.		El motor suena raro.
+brake	The brake doesn't work.		El freno no funciona.
+steering wheel	The steering wheel is on the left.		El volante está a la izquierda.
+seat belt	A seat belt saves lives.		El cinturón de seguridad salva vidas.
+gasoline	Gasoline went up again.		La gasolina volvió a subir.
+gas station	Let's meet at the gas station.		Nos vemos en la gasolinera.
+truck	He drives a truck.		Conduce un camión.
+motorcycle	Can you ride a motorcycle?		¿Sabes montar en moto?
+overtake	He wants to overtake us.		Quiere adelantarnos.
+tunnel	We go through the tunnel.		Pasamos por el túnel.
+pilot	I want to be a pilot.		Quiero ser piloto.
+flight attendant	My sister is a flight attendant.		Mi hermana es azafata.
+passenger	The last passenger is on board.		El último pasajero ya está a bordo.
+boarding pass	I lost my boarding pass.		Perdí mi tarjeta de embarque.
+take off	We can't take off because of the fog.		No podemos despegar por la niebla.
+land	The plane can land here.		El avión puede aterrizar aquí.
+runway	The runway is short.		La pista de aterrizaje es corta.
+aisle seat	I prefer an aisle seat.		Prefiero un asiento de pasillo.
+captain	I want to talk to the captain.		Quiero hablar con el capitán.
+lighthouse	Let's walk to the lighthouse.		Caminemos hasta el faro.
+anchor	The anchor is very heavy.		El ancla pesa mucho.
+life jacket	The life jacket is under the seat.		El chaleco salvavidas está debajo del asiento.
+seasickness	Do you have something for seasickness?		¿Tiene algo para el mareo?
+principal	I want to see the principal.		Quiero ver al director de escuela.
+kindergarten	Kindergarten opens at nine.		El jardín de infancia abre a las nueve.
+elementary school	She teaches at an elementary school.		Ella enseña en la escuela primaria.
+high school	I miss high school.		Echo de menos el instituto.
+school uniform	I don't like the school uniform.		No me gusta el uniforme.
+class timetable	I lost my class timetable.		Perdí el horario de clases.
+recess	Recess lasts ten minutes.		El recreo dura diez minutos.
+cafeteria	The cafeteria is cheap.		El comedor es barato.
+dormitory	The dormitory is noisy.		La residencia es ruidosa.
+copy	You have to copy this sentence.		Hay que copiar esta frase.
+underline	I like to underline the important parts.		Me gusta subrayar lo importante.
+notes	Where are my notes?		¿Dónde están mis apuntes?
+eraser	The eraser is under the desk.		La goma de borrar está debajo de la mesa.
+ruler	This ruler is 30 centimeters long.		Esta regla mide 30 centímetros.
+pencil	The pencil broke.		El lápiz se rompió.
+notebook	I bought a new notebook.		Compré un cuaderno nuevo.
+envelope	The envelope is empty.		El sobre está vacío.
+postage stamp	This postage stamp is rare.		Este sello es raro.
+postcard	The postcard is pretty.		La postal es bonita.
+calendar	I'll write it on the calendar.		Lo apunto en el calendario.
+calculator	The calculator is broken.		La calculadora está rota.
+printer	The new printer is fast.		La impresora nueva es rápida.
+sticky tape	We need more sticky tape.		Necesitamos más cinta adhesiva.
+trash can	The trash can is full.		La papelera está llena.
+physics	He teaches physics.		Enseña física.
+chemistry	I studied chemistry at university.		Estudié química en la universidad.
+biology	I'm reading a biology book.		Leo un libro de biología.
+atom	The atom is the basis of everything.		El átomo es la base de todo.
+oxygen	There is little oxygen on the mountain.		En la montaña hay poco oxígeno.
+gas	Did you turn off the gas?		¿Cerraste el gas?
+gravity	The apple falls because of gravity.		La manzana cae por la gravedad.
+microscope	This microscope is expensive.		Este microscopio es caro.
+lab	Don't eat in the lab.		No coma en el laboratorio.
+evolution	It's a book about evolution.		Es un libro sobre la evolución.
+gene	Scientists found a new gene.		Los científicos encontraron un gen nuevo.
+liquid	What is this liquid?		¿Qué es este líquido?
+astronaut	My son wants to be an astronaut.		Mi hijo quiere ser astronauta.
+rocket	The rocket leaves tomorrow.		El cohete sale mañana.
+satellite	The moon is a satellite of the Earth.		La luna es un satélite de la Tierra.
+galaxy	There are many stars in the galaxy.		Hay muchas estrellas en la galaxia.
+alien	The alien is green.		El extraterrestre es verde.
+telescope	I got a telescope for my birthday.		Me regalaron un telescopio por mi cumpleaños.
+add	He can add numbers.		Sabe sumar números.
+multiply	The child is learning to multiply.		El niño aprende a multiplicar.
+divide	It's harder to divide.		Es más difícil dividir.
+average	It's above the average.		Está por encima de la media.
+percentage	The percentage is high.		El porcentaje es alto.
+triangle	A triangle has three sides.		Un triángulo tiene tres lados.
+circle	The child is drawing a circle.		El niño dibuja un círculo.
+film director	He is a famous film director.		Es un director de cine famoso.
+actress	She wants to be an actress.		Ella quiere ser actriz.
+leading role	Who has the leading role?		¿Quién hace el papel principal?
+horror movie	This horror movie is really scary.		Esta película de terror da mucho miedo.
+comedy	That comedy isn't funny.		Esa comedia no es graciosa.
+documentary	Did you see the documentary?		¿Viste el documental?
+comic book	This comic book is fun.		Este cómic es divertido.
+subtitles	Please turn on the subtitles.		Pon los subtítulos, por favor.
+TV channel	This TV channel only shows news.		Este canal solo pone noticias.
+remote control	The remote control has no batteries.		El mando a distancia no tiene pilas.
+record	How do I record a video?		¿Cómo puedo grabar un vídeo?
+plot	I didn't understand the plot.		No entendí la trama.
+piano	The piano is in the living room.		El piano está en el salón.
+guitar	This guitar is old.		Esta guitarra es vieja.
+violin	The violin is difficult.		El violín es difícil.
+drum	The child is beating the drum.		El niño toca el tambor.
+flute	The flute is light.		La flauta es ligera.
+choir	The choir was wonderful.		El coro estuvo maravilloso.
+rhythm	The rhythm is too fast.		El ritmo es demasiado rápido.
+melody	The melody stays in my head.		La melodía se me queda en la cabeza.
+composer	Who is your favorite composer?		¿Quién es tu compositor favorito?
+lyrics	The lyrics are beautiful.		La letra de la canción es bonita.
+loudspeaker	I bought a new loudspeaker.		Compré un altavoz nuevo.
+headphones	These headphones sound good.		Estos auriculares suenan bien.
+literature	I want to read Korean literature.		Quiero leer literatura coreana.
+fairy tale	It's just a fairy tale.		Es solo un cuento de hadas.
+legend	The legend is very old.		La leyenda es muy antigua.
+paragraph	This paragraph is too long.		Este párrafo es demasiado largo.
+chapter	I'll read one more chapter.		Leo un capítulo más.
+publisher	I work for a publisher.		Trabajo en una editorial.
+poet	He is a poet and a painter.		Es poeta y pintor.
+topic	Let's change the topic.		Cambiemos de tema.
+quote	I'll start with a quote.		Empiezo con una cita textual.
+first draft	I finished the first draft.		Terminé el borrador.
+summarize	It's hard to summarize in one sentence.		Es difícil resumir en una frase.
+spelling	English spelling is hard.		La ortografía inglesa es difícil.
+paintbrush	I need a thinner paintbrush.		Necesito un pincel más fino.
+paint	There is no blue paint.		No hay pintura azul.
+portrait	He painted my portrait.		Pintó mi retrato.
+statue	The statue is famous.		La estatua es famosa.
+masterpiece	He left behind a masterpiece.		Dejó una obra maestra.
+art gallery	She opened an art gallery.		Ella abrió una galería.
+pottery	I'm learning pottery.		Estoy aprendiendo cerámica.
+design	I like this design better.		Me gusta más este diseño.
+lens	Don't touch the lens.		No toques la lente.
+photographer	He is a wedding photographer.		Es fotógrafo de bodas.
+black and white	Old movies were black and white.		Las películas antiguas eran en blanco y negro.
+color in	You can color in this flower.		Puedes colorear esta flor.
+volleyball	Volleyball is fun.		El voleibol es divertido.
+boxing	He practices boxing.		Practica el boxeo.
+skiing	Skiing is expensive.		El esquí es caro.
+ice skating	Ice skating is hard.		El patinaje es difícil.
+marathon	The marathon is 42 kilometers.		El maratón tiene 42 kilómetros.
+Olympics	I'm watching the Olympics.		Estoy viendo los Juegos Olímpicos.
+medal	The medal is heavy.		La medalla pesa mucho.
+champion	The champion lost!		¡El campeón perdió!
+referee	The referee was wrong.		El árbitro se equivocó.
+stadium	The new stadium is very big.		El estadio nuevo es muy grande.
+world record	That world record is old.		Ese récord mundial es antiguo.
+cheer	Will you cheer for me?		¿Me vas a animar?
+camping	Camping is fun.		El camping es divertido.
+tent	The tent is wet.		La tienda de campaña está mojada.
+sleeping bag	Don't forget your sleeping bag.		No olvides el saco de dormir.
+campfire	The campfire went out.		La hoguera se apagó.
+compass	We need a compass.		Necesitamos una brújula.
+fishing	Fishing takes patience.		La pesca requiere paciencia.
+hunter	The hunter has two dogs.		El cazador tiene dos perros.
+path	The path is narrow.		El sendero es estrecho.
+adventure	He loves adventure.		Le gusta la aventura.
+explore	We can explore the cave.		Podemos explorar la cueva.
+swimming pool	The swimming pool is cold.		La piscina está fría.
+swimsuit	This swimsuit is too small.		Este traje de baño es demasiado pequeño.
+doll	This doll was my grandma's.		Esta muñeca era de mi abuela.
+puzzle	I finished the puzzle!		¡Terminé el rompecabezas!
+chess	Grandpa taught me chess.		El abuelo me enseñó ajedrez.
+dice	Where are the dice?		¿Dónde está el dado?
+balloon	I want the red balloon, please.		Quiero el globo rojo.
+kite	We fly a kite in the park.		Volamos una cometa en el parque.
+swing	The swing is broken.		El columpio está roto.
+playground	The playground is over there.		El parque infantil está allí.
+magic	Children love magic.		A los niños les gusta la magia.
+circus	I went to the circus as a child.		De niño fui al circo.
+clown	I'm afraid of the clown.		Me da miedo el payaso.
+riddle	This riddle is too easy.		Esta adivinanza es demasiado fácil.
+hide	Where can I hide?		¿Dónde esconderse?
+modest	Stay modest, even with success.		Sé modesto, incluso con éxito.
+loyal	He is a loyal friend.		Es un amigo leal.
+diligent	That student is diligent.		Ese alumno es trabajador.
+curiosity	I opened the box out of curiosity.		Abrí la caja por curiosidad.
+patience	Thank you for your patience.		Gracias por su paciencia.
+courage	His courage is amazing.		Su valentía es increíble.
+wisdom	There is wisdom in her words.		Hay sabiduría en sus palabras.
+kindness	Kindness costs nothing.		La amabilidad no cuesta nada.
+talent	Talent is not enough.		El talento no basta.
+genius	I'm not a genius.		No soy un genio.
+charming	This village is charming.		Este pueblo es encantador.
+realistic	This plan is not realistic.		Este plan no es realista.
+stubborn	Don't be so stubborn.		No seas tan terco.
+cruel	The world is sometimes cruel.		El mundo a veces es cruel.
+greedy	Don't be greedy.		No seas codicioso.
+arrogant	It sounded arrogant.		Sonó arrogante.
+careless	He is careless when driving.		Es descuidado al conducir.
+coward	I'm not a coward.		No soy un cobarde.
+liar	Nobody believes a liar.		Nadie cree a un mentiroso.
+moody	My son is often moody.		Mi hijo es a menudo caprichoso.
+indifferent	Don't act so indifferent.		No te hagas el indiferente.
+aggressive	Why are you so aggressive?		¿Por qué eres tan agresivo?
+talkative	He gets talkative when he drinks.		Se vuelve hablador cuando bebe.
+boast	I don't want to boast.		No quiero presumir.
+terror	I saw terror in his eyes.		Vi el terror en sus ojos.
+despair	He sang in despair.		Cantó en su desesperación.
+passion	She speaks with passion.		Ella habla con pasión.
+homesickness	Homesickness goes away.		La nostalgia pasa.
+admiration	Everyone looked in admiration.		Todos miraban con admiración.
+relief	She cried with relief.		Lloró de alivio.
+disgust	I feel disgust.		Siento asco.
+pity	I feel pity for that dog.		Siento lástima por ese perro.
+tragedy	The story ends in tragedy.		La historia acaba en tragedia.
+miracle	We need a miracle.		Necesitamos un milagro.
+nightmare	The trip was a nightmare.		El viaje fue una pesadilla.
+grin	He answered with a grin.		Respondió con una sonrisa.
+memory	Her memory is amazing.		Su memoria es increíble.
+logic	I don't understand your logic.		No entiendo tu lógica.
+instinct	It's just instinct.		Es solo instinto.
+conscience	He has no conscience.		No tiene conciencia.
+soul	Music is good for the soul.		La música es buena para el alma.
+philosophy	That is my philosophy of life.		Esa es mi filosofía de vida.
+concept	Please explain the concept.		Explique el concepto, por favor.
+prejudice	Please listen without prejudice.		Escuche sin prejuicio.
+misunderstanding	There was a misunderstanding.		Hubo un malentendido.
+illusion	Don't live in an illusion.		No vivas en una ilusión.
+attention	This work needs attention.		Este trabajo requiere atención.
+power of imagination	Use your power of imagination.		Usa tu imaginación.
+swear	He has to swear in court.		Tiene que jurar en el tribunal.
+compliment	That's a compliment.		Es un cumplido.
+insult	I won't accept an insult.		No acepto ningún insulto.
+scold	Mom will scold me.		Mamá me va a regañar.
+complaint	He always has a complaint.		Siempre tiene una queja.
+yell	I was so angry I wanted to yell.		Estaba tan enfadado que quería chillar.
+mumble	I heard someone mumble.		Oí a alguien murmurar.
+hint	I got the hint.		Entendí la indirecta.
+presentation	The presentation was very good.		La presentación fue muy buena.
+metaphor	That's a good metaphor.		Es una buena metáfora.
+proverb	What does this proverb mean?		¿Qué significa este refrán?
+interpreter	Her son is an interpreter.		Su hijo es intérprete.
+mother tongue	What is your mother tongue?		¿Cuál es tu lengua materna?
+dialect	This dialect is hard to understand.		Este dialecto es difícil de entender.
+crawl	The baby started to crawl.		El bebé empezó a gatear.
+slip	Be careful not to slip.		Cuidado con no resbalar.
+turn over	You have to turn over the fish.		Tienes que dar la vuelta al pescado.
+hug	Can I hug you?		¿Te puedo abrazar?
+kiss	I remember my first kiss.		Recuerdo mi primer beso.
+applause	A big round of applause, please!		¡Un gran aplauso, por favor!
+chew	This meat is hard to chew.		Esta carne es difícil de masticar.
+swallow	This pill is easy to swallow.		Esta pastilla es fácil de tragar.
+lick	You mustn't lick the plate.		No hay que lamer el plato.
+scratch	The cat might scratch.		El gato puede rascar.
+kneel down	You must kneel down before the king.		Hay que arrodillarse ante el rey.
+choke	I thought I would choke.		Pensé que iba a atragantarme.
+grandparents	I often visit my grandparents.		Visito a menudo a mis abuelos.
+cousin	He is my cousin.		Es mi primo.
+nephew	I bought my nephew a book.		Le compré un libro a mi sobrino.
+niece	It's my niece's birthday.		Es el cumpleaños de mi sobrina.
+uncle	My uncle is coming to the airport.		Mi tío viene al aeropuerto.
+aunt	My aunt lives alone.		Mi tía vive sola.
+twins	The twins look the same.		Los gemelos son iguales.
+only child	An only child is sometimes lonely.		Un hijo único a veces se siente solo.
+mother-in-law	My mother-in-law is coming tomorrow.		Mi suegra viene mañana.
+daughter-in-law	She gets along with her daughter-in-law.		Se lleva bien con su nuera.
+ancestor	This is the house of our ancestor.		Esta es la casa de nuestro antepasado.
+orphan	They adopted the orphan.		Adoptaron al huérfano.
+widow	The widow lives alone.		La viuda vive sola.
+birth	Birth is a miracle.		El nacimiento es un milagro.
+infant	An infant sleeps a lot.		Un recién nacido duerme mucho.
+diaper	We don't have a diaper left.		No queda ni un pañal.
+stroller	The baby is asleep in the stroller.		El bebé duerme en el cochecito.
+childhood	I remember my childhood.		Recuerdo mi infancia.
+teenager	A teenager needs a lot of sleep.		Un adolescente necesita dormir mucho.
+adult	This film is for an adult.		Esta película es para un adulto.
+old man	The old man walks slowly.		El anciano camina despacio.
+bride	The bride is crying.		La novia está llorando.
+groom	The groom is late!		¡El novio llega tarde!
+honeymoon	The honeymoon was perfect.		La luna de miel fue perfecta.
+funeral	Many people came to the funeral.		Mucha gente vino al funeral.
+grave	They found the grave of a king.		Encontraron la tumba de un rey.
+inheritance	They fought over the inheritance.		Se pelearon por la herencia.
+god	He is the god of the sea.		Es el dios del mar.
+heaven	Is there a heaven?		¿Existe el paraíso?
+hell	The subway in summer is hell.		El metro en verano es un infierno.
+angel	An angel has wings.		Un ángel tiene alas.
+devil	The devil is red.		El diablo es rojo.
+ghost	Have you ever seen a ghost?		¿Has visto alguna vez un fantasma?
+prayer	It's time for prayer.		Es hora de la oración.
+monk	The monk rings the bell.		El monje toca la campana.
+priest	I talked to the priest.		Hablé con el sacerdote.
+Bible	This Bible is very old.		Esta Biblia es muy antigua.
+Christmas	What are you doing for Christmas?		¿Qué haces en Navidad?
+Easter	Easter is in spring.		La Pascua es en primavera.
+superstition	I don't believe in superstition.		No creo en la superstición.
+fate	Can you change fate?		¿Se puede cambiar el destino?
+king	The king was very young.		El rey era muy joven.
+queen	I want to meet the queen.		Quiero conocer a la reina.
+prince	The prince is lonely.		El príncipe está solo.
+princess	My daughter wants to be a princess.		Mi hija quiere ser princesa.
+kingdom	The kingdom lasted a hundred years.		El reino duró cien años.
+empire	It was a strong empire.		Era un imperio poderoso.
+slave	I'm not your slave.		No soy tu esclavo.
+crown	Who stole the crown?		¿Quién robó la corona?
+treasure	We found the treasure!		¡Encontramos el tesoro!
+sword	He drew his sword.		Sacó su espada.
+knight	The knight kept his word.		El caballero cumplió su palabra.
+archaeologist	I wanted to be an archaeologist.		Quería ser arqueólogo.
+keyboard	This keyboard is quiet.		Este teclado es silencioso.
+computer mouse	I need a new computer mouse.		Necesito un ratón nuevo.
+laptop	I work on my laptop in a café.		Trabajo con el portátil en un café.
+folder	The folder is empty.		La carpeta está vacía.
+link	The link doesn't work.		El enlace no funciona.
+username	This username is taken.		Este nombre de usuario ya existe.
+hacker	The hacker was just playing.		El pirata informático solo jugaba.
+update	The update takes a long time.		La actualización tarda mucho.
+settings	You can change the language in the settings.		Se puede cambiar el idioma en los ajustes.
+make a copy	Can you make a copy?		¿Puedes hacer una copia?
+charger	I left my charger at the hotel.		Dejé el cargador en el hotel.
+notification	You have a new notification.		Tienes una nueva notificación.
+online store	She opened an online store.		Ella abrió una tienda en línea.
+export	The export of rice fell.		La exportación de arroz bajó.
+import	The import of fruit is forbidden.		La importación de fruta está prohibida.
+warehouse	He works in a warehouse.		Trabaja en un almacén.
+raw material	There is not enough raw material.		Falta materia prima.
+petroleum	They discovered petroleum.		Descubrieron petróleo.
+coal	Coal pollutes the air.		El carbón contamina el aire.
+electricity	We must save electricity.		Hay que ahorrar electricidad.
+steel	Steel is very strong.		El acero es muy fuerte.
+copper	The thief stole copper.		El ladrón robó cobre.
+supply	The supply is too small.		El suministro no es suficiente.
+demand	Demand grows in summer.		La demanda crece en verano.
+rival	The rival won.		Ganó el rival.
+baker	The baker bakes bread.		El panadero hace pan.
+butcher	The butcher sharpens his knife.		El carnicero afila el cuchillo.
+hairdresser	My hairdresser is kind.		Mi peluquera es amable.
+tailor	I know a good tailor.		Conozco a un buen sastre.
+mechanic	I called a mechanic.		Llamé a un mecánico.
+plumber	The plumber is expensive.		El fontanero es caro.
+electrician	We need an electrician.		Necesitamos un electricista.
+carpenter	My grandfather was a carpenter.		Mi abuelo era carpintero.
+fisherman	The fisherman caught a big fish.		El pescador atrapó un pez grande.
+pharmacist	The pharmacist recommended this.		El farmacéutico recomendó esta medicina.
+vet	The vet loves animals.		El veterinario ama a los animales.
+security guard	There is a security guard at night.		Por la noche hay un vigilante.
+babysitter	The children like the babysitter.		A los niños les gusta la niñera.

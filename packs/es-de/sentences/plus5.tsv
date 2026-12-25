@@ -1,0 +1,541 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+die Vereinigten Staaten	Die Vereinigten Staaten sind mein Ziel fürs Studium.		Me voy a estudiar a Estados Unidos.
+Kanada	Meine Tante lebt in Kanada.		Mi tía vive en Canadá.
+Mexiko	Wir sahen in Mexiko Pyramiden.		Vimos pirámides en México.
+Kuba	Wir haben auf Kuba die ganze Nacht getanzt.		Bailamos toda la noche en Cuba.
+Brasilien	In Brasilien spricht man Portugiesisch.		En Brasil hablan portugués.
+Argentinien	Tango kommt aus Argentinien.		El tango viene de Argentina.
+Chile	Dieser Wein kommt aus Chile.		Este vino es de Chile.
+Peru	Die Kartoffel stammt aus Peru.		La patata viene de Perú.
+Kolumbien	Ich habe Freunde in Kolumbien.		Tengo amigos en Colombia.
+Afrika	Löwen leben in Afrika.		Los leones viven en África.
+Ägypten	Ägypten ist sehr trocken.		Egipto es muy seco.
+Marokko	Die Fähre fährt nach Marokko.		Un barco va a Marruecos.
+Kenia	In Kenia sahen wir Giraffen.		Vimos jirafas en Kenia.
+Nigeria	Der Sänger kommt aus Nigeria.		El cantante es de Nigeria.
+Südafrika	Im Juli ist in Südafrika Winter.		En julio es invierno en Sudáfrica.
+Australien	Ich habe ein Jahr in Australien gearbeitet.		Trabajé un año en Australia.
+Neuseeland	Neuseeland ist sehr weit weg.		Nueva Zelanda está muy lejos.
+Englisch	Ich lerne Englisch.		Estoy aprendiendo inglés.
+Chinesisch	Sprechen Sie Chinesisch?		¿Habla usted chino?
+Japanisch	Japanisch gefällt mir.		Me gusta el japonés.
+Koreanisch	Wie sagt man das auf Koreanisch?		¿Cómo se dice esto en coreano?
+Französisch	Ich habe in der Schule Französisch gelernt.		Aprendí francés en la escuela.
+Deutsch	Ich spreche ein wenig Deutsch.		Hablo un poco de alemán.
+Spanisch	Ich möchte Spanisch lernen.		Quiero aprender español.
+Italienisch	Er spricht sehr gut Italienisch.		Habla muy bien italiano.
+Russisch	Hast du mal Russisch gelernt?		¿Has estudiado ruso?
+Arabisch	Meine Mutter spricht Arabisch.		Mi madre habla árabe.
+Portugiesisch	Ich lerne Portugiesisch mit Liedern.		Aprendo portugués con canciones.
+Latein	Ärzte lernten früher Latein.		Los médicos aprendían latín.
+das Christentum	Ich las ein Buch über das Christentum.		Leí un libro sobre el cristianismo.
+der Buddhismus	Er interessiert sich für den Buddhismus.		Le interesa el budismo.
+der Islam	Der Islam entstand im 7. Jahrhundert.		El islam nació en el siglo VII.
+der Hinduismus	Im Hinduismus sind Kühe heilig.		La vaca es sagrada en el hinduismo.
+das Judentum	Das Judentum ist eine sehr alte Religion.		El judaísmo es una religión muy antigua.
+der Papst	Heute wurde der Papst gewählt.		Eligieron al papa.
+das Erntedankfest	Das Erntedankfest ist an einem Donnerstag.		El Día de Acción de Gracias es en jueves.
+Halloween	Halloween ist am 31. Oktober.		Halloween es el 31 de octubre.
+der Weihnachtsbaum	Die Geschenke liegen unter dem Weihnachtsbaum.		Los regalos están bajo el árbol de Navidad.
+der Weihnachtsmann	Kinder glauben an den Weihnachtsmann.		Los niños creen en Papá Noel.
+der Valentinstag	Ich habe den Valentinstag vergessen!		¡Olvidé San Valentín!
+das chinesische Neujahr	Meist ist das chinesische Neujahr im Februar.		El Año Nuevo lunar suele ser en febrero.
+der Merkur	Der Merkur ist sehr klein.		Mercurio es un planeta pequeño.
+die Venus	Die Venus ist sehr heiß.		Venus es muy caliente.
+der Jupiter	Der Jupiter hat viele Monde.		Júpiter tiene muchas lunas.
+der Saturn	Ich sah den Saturn durchs Teleskop.		Vi Saturno con un telescopio.
+die Milchstraße	Wir leben in der Milchstraße.		Vivimos en la Vía Láctea.
+das Polarlicht	Wir fuhren nach Norden, um das Polarlicht zu sehen.		Fuimos a ver la aurora boreal.
+der Horizont	Am Horizont ist ein Schiff.		Hay un barco en el horizonte.
+das Sonnenlicht	Das Zimmer hat viel Sonnenlicht.		Entra mucha luz del sol en el cuarto.
+das Mondlicht	Das Mondlicht scheint aufs Meer.		La luz de la luna ilumina el mar.
+die Brise	Ich mag die Brise am Meer.		Me gusta la brisa del mar.
+der Schneesturm	Wir verliefen uns im Schneesturm.		Nos perdimos en la ventisca.
+die Schneeflocke	Eine Schneeflocke fiel auf meine Nase.		Un copo de nieve cayó en mi nariz.
+der Tau	Der Tau machte meine Schuhe nass.		El rocío me mojó los zapatos.
+die Hitzewelle	Trinken Sie viel bei einer Hitzewelle.		Beba mucho en una ola de calor.
+die Regenzeit	In der Regenzeit trocknet nichts.		En la temporada de lluvias nada se seca.
+der Chirurg	Dieser Chirurg ist berühmt.		Este cirujano es famoso.
+der Bibliothekar	Fragen Sie den Bibliothekar.		Pregunte al bibliotecario.
+der Kassierer	Geben Sie dem Kassierer die Karte.		Dele la tarjeta al cajero.
+der Gärtner	Der Gärtner kommt montags.		El jardinero viene los lunes.
+die Putzkraft	Wir suchen eine Putzkraft.		Buscamos un limpiador.
+das Model	Das Model ist sehr groß.		El modelo de pasarela es altísimo.
+der Sportler	Er ist ein großer Sportler.		Es un gran deportista.
+der Musiker	Mein Freund ist Musiker.		Mi amigo es músico.
+der Tänzer	Ein Tänzer übt jeden Tag.		Un bailarín ensaya cada día.
+der Politiker	Er ist ein ehrlicher Politiker.		Es un político honesto.
+der Ökonom	Er ist Ökonom bei einer Bank.		Es economista en un banco.
+der Mathematiker	Er war ein großer Mathematiker.		Fue un gran matemático.
+der Rezeptionist	Der Rezeptionist spricht drei Sprachen.		El recepcionista habla tres idiomas.
+der Taxifahrer	Ich zeigte dem Taxifahrer die Adresse.		Le enseñé la dirección al taxista.
+der Berater	Wir brauchen einen Berater.		Necesitamos un asesor.
+der Entdecker	Der Entdecker kam nie zurück.		El explorador nunca volvió.
+der Pirat	Der Junge geht als Pirat.		El niño va vestido de pirata.
+der Anführer	Wer ist der Anführer?		¿Quién es el cabecilla?
+der Bettler	Ein Bettler sitzt vor dem Bahnhof.		Un mendigo está frente a la estación.
+der Adlige	Der Adlige hatte kein Geld.		Era un noble sin dinero.
+die Schöpfkelle	Die Schöpfkelle ist heiß.		El cucharón está caliente.
+die Essstäbchen	Meine Essstäbchen sind heruntergefallen.		Se me cayeron los palillos.
+der Becher	Mein Becher ist kaputt.		Se rompió mi taza grande.
+der Krug	Der Krug ist leer.		La jarra está vacía.
+die Waage	Die Waage ist kaputt.		La báscula está rota.
+das Sieb	Ich brauche ein Sieb.		Necesito un colador.
+der Trichter	Der Trichter ist zu klein.		El embudo es muy pequeño.
+das Nudelholz	Ich finde das Nudelholz nicht.		No encuentro el rodillo.
+die Frischhaltefolie	Die Frischhaltefolie ist alle.		No queda film transparente.
+die Alufolie	Keine Alufolie in die Mikrowelle!		No metas papel de aluminio en el microondas.
+der Untersetzer	Dieser Untersetzer ist aus Holz.		Este posavasos es de madera.
+der Gasherd	Wir haben einen Gasherd gekauft.		Compramos una cocina de gas.
+der Reiskocher	Ohne Reiskocher kann ich nicht leben.		No puedo vivir sin mi arrocera.
+das Einmachglas	Ich bekomme das Einmachglas nicht auf.		No puedo abrir el tarro.
+die Thermosflasche	Ich habe die Thermosflasche zu Hause vergessen.		Olvidé el termo en casa.
+die Notaufnahme	Wir warteten vier Stunden in der Notaufnahme.		Esperamos cuatro horas en urgencias.
+die Allergie	Im Frühling ist meine Allergie schlimmer.		Mi alergia empeora en primavera.
+das Übergewicht	Übergewicht bei Kindern nimmt zu.		La obesidad infantil aumenta.
+die Lebensmittelvergiftung	Im Sommer droht oft eine Lebensmittelvergiftung.		La intoxicación alimentaria es común en verano.
+die Verstopfung	Ich habe seit drei Tagen Verstopfung.		Llevo tres días con estreñimiento.
+der Durchfall	Bei Durchfall viel trinken!		Con diarrea, beba mucha agua.
+die Lungenentzündung	Eine Lungenentzündung ist gefährlich.		La neumonía puede ser grave.
+die Demenz	Demenz betrifft das Gedächtnis.		La demencia afecta la memoria.
+die Karies	Süßes verursacht Karies.		Los dulces causan caries.
+das Gebiss	Das Gebiss liegt im Glas.		La dentadura postiza está en el vaso.
+die Zahnspange	Ich hatte zwei Jahre eine Zahnspange.		Llevé aparato dental dos años.
+das Hörgerät	Mit dem Hörgerät höre ich gut.		Oigo bien con el audífono.
+die Kontaktlinse	Diese Kontaktlinse tut weh.		Esta lentilla me molesta.
+die Schlaftablette	Tee ist besser als eine Schlaftablette.		El té es mejor que un somnífero.
+ansteckend	Lachen ist ansteckend.		La risa es contagiosa.
+die Pflege	Zu Hause bekommt er die Pflege.		Recibe cuidados en casa.
+der Aspekt	Die Sicherheit ist ein wichtiger Aspekt.		La seguridad es un aspecto importante.
+der Zusammenhang	Lernen Sie Wörter im Zusammenhang.		Aprenda las palabras en contexto.
+der Zweck	Das Leben hat einen Zweck.		La vida tiene un propósito.
+der Vorgang	Ich erkläre den Vorgang.		Le explico el proceso.
+die Phase	Das ist nur eine Phase.		Es solo una fase.
+das Hindernis	Geld ist das größte Hindernis.		El dinero es el mayor obstáculo.
+die Kluft	Wir müssen die Kluft schließen.		Hay que cerrar la brecha.
+die Tendenz	Diese Tendenz wird anhalten.		Esta tendencia seguirá.
+die Grundlage	Wir brauchen eine solide Grundlage.		Hace falta un cimiento sólido.
+das Ausmaß	Niemand kennt das Ausmaß des Problems.		Nadie conoce la magnitud del problema.
+die Notwendigkeit	Veränderung ist eine Notwendigkeit.		El cambio es una necesidad.
+die Realität	Die Realität ist kein Film.		La realidad no es una película.
+die Verwirrung	Die Sitzung endete in Verwirrung.		La reunión acabó en confusión.
+das Unheil	Wir sind dem Unheil entgangen.		Evitamos una calamidad.
+die Vergebung	Er bat um Vergebung.		Pidió perdón.
+die Würde	Sie ging mit Würde.		Se fue con dignidad.
+das Kulturerbe	Wir müssen unser Kulturerbe schützen.		Hay que proteger el patrimonio.
+das Benehmen	Wir lehren Kinder gutes Benehmen.		Enseñamos a los niños buenos modales.
+der erste Eindruck	Der erste Eindruck war falsch.		La primera impresión fue falsa.
+die Versöhnung	Es ist Zeit für eine Versöhnung.		Es hora de la reconciliación.
+die Treue	Treue kann man nicht kaufen.		La lealtad no se compra.
+der Verrat	Sie verzieh den Verrat nie.		Nunca perdonó la traición.
+der Klatsch	Das ist nur Klatsch.		Es solo un chisme.
+das Privatleben	Er spricht nie über sein Privatleben.		No habla de su vida privada.
+die unerwiderte Liebe	Die unerwiderte Liebe tut weh.		El amor no correspondido duele.
+das Zugehörigkeitsgefühl	Ein Team schafft ein Zugehörigkeitsgefühl.		El equipo da un sentido de pertenencia.
+der Ruf	Lügen ruinierten seinen Ruf.		Las mentiras arruinaron su reputación.
+der Erzfeind	Der Held besiegt seinen Erzfeind.		El héroe vence a su archienemigo.
+die Gleichgültigkeit	Seine Gleichgültigkeit überraschte mich.		Su indiferencia me sorprendió.
+die Gastfreundschaft	Das Dorf ist für seine Gastfreundschaft bekannt.		El pueblo es famoso por su hospitalidad.
+ein Kinderspiel	Für mich ist das ein Kinderspiel.		Para mí es pan comido.
+die Zeit totschlagen	Womit kann ich die Zeit totschlagen?		Necesito algo para matar el tiempo.
+im Handumdrehen	Das Jahr war im Handumdrehen vorbei.		El año pasó en un abrir y cerrar de ojos.
+zwei Fliegen mit einer Klappe	Mit dem Rad schlage ich zwei Fliegen mit einer Klappe.		Ir en bici son dos pájaros de un tiro.
+die Spitze des Eisbergs	Wir sehen nur die Spitze des Eisbergs.		Solo vemos la punta del iceberg.
+überglücklich	Ich bin überglücklich!		¡Estoy en la gloria!
+die Sackgasse	Die Gespräche stecken in einer Sackgasse.		Las negociaciones están en un callejón sin salida.
+die letzte Minute	Die letzte Minute hat alles geändert.		Todo cambió en el último momento.
+die Traumchance	Ich habe eine Traumchance verpasst.		Perdí una oportunidad de oro.
+der Sündenbock	Ich bin nicht euer Sündenbock.		No soy tu chivo expiatorio.
+der Teufelskreis	Wir müssen den Teufelskreis durchbrechen.		Hay que romper el círculo vicioso.
+die Notlüge	Jeder benutzt manchmal eine Notlüge.		Todos dicen alguna mentira piadosa.
+das Taschentuch	Er trocknete die Tränen mit einem Taschentuch.		Se secó las lágrimas con un pañuelo.
+der Geldbeutel	Mein Geldbeutel ist leer.		Mi monedero está vacío.
+der Schlüsselanhänger	Mein Schlüsselanhänger ist ein kleiner Bär.		Mi llavero es un osito.
+das Feuerzeug	Das Feuerzeug funktioniert nicht.		Este mechero no funciona.
+das Streichholz	Ich habe nur noch ein Streichholz.		Me queda una cerilla.
+der Aschenbecher	Einen Aschenbecher, bitte.		Un cenicero, por favor.
+die Zigarette	Haben Sie eine Zigarette?		¿Tiene un cigarrillo?
+die Lupe	Wir sahen die Ameise unter der Lupe.		Miramos la hormiga con la lupa.
+die Armbanduhr	Papa schenkte mir eine Armbanduhr.		Papá me dio su reloj de pulsera.
+das Armband	Mein Armband ist gerissen.		Se rompió mi pulsera.
+die Brosche	Sie trägt eine Brosche am Mantel.		Lleva un broche en el abrigo.
+die Sicherheitsnadel	Ich habe es mit einer Sicherheitsnadel befestigt.		Lo sujeté con un imperdible.
+der Spazierstock	Er hat seinen Spazierstock vergessen.		Olvidó su bastón.
+die Schlafmaske	Im Flugzeug bekam ich eine Schlafmaske.		En el avión me dieron un antifaz.
+die Ohrstöpsel	Ohne Ohrstöpsel kann ich nicht schlafen.		No duermo sin tapones para los oídos.
+das Megafon	Das Megafon ist zu laut.		El megáfono suena muy fuerte.
+die Sprühdose	Die Sprühdose ist leer.		El aerosol está vacío.
+das Verlängerungskabel	Das Verlängerungskabel ist zu kurz.		El alargador es demasiado corto.
+der Thermostat	Der Thermostat ist kaputt.		El termostato está roto.
+der Rauchmelder	Jedes Zimmer hat einen Rauchmelder.		Cada cuarto tiene un detector de humo.
+der Buntstift	Der Buntstift ist abgebrochen.		Se rompió el lápiz de color.
+der Bleistiftspitzer	Ich finde den Bleistiftspitzer nicht.		No encuentro el sacapuntas.
+der Textmarker	Mein gelber Textmarker ist leer.		Mi subrayador amarillo está seco.
+das Federmäppchen	Ich habe mein Federmäppchen zu Hause vergessen.		Dejé el estuche en casa.
+die Kreide	Du hast Kreide an den Händen.		Tienes tiza en las manos.
+die Tafel	Ich kann die Tafel nicht sehen.		No veo la pizarra.
+das Notizbuch	Ich brauche ein neues Notizbuch.		Necesito una libreta nueva.
+das Tagebuch	Lies nicht mein Tagebuch!		¡No leas mi diario!
+der Klebezettel	Schreib die Nummer auf einen Klebezettel.		Escribe el número en una nota adhesiva.
+die Anwesenheit	Der Lehrer prüft die Anwesenheit.		El profesor controla la asistencia.
+der Schulverweis	Ein Schulverweis ist selten.		La expulsión es poco común.
+der Schulausflug	Der Schulausflug war toll.		La excursión escolar fue divertida.
+die Schul-AG	Die Schul-AG trifft sich donnerstags.		El club escolar se reúne los jueves.
+der Lieferwagen	Draußen steht ein weißer Lieferwagen.		Hay una furgoneta blanca fuera.
+der Motorroller	Mein Motorroller wurde gestohlen.		Me robaron la escúter.
+das Elektroauto	Ich muss mein Elektroauto laden.		Tengo que cargar el coche eléctrico.
+der Sportwagen	Ein Sportwagen ist teuer.		Un coche deportivo es caro.
+das Wohnmobil	Wir schlafen im Wohnmobil.		Dormimos en la autocaravana.
+das Cabrio	Ich habe ein Cabrio gemietet.		Alquilé un descapotable.
+das Dreirad	Mein erstes Dreirad war rot.		Mi primer triciclo era rojo.
+der Scheinwerfer	Der Scheinwerfer ist zu hell.		Ese faro delantero brilla mucho.
+der Rückspiegel	Der Rückspiegel ist kaputt.		Se rompió el espejo retrovisor.
+die Hupe	Die Hupe funktioniert nicht.		El claxon no funciona.
+der Scheibenwischer	Ich brauche einen neuen Scheibenwischer.		Necesito un limpiaparabrisas nuevo.
+das Nummernschild	Das Auto hatte kein Nummernschild.		Falta la matrícula del coche.
+das Pedal	Tritt aufs Pedal!		¡Pisa el pedal!
+der Sattel	Stell den Sattel tiefer.		Baja el sillín.
+die Umleitung	Die Umleitung kostete uns eine halbe Stunde.		El desvío nos costó media hora.
+die Panne	Die Panne kostete uns zwei Stunden.		La avería nos hizo perder dos horas.
+der Seestern	Ein Seestern hat fünf Arme.		La estrella de mar tiene cinco brazos.
+die Alge	Eine Alge klebt an meinem Fuß.		Tengo un alga en el pie.
+der Regenschauer	Es kommt ein Regenschauer.		Se espera un chaparrón.
+der Frost	Der Frost hat die Blumen zerstört.		La escarcha mató las flores.
+die Böe	Eine Böe schlug die Tür zu.		Una ráfaga cerró la puerta.
+die Kältewelle	In der Kältewelle froren die Rohre ein.		La ola de frío congeló las tuberías.
+unter null	Die Temperatur fiel unter null.		La temperatura cayó bajo cero.
+der Eiszapfen	Der Eiszapfen kann herunterfallen.		El carámbano puede caerse.
+die Pfütze	Ich bin in eine Pfütze getreten.		Pisé un charco.
+schwül	Ich hasse es, wenn es schwül ist.		Odio el tiempo bochornoso.
+das Dehnen	Dehnen ist gut für den Rücken.		Los estiramientos son buenos para la espalda.
+der Liegestütz	Ich schaffe keinen Liegestütz.		No puedo hacer ni una flexión.
+der Sit-up	Ein Sit-up ist anstrengend.		Los abdominales son duros.
+die Hantel	Heb die Hantel langsam.		Levanta la mancuerna despacio.
+das Krafttraining	Krafttraining stärkt die Knochen.		El entrenamiento de fuerza es bueno para los huesos.
+das Körperfett	Wir haben mein Körperfett gemessen.		Medimos mi grasa corporal.
+die Kalorie	Jede Kalorie zählt.		Cada caloría cuenta.
+der Nährstoff	Jeder Nährstoff hat eine Aufgabe.		Cada nutriente tiene su función.
+das Kohlenhydrat	Auch Stärke ist ein Kohlenhydrat.		El almidón también es un carbohidrato.
+die Ballaststoffe	Essen Sie mehr Ballaststoffe.		Coma más fibra.
+der Blutzucker	Ich messe täglich meinen Blutzucker.		Me mido el azúcar en sangre a diario.
+die Überarbeitung	Überarbeitung ist gefährlich.		El exceso de trabajo es peligroso.
+der Tiefschlaf	Er ist im Tiefschlaf.		Está en un sueño profundo.
+die Körperhaltung	Achte auf deine Körperhaltung.		Corrija su postura.
+die Perle	Diese Perle ist echt.		Esta perla es auténtica.
+der Rubin	In der Krone ist ein Rubin.		Hay un rubí en la corona.
+der Smaragd	Sie trägt einen Ring mit einem Smaragd.		Lleva un anillo con una esmeralda.
+der Saphir	Er schenkte ihr einen Saphir.		Le regaló un zafiro.
+die Jade	Diese Schale ist aus Jade.		Esta copa es de jade.
+das Schmuckkästchen	Das Schmuckkästchen war leer.		El joyero estaba vacío.
+türkis	Ihr Kleid ist türkis.		Lleva un vestido turquesa.
+beige	Die Wand ist beige.		La pared es beis.
+dunkelblau	Sein Anzug ist dunkelblau.		Su traje es azul marino.
+lila	Das Zimmer ist lila.		La habitación es de color lila.
+der Streifen	Mir gefällt der weiße Streifen.		Me gusta la raya blanca.
+kariert	Die Tischdecke ist kariert.		Es un mantel de cuadros.
+gepunktet	Seine Krawatte ist gepunktet.		Lleva una corbata de lunares.
+verblichen	Das Plakat ist verblichen.		El cartel está descolorido.
+der General	Sein Großvater war ein General.		Su abuelo era un general.
+der Panzer	Im Museum steht ein alter Panzer.		El museo tiene un viejo tanque.
+die Kugel	Der Arzt entfernte die Kugel.		El médico sacó la bala.
+die Kanone	In der Burg steht eine alte Kanone.		Hay un viejo cañón en el castillo.
+die Rüstung	Die Rüstung ist sehr schwer.		La armadura pesa mucho.
+der Speer	Der Speer ist spitz.		La lanza es puntiaguda.
+der Pfeil	Der Pfeil traf das Ziel.		La flecha dio en el blanco.
+die Marine	Die Marine schickte zwei Schiffe.		La marina envió dos barcos.
+die Luftwaffe	Die Luftwaffe half bei der Rettung.		La fuerza aérea ayudó en el rescate.
+der Fallschirm	Er sprang mit dem Fallschirm.		Saltó con un paracaídas.
+das Gewehr	Das Gewehr ist geladen.		El rifle está cargado.
+die Streife	Die Streife fand das Kind.		La patrulla encontró al niño.
+der Veteran	Opa ist ein Veteran.		El abuelo es un veterano.
+der Zivilist	Er ist ein Zivilist, kein Soldat.		Es un civil, no un soldado.
+der Hinterhalt	Es war ein Hinterhalt!		¡Era una emboscada!
+die Belagerung	Die Stadt überstand die Belagerung.		La ciudad resistió el asedio.
+sich zurückziehen	Das Heer kann sich jetzt nicht zurückziehen.		El ejército no puede retirarse ahora.
+die Wehrpflicht	Die Wehrpflicht ist vorbei.		El servicio militar se acabó.
+der Kampfjet	Der Kampfjet ist sehr laut.		El avión de combate hace mucho ruido.
+das Kriegsschiff	Das Kriegsschiff ist gesunken.		El buque de guerra se hundió.
+der Kamerad	Er ist ein alter Kamerad.		Es un viejo camarada.
+der Zauberstab	Ich habe keinen Zauberstab.		No tengo una varita mágica.
+der Zaubertrank	Der Zaubertrank ist grün.		La poción es verde.
+der Zombie	Ich fühle mich wie ein Zombie.		Hoy parezco un zombi.
+der Werwolf	Er verkleidete sich als Werwolf.		Se disfrazó de hombre lobo.
+das Einhorn	Meine Tochter liebt das Einhorn.		A mi hija le encanta el unicornio.
+der Phönix	Der Phönix ist ein Vogel aus alten Sagen.		El fénix es un ave mítica.
+das Labyrinth	Dieser Markt ist ein Labyrinth.		Este mercado es un laberinto.
+die Unsterblichkeit	Unsterblichkeit kann ein Fluch sein.		La inmortalidad puede ser una maldición.
+die Prophezeiung	Er glaubte der Prophezeiung nicht.		No creía en la profecía.
+die Unterwelt	Ein Hund bewacht die Unterwelt.		Un perro guarda el inframundo.
+die Wiedergeburt	Im Film geht es um Wiedergeburt.		La película trata de la reencarnación.
+das Spukhaus	Im Park gibt es ein Spukhaus.		Hay una casa encantada en el parque.
+die Zeitmaschine	Die Zeitmaschine brachte ihn in die Vergangenheit.		La máquina del tiempo lo llevó al pasado.
+das Paralleluniversum	In einem Paralleluniversum bin ich reich.		Soy rico en un universo paralelo.
+der Schutzgeist	Sie beteten zum Schutzgeist.		Rezaron al espíritu guardián.
+die Hexenjagd	Viele starben in der Hexenjagd.		Muchas murieron en la caza de brujas.
+der Jazz	In dieser Bar spielt man Jazz.		En este bar tocan jazz.
+der Hip-Hop	Sie tanzt zu Hip-Hop.		Baila hip hop.
+die klassische Musik	Die klassische Musik ist nicht langweilig.		La música clásica no es aburrida.
+die Oper	Die Oper dauert drei Stunden.		La ópera dura tres horas.
+das Volkslied	Das ist ein altes Volkslied.		Es una antigua canción popular.
+die Nationalhymne	Bei der Nationalhymne stehen alle auf.		Todos de pie para el himno nacional.
+das Duett	Das Duett war wunderschön.		El dúo fue precioso.
+die Zugabe	Als Zugabe sang sie ein Lied.		Cantó una canción como bis.
+die Harfe	Sie spielt Harfe.		Ella toca el arpa.
+das Saxofon	Ich habe ein Saxofon gekauft.		Compré un saxofón nuevo.
+das Akkordeon	Das Akkordeon ist schwer.		El acordeón pesa mucho.
+die Mundharmonika	Kannst du Mundharmonika spielen?		¿Sabes tocar la armónica?
+die Blockflöte	Die Blockflöte ist leicht.		La flauta dulce es fácil.
+die Orgel	Er spielt Orgel.		Toca el órgano de iglesia.
+der Akkord	Er spielt einen Akkord.		Toca un acorde.
+die Oktave	Eine Oktave hat acht Töne.		Una octava tiene ocho notas.
+die Playlist	Ich liebe diese Playlist.		Me encanta esta lista de reproducción.
+der Konzertsaal	Ein neuer Konzertsaal wurde eröffnet.		Abrieron una nueva sala de conciertos.
+das Ballett	Wir haben uns ein Ballett angesehen.		Fuimos a ver un ballet.
+der Tango	Sie tanzten einen Tango.		Bailaron un tango.
+der Walzer	Ein Walzer hat drei Schläge.		El vals tiene tres tiempos.
+die Choreografie	Die Choreografie ist toll.		La coreografía es genial.
+die Science-Fiction	Das ist keine Science-Fiction.		Esto no es ciencia ficción.
+der Zeichentrickfilm	Das ist mein liebster Zeichentrickfilm.		Son mis dibujos animados favoritos.
+die Liebeskomödie	Schon wieder eine Liebeskomödie!		¡Otra comedia romántica!
+der Thriller	Er schreibt jedes Jahr einen Thriller.		Escribe un thriller al año.
+der Western	Das ist ein klassischer Western.		Es una película del oeste clásica.
+die Wendung	Was für eine Wendung!		¡Qué giro inesperado!
+das Happy End	Die Geschichte hat kein Happy End.		La historia no tiene un final feliz.
+die Seifenoper	Mein Leben ist eine Seifenoper.		Mi vida es una telenovela.
+die Unterhaltungsshow	Diese Unterhaltungsshow ist lustig.		Este programa de variedades es gracioso.
+die Quizshow	Ich will in eine Quizshow.		Quiero ir a un concurso de televisión.
+die Synchronisation	Untertitel sind besser als eine Synchronisation.		Prefiero subtítulos a doblaje.
+der Synchronsprecher	Er möchte Synchronsprecher werden.		Quiere ser actor de doblaje.
+der Statist	Der Statist sagt nichts.		El extra de cine no habla.
+der Stuntman	Der Stuntman hat einen gefährlichen Beruf.		El doble de acción tiene un trabajo peligroso.
+die Filmpremiere	Ich habe Karten für die Filmpremiere.		Tengo entradas para el estreno.
+der rote Teppich	Der rote Teppich ist bereit.		La alfombra roja está lista.
+die Werbepause	Die Werbepause ist zu lang.		La pausa publicitaria es muy larga.
+fegen	Wer will die Küche fegen?		¿Quién va a barrer la cocina?
+abwischen	Ich muss meine Brille abwischen.		Tengo que limpiar con un trapo mis gafas.
+abspülen	Du musst die Haare gut abspülen.		No olvides enjuagar el pelo.
+einweichen	Ich will das Hemd einweichen.		Voy a poner en remojo la camisa.
+schrubben	Ich musste den Boden schrubben.		Tuve que fregar el suelo.
+polieren	Wir müssen den Boden polieren.		Hay que sacar brillo al suelo.
+einstecken	Ich wollte die Lampe einstecken, aber ich vergaß es.		Olvidé enchufar la lámpara.
+den Stecker ziehen	Nachts sollte man beim Fernseher den Stecker ziehen.		Conviene desenchufar la tele de noche.
+ausschalten	Bitte die Handys ausschalten.		Hay que apagar los móviles.
+leiser stellen	Bitte den Fernseher leiser stellen.		Hay que bajar el volumen de la tele.
+in Ordnung bringen	Wir wollen das Büro in Ordnung bringen.		Vamos a poner en orden la oficina.
+zuknöpfen	Er kann sein Hemd zuknöpfen.		Ya sabe abrochar la camisa.
+auswringen	Kannst du den Lappen auswringen?		¿Puedes escurrir el trapo?
+überlaufen	Der Fluss könnte überlaufen.		El río puede desbordarse.
+verschütten	Kinder verschütten oft Wasser.		Los niños suelen derramar el agua.
+festziehen	Ich muss den Gürtel festziehen.		Tengo que apretar el cinturón.
+lockern	Man muss die Schraube lockern.		Hay que aflojar el tornillo.
+schärfen	Ein Koch muss seine Messer schärfen.		Un cocinero debe afilar sus cuchillos.
+wiegen	Wir müssen die Koffer wiegen.		Tenemos que pesar las maletas.
+nachfüllen	Darf ich Ihr Glas nachfüllen?		¿Le puedo rellenar el vaso?
+lüften	Man sollte die Küche lüften.		Conviene ventilar la cocina.
+den Müll rausbringen	Ich wollte den Müll rausbringen, aber ich vergaß es.		Se me olvidó sacar la basura.
+blinzeln	Das Licht lässt mich blinzeln.		La luz me hace parpadear.
+zwinkern	Ich sah ihn zwinkern.		Lo vi guiñar el ojo.
+die Stirn runzeln	Warum musst du immer die Stirn runzeln?		¿Por qué fruncir siempre el ceño?
+mit den Schultern zucken	Bitte nicht mit den Schultern zucken.		No hay que encogerse de hombros.
+frösteln	Der nasse Hund begann zu frösteln.		El perro mojado empezó a tiritar.
+erröten	Ich sah sie erröten.		La vi sonrojarse.
+ohnmächtig werden	Bei Blut kann er ohnmächtig werden.		Puede desmayarse al ver sangre.
+anstarren	Leute anstarren ist unhöflich.		Es de mala educación mirar fijamente.
+einen Blick werfen	Ich will nur kurz einen Blick werfen.		Voy a echar un vistazo al menú.
+heimlich gucken	Er wollte nur heimlich gucken.		Quería espiar.
+hinken	Die Wunde lässt ihn hinken.		La herida le hace cojear.
+hocken	Opa kann nicht mehr am Boden hocken.		Mi abuelo no puede agacharse.
+kuscheln	Sie will auf dem Sofa kuscheln.		Quiere acurrucarse en el sofá.
+ohrfeigen	Man darf kein Kind ohrfeigen.		No hay que abofetear a un niño.
+mit der Faust schlagen	Man darf niemanden mit der Faust schlagen.		No debes dar un puñetazo a nadie.
+anstupsen	Du sollst mich nicht anstupsen!		¡No me tienes que dar un toque!
+spucken	Sie können hier spucken.		Puede escupir aquí.
+die Augen zusammenkneifen	Zum Lesen muss er die Augen zusammenkneifen.		Tengo que entrecerrar los ojos para leer.
+einander	Sie kennen einander gut.		Se conocen bien el uno al otro.
+selbst	Man muss an sich selbst glauben.		Hay que creer en uno mismo.
+niemand	Niemand ist zu Hause.		No hay nadie en casa.
+wer auch immer	Wer auch immer es ist, er muss zahlen.		Quienquiera que sea, tiene que pagar.
+was auch immer	Was auch immer da ist, er isst es.		Come cualquier cosa.
+wo auch immer	Wo auch immer du bist, ich komme mit.		Te sigo dondequiera que vayas.
+jeder	Jeder mag ihn.		Todo el mundo lo quiere.
+jemand	Jemand hat meinen Schirm genommen.		Alguien se llevó mi paraguas.
+nichts	Er hat nichts gesagt.		No dijo nada.
+beide	Beide haben recht.		Ambos tienen razón.
+einer von beiden	Einer von beiden reicht.		Basta con uno de los dos.
+mehrere	Ich habe dort mehrere Freunde.		Tengo varios amigos allí.
+ein paar	Wir brauchen ein paar Eier.		Necesitamos un par de huevos.
+Dutzende	Ich habe Dutzende Bücher.		Tengo decenas de libros.
+reichlich	Es gibt reichlich Essen.		Hay comida de sobra.
+Ersteres	Ersteres ist billiger.		El primero de ambos es más barato.
+Letzteres	Ich wähle Letzteres.		Elijo este último.
+ein gewisser	Ein gewisser Mut ist nötig.		Hace falta cierto valor.
+einer nach dem anderen	Die Probleme kamen, eines nach dem anderen.		Los problemas llegan uno tras otro.
+andere Leute	Er denkt immer an andere Leute.		Siempre piensa en los demás.
+anscheinend	Anscheinend ist der Laden zu.		Al parecer, la tienda cerró.
+hoffentlich	Hoffentlich geht es ihm gut.		Ojalá esté bien.
+vermutlich	Der Zug hat vermutlich Verspätung.		Seguramente el tren llega tarde.
+lediglich	Es ist lediglich ein Gerücht.		Es meramente un rumor.
+ständig	Das Telefon klingelt ständig.		El teléfono suena constantemente.
+gelegentlich	Ich sehe ihn gelegentlich.		Lo veo de vez en cuando.
+jeweils	A und B kosten jeweils zehn und zwanzig Euro.		A y B cuestan respectivamente diez y veinte euros.
+ebenso	Ich denke ebenso.		Asimismo, yo lo creo.
+gründlich	Die Polizei hat alles gründlich geprüft.		La policía lo investigó a fondo.
+sanft	Sie hielt das Baby sanft im Arm.		Tomó al bebé suavemente.
+entschieden	Ich glaube entschieden daran.		Lo creo firmemente.
+kurz gesagt	Wir haben, kurz gesagt, wenig geredet.		Hablamos brevemente.
+automatisch	Es wird automatisch gespeichert.		Se guarda automáticamente.
+auswendig	Sie kennt die Nummer auswendig.		Se sabe el número de memoria.
+Schritt für Schritt	Wir gehen Schritt für Schritt vor.		Vamos paso a paso.
+von Angesicht zu Angesicht	Sie saßen von Angesicht zu Angesicht.		Se sentaron cara a cara.
+nebeneinander	Sie sind nebeneinander.		Están uno al lado del otro.
+hin und her	Das Boot fährt hin und her.		El barco va de un lado a otro.
+von jetzt an	Sei von jetzt an vorsichtig.		Ten cuidado de ahora en adelante.
+bisher	Bisher sind drei Leute gekommen.		Hasta ahora han venido tres personas.
+bestenfalls	Er wird bestenfalls Dritter.		Será tercero como mucho.
+im Durchschnitt	Frauen leben im Durchschnitt länger.		De media, las mujeres viven más.
+offen gesagt	Wir haben, offen gesagt, geredet.		Hablamos abiertamente.
+die Haselnuss	Das Eichhörnchen versteckt eine Haselnuss.		La ardilla esconde una avellana.
+die Kastanie	Ich fand im Wald eine Kastanie.		Encontré una castaña en el bosque.
+die Cashewnuss	Die Cashewnuss kommt aus Brasilien.		El anacardo viene de Brasil.
+die Pistazie	Diese Pistazie geht nicht auf.		Este pistacho no se abre.
+die Rosine	Eine Rosine ist eine trockene Traube.		Una pasa es una uva seca.
+die Aprikose	Ich habe eine Aprikose gegessen.		Comí un albaricoque.
+die Himbeere	Diese Himbeere ist sauer.		Esta frambuesa está ácida.
+die Grapefruit	Die Grapefruit ist bitter.		El pomelo es amargo.
+die Limette	Die Limette ist grün.		La lima es verde.
+der Granatapfel	Ich habe einen reifen Granatapfel gekauft.		Compré una granada madura.
+die Kaki	Ich habe eine Kaki gegessen.		Me comí un caqui.
+die Papaya	Mir schmeckt die Papaya.		Me gusta la papaya.
+die Dattel	Nimm eine Dattel zum Kaffee.		Toma un dátil con el café.
+die Preiselbeere	Der Saft ist rot: Da ist Preiselbeere drin.		Bebo zumo de arándano rojo.
+die Zucchini	Wir haben eine Zucchini gegrillt.		Asamos un calabacín.
+der Spargel	Auf dem Teller liegt noch der Spargel.		Queda un espárrago en el plato.
+der Sellerie	In der Suppe ist Sellerie.		Pon apio en la sopa.
+der Lauch	Der Lauch ist gar.		El puerro está cocido.
+die Rübe	Das Kaninchen frisst eine Rübe.		El conejo se comió un nabo.
+die Rote Bete	Ich habe Salat gemacht: Die Rote Bete ist frisch.		Hice una ensalada de remolacha.
+die Sojasprossen	Die Sojasprossen sind billig.		Los brotes de soja son baratos.
+die Kichererbse	Eine Kichererbse ist rund.		El garbanzo es redondo.
+die Erbse	Eine Erbse ist heruntergefallen.		Se cayó un guisante.
+die Sojabohne	Die Sojabohne kommt aus Asien.		La soja viene de Asia.
+die Lotuswurzel	Wir haben die Lotuswurzel frittiert.		Freímos la raíz de loto.
+die Chilischote	Bitte ohne Chilischote.		Sin chile, por favor.
+die Paprika	Rote Paprika ist süßer.		El pimiento rojo es más dulce.
+die Miesmuschel	Wasch jede Miesmuschel gut.		Lava bien cada mejillón.
+die Sardelle	Auf der Pizza liegt eine Sardelle.		Hay una anchoa en la pizza.
+der Kabeljau	Heute gibt es Kabeljau.		Hoy hay bacalao.
+der Aal	Der Aal ist teuer.		La anguila es cara.
+die Sardine	Die Sardine ist ein kleiner Fisch.		La sardina es un pez pequeño.
+der Hering	Er hat einen Hering gefangen.		Pescó un arenque.
+die Jakobsmuschel	Die Jakobsmuschel ist zart.		La vieira está tierna.
+der Speck	Brate den Speck knusprig.		Fríe el beicon.
+das Kalbfleisch	Ich habe Kalbfleisch bestellt.		Pedí ternera.
+der Putenbraten	Der Putenbraten ist trocken.		El pavo asado está seco.
+das magere Fleisch	Wenig Fett hat das magere Fleisch.		La carne magra tiene poca grasa.
+das Trockenfleisch	Trockenfleisch hält lange.		La cecina se conserva mucho tiempo.
+das Paprikapulver	Rot wird es durch Paprikapulver.		El pimentón le da color rojo.
+der Safran	Der Reis ist gelb vom Safran.		El arroz está amarillo por el azafrán.
+der Rosmarin	Der Rosmarin duftet.		El romero huele bien.
+der Thymian	Der Thymian wächst im Garten.		El tomillo crece en el jardín.
+die Gewürznelke	In den Glühwein kommt eine Gewürznelke.		Pon un clavo de olor en el vino.
+die Erdnussbutter	Die Erdnussbutter ist alle.		Se acabó la mantequilla de cacahuete.
+der Ahornsirup	Ahornsirup kommt aus Kanada.		El jarabe de arce viene de Canadá.
+der Kartoffelbrei	Das Baby mag Kartoffelbrei.		Al bebé le gusta el puré de patatas.
+das Müsli	Gieß Milch über das Müsli.		Echa leche a los cereales.
+das Trockenobst	Trockenobst ist süß.		La fruta seca es dulce.
+das Gelee	Das Gelee ist noch weich.		La gelatina aún está blanda.
+die Kartoffelchips	Die Kartoffelchips sind salzig.		Las patatas de bolsa son saladas.
+das Popcorn	Das Popcorn riecht gut.		Las palomitas huelen bien.
+die saure Sahne	Schlecht geworden ist die saure Sahne.		La crema agria está mala.
+das Wasabi	Bitte nicht so viel Wasabi.		Sin mucho wasabi, por favor.
+das Essen zum Mitnehmen	Das Essen zum Mitnehmen ist fertig.		La comida para llevar está lista.
+das Tagesmenü	Beim Tagesmenü ist ein Getränk dabei.		El menú del día incluye bebida.
+vegan	Ist dieser Kuchen vegan?		¿Este pastel es vegano?
+der Nachgeschmack	Der Wein hat einen guten Nachgeschmack.		El vino deja un buen regusto.
+die Konsistenz	Die Konsistenz ist wie Fleisch.		La textura parece de carne.
+die Portion	Eine Portion Pommes, bitte.		Una ración de patatas, por favor.
+das Fassbier	Fassbier schmeckt besser.		La cerveza de barril sabe mejor.
+das Sprudelwasser	Ich mag kein Sprudelwasser.		No me gusta el agua con gas.
+der Kater	Wasser hilft gegen den Kater.		El agua ayuda con la resaca.
+betrunken	Fahr nie betrunken Auto.		Nunca conduzcas borracho.
+der Lieferservice	Der Lieferservice ist hier beliebt.		Aquí la comida a domicilio es popular.
+der Korkenzieher	Für den Wein brauchst du einen Korkenzieher.		Para este vino hace falta un sacacorchos.
+der Dosenöffner	Hast du einen Dosenöffner?		¿Tienes un abrelatas?
+das Lätzchen	Das Lätzchen ist schmutzig.		El babero está sucio.
+die Regierungspartei	Die Regierungspartei unterstützt das Gesetz.		El partido gobernante apoya la ley.
+die Koalition	Die Koalition ist zerbrochen.		La coalición se rompió.
+das Veto	Fünf Länder haben ein Veto.		Cinco países tienen derecho a veto.
+die Volksabstimmung	Das Ergebnis der Volksabstimmung ist da.		Ya hay resultado del referéndum.
+der Stimmzettel	Jeder Stimmzettel wurde gezählt.		Contaron cada papeleta.
+der Gouverneur	Der Gouverneur besuchte das Gebiet.		El gobernador visitó la zona.
+der Abgeordnete	Das ist der Abgeordnete.		Ese es el diputado.
+das Kabinett	Sie ist die Jüngste im Kabinett.		Es la más joven del gabinete.
+die Amtsenthebung	Die Menschen forderten seine Amtsenthebung.		La gente pedía su destitución.
+der Putsch	Der Putsch ist gescheitert.		El golpe de Estado fracasó.
+die Ideologie	Ich lehne jede Ideologie ab.		Rechazo toda ideología.
+der Kapitalismus	Der Kapitalismus beruht auf Wettbewerb.		El capitalismo se basa en la competencia.
+der Sozialismus	Wir lernen, wie der Sozialismus entstand.		Estudiamos la historia del socialismo.
+der Patriotismus	Das Lied ist voller Patriotismus.		La canción está llena de patriotismo.
+der Feminismus	Ich las ein Buch über Feminismus.		Leí un libro sobre el feminismo.
+der Sprecher	Der Sprecher sagte nichts.		El portavoz no dijo nada.
+die Delegation	Die Delegation hat zehn Mitglieder.		La delegación tiene diez miembros.
+die Amtseinführung	Tausende kamen zur Amtseinführung.		Miles fueron a la toma de posesión.
+die absolute Mehrheit	Keine Partei hat die absolute Mehrheit.		Ningún partido tiene mayoría absoluta.
+der Lobbyist	Der Lobbyist traf einen Politiker.		El lobista vio a un político.
+auf den Markt bringen	Wir wollen es im Frühling auf den Markt bringen.		Queremos lanzar el producto en primavera.
+expandieren	Man sollte nicht zu schnell expandieren.		Es arriesgado expandirse tan rápido.
+fusionieren	Die Firmen werden bald fusionieren.		Las empresas van a fusionarse pronto.
+anwerben	Personal anwerben ist schwer.		Es difícil reclutar personal.
+Personal abbauen	Wir wollen kein Personal abbauen.		No queremos despedir personal.
+delegieren	Du musst mehr delegieren.		Tienes que delegar más.
+beaufsichtigen	Ich muss zwanzig Leute beaufsichtigen.		Tengo que supervisar a veinte personas.
+koordinieren	Kannst du die Termine koordinieren?		¿Puedes coordinar las fechas?
+umsetzen	Der Plan lässt sich schwer umsetzen.		Este plan es difícil de implementar.
+brainstormen	Heute wollen wir brainstormen.		Nos reunimos para hacer una lluvia de ideas.
+sponsern	Möchten Sie das Konzert sponsern?		¿Quiere patrocinar el concierto?
+pleitegehen	Viele Läden werden pleitegehen.		Muchas tiendas van a quebrar.
+Kosten senken	Wie kann man Kosten senken?		¿Cómo podemos reducir costes?
+priorisieren	Ich möchte meine Familie priorisieren.		Quiero priorizar a mi familia.
+verlegen	Ich muss meinen Termin verlegen.		Tengo que reprogramar mi cita.
+optimieren	Sie will die Website optimieren.		Quiere optimizar la página web.
+die Gewinnschwelle	Wo liegt die Gewinnschwelle?		¿Cuál es el punto de equilibrio?
+die Tagesordnung	Ich habe die Tagesordnung geschickt.		Mandé el orden del día.
+der Geschäftsabschluss	Der Geschäftsabschluss dauerte einen Monat.		El cierre del trato tardó un mes.
+der Einbrecher	Die Polizei weiß nicht, wo der Einbrecher ist.		La policía no sabe dónde está el ladrón de casas.
+der Mörder	Wer ist der Mörder?		¿Quién es el asesino?
+die Brandstiftung	Das Feuer war Brandstiftung.		Fue un incendio provocado.
+die Erpressung	Er wurde wegen Erpressung verhaftet.		Lo detuvieron por chantaje.
+die Fälschung	Das Bild ist eine Fälschung.		El cuadro es una falsificación.
+das Falschgeld	Er zahlte mit Falschgeld.		Pagó con dinero falso.
+der Gangster	Im Film spielt er einen Gangster.		En la película es un gánster.
+der Drogendealer	Der Drogendealer ist entkommen.		El traficante de drogas escapó.
+die lebenslange Haft	Zu hart ist die lebenslange Haft.		La cadena perpetua es muy dura.
+der Durchsuchungsbefehl	Man braucht einen Durchsuchungsbefehl.		Hace falta una orden de registro.
+das Verhör	Beim Verhör gestand er.		Confesó durante el interrogatorio.
+der Serienmörder	Der Serienmörder wurde gefasst.		Atraparon al asesino en serie.
+der Überfall	Man wirft ihm vor: Der Überfall war sein Werk.		Lo acusan de agresión.
+der Vandalismus	Das ist Vandalismus, keine Kunst.		Esto es vandalismo, no arte.
+der Ladendiebstahl	Ladendiebstahl ist eine Straftat.		El hurto en tiendas es delito.
+die Geldwäsche	Geldwäsche ist schwer zu beweisen.		El blanqueo de dinero es difícil de probar.
+die Fahrerflucht	Fahrerflucht ist eine Straftat.		La fuga tras un accidente es delito.
+der Schmuggler	Der Schmuggler versteckte sich auf einem Schiff.		El contrabandista se escondió en un barco.
+der Gesuchte	Der Gesuchte wurde im Hotel gefunden.		Encontraron al fugitivo en un hotel.
+geistreich	Das ist ein geistreich erzählter Witz.		Es un chiste ingenioso.
+zerstreut	Ich bin zurzeit sehr zerstreut.		Estoy muy despistado últimamente.
+wählerisch	Dieser Kunde ist wählerisch.		Este cliente es quisquilloso.
+leichtgläubig	Sei nicht so leichtgläubig.		No seas tan crédulo.
+wortkarg	Mein Vater ist eher wortkarg.		Mi padre es muy callado.
+unkompliziert	Sie ist unkompliziert.		Ella es de trato fácil.
+rücksichtsvoll	Unser Nachbar ist rücksichtsvoll.		Es un vecino considerado.
+skrupellos	Der Diktator war skrupellos.		El dictador era despiadado.
+leichtsinnig	Sei nicht so leichtsinnig.		No seas tan imprudente.
+spontan	Er ist sehr spontan.		Él es muy espontáneo.
+exzentrisch	Ihr Stil ist exzentrisch.		Tiene un estilo excéntrico.
+unentschlossen	Er ist noch unentschlossen.		Todavía está indeciso.
+aufgeschlossen	Man soll aufgeschlossen sein.		Hay que ser de mente abierta.
+engstirnig	Er ist ziemlich engstirnig.		Es muy estrecho de miras.
+rebellisch	Er war in der Schule rebellisch.		Era un alumno rebelde.
+gehorsam	Als Kind war er gehorsam.		Era un niño obediente.
+eingebildet	Dieser Mann ist wirklich eingebildet!		¡Qué hombre tan engreído!
+geizig	Sei nicht geizig mit dem Trinkgeld.		No seas tacaño con la propina.
+lebhaft	Das Viertel ist sehr lebhaft.		Es un barrio lleno de vida.

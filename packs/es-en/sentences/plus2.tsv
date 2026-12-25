@@ -1,0 +1,596 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+capital city	I want to live in the capital city.		Quiero vivir en la capital.
+suburb	The suburb is quiet.		Las afueras son tranquilas.
+skyscraper	They are building a skyscraper here.		Aquí construyen un rascacielos.
+tower	The tower is leaning.		La torre está inclinada.
+fountain	I threw a coin in the fountain.		Tiré una moneda a la fuente.
+alley	The cat ran into the alley.		El gato huyó por el callejón.
+crosswalk	Stop before the crosswalk.		Pare antes del paso de peatones.
+pedestrian	Watch out for the pedestrian.		Cuidado con el peatón.
+bookstore	This bookstore is open late.		Esta librería abre hasta tarde.
+flower shop	There is a flower shop by the station.		Hay una floristería junto a la estación.
+dry cleaner's	Where is the dry cleaner's?		¿Dónde está la tintorería?
+shop window	I'm looking at the shop window.		Miro el escaparate.
+opening hours	The opening hours have changed.		El horario de apertura ha cambiado.
+dig	Dogs like to dig.		A los perros les gusta cavar.
+pour	Shall I pour the tea?		¿Puedo echar el té?
+tear	This paper is easy to tear.		Este papel es fácil de rasgar.
+wrap	We have to wrap the plates.		Hay que envolver los platos.
+assemble	This is easy to assemble.		Es fácil de montar.
+measure	How do you measure this?		¿Cómo se puede medir esto?
+attach	Where do I attach this?		¿Dónde hay que fijar esto?
+vacuum clean	Can you vacuum clean, please?		¿Puedes pasar la aspiradora?
+rub	You have to rub the stain hard.		Hay que frotar la mancha con fuerza.
+untie	Can I untie the dog?		¿Puedo desatar al perro?
+pile up	Don't pile up the boxes too high.		No hay que apilar las cajas muy alto.
+burn	You can't burn trash here.		Aquí no se puede quemar basura.
+widen	Can you widen the door?		¿Se puede ensanchar la puerta?
+shorten	I have to shorten the text.		Tengo que acortar el texto.
+melt	The chocolate will melt in the sun.		El chocolate va a derretirse al sol.
+freeze	Water can freeze at zero degrees.		El agua puede congelarse a cero grados.
+disappear	The problem won't disappear by itself.		El problema no va a desaparecer solo.
+appear	The stars begin to appear.		Las estrellas empiezan a aparecer.
+get well	It takes time to get well.		Hace falta tiempo para mejorarse.
+postpone	I don't want to postpone the trip.		No quiero aplazar el viaje.
+cancel	Can I cancel now?		¿Puedo cancelar ahora?
+double-check	Can you double-check it?		¿Puedes comprobar otra vez?
+turning point	We are at a turning point.		Estamos en un punto de inflexión.
+pointed	The roof is pointed.		El tejado es puntiagudo.
+flat	The Earth is not flat.		El mundo no es plano.
+slanted	The wall is a bit slanted.		El muro está un poco inclinado.
+crooked	That tree is crooked.		Ese árbol está torcido.
+transparent	This paper is transparent.		Este papel es transparente.
+slippery	The snowy path is slippery.		El camino nevado está resbaladizo.
+sticky	The rice is too sticky.		El arroz está muy pegajoso.
+solid	The bridge looks solid.		El puente parece sólido.
+fragile	This vase is fragile.		Este florero es frágil.
+dense	The text is too dense.		El texto es demasiado denso.
+upside down	You're holding the map upside down.		Tienes el mapa al revés.
+edge	The edge of the table is sharp.		El borde de la mesa está afilado.
+nook	The cat sleeps in the nook.		El gato duerme en el rincón.
+hole	The mouse went into the hole.		El ratón entró en el agujero.
+dawn	The dawn is beautiful.		El amanecer es hermoso.
+dusk	Dusk is quiet.		El anochecer es tranquilo.
+sunset	Sunset is at six.		La puesta de sol es a las seis.
+midnight	It's already midnight.		Ya es medianoche.
+the day after tomorrow	The day after tomorrow is a holiday.		Pasado mañana es festivo.
+the day before yesterday	It rained the day before yesterday.		Anteayer llovió.
+decade	A lot changed in a decade.		Mucho cambió en una década.
+era	An era has ended.		Ha terminado una era.
+high season	It's expensive in high season.		Es caro en temporada alta.
+New Year	New Year is coming soon.		Pronto es Año Nuevo.
+wedding anniversary	He forgot the wedding anniversary.		Olvidó el aniversario de boda.
+strength	His strength is amazing.		Su fuerza es increíble.
+balance	Balance in life is important.		El equilibrio en la vida es importante.
+harmony	I like the harmony of the colors.		Me gusta la armonía de los colores.
+justice	Justice won.		Ganó la justicia.
+honor	He fights for honor.		Lucha por el honor.
+fame	She doesn't want fame.		Ella no quiere fama.
+mystery	The mystery is solved.		El misterio está resuelto.
+privilege	It was a privilege of the king.		Era un privilegio del rey.
+revenge	This movie is about revenge.		Esta película trata de una venganza.
+violence	There is a lot of violence in this movie.		Hay mucha violencia en esta película.
+threat	This disease is a big threat.		Esta enfermedad es una gran amenaza.
+absence	Someone called in your absence.		Alguien llamó en tu ausencia.
+existence	I believe in the existence of aliens.		Creo en la existencia de extraterrestres.
+structure	Look at the structure of the sentence.		Mira la estructura de la frase.
+system	The system is down.		El sistema se ha caído.
+factor	The weather is a factor too.		El tiempo también es un factor.
+criterion	What is the criterion?		¿Cuál es el criterio?
+limit	There is no limit.		No hay límite.
+exception	There is no exception.		No hay ninguna excepción.
+role	Money plays a big role.		El dinero juega un gran papel.
+priority	Safety is the priority.		La seguridad es la prioridad.
+advantage	Youth is an advantage.		La juventud es una ventaja.
+disadvantage	Everything has a disadvantage.		Todo tiene una desventaja.
+detail	She sees every detail.		Ella ve cada detalle.
+origin	Nobody knows its origin.		Nadie sabe su origen.
+symbol	What does this symbol mean?		¿Qué significa este símbolo?
+trace	He left without a trace.		Se fue sin dejar huella.
+carefully	She drives carefully.		Ella conduce con cuidado.
+exactly	It takes exactly one hour.		Tarda exactamente una hora.
+gradually	He is gradually getting better.		Poco a poco está mejor.
+secretly	We secretly met.		Nos vimos a escondidas.
+honestly	Honestly, it's not good.		Sinceramente, no está bueno.
+fortunately	Fortunately, the rain stopped.		Por suerte, dejó de llover.
+unfortunately	Unfortunately, the tickets are sold out.		Por desgracia, no quedan entradas.
+surely	He is surely at home.		Seguramente está en casa.
+mostly	The customers are mostly students.		Los clientes son principalmente estudiantes.
+in vain	We spent the money in vain.		Gastamos el dinero en vano.
+aloud	He thinks aloud.		Piensa en voz alta.
+in person	I want to say it in person.		Quiero decirlo en persona.
+in any case	In any case, it's too late.		En cualquier caso, es demasiado tarde.
+lobby	The lobby is large.		El vestíbulo es grande.
+front desk	The front desk is open 24 hours.		La recepción abre las 24 horas.
+double room	How much is a double room?		¿Cuánto cuesta la habitación doble?
+observation deck	The observation deck is free.		El mirador es gratis.
+travel agency	The travel agency is closed.		La agencia de viajes está cerrada.
+entrance fee	The entrance fee went up again.		El precio de entrada volvió a subir.
+jet lag	Jet lag lasts a few days.		El desfase horario dura unos días.
+resort	We're spending a week at a resort.		Pasamos una semana en un balneario.
+cruise ship	I want to go on a cruise ship.		Quiero ir en un crucero.
+Buddhist temple	Be quiet in the Buddhist temple.		Silencio en el templo, por favor.
+cathedral	The cathedral is next to the square.		La catedral está al lado de la plaza.
+local person	Every local person eats here.		Todo lugareño come aquí.
+ID card	I left my ID card at home.		Dejé el carné de identidad en casa.
+certificate	Where do I get the certificate?		¿Dónde me dan el certificado?
+rubber stamp	I don't have the rubber stamp.		No tengo el sello de goma.
+cash machine	The cash machine is out of order.		El cajero automático no funciona.
+credit card	I lost my credit card.		Perdí mi tarjeta de crédito.
+account number	This account number is wrong.		Este número de cuenta está mal.
+service fee	The service fee is too high.		La comisión es demasiado alta.
+electricity bill	This electricity bill is high.		Esta factura de la luz es alta.
+expiry date	The expiry date has passed.		Ha pasado la fecha de caducidad.
+date of birth	What is your date of birth?		¿Cuál es su fecha de nacimiento?
+nationality	He has a second nationality.		Tiene una segunda nacionalidad.
+visa	My visa ends tomorrow.		Mi visado termina mañana.
+registered letter	A registered letter has come.		Ha llegado una carta certificada.
+mailbox	The key is in the mailbox.		La llave está en el buzón.
+mail carrier	The dog barks at the mail carrier.		El perro le ladra al cartero.
+emergency exit	Don't block the emergency exit.		No bloquee la salida de emergencia.
+fire extinguisher	Can you use a fire extinguisher?		¿Sabes usar un extintor?
+fire truck	The fire truck is red.		El camión de bomberos es rojo.
+explosion	I heard the explosion.		Oí la explosión.
+smoke	The smoke hurts my eyes.		El humo me irrita los ojos.
+flame	I watch the flame of the candle.		Miro la llama de la vela.
+poison	Snake poison is dangerous.		El veneno de la serpiente es peligroso.
+kidnapping	This book is about a kidnapping.		Este libro cuenta un secuestro.
+hostage	They saved the hostage.		Salvaron al rehén.
+handcuffs	The handcuffs are too tight.		Las esposas aprietan demasiado.
+fingerprint	I open my phone with my fingerprint.		Abro el móvil con la huella dactilar.
+security camera	There is a security camera here.		Aquí hay una cámara de seguridad.
+rescue worker	He is a rescue worker.		Es socorrista.
+first aid	First aid saves lives.		Los primeros auxilios salvan vidas.
+ointment	Use this ointment twice a day.		Use esta pomada dos veces al día.
+antibiotic	An antibiotic doesn't help with a cold.		Un antibiótico no sirve para el resfriado.
+painkiller	I took a painkiller.		Tomé un analgésico.
+vitamin	I take a vitamin every day.		Tomo una vitamina todos los días.
+protein	You should eat more protein.		Debes comer más proteína.
+rash	The rash itches.		La erupción me pica.
+bruise	The bruise is still there.		El moratón sigue ahí.
+scar	You can hardly see the scar.		Apenas se ve la cicatriz.
+insomnia	Coffee is bad for insomnia.		El café es malo para el insomnio.
+depression	She overcame her depression.		Superó la depresión.
+addiction	Maybe I have a sugar addiction.		Quizás tengo adicción al azúcar.
+anesthesia	The anesthesia is still working.		La anestesia todavía hace efecto.
+syringe	I'm afraid of the syringe.		Me da miedo la jeringa.
+pediatrician	The pediatrician is kind.		El pediatra es amable.
+waiter	The waiter brought the menu.		El camarero trajo el menú.
+appetizer	The appetizer was delicious.		La entrada estaba deliciosa.
+main course	I haven't chosen a main course yet.		Todavía no he elegido el plato principal.
+specialty	What is your specialty?		¿Cuál es su especialidad?
+buffet	There are many desserts at the buffet.		Hay muchos postres en el bufé.
+regular customer	A regular customer gets free coffee.		Un cliente habitual tiene café gratis.
+napkin	The napkin fell on the floor.		La servilleta se cayó al suelo.
+straw	Without a straw, please.		Sin pajita, por favor.
+toothpick	The toothpick broke.		El palillo se rompió.
+bottle opener	I opened it without a bottle opener.		Lo abrí sin abrebotellas.
+canned food	Dinner is canned food.		La cena es una lata de conserva.
+leftovers	The leftovers are in the fridge.		Las sobras están en la nevera.
+appetite	A walk gives you an appetite.		Un paseo abre el apetito.
+bite	He ate it in one bite.		Se lo comió de un bocado.
+electric wire	The electric wire is broken.		El cable está roto.
+power outlet	The power outlet doesn't work.		El enchufe no funciona.
+repair work	The repair work was not expensive.		La reparación no fue cara.
+spare part	This spare part is no longer made.		Esta pieza de repuesto ya no existe.
+instruction manual	The instruction manual is too long.		El manual de instrucciones es demasiado largo.
+handsaw	This handsaw doesn't cut well.		Esta sierra no corta bien.
+axe	He cut down the tree with an axe.		Cortó el árbol con un hacha.
+shovel	We need a shovel for the snow.		Necesitamos una pala para la nieve.
+house paint	I bought white house paint.		Compré pintura para paredes blanca.
+crack	The crack is getting bigger.		La grieta crece.
+rust	Remove the rust.		Quita el óxido.
+mold	There is mold in the bathroom.		Hay moho en el baño.
+outgoing	He is more outgoing than me.		Es más extrovertido que yo.
+introverted	It's not bad to be introverted.		No es malo ser introvertido.
+well-educated	He seems well-educated.		Parece culto.
+competent	He is a competent doctor.		Es un médico competente.
+muscular	He is very muscular.		Es muy musculoso.
+elegant	His dance is elegant.		Su baile es elegante.
+left-handed	My father is left-handed too.		Mi padre también es zurdo.
+single	I'm single and happy.		Soy soltero y feliz.
+wealthy	A wealthy man has worries too.		Un hombre adinerado también tiene problemas.
+homeless person	The homeless person is hungry.		El vagabundo tiene hambre.
+expert	Her father is a wine expert.		Su padre es experto en vino.
+beginner	This book is good for a beginner.		Este libro es bueno para un principiante.
+optimistic	I'm optimistic about the future.		Soy optimista sobre el futuro.
+pessimistic	The expert is pessimistic.		El experto es pesimista.
+perfect	Nobody is perfect.		Nadie es perfecto.
+terrible	It was a terrible day.		Fue un día terrible.
+amazing	His story is amazing.		Su relato es asombroso.
+ridiculous	It sounds ridiculous.		Suena ridículo.
+mysterious	He is a mysterious man.		Es un hombre misterioso.
+typical	That's typical of him.		Es típico de él.
+unique	His voice is unique.		Su voz es única.
+ordinary	He is an ordinary man.		Es un hombre corriente.
+urgent	There was an urgent call.		Hay una llamada urgente.
+chaotic	The meeting was chaotic.		El debate fue caótico.
+vacant seat	There is a vacant seat here.		Aquí hay un sitio libre.
+essential	My phone is essential to me.		El móvil es imprescindible para mí.
+eternal	Love is eternal.		El amor es eterno.
+unofficial	The result is still unofficial.		El resultado aún es extraoficial.
+tutor	I'm looking for a tutor.		Busco un profesor particular.
+language school	The language school is by the station.		La escuela de idiomas está junto a la estación.
+verb	Where is the verb?		¿Dónde está el verbo?
+noun	Write one noun.		Escriba un sustantivo.
+adjective	Add an adjective.		Añada un adjetivo.
+vocabulary	She has a rich vocabulary.		Tiene un vocabulario rico.
+accent	I like her accent.		Me gusta su acento.
+typo	There is a typo.		Hay una errata.
+encyclopedia	This encyclopedia has twenty volumes.		Esta enciclopedia tiene veinte tomos.
+dictation	I hate dictation.		Odio el dictado.
+survey	The results of the survey are out.		Ya están los resultados de la encuesta.
+professional license	This job needs a professional license.		Este trabajo requiere una acreditación.
+hesitate	Why did he start to hesitate?		¿Por qué empezó a vacilar?
+decline	You can politely decline.		Puedes declinar con educación.
+give up	I don't want to give up.		No quiero rendirme.
+resist	They tried to resist.		Intentaron resistir.
+obey	You must obey the rules.		Hay que obedecer las reglas.
+temptation	I gave in to temptation.		Caí en la tentación.
+willpower	All you need is willpower.		Basta con tener voluntad.
+ambition	Ambition destroyed him.		La ambición lo destruyó.
+resolve	My resolve is firm.		Mi resolución es firme.
+take a risk	I don't want to take a risk.		No quiero correr un riesgo.
+yoga	Yoga is good for your back.		El yoga es bueno para la espalda.
+meditation	I did ten minutes of meditation.		Hice diez minutos de meditación.
+jogging	I'm tired after jogging.		Estoy cansado después del trote.
+massage	The massage was great.		El masaje fue estupendo.
+breathing	His breathing is slow.		Su respiración es lenta.
+pulse	The pulse is fast.		El pulso es rápido.
+calories	I don't count calories.		No cuento las calorías.
+posture	Change your posture.		Cambia de postura.
+sweat	It smells of sweat.		Huele a sudor.
+snore	You won't snore on your side.		De lado no vas a roncar.
+yawn	I can't help it, I have to yawn.		No paro de bostezar.
+nap	A nap of 30 minutes is enough.		Una siesta de 30 minutos es suficiente.
+friendship	Our friendship is old.		Nuestra amistad es antigua.
+acquaintance	An acquaintance found me a job.		Un conocido me consiguió un trabajo.
+classmate	He is an old classmate.		Es un antiguo compañero de clase.
+roommate	I'm looking for a new roommate.		Busco un nuevo compañero de piso.
+breakup	After the breakup he moved.		Después de la ruptura se mudó.
+welcome party	The welcome party was fun.		La fiesta de bienvenida fue divertida.
+host	The host prepared the food.		El anfitrión preparó la comida.
+get-together	I can't go to the get-together.		No puedo ir al encuentro.
+blind date	How was the blind date?		¿Qué tal la cita a ciegas?
+public order	We need public order.		Necesitamos orden.
+neighboring town	I walked to the neighboring town.		Caminé hasta la ciudad vecina.
+teamwork	That was great teamwork!		¡Fue un gran trabajo en equipo!
+pebble	The child picked up a pebble.		El niño recogió un guijarro.
+brick	A brick fell!		¡Se cayó un ladrillo!
+cement	We need a bag of cement.		Necesitamos un saco de cemento.
+rubber	It smells of rubber.		Huele a goma.
+diamond	The diamond sparkles.		El diamante brilla.
+jewel	The thief stole a jewel.		El ladrón robó una joya.
+ice cube	The ice cube melted.		El cubito de hielo se derritió.
+drop of water	There is a drop of water on the window.		Hay una gota de agua en la ventana.
+foam	The soap makes foam.		El jabón hace espuma.
+chemical	They found a chemical in the water.		Encontraron una sustancia química en el agua.
+powder	There is some white powder.		Hay un polvo fino blanco.
+label	The label came off.		Se cayó la etiqueta.
+train platform	I'm waiting on the train platform.		Espero en el andén.
+express train	I missed the express train.		Perdí el tren rápido.
+train car	Our train car is number five.		Nuestro vagón es el número cinco.
+railway	Grandpa worked for the railway.		El abuelo trabajaba en el ferrocarril.
+train conductor	I'll ask the train conductor.		Voy a preguntar al revisor.
+transfer	The transfer is easy.		El transbordo es fácil.
+helmet	The helmet protected my head.		El casco protegió mi cabeza.
+helicopter	I hear a helicopter.		Oigo un helicóptero.
+tow truck	The tow truck took my car.		La grúa se llevó mi coche.
+shortcut	Let's take the shortcut.		Tomemos el atajo.
+speed limit	Respect the speed limit.		Respete el límite de velocidad.
+road sign	What does this road sign mean?		¿Qué significa esta señal de tráfico?
+price tag	Please take off the price tag.		Quite la etiqueta del precio, por favor.
+shopping cart	The shopping cart is full.		El carrito está lleno.
+gift card	This gift card is good for a year.		Este vale de regalo vale un año.
+second-hand	This book is second-hand.		Este libro es de segunda mano.
+shoddy	I don't buy shoddy things.		No compro nada de mala calidad.
+purchase order	Please check my purchase order.		Compruebe mi pedido, por favor.
+installment payment	Installment payment costs more.		El pago a plazos cuesta más.
+sold out	The red one is already sold out.		El modelo rojo ya está agotado.
+coupon	The coupon ends today.		El cupón termina hoy.
+store opening	The store opening is next week.		La inauguración es la semana que viene.
+special offer	Milk is on special offer.		La leche está en oferta especial.
+ecosystem	We must protect the ecosystem.		Hay que proteger el ecosistema.
+extinction	We must stop the extinction.		Hay que evitar la extinción.
+greenhouse gas	Cows produce greenhouse gas.		Las vacas producen gas de efecto invernadero.
+solar energy	Solar energy is clean.		La energía solar es limpia.
+nuclear power	They are against nuclear power.		Están en contra de la energía nuclear.
+North Pole	There are no penguins at the North Pole.		No hay pingüinos en el Polo Norte.
+glacier	We walked on the glacier.		Caminamos sobre el glaciar.
+equator	The ship crossed the equator.		El barco cruzó el ecuador terrestre.
+atmosphere	The atmosphere protects us.		La atmósfera nos protege.
+garbage dump	The garbage dump smells bad.		El vertedero huele mal.
+live broadcast	He made a mistake during the live broadcast.		Se equivocó en la transmisión en directo.
+press conference	The president held a press conference.		El presidente dio una rueda de prensa.
+editor	He is a magazine editor.		Es editor de una revista.
+reader	The writer thinks of the reader.		El escritor piensa en el lector.
+poster	This poster is old.		Este cartel es antiguo.
+brochure	There is a map in the brochure.		Hay un mapa en el folleto.
+slogan	We need a new slogan.		Necesitamos un nuevo eslogan.
+censorship	They are against censorship.		Están en contra de la censura.
+celebrity	She is a celebrity now.		Ahora es una celebridad.
+scandal	The minister resigned over the scandal.		El ministro dimitió por el escándalo.
+online comment	This online comment is rude.		Este comentario es grosero.
+fireworks	The fireworks were beautiful.		Los fuegos artificiales fueron hermosos.
+invitation	I'm writing an invitation.		Estoy escribiendo una invitación.
+parade	Children love the parade.		A los niños les encanta el desfile.
+costume	I made the costume myself.		Hice el disfraz yo mismo.
+mask	Take off the mask.		Quítese la máscara.
+ribbon	Cut the ribbon.		Corte la cinta.
+anniversary	He forgot the anniversary.		Se olvidó del aniversario.
+carnival	We danced at the carnival.		Bailamos en el carnaval.
+magician	I want to be a magician.		Quiero ser mago.
+magic trick	That magic trick is hard.		Ese truco de magia es difícil.
+puppet	This puppet is made of wood.		Esta marioneta es de madera.
+dragon	I'm not afraid of the dragon.		No le tengo miedo al dragón.
+fairy	The fairy has wings.		El hada tiene alas.
+witch	The witch has a black cat.		La bruja tiene un gato negro.
+giant	The giant is sleeping.		El gigante está durmiendo.
+dwarf	The dwarf found gold.		El enano encontró oro.
+monster	That monster is kind.		Ese monstruo es bueno.
+vampire	The vampire comes out at night.		El vampiro sale de noche.
+mermaid	The mermaid lives in the sea.		La sirena vive en el mar.
+magic spell	The magic spell ends at midnight.		La magia termina a medianoche.
+shield	This shield is heavy.		Este escudo pesa mucho.
+castle	We visited the castle.		Visitamos el castillo.
+throne	The throne is empty.		El trono está vacío.
+angle	Measure the angle.		Mida el ángulo.
+curve	This curve is beautiful.		Esta curva es hermosa.
+straight line	This is not a straight line.		Esto no es una línea recta.
+cube	The ice is in the shape of a cube.		El hielo tiene forma de cubo.
+fraction	This fraction is difficult.		Esta fracción es difícil.
+equation	The equation is wrong.		La ecuación está mal.
+width	Do you know the width?		¿Sabe la anchura?
+depth	Let's measure the depth.		Midamos la profundidad.
+height	I changed the height of the shelf.		Cambié la altura del estante.
+diameter	Measure the diameter of the circle.		Mida el diámetro del círculo.
+volume	Ice has a larger volume than water.		El hielo tiene más volumen que el agua.
+sum total	Check the sum total.		Compruebe la suma.
+parrot	Our parrot is green.		Nuestro loro es verde.
+swan	The swan has a long neck.		El cisne tiene el cuello largo.
+crow	The crow is on the roof.		El cuervo está en el tejado.
+sparrow	The sparrow is very small.		El gorrión es muy pequeño.
+ostrich	The ostrich runs fast.		El avestruz corre rápido.
+hamster	The hamster escaped!		¡El hámster se ha escapado!
+hedgehog	The hedgehog sleeps in winter.		El erizo duerme en invierno.
+hippo	The hippo is dangerous.		El hipopótamo es peligroso.
+rhino	The rhino is endangered.		El rinoceronte está en peligro.
+kangaroo	The kangaroo lives in Australia.		El canguro vive en Australia.
+gorilla	The gorilla is eating a banana.		El gorila come un plátano.
+leopard	The leopard hunts at night.		El leopardo caza de noche.
+baby bottle	Please wash the baby bottle.		Lava el biberón, por favor.
+crib	I put the crib together.		He montado la cuna.
+lullaby	Do you know this lullaby?		¿Conoces esta nana?
+playground slide	Let's go on the playground slide!		¡Vamos al tobogán!
+adoption	They are thinking about adoption.		Están pensando en la adopción.
+pregnancy	Don't drink alcohol during pregnancy.		Nada de alcohol durante el embarazo.
+midwife	My sister is a midwife.		Mi hermana es comadrona.
+spoiled	Don't be so spoiled.		No seas tan caprichoso.
+childcare	Grandma does the childcare.		La abuela se encarga del cuidado del niño.
+toddler	A toddler needs a lot of sleep.		Un niño pequeño necesita dormir mucho.
+stapler	The stapler is broken.		La grapadora está rota.
+paper clip	The paper clip fell on the floor.		El clip se cayó al suelo.
+projector	The projector doesn't work.		El proyector no funciona.
+overtime	I hate overtime.		Odio las horas extras.
+shift work	Nurses do shift work.		Las enfermeras hacen trabajo por turnos.
+resignation	I'm writing my resignation letter.		Escribo mi carta de dimisión.
+pension	The pension is too small.		La pensión de jubilación es muy baja.
+trainee	I'm a trainee here.		Soy becario aquí.
+minutes of the meeting	Send me the minutes of the meeting.		Envíeme el acta.
+whiteboard	Please clean the whiteboard.		Borre la pizarra blanca, por favor.
+bulletin board	There is news on the bulletin board.		Hay noticias en el tablón de anuncios.
+microphone	Speak into the microphone.		Hable por el micrófono.
+cable	Don't touch the cable.		No toque el cable.
+power socket	This room has only one power socket.		Esta habitación solo tiene un enchufe.
+tablet computer	I have to charge the tablet computer.		Tengo que cargar la tableta.
+drone	I took photos with a drone.		Saqué fotos con un dron.
+search engine	I found it with a search engine.		Lo encontré con un buscador.
+emoji	What does this emoji mean?		¿Qué significa este emoji?
+robot vacuum	The cat is afraid of the robot vacuum.		El gato tiene miedo del robot aspirador.
+phone signal	The phone signal is weak in the mountains.		La cobertura es mala en la montaña.
+virtual reality	Virtual reality feels real.		La realidad virtual parece real.
+sailor	Grandpa was a sailor.		El abuelo era marinero.
+sail	The wind tore the sail.		El viento rompió la vela del barco.
+submarine	I'd like to go in a submarine.		Me gustaría subir a un submarino.
+lifeguard	There is no lifeguard today.		Hoy no hay socorrista.
+lifeboat	The lifeboat is at the back of the ship.		El bote salvavidas está detrás del barco.
+coral	Don't touch the coral.		No toque el coral.
+tide	Watch out for the tide.		Cuidado con la marea.
+seagull	I hear a seagull.		Oigo una gaviota.
+canoe	The canoe turned over.		La canoa se volcó.
+sandcastle	A wave destroyed the sandcastle.		Una ola destruyó el castillo de arena.
+voyage by sea	The voyage by sea takes ten days.		La navegación dura diez días.
+doughnut	This doughnut is too sweet.		Esta rosquilla está demasiado dulce.
+croissant	The croissant is still warm.		El cruasán todavía está caliente.
+whipped cream	I love whipped cream.		Me encanta la nata montada.
+lemonade	I made the lemonade myself.		Hice la limonada en casa.
+herbal tea	Herbal tea is good for you.		La infusión es buena para la salud.
+milkshake	The milkshake is very thick.		El batido está muy espeso.
+pancake	The pancake is burnt.		La tortita se ha quemado.
+oven	The oven is still hot.		El horno todavía está caliente.
+blender	The blender is too loud.		La licuadora hace mucho ruido.
+toaster	We need a new toaster.		Necesitamos una tostadora nueva.
+apron	The apron is dirty.		El delantal está sucio.
+tablecloth	There is a stain on the tablecloth.		Hay una mancha en el mantel.
+crispy	I like it crispy.		Me gusta crujiente.
+greasy	This cheese is greasy.		Este queso es grasiento.
+bland	Without salt it's bland.		Sin sal está soso.
+raw	Can you eat it raw?		¿Se puede comer crudo?
+rotten	It smells rotten.		Huele a podrido.
+juicy	The steak is juicy.		El filete está jugoso.
+tough to chew	Old bread is tough to chew.		El pan viejo está correoso.
+creamy	The yogurt is creamy.		El yogur es cremoso.
+flavor	Which flavor do you like?		¿Le gusta el sabor intenso?
+burnt	It smells burnt.		Huele a quemado.
+congratulate	We have to congratulate him.		Hay que felicitar al chico.
+comfort	How can I comfort her?		¿Cómo puedo consolar a la chica?
+encourage	I want to encourage you.		Te quiero animar.
+praise	My boss doesn't like to praise people.		Al jefe no le gusta elogiar.
+criticize	I don't want to criticize him.		No quiero criticar a nadie.
+ignore	We can't ignore this problem.		No podemos ignorar este problema.
+interrupt	Please don't interrupt.		No hay que interrumpir.
+tease	You shouldn't tease your friends.		No hay que burlarse de los amigos.
+threaten	You must not threaten anyone.		No se puede amenazar a nadie.
+betray	He would never betray us.		Nunca nos va a traicionar.
+deceive	It's easy to deceive him.		Es fácil engañar a este hombre.
+brag	There's no need to brag.		No hay que presumir tanto.
+absorb	Plants need to absorb water.		Las plantas necesitan absorber agua.
+collect	I want to collect coins.		Quiero coleccionar monedas.
+collapse	I think the bridge will collapse.		El puente va a derrumbarse.
+combine	I want to combine work and travel.		Quiero combinar trabajo y viajes.
+explode	The battery can explode.		La batería puede explotar.
+float	Can this boat float?		¿Este barco puede flotar?
+flow	Let the water flow.		Deje fluir el agua.
+shrink	Clothes can shrink in hot water.		La ropa puede encoger con agua caliente.
+split	We have to split the cake in four.		Hay que dividir la tarta en cuatro.
+spread out	I'll spread out the blanket on the grass.		Voy a extender la manta en la hierba.
+stack	You can stack the chairs.		Se pueden apilar las sillas.
+leak	The tap might leak.		El grifo podría gotear.
+adapt	It's not easy to adapt.		No es fácil adaptarse.
+amusement park	The amusement park is crowded.		El parque de atracciones está lleno.
+roller coaster	Let's ride the roller coaster again!		¡Subamos otra vez a la montaña rusa!
+Ferris wheel	The Ferris wheel turns slowly.		La noria gira despacio.
+aquarium	The aquarium closes at six.		El acuario cierra a las seis.
+vending machine	The vending machine is broken.		La máquina expendedora no funciona.
+flea market	The flea market is on Sunday.		El rastro es el domingo.
+lookout point	You can see the sea from the lookout point.		Desde el mirador se ve el mar.
+binoculars	Lend me the binoculars, please.		Préstame los prismáticos, por favor.
+sunscreen	I forgot the sunscreen.		Olvidé la crema solar.
+sunglasses	I lost my sunglasses.		Perdí las gafas de sol.
+beach umbrella	The wind blew away the beach umbrella.		El viento se llevó la sombrilla.
+hot spring	The hot spring here is famous.		Las aguas termales de aquí son famosas.
+hammock	The hammock is between two trees.		La hamaca está entre dos árboles.
+picnic	The picnic is canceled because of the rain.		Se canceló el picnic por la lluvia.
+fitting room	The fitting room is free.		El probador está libre.
+psychologist	The psychologist wrote a book.		El psicólogo escribió un libro.
+philosopher	He was a famous philosopher.		Fue un filósofo famoso.
+historian	My uncle is a historian.		Mi tío es historiador.
+diplomat	My husband is a diplomat.		Mi marido es diplomático.
+bodyguard	The bodyguard is very tall.		El guardaespaldas es muy alto.
+locksmith	The locksmith opened the door.		El cerrajero abrió la puerta.
+optician	The optician checked my eyes.		El óptico me revisó la vista.
+translator	He works from home as a translator.		Trabaja en casa como traductor.
+TV host	The TV host is very funny.		El presentador es muy gracioso.
+comedian	My brother is a comedian.		Mi hermano es cómico.
+inventor	Who is the inventor of the telephone?		¿Quién es el inventor del teléfono?
+investor	An investor must know the risks.		Un inversor debe conocer los riesgos.
+blurry	Without glasses, everything is blurry.		Sin gafas, todo está borroso.
+damp	The coat is still damp.		El abrigo todavía está húmedo.
+invisible	I'd like to be invisible.		Me gustaría ser invisible.
+identical	My bag is identical to that one.		Mi bolso es idéntico a ese.
+waterproof	My bag is waterproof.		Mi bolso es impermeable.
+steep	This hill is too steep.		Este cerro es demasiado empinado.
+hollow	The wall is hollow.		El muro está hueco.
+rusty	Careful, that nail is rusty.		Cuidado, ese clavo está oxidado.
+dusty	The attic is old and dusty.		El desván es viejo y polvoriento.
+enormous	The dog was enormous.		El perro era enorme.
+dimly lit	This office is too dimly lit.		Este despacho es demasiado sombrío.
+muddy	My pants are muddy.		Mi pantalón está embarrado.
+elastic	These pants are elastic.		Este pantalón es elástico.
+portable	Is the charger portable?		¿El cargador es portátil?
+fertilizer	Don't use too much fertilizer.		No use demasiado fertilizante.
+barn	The barn burned down.		El granero se quemó.
+greenhouse	It's warm in the greenhouse.		Hace calor en el invernadero.
+vineyard	This vineyard belongs to my family.		Este viñedo es de mi familia.
+orchard	Grandpa is in the orchard.		El abuelo está en el huerto de frutales.
+pesticide	This pesticide is dangerous for bees.		Este pesticida es peligroso para las abejas.
+livestock	The livestock is in the field.		El ganado está en el campo.
+beehive	There is a beehive in the tree.		Hay una colmena en el árbol.
+windmill	The windmill is turning.		El molino de viento gira.
+country road	The country road is dark at night.		El camino rural es oscuro de noche.
+scarecrow	The scarecrow is wearing a hat.		El espantapájaros lleva un sombrero.
+comet	The comet has a long tail.		El cometa tiene una cola larga.
+shooting star	I have never seen a shooting star.		Nunca he visto una estrella fugaz.
+black hole	The black hole is mysterious.		El agujero negro es misterioso.
+space station	The space station goes around the Earth.		La estación espacial gira alrededor de la Tierra.
+laboratory	She works in a laboratory.		Ella trabaja en un laboratorio.
+magnet	This magnet is very strong.		Este imán es muy fuerte.
+bacteria	These bacteria are not dangerous.		Esta bacteria no es peligrosa.
+formula	This formula is simple.		Esta fórmula es sencilla.
+hydrogen	This car runs on hydrogen.		Este coche funciona con hidrógeno.
+carbon dioxide	We breathe out carbon dioxide.		Expulsamos dióxido de carbono.
+intersection	This intersection is dangerous.		Este cruce es peligroso.
+roundabout	There are flowers on the roundabout.		Hay flores en la rotonda.
+streetlight	There is a streetlight in front of the house.		Hay una farola delante de la casa.
+city hall	We got married at the city hall.		Nos casamos en el ayuntamiento.
+police station	The police station is next to the train station.		La comisaría está al lado de la estación.
+fire station	The fire station is right there.		El parque de bomberos está ahí mismo.
+monument	Let's meet at the monument.		Nos vemos en el monumento.
+cemetery	There is a cemetery behind the church.		Hay un cementerio detrás de la iglesia.
+graffiti	This graffiti is art.		Este grafiti es arte.
+construction site	Don't enter the construction site.		No entre en la obra en construcción.
+whistle	I want to learn to whistle.		Quiero aprender a silbar.
+clap	Everyone starts to clap.		Todos empiezan a aplaudir.
+scream	There's no need to scream.		No hace falta chillar.
+pray	We can only pray.		Solo podemos rezar.
+tiptoe	She can tiptoe.		Ella sabe andar de puntillas.
+hurry	There's no need to hurry.		No hace falta darse prisa.
+imitate	Can you imitate that voice?		¿Puedes imitar esa voz?
+rescue	They were able to rescue everyone.		Pudieron rescatar a todos.
+participate	Anyone can participate.		Todos pueden participar.
+ambitious	The plan is ambitious.		El plan es ambicioso.
+clumsy	The waiter is clumsy.		El camarero es torpe.
+sociable	He's not very sociable.		No es muy sociable.
+cunning	It's a cunning plan.		Es un plan astuto.
+naive	Don't be so naive!		¡No seas tan ingenuo!
+cowardly	I am not cowardly.		No soy cobarde.
+sensitive	The child is sensitive to noise.		El niño es sensible al ruido.
+superstitious	I'm not superstitious.		No soy supersticioso.
+cautious	Be cautious in the mountains.		Sea prudente en la montaña.
+rarely	He rarely laughs.		Rara vez se ríe.
+deliberately	He deliberately came late.		Llegó tarde a propósito.
+partly	It's partly my fault.		Es en parte culpa mía.
+personally	I know him personally.		Lo conozco personalmente.
+frankly	Frankly, I'm tired.		Francamente, estoy cansado.
+temporarily	I'm temporarily living with my brother.		Vivo temporalmente con mi hermano.
+literally	What does this literally mean?		¿Qué significa esto literalmente?
+hardly	I hardly know him.		Apenas lo conozco.
+beforehand	I bought the tickets beforehand.		Compré las entradas de antemano.
+somehow	I have to get home somehow.		Tengo que llegar a casa de alguna manera.
+freckle	It's a freckle, not a mole.		Es una peca, no un lunar.
+eyelash	There's an eyelash on your cheek.		Tienes una pestaña en la mejilla.
+rib	The broken rib hurts.		Me duele la costilla rota.
+spine	The doctor examined my spine.		El médico examinó mi columna vertebral.
+skull	I saw a skull at the museum.		Vi un cráneo en el museo.
+fist	He hit the door with his fist.		Golpeó la puerta con el puño.
+palm	My palm itches.		Me pica la palma.
+toe	My toe is sticking out of my sock.		Se me ve el dedo del pie por el calcetín.
+heel	The shoe rubs my heel.		El zapato me roza el talón.
+blood vessel	This blood vessel is very narrow.		Este vaso sanguíneo es muy estrecho.
+nostril	This nostril is bigger.		Esta fosa nasal es más grande.
+hiccups	My hiccups won't stop.		No se me quita el hipo.
+asthma	I need medicine for my asthma.		Necesito una medicina para el asma.
+migraine	A dark room helps with a migraine.		Un cuarto oscuro ayuda con la migraña.
+sunburn	The sunburn hurts.		La quemadura de sol duele.
+blister	Don't pop the blister on your foot.		No reviente la ampolla del pie.
+crutch	Give me the crutch, please.		Deme la muleta, por favor.
+stretcher	The patient is on the stretcher.		El paciente está en la camilla.
+vaccine	This vaccine is safe.		Esta vacuna es segura.
+syrup	The syrup is too sweet.		El jarabe es demasiado dulce.
+nail clippers	The nail clippers are in the drawer.		El cortaúñas está en el cajón.
+mosquito net	There is a hole in the mosquito net.		Hay un agujero en la mosquitera.
+clue	There is no clue yet.		Todavía no hay ninguna pista.
+alibi	Her alibi is false.		Su coartada es falsa.
+ransom	The family paid the ransom.		La familia pagó el dinero del rescate.
+drill	The drill is very loud.		El taladro hace mucho ruido.
+hook	The hook came off.		Se cayó el gancho.
+hose	There is a hole in the hose.		Hay un agujero en la manguera.
+chimney	We have to clean the chimney.		Hay que limpiar la chimenea.
+escalator	Take the escalator.		Tome la escalera mecánica.
+crossword	This crossword is difficult.		Este crucigrama es difícil.
+skateboard	I want a new skateboard.		Quiero un monopatín nuevo.
+marble	The blue marble is mine.		La canica azul es mía.
+rehearsal	The last rehearsal went well.		El último ensayo salió bien.
+meadow	The meadow is full of flowers.		La pradera está llena de flores.
+swamp	Don't cross the swamp.		No cruce el pantano.
+canyon	A river runs through the canyon.		Un río pasa por el cañón.
+lava	Lava is coming out of the volcano.		Sale lava del volcán.
+frost	The frost has melted.		La escarcha se ha derretido.
+oasis	This park is an oasis in the city.		Este parque es un oasis en la ciudad.
+slang	I don't understand the slang of young people.		No entiendo la jerga de los jóvenes.
+citizenship	She has dual citizenship.		Ella tiene doble ciudadanía.
+native speaker	I want to talk like a native speaker.		Quiero hablar como un hablante nativo.
+sculptor	Do you know this sculptor?		¿Conoce a este escultor?
+miner	The job of a miner is dangerous.		El trabajo de minero es peligroso.
+shepherd	The shepherd is counting the sheep.		El pastor cuenta las ovejas.
+nun	My aunt is a nun.		Mi tía es monja.

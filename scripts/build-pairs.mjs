@@ -3,6 +3,7 @@
 // 배울 언어 쪽 데이터(단어, 읽기, 예문)는 한국어 화자용 팩 packs/ko-<to>/ 하나만 직접 고치고,
 // 다른 언어 화자에게 필요한 "뜻"만 번역 파일 trans/<to>/<from>/<급수>.tsv 에 적습니다.
 // 이 스크립트가 둘을 합쳐 packs/<from>-<to>/ 를 만들어서, 단어를 고칠 곳이 한 군데로 유지됩니다.
+// 한국어를 배우는 팩은 한국어 화자용이 있을 수 없으니 영어 화자용 packs/en-ko/ 가 원본입니다(번역은 trans/ko/<from>/).
 //
 // 번역 파일 형식 (한국어 팩의 같은 급수 파일과 같은 순서):
 //   ## 단원 제목            ← 단원 제목 번역 (이모지는 한국어 팩 것을 그대로 붙입니다)
@@ -31,7 +32,8 @@ const outputs = new Map();  // 경로 → 내용
 const wanted = new Set();   // 만들어질 팩 폴더
 
 if (existsSync('trans')) for (const to of readdirSync('trans').sort()) {
-  const srcDir = `packs/ko-${to}`;
+  const base = to === 'ko' ? 'en' : 'ko';  // 원본 팩을 쓰는 사람의 언어
+  const srcId = `${base}-${to}`, srcDir = `packs/${srcId}`;
   if (!existsSync(`${srcDir}/pack.json`)) { errors.push(`trans/${to}: ${srcDir} 가 없어요`); continue; }
   const src = JSON.parse(readFileSync(`${srcDir}/pack.json`, 'utf8'));
   // 추가 예문: 단어 → [줄, …] (급수 파일 이름별)
@@ -47,7 +49,7 @@ if (existsSync('trans')) for (const to of readdirSync('trans').sort()) {
     extras.set(f, m);
   }
   for (const from of readdirSync(`trans/${to}`).sort()) {
-    if (from === to || from === 'ko') continue;
+    if (from === to || from === base) continue;
     const id = `${from}-${to}`, dir = `packs/${id}`, tdir = `trans/${to}/${from}`;
     const courses = src.courses.filter(c => existsSync(`${tdir}/${c.file}`));
     if (!courses.length) continue;
@@ -60,8 +62,8 @@ if (existsSync('trans')) for (const to of readdirSync('trans').sort()) {
       else { row[i] = value; if (!known.has(sentence)) known.set(sentence, value); }
     };
     for (const c of courses) {
-      const base = c.file.replace(/\.tsv$/, '');
-      const sentFile = (src.sentences || []).find(f => f.endsWith(`/${base}.tsv`));
+      const level = c.file.replace(/\.tsv$/, '');
+      const sentFile = (src.sentences || []).find(f => f.endsWith(`/${level}.tsv`));
       const ex = (sentFile && extras.get(sentFile)) || new Map();
       const tr = lines(readFileSync(`${tdir}/${c.file}`, 'utf8')).filter(l => l.trim() && !l.startsWith('# '));
       const srcLines = lines(readFileSync(`${srcDir}/${c.file}`, 'utf8')).filter(l => l.trim());
@@ -110,8 +112,8 @@ if (existsSync('trans')) for (const to of readdirSync('trans').sort()) {
       sentences: (src.sentences || []).filter(f => sentOut.has(f)),
     };
     // 언어와 상관없는 파일은 한국어 팩 것을 같이 씁니다
-    if (src.extraWords) meta.extraWords = `../ko-${to}/${src.extraWords}`;
-    if (src.strokes) meta.strokes = `../ko-${to}/${src.strokes}`;
+    if (src.extraWords) meta.extraWords = `../${srcId}/${src.extraWords}`;
+    if (src.strokes) meta.strokes = `../${srcId}/${src.strokes}`;
     meta.generated = true;
     outputs.set(`${dir}/pack.json`, JSON.stringify(meta, null, 2) + '\n');
   }

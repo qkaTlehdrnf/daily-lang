@@ -1,0 +1,561 @@
+# N3+ ③ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+インフレ	今年 は インフレ が ひどい です。	ことし は インフレ が ひどい です。	La inflación es alta este año.
+不況	不況 が 二年 続きました。	ふきょう が にねん つづきました。	La recesión duró dos años.
+繁栄	町 は 繁栄 を 楽しみました。	まち は はんえい を たのしみました。	La ciudad disfrutó de prosperidad.
+赤字	赤字 を 減らさなければ なりません。	あかじ を へらさなければ なりません。	Hay que reducir el déficit.
+黒字	黒字 を 何 に 使いますか。	くろじ を なん に つかいますか。	¿En qué usamos el superávit?
+補助金	補助金 が 終わりました。	ほじょきん が おわりました。	La subvención se acabó.
+独占	独占 は 消費者 に 悪い です。	どくせん は しょうひしゃ に わるい です。	Un monopolio es malo para los consumidores.
+消費者	この 法律 は 消費者 を 守ります。	この ほうりつ は しょうひしゃ を まもります。	Esta ley protege al consumidor.
+不平等	私たち は 不平等 と 戦います。	わたしたち は ふびょうどう と たたかいます。	Luchamos contra la desigualdad.
+生産性	午後 は 生産性 が 下がります。	ごご は せいさんせい が さがります。	La productividad baja por la tarde.
+不足	医者 の 不足 が 問題 です。	いしゃ の ふそく が もんだい です。	La escasez de médicos es un problema.
+安定	私 は 安定 が 欲しい です。	わたし は あんてい が ほしい です。	Quiero estabilidad.
+回復	みんな 回復 を 待って います。	みんな かいふく を まって います。	Todos esperan la recuperación.
+グローバル化	グローバル化 には 長所 と 短所 が あります。	グローバルか には ちょうしょ と たんしょ が あります。	La globalización tiene ventajas y desventajas.
+関税	関税 は 二十 パーセント です。	かんぜい は にじゅう パーセント です。	El arancel es del veinte por ciento.
+ストライキ	ストライキ は 昨日 終わりました。	ストライキ は きのう おわりました。	La huelga terminó ayer.
+労働組合	労働組合 が 賃上げ を 求めて います。	ろうどうくみあい が ちんあげ を もとめて います。	El sindicato pide un aumento de sueldo.
+賃金	賃金 が 低すぎます。	ちんぎん が ひくすぎます。	El salario mínimo es demasiado bajo.
+投資	この 投資 は 危険 です。	この とうし は きけん です。	Esta inversión es arriesgada.
+株主	彼 は 一番 大きな 株主 です。	かれ は いちばん おおきな かぶぬし です。	Es el mayor accionista.
+配当	今年 の 配当 は 少ない です。	ことし の はいとう は すくない です。	El dividendo de este año es pequeño.
+債券	国 の 債券 を 買いました。	くに の さいけん を かいました。	Compré un bono del Estado.
+資産	会社 の 資産 を 売りました。	かいしゃ の しさん を うりました。	La empresa vendió un activo.
+住宅ローン	銀行 が 住宅ローン を 断りました。	ぎんこう が じゅうたくローン を ことわりました。	El banco rechazó la hipoteca.
+利回り	高い 利回り は 危険 です。	たかい りまわり は きけん です。	Una rentabilidad alta es arriesgada.
+リスク	リスク は あまり ありません。	リスク は あまり ありません。	Hay poco riesgo.
+バブル	これ は バブル かも しれません。	これ は バブル かも しれません。	Quizá sea una burbuja.
+滞納	滞納 で 電話 が 来ました。	たいのう で でんわ が きました。	Llamaron por la morosidad.
+債務者	銀行 が 債務者 を 探して います。	ぎんこう が さいむしゃ を さがして います。	El banco busca al deudor.
+信用	銀行 が 信用 を 調べます。	ぎんこう が しんよう を しらべます。	El banco comprueba la solvencia.
+支出	支出 を 書いて おいて ください。	ししゅつ を かいて おいて ください。	Anote cada gasto.
+会計	会計 は 難しい けれど 役 に 立ちます。	かいけい は むずかしい けれど やく に たちます。	La contabilidad es difícil pero útil.
+監査	監査 で 問題 が 見つかりました。	かんさ で もんだい が みつかりました。	La auditoría encontró un problema.
+脱税	彼 は 脱税 で 捕まりました。	かれ は だつぜい で つかまりました。	Lo detuvieron por evasión fiscal.
+還付	還付 は いつ ですか。	かんぷ は いつ ですか。	¿Cuándo llega la devolución de impuestos?
+保険金	保険金 が まだ 来ません。	ほけんきん が まだ きません。	La indemnización no ha llegado.
+基金	基金 に お金 が 残って います。	ききん に おかね が のこって います。	Queda dinero en el fondo.
+判決	みんな 判決 に 驚きました。	みんな はんけつ に おどろきました。	El veredicto sorprendió a todos.
+被告	被告 が 法廷 に 入りました。	ひこく が ほうてい に はいりました。	El acusado entró en la sala.
+証言	証言 は うそ でした。	しょうげん は うそ でした。	El testimonio era falso.
+控訴	控訴 は 認められません でした。	こうそ は みとめられません でした。	La apelación fue rechazada.
+訴訟	訴訟 は お金 が かかります。	そしょう は おかね が かかります。	Una demanda judicial cuesta mucho.
+陪審員	私 は 陪審員 に 選ばれました。	わたし は ばいしんいん に えらばれました。	Me eligieron para el jurado.
+検察官	検察官 は 証拠 を 見せました。	けんさつかん は しょうこ を みせました。	El fiscal mostró la prueba.
+無罪	私 は 彼 の 無罪 を 信じます。	わたし は かれ の むざい を しんじます。	Creo en su inocencia.
+処罰	彼 は 処罰 を 恐れて います。	かれ は しょばつ を おそれて います。	Teme el castigo.
+死刑	彼女 は 死刑 に 反対 です。	かのじょ は しけい に はんたい です。	Está en contra de la pena de muerte.
+仮釈放	仮釈放 は 認められません でした。	かりしゃくほう は みとめられません でした。	Le negaron la libertad condicional.
+人権	人権 は みんな の もの です。	じんけん は みんな の もの です。	Los derechos humanos son de todos.
+憲法	憲法 が 自由 を 保障 します。	けんぽう が じゆう を ほしょう します。	La Constitución garantiza la libertad.
+違反	最初 の 違反 は 警告 です。	さいしょ の いはん は けいこく です。	La primera infracción es una advertencia.
+著作権	著作権 を 尊重 して ください。	ちょさくけん を そんちょう して ください。	Respete los derechos de autor.
+特許	会社 が 特許 を 申請 しました。	かいしゃ が とっきょ を しんせい しました。	La empresa solicitó una patente.
+遺言書	遺言書 は 引き出し に あります。	ゆいごんしょ は ひきだし に あります。	El testamento está en el cajón.
+法廷	法廷 で 写真 を 撮らないで ください。	ほうてい で しゃしん を とらないで ください。	Prohibido hacer fotos en la sala del tribunal.
+合法的	その 決定 は 合法的 でした。	その けってい は ごうほうてき でした。	La decisión fue lícita.
+公正	公正 な 裁判 を 求めます。	こうせい な さいばん を もとめます。	Queremos un juicio justo.
+免責	彼 は 免責 の 特権 を 失いました。	かれ は めんせき の とっけん を うしないました。	Perdió su inmunidad.
+民主主義	私たち は 民主主義 を 信じます。	わたしたち は みんしゅしゅぎ を しんじます。	Creemos en la democracia.
+独裁	人々 は 独裁 と 戦いました。	ひとびと は どくさい と たたかいました。	El pueblo luchó contra la dictadura.
+共和国	共和国 に 王 は いません。	きょうわこく に おう は いません。	Una república no tiene rey.
+大統領	誰 が 大統領 に なりますか。	だれ が だいとうりょう に なりますか。	¿Quién será el presidente?
+首相	首相 は 明日 パリ に 行きます。	しゅしょう は あした パリ に いきます。	El primer ministro va a París mañana.
+政党	どの 政党 を 支持 しますか。	どの せいとう を しじ しますか。	¿Qué partido político apoyas?
+野党	野党 は 議席 が 少ない です。	やとう は ぎせき が すくない です。	La oposición tiene pocos escaños.
+政策	新しい 政策 は 効果 が あります。	あたらしい せいさく は こうか が あります。	La nueva política pública funciona.
+改革	改革 は ゆっくり 進みます。	かいかく は ゆっくり すすみます。	La reforma avanza despacio.
+予算案	予算案 を めぐって 争いました。	よさんあん を めぐって あらそいました。	Discutieron por el proyecto de presupuesto.
+大臣	彼女 は 大臣 の ため に 働いて います。	かのじょ は だいじん の ため に はたらいて います。	Ella trabaja para el ministro.
+汚職	記者 が 汚職 を 暴きました。	きしゃ が おしょく を あばきました。	Un periodista reveló la corrupción.
+賄賂	賄賂 は 違法 です。	わいろ は いほう です。	Un soborno es ilegal.
+デモ	デモ は 平和的 でした。	デモ は へいわてき でした。	La manifestación fue pacífica.
+世論	政府 は 世論 を 無視 しました。	せいふ は よろん を むし しました。	El gobierno ignoró la opinión pública.
+多数	多数 が いつも 正しい わけ では ありません。	たすう が いつも ただしい わけ では ありません。	La mayoría no siempre tiene razón.
+少数	少数 だけ が 反対 しました。	しょうすう だけ が はんたい しました。	Solo una minoría estaba en contra.
+公民権運動	公民権 運動 に ついて 読みました。	こうみんけん うんどう に ついて よみました。	Leí sobre el movimiento por los derechos civiles.
+投票所	投票所 は 六時 に 閉まります。	とうひょうじょ は ろくじ に しまります。	El colegio electoral cierra a las seis.
+選挙運動	選挙 運動 は 疲れます。	せんきょ うんどう は つかれます。	Una campaña electoral cansa.
+官僚主義	私 は 官僚主義 が 嫌い です。	わたし は かんりょうしゅぎ が きらい です。	Odio la burocracia.
+外交	外交 には 忍耐 が 必要 です。	がいこう には にんたい が ひつよう です。	La diplomacia exige paciencia.
+同盟	同盟 は 長く 続きました。	どうめい は ながく つづきました。	La alianza duró mucho.
+制裁	制裁 が 経済 に 打撃 を 与えました。	せいさい が けいざい に だげき を あたえました。	La sanción golpeó la economía.
+停戦	双方 が 停戦 に 合意 しました。	そうほう が ていせん に ごうい しました。	Ambos bandos aceptaron el alto el fuego.
+侵略	世界 が 侵略 を 非難 しました。	せかい が しんりゃく を ひなん しました。	El mundo condenó la invasión.
+独立	今日 は 独立 記念日 です。	きょう は どくりつ きねんび です。	Hoy celebramos la independencia.
+植民地	植民地 は 自由 を 求めました。	しょくみんち は じゆう を もとめました。	La colonia quería la libertad.
+捕虜	祖父 は 捕虜 でした。	そふ は ほりょ でした。	Mi abuelo fue prisionero de guerra.
+スパイ	スパイ には 名前 が たくさん あります。	スパイ には なまえ が たくさん あります。	Un espía tiene muchos nombres.
+戦略	戦略 を 変えなければ なりません。	せんりゃく を かえなければ なりません。	Hay que cambiar de estrategia.
+戦術	コーチ が 新しい 戦術 を 説明 しました。	コーチ が あたらしい せんじゅつ を せつめい しました。	El entrenador explicó una táctica.
+国境紛争	国境 紛争 は 終わって いません。	こっきょう ふんそう は おわって いません。	El conflicto fronterizo no ha terminado.
+核兵器	核兵器 の ない 世界 が 欲しい です。	かくへいき の ない せかい が ほしい です。	Quiero un mundo sin un arma nuclear.
+戦争犯罪	裁判所 が 戦争 犯罪 を 調べて います。	さいばんしょ が せんそう はんざい を しらべて います。	El tribunal investiga un crimen de guerra.
+難民キャンプ	彼女 は 難民 キャンプ で 働いて います。	かのじょ は なんみん キャンプ で はたらいて います。	Trabaja en un campo de refugiados.
+中立	中立 を 守る の は 難しい です。	ちゅうりつ を まもる の は むずかしい です。	La neutralidad es difícil.
+封鎖	封鎖 が 解かれました。	ふうさ が とかれました。	Se levantó el bloqueo.
+主権	私たち は 主権 を 守ります。	わたしたち は しゅけん を まもります。	Defenderemos nuestra soberanía.
+首脳会談	首脳会談 は 成功 しました。	しゅのうかいだん は せいこう しました。	La cumbre fue un éxito.
+固定観念	固定観念 を 捨てて ください。	こていかんねん を すてて ください。	Olvide ese estereotipo.
+人種差別	人種差別 は まだ あります。	じんしゅさべつ は まだ あります。	El racismo todavía existe.
+男女平等	男女平等 は まだ 遠い です。	だんじょびょうどう は まだ とおい です。	La igualdad de género aún está lejos.
+多様性	この 町 の 多様性 が 好き です。	この まち の たようせい が すき です。	Me gusta la diversidad de esta ciudad.
+移民	移民 に ついて 話し合いました。	いみん に ついて はなしあいました。	Hablamos de la inmigración.
+高齢化	高齢化 は 大きな 問題 です。	こうれいか は おおきな もんだい です。	El envejecimiento es un gran problema.
+出生率	出生率 を どう 上げますか。	しゅっしょうりつ を どう あげますか。	¿Cómo subir la tasa de natalidad?
+福祉	福祉 に もっと お金 が 必要 です。	ふくし に もっと おかね が ひつよう です。	El bienestar social necesita más dinero.
+路上生活	路上生活 は 誰 に でも 起こり得ます。	ろじょうせいかつ は だれ に でも おこりえます。	La falta de vivienda puede afectar a cualquiera.
+いじめ	いじめ は 冗談 では ありません。	いじめ は じょうだん では ありません。	El acoso no es una broma.
+孤立	孤立 は 健康 に も 悪い です。	こりつ は けんこう に も わるい です。	El aislamiento es malo para la salud.
+世代間ギャップ	会話 で 世代間 ギャップ を 減らします。	かいわ で せだいかん ギャップ を へらします。	Hablar reduce la brecha generacional.
+中流階級	彼 は 中流階級 の 家 で 育ちました。	かれ は ちゅうりゅうかいきゅう の いえ で そだちました。	Viene de la clase media.
+エリート	エリート だけ が この 会 に 来ます。	エリート だけ が この かい に きます。	Solo la élite viene a este club.
+優遇	彼 は 優遇 されました。	かれ は ゆうぐう されました。	Recibió un trato de favor.
+社会奉仕	社会奉仕 を する と 心 が 温かく なります。	しゃかいほうし を する と こころ が あたたかく なります。	El servicio comunitario me hace sentir bien.
+連帯	近所 の 人 が 連帯 を 示しました。	きんじょ の ひと が れんたい を しめしました。	Los vecinos mostraron solidaridad.
+葛藤	葛藤 を なくしたい です。	かっとう を なくしたい です。	Quiero reducir la tensión.
+共通認識	まだ 共通認識 が ありません。	まだ きょうつうにんしき が ありません。	Todavía no hay consenso.
+タブー	タブー が 一つ ずつ 消えて います。	タブー が ひとつ ずつ きえて います。	Un tabú tras otro desaparece.
+価値観	旅行 が 私 の 価値観 を 変えました。	りょこう が わたし の かちかん を かえました。	Viajar cambió mi escala de valores.
+マスコミ	マスコミ は 自由 で ある べき です。	マスコミ は じゆう で ある べき です。	La prensa debe ser libre.
+フェイクニュース	フェイクニュース は 早く 広まります。	フェイクニュース は はやく ひろまります。	Una noticia falsa se difunde rápido.
+社説	誰 が この 社説 を 書きましたか。	だれ が この しゃせつ を かきましたか。	¿Quién escribió este editorial?
+特派員	特派員 が 戦争 の ニュース を 伝えました。	とくはいん が せんそう の ニュース を つたえました。	El corresponsal informó de la guerra.
+速報	速報 を 聞いて 驚きました。	そくほう を きいて おどろきました。	La noticia de última hora me sorprendió.
+出典	この 記事 には 出典 が ありません。	この きじ には しゅってん が ありません。	Aquí falta la fuente citada.
+偏り	偏り なく 書こう と して います。	かたより なく かこう と して います。	Intento escribir sin sesgo.
+プロパガンダ	プロパガンダ を 信じないで ください。	プロパガンダ を しんじないで ください。	No creas la propaganda.
+購読者	購読者 だけ が 読めます。	こうどくしゃ だけ が よめます。	Solo un suscriptor puede leerlo.
+視聴率	視聴率 が 低くて 終わりました。	しちょうりつ が ひくくて おわりました。	El índice de audiencia era muy bajo.
+世論調査	世論調査 は 間違って いました。	よろんちょうさ は まちがって いました。	El sondeo se equivocó.
+引用文	引用文 で 書き始めました。	いんようぶん で かきはじめました。	Puse la cita literal al principio.
+要旨	要旨 を 送って ください。	ようし を おくって ください。	Mándeme el breve resumen.
+取材	取材 に 二日 かかりました。	しゅざい に ふつか かかりました。	El reportaje llevó dos días.
+プライバシーの侵害	その 写真 は プライバシー の 侵害 でした。	その しゃしん は プライバシー の しんがい でした。	Esa foto fue una invasión de la intimidad.
+うわさ	うわさ を 広めないで ください。	うわさ を ひろめないで ください。	No difundas el rumor.
+名誉毀損	名誉毀損 は 深刻 な 問題 です。	めいよきそん は しんこく な もんだい です。	La difamación es un asunto grave.
+言論の自由	言論 の 自由 に も 限界 が あります。	げんろん の じゆう に も げんかい が あります。	La libertad de expresión tiene límites.
+捜査	警察 が 捜査 を 始めました。	けいさつ が そうさ を はじめました。	Empezó la investigación policial.
+逮捕	彼 の 逮捕 の ニュース を 聞きました。	かれ の たいほ の ニュース を ききました。	Me enteré de su detención.
+窃盗	店 で 窃盗 が ありました。	みせ で せっとう が ありました。	Hubo un hurto en la tienda.
+強盗	強盗 は 五分 で 終わりました。	ごうとう は ごふん で おわりました。	El atraco duró cinco minutos.
+すり	すり が 財布 を 盗みました。	すり が さいふ を ぬすみました。	Un carterista me robó la cartera.
+詐欺師	詐欺師 に だまされました。	さぎし に だまされました。	Un estafador me engañó.
+密輸	警察 が 密輸 を 止めました。	けいさつ が みつゆ を とめました。	La policía frenó el contrabando.
+麻薬	かばん から 麻薬 が 出ました。	かばん から まやく が でました。	Había droga en la bolsa.
+テロ	テロ へ の 恐怖 が 大きい です。	テロ へ の きょうふ が おおきい です。	El miedo al terrorismo es grande.
+人質事件	人質事件 は 無事 に 終わりました。	ひとじちじけん は ぶじ に おわりました。	El secuestro con rehenes acabó bien.
+血痕	血痕 は 重要 な 手がかり です。	けっこん は じゅうよう な てがかり です。	La mancha de sangre es una pista.
+犯行現場	刑事 が 犯行現場 を 調べました。	けいじ が はんこうげんば を しらべました。	El detective examinó la escena del crimen.
+自白	自白 を 聞いて 驚きました。	じはく を きいて おどろきました。	La confesión me sorprendió.
+動機	動機 は お金 でした。	どうき は おかね でした。	El dinero fue el móvil del crimen.
+共犯者	共犯者 が 全部 話しました。	きょうはんしゃ が ぜんぶ はなしました。	El cómplice lo contó todo.
+脱出	彼 は 脱出 を 計画 しました。	かれ は だっしゅつ を けいかく しました。	Planeó su fuga.
+懸賞金	警察 が 懸賞金 を かけました。	けいさつ が けんしょうきん を かけました。	La policía ofrece una recompensa.
+仮説	仮説 を 確かめて みました。	かせつ を たしかめて みました。	Probamos la hipótesis.
+変数	天気 は 大事 な 変数 です。	てんき は だいじ な へんすう です。	El tiempo es una variable clave.
+標本	水 の 標本 を 集めました。	みず の ひょうほん を あつめました。	Tomamos una muestra de agua.
+統計	彼女 は 統計 を 教えて います。	かのじょ は とうけい を おしえて います。	Enseña estadística.
+観察	彼 の 観察 は 正確 でした。	かれ の かんさつ は せいかく でした。	Su observación fue exacta.
+突破口	これ は がん 治療 の 突破口 です。	これ は がん ちりょう の とっぱこう です。	Es un gran avance contra el cáncer.
+理論家	理論家 は 実験 を しません。	りろんか は じっけん を しません。	Un teórico no hace experimentos.
+分析	もっと 深い 分析 が 必要 です。	もっと ふかい ぶんせき が ひつよう です。	Hace falta un análisis más profundo.
+測定	測定 が 正確 では ありません。	そくてい が せいかく では ありません。	La medición no es exacta.
+誤差	誤差 を 小さく しなければ なりません。	ごさ を ちいさく しなければ なりません。	Hay que reducir el margen de error.
+論文	この 論文 は 難しい です。	この ろんぶん は むずかしい です。	Este artículo científico es difícil.
+クローン	人間 の クローン は 禁止 です。	にんげん の クローン は きんし です。	Un clon humano está prohibido.
+理論的	ただ の 理論的 な 問題 です。	ただ の りろんてき な もんだい です。	Es solo un problema teórico.
+証明	証明 は 十 ページ です。	しょうめい は じゅう ページ です。	La demostración tiene diez páginas.
+現象	新しい 現象 を 研究 して います。	あたらしい げんしょう を けんきゅう して います。	Estudiamos un fenómeno nuevo.
+パラダイム	パラダイム が 変わって います。	パラダイム が かわって います。	El paradigma está cambiando.
+診断	診断 が 間違い かも しれません。	しんだん が まちがい かも しれません。	El diagnóstico puede ser erróneo.
+処方箋	処方箋 を なくしました。	しょほうせん を なくしました。	Perdí la receta médica.
+炎症	この 薬 は 炎症 を 抑えます。	この くすり は えんしょう を おさえます。	Este fármaco reduce la inflamación.
+感染	傷 から 感染 しました。	きず から かんせん しました。	La herida tiene una infección.
+伝染病	伝染病 が やっと 終わりました。	でんせんびょう が やっと おわりました。	La epidemia por fin terminó.
+免疫	赤ちゃん は 免疫 が 弱い です。	あかちゃん は めんえき が よわい です。	Los bebés tienen bajas las defensas.
+腫瘍	医者 が 腫瘍 を 取りました。	いしゃ が しゅよう を とりました。	El médico quitó el tumor.
+脳卒中	脳卒中 の 時 は 時間 が 大切 です。	のうそっちゅう の とき は じかん が たいせつ です。	En un derrame cerebral cada minuto cuenta.
+心臓発作	たばこ は 心臓発作 の 原因 に なります。	たばこ は しんぞうほっさ の げんいん に なります。	Fumar puede causar un infarto.
+骨折	足 を 骨折 して います。	あし を こっせつ して います。	Hay una fractura en la pierna.
+ギプス	明日 ギプス を 外します。	あした ギプス を はずします。	Mañana me quitan la escayola.
+レントゲン	レントゲン に 問題 は ありません。	レントゲン に もんだい は ありません。	La radiografía está bien.
+輸血	輸血 が 彼 を 救いました。	ゆけつ が かれ を すくいました。	Una transfusión lo salvó.
+移植	移植 を 一年 待ちました。	いしょく を いちねん まちました。	Esperó un año el trasplante.
+リハビリ	毎日 リハビリ を して います。	まいにち リハビリ を して います。	Hago rehabilitación todos los días.
+慢性	この 病気 は 慢性 です。	この びょうき は まんせい です。	Esta enfermedad es crónica.
+致命的	ミス が 致命的 に なる こと も あります。	ミス が ちめいてき に なる こと も あります。	Un error puede ser mortal.
+カルテ	カルテ は 秘密 です。	カルテ は ひみつ です。	El historial médico es secreto.
+腸	腸 は とても 長い です。	ちょう は とても ながい です。	El intestino es muy largo.
+動脈	動脈 は 心臓 から 血 を 運びます。	どうみゃく は しんぞう から ち を はこびます。	Una arteria lleva la sangre del corazón.
+静脈	静脈 が 青く 見えます。	じょうみゃく が あおく みえます。	La vena parece azul.
+ホルモン	ホルモン が 足りません。	ホルモン が たりません。	Falta una hormona.
+関節	水泳 は 関節 に いい です。	すいえい は かんせつ に いい です。	Nadar cuida cada articulación.
+腱	腱 は 筋肉 と 骨 を つなぎます。	けん は きんにく と ほね を つなぎます。	Un tendón une el músculo al hueso.
+骨盤	骨盤 が 痛い です。	こつばん が いたい です。	Me duele la pelvis.
+太もも	自転車 は 太もも を 鍛えます。	じてんしゃ は ふともも を きたえます。	La bici fortalece el muslo.
+ふくらはぎ	ふくらはぎ を マッサージ しました。	ふくらはぎ を マッサージ しました。	Me masajeé la pantorrilla.
+お尻	赤ちゃん の お尻 を 拭きました。	あかちゃん の おしり を ふきました。	Le limpié las nalgas al bebé.
+へそ	へそ の 上 に ほくろ が あります。	へそ の うえ に ほくろ が あります。	Tengo un lunar sobre el ombligo.
+歯ぐき	歯ぐき が はれました。	はぐき が はれました。	Tengo la encía hinchada.
+まぶた	まぶた が ぴくぴく します。	まぶた が ぴくぴく します。	Me tiembla el párpado.
+瞳	猫 の 瞳 は 細い です。	ねこ の ひとみ は ほそい です。	La pupila del gato es fina.
+鼻筋	彼 は 鼻筋 が 高い です。	かれ は はなすじ が たかい です。	Tiene alto el puente de la nariz.
+にきび	にきび を つぶさないで ください。	にきび を つぶさないで ください。	No se toque el grano.
+咳払い	咳払い が 沈黙 を 破りました。	せきばらい が ちんもく を やぶりました。	Un carraspeo rompió el silencio.
+無意識	無意識 の 力 は 大きい です。	むいしき の ちから は おおきい です。	El inconsciente es poderoso.
+トラウマ	彼 は トラウマ を 乗り越えました。	かれ は トラウマ を のりこえました。	Superó su trauma.
+強迫観念	強迫観念 で 眠れません。	きょうはくかんねん で ねむれません。	La obsesión no me deja dormir.
+恐怖症	恐怖症 は 治せます。	きょうふしょう は なおせます。	Una fobia se puede curar.
+不安感	運動 は 不安感 を 減らします。	うんどう は ふあんかん を へらします。	El ejercicio reduce la ansiedad.
+自尊心	彼 は 自尊心 が 低い です。	かれ は じそんしん が ひくい です。	Tiene baja autoestima.
+アイデンティティ	十代 は アイデンティティ を 探します。	じゅうだい は アイデンティティ を さがします。	Los jóvenes buscan su identidad.
+知能	イルカ は 知能 が 高い です。	イルカ は ちのう が たかい です。	Los delfines tienen mucha inteligencia.
+創造性	退屈 は 創造性 を 育てます。	たいくつ は そうぞうせい を そだてます。	El aburrimiento alimenta la creatividad.
+直感	私 の 直感 は 正しかった です。	わたし の ちょっかん は ただしかった です。	Mi intuición era correcta.
+モチベーション	お金 だけ が モチベーション では ありません。	おかね だけ が モチベーション では ありません。	El dinero no es la única motivación.
+知覚	時間 の 知覚 は 人 に よって 違います。	じかん の ちかく は ひと に よって ちがいます。	La percepción del tiempo varía.
+幻覚	あれ は 幻覚 でしたか。	あれ は げんかく でしたか。	¿Fue una alucinación?
+心理療法	心理療法 を 受けて います。	しんりりょうほう を うけて います。	Hago psicoterapia.
+自我	自我 を 捨てて ください。	じが を すてて ください。	Olvide su ego.
+癖	誰 に でも 癖 が あります。	だれ に でも くせ が あります。	Todos tienen alguna manía.
+依存症の人	依存症 の 人 には 助け が 必要 です。	いぞんしょう の ひと には たすけ が ひつよう です。	Un adicto necesita ayuda.
+嫉妬	彼女 は 嫉妬 を 隠しました。	かのじょ は しっと を かくしました。	Ella escondió los celos.
+恍惚	彼 は 恍惚 と して 目 を 閉じました。	かれ は こうこつ と して め を とじました。	Cerró los ojos en éxtasis.
+羞恥心	彼 には 羞恥心 が ありません。	かれ には しゅうちしん が ありません。	No tiene vergüenza.
+罪悪感	罪悪感 を 持つ 必要 は ありません。	ざいあくかん を もつ ひつよう は ありません。	No sientas culpa.
+恨み	私 に 恨み は ありません。	わたし に うらみ は ありません。	No tengo rencor.
+憎しみ	彼 の 言葉 は 憎しみ に 満ちて いました。	かれ の ことば は にくしみ に みちて いました。	Sus palabras estaban llenas de odio.
+優しさ	小さな 優しさ が 力 に なります。	ちいさな やさしさ が ちから に なります。	Un poco de ternura ayuda mucho.
+愛情	猫 に 愛情 が あります。	ねこ に あいじょう が あります。	Le tengo cariño a mi gato.
+郷愁	古い 写真 に 郷愁 を 感じました。	ふるい しゃしん に きょうしゅう を かんじました。	Las fotos viejas me dan añoranza.
+憂鬱	その 詩 には 憂鬱 が あります。	その し には ゆううつ が あります。	Hay melancolía en ese poema.
+いらだち	いらだち を 隠せません でした。	いらだち を かくせません でした。	No pude ocultar mi irritación.
+失望	彼女 は 失望 を 隠しました。	かのじょ は しつぼう を かくしました。	Ella ocultó su decepción.
+満足感	彼 は 満足感 で 笑いました。	かれ は まんぞくかん で わらいました。	Sonrió con satisfacción.
+劣等感	劣等感 を 捨てた ほう が いい です。	れっとうかん を すてた ほう が いい です。	Olvida tu complejo de inferioridad.
+共感	彼 の 話 に 共感 しました。	かれ の はなし に きょうかん しました。	Sentí empatía por él.
+緊張感	最後 まで 緊張感 が ありました。	さいご まで きんちょうかん が ありました。	Hubo suspense hasta el final.
+誠実	誠実 に 話して くれて ありがとう。	せいじつ に はなして くれて ありがとう。	Gracias por ser sincero.
+寛大	寛大 な 人 に なりたい です。	かんだい な ひと に なりたい です。	Quiero ser tolerante.
+衝動的	衝動的 な 買い物 でした。	しょうどうてき な かいもの でした。	Fue un gasto impulsivo.
+皮肉っぽい	そんな に 皮肉っぽい こと を 言わないで。	そんな に ひにくっぽい こと を いわないで。	No seas tan cínico.
+虚栄心	虚栄心 で 高い 車 を 買いました。	きょえいしん で たかい くるま を かいました。	Compró el coche por vanidad.
+利己心	彼 の 利己心 に 疲れました。	かれ の りこしん に つかれました。	Su egoísmo me cansa.
+無邪気	あなた は 無邪気 すぎます。	あなた は むじゃき すぎます。	Eres demasiado cándido.
+生意気	生意気 な こと を 言わないで ください。	なまいき な こと を いわないで ください。	No seas descarado.
+多才	多才 な 人 が 必要 です。	たさい な ひと が ひつよう です。	Necesitamos a alguien versátil.
+根気	彼 の 根気 に 感動 しました。	かれ の こんき に かんどう しました。	Su perseverancia me emocionó.
+責任感	犬 を 飼う と 責任感 が 育ちます。	いぬ を かう と せきにんかん が そだちます。	Un perro enseña el sentido de la responsabilidad.
+ユーモアのセンス	ユーモア の センス を なくさないで ください。	ユーモア の センス を なくさないで ください。	No pierda el sentido del humor.
+主張する	自分 が 正しい と 主張する 人 です。	じぶん が ただしい と しゅちょうする ひと です。	Le gusta afirmar que tiene razón.
+反論する	その 意見 に 反論する つもり です。	その いけん に はんろんする つもり です。	Quiero refutar esa idea.
+ほのめかす	彼 は 辞める と ほのめかす つもり です。	かれ は やめる と ほのめかす つもり です。	Pareció insinuar su salida.
+強調する	安全 を 強調する こと が 大切 です。	あんぜん を きょうちょうする こと が たいせつ です。	Hay que recalcar la seguridad.
+描写する	戦争 を 描写する 小説 です。	せんそう を びょうしゃする しょうせつ です。	La novela quiere retratar la guerra.
+説得力	この 広告 は 説得力 が 足りません。	この こうこく は せっとくりょく が たりません。	Al anuncio le falta fuerza de convicción.
+異論	私 の 異論 は 簡単 です。	わたし の いろん は かんたん です。	Mi objeción es sencilla.
+矛盾	人生 は 矛盾 だらけ です。	じんせい は むじゅん だらけ です。	La vida es pura contradicción.
+論争	論争 は まだ 続いて います。	ろんそう は まだ つづいて います。	La controversia no ha terminado.
+皮肉	彼 は 皮肉 が 分かりません。	かれ は ひにく が わかりません。	Él no entiende el sarcasmo.
+アイロニー	その 文章 は アイロニー に 満ちて います。	その ぶんしょう は アイロニー に みちて います。	El texto está lleno de ironía.
+誇張	誇張 しない で 話して ください。	こちょう しない で はなして ください。	Hable sin exageración.
+沈黙する	時 には 沈黙する 方 が いい です。	とき には ちんもくする ほう が いい です。	A veces es mejor callarse.
+ささやき	彼女 の 声 は ささやき の よう でした。	かのじょ の こえ は ささやき の よう でした。	Su voz era un susurro.
+誓い	誓い を 破って は いけません。	ちかい を やぶって は いけません。	No rompas tu juramento.
+訴え	平和 へ の 訴え でした。	へいわ へ の うったえ でした。	Fue un llamamiento a la paz.
+言い訳	いい 言い訳 が ありません。	いい いいわけ が ありません。	No tengo una buena excusa.
+雑談	私 は 雑談 が 苦手 です。	わたし は ざつだん が にがて です。	No se me da bien la charla.
+口論	口論 は すぐ 終わりました。	こうろん は すぐ おわりました。	La riña acabó pronto.
+発言	大臣 の 発言 に みんな 怒りました。	だいじん の はつげん に みんな おこりました。	El comentario público del ministro molestó.
+あだ名	その あだ名 は どこ から 来ました か。	その あだな は どこ から きました か。	¿De dónde viene tu apodo?
+推論	推論 に 間違い が あります。	すいろん に まちがい が あります。	Hay un error en el razonamiento.
+前提	信頼 が 前提 です。	しんらい が ぜんてい です。	La confianza es la premisa.
+視点	旅 は 視点 を 広げます。	たび は してん を ひろげます。	Viajar amplía la perspectiva.
+洞察力	この 本 は 深い 洞察力 を くれます。	この ほん は ふかい どうさつりょく を くれます。	Este libro muestra gran perspicacia.
+仮定	間違った 仮定 でした。	まちがった かてい でした。	Era una suposición falsa.
+ジレンマ	これ は 道徳的 な ジレンマ です。	これ は どうとくてき な ジレンマ です。	Es un dilema moral.
+ためらい	彼女 の ためらい が 見えました。	かのじょ の ためらい が みえました。	Vi su vacilación.
+確信	まだ 確信 が ありません。	まだ かくしん が ありません。	Me falta convicción.
+疑惑	彼 は 疑惑 を 否定 しました。	かれ は ぎわく を ひてい しました。	Negó toda sospecha.
+見識	読書 で 見識 を 広げます。	どくしょ で けんしき を ひろげます。	Leer mejora la cultura general.
+錯覚	それ は 錯覚 です。	それ は さっかく です。	Eso es una equivocación.
+常識	常識 の ない 人 です ね。	じょうしき の ない ひと です ね。	Le falta sentido común.
+本質	これ が 芸術 の 本質 です。	これ が げいじゅつ の ほんしつ です。	Es la esencia del arte.
+優先順位	優先順位 が 変わりました。	ゆうせんじゅんい が かわりました。	Cambió el orden de prioridad.
+教訓	物語 の 教訓 は 簡単 です。	ものがたり の きょうくん は かんたん です。	La moraleja es sencilla.
+潜在能力	この 市場 の 潜在能力 を 見ました。	この しじょう の せんざいのうりょく を みました。	Veo el potencial de este mercado.
+客観的	記事 は 客観的 でした。	きじ は きゃっかんてき でした。	El informe fue objetivo.
+主観的	私 の 意見 は 主観的 です。	わたし の いけん は しゅかんてき です。	Mi punto de vista es subjetivo.
+抽象的	私 は 抽象的 な 絵 が 好き です。	わたし は ちゅうしょうてき な え が すき です。	Me gusta el arte abstracto.
+具体的	計画 は 具体的 で ある べき です。	けいかく は ぐたいてき で ある べき です。	El plan debe ser concreto.
+転換	考え方 の 転換 でした。	かんがえかた の てんかん でした。	Fue un vuelco en las ideas.
+影響力	友達 の 影響力 は 強い です。	ともだち の えいきょうりょく は つよい です。	La influencia de los amigos es fuerte.
+進歩	進歩 には 代償 が あります。	しんぽ には だいしょう が あります。	El progreso técnico tiene un precio.
+衰退	この 産業 は 衰退 して います。	この さんぎょう は すいたい して います。	Esta industria está en decadencia.
+拡張	宇宙 の 拡張 は 続いて います。	うちゅう の かくちょう は つづいて います。	La expansión del espacio continúa.
+減少	売り上げ の 減少 が はっきり しています。	うりあげ の げんしょう が はっきり しています。	La disminución de las ventas es clara.
+急増	需要 の 急増 に 驚きました。	じゅよう の きゅうぞう に おどろきました。	El aumento repentino de la demanda nos sorprendió.
+革新	この 電話 は 本当 の 革新 です。	この でんわ は ほんとう の かくしん です。	Este móvil es una verdadera innovación.
+適応	動物 の 適応 は 驚き です。	どうぶつ の てきおう は おどろき です。	La adaptación de los animales asombra.
+代用品	友情 に 代用品 は ありません。	ゆうじょう に だいようひん は ありません。	La amistad no tiene sustituto.
+介入	早い 介入 が 彼 を 救いました。	はやい かいにゅう が かれ を すくいました。	Una intervención rápida lo salvó.
+崩壊	崩壊 を 防ぎました。	ほうかい を ふせぎました。	Evitamos el derrumbe.
+近代化	近代化 には お金 が かかります。	きんだいか には おかね が かかります。	La modernización cuesta dinero.
+触媒	触媒 は 反応 を 速めます。	しょくばい は はんのう を はやめます。	Un catalizador acelera la reacción.
+連鎖反応	連鎖反応 を 止めなければ なりません。	れんさはんのう を とめなければ なりません。	Hay que parar la reacción en cadena.
+主人公	私 は 主人公 が 嫌い です。	わたし は しゅじんこう が きらい です。	Odio al protagonista.
+伝記	この 伝記 は 七百 ページ です。	この でんき は ななひゃく ページ です。	La biografía tiene 700 páginas.
+随筆	彼 の 随筆 は 面白い です。	かれ の ずいひつ は おもしろい です。	Su ensayo es interesante.
+原稿	原稿 は 明日 まで です。	げんこう は あした まで です。	El manuscrito es para mañana.
+序文	序文 は 友達 が 書きました。	じょぶん は ともだち が かきました。	Un amigo escribió el prólogo.
+文体	私 は この 文体 が 好き です。	わたし は この ぶんたい が すき です。	Me gusta este estilo literario.
+神話	それ は ただ の 神話 です。	それ は ただ の しんわ です。	Eso es solo un mito.
+脚本	脚本 が 弱い です。	きゃくほん が よわい です。	El guion es flojo.
+韻	ラップ は 韻 が 大切 です。	ラップ は いん が たいせつ です。	En el rap importa la rima.
+物語性	物語性 は ある けれど 遅すぎます。	ものがたりせい は ある けれど おそすぎます。	La narrativa es demasiado lenta.
+彫刻	公園 に 新しい 彫刻 が あります。	こうえん に あたらしい ちょうこく が あります。	Hay una escultura nueva en el parque.
+スケッチ	この スケッチ は 高い です。	この スケッチ は たかい です。	Este boceto es caro.
+絵筆	細い 絵筆 が 必要 です。	ほそい えふで が ひつよう です。	Necesito un pincel fino.
+キャンバス	大きい キャンバス を 買いました。	おおきい キャンバス を かいました。	Compré un lienzo grande.
+展覧会	写真 の 展覧会 に 行きました。	しゃしん の てんらんかい に いきました。	Fuimos a una exposición.
+建築家	彼女 の 兄 は 建築家 です。	かのじょ の あに は けんちくか です。	Su hermano es arquitecto.
+柱	柱 の 後ろ に 隠れました。	はしら の うしろ に かくれました。	Se escondió tras una columna.
+ドーム	ドーム の 上 に 登りました。	ドーム の うえ に のぼりました。	Subimos a la cúpula.
+アーチ	この アーチ は 千年 前 の もの です。	この アーチ は せんねん まえ の もの です。	Este arco tiene mil años.
+モザイク	ローマ の モザイク が 見つかりました。	ローマ の モザイク が みつかりました。	Encontraron un mosaico romano.
+対称	自然 にも 対称 が あります。	しぜん にも たいしょう が あります。	Hay simetría en la naturaleza.
+遠近法	影 は 遠近法 を 強めます。	かげ は えんきんほう を つよめます。	Las sombras dan profundidad visual.
+交響曲	彼 は 交響曲 を 書きました。	かれ は こうきょうきょく を かきました。	Escribió una sinfonía.
+指揮者	指揮者 は 若い です。	しきしゃ は わかい です。	El director de orquesta es joven.
+和音	和音 を つけて 歌いました。	わおん を つけて うたいました。	Cantaron en armonía.
+拍子	拍子 を 外しました。	ひょうし を はずしました。	Perdí el compás.
+楽譜	楽譜 なし で 弾きます。	がくふ なし で ひきます。	Toca sin partitura.
+チェロ	彼女 は チェロ を 弾きます。	かのじょ は チェロ を ひきます。	Ella toca el violonchelo.
+トランペット	トランペット は 音 が 大きい です。	トランペット は おと が おおきい です。	La trompeta suena fuerte.
+レコード	この レコード は 珍しい です。	この レコード は めずらしい です。	Este disco de vinilo es raro.
+サビ	みんな で サビ を 歌いましょう。	みんな で サビ を うたいましょう。	¡Todos a cantar el estribillo!
+脇役	私 は 脇役 の 方 が 好き です。	わたし は わきやく の ほう が すき です。	Prefiero el papel secundario.
+メイク	メイク が 本物 みたい です。	メイク が ほんもの みたい です。	La caracterización parece real.
+特殊効果	特殊効果 に お金 を かけました。	とくしゅこうか に おかね を かけました。	Gastaron mucho en los efectos especiales.
+予告編	新しい 予告編 を 見ましたか。	あたらしい よこくへん を みましたか。	¿Viste el nuevo tráiler?
+続編	続編 は いまいち でした。	ぞくへん は いまいち でした。	La secuela era mala.
+拍手喝采	大きな 拍手喝采 を お願い します。	おおきな はくしゅかっさい を おねがい します。	¡Un fuerte aplauso, por favor!
+撮影	撮影 は 明日 始まります。	さつえい は あした はじまります。	El rodaje empieza mañana.
+修道院	修道院 で チーズ を 作ります。	しゅうどういん で チーズ を つくります。	El monasterio hace queso.
+お坊さん	お坊さん が 鐘 を 鳴らしました。	おぼうさん が かね を ならしました。	El monje tocó la campana.
+巡礼	彼 は 一人 で 巡礼 に 出ました。	かれ は ひとり で じゅんれい に でました。	Hizo solo la peregrinación.
+儀式	儀式 は 夜 に 始まります。	ぎしき は よる に はじまります。	El ritual empieza de noche.
+美徳	正直 は 珍しい 美徳 です。	しょうじき は めずらしい びとく です。	La honestidad es una virtud rara.
+倫理	大学 で 倫理 を 教えて います。	だいがく で りんり を おしえて います。	Enseño ética en la universidad.
+善悪	善悪 は いつも 戦って います。	ぜんあく は いつも たたかって います。	Siempre luchan el bien y el mal.
+無神論者	無神論者 も クリスマス を 祝います。	むしんろんしゃ も クリスマス を いわいます。	Hasta un ateo celebra la Navidad.
+祝福	両親 の 祝福 を 受けました。	りょうしん の しゅくふく を うけました。	Recibimos la bendición de los padres.
+呪い	姫 が 呪い を 解きました。	ひめ が のろい を ときました。	La princesa rompió la maldición.
+皇帝	最後 の 皇帝 は 三歳 でした。	さいご の こうてい は さんさい でした。	El último emperador tenía tres años.
+反乱	王 は 反乱 を 抑えました。	おう は はんらん を おさえました。	El rey frenó la sublevación.
+王朝	新しい 王朝 が 始まりました。	あたらしい おうちょう が はじまりました。	Empezó una nueva dinastía.
+文明	失われた 文明 を 見つけました。	うしなわれた ぶんめい を みつけました。	Hallaron una civilización perdida.
+発掘	発掘 で 金 が 出ました。	はっくつ で きん が でました。	En la excavación hallaron oro.
+遺物	遺物 に 触らないで ください。	いぶつ に さわらないで ください。	No toque la reliquia.
+要塞	敵 が 要塞 を 囲みました。	てき が ようさい を かこみました。	El enemigo rodeó la fortaleza.
+中世	中世 の 生活 は 大変 でした。	ちゅうせい の せいかつ は たいへん でした。	La vida en la Edad Media era dura.
+石器時代	石器時代 の 人 は 洞窟 に いました。	せっきじだい の ひと は どうくつ に いました。	En la Edad de Piedra vivían en cuevas.
+半島	半島 を 回りました。	はんとう を まわりました。	Recorrimos la península.
+湾	湾 の 水 は 静か です。	わん の みず は しずか です。	El agua de la bahía está tranquila.
+海峡	船 で 海峡 を 渡りました。	ふね で かいきょう を わたりました。	Cruzamos el estrecho en barco.
+高原	羊 が 高原 に います。	ひつじ が こうげん に います。	En la meseta viven ovejas.
+平野	平野 で 小麦 が 育ちます。	へいや で こむぎ が そだちます。	En la llanura crece trigo.
+谷	谷 に 霧 が 出ました。	たに に きり が でました。	El valle se llenó de niebla.
+山脈	山脈 の 上 を 飛びました。	さんみゃく の うえ を とびました。	Volamos sobre la cordillera.
+支流	支流 が 干上がりました。	しりゅう が ひあがりました。	El afluente se secó.
+三角州	川 は 三角州 で 終わります。	かわ は さんかくす で おわります。	El río termina en un delta.
+地層	地層 に 骨 が あります。	ちそう に ほね が あります。	Hay huesos en el estrato.
+化石	この 化石 は 魚 です。	この かせき は さかな です。	Este fósil es un pez.
+鉱物	珍しい 鉱物 を 探して います。	めずらしい こうぶつ を さがして います。	Buscan un mineral raro.
+粘土	粘土 は まだ 柔らかい です。	ねんど は まだ やわらかい です。	La arcilla aún está blanda.
+土壌	土壌 が 乾きすぎて います。	どじょう が かわきすぎて います。	El suelo fértil está demasiado seco.
+浸食	浸食 で 崖 が できました。	しんしょく で がけ が できました。	La erosión formó el acantilado.
+熱帯雨林	熱帯雨林 では 毎日 雨 が 降ります。	ねったいうりん では まいにち あめ が ふります。	En la selva llueve cada día.
+南極	南極 に 町 は ありません。	なんきょく に まち は ありません。	No hay ciudades en la Antártida.
+津波	津波 が 村 を 襲いました。	つなみ が むら を おそいました。	El tsunami golpeó el pueblo.
+竜巻	遠く に 竜巻 が 見えました。	とおく に たつまき が みえました。	Vimos un tornado a lo lejos.
+土砂崩れ	大雨 で 土砂崩れ が 起きました。	おおあめ で どしゃくずれ が おきました。	La lluvia causó un deslizamiento de tierra.
+軌道	地球 の 軌道 は 丸く ありません。	ちきゅう の きどう は まるく ありません。	La órbita de la Tierra no es un círculo.
+太陽系	太陽系 は とても 大きい です。	たいようけい は とても おおきい です。	El sistema solar es inmenso.
+日食	日食 を 直接 見ないで ください。	にっしょく を ちょくせつ みないで ください。	No mire el eclipse solar.
+隕石	この 石 は 隕石 です。	この いし は いんせき です。	Esta piedra es un meteorito.
+星座	冬 に この 星座 が 見えます。	ふゆ に この せいざ が みえます。	En invierno se ve esta constelación.
+火星	ロボット が 火星 を 調べて います。	ロボット が かせい を しらべて います。	Un robot explora Marte.
+満月	満月 の 夜 は 眠れません。	まんげつ の よる は ねむれません。	Con luna llena duermo mal.
+速度	車 の 速度 を 測ります。	くるま の そくど を はかります。	Miden la velocidad del coche.
+摩擦	氷 の 上 は 摩擦 が 少ない です。	こおり の うえ は まさつ が すくない です。	En el hielo hay poca fricción.
+波長	色 は 波長 で 決まります。	いろ は はちょう で きまります。	El color depende de la longitud de onda.
+粒子	科学者 が 新しい 粒子 を 見つけました。	かがくしゃ が あたらしい りゅうし を みつけました。	Hallaron una nueva partícula.
+分子	この 分子 には 原子 が 三つ あります。	この ぶんし には げんし が みっつ あります。	Esta molécula tiene tres átomos.
+電子	原子 が 電子 を 一つ 失いました。	げんし が でんし を ひとつ うしないました。	El átomo perdió un electrón.
+放射線	太陽 は 放射線 を 出します。	たいよう は ほうしゃせん を だします。	El sol emite radiación.
+真空	真空 では 音 が 聞こえません。	しんくう では おと が きこえません。	En el vacío no hay sonido.
+相対性理論	アインシュタイン が 相対性理論 を 作りました。	アインシュタイン が そうたいせいりろん を つくりました。	Einstein creó la teoría de la relatividad.
+宇宙船	宇宙船 の 中 は 狭い です。	うちゅうせん の なか は せまい です。	La nave espacial es pequeña.
+単位	単位 を 忘れました。	たんい を わすれました。	Olvidaste la unidad de medida.
+有機体	どんな 有機体 にも エネルギー が 必要 です。	どんな ゆうきたい にも エネルギー が ひつよう です。	Todo organismo necesita energía.
+突然変異	ウイルス に 突然変異 が 起きました。	ウイルス に とつぜんへんい が おきました。	El virus tiene una nueva mutación.
+染色体	染色体 に 遺伝子 が あります。	せんしょくたい に いでんし が あります。	Un cromosoma lleva genes.
+光合成	葉 で 光合成 が 行われます。	は で こうごうせい が おこなわれます。	La fotosíntesis ocurre en las hojas.
+食物連鎖	プラスチック が 食物連鎖 に 入りました。	プラスチック が しょくもつれんさ に はいりました。	El plástico entró en la cadena alimentaria.
+哺乳類	哺乳類 は 子 に 乳 を 飲ませます。	ほにゅうるい は こ に ちち を のませます。	Un mamífero da leche a sus crías.
+爬虫類	彼 は 爬虫類 を 飼って います。	かれ は はちゅうるい を かって います。	Tiene un reptil en casa.
+恐竜	この 恐竜 は 草 を 食べました。	この きょうりゅう は くさ を たべました。	Este dinosaurio comía plantas.
+捕食者	捕食者 は 夜 に 狩り を します。	ほしょくしゃ は よる に かり を します。	El depredador caza de noche.
+獲物	ネズミ は 簡単 な 獲物 です。	ネズミ は かんたん な えもの です。	El ratón es una presa fácil.
+生息地	この 生息地 を 守りましょう。	この せいそくち を まもりましょう。	Hay que proteger este hábitat.
+絶滅危惧種	絶滅危惧種 を 守ります。	ぜつめつきぐしゅ を まもります。	Protegemos a la especie amenazada.
+冬眠	春 に 冬眠 が 終わります。	はる に とうみん が おわります。	La hibernación acaba en primavera.
+菌類	菌類 は 湿った 所 が 好き です。	きんるい は しめった ところ が すき です。	Al hongo le gusta la humedad.
+繁殖	この 本 は 植物 の 繁殖 に ついて です。	この ほん は しょくぶつ の はんしょく に ついて です。	El libro trata de la reproducción de las plantas.
+溶液	溶液 を ゆっくり 混ぜて ください。	ようえき を ゆっくり まぜて ください。	Remueva la disolución despacio.
+酸	レモン には 酸 が あります。	レモン には さん が あります。	El limón tiene ácido.
+合金	この 合金 は とても 軽い です。	この ごうきん は とても かるい です。	Esta aleación es muy ligera.
+アルミニウム	アルミニウム は 再利用 できます。	アルミニウム は さいりよう できます。	El aluminio se recicla.
+鉛	この かばん は 鉛 の よう に 重い です。	この かばん は なまり の よう に おもい です。	La bolsa pesa como el plomo.
+大理石	大理石 の 床 は 冷たい です。	だいりせき の ゆか は つめたい です。	El mármol está frío.
+コンクリート	コンクリート は まだ 乾いて いません。	コンクリート は まだ かわいて いません。	El hormigón aún no está seco.
+ろう	熱い ろう に 気 を つけて ください。	あつい ろう に き を つけて ください。	Cuidado con la cera caliente.
+蒸気	昔 の 汽車 は 蒸気 で 動きました。	むかし の きしゃ は じょうき で うごきました。	Los trenes antiguos iban a vapor.
+沸点	山 の 上 では 沸点 が 低い です。	やま の うえ では ふってん が ひくい です。	En la montaña baja el punto de ebullición.
+試験管	試験管 に 水 を 入れて ください。	しけんかん に みず を いれて ください。	Eche agua en el tubo de ensayo.
+窒素	液体 窒素 は とても 冷たい です。	えきたい ちっそ は とても つめたい です。	El nitrógeno líquido es muy frío.
+成分	この 成分 は 有害 です。	この せいぶん は ゆうがい です。	Este componente es dañino.
+腐食	ペンキ は 腐食 を 防ぎます。	ペンキ は ふしょく を ふせぎます。	La pintura evita la corrosión.
+繊維	野菜 には 繊維 が 多い です。	やさい には せんい が おおい です。	La verdura tiene mucha fibra.
+めっき	この 鍋 の めっき は 薄い です。	この なべ の めっき は うすい です。	El revestimiento es fino.
+水晶	洞窟 で 大きな 水晶 を 見ました。	どうくつ で おおきな すいしょう を みました。	Vimos cristal de roca en la cueva.
+パンダ	パンダ が 寝て います。	パンダ が ねて います。	El oso panda duerme.
+カワウソ	カワウソ が 川 で 遊びます。	カワウソ が かわ で あそびます。	Una nutria juega en el río.
+タヌキ	昨夜 タヌキ が 来ました。	さくや タヌキ が きました。	Anoche vino un mapache.
+コアラ	コアラ が 木 に つかまって います。	コアラ が き に つかまって います。	Un koala se agarra al árbol.
+チーター	チーター が 鹿 を 追います。	チーター が しか を おいます。	Un guepardo persigue un ciervo.
+アザラシ	アザラシ が ボール で 遊びます。	アザラシ が ボール で あそびます。	La foca juega con una pelota.
+トカゲ	トカゲ が しっぽ を なくしました。	トカゲ が しっぽ を なくしました。	El lagarto perdió la cola.
+カタツムリ	カタツムリ の よう に 遅い です。	カタツムリ の よう に おそい です。	Eres lento como un caracol.
+ミミズ	鳥 が ミミズ を 食べました。	とり が ミミズ を たべました。	El pájaro comió una lombriz.
+毛虫	毛虫 は 蝶 に なります。	けむし は ちょう に なります。	La oruga se convierte en mariposa.
+トンボ	トンボ を 捕まえました。	トンボ を つかまえました。	Atrapé una libélula.
+ゴキブリ	ゴキブリ が 一番 嫌い です。	ゴキブリ が いちばん きらい です。	Odio a esa cucaracha.
+クラゲ	この クラゲ は 光ります。	この クラゲ は ひかります。	Esta medusa brilla.
+ロブスター	ロブスター は 高い です。	ロブスター は たかい です。	La langosta es cara.
+クジャク	公園 に クジャク が います。	こうえん に クジャク が います。	En el parque vive un pavo real.
+キツツキ	キツツキ の 音 が 聞こえますか。	キツツキ の おと が きこえますか。	¿Oyes al pájaro carpintero?
+コウノトリ	コウノトリ は 足 が 長い です。	コウノトリ は あし が ながい です。	La cigüeña tiene patas largas.
+イノシシ	森 で イノシシ に 会いました。	もり で イノシシ に あいました。	Vimos un jabalí en el bosque.
+チンパンジー	チンパンジー が 笑いました。	チンパンジー が わらいました。	El chimpancé nos sonrió.
+獣	獣 の 声 で 目 が 覚めました。	けもの の こえ で め が さめました。	La bestia nos despertó.
+前足	犬 が 前足 を 出しました。	いぬ が まえあし を だしました。	El perro da la pata.
+くちばし	鳥 が くちばし で かみます。	とり が くちばし で かみます。	El ave muerde con el pico.
+毛皮	狐 の 毛皮 は 冬 に 厚く なります。	きつね の けがわ は ふゆ に あつく なります。	El zorro tiene el pelaje grueso en invierno.
+おり	ライオン は おり の 中 に います。	ライオン は おり の なか に います。	El león está en la jaula.
+群れ	ゾウ は 群れ で 暮らします。	ゾウ は むれ で くらします。	Los elefantes viven en rebaño.
+樫の木	樫 の 木 の 下 で 休みました。	かし の き の した で やすみました。	Descansamos bajo un roble.
+柳	風 で 柳 が 揺れます。	かぜ で やなぎ が ゆれます。	El sauce se mueve con el viento.
+もみじ	庭 に もみじ を 植えました。	にわ に もみじ を うえました。	Plantamos un arce.
+ヤシの木	ヤシ の 木 の 下 に 座りました。	ヤシ の き の した に すわりました。	Nos sentamos bajo una palmera.
+幹	彼 は 幹 に 寄りかかりました。	かれ は みき に よりかかりました。	Se apoyó en el tronco.
+樹皮	虫 が 樹皮 の 下 に います。	むし が じゅひ の した に います。	Hay insectos bajo la corteza.
+花びら	花びら は どれ も 白い です。	はなびら は どれ も しろい です。	Cada pétalo es blanco.
+花粉	蜂 が 花粉 を 運びます。	はち が かふん を はこびます。	Las abejas llevan polen.
+芽	芽 に 水 を あげて ください。	め に みず を あげて ください。	Riegue el brote.
+茂み	茂み で 音 が しました。	しげみ で おと が しました。	Algo se movió en el arbusto.
+雑草	雑草 を 抜いて ください。	ざっそう を ぬいて ください。	Quita la mala hierba.
+苔	苔 は 柔らかい です。	こけ は やわらかい です。	El musgo es suave.
+蘭	白い 蘭 を 贈りました。	しろい らん を おくりました。	Le regalé una orquídea blanca.
+百合	百合 を 一本 ください。	ゆり を いっぽん ください。	Un lirio, por favor.
+ラベンダー	ラベンダー は いい 香り です。	ラベンダー は いい かおり です。	Me gusta el olor a lavanda.
+ミント	ミント は 早く 育ちます。	ミント は はやく そだちます。	La menta crece rápido.
+バジル	新鮮 な バジル が 必要 です。	しんせん な バジル が ひつよう です。	Necesito albahaca fresca.
+パセリ	スープ に パセリ を かけます。	スープ に パセリ を かけます。	Añada perejil a la sopa.
+シナモン	シナモン の 香り が 好き です。	シナモン の かおり が すき です。	Me gusta el olor a canela.
+バニラ	バニラ は 高い 材料 です。	バニラ は たかい ざいりょう です。	La vainilla natural es cara.
+マスタード	この マスタード は 辛い です。	この マスタード は からい です。	Esta mostaza es muy picante.
+マヨネーズ	ポテト に マヨネーズ を つけます。	ポテト に マヨネーズ を つけます。	Patatas fritas con mayonesa.
+ケチャップ	ケチャップ は ありますか。	ケチャップ は ありますか。	¿Tiene kétchup?
+オリーブオイル	この オリーブ オイル は イタリア の です。	この オリーブ オイル は イタリア の です。	Este aceite de oliva es de Italia.
+香辛料	市場 で 香辛料 を 買いました。	いちば で こうしんりょう を かいました。	Compré una especia nueva.
+酵母	酵母 が 古い です。	こうぼ が ふるい です。	La levadura está vieja.
+生地	生地 が べたべた します。	きじ が べたべた します。	La masa está muy pegajosa.
+ゴマ	ゴマ の アレルギー が あります。	ゴマ の アレルギー が あります。	Soy alérgico al sésamo.
+アーモンド	ケーキ に アーモンド が のって います。	ケーキ に アーモンド が のって います。	Hay una almendra en el pastel.
+オリーブ	サラダ に オリーブ が 入って います。	サラダ に オリーブ が はいって います。	Hay una aceituna en mi ensalada.
+アボカド	パン に アボカド を のせます。	パン に アボカド を のせます。	Como pan con aguacate.
+キウイ	キウイ を 半分 に 切って ください。	キウイ を はんぶん に きって ください。	Corta el kiwi por la mitad.
+ブルーベリー	この ブルーベリー は 酸っぱい です。	この ブルーベリー は すっぱい です。	Este arándano está ácido.
+メロン	メロン を 半分 に 切りました。	メロン を はんぶん に きりました。	Partí el melón en dos.
+イチジク	干した イチジク を 食べました。	ほした イチジク を たべました。	Comí un higo seco.
+レタス	レタス は 肉 に よく 合います。	レタス は にく に よく あいます。	La lechuga va bien con la carne.
+ブロッコリー	ブロッコリー を 三分 ゆでます。	ブロッコリー を さんぷん ゆでます。	Cueza el brócoli tres minutos.
+カリフラワー	カリフラワー は 白い です。	カリフラワー は しろい です。	La coliflor es blanca.
+大根	この 大根 は 辛い です。	この だいこん は からい です。	Este rábano pica.
+サツマイモ	サツマイモ の 中 は オレンジ色 です。	サツマイモ の なか は オレンジいろ です。	La batata es naranja por dentro.
+レンズ豆	レンズ豆 は たんぱく質 が 多い です。	レンズまめ は たんぱくしつ が おおい です。	La lenteja tiene mucha proteína.
+オートミール	オートミール は 安くて 健康的 です。	オートミール は やすくて けんこうてき です。	La avena es barata y sana.
+豆腐	豆腐 を 焼きました。	とうふ を やきました。	He frito el tofu.
+蒸す	十分 蒸す 必要 が あります。	じゅっぷん むす ひつよう が あります。	Hay que cocer al vapor diez minutos.
+みじん切りにする	玉ねぎ を みじん切り に する と 涙 が 出ます。	たまねぎ を みじんぎり に する と なみだ が でます。	Lloro al picar la cebolla.
+漬ける	醤油 に 漬ける の が 好き です。	しょうゆ に つける の が すき です。	Me gusta marinar con salsa de soja.
+かき混ぜる	スプーン で かき混ぜる と いい です。	スプーン で かきまぜる と いい です。	Hay que remover con una cuchara.
+煮込む	弱い 火 で 煮込む の が コツ です。	よわい ひ で にこむ の が コツ です。	Hay que guisar a fuego lento.
+皮をむく	りんご の 皮 を むく 必要 は ありません。	りんご の かわ を むく ひつよう は ありません。	No hace falta pelar la manzana.
+すりおろす	にんじん を すりおろす ところ です。	にんじん を すりおろす ところ です。	Tengo que rallar una zanahoria.
+燻製	燻製 は 何時間 も かかります。	くんせい は なんじかん も かかります。	El ahumado lleva horas.
+付け合わせ	付け合わせ は 何 に しますか。	つけあわせ は なん に しますか。	¿Qué guarnición desea?
+ひとつまみ	砂糖 も ひとつまみ 入れます。	さとう も ひとつまみ いれます。	Falta una pizca de azúcar.
+バスケットボール	バスケットボール の 選手 は 背 が 高い です。	バスケットボール の せんしゅ は せ が たかい です。	En el baloncesto los jugadores son altos.
+体操	娘 が 体操 を 習って います。	むすめ が たいそう を ならって います。	Mi hija hace gimnasia.
+フェンシング	フェンシング は 速い スポーツ です。	フェンシング は はやい スポーツ です。	La esgrima es un deporte rápido.
+アーチェリー	アーチェリー は 集中 が 必要 です。	アーチェリー は しゅうちゅう が ひつよう です。	El tiro con arco exige concentración.
+卓球	彼 は 卓球 が 上手 です。	かれ は たっきゅう が じょうず です。	Se le da bien el tenis de mesa.
+バドミントン	バドミントン は 疲れます。	バドミントン は つかれます。	El bádminton cansa mucho.
+サーフィン	この 海 は サーフィン に いい です。	この うみ は サーフィン に いい です。	Esta playa es ideal para el surf.
+ダイビング	一人 で ダイビング は 危ない です。	ひとり で ダイビング は あぶない です。	El buceo solo es peligroso.
+ロッククライミング	週末 に ロッククライミング を します。	しゅうまつ に ロッククライミング を します。	Los fines de semana hago escalada.
+乗馬	乗馬 の 教室 に 申し込みました。	じょうば の きょうしつ に もうしこみました。	Tomo clases de equitación.
+柔道	息子 が 柔道 を して います。	むすこ が じゅうどう を して います。	Mi hijo hace yudo.
+テコンドー	子ども の 時 テコンドー を 習いました。	こども の とき テコンドー を ならいました。	De niño aprendí taekwondo.
+決勝戦	決勝戦 で 負けました。	けっしょうせん で まけました。	Perdimos la final.
+引き分け	引き分け で 十分 です。	ひきわけ で じゅうぶん です。	Un empate nos basta.
+延長戦	延長戦 は 三十分 です。	えんちょうせん は さんじゅっぷん です。	La prórroga dura 30 minutos.
+反則	審判 は 反則 を 見ません でした。	しんぱん は はんそく を みません でした。	El árbitro no vio la falta.
+ゴールキーパー	新しい ゴールキーパー は 若い です。	あたらしい ゴールキーパー は わかい です。	El nuevo portero es joven.
+相手チーム	相手 チーム を 尊重 しましょう。	あいて チーム を そんちょう しましょう。	Respeta al adversario.
+ファン	ファン は みんな 歌いました。	ファン は みんな うたいました。	Cada hincha cantó.
+ストレッチ	ストレッチ は 十分 で いい です。	ストレッチ は じゅっぷん で いい です。	El calentamiento dura diez minutos.
+体力	走る と 体力 が つきます。	はしる と たいりょく が つきます。	Correr mejora la resistencia física.
+ボードゲーム	この ボードゲーム は 四人 用 です。	この ボードゲーム は よにん よう です。	Este juego de mesa es para cuatro.
+トランプ	トランプ は 五十二枚 です。	トランプ は ごじゅうにまい です。	La baraja tiene 52 cartas.
+かくれんぼ	子ども が かくれんぼ を します。	こども が かくれんぼ を します。	Los niños juegan al escondite.
+いたずら	誰 が いたずら を しましたか。	だれ が いたずら を しましたか。	¿Quién hizo esta broma pesada?
+賭け	賭け に 負けました。	かけ に まけました。	Perdí la apuesta.
+ギャンブル	ギャンブル で 家 を 失いました。	ギャンブル で いえ を うしないました。	Perdió su casa en los juegos de azar.
+宝くじ	彼 は 毎週 宝くじ を 買います。	かれ は まいしゅう たからくじ を かいます。	Juega a la lotería cada semana.
+編み物	編み物 は 落ち着きます。	あみもの は おちつきます。	La costura de punto me relaja.
+園芸	園芸 は いい 運動 です。	えんげい は いい うんどう です。	La jardinería es buen ejercicio.
+コレクション	これ は 私 の コレクション です。	これ は わたし の コレクション です。	Esta es mi colección.
+余暇	余暇 は 健康 に いい です。	よか は けんこう に いい です。	El ocio es bueno para la salud.
+ジャグリング	ジャグリング には 練習 が 必要 です。	ジャグリング には れんしゅう が ひつよう です。	Los malabares requieren práctica.
+ゲームセンター	ゲームセンター が 閉まりました。	ゲームセンター が しまりました。	El salón recreativo cerró.
+ドライバー	この ドライバー は 大きすぎます。	この ドライバー は おおきすぎます。	Este destornillador es muy grande.
+レンチ	レンチ は どこ ですか。	レンチ は どこ ですか。	¿Dónde está la llave inglesa?
+ペンチ	ペンチ が 必要 です。	ペンチ が ひつよう です。	Necesito los alicates.
+ボルト	ボルト が 緩んで います。	ボルト が ゆるんで います。	El perno está flojo.
+工具箱	工具箱 を 持って きます。	こうぐばこ を もって きます。	Traigo la caja de herramientas.
+紙やすり	紙やすり が なくなりました。	かみやすり が なくなりました。	No queda papel de lija.
+配管	配管 が 凍りました。	はいかん が こおりました。	La tubería se congeló.
+ヒューズ	ヒューズ を 替えます。	ヒューズ を かえます。	Hay que cambiar el fusible.
+壁紙	壁紙 が はがれて います。	かべがみ が はがれて います。	El papel pintado se despega.
+タイル	青い タイル に します。	あおい タイル に します。	Me quedo con el azulejo azul.
+断熱	断熱 で 暖房 代 が 減ります。	だんねつ で だんぼう だい が へります。	El aislamiento ahorra calefacción.
+鍵穴	子ども が 鍵穴 から 見ました。	こども が かぎあな から みました。	Miró por el ojo de la cerradura.
+錠	錠 が さびました。	じょう が さびました。	El candado está oxidado.
+図面	図面 に 間違い が あります。	ずめん に まちがい が あります。	Hay un error en el plano de la casa.
+リフォーム	台所 の リフォーム を します。	だいどころ の リフォーム を します。	Planeamos la reforma de la cocina.

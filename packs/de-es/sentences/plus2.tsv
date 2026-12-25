@@ -1,0 +1,556 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+la capital	Quiero vivir en la capital.		Ich möchte in der Hauptstadt leben.
+el rascacielos	Aquí construyen un rascacielos.		Hier entsteht ein Wolkenkratzer.
+la torre	La torre está inclinada.		Der Turm ist schief.
+la fuente	Tiré una moneda a la fuente.		Ich habe eine Münze in den Brunnen geworfen.
+el callejón	El gato huyó por el callejón.		Die Katze ist in die Gasse gelaufen.
+el paso de peatones	Pare antes del paso de peatones.		Halten Sie vor dem Zebrastreifen.
+la floristería	Hay una floristería junto a la estación.		Neben dem Bahnhof ist ein Blumengeschäft.
+la tintorería	¿Dónde está la tintorería?		Wo ist die Reinigung?
+el escaparate	Miro el escaparate.		Ich schaue in das Schaufenster.
+el horario de apertura	El horario de apertura ha cambiado.		Die Öffnungszeiten haben sich geändert.
+cavar	A los perros les gusta cavar.		Hunde graben gern.
+echar	¿Puedo echar el té?		Soll ich den Tee gießen?
+rasgar	Este papel es fácil de rasgar.		Dieses Papier kann man leicht zerreißen.
+envolver	Hay que envolver los platos.		Wir müssen die Teller einwickeln.
+montar	Es fácil de montar.		Das ist leicht zusammenzubauen.
+medir	¿Cómo se puede medir esto?		Wie kann man das messen?
+fijar	¿Dónde hay que fijar esto?		Wo soll ich das befestigen?
+pasar la aspiradora	¿Puedes pasar la aspiradora?		Kannst du bitte staubsaugen?
+frotar	Hay que frotar la mancha con fuerza.		Man muss den Fleck stark reiben.
+desatar	¿Puedo desatar al perro?		Kann ich den Hund losbinden?
+apilar	No hay que apilar las cajas muy alto.		Man soll die Kisten nicht zu hoch stapeln.
+quemar	Aquí no se puede quemar basura.		Hier darf man keinen Müll verbrennen.
+sustituir	¿Puede sustituir los neumáticos?		Können Sie die Reifen austauschen?
+ensanchar	¿Se puede ensanchar la puerta?		Kann man die Tür verbreitern?
+acortar	Tengo que acortar el texto.		Ich muss den Text kürzen.
+derretirse	El chocolate va a derretirse al sol.		Die Schokolade wird in der Sonne schmelzen.
+congelarse	El agua puede congelarse a cero grados.		Wasser kann bei null Grad gefrieren.
+aparecer	Las estrellas empiezan a aparecer.		Die Sterne beginnen zu erscheinen.
+mejorarse	Hace falta tiempo para mejorarse.		Es braucht Zeit, sich zu erholen.
+aplazar	No quiero aplazar el viaje.		Ich will die Reise nicht verschieben.
+cancelar	¿Puedo cancelar ahora?		Kann ich jetzt noch absagen?
+comprobar	¿Puedes comprobar otra vez?		Kannst du es noch einmal überprüfen?
+el punto de inflexión	Estamos en un punto de inflexión.		Wir sind an einem Wendepunkt.
+puntiagudo	El tejado es puntiagudo.		Das Dach ist spitz.
+plano	El mundo no es plano.		Die Erde ist nicht flach.
+inclinado	El muro está un poco inclinado.		Die Wand ist etwas schräg.
+torcido	Ese árbol está torcido.		Dieser Baum ist krumm.
+transparente	Este papel es transparente.		Dieses Papier ist durchsichtig.
+resbaladizo	El camino nevado está resbaladizo.		Der verschneite Weg ist rutschig.
+pegajoso	El arroz está muy pegajoso.		Der Reis ist zu klebrig.
+sólido	El puente parece sólido.		Die Brücke sieht stabil aus.
+frágil	Este florero es frágil.		Diese Vase ist zerbrechlich.
+denso	El texto es demasiado denso.		Der Text ist zu dicht.
+al revés	Tienes el mapa al revés.		Du hältst die Karte verkehrt herum.
+el borde	El borde de la mesa está afilado.		Der Rand vom Tisch ist scharf.
+el rincón	El gato duerme en el rincón.		Die Katze schläft in der Ecke.
+el agujero	El ratón entró en el agujero.		Die Maus ist in das Loch gelaufen.
+el amanecer	El amanecer es hermoso.		Die Morgendämmerung ist schön.
+el anochecer	El anochecer es tranquilo.		Die Abenddämmerung ist ruhig.
+la puesta de sol	La puesta de sol es a las seis.		Der Sonnenuntergang ist um sechs.
+la medianoche	Ya es medianoche.		Es ist schon Mitternacht.
+pasado mañana	Pasado mañana es festivo.		Übermorgen ist frei.
+anteayer	Anteayer llovió.		Vorgestern hat es geregnet.
+la década	Mucho cambió en una década.		In einem Jahrzehnt hat sich viel verändert.
+la era	Ha terminado una era.		Ein Zeitalter ist zu Ende.
+la temporada alta	Es caro en temporada alta.		In der Hochsaison ist es teuer.
+el Año Nuevo	Pronto es Año Nuevo.		Bald kommt das neue Jahr.
+el aniversario de boda	Olvidó el aniversario de boda.		Er hat den Hochzeitstag vergessen.
+la fuerza	Su fuerza es increíble.		Seine Kraft ist unglaublich.
+el equilibrio	El equilibrio en la vida es importante.		Das Gleichgewicht im Leben ist wichtig.
+la armonía	Me gusta la armonía de los colores.		Ich mag die Harmonie der Farben.
+la justicia	Ganó la justicia.		Die Gerechtigkeit hat gesiegt.
+el honor	Lucha por el honor.		Er kämpft für die Ehre.
+la fama	Ella no quiere fama.		Sie will keinen Ruhm.
+el misterio	El misterio está resuelto.		Das Mysterium ist gelöst.
+el privilegio	Era un privilegio del rey.		Das war ein Privileg des Königs.
+la venganza	Esta película trata de una venganza.		In diesem Film geht es um Rache.
+la violencia	Hay mucha violencia en esta película.		In diesem Film gibt es viel Gewalt.
+la amenaza	Esta enfermedad es una gran amenaza.		Diese Krankheit ist eine große Bedrohung.
+la ausencia	Alguien llamó en tu ausencia.		Jemand hat in deiner Abwesenheit angerufen.
+la existencia	Creo en la existencia de extraterrestres.		Ich glaube an die Existenz von Außerirdischen.
+la estructura	Mira la estructura de la frase.		Schau dir die Struktur des Satzes an.
+el sistema	El sistema se ha caído.		Das System ist ausgefallen.
+el factor	El tiempo también es un factor.		Das Wetter ist auch ein Faktor.
+el límite	No hay límite.		Es gibt kein Limit.
+la excepción	No hay ninguna excepción.		Es gibt keine Ausnahme.
+la prioridad	La seguridad es la prioridad.		Sicherheit hat Priorität.
+la ventaja	La juventud es una ventaja.		Jugend ist ein Vorteil.
+la desventaja	Todo tiene una desventaja.		Alles hat einen Nachteil.
+el detalle	Ella ve cada detalle.		Sie sieht jedes Detail.
+el origen	Nadie sabe su origen.		Niemand kennt den Ursprung.
+el símbolo	¿Qué significa este símbolo?		Was bedeutet dieses Symbol?
+la huella	Se fue sin dejar huella.		Er ging ohne eine Spur.
+con cuidado	Ella conduce con cuidado.		Sie fährt vorsichtig.
+exactamente	Tarda exactamente una hora.		Es dauert exakt eine Stunde.
+poco a poco	Poco a poco está mejor.		Es geht ihm allmählich besser.
+a escondidas	Nos vimos a escondidas.		Wir haben uns heimlich getroffen.
+sinceramente	Sinceramente, no está bueno.		Ehrlich gesagt schmeckt es nicht.
+por suerte	Por suerte, dejó de llover.		Zum Glück hat der Regen aufgehört.
+por desgracia	Por desgracia, no quedan entradas.		Leider sind die Karten ausverkauft.
+seguramente	Seguramente está en casa.		Er ist bestimmt zu Hause.
+principalmente	Los clientes son principalmente estudiantes.		Die Kunden sind hauptsächlich Studenten.
+en vano	Gastamos el dinero en vano.		Wir haben das Geld vergeblich ausgegeben.
+en voz alta	Piensa en voz alta.		Er denkt laut.
+en persona	Quiero decirlo en persona.		Ich will es persönlich sagen.
+en cualquier caso	En cualquier caso, es demasiado tarde.		Es ist jedenfalls zu spät.
+el vestíbulo	El vestíbulo es grande.		Die Lobby ist groß.
+la recepción	La recepción abre las 24 horas.		Die Rezeption ist rund um die Uhr offen.
+la habitación doble	¿Cuánto cuesta la habitación doble?		Was kostet das Doppelzimmer?
+el mirador	El mirador es gratis.		Die Aussichtsplattform ist kostenlos.
+la agencia de viajes	La agencia de viajes está cerrada.		Das Reisebüro ist geschlossen.
+el precio de entrada	El precio de entrada volvió a subir.		Der Eintrittspreis ist wieder gestiegen.
+el desfase horario	El desfase horario dura unos días.		Der Jetlag dauert ein paar Tage.
+el balneario	Pasamos una semana en un balneario.		Wir verbringen eine Woche in einem Badeort.
+el crucero	Quiero ir en un crucero.		Ich möchte mit einem Kreuzfahrtschiff fahren.
+el templo	Silencio en el templo, por favor.		Bitte seien Sie im Tempel leise.
+la catedral	La catedral está al lado de la plaza.		Der Dom ist neben dem Platz.
+el lugareño	Todo lugareño come aquí.		Jeder Einheimische isst hier.
+el carné de identidad	Dejé el carné de identidad en casa.		Ich habe meinen Personalausweis zu Hause vergessen.
+el certificado	¿Dónde me dan el certificado?		Wo bekomme ich die Bescheinigung?
+el formulario	El formulario está allí.		Das Formular liegt dort drüben.
+el sello de goma	No tengo el sello de goma.		Ich habe den Stempel nicht.
+el cajero automático	El cajero automático no funciona.		Der Geldautomat ist kaputt.
+la tarjeta de crédito	Perdí mi tarjeta de crédito.		Ich habe meine Kreditkarte verloren.
+el número de cuenta	Este número de cuenta está mal.		Diese Kontonummer ist falsch.
+la comisión	La comisión es demasiado alta.		Die Gebühr ist zu hoch.
+la factura de la luz	Esta factura de la luz es alta.		Diese Stromrechnung ist hoch.
+la fecha de caducidad	Ha pasado la fecha de caducidad.		Das Ablaufdatum ist vorbei.
+la fecha de nacimiento	¿Cuál es su fecha de nacimiento?		Wie ist Ihr Geburtsdatum?
+la nacionalidad	Tiene una segunda nacionalidad.		Er hat eine zweite Staatsangehörigkeit.
+el visado	Mi visado termina mañana.		Mein Visum endet morgen.
+la carta certificada	Ha llegado una carta certificada.		Ein Einschreiben ist gekommen.
+el buzón	La llave está en el buzón.		Der Schlüssel ist im Briefkasten.
+el cartero	El perro le ladra al cartero.		Der Hund bellt den Briefträger an.
+la salida de emergencia	No bloquee la salida de emergencia.		Blockieren Sie nicht den Notausgang.
+el extintor	¿Sabes usar un extintor?		Kannst du einen Feuerlöscher benutzen?
+el camión de bomberos	El camión de bomberos es rojo.		Das Feuerwehrauto ist rot.
+la explosión	Oí la explosión.		Ich habe die Explosion gehört.
+el humo	El humo me irrita los ojos.		Der Rauch brennt in den Augen.
+la llama	Miro la llama de la vela.		Ich sehe die Flamme der Kerze an.
+el veneno	El veneno de la serpiente es peligroso.		Das Gift der Schlange ist gefährlich.
+el secuestro	Este libro cuenta un secuestro.		Das Buch erzählt von einer Entführung.
+el rehén	Salvaron al rehén.		Sie haben die Geisel gerettet.
+las esposas	Las esposas aprietan demasiado.		Die Handschellen sind zu eng.
+la huella dactilar	Abro el móvil con la huella dactilar.		Ich entsperre mein Handy mit dem Fingerabdruck.
+la cámara de seguridad	Aquí hay una cámara de seguridad.		Hier gibt es eine Überwachungskamera.
+el socorrista	Es socorrista.		Er ist Rettungshelfer.
+los primeros auxilios	Los primeros auxilios salvan vidas.		Erste Hilfe rettet Leben.
+la pomada	Use esta pomada dos veces al día.		Benutzen Sie diese Salbe zweimal am Tag.
+el antibiótico	Un antibiótico no sirve para el resfriado.		Ein Antibiotikum hilft nicht gegen Erkältung.
+el analgésico	Tomé un analgésico.		Ich habe ein Schmerzmittel genommen.
+la proteína	Debes comer más proteína.		Du solltest mehr Eiweiß essen.
+la erupción	La erupción me pica.		Der Hautausschlag juckt.
+el moratón	El moratón sigue ahí.		Der blaue Fleck ist noch da.
+la quemadura	El agua fría es buena para una quemadura.		Kaltes Wasser ist gut bei einer Verbrennung.
+la cicatriz	Apenas se ve la cicatriz.		Man sieht die Narbe kaum.
+el insomnio	El café es malo para el insomnio.		Kaffee ist schlecht bei Schlaflosigkeit.
+la depresión	Superó la depresión.		Sie hat ihre Depression überwunden.
+la adicción	Quizás tengo adicción al azúcar.		Vielleicht habe ich eine Sucht nach Zucker.
+la anestesia	La anestesia todavía hace efecto.		Die Narkose wirkt noch.
+la jeringa	Me da miedo la jeringa.		Ich habe Angst vor der Spritze.
+el pediatra	El pediatra es amable.		Der Kinderarzt ist nett.
+el plato principal	Todavía no he elegido el plato principal.		Ich habe noch kein Hauptgericht gewählt.
+la especialidad	¿Cuál es su especialidad?		Was ist Ihre Spezialität?
+el bufé	Hay muchos postres en el bufé.		Am Büfett gibt es viele Nachtische.
+el cliente habitual	Un cliente habitual tiene café gratis.		Ein Stammgast bekommt Kaffee gratis.
+la servilleta	La servilleta se cayó al suelo.		Die Serviette ist auf den Boden gefallen.
+la pajita	Sin pajita, por favor.		Ohne Strohhalm, bitte.
+el palillo	El palillo se rompió.		Der Zahnstocher ist abgebrochen.
+el abrebotellas	Lo abrí sin abrebotellas.		Ich habe es ohne Flaschenöffner aufgemacht.
+la lata de conserva	La cena es una lata de conserva.		Zum Abendessen gibt es eine Konservendose.
+las sobras	Las sobras están en la nevera.		Die Reste sind im Kühlschrank.
+el apetito	Un paseo abre el apetito.		Ein Spaziergang macht Appetit.
+el bocado	Se lo comió de un bocado.		Er hat es mit einem Bissen gegessen.
+el cable	El cable está roto.		Das Stromkabel ist gerissen.
+el enchufe	El enchufe no funciona.		Die Steckdose funktioniert nicht.
+la pila	La pila está gastada.		Die Batterie ist leer.
+la reparación	La reparación no fue cara.		Die Reparatur war nicht teuer.
+la pieza de repuesto	Esta pieza de repuesto ya no existe.		Dieses Ersatzteil gibt es nicht mehr.
+el manual de instrucciones	El manual de instrucciones es demasiado largo.		Die Gebrauchsanweisung ist zu lang.
+la sierra	Esta sierra no corta bien.		Diese Säge schneidet nicht gut.
+el hacha	Cortó el árbol con un hacha.		Er hat den Baum mit der Axt gefällt.
+la pala	Necesitamos una pala para la nieve.		Wir brauchen eine Schaufel für den Schnee.
+la pintura para paredes	Compré pintura para paredes blanca.		Ich habe weiße Wandfarbe gekauft.
+la grieta	La grieta crece.		Der Riss wird größer.
+el óxido	Quita el óxido.		Entferne den Rost.
+el moho	Hay moho en el baño.		Im Bad ist Schimmel.
+extrovertido	Es más extrovertido que yo.		Er ist extrovertierter als ich.
+introvertido	No es malo ser introvertido.		Es ist nicht schlimm, introvertiert zu sein.
+culto	Parece culto.		Er wirkt gebildet.
+competente	Es un médico competente.		Als Arzt ist er kompetent.
+musculoso	Es muy musculoso.		Er ist sehr muskulös.
+pálido	Estaba enfermo y pálido.		Er war krank und blass.
+elegante	Su baile es elegante.		Sein Tanz ist elegant.
+zurdo	Mi padre también es zurdo.		Mein Vater ist auch Linkshänder.
+adinerado	Un hombre adinerado también tiene problemas.		Wer wohlhabend ist, hat auch Sorgen.
+el vagabundo	El vagabundo tiene hambre.		Der Obdachlose hat Hunger.
+el experto	Su padre es experto en vino.		Ihr Vater ist Experte für Wein.
+el principiante	Este libro es bueno para un principiante.		Dieses Buch ist gut für einen Anfänger.
+perfecto	Nadie es perfecto.		Niemand ist perfekt.
+terrible	Fue un día terrible.		Der Tag war schrecklich.
+asombroso	Su relato es asombroso.		Seine Geschichte ist erstaunlich.
+ridículo	Suena ridículo.		Das klingt lächerlich.
+misterioso	Es un hombre misterioso.		Der Mann ist geheimnisvoll.
+típico	Es típico de él.		Das ist typisch für ihn.
+único	Su voz es única.		Seine Stimme ist einzigartig.
+corriente	Es un hombre corriente.		Er ist ganz gewöhnlich.
+urgente	Hay una llamada urgente.		Der Anruf ist dringend.
+caótico	El debate fue caótico.		Das Treffen war chaotisch.
+el sitio libre	Aquí hay un sitio libre.		Hier ist ein freier Platz.
+imprescindible	El móvil es imprescindible para mí.		Mein Handy ist für mich unentbehrlich.
+eterno	El amor es eterno.		Die Liebe ist ewig.
+extraoficial	El resultado aún es extraoficial.		Das Ergebnis ist noch inoffiziell.
+el profesor particular	Busco un profesor particular.		Ich suche einen Nachhilfelehrer.
+la escuela de idiomas	La escuela de idiomas está junto a la estación.		Die Sprachschule ist neben dem Bahnhof.
+el verbo	¿Dónde está el verbo?		Wo ist das Verb?
+el sustantivo	Escriba un sustantivo.		Schreiben Sie ein Substantiv.
+el adjetivo	Añada un adjetivo.		Füge ein Adjektiv hinzu.
+la errata	Hay una errata.		Da ist ein Tippfehler.
+la enciclopedia	Esta enciclopedia tiene veinte tomos.		Dieses Lexikon hat zwanzig Bände.
+el dictado	Odio el dictado.		Ich hasse das Diktat.
+la encuesta	Ya están los resultados de la encuesta.		Die Ergebnisse der Umfrage sind da.
+la acreditación	Este trabajo requiere una acreditación.		Für diese Arbeit braucht man ein Zertifikat.
+vacilar	¿Por qué empezó a vacilar?		Warum fing er an zu zögern?
+declinar	Puedes declinar con educación.		Du kannst höflich ablehnen.
+resistir	Intentaron resistir.		Sie versuchten zu widerstehen.
+obedecer	Hay que obedecer las reglas.		Man muss den Regeln gehorchen.
+la tentación	Caí en la tentación.		Ich habe der Versuchung nachgegeben.
+la voluntad	Basta con tener voluntad.		Der Wille reicht.
+la ambición	La ambición lo destruyó.		Der Ehrgeiz hat ihn zerstört.
+la resolución	Mi resolución es firme.		Mein Entschluss steht fest.
+correr un riesgo	No quiero correr un riesgo.		Ich will nicht ein Risiko eingehen.
+el yoga	El yoga es bueno para la espalda.		Yoga ist gut für den Rücken.
+la meditación	Hice diez minutos de meditación.		Ich habe zehn Minuten Meditation gemacht.
+el trote	Estoy cansado después del trote.		Nach dem Joggen bin ich müde.
+el masaje	El masaje fue estupendo.		Die Massage war toll.
+la respiración	Su respiración es lenta.		Seine Atmung ist langsam.
+el pulso	El pulso es rápido.		Der Puls ist schnell.
+las calorías	No cuento las calorías.		Ich zähle keine Kalorien.
+la postura	Cambia de postura.		Ändere deine Haltung.
+el sudor	Huele a sudor.		Es riecht nach Schweiß.
+roncar	De lado no vas a roncar.		Auf der Seite wirst du nicht schnarchen.
+bostezar	No paro de bostezar.		Ich muss ständig gähnen.
+el compañero de clase	Es un antiguo compañero de clase.		Er ist ein alter Klassenkamerad.
+el compañero de piso	Busco un nuevo compañero de piso.		Ich suche einen neuen Mitbewohner.
+la ruptura	Después de la ruptura se mudó.		Nach der Trennung ist er umgezogen.
+la fiesta de bienvenida	La fiesta de bienvenida fue divertida.		Die Willkommensfeier war schön.
+el anfitrión	El anfitrión preparó la comida.		Der Gastgeber hat das Essen vorbereitet.
+el encuentro	No puedo ir al encuentro.		Ich kann nicht zum Treffen kommen.
+la cita a ciegas	¿Qué tal la cita a ciegas?		Wie war das Blind Date?
+el orden	Necesitamos orden.		Wir brauchen Ordnung.
+la ciudad vecina	Caminé hasta la ciudad vecina.		Ich bin zum Nachbarort gelaufen.
+el trabajo en equipo	¡Fue un gran trabajo en equipo!		Das war tolle Teamarbeit!
+el guijarro	El niño recogió un guijarro.		Das Kind hat einen Kieselstein aufgehoben.
+el ladrillo	¡Se cayó un ladrillo!		Ein Ziegel ist heruntergefallen!
+el cemento	Necesitamos un saco de cemento.		Wir brauchen einen Sack Zement.
+la goma	Huele a goma.		Es riecht nach Gummi.
+el diamante	El diamante brilla.		Der Diamant funkelt.
+la joya	El ladrón robó una joya.		Der Dieb hat ein Schmuckstück gestohlen.
+el cubito de hielo	El cubito de hielo se derritió.		Der Eiswürfel ist geschmolzen.
+la gota de agua	Hay una gota de agua en la ventana.		Am Fenster ist ein Wassertropfen.
+la espuma	El jabón hace espuma.		Die Seife macht Schaum.
+la sustancia química	Encontraron una sustancia química en el agua.		Man hat eine Chemikalie im Wasser gefunden.
+el polvo fino	Hay un polvo fino blanco.		Da ist weißes Pulver.
+la etiqueta	Se cayó la etiqueta.		Das Etikett ist abgegangen.
+el tren rápido	Perdí el tren rápido.		Ich habe den Schnellzug verpasst.
+el vagón	Nuestro vagón es el número cinco.		Unser Waggon ist Nummer fünf.
+el ferrocarril	El abuelo trabajaba en el ferrocarril.		Opa hat bei der Eisenbahn gearbeitet.
+el revisor	Voy a preguntar al revisor.		Ich frage den Schaffner.
+el transbordo	El transbordo es fácil.		Der Umstieg ist einfach.
+el casco	El casco protegió mi cabeza.		Der Helm hat meinen Kopf geschützt.
+el helicóptero	Oigo un helicóptero.		Ich höre einen Hubschrauber.
+la grúa	La grúa se llevó mi coche.		Der Abschleppwagen hat mein Auto mitgenommen.
+el atajo	Tomemos el atajo.		Nehmen wir die Abkürzung.
+el límite de velocidad	Respete el límite de velocidad.		Beachten Sie das Tempolimit.
+la señal de tráfico	¿Qué significa esta señal de tráfico?		Was bedeutet dieses Straßenschild?
+la etiqueta del precio	Quite la etiqueta del precio, por favor.		Bitte entfernen Sie das Preisschild.
+el carrito	El carrito está lleno.		Der Einkaufswagen ist voll.
+el vale de regalo	Este vale de regalo vale un año.		Dieser Gutschein gilt ein Jahr.
+de segunda mano	Este libro es de segunda mano.		Dieses Buch ist gebraucht.
+de mala calidad	No compro nada de mala calidad.		Ich kaufe nichts, was minderwertig ist.
+el pedido	Compruebe mi pedido, por favor.		Bitte prüfen Sie meine Bestellung.
+el pago a plazos	El pago a plazos cuesta más.		Ratenzahlung kostet mehr.
+agotado	El modelo rojo ya está agotado.		Das rote Modell ist schon ausverkauft.
+el cupón	El cupón termina hoy.		Der Rabattcoupon gilt bis heute.
+la inauguración	La inauguración es la semana que viene.		Die Eröffnung ist nächste Woche.
+la oferta especial	La leche está en oferta especial.		Milch ist heute im Sonderangebot.
+el ecosistema	Hay que proteger el ecosistema.		Wir müssen das Ökosystem schützen.
+la extinción	Hay que evitar la extinción.		Wir müssen das Aussterben verhindern.
+el gas de efecto invernadero	Las vacas producen gas de efecto invernadero.		Kühe produzieren Treibhausgas.
+la energía solar	La energía solar es limpia.		Die Sonnenenergie ist sauber.
+la energía nuclear	Están en contra de la energía nuclear.		Sie sind gegen Kernenergie.
+el Polo Norte	No hay pingüinos en el Polo Norte.		Am Nordpol gibt es keine Pinguine.
+el glaciar	Caminamos sobre el glaciar.		Wir sind auf dem Gletscher gelaufen.
+el ecuador terrestre	El barco cruzó el ecuador terrestre.		Das Schiff hat den Äquator überquert.
+la atmósfera	La atmósfera nos protege.		Die Atmosphäre schützt uns.
+el vertedero	El vertedero huele mal.		Die Mülldeponie stinkt.
+la transmisión en directo	Se equivocó en la transmisión en directo.		Er hat in der Liveübertragung einen Fehler gemacht.
+la rueda de prensa	El presidente dio una rueda de prensa.		Der Präsident gab eine Pressekonferenz.
+el editor	Es editor de una revista.		Er ist Redakteur bei einer Zeitschrift.
+el lector	El escritor piensa en el lector.		Der Autor denkt an den Leser.
+el cartel	Este cartel es antiguo.		Dieses Plakat ist alt.
+el folleto	Hay un mapa en el folleto.		In der Broschüre ist ein Plan.
+el eslogan	Necesitamos un nuevo eslogan.		Wir brauchen einen neuen Slogan.
+la censura	Están en contra de la censura.		Sie sind gegen Zensur.
+la celebridad	Ahora es una celebridad.		Sie ist jetzt eine Berühmtheit.
+el escándalo	El ministro dimitió por el escándalo.		Der Minister ging wegen dem Skandal.
+el comentario	Este comentario es grosero.		Dieser Kommentar ist unhöflich.
+los fuegos artificiales	Los fuegos artificiales fueron hermosos.		Das Feuerwerk war schön.
+la invitación	Estoy escribiendo una invitación.		Ich schreibe eine Einladung.
+el desfile	A los niños les encanta el desfile.		Kinder lieben den Umzug.
+el disfraz	Hice el disfraz yo mismo.		Ich habe das Kostüm selbst gemacht.
+la máscara	Quítese la máscara.		Nehmen Sie die Maske ab.
+la cinta	Corte la cinta.		Schneiden Sie das Band durch.
+el aniversario	Se olvidó del aniversario.		Er hat den Jahrestag vergessen.
+el carnaval	Bailamos en el carnaval.		Wir haben beim Karneval getanzt.
+el mago	Quiero ser mago.		Ich möchte Zauberkünstler werden.
+el truco de magia	Ese truco de magia es difícil.		Dieser Zaubertrick ist schwer.
+la marioneta	Esta marioneta es de madera.		Diese Marionette ist aus Holz.
+el dragón	No le tengo miedo al dragón.		Ich habe keine Angst vor dem Drachen.
+el hada	El hada tiene alas.		Die Fee hat Flügel.
+la bruja	La bruja tiene un gato negro.		Die Hexe hat eine schwarze Katze.
+el gigante	El gigante está durmiendo.		Der Riese schläft.
+el enano	El enano encontró oro.		Der Zwerg hat Gold gefunden.
+el monstruo	Ese monstruo es bueno.		Dieses Monster ist nett.
+el vampiro	El vampiro sale de noche.		Der Vampir kommt nachts heraus.
+la sirena	La sirena vive en el mar.		Die Meerjungfrau lebt im Meer.
+el escudo	Este escudo pesa mucho.		Dieser Schild ist schwer.
+el trono	El trono está vacío.		Der Thron ist leer.
+el ángulo	Mida el ángulo.		Messen Sie den Winkel.
+la curva	Esta curva es hermosa.		Diese Kurve ist schön.
+la línea recta	Esto no es una línea recta.		Das ist keine gerade Linie.
+la fracción	Esta fracción es difícil.		Dieser Bruch ist schwierig.
+la ecuación	La ecuación está mal.		Die Gleichung ist falsch.
+la anchura	¿Sabe la anchura?		Kennen Sie die Breite?
+la profundidad	Midamos la profundidad.		Messen wir die Tiefe.
+la altura	Cambié la altura del estante.		Ich habe die Höhe des Regals geändert.
+el diámetro	Mida el diámetro del círculo.		Messen Sie den Durchmesser des Kreises.
+el volumen	El hielo tiene más volumen que el agua.		Eis hat ein größeres Volumen als Wasser.
+la suma	Compruebe la suma.		Prüfen Sie die Summe.
+el loro	Nuestro loro es verde.		Unser Papagei ist grün.
+el cisne	El cisne tiene el cuello largo.		Der Schwan hat einen langen Hals.
+el cuervo	El cuervo está en el tejado.		Die Krähe ist auf dem Dach.
+el gorrión	El gorrión es muy pequeño.		Der Spatz ist sehr klein.
+el avestruz	El avestruz corre rápido.		Der Strauß läuft schnell.
+el hámster	¡El hámster se ha escapado!		Der Hamster ist entkommen!
+el erizo	El erizo duerme en invierno.		Der Igel schläft im Winter.
+el hipopótamo	El hipopótamo es peligroso.		Das Nilpferd ist gefährlich.
+el rinoceronte	El rinoceronte está en peligro.		Das Nashorn ist bedroht.
+el canguro	El canguro vive en Australia.		Das Känguru lebt in Australien.
+el gorila	El gorila come un plátano.		Der Gorilla frisst eine Banane.
+el leopardo	El leopardo caza de noche.		Der Leopard jagt nachts.
+el biberón	Lava el biberón, por favor.		Bitte wasch die Babyflasche ab.
+la cuna	He montado la cuna.		Ich habe das Babybett aufgebaut.
+la nana	¿Conoces esta nana?		Kennst du dieses Schlaflied?
+el tobogán	¡Vamos al tobogán!		Gehen wir auf die Rutsche!
+la adopción	Están pensando en la adopción.		Sie denken über eine Adoption nach.
+el embarazo	Nada de alcohol durante el embarazo.		Kein Alkohol in der Schwangerschaft.
+la comadrona	Mi hermana es comadrona.		Meine Schwester ist Hebamme.
+el niño pequeño	Un niño pequeño necesita dormir mucho.		Ein Kleinkind braucht viel Schlaf.
+la grapadora	La grapadora está rota.		Der Hefter ist kaputt.
+el clip	El clip se cayó al suelo.		Die Büroklammer ist auf den Boden gefallen.
+el proyector	El proyector no funciona.		Der Beamer funktioniert nicht.
+las horas extras	Odio las horas extras.		Ich hasse Überstunden.
+el trabajo por turnos	Las enfermeras hacen trabajo por turnos.		Krankenschwestern machen Schichtarbeit.
+la dimisión	Escribo mi carta de dimisión.		Ich schreibe meine Kündigung.
+la pensión de jubilación	La pensión de jubilación es muy baja.		Die Rente ist zu niedrig.
+la pizarra blanca	Borre la pizarra blanca, por favor.		Bitte wischen Sie das Whiteboard ab.
+el tablón de anuncios	Hay noticias en el tablón de anuncios.		Das Schwarze Brett hat Neuigkeiten.
+el micrófono	Hable por el micrófono.		Sprechen Sie in das Mikrofon.
+la tableta	Tengo que cargar la tableta.		Ich muss das Tablet laden.
+el dron	Saqué fotos con un dron.		Ich habe mit einer Drohne fotografiert.
+el buscador	Lo encontré con un buscador.		Ich habe es mit einer Suchmaschine gefunden.
+el emoji	¿Qué significa este emoji?		Was bedeutet dieses Emoji?
+el robot aspirador	El gato tiene miedo del robot aspirador.		Die Katze hat Angst vor dem Saugroboter.
+la cobertura	La cobertura es mala en la montaña.		Der Handyempfang ist in den Bergen schlecht.
+la realidad virtual	La realidad virtual parece real.		Die virtuelle Realität wirkt echt.
+el marinero	El abuelo era marinero.		Opa war Matrose.
+la vela del barco	El viento rompió la vela del barco.		Der Wind hat das Segel zerrissen.
+el submarino	Me gustaría subir a un submarino.		Ich möchte in einem U-Boot fahren.
+el bote salvavidas	El bote salvavidas está detrás del barco.		Das Rettungsboot ist hinten am Schiff.
+el coral	No toque el coral.		Berühren Sie die Koralle nicht.
+la marea	Cuidado con la marea.		Vorsicht vor der Flut.
+la gaviota	Oigo una gaviota.		Ich höre eine Möwe.
+la canoa	La canoa se volcó.		Das Kanu ist umgekippt.
+el castillo de arena	Una ola destruyó el castillo de arena.		Eine Welle hat die Sandburg zerstört.
+la navegación	La navegación dura diez días.		Die Seefahrt dauert zehn Tage.
+la rosquilla	Esta rosquilla está demasiado dulce.		Dieser Donut ist zu süß.
+el cruasán	El cruasán todavía está caliente.		Das Croissant ist noch warm.
+la nata montada	Me encanta la nata montada.		Ich liebe Schlagsahne.
+la limonada	Hice la limonada en casa.		Ich habe die Limonade selbst gemacht.
+la infusión	La infusión es buena para la salud.		Kräutertee ist gesund.
+el batido	El batido está muy espeso.		Der Milchshake ist sehr dick.
+la tortita	La tortita se ha quemado.		Der Pfannkuchen ist verbrannt.
+la licuadora	La licuadora hace mucho ruido.		Der Mixer ist zu laut.
+la tostadora	Necesitamos una tostadora nueva.		Wir brauchen einen neuen Toaster.
+el delantal	El delantal está sucio.		Die Schürze ist schmutzig.
+el mantel	Hay una mancha en el mantel.		Auf der Tischdecke ist ein Fleck.
+crujiente	Me gusta crujiente.		Ich mag es knusprig.
+grasiento	Este queso es grasiento.		Dieser Käse ist fettig.
+crudo	¿Se puede comer crudo?		Kann man es roh essen?
+podrido	Huele a podrido.		Es riecht verfault.
+jugoso	El filete está jugoso.		Das Steak ist saftig.
+correoso	El pan viejo está correoso.		Altes Brot ist zäh.
+cremoso	El yogur es cremoso.		Der Joghurt ist cremig.
+quemado	Huele a quemado.		Es riecht angebrannt.
+felicitar	Hay que felicitar al chico.		Wir müssen ihm gratulieren.
+consolar	¿Cómo puedo consolar a la chica?		Wie kann ich sie trösten?
+elogiar	Al jefe no le gusta elogiar.		Der Chef will nicht gern loben.
+ignorar	No podemos ignorar este problema.		Wir können dieses Problem nicht ignorieren.
+interrumpir	No hay que interrumpir.		Bitte nicht unterbrechen.
+burlarse	No hay que burlarse de los amigos.		Man soll Freunde nicht necken.
+amenazar	No se puede amenazar a nadie.		Man darf niemanden bedrohen.
+traicionar	Nunca nos va a traicionar.		Er würde uns nie verraten.
+engañar	Es fácil engañar a este hombre.		Es ist leicht, ihn zu täuschen.
+absorber	Las plantas necesitan absorber agua.		Pflanzen müssen Wasser aufsaugen.
+coleccionar	Quiero coleccionar monedas.		Ich möchte Münzen sammeln.
+derrumbarse	El puente va a derrumbarse.		Die Brücke wird einstürzen.
+combinar	Quiero combinar trabajo y viajes.		Ich möchte Arbeit und Reisen kombinieren.
+explotar	La batería puede explotar.		Der Akku kann explodieren.
+flotar	¿Este barco puede flotar?		Kann dieses Boot treiben?
+fluir	Deje fluir el agua.		Lassen Sie das Wasser fließen.
+encoger	La ropa puede encoger con agua caliente.		Kleidung kann in heißem Wasser einlaufen.
+extender	Voy a extender la manta en la hierba.		Ich will die Decke auf dem Gras ausbreiten.
+gotear	El grifo podría gotear.		Der Wasserhahn könnte undicht sein.
+adaptarse	No es fácil adaptarse.		Es ist nicht leicht, sich anzupassen.
+el parque de atracciones	El parque de atracciones está lleno.		Der Freizeitpark ist voll.
+la montaña rusa	¡Subamos otra vez a la montaña rusa!		Fahren wir noch mal mit der Achterbahn!
+la noria	La noria gira despacio.		Das Riesenrad dreht sich langsam.
+el acuario	El acuario cierra a las seis.		Das Aquarium schließt um sechs.
+la máquina expendedora	La máquina expendedora no funciona.		Der Automat ist kaputt.
+el rastro	El rastro es el domingo.		Der Flohmarkt ist am Sonntag.
+los prismáticos	Préstame los prismáticos, por favor.		Leih mir bitte das Fernglas.
+la crema solar	Olvidé la crema solar.		Ich habe die Sonnencreme vergessen.
+las gafas de sol	Perdí las gafas de sol.		Ich habe meine Sonnenbrille verloren.
+la sombrilla	El viento se llevó la sombrilla.		Der Wind hat den Sonnenschirm weggeweht.
+las aguas termales	Las aguas termales de aquí son famosas.		Die heiße Quelle hier ist berühmt.
+la hamaca	La hamaca está entre dos árboles.		Die Hängematte ist zwischen zwei Bäumen.
+el picnic	Se canceló el picnic por la lluvia.		Das Picknick fällt wegen Regen aus.
+el psicólogo	El psicólogo escribió un libro.		Der Psychologe hat ein Buch geschrieben.
+el filósofo	Fue un filósofo famoso.		Er war ein berühmter Philosoph.
+el historiador	Mi tío es historiador.		Mein Onkel ist Historiker.
+el diplomático	Mi marido es diplomático.		Mein Mann ist Diplomat.
+el guardia de seguridad	Llame al guardia de seguridad.		Rufen Sie den Wachmann.
+el guardaespaldas	El guardaespaldas es muy alto.		Der Leibwächter ist sehr groß.
+el cerrajero	El cerrajero abrió la puerta.		Der Schlüsseldienst hat die Tür geöffnet.
+el óptico	El óptico me revisó la vista.		Der Optiker hat meine Augen geprüft.
+el presentador	El presentador es muy gracioso.		Der Moderator ist sehr lustig.
+el cómico	Mi hermano es cómico.		Mein Bruder ist Komiker.
+el inventor	¿Quién es el inventor del teléfono?		Wer ist der Erfinder des Telefons?
+el inversor	Un inversor debe conocer los riesgos.		Ein Investor muss die Risiken kennen.
+borroso	Sin gafas, todo está borroso.		Ohne Brille ist alles verschwommen.
+invisible	Me gustaría ser invisible.		Ich wäre gern unsichtbar.
+idéntico	Mi bolso es idéntico a ese.		Meine Tasche ist mit der da identisch.
+impermeable	Mi bolso es impermeable.		Meine Tasche ist wasserdicht.
+empinado	Este cerro es demasiado empinado.		Dieser Hügel ist zu steil.
+hueco	El muro está hueco.		Die Wand ist hohl.
+oxidado	Cuidado, ese clavo está oxidado.		Vorsicht, der Nagel ist rostig.
+polvoriento	El desván es viejo y polvoriento.		Der Dachboden ist alt und staubig.
+enorme	El perro era enorme.		Der Hund war riesig.
+sombrío	Este despacho es demasiado sombrío.		Dieses Büro ist zu düster.
+embarrado	Mi pantalón está embarrado.		Meine Hose ist schlammig.
+elástico	Este pantalón es elástico.		Diese Hose ist elastisch.
+el fertilizante	No use demasiado fertilizante.		Nehmen Sie nicht zu viel Dünger.
+el granero	El granero se quemó.		Die Scheune ist abgebrannt.
+el invernadero	Hace calor en el invernadero.		Im Gewächshaus ist es warm.
+el viñedo	Este viñedo es de mi familia.		Dieser Weinberg gehört meiner Familie.
+el huerto de frutales	El abuelo está en el huerto de frutales.		Opa ist im Obstgarten.
+el pesticida	Este pesticida es peligroso para las abejas.		Dieses Pestizid ist gefährlich für Bienen.
+el ganado	El ganado está en el campo.		Das Vieh ist auf dem Feld.
+la colmena	Hay una colmena en el árbol.		Im Baum ist ein Bienenstock.
+el molino de viento	El molino de viento gira.		Die Windmühle dreht sich.
+el camino rural	El camino rural es oscuro de noche.		Die Landstraße ist nachts dunkel.
+el espantapájaros	El espantapájaros lleva un sombrero.		Die Vogelscheuche trägt einen Hut.
+la estrella fugaz	Nunca he visto una estrella fugaz.		Ich habe noch nie eine Sternschnuppe gesehen.
+el agujero negro	El agujero negro es misterioso.		Das Schwarze Loch ist geheimnisvoll.
+la estación espacial	La estación espacial gira alrededor de la Tierra.		Die Raumstation fliegt um die Erde.
+el imán	Este imán es muy fuerte.		Dieser Magnet ist sehr stark.
+la bacteria	Esta bacteria no es peligrosa.		Diese Bakterie ist nicht gefährlich.
+la fórmula	Esta fórmula es sencilla.		Diese Formel ist einfach.
+el hidrógeno	Este coche funciona con hidrógeno.		Dieses Auto fährt mit Wasserstoff.
+el dióxido de carbono	Expulsamos dióxido de carbono.		Wir atmen Kohlendioxid aus.
+el cruce	Este cruce es peligroso.		Diese Kreuzung ist gefährlich.
+la rotonda	Hay flores en la rotonda.		Auf dem Kreisverkehr sind Blumen.
+la farola	Hay una farola delante de la casa.		Vor dem Haus steht eine Straßenlaterne.
+el parque de bomberos	El parque de bomberos está ahí mismo.		Die Feuerwache ist gleich da.
+el cementerio	Hay un cementerio detrás de la iglesia.		Hinter der Kirche ist ein Friedhof.
+la persona sin hogar	La persona sin hogar necesita ayuda.		Der Obdachlose braucht Hilfe.
+el grafiti	Este grafiti es arte.		Dieses Graffiti ist Kunst.
+la obra en construcción	No entre en la obra en construcción.		Betreten Sie die Baustelle nicht.
+silbar	Quiero aprender a silbar.		Ich will pfeifen lernen.
+aplaudir	Todos empiezan a aplaudir.		Alle fangen an zu klatschen.
+rezar	Solo podemos rezar.		Wir können nur beten.
+andar de puntillas	Ella sabe andar de puntillas.		Sie kann schleichen.
+darse prisa	No hace falta darse prisa.		Keiner muss sich beeilen.
+imitar	¿Puedes imitar esa voz?		Kannst du diese Stimme nachahmen?
+rescatar	Pudieron rescatar a todos.		Sie konnten alle retten.
+participar	Todos pueden participar.		Jeder kann teilnehmen.
+ambicioso	El plan es ambicioso.		Der Plan ist ehrgeizig.
+torpe	El camarero es torpe.		Der Kellner ist ungeschickt.
+sociable	No es muy sociable.		Er ist nicht sehr gesellig.
+astuto	Es un plan astuto.		Der Plan ist listig.
+ingenuo	¡No seas tan ingenuo!		Sei nicht so naiv!
+sensible	El niño es sensible al ruido.		Das Kind ist gegen Lärm empfindlich.
+supersticioso	No soy supersticioso.		Ich bin nicht abergläubisch.
+prudente	Sea prudente en la montaña.		Seien Sie in den Bergen vorsichtig.
+rara vez	Rara vez se ríe.		Er lacht selten.
+a propósito	Llegó tarde a propósito.		Er kam absichtlich zu spät.
+en parte	Es en parte culpa mía.		Es ist teilweise meine Schuld.
+personalmente	Lo conozco personalmente.		Ich kenne ihn persönlich.
+francamente	Francamente, estoy cansado.		Ehrlich gesagt bin ich müde.
+temporalmente	Vivo temporalmente con mi hermano.		Ich wohne vorübergehend bei meinem Bruder.
+en secreto	Se casaron en secreto.		Sie haben heimlich geheiratet.
+literalmente	¿Qué significa esto literalmente?		Was heißt das buchstäblich?
+apenas	Apenas lo conozco.		Ich kenne ihn kaum.
+de antemano	Compré las entradas de antemano.		Ich habe die Karten im Voraus gekauft.
+mientras tanto	Mientras tanto, siéntese aquí.		Setzen Sie sich unterdessen hierhin.
+de alguna manera	Tengo que llegar a casa de alguna manera.		Ich muss irgendwie nach Hause.
+la peca	Es una peca, no un lunar.		Das ist eine Sommersprosse, kein Muttermal.
+la pestaña	Tienes una pestaña en la mejilla.		Du hast eine Wimper auf der Wange.
+la costilla	Me duele la costilla rota.		Die gebrochene Rippe tut weh.
+la columna vertebral	El médico examinó mi columna vertebral.		Der Arzt hat meine Wirbelsäule untersucht.
+el cráneo	Vi un cráneo en el museo.		Im Museum war ein Schädel.
+el puño	Golpeó la puerta con el puño.		Er schlug mit der Faust an die Tür.
+la palma	Me pica la palma.		Meine Handfläche juckt.
+el dedo del pie	Se me ve el dedo del pie por el calcetín.		Mein Zeh guckt aus der Socke.
+el talón	El zapato me roza el talón.		Der Schuh reibt an der Ferse.
+el vaso sanguíneo	Este vaso sanguíneo es muy estrecho.		Dieses Blutgefäß ist sehr eng.
+la fosa nasal	Esta fosa nasal es más grande.		Dieses Nasenloch ist größer.
+el hipo	No se me quita el hipo.		Mein Schluckauf hört nicht auf.
+el asma	Necesito una medicina para el asma.		Ich brauche ein Medikament gegen Asthma.
+la migraña	Un cuarto oscuro ayuda con la migraña.		Ein dunkles Zimmer hilft bei Migräne.
+la quemadura de sol	La quemadura de sol duele.		Der Sonnenbrand tut weh.
+la ampolla	No reviente la ampolla del pie.		Öffnen Sie die Blase am Fuß nicht.
+la muleta	Deme la muleta, por favor.		Geben Sie mir bitte die Krücke.
+la camilla	El paciente está en la camilla.		Der Patient liegt auf der Trage.
+la vacuna	Esta vacuna es segura.		Dieser Impfstoff ist sicher.
+el jarabe	El jarabe es demasiado dulce.		Der Sirup ist zu süß.
+el cortaúñas	El cortaúñas está en el cajón.		Der Nagelknipser ist in der Schublade.
+la mosquitera	Hay un agujero en la mosquitera.		Im Moskitonetz ist ein Loch.
+la pista	Todavía no hay ninguna pista.		Es gibt noch keinen Hinweis.
+la coartada	Su coartada es falsa.		Ihr Alibi ist falsch.
+el dinero del rescate	La familia pagó el dinero del rescate.		Die Familie hat das Lösegeld bezahlt.
+el taladro	El taladro hace mucho ruido.		Die Bohrmaschine ist sehr laut.
+el gancho	Se cayó el gancho.		Der Haken ist abgefallen.
+la manguera	Hay un agujero en la manguera.		Im Schlauch ist ein Loch.
+la chimenea	Hay que limpiar la chimenea.		Wir müssen den Schornstein reinigen.
+la escalera mecánica	Tome la escalera mecánica.		Nehmen Sie die Rolltreppe.
+el crucigrama	Este crucigrama es difícil.		Dieses Kreuzworträtsel ist schwer.
+el monopatín	Quiero un monopatín nuevo.		Ich möchte ein neues Skateboard.
+la canica	La canica azul es mía.		Die blaue Murmel gehört mir.
+el ensayo	El último ensayo salió bien.		Die letzte Probe lief gut.
+la pradera	La pradera está llena de flores.		Die Wiese ist voller Blumen.
+el pantano	No cruce el pantano.		Gehen Sie nicht durch den Sumpf.
+el cañón	Un río pasa por el cañón.		Ein Fluss fließt durch die Schlucht.
+la lava	Sale lava del volcán.		Aus dem Vulkan kommt Lava.
+la escarcha	La escarcha se ha derretido.		Der Reif ist geschmolzen.
+el oasis	Este parque es un oasis en la ciudad.		Dieser Park ist eine Oase in der Stadt.
+la jerga	No entiendo la jerga de los jóvenes.		Ich verstehe den Slang der Jugend nicht.
+la ciudadanía	Ella tiene doble ciudadanía.		Sie hat die doppelte Staatsbürgerschaft.
+el hablante nativo	Quiero hablar como un hablante nativo.		Ich möchte wie ein Muttersprachler sprechen.
+el escultor	¿Conoce a este escultor?		Kennen Sie diesen Bildhauer?
+el minero	El trabajo de minero es peligroso.		Ein Bergarbeiter lebt gefährlich.
+el pastor	El pastor cuenta las ovejas.		Der Hirte zählt die Schafe.
+la monja	Mi tía es monja.		Meine Tante ist Nonne.

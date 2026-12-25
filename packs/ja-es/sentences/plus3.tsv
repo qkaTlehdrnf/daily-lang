@@ -1,0 +1,545 @@
+# B2+ ③ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+la inflación	La inflación es alta este año.		今年はインフレがひどいです。
+la recesión	La recesión duró dos años.		不況が二年続きました。
+la prosperidad	La ciudad disfrutó de prosperidad.		町は繁栄を楽しみました。
+el déficit	Hay que reducir el déficit.		赤字を減らさなければなりません。
+el superávit	¿En qué usamos el superávit?		黒字を何に使いますか。
+la subvención	La subvención se acabó.		補助金が終わりました。
+el monopolio	Un monopolio es malo para los consumidores.		独占は消費者に悪いです。
+la desigualdad	Luchamos contra la desigualdad.		私たちは不平等と戦います。
+la productividad	La productividad baja por la tarde.		午後は生産性が下がります。
+la escasez	La escasez de médicos es un problema.		医者の不足が問題です。
+la estabilidad	Quiero estabilidad.		私は安定が欲しいです。
+la recuperación	Todos esperan la recuperación.		みんな回復を待っています。
+la globalización	La globalización tiene ventajas y desventajas.		グローバル化には長所と短所があります。
+el comercio	Este puerto es famoso por el comercio.		この港は貿易で有名です。
+el arancel	El arancel es del veinte por ciento.		関税は二十パーセントです。
+el salario mínimo	El salario mínimo es demasiado bajo.		賃金が低すぎます。
+la brecha de riqueza	Hay que reducir la brecha de riqueza.		貧富の差を減らすべきです。
+el accionista	Es el mayor accionista.		彼は一番大きな株主です。
+el dividendo	El dividendo de este año es pequeño.		今年の配当は少ないです。
+el bono	Compré un bono del Estado.		国の債券を買いました。
+el activo	La empresa vendió un activo.		会社の資産を売りました。
+la hipoteca	El banco rechazó la hipoteca.		銀行が住宅ローンを断りました。
+la rentabilidad	Una rentabilidad alta es arriesgada.		高い利回りは危険です。
+la burbuja	Quizá sea una burbuja.		これはバブルかもしれません。
+la morosidad	Llamaron por la morosidad.		滞納で電話が来ました。
+el deudor	El banco busca al deudor.		銀行が債務者を探しています。
+la solvencia	El banco comprueba la solvencia.		銀行が信用を調べます。
+los ahorros	Compré un coche con mis ahorros.		貯金で車を買いました。
+el gasto	Anote cada gasto.		支出を書いておいてください。
+la contabilidad	La contabilidad es difícil pero útil.		会計は難しいけれど役に立ちます。
+la auditoría	La auditoría encontró un problema.		監査で問題が見つかりました。
+la evasión fiscal	Lo detuvieron por evasión fiscal.		彼は脱税で捕まりました。
+la devolución de impuestos	¿Cuándo llega la devolución de impuestos?		還付はいつですか。
+la indemnización	La indemnización no ha llegado.		保険金がまだ来ません。
+el fondo	Queda dinero en el fondo.		基金にお金が残っています。
+el veredicto	El veredicto sorprendió a todos.		みんな判決に驚きました。
+el acusado	El acusado entró en la sala.		被告が法廷に入りました。
+el testimonio	El testimonio era falso.		証言はうそでした。
+la apelación	La apelación fue rechazada.		控訴は認められませんでした。
+la demanda judicial	Una demanda judicial cuesta mucho.		訴訟はお金がかかります。
+el jurado	Me eligieron para el jurado.		私は陪審員に選ばれました。
+el fiscal	El fiscal mostró la prueba.		検察官は証拠を見せました。
+la inocencia	Creo en su inocencia.		私は彼の無罪を信じます。
+el castigo	Teme el castigo.		彼は処罰を恐れています。
+la pena de muerte	Está en contra de la pena de muerte.		彼女は死刑に反対です。
+la libertad condicional	Le negaron la libertad condicional.		仮釈放は認められませんでした。
+los derechos humanos	Los derechos humanos son de todos.		人権はみんなのものです。
+la Constitución	La Constitución garantiza la libertad.		憲法が自由を保障します。
+la infracción	La primera infracción es una advertencia.		最初の違反は警告です。
+los derechos de autor	Respete los derechos de autor.		著作権を尊重してください。
+la patente	La empresa solicitó una patente.		会社が特許を申請しました。
+el testamento	El testamento está en el cajón.		遺言書は引き出しにあります。
+la sala del tribunal	Prohibido hacer fotos en la sala del tribunal.		法廷で写真を撮らないでください。
+lícito	La decisión fue lícita.		その決定は合法的でした。
+la obligación	Todo derecho trae una obligación.		権利には義務が伴います。
+la inmunidad	Perdió su inmunidad.		彼は免責の特権を失いました。
+la dictadura	El pueblo luchó contra la dictadura.		人々は独裁と戦いました。
+la república	Una república no tiene rey.		共和国に王はいません。
+el primer ministro	El primer ministro va a París mañana.		首相は明日パリに行きます。
+la oposición	La oposición tiene pocos escaños.		野党は議席が少ないです。
+la política pública	La nueva política pública funciona.		新しい政策は効果があります。
+el proyecto de presupuesto	Discutieron por el proyecto de presupuesto.		予算案をめぐって争いました。
+la corrupción	Un periodista reveló la corrupción.		記者が汚職を暴きました。
+el soborno	Un soborno es ilegal.		賄賂は違法です。
+la opinión pública	El gobierno ignoró la opinión pública.		政府は世論を無視しました。
+la mayoría	La mayoría no siempre tiene razón.		多数がいつも正しいわけではありません。
+la minoría	Solo una minoría estaba en contra.		少数だけが反対しました。
+el movimiento por los derechos civiles	Leí sobre el movimiento por los derechos civiles.		公民権運動について読みました。
+el colegio electoral	El colegio electoral cierra a las seis.		投票所は六時に閉まります。
+la campaña electoral	Una campaña electoral cansa.		選挙運動は疲れます。
+la burocracia	Odio la burocracia.		私は官僚主義が嫌いです。
+la diplomacia	La diplomacia exige paciencia.		外交には忍耐が必要です。
+la alianza	La alianza duró mucho.		同盟は長く続きました。
+la sanción	La sanción golpeó la economía.		制裁が経済に打撃を与えました。
+el alto el fuego	Ambos bandos aceptaron el alto el fuego.		双方が停戦に合意しました。
+la invasión	El mundo condenó la invasión.		世界が侵略を非難しました。
+la colonia	La colonia quería la libertad.		植民地は自由を求めました。
+el prisionero de guerra	Mi abuelo fue prisionero de guerra.		祖父は捕虜でした。
+el espía	Un espía tiene muchos nombres.		スパイには名前がたくさんあります。
+la estrategia	Hay que cambiar de estrategia.		戦略を変えなければなりません。
+la táctica	El entrenador explicó una táctica.		コーチが新しい戦術を説明しました。
+el conflicto fronterizo	El conflicto fronterizo no ha terminado.		国境紛争は終わっていません。
+el arma nuclear	Quiero un mundo sin un arma nuclear.		核兵器のない世界が欲しいです。
+el crimen de guerra	El tribunal investiga un crimen de guerra.		裁判所が戦争犯罪を調べています。
+el campo de refugiados	Trabaja en un campo de refugiados.		彼女は難民キャンプで働いています。
+la neutralidad	La neutralidad es difícil.		中立を守るのは難しいです。
+el bloqueo	Se levantó el bloqueo.		封鎖が解かれました。
+la soberanía	Defenderemos nuestra soberanía.		私たちは主権を守ります。
+la cumbre	La cumbre fue un éxito.		首脳会談は成功しました。
+la discriminación	Sufrió discriminación.		彼女は差別を受けました。
+el estereotipo	Olvide ese estereotipo.		固定観念を捨ててください。
+el racismo	El racismo todavía existe.		人種差別はまだあります。
+la igualdad de género	La igualdad de género aún está lejos.		男女平等はまだ遠いです。
+la diversidad	Me gusta la diversidad de esta ciudad.		この町の多様性が好きです。
+la inmigración	Hablamos de la inmigración.		移民について話し合いました。
+el envejecimiento	El envejecimiento es un gran problema.		高齢化は大きな問題です。
+la tasa de natalidad	¿Cómo subir la tasa de natalidad?		出生率をどう上げますか。
+el bienestar social	El bienestar social necesita más dinero.		福祉にもっとお金が必要です。
+la falta de vivienda	La falta de vivienda puede afectar a cualquiera.		路上生活は誰にでも起こり得ます。
+el acoso	El acoso no es una broma.		いじめは冗談ではありません。
+el aislamiento	El aislamiento es malo para la salud.		孤立は健康にも悪いです。
+la brecha generacional	Hablar reduce la brecha generacional.		会話で世代間ギャップを減らします。
+la clase media	Viene de la clase media.		彼は中流階級の家で育ちました。
+la élite	Solo la élite viene a este club.		エリートだけがこの会に来ます。
+el trato de favor	Recibió un trato de favor.		彼は優遇されました。
+el servicio comunitario	El servicio comunitario me hace sentir bien.		社会奉仕をすると心が温かくなります。
+la tensión	Quiero reducir la tensión.		葛藤をなくしたいです。
+el consenso	Todavía no hay consenso.		まだ共通認識がありません。
+el tabú	Un tabú tras otro desaparece.		タブーが一つずつ消えています。
+la escala de valores	Viajar cambió mi escala de valores.		旅行が私の価値観を変えました。
+la noticia falsa	Una noticia falsa se difunde rápido.		フェイクニュースは早く広まります。
+el corresponsal	El corresponsal informó de la guerra.		特派員が戦争のニュースを伝えました。
+la noticia de última hora	La noticia de última hora me sorprendió.		速報を聞いて驚きました。
+la fuente citada	Aquí falta la fuente citada.		この記事には出典がありません。
+el sesgo	Intento escribir sin sesgo.		偏りなく書こうとしています。
+la propaganda	No creas la propaganda.		プロパガンダを信じないでください。
+el suscriptor	Solo un suscriptor puede leerlo.		購読者だけが読めます。
+el índice de audiencia	El índice de audiencia era muy bajo.		視聴率が低くて終わりました。
+el sondeo	El sondeo se equivocó.		世論調査は間違っていました。
+la cita literal	Puse la cita literal al principio.		引用文で書き始めました。
+el breve resumen	Mándeme el breve resumen.		要旨を送ってください。
+el reportaje	El reportaje llevó dos días.		取材に二日かかりました。
+la invasión de la intimidad	Esa foto fue una invasión de la intimidad.		その写真はプライバシーの侵害でした。
+el rumor	No difundas el rumor.		うわさを広めないでください。
+la difamación	La difamación es un asunto grave.		名誉毀損は深刻な問題です。
+la libertad de expresión	La libertad de expresión tiene límites.		言論の自由にも限界があります。
+la investigación policial	Empezó la investigación policial.		警察が捜査を始めました。
+la detención	Me enteré de su detención.		彼の逮捕のニュースを聞きました。
+el sospechoso principal	Alguien vio al sospechoso principal.		容疑者を見た人がいます。
+el hurto	Hubo un hurto en la tienda.		店で窃盗がありました。
+el atraco	El atraco duró cinco minutos.		強盗は五分で終わりました。
+el carterista	Un carterista me robó la cartera.		すりが財布を盗みました。
+el estafador	Un estafador me engañó.		詐欺師にだまされました。
+el contrabando	La policía frenó el contrabando.		警察が密輸を止めました。
+la droga	Había droga en la bolsa.		かばんから麻薬が出ました。
+el terrorismo	El miedo al terrorismo es grande.		テロへの恐怖が大きいです。
+el secuestro con rehenes	El secuestro con rehenes acabó bien.		人質事件は無事に終わりました。
+la mancha de sangre	La mancha de sangre es una pista.		血痕は重要な手がかりです。
+la escena del crimen	El detective examinó la escena del crimen.		刑事が犯行現場を調べました。
+la confesión	La confesión me sorprendió.		自白を聞いて驚きました。
+el móvil del crimen	El dinero fue el móvil del crimen.		動機はお金でした。
+el cómplice	El cómplice lo contó todo.		共犯者が全部話しました。
+la fuga	Planeó su fuga.		彼は脱出を計画しました。
+la recompensa	La policía ofrece una recompensa.		警察が懸賞金をかけました。
+la hipótesis	Probamos la hipótesis.		仮説を確かめてみました。
+la variable	El tiempo es una variable clave.		天気は大事な変数です。
+la muestra	Tomamos una muestra de agua.		水の標本を集めました。
+la estadística	Enseña estadística.		彼女は統計を教えています。
+la observación	Su observación fue exacta.		彼の観察は正確でした。
+el gran avance	Es un gran avance contra el cáncer.		これはがん治療の突破口です。
+el teórico	Un teórico no hace experimentos.		理論家は実験をしません。
+el análisis	Hace falta un análisis más profundo.		もっと深い分析が必要です。
+la medición	La medición no es exacta.		測定が正確ではありません。
+el margen de error	Hay que reducir el margen de error.		誤差を小さくしなければなりません。
+el artículo científico	Este artículo científico es difícil.		この論文は難しいです。
+el clon	Un clon humano está prohibido.		人間のクローンは禁止です。
+la demostración	La demostración tiene diez páginas.		証明は十ページです。
+el fenómeno	Estudiamos un fenómeno nuevo.		新しい現象を研究しています。
+el paradigma	El paradigma está cambiando.		パラダイムが変わっています。
+el diagnóstico	El diagnóstico puede ser erróneo.		診断が間違いかもしれません。
+la receta médica	Perdí la receta médica.		処方箋をなくしました。
+la inflamación	Este fármaco reduce la inflamación.		この薬は炎症を抑えます。
+la infección	La herida tiene una infección.		傷から感染しました。
+la epidemia	La epidemia por fin terminó.		伝染病がやっと終わりました。
+las defensas	Los bebés tienen bajas las defensas.		赤ちゃんは免疫が弱いです。
+el tumor	El médico quitó el tumor.		医者が腫瘍を取りました。
+el derrame cerebral	En un derrame cerebral cada minuto cuenta.		脳卒中の時は時間が大切です。
+el infarto	Fumar puede causar un infarto.		たばこは心臓発作の原因になります。
+la fractura	Hay una fractura en la pierna.		足を骨折しています。
+la escayola	Mañana me quitan la escayola.		明日ギプスを外します。
+la radiografía	La radiografía está bien.		レントゲンに問題はありません。
+la transfusión	Una transfusión lo salvó.		輸血が彼を救いました。
+el trasplante	Esperó un año el trasplante.		移植を一年待ちました。
+la rehabilitación	Hago rehabilitación todos los días.		毎日リハビリをしています。
+crónico	Esta enfermedad es crónica.		この病気は慢性です。
+mortal	Un error puede ser mortal.		ミスが致命的になることもあります。
+el historial médico	El historial médico es secreto.		カルテは秘密です。
+el intestino	El intestino es muy largo.		腸はとても長いです。
+la arteria	Una arteria lleva la sangre del corazón.		動脈は心臓から血を運びます。
+la vena	La vena parece azul.		静脈が青く見えます。
+la hormona	Falta una hormona.		ホルモンが足りません。
+la articulación	Nadar cuida cada articulación.		水泳は関節にいいです。
+el tendón	Un tendón une el músculo al hueso.		腱は筋肉と骨をつなぎます。
+la pelvis	Me duele la pelvis.		骨盤が痛いです。
+el muslo	La bici fortalece el muslo.		自転車は太ももを鍛えます。
+la pantorrilla	Me masajeé la pantorrilla.		ふくらはぎをマッサージしました。
+las nalgas	Le limpié las nalgas al bebé.		赤ちゃんのお尻を拭きました。
+el ombligo	Tengo un lunar sobre el ombligo.		へその上にほくろがあります。
+la encía	Tengo la encía hinchada.		歯ぐきがはれました。
+la mandíbula	El cocodrilo tiene una mandíbula fuerte.		ワニの顎は強いです。
+el párpado	Me tiembla el párpado.		まぶたがぴくぴくします。
+la pupila	La pupila del gato es fina.		猫の瞳は細いです。
+el puente de la nariz	Tiene alto el puente de la nariz.		彼は鼻筋が高いです。
+el grano	No se toque el grano.		にきびをつぶさないでください。
+el carraspeo	Un carraspeo rompió el silencio.		咳払いが沈黙を破りました。
+el inconsciente	El inconsciente es poderoso.		無意識の力は大きいです。
+el trauma	Superó su trauma.		彼はトラウマを乗り越えました。
+la obsesión	La obsesión no me deja dormir.		強迫観念で眠れません。
+la fobia	Una fobia se puede curar.		恐怖症は治せます。
+la autoestima	Tiene baja autoestima.		彼は自尊心が低いです。
+la identidad	Los jóvenes buscan su identidad.		十代はアイデンティティを探します。
+la inteligencia	Los delfines tienen mucha inteligencia.		イルカは知能が高いです。
+la creatividad	El aburrimiento alimenta la creatividad.		退屈は創造性を育てます。
+la intuición	Mi intuición era correcta.		私の直感は正しかったです。
+la concentración	El ajedrez exige concentración.		チェスには集中力が必要です。
+la percepción	La percepción del tiempo varía.		時間の知覚は人によって違います。
+la alucinación	¿Fue una alucinación?		あれは幻覚でしたか。
+la psicoterapia	Hago psicoterapia.		心理療法を受けています。
+el ego	Olvide su ego.		自我を捨ててください。
+la manía	Todos tienen alguna manía.		誰にでも癖があります。
+el adicto	Un adicto necesita ayuda.		依存症の人には助けが必要です。
+los celos	Ella escondió los celos.		彼女は嫉妬を隠しました。
+la ira	La ira no es la solución.		怒りは答えではありません。
+el éxtasis	Cerró los ojos en éxtasis.		彼は恍惚として目を閉じました。
+la culpa	No sientas culpa.		罪悪感を持つ必要はありません。
+el rencor	No tengo rencor.		私に恨みはありません。
+la ternura	Un poco de ternura ayuda mucho.		小さな優しさが力になります。
+el cariño	Le tengo cariño a mi gato.		猫に愛情があります。
+la añoranza	Las fotos viejas me dan añoranza.		古い写真に郷愁を感じました。
+la melancolía	Hay melancolía en ese poema.		その詩には憂鬱があります。
+la irritación	No pude ocultar mi irritación.		いらだちを隠せませんでした。
+la decepción	Ella ocultó su decepción.		彼女は失望を隠しました。
+la satisfacción	Sonrió con satisfacción.		彼は満足感で笑いました。
+el complejo de inferioridad	Olvida tu complejo de inferioridad.		劣等感を捨てたほうがいいです。
+la empatía	Sentí empatía por él.		彼の話に共感しました。
+el suspense	Hubo suspense hasta el final.		最後まで緊張感がありました。
+extravertido	Mi hermano es extravertido.		兄は外向的です。
+la humildad	No pierda la humildad.		成功しても謙虚でいてください。
+sincero	Gracias por ser sincero.		誠実に話してくれてありがとう。
+tolerante	Quiero ser tolerante.		寛大な人になりたいです。
+estricto	Las reglas son del tipo estricto.		厳しい規則があります。
+testarudo	Mi hijo es testarudo.		私の息子は頑固です。
+impulsivo	Fue un gasto impulsivo.		衝動的な買い物でした。
+sensato	Es un hombre sensato al hablar.		彼は慎重に話します。
+cínico	No seas tan cínico.		そんなに皮肉っぽいことを言わないで。
+la vanidad	Compró el coche por vanidad.		虚栄心で高い車を買いました。
+el egoísmo	Su egoísmo me cansa.		彼の利己心に疲れました。
+cándido	Eres demasiado cándido.		あなたは無邪気すぎます。
+descarado	No seas descarado.		生意気なことを言わないでください。
+versátil	Necesitamos a alguien versátil.		多才な人が必要です。
+la perseverancia	Su perseverancia me emocionó.		彼の根気に感動しました。
+el sentido de la responsabilidad	Un perro enseña el sentido de la responsabilidad.		犬を飼うと責任感が育ちます。
+el sentido del humor	No pierda el sentido del humor.		ユーモアのセンスをなくさないでください。
+el capricho	Vine por capricho.		気まぐれでここに来ました。
+refutar	Quiero refutar esa idea.		その意見に反論するつもりです。
+insinuar	Pareció insinuar su salida.		彼は辞めるとほのめかすつもりです。
+recalcar	Hay que recalcar la seguridad.		安全を強調することが大切です。
+retratar	La novela quiere retratar la guerra.		戦争を描写する小説です。
+la fuerza de convicción	Al anuncio le falta fuerza de convicción.		この広告は説得力が足りません。
+la objeción	Mi objeción es sencilla.		私の異論は簡単です。
+la contradicción	La vida es pura contradicción.		人生は矛盾だらけです。
+la controversia	La controversia no ha terminado.		論争はまだ続いています。
+el sarcasmo	Él no entiende el sarcasmo.		彼は皮肉が分かりません。
+la ironía	El texto está lleno de ironía.		その文章はアイロニーに満ちています。
+la exageración	Hable sin exageración.		誇張しないで話してください。
+callarse	A veces es mejor callarse.		時には沈黙する方がいいです。
+el susurro	Su voz era un susurro.		彼女の声はささやきのようでした。
+el juramento	No rompas tu juramento.		誓いを破ってはいけません。
+el llamamiento	Fue un llamamiento a la paz.		平和への訴えでした。
+la excusa	No tengo una buena excusa.		いい言い訳がありません。
+la charla	No se me da bien la charla.		私は雑談が苦手です。
+la riña	La riña acabó pronto.		口論はすぐ終わりました。
+el comentario público	El comentario público del ministro molestó.		大臣の発言にみんな怒りました。
+el apodo	¿De dónde viene tu apodo?		そのあだ名はどこから来ましたか。
+el razonamiento	Hay un error en el razonamiento.		推論に間違いがあります。
+la premisa	La confianza es la premisa.		信頼が前提です。
+la perspectiva	Viajar amplía la perspectiva.		旅は視点を広げます。
+la perspicacia	Este libro muestra gran perspicacia.		この本は深い洞察力をくれます。
+la suposición	Era una suposición falsa.		間違った仮定でした。
+el dilema	Es un dilema moral.		これは道徳的なジレンマです。
+la vacilación	Vi su vacilación.		彼女のためらいが見えました。
+la convicción	Me falta convicción.		まだ確信がありません。
+la sospecha	Negó toda sospecha.		彼は疑惑を否定しました。
+la cultura general	Leer mejora la cultura general.		読書で見識を広げます。
+la equivocación	Eso es una equivocación.		それは錯覚です。
+el sentido común	Le falta sentido común.		常識のない人ですね。
+el punto de referencia	Este coche es el punto de referencia.		この車が新しい基準です。
+la esencia	Es la esencia del arte.		これが芸術の本質です。
+el orden de prioridad	Cambió el orden de prioridad.		優先順位が変わりました。
+la moraleja	La moraleja es sencilla.		物語の教訓は簡単です。
+el potencial	Veo el potencial de este mercado.		この市場の潜在能力を見ました。
+subjetivo	Mi punto de vista es subjetivo.		私の意見は主観的です。
+abstracto	Me gusta el arte abstracto.		私は抽象的な絵が好きです。
+concreto	El plan debe ser concreto.		計画は具体的であるべきです。
+el vuelco	Fue un vuelco en las ideas.		考え方の転換でした。
+la influencia	La influencia de los amigos es fuerte.		友達の影響力は強いです。
+el progreso técnico	El progreso técnico tiene un precio.		進歩には代償があります。
+la decadencia	Esta industria está en decadencia.		この産業は衰退しています。
+la expansión	La expansión del espacio continúa.		宇宙の拡張は続いています。
+la disminución	La disminución de las ventas es clara.		売り上げの減少がはっきりしています。
+el aumento repentino	El aumento repentino de la demanda nos sorprendió.		需要の急増に驚きました。
+la adaptación	La adaptación de los animales asombra.		動物の適応は驚きです。
+el sustituto	La amistad no tiene sustituto.		友情に代用品はありません。
+la intervención	Una intervención rápida lo salvó.		早い介入が彼を救いました。
+el derrumbe	Evitamos el derrumbe.		崩壊を防ぎました。
+la modernización	La modernización cuesta dinero.		近代化にはお金がかかります。
+el catalizador	Un catalizador acelera la reacción.		触媒は反応を速めます。
+la reacción en cadena	Hay que parar la reacción en cadena.		連鎖反応を止めなければなりません。
+el protagonista	Odio al protagonista.		私は主人公が嫌いです。
+la biografía	La biografía tiene 700 páginas.		この伝記は七百ページです。
+el manuscrito	El manuscrito es para mañana.		原稿は明日までです。
+el prólogo	Un amigo escribió el prólogo.		序文は友達が書きました。
+el estilo literario	Me gusta este estilo literario.		私はこの文体が好きです。
+el mito	Eso es solo un mito.		それはただの神話です。
+el guion	El guion es flojo.		脚本が弱いです。
+la rima	En el rap importa la rima.		ラップは韻が大切です。
+la narrativa	La narrativa es demasiado lenta.		物語性はあるけれど遅すぎます。
+el boceto	Este boceto es caro.		このスケッチは高いです。
+el lienzo	Compré un lienzo grande.		大きいキャンバスを買いました。
+la columna	Se escondió tras una columna.		柱の後ろに隠れました。
+la cúpula	Subimos a la cúpula.		ドームの上に登りました。
+el arco	Este arco tiene mil años.		このアーチは千年前のものです。
+el mosaico	Encontraron un mosaico romano.		ローマのモザイクが見つかりました。
+la simetría	Hay simetría en la naturaleza.		自然にも対称があります。
+la profundidad visual	Las sombras dan profundidad visual.		影は遠近法を強めます。
+el marco de fotos	Compré un marco de fotos de madera.		木の額縁を買いました。
+la sinfonía	Escribió una sinfonía.		彼は交響曲を書きました。
+el director de orquesta	El director de orquesta es joven.		指揮者は若いです。
+el compás	Perdí el compás.		拍子を外しました。
+la partitura	Toca sin partitura.		楽譜なしで弾きます。
+el violonchelo	Ella toca el violonchelo.		彼女はチェロを弾きます。
+la trompeta	La trompeta suena fuerte.		トランペットは音が大きいです。
+el disco de vinilo	Este disco de vinilo es raro.		このレコードは珍しいです。
+el estribillo	¡Todos a cantar el estribillo!		みんなでサビを歌いましょう。
+el espectador	Solo había un espectador.		観客は一人だけでした。
+el ensayo general	Llegué tarde al ensayo general.		リハーサルに遅れました。
+el papel secundario	Prefiero el papel secundario.		私は脇役の方が好きです。
+la caracterización	La caracterización parece real.		メイクが本物みたいです。
+los efectos especiales	Gastaron mucho en los efectos especiales.		特殊効果にお金をかけました。
+el tráiler	¿Viste el nuevo tráiler?		新しい予告編を見ましたか。
+la secuela	La secuela era mala.		続編はいまいちでした。
+el humorista	Quiere ser humorista.		彼はお笑い芸人になりたいです。
+el rodaje	El rodaje empieza mañana.		撮影は明日始まります。
+el monasterio	El monasterio hace queso.		修道院でチーズを作ります。
+la peregrinación	Hizo solo la peregrinación.		彼は一人で巡礼に出ました。
+el ritual	El ritual empieza de noche.		儀式は夜に始まります。
+la virtud	La honestidad es una virtud rara.		正直は珍しい美徳です。
+la ética	Enseño ética en la universidad.		大学で倫理を教えています。
+el bien y el mal	Siempre luchan el bien y el mal.		善悪はいつも戦っています。
+el ateo	Hasta un ateo celebra la Navidad.		無神論者もクリスマスを祝います。
+la bendición	Recibimos la bendición de los padres.		両親の祝福を受けました。
+la maldición	La princesa rompió la maldición.		姫が呪いを解きました。
+el emperador	El último emperador tenía tres años.		最後の皇帝は三歳でした。
+la sublevación	El rey frenó la sublevación.		王は反乱を抑えました。
+la dinastía	Empezó una nueva dinastía.		新しい王朝が始まりました。
+la excavación	En la excavación hallaron oro.		発掘で金が出ました。
+la reliquia	No toque la reliquia.		遺物に触らないでください。
+la fortaleza	El enemigo rodeó la fortaleza.		敵が要塞を囲みました。
+la Edad Media	La vida en la Edad Media era dura.		中世の生活は大変でした。
+la Edad de Piedra	En la Edad de Piedra vivían en cuevas.		石器時代の人は洞窟にいました。
+la península	Recorrimos la península.		半島を回りました。
+la bahía	El agua de la bahía está tranquila.		湾の水は静かです。
+la meseta	En la meseta viven ovejas.		羊が高原にいます。
+la llanura	En la llanura crece trigo.		平野で小麦が育ちます。
+la cordillera	Volamos sobre la cordillera.		山脈の上を飛びました。
+el afluente	El afluente se secó.		支流が干上がりました。
+el delta	El río termina en un delta.		川は三角州で終わります。
+el estrato	Hay huesos en el estrato.		地層に骨があります。
+el fósil	Este fósil es un pez.		この化石は魚です。
+el mineral	Buscan un mineral raro.		珍しい鉱物を探しています。
+la arcilla	La arcilla aún está blanda.		粘土はまだ柔らかいです。
+el suelo fértil	El suelo fértil está demasiado seco.		土壌が乾きすぎています。
+la erosión	La erosión formó el acantilado.		浸食で崖ができました。
+la Antártida	No hay ciudades en la Antártida.		南極に町はありません。
+el tsunami	El tsunami golpeó el pueblo.		津波が村を襲いました。
+el tifón	El tifón paró los vuelos.		台風で飛行機が止まりました。
+el tornado	Vimos un tornado a lo lejos.		遠くに竜巻が見えました。
+el deslizamiento de tierra	La lluvia causó un deslizamiento de tierra.		大雨で土砂崩れが起きました。
+la órbita	La órbita de la Tierra no es un círculo.		地球の軌道は丸くありません。
+el sistema solar	El sistema solar es inmenso.		太陽系はとても大きいです。
+el eclipse solar	No mire el eclipse solar.		日食を直接見ないでください。
+el meteorito	Esta piedra es un meteorito.		この石は隕石です。
+la constelación	En invierno se ve esta constelación.		冬にこの星座が見えます。
+Marte	Un robot explora Marte.		ロボットが火星を調べています。
+la luna llena	Con luna llena duermo mal.		満月の夜は眠れません。
+la velocidad	Miden la velocidad del coche.		車の速度を測ります。
+la fricción	En el hielo hay poca fricción.		氷の上は摩擦が少ないです。
+la longitud de onda	El color depende de la longitud de onda.		色は波長で決まります。
+la partícula	Hallaron una nueva partícula.		科学者が新しい粒子を見つけました。
+la molécula	Esta molécula tiene tres átomos.		この分子には原子が三つあります。
+el electrón	El átomo perdió un electrón.		原子が電子を一つ失いました。
+la radiación	El sol emite radiación.		太陽は放射線を出します。
+la teoría de la relatividad	Einstein creó la teoría de la relatividad.		アインシュタインが相対性理論を作りました。
+la nave espacial	La nave espacial es pequeña.		宇宙船の中は狭いです。
+la unidad de medida	Olvidaste la unidad de medida.		単位を忘れました。
+el organismo	Todo organismo necesita energía.		どんな有機体にもエネルギーが必要です。
+la mutación	El virus tiene una nueva mutación.		ウイルスに突然変異が起きました。
+el cromosoma	Un cromosoma lleva genes.		染色体に遺伝子があります。
+la fotosíntesis	La fotosíntesis ocurre en las hojas.		葉で光合成が行われます。
+la cadena alimentaria	El plástico entró en la cadena alimentaria.		プラスチックが食物連鎖に入りました。
+el mamífero	Un mamífero da leche a sus crías.		哺乳類は子に乳を飲ませます。
+el reptil	Tiene un reptil en casa.		彼は爬虫類を飼っています。
+el dinosaurio	Este dinosaurio comía plantas.		この恐竜は草を食べました。
+el depredador	El depredador caza de noche.		捕食者は夜に狩りをします。
+la presa	El ratón es una presa fácil.		ネズミは簡単な獲物です。
+el hábitat	Hay que proteger este hábitat.		この生息地を守りましょう。
+la especie amenazada	Protegemos a la especie amenazada.		絶滅危惧種を守ります。
+la hibernación	La hibernación acaba en primavera.		春に冬眠が終わります。
+el hongo	Al hongo le gusta la humedad.		菌類は湿った所が好きです。
+la reproducción	El libro trata de la reproducción de las plantas.		この本は植物の繁殖についてです。
+la disolución	Remueva la disolución despacio.		溶液をゆっくり混ぜてください。
+la aleación	Esta aleación es muy ligera.		この合金はとても軽いです。
+el aluminio	El aluminio se recicla.		アルミニウムは再利用できます。
+el plomo	La bolsa pesa como el plomo.		このかばんは鉛のように重いです。
+el mármol	El mármol está frío.		大理石の床は冷たいです。
+el hormigón	El hormigón aún no está seco.		コンクリートはまだ乾いていません。
+la cera	Cuidado con la cera caliente.		熱いろうに気をつけてください。
+el vapor	Los trenes antiguos iban a vapor.		昔の汽車は蒸気で動きました。
+el punto de ebullición	En la montaña baja el punto de ebullición.		山の上では沸点が低いです。
+el tubo de ensayo	Eche agua en el tubo de ensayo.		試験管に水を入れてください。
+el nitrógeno	El nitrógeno líquido es muy frío.		液体窒素はとても冷たいです。
+el componente	Este componente es dañino.		この成分は有害です。
+la corrosión	La pintura evita la corrosión.		ペンキは腐食を防ぎます。
+la fibra	La verdura tiene mucha fibra.		野菜には繊維が多いです。
+el revestimiento	El revestimiento es fino.		この鍋のめっきは薄いです。
+el cristal de roca	Vimos cristal de roca en la cueva.		洞窟で大きな水晶を見ました。
+el oso panda	El oso panda duerme.		パンダが寝ています。
+la nutria	Una nutria juega en el río.		カワウソが川で遊びます。
+el mapache	Anoche vino un mapache.		昨夜タヌキが来ました。
+el koala	Un koala se agarra al árbol.		コアラが木につかまっています。
+el guepardo	Un guepardo persigue un ciervo.		チーターが鹿を追います。
+la foca	La foca juega con una pelota.		アザラシがボールで遊びます。
+el lagarto	El lagarto perdió la cola.		トカゲがしっぽをなくしました。
+el caracol	Eres lento como un caracol.		カタツムリのように遅いです。
+la lombriz	El pájaro comió una lombriz.		鳥がミミズを食べました。
+la oruga	La oruga se convierte en mariposa.		毛虫は蝶になります。
+la libélula	Atrapé una libélula.		トンボを捕まえました。
+la cucaracha	Odio a esa cucaracha.		ゴキブリが一番嫌いです。
+la medusa	Esta medusa brilla.		このクラゲは光ります。
+la langosta	La langosta es cara.		ロブスターは高いです。
+el pavo real	En el parque vive un pavo real.		公園にクジャクがいます。
+el pájaro carpintero	¿Oyes al pájaro carpintero?		キツツキの音が聞こえますか。
+la cigüeña	La cigüeña tiene patas largas.		コウノトリは足が長いです。
+el jabalí	Vimos un jabalí en el bosque.		森でイノシシに会いました。
+el chimpancé	El chimpancé nos sonrió.		チンパンジーが笑いました。
+la bestia	La bestia nos despertó.		獣の声で目が覚めました。
+el pico	El ave muerde con el pico.		鳥がくちばしでかみます。
+el pelaje	El zorro tiene el pelaje grueso en invierno.		狐の毛皮は冬に厚くなります。
+la jaula	El león está en la jaula.		ライオンはおりの中にいます。
+el rebaño	Los elefantes viven en rebaño.		ゾウは群れで暮らします。
+el roble	Descansamos bajo un roble.		樫の木の下で休みました。
+el sauce	El sauce se mueve con el viento.		風で柳が揺れます。
+el arce	Plantamos un arce.		庭にもみじを植えました。
+la flor de cerezo	Es una flor de cerezo.		これは桜です。
+la palmera	Nos sentamos bajo una palmera.		ヤシの木の下に座りました。
+el tronco	Se apoyó en el tronco.		彼は幹に寄りかかりました。
+la corteza	Hay insectos bajo la corteza.		虫が樹皮の下にいます。
+el pétalo	Cada pétalo es blanco.		花びらはどれも白いです。
+el polen	Las abejas llevan polen.		蜂が花粉を運びます。
+el brote	Riegue el brote.		芽に水をあげてください。
+el arbusto	Algo se movió en el arbusto.		茂みで音がしました。
+la mala hierba	Quita la mala hierba.		雑草を抜いてください。
+el musgo	El musgo es suave.		苔は柔らかいです。
+la orquídea	Le regalé una orquídea blanca.		白い蘭を贈りました。
+el lirio	Un lirio, por favor.		百合を一本ください。
+la lavanda	Me gusta el olor a lavanda.		ラベンダーはいい香りです。
+la menta	La menta crece rápido.		ミントは早く育ちます。
+la albahaca	Necesito albahaca fresca.		新鮮なバジルが必要です。
+el perejil	Añada perejil a la sopa.		スープにパセリをかけます。
+la canela	Me gusta el olor a canela.		シナモンの香りが好きです。
+la vainilla	La vainilla natural es cara.		バニラは高い材料です。
+la mostaza	Esta mostaza es muy picante.		このマスタードは辛いです。
+la mayonesa	Patatas fritas con mayonesa.		ポテトにマヨネーズをつけます。
+el kétchup	¿Tiene kétchup?		ケチャップはありますか。
+el aceite de oliva	Este aceite de oliva es de Italia.		このオリーブオイルはイタリアのです。
+la especia	Compré una especia nueva.		市場で香辛料を買いました。
+la levadura	La levadura está vieja.		酵母が古いです。
+la masa	La masa está muy pegajosa.		生地がべたべたします。
+el sésamo	Soy alérgico al sésamo.		ゴマのアレルギーがあります。
+la almendra	Hay una almendra en el pastel.		ケーキにアーモンドがのっています。
+la aceituna	Hay una aceituna en mi ensalada.		サラダにオリーブが入っています。
+el aguacate	Como pan con aguacate.		パンにアボカドをのせます。
+el kiwi	Corta el kiwi por la mitad.		キウイを半分に切ってください。
+el arándano	Este arándano está ácido.		このブルーベリーは酸っぱいです。
+el melón	Partí el melón en dos.		メロンを半分に切りました。
+el higo	Comí un higo seco.		干したイチジクを食べました。
+la lechuga	La lechuga va bien con la carne.		レタスは肉によく合います。
+el brócoli	Cueza el brócoli tres minutos.		ブロッコリーを三分ゆでます。
+la coliflor	La coliflor es blanca.		カリフラワーは白いです。
+el rábano	Este rábano pica.		この大根は辛いです。
+la batata	La batata es naranja por dentro.		サツマイモの中はオレンジ色です。
+la lenteja	La lenteja tiene mucha proteína.		レンズ豆はたんぱく質が多いです。
+la avena	La avena es barata y sana.		オートミールは安くて健康的です。
+el tofu	He frito el tofu.		豆腐を焼きました。
+cocer al vapor	Hay que cocer al vapor diez minutos.		十分蒸す必要があります。
+picar	Lloro al picar la cebolla.		玉ねぎをみじん切りにすると涙が出ます。
+marinar	Me gusta marinar con salsa de soja.		醤油に漬けるのが好きです。
+remover	Hay que remover con una cuchara.		スプーンでかき混ぜるといいです。
+guisar	Hay que guisar a fuego lento.		弱い火で煮込むのがコツです。
+pelar	No hace falta pelar la manzana.		りんごの皮をむく必要はありません。
+rallar	Tengo que rallar una zanahoria.		にんじんをすりおろすところです。
+el ahumado	El ahumado lleva horas.		燻製は何時間もかかります。
+la guarnición	¿Qué guarnición desea?		付け合わせは何にしますか。
+la pizca	Falta una pizca de azúcar.		砂糖もひとつまみ入れます。
+el baloncesto	En el baloncesto los jugadores son altos.		バスケットボールの選手は背が高いです。
+la gimnasia	Mi hija hace gimnasia.		娘が体操を習っています。
+la esgrima	La esgrima es un deporte rápido.		フェンシングは速いスポーツです。
+el tiro con arco	El tiro con arco exige concentración.		アーチェリーは集中が必要です。
+el tenis de mesa	Se le da bien el tenis de mesa.		彼は卓球が上手です。
+el bádminton	El bádminton cansa mucho.		バドミントンは疲れます。
+el surf	Esta playa es ideal para el surf.		この海はサーフィンにいいです。
+el buceo	El buceo solo es peligroso.		一人でダイビングは危ないです。
+la escalada	Los fines de semana hago escalada.		週末にロッククライミングをします。
+la equitación	Tomo clases de equitación.		乗馬の教室に申し込みました。
+el yudo	Mi hijo hace yudo.		息子が柔道をしています。
+el taekwondo	De niño aprendí taekwondo.		子どもの時テコンドーを習いました。
+la final	Perdimos la final.		決勝戦で負けました。
+el empate	Un empate nos basta.		引き分けで十分です。
+la prórroga	La prórroga dura 30 minutos.		延長戦は三十分です。
+la falta	El árbitro no vio la falta.		審判は反則を見ませんでした。
+el portero	El nuevo portero es joven.		新しいゴールキーパーは若いです。
+el adversario	Respeta al adversario.		相手チームを尊重しましょう。
+el hincha	Cada hincha cantó.		ファンはみんな歌いました。
+el calentamiento	El calentamiento dura diez minutos.		ストレッチは十分でいいです。
+la resistencia física	Correr mejora la resistencia física.		走ると体力がつきます。
+el juego de mesa	Este juego de mesa es para cuatro.		このボードゲームは四人用です。
+la baraja	La baraja tiene 52 cartas.		トランプは五十二枚です。
+el escondite	Los niños juegan al escondite.		子どもがかくれんぼをします。
+la broma pesada	¿Quién hizo esta broma pesada?		誰がいたずらをしましたか。
+el chiste	Su chiste no tiene gracia.		彼の冗談は面白くありません。
+la apuesta	Perdí la apuesta.		賭けに負けました。
+los juegos de azar	Perdió su casa en los juegos de azar.		ギャンブルで家を失いました。
+la lotería	Juega a la lotería cada semana.		彼は毎週宝くじを買います。
+la costura de punto	La costura de punto me relaja.		編み物は落ち着きます。
+la jardinería	La jardinería es buen ejercicio.		園芸はいい運動です。
+la colección	Esta es mi colección.		これは私のコレクションです。
+el ocio	El ocio es bueno para la salud.		余暇は健康にいいです。
+los malabares	Los malabares requieren práctica.		ジャグリングには練習が必要です。
+el salón recreativo	El salón recreativo cerró.		ゲームセンターが閉まりました。
+el destornillador	Este destornillador es muy grande.		このドライバーは大きすぎます。
+la llave inglesa	¿Dónde está la llave inglesa?		レンチはどこですか。
+los alicates	Necesito los alicates.		ペンチが必要です。
+el perno	El perno está flojo.		ボルトが緩んでいます。
+la caja de herramientas	Traigo la caja de herramientas.		工具箱を持ってきます。
+el papel de lija	No queda papel de lija.		紙やすりがなくなりました。
+la tubería	La tubería se congeló.		配管が凍りました。
+el fusible	Hay que cambiar el fusible.		ヒューズを替えます。
+el papel pintado	El papel pintado se despega.		壁紙がはがれています。
+el azulejo	Me quedo con el azulejo azul.		青いタイルにします。
+la calefacción	La calefacción no funciona.		暖房が壊れました。
+el aire acondicionado	Apague el aire acondicionado.		エアコンを消してください。
+el ojo de la cerradura	Miró por el ojo de la cerradura.		子どもが鍵穴から見ました。
+el candado	El candado está oxidado.		錠がさびました。
+el plano de la casa	Hay un error en el plano de la casa.		図面に間違いがあります。

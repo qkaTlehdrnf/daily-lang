@@ -1,0 +1,343 @@
+# A2 · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+Monday	Monday is a busy day.		星期一是忙碌的一天。
+Tuesday	See you on Tuesday.		星期二见。
+Wednesday	Today is Wednesday.		今天是星期三。
+Thursday	Thursday is my favorite day.		星期四是我最喜欢的一天。
+Friday	I am happy on Friday.		我星期五很开心。
+Saturday	Are you free on Saturday?		你星期六有空吗？
+Sunday	The bank is closed on Sunday.		银行星期天不开门。
+birthday	Happy birthday to you!		祝你生日快乐！
+date	We have a date tonight.		我们今晚有约会。
+holiday	We go to the beach on holiday.		我们放假去海边。
+January	The new year starts in January.		新年从一月开始。
+February	My sister was born in February.		我妹妹是二月出生的。
+March	It gets warm in March.		三月天气变暖。
+April	I visit Japan in April.		我四月去日本。
+May	May is a good month for travel.		五月是适合旅行的月份。
+June	The wedding is in June.		婚礼在六月。
+July	We go to the sea in July.		我们七月去海边。
+August	August is the hottest month.		八月是最热的月份。
+September	School starts again in September.		学校九月又开学了。
+October	We moved here in October.		我们十月搬到了这里。
+November	My exam is in November.		我的考试在十一月。
+December	Christmas is in December.		圣诞节在十二月。
+color	This color is pretty.		这个颜色很漂亮。
+red	The apple is red.		苹果是红色的。
+blue	I like blue shirts.		我喜欢蓝色的衬衫。
+yellow	She wears a yellow dress.		她穿着黄色的连衣裙。
+green	I drink green tea.		我喝绿茶。
+black	He likes black coffee.		他喜欢黑咖啡。
+white	I need a white shirt.		我需要一件白衬衫。
+brown	She has brown eyes.		她有一双棕色的眼睛。
+pink	My daughter loves pink.		我女儿很喜欢粉红色。
+gray	He wears a gray coat.		他穿着灰色的大衣。
+clothes	Her clothes are beautiful.		她的衣服很漂亮。
+shirt	He wears a white shirt.		他穿着白衬衫。
+pants	I bought black pants.		我买了黑裤子。
+dress	That dress is expensive.		那条连衣裙很贵。
+skirt	I like this blue skirt.		我喜欢这条蓝裙子。
+shoes	My shoes are new.		我的鞋是新的。
+hat	This hat is cute.		这顶帽子很可爱。
+coat	My coat is in the car.		我的大衣在车里。
+jacket	This jacket is warm.		这件夹克很暖和。
+socks	These socks are too small.		这双袜子太小了。
+room	This hotel room is clean.		这个酒店房间很干净。
+kitchen	The kitchen is big.		厨房很大。
+bathroom	The bathroom is upstairs.		洗手间在楼上。
+bedroom	My bedroom is quiet.		我的卧室很安静。
+door	Someone is at the door.		门口有人。
+window	The window is dirty.		窗户很脏。
+table	We eat at this table.		我们在这张桌子上吃饭。
+chair	The chair is broken.		椅子坏了。
+bed	This bed is soft.		这张床很软。
+sofa	We bought a new sofa.		我们买了新沙发。
+banana	Monkeys like bananas.		猴子喜欢香蕉。
+orange	This orange is sweet.		这个橙子很甜。
+grape	I like grape juice.		我喜欢葡萄汁。
+strawberry	Strawberries are red.		草莓是红色的。
+watermelon	This watermelon is big.		这个西瓜很大。
+tomato	Tomatoes are good for you.		西红柿对身体好。
+potato	Cut the potato, please.		请把土豆切一下。
+carrot	My son does not like carrots.		我儿子不喜欢胡萝卜。
+onion	Onions make me cry.		洋葱让我流泪。
+vegetable	I buy vegetables at the market.		我在市场买蔬菜。
+breakfast	Breakfast is ready.		早餐准备好了。
+lunch	What did you eat for lunch?		你午饭吃了什么？
+dinner	My father cooks dinner.		我爸爸做晚饭。
+egg	This egg is fresh.		这个鸡蛋很新鲜。
+milk	I put milk in my coffee.		我在咖啡里加牛奶。
+cheese	This cheese is from France.		这个奶酪是法国的。
+salt	Too much salt is bad.		盐太多不好。
+sugar	Do you take sugar in your tea?		你的茶要加糖吗？
+soup	I made chicken soup.		我做了鸡汤。
+cake	This cake is too sweet.		这个蛋糕太甜了。
+delicious	Thank you for the delicious dinner.		谢谢你美味的晚餐。
+sweet	I do not like sweet drinks.		我不喜欢甜的饮料。
+salty	I like salty snacks.		我喜欢咸味的零食。
+spicy	Is this spicy?		这个辣吗？
+cook	Can you cook rice?		你会煮饭吗？
+hungry	Are you hungry?		你饿不饿？
+thirsty	The dog is thirsty.		狗渴了。
+menu	The menu is in English.		菜单是英文的。
+order	I want to order a pizza.		我想点一个比萨。
+taste	I like the taste of coffee.		我喜欢咖啡的味道。
+dog	The dog is very big.		这只狗很大。
+cat	Do you like cats?		你喜欢猫吗？
+bird	The bird can fly.		鸟会飞。
+horse	I want to ride a horse.		我想骑马。
+cow	There are cows on the farm.		农场里有牛。
+pig	Pigs like mud.		猪喜欢泥。
+chicken	The chicken is in the garden.		鸡在院子里。
+rabbit	My sister has a rabbit.		我妹妹有一只兔子。
+mouse	My computer mouse is broken.		我的电脑鼠标坏了。
+animal	Many animals live in the forest.		森林里住着很多动物。
+tree	Birds live in the tree.		鸟住在树上。
+flower	These flowers smell nice.		这些花很香。
+mountain	The mountain is very high.		这座山很高。
+river	We walk by the river.		我们在河边散步。
+sea	The sea is blue today.		今天大海很蓝。
+lake	We have a picnic by the lake.		我们在湖边野餐。
+sky	The sky is clear today.		今天天空很晴朗。
+star	The star is very bright.		那颗星很亮。
+moon	There is a full moon.		今天是满月。
+beach	The beach is crowded in summer.		夏天海滩很拥挤。
+street	The street is busy.		这条街很热闹。
+road	This road goes to the sea.		这条路通向大海。
+bridge	The bridge is very long.		这座桥很长。
+park	You can park here.		你可以在这里停车。
+building	My office is in this building.		我的办公室在这栋楼里。
+market	The market opens early.		市场很早就开门。
+bank	I need to go to the bank.		我得去银行。
+library	The library is quiet.		图书馆很安静。
+museum	The museum is free on Sunday.		博物馆星期天免费。
+airport	I will pick you up at the airport.		我会去机场接你。
+near	Is there a bank near here?		这附近有银行吗？
+under	I found my phone under the bed.		我在床底下找到了手机。
+on	Put the cup on the table.		把杯子放在桌子上。
+in	I live in Seoul.		我住在首尔。
+next to	Sit next to me.		坐我旁边吧。
+behind	Who is behind you?		谁在你后面？
+in front of	There is a car in front of my house.		我家前面有一辆车。
+between	Sit between us.		坐在我们中间吧。
+inside	Let's go inside.		我们进去吧。
+outside	It is cold outside.		外面很冷。
+job	What is your job?		你的职业是什么？
+nurse	The nurse is very kind.		护士很亲切。
+police officer	My uncle is a police officer.		我叔叔是警察。
+chef	I want to be a chef.		我想当厨师。
+driver	My father is a good driver.		我爸爸车开得很好。
+farmer	My grandfather was a farmer.		我爷爷以前是农民。
+engineer	My brother is an engineer.		我哥哥是工程师。
+lawyer	Her father is a lawyer.		她爸爸是律师。
+artist	The artist paints every day.		那位画家每天画画。
+singer	The singer has a beautiful voice.		这位歌手的声音很美。
+class	There are twenty students in my class.		我们班有二十个学生。
+classroom	Please come to the classroom.		请到教室来。
+homework	Did you finish your homework?		你做完作业了吗？
+test	The test was easy.		考试很简单。
+question	That is a good question.		这是个好问题。
+answer	Please answer the phone.		请接一下电话。
+word	What does this word mean?		这个词语是什么意思？
+sentence	The sentence is too long.		这个句子太长了。
+language	How many languages do you speak?		你会说几种语言？
+university	The university is very big.		这所大学很大。
+open	The shop is open now.		商店现在开着。
+close	The bank closes at four.		银行四点关门。
+sit	Can I sit next to you?		我可以坐你旁边吗？
+stand	We stand in line.		我们排队站着。
+walk	Let's walk together.		我们一起走走吧。
+run	Don't run in the classroom.		不要在教室里跑。
+wait	I am waiting for the bus.		我在等公交车。
+help	Thank you for your help.		感谢你的帮助。
+give	I give my mother flowers.		我送花给妈妈。
+take	I take the bus to work.		我坐公共汽车上班。
+know	Do you know the way?		你认识路吗？
+think	What do you think?		你觉得怎么样？
+understand	Do you understand English?		你懂英语吗？
+remember	Remember to call me.		记得给我打电话。
+forget	I always forget his name.		我总是忘记他的名字。
+learn	Children learn fast.		孩子们学得很快。
+teach	Can you teach me?		你能教我吗？
+ask	Ask the teacher.		问问老师吧。
+tell	Please tell me the truth.		请告诉我真相。
+say	Say it again, please.		请再说一遍。
+start	Let's start the class.		我们开始上课吧。
+finish	Did you finish your dinner?		你吃完晚饭了吗？
+stop	The rain stopped.		雨停止了。
+try	I will try again.		我会再试一次。
+use	I use a computer at work.		我工作时用电脑。
+need	Do you need anything?		你需要什么吗？
+find	Did you find your bag?		你找到包了吗？
+lose	Our team did not lose.		我们队没有输。
+make	Let's make a cake.		我们做蛋糕吧。
+put	I put milk in my tea.		我在茶里加牛奶。
+sad	This movie is very sad.		这部电影很悲伤。
+angry	Don't be angry.		你别生气了。
+afraid	Don't be afraid.		别害怕。
+excited	I am excited about the trip.		我对这次旅行很期待。
+bored	Are you bored?		你觉得无聊吗？
+worried	Don't be worried.		别担心。
+surprised	She looks surprised.		她看起来很惊讶。
+proud	My parents are proud of me.		父母为我感到骄傲。
+lonely	He lives alone, but he is not lonely.		他一个人住，但是并不孤独。
+glad	I'm glad you came.		你来了我很高兴。
+tall	That building is tall.		那栋大楼很高。
+short	The movie was short.		这部电影很短。
+young	He looks young.		他看起来很年轻。
+beautiful	She has a beautiful smile.		她的笑容很美。
+kind	What kind of music do you like?		你喜欢哪种音乐？
+funny	That is a funny story.		那是个好笑的故事。
+smart	Dogs are smart animals.		狗是聪明的动物。
+quiet	He is a quiet person.		他是个安静的人。
+strong	This coffee is strong.		这杯咖啡很浓。
+friendly	He has a friendly face.		他长得很和善。
+fast	Don't drive so fast.		别开那么快。
+slow	Please speak slowly.		请慢慢地说。
+easy	English is not easy.		英语不容易。
+difficult	It is difficult to say.		这很难说。
+long	It was a long day.		这是漫长的一天。
+high	Prices are high here.		这里物价很高。
+low	He has a low voice.		他的声音很低。
+heavy	There was heavy rain yesterday.		昨天下了大雨。
+light	Turn on the light.		开灯吧。
+empty	The street is empty at night.		晚上街上空荡荡的。
+full	I am full, thank you.		我吃饱了，谢谢。
+clean	I clean the kitchen every day.		我每天打扫厨房。
+dirty	Wash your dirty hands.		洗洗你的脏手。
+early	You are early today.		你今天来得真早。
+late	I went to bed late.		我睡得很晚。
+rich	I want to be rich.		我想变得有钱。
+poor	Poor dog! It is cold.		可怜的狗！天气真冷。
+busy	The road is busy.		这条路车很多。
+free	The museum is free.		博物馆是免费的。
+different	Try a different color.		试试别的颜色吧。
+hour	The train leaves in an hour.		火车一小时后出发。
+minute	The bus comes in five minutes.		公交车五分钟后来。
+always	He is always late.		他总是迟到。
+usually	What do you usually eat?		你通常吃什么？
+often	Do you often cook?		你经常做饭吗？
+sometimes	Sometimes I feel tired.		有时候我觉得累。
+never	I have never been to Paris.		我从来没去过巴黎。
+soon	The rain will stop soon.		雨很快就会停。
+again	Come again!		下次再来！
+already	It is already ten o'clock.		已经十点了。
+price	The price is too high.		价格太高了。
+sell	I want to sell my car.		我想卖掉我的车。
+pay	I will pay for lunch.		午饭我来付钱。
+cash	Do you take cash?		你们收现金吗？
+card	Here is my card.		这是我的卡。
+customer	There are many customers today.		今天客人很多。
+size	Do you have a bigger size?		有大一点的尺码吗？
+bag	My bag is very heavy.		我的包很重。
+gift	I bought a gift for my mother.		我给妈妈买了礼物。
+sale	The house is for sale.		这房子在出售。
+face	She has a round face.		她是圆脸。
+nose	The dog has a black nose.		这只狗的鼻子是黑色的。
+mouth	Don't talk with your mouth full.		嘴里有东西时别说话。
+ear	Rabbits have long ears.		兔子的耳朵很长。
+hair	I cut my hair.		我剪头发了。
+arm	He has strong arms.		他的胳膊很有力。
+leg	A dog has four legs.		狗有四条腿。
+back	I'll be back soon.		我很快就回来。
+tooth	Brush your teeth.		刷牙吧。
+heart	She has a kind heart.		她心地善良。
+headache	Do you have medicine for a headache?		你有头疼药吗？
+fever	My fever is gone.		我退烧了。
+cough	He coughs at night.		他晚上咳嗽。
+pain	The pain is getting worse.		疼得越来越厉害了。
+hurt	Did you hurt your hand?		你的手受伤了吗？
+rest	Let's rest here.		我们在这里休息吧。
+dentist	The dentist checked my teeth.		牙医检查了我的牙齿。
+stomach	Don't swim on a full stomach.		吃饱了不要游泳。
+better	This is better than that.		这个比那个好。
+cold medicine	Take this cold medicine.		吃这个感冒药吧。
+game	Did you watch the game?		你看比赛了吗？
+soccer	Soccer is popular in Korea.		足球在韩国很受欢迎。
+swim	I swim in the sea in summer.		我夏天在海里游泳。
+dance	She dances very well.		她跳舞跳得很好。
+sing	Can you sing this song?		你会唱这首歌吗？
+song	Let's sing a song together.		我们一起唱首歌吧。
+draw	Can you draw a cat?		你会画猫吗？
+picture	This picture is beautiful.		这幅画很美。
+hobby	What is your hobby?		你的爱好是什么？
+party	Thank you for the party.		谢谢你办的派对。
+wash	Wash your hands first.		先洗手。
+dish	This dish is from Italy.		这道菜是意大利的。
+laundry	The laundry is dry now.		洗的衣服现在干了。
+trash	Don't throw trash on the street.		不要在街上乱扔垃圾。
+garden	We grow tomatoes in the garden.		我们在花园里种西红柿。
+key	I lost my car key.		我把车钥匙弄丢了。
+box	This box is heavy.		这个盒子很重。
+cup	This cup is dirty.		这个杯子很脏。
+bottle	The bottle is empty.		瓶子是空的。
+umbrella	I forgot my umbrella.		我忘了带雨伞。
+get up	What time do you get up?		你几点起床？
+wake up	Wake up! It's late.		醒醒！已经晚了。
+shower	The shower is cold.		淋浴的水很凉。
+brush	Brush your hair.		梳梳头发。
+wear	What should I wear today?		我今天穿什么好呢？
+leave	Don't leave your bag here.		别把包落在这里。
+arrive	When did you arrive?		你什么时候到的？
+return	Please return the book.		请把书还回来。
+call	Call a doctor!		叫医生！
+send	Please send me the photo.		请把照片发给我。
+eleven	My son is eleven.		我儿子十一岁。
+twelve	We eat lunch at twelve.		我们十二点吃午饭。
+twenty	It costs twenty dollars.		这个要二十美元。
+thirty	My mother is fifty, not thirty.		我妈妈五十岁，不是三十岁。
+hundred	It costs one hundred dollars.		这个要一百美元。
+thousand	This bag is a thousand dollars.		这个包一千美元。
+first	Turn left at the first street.		在第一条街左转。
+last	I saw him last week.		我上周见过他。
+half	It is half past three.		现在三点半。
+many	How many people are coming?		有多少人来？
+much	Thank you so much.		非常感谢你。
+a lot	She studies a lot.		她学习很用功。
+little	My little sister is five.		我妹妹五岁。
+some	Some people like rain.		有些人喜欢下雨。
+every	Every student has a book.		每个学生都有一本书。
+all	I ate it all.		我全吃了。
+only	It is only five dollars.		只要五美元。
+too	I like it too.		我也喜欢。
+enough	Is that enough?		那够吗？
+more	Please speak more slowly.		请说慢一点。
+message	Can I leave a message?		我可以留言吗？
+email	Check your email.		查看一下你的邮件。
+letter	The letter A is the first letter.		字母A是第一个字母。
+number	Seven is my lucky number.		七是我的幸运数字。
+address	I wrote the address on the box.		我在箱子上写了地址。
+news	I have good news.		我有好消息。
+story	It is a true story.		这是真实的故事。
+idea	I have no idea.		我完全不知道。
+problem	We have a big problem.		我们有个大问题。
+mistake	Everyone makes mistakes.		每个人都会犯错。
+trip	We are planning a trip to Jeju.		我们正在计划去济州旅行。
+passport	Can I see your passport?		可以看一下您的护照吗？
+map	I need a map of the city.		我需要一张城市地图。
+suitcase	Pack your suitcase tonight.		今晚收拾行李箱吧。
+visit	Visit us again!		欢迎再来我们这里！
+stay	How long will you stay?		你要住多久？
+reservation	Can I make a reservation?		我可以预订吗？
+foreign	Many foreign people visit Seoul.		很多外国人来首尔。
+abroad	She lives abroad.		她住在国外。
+tourist	I am a tourist.		我是游客。
+bicycle	My bicycle is red.		我的自行车是红色的。
+taxi	The taxi is waiting.		出租车在等着。
+subway	The subway is fast.		地铁很快。
+ship	The ship is very big.		这艘船很大。
+drive	I drive to work.		我开车上班。
+ride	Can I ride with you?		我可以搭你的车吗？
+stop sign	There is a stop sign on the corner.		拐角处有停车标志。
+corner	The cafe is on the corner.		咖啡馆在拐角处。
+straight	She has straight hair.		她是直发。
+traffic	The traffic light is red.		现在是红灯。
+look	You look tired.		你看起来很累。
+watch	My watch is new.		我的手表是新的。
+listen	I listen to music every day.		我每天听音乐。
+feel	How do you feel?		你感觉怎么样？
+smell	I smell coffee.		我闻到咖啡的香味。
+touch	Can I touch your dog?		我可以摸你的狗吗？
+smile	Smile for the camera!		对着镜头笑一笑！
+laugh	Don't laugh at me.		别笑话我。
+cry	Don't cry.		别哭。
+sleepy	The baby looks sleepy.		宝宝看起来很困。

@@ -1,0 +1,563 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+die Hauptstadt	Ich möchte in der Hauptstadt leben.		首都に住みたいです。
+der Vorort	Der Vorort ist ruhig.		郊外は静かです。
+der Wolkenkratzer	Hier entsteht ein Wolkenkratzer.		ここに高層ビルが建ちます。
+der Turm	Der Turm ist schief.		塔が傾いています。
+der Brunnen	Ich habe eine Münze in den Brunnen geworfen.		噴水に硬貨を投げました。
+die Gasse	Die Katze ist in die Gasse gelaufen.		猫が路地に逃げました。
+der Zebrastreifen	Halten Sie vor dem Zebrastreifen.		横断歩道の前で止まってください。
+der Fußgänger	Achtung, ein Fußgänger!		歩行者に注意してください。
+die Buchhandlung	Diese Buchhandlung hat lange offen.		この本屋は遅くまで開いています。
+das Blumengeschäft	Neben dem Bahnhof ist ein Blumengeschäft.		駅の横に花屋があります。
+die Reinigung	Wo ist die Reinigung?		クリーニング店はどこですか。
+das Schaufenster	Ich schaue in das Schaufenster.		ショーウインドーを見ています。
+die Öffnungszeiten	Die Öffnungszeiten haben sich geändert.		営業時間が変わりました。
+graben	Hunde graben gern.		犬は土を掘るのが好きです。
+gießen	Soll ich den Tee gießen?		お茶を注ぎましょうか。
+zerreißen	Dieses Papier kann man leicht zerreißen.		この紙は裂くのが簡単です。
+einwickeln	Wir müssen die Teller einwickeln.		皿を包装する必要があります。
+zusammenbauen	Das ist leicht zusammenzubauen.		これは組み立てるのが簡単です。
+messen	Wie kann man das messen?		これはどう測るのですか。
+befestigen	Wo soll ich das befestigen?		これはどこに固定するのですか。
+staubsaugen	Kannst du bitte staubsaugen?		掃除機をかけることができますか。
+reiben	Man muss den Fleck stark reiben.		染みは強くこするといいです。
+losbinden	Kann ich den Hund losbinden?		犬のひもをほどくことができますか。
+stapeln	Man soll die Kisten nicht zu hoch stapeln.		箱を高く積むのは危険です。
+verbrennen	Hier darf man keinen Müll verbrennen.		ここでゴミを燃やすのはだめです。
+austauschen	Können Sie die Reifen austauschen?		タイヤを取り替えることができますか。
+verbreitern	Kann man die Tür verbreitern?		入口を広げることができますか。
+kürzen	Ich muss den Text kürzen.		文章を短くする必要があります。
+schmelzen	Die Schokolade wird in der Sonne schmelzen.		チョコレートは日なたで溶けます。
+gefrieren	Wasser kann bei null Grad gefrieren.		水は零度で凍るのです。
+verschwinden	Das Problem wird nicht von allein verschwinden.		問題は自然に消えるものではありません。
+erscheinen	Die Sterne beginnen zu erscheinen.		星が現れる時間です。
+sich erholen	Es braucht Zeit, sich zu erholen.		回復するのに時間がかかります。
+verschieben	Ich will die Reise nicht verschieben.		旅行を遅らせるのは嫌です。
+absagen	Kann ich jetzt noch absagen?		今キャンセルすることができますか。
+überprüfen	Kannst du es noch einmal überprüfen?		もう一度確かめることができますか。
+der Wendepunkt	Wir sind an einem Wendepunkt.		今が転機です。
+spitz	Das Dach ist spitz.		尖った屋根です。
+flach	Die Erde ist nicht flach.		地球は平らではありません。
+schräg	Die Wand ist etwas schräg.		壁が少し斜めです。
+krumm	Dieser Baum ist krumm.		曲がった木です。
+durchsichtig	Dieses Papier ist durchsichtig.		この紙は透明です。
+rutschig	Der verschneite Weg ist rutschig.		雪の道は滑りやすいです。
+klebrig	Der Reis ist zu klebrig.		ご飯がべたべたです。
+stabil	Die Brücke sieht stabil aus.		橋は頑丈そうです。
+zerbrechlich	Diese Vase ist zerbrechlich.		この花瓶は壊れやすいです。
+dicht	Der Text ist zu dicht.		字がびっしりです。
+verkehrt herum	Du hältst die Karte verkehrt herum.		地図が逆さまですよ。
+der Rand	Der Rand vom Tisch ist scharf.		テーブルの端が鋭いです。
+die Ecke	Die Katze schläft in der Ecke.		猫が隅で寝ています。
+das Loch	Die Maus ist in das Loch gelaufen.		ネズミが穴に入りました。
+die Morgendämmerung	Die Morgendämmerung ist schön.		夜明けはきれいです。
+die Abenddämmerung	Die Abenddämmerung ist ruhig.		夕暮れは静かです。
+der Sonnenuntergang	Der Sonnenuntergang ist um sechs.		日没は六時です。
+übermorgen	Übermorgen ist frei.		明後日は休みです。
+vorgestern	Vorgestern hat es geregnet.		一昨日は雨でした。
+das Jahrzehnt	In einem Jahrzehnt hat sich viel verändert.		十年で大きく変わりました。
+das Zeitalter	Ein Zeitalter ist zu Ende.		一つの時代が終わりました。
+die Hochsaison	In der Hochsaison ist es teuer.		繁忙期は高いです。
+das neue Jahr	Bald kommt das neue Jahr.		もうすぐ新年です。
+der Hochzeitstag	Er hat den Hochzeitstag vergessen.		彼は結婚記念日を忘れました。
+die Kraft	Seine Kraft ist unglaublich.		彼の力はすごいです。
+das Gleichgewicht	Das Gleichgewicht im Leben ist wichtig.		仕事と生活のバランスが大切です。
+die Harmonie	Ich mag die Harmonie der Farben.		色の調和がいいです。
+die Gerechtigkeit	Die Gerechtigkeit hat gesiegt.		正義が勝ちました。
+die Ehre	Er kämpft für die Ehre.		彼は名誉のために戦います。
+der Ruhm	Sie will keinen Ruhm.		彼女は名声が欲しくありません。
+das Mysterium	Das Mysterium ist gelöst.		謎が解けました。
+das Privileg	Das war ein Privileg des Königs.		それは王の特権でした。
+die Rache	In diesem Film geht es um Rache.		この映画は復讐の話です。
+die Gewalt	In diesem Film gibt es viel Gewalt.		この映画は暴力が多いです。
+die Bedrohung	Diese Krankheit ist eine große Bedrohung.		この病気は大きな脅威です。
+die Abwesenheit	Jemand hat in deiner Abwesenheit angerufen.		不在の間に電話がありました。
+die Existenz	Ich glaube an die Existenz von Außerirdischen.		宇宙人の存在を信じます。
+die Struktur	Schau dir die Struktur des Satzes an.		文の構造を見てください。
+das System	Das System ist ausgefallen.		システムが止まりました。
+der Faktor	Das Wetter ist auch ein Faktor.		天気も一つの要素です。
+das Kriterium	Was ist das Kriterium?		基準は何ですか。
+das Limit	Es gibt kein Limit.		限界はありません。
+die Ausnahme	Es gibt keine Ausnahme.		例外はありません。
+die Rolle	Geld spielt eine große Rolle.		お金は大きな役割を果たします。
+die Priorität	Sicherheit hat Priorität.		安全が優先です。
+der Vorteil	Jugend ist ein Vorteil.		若さは利点です。
+der Nachteil	Alles hat einen Nachteil.		何にでも欠点があります。
+das Detail	Sie sieht jedes Detail.		彼女は細部まで見ます。
+der Ursprung	Niemand kennt den Ursprung.		由来は誰も知りません。
+das Symbol	Was bedeutet dieses Symbol?		この象徴の意味は何ですか。
+die Spur	Er ging ohne eine Spur.		彼は跡も残さず去りました。
+vorsichtig	Sie fährt vorsichtig.		彼女は慎重に運転します。
+exakt	Es dauert exakt eine Stunde.		ちょうど一時間かかります。
+allmählich	Es geht ihm allmählich besser.		彼は徐々に良くなっています。
+heimlich	Wir haben uns heimlich getroffen.		私たちはこっそり会いました。
+ehrlich gesagt	Ehrlich gesagt schmeckt es nicht.		正直に言うとおいしくないです。
+zum Glück	Zum Glück hat der Regen aufgehört.		幸い雨が止みました。
+leider	Leider sind die Karten ausverkauft.		残念ながら切符は売り切れです。
+bestimmt	Er ist bestimmt zu Hause.		間違いなく家にいます。
+hauptsächlich	Die Kunden sind hauptsächlich Studenten.		客は主に学生です。
+vergeblich	Wir haben das Geld vergeblich ausgegeben.		お金を無駄に使いました。
+persönlich	Ich will es persönlich sagen.		自ら言いたいです。
+jedenfalls	Es ist jedenfalls zu spät.		いずれにせよもう遅いです。
+die Lobby	Die Lobby ist groß.		ロビーが広いです。
+die Rezeption	Die Rezeption ist rund um die Uhr offen.		フロントは二十四時間です。
+das Doppelzimmer	Was kostet das Doppelzimmer?		二人部屋はいくらですか。
+die Aussichtsplattform	Die Aussichtsplattform ist kostenlos.		展望台は無料です。
+das Reisebüro	Das Reisebüro ist geschlossen.		旅行会社は閉まっています。
+der Eintrittspreis	Der Eintrittspreis ist wieder gestiegen.		入場料がまた上がりました。
+der Jetlag	Der Jetlag dauert ein paar Tage.		時差は数日続きます。
+der Badeort	Wir verbringen eine Woche in einem Badeort.		リゾートで一週間過ごします。
+das Kreuzfahrtschiff	Ich möchte mit einem Kreuzfahrtschiff fahren.		遊覧船に乗りたいです。
+der Tempel	Bitte seien Sie im Tempel leise.		寺院では静かにしてください。
+der Dom	Der Dom ist neben dem Platz.		大聖堂は広場の横です。
+der Einheimische	Jeder Einheimische isst hier.		地元の人はここで食べます。
+der Personalausweis	Ich habe meinen Personalausweis zu Hause vergessen.		身分証明書を家に忘れました。
+die Bescheinigung	Wo bekomme ich die Bescheinigung?		証明書はどこでもらえますか。
+das Formular	Das Formular liegt dort drüben.		申込書はあそこにあります。
+der Stempel	Ich habe den Stempel nicht.		判子がありません。
+der Geldautomat	Der Geldautomat ist kaputt.		ATMが故障しています。
+die Kreditkarte	Ich habe meine Kreditkarte verloren.		クレジットカードをなくしました。
+die Kontonummer	Diese Kontonummer ist falsch.		この口座番号は違います。
+die Gebühr	Die Gebühr ist zu hoch.		手数料が高すぎます。
+die Stromrechnung	Diese Stromrechnung ist hoch.		今回の電気代の請求書は高いです。
+das Ablaufdatum	Das Ablaufdatum ist vorbei.		有効期限が過ぎています。
+das Geburtsdatum	Wie ist Ihr Geburtsdatum?		生年月日はいつですか。
+die Staatsangehörigkeit	Er hat eine zweite Staatsangehörigkeit.		彼は国籍が二つあります。
+das Visum	Mein Visum endet morgen.		ビザは明日までです。
+das Einschreiben	Ein Einschreiben ist gekommen.		書留が届きました。
+der Briefkasten	Der Schlüssel ist im Briefkasten.		鍵は郵便受けにあります。
+der Briefträger	Der Hund bellt den Briefträger an.		犬が郵便配達員に吠えます。
+der Notausgang	Blockieren Sie nicht den Notausgang.		非常口をふさがないでください。
+der Feuerlöscher	Kannst du einen Feuerlöscher benutzen?		消火器を使えますか。
+das Feuerwehrauto	Das Feuerwehrauto ist rot.		消防車は赤いです。
+die Explosion	Ich habe die Explosion gehört.		爆発の音を聞きました。
+der Rauch	Der Rauch brennt in den Augen.		煙で目が痛いです。
+die Flamme	Ich sehe die Flamme der Kerze an.		ろうそくの炎を見ます。
+das Gift	Das Gift der Schlange ist gefährlich.		蛇の毒は危険です。
+die Entführung	Das Buch erzählt von einer Entführung.		この本は誘拐の話です。
+die Geisel	Sie haben die Geisel gerettet.		人質を救いました。
+die Handschellen	Die Handschellen sind zu eng.		手錠がきついです。
+der Fingerabdruck	Ich entsperre mein Handy mit dem Fingerabdruck.		指紋でスマホを開きます。
+die Überwachungskamera	Hier gibt es eine Überwachungskamera.		ここに監視カメラがあります。
+der Rettungshelfer	Er ist Rettungshelfer.		彼は救助隊員です。
+die Erste Hilfe	Erste Hilfe rettet Leben.		応急処置は命を救います。
+die Salbe	Benutzen Sie diese Salbe zweimal am Tag.		この軟膏は一日二回です。
+das Antibiotikum	Ein Antibiotikum hilft nicht gegen Erkältung.		抗生物質は風邪に効きません。
+das Schmerzmittel	Ich habe ein Schmerzmittel genommen.		痛み止めを飲みました。
+das Vitamin	Ich nehme jeden Tag ein Vitamin.		毎日ビタミンを飲みます。
+das Eiweiß	Du solltest mehr Eiweiß essen.		もっとたんぱく質を取りましょう。
+der Hautausschlag	Der Hautausschlag juckt.		発疹がかゆいです。
+der blaue Fleck	Der blaue Fleck ist noch da.		あざがまだ消えません。
+die Verbrennung	Kaltes Wasser ist gut bei einer Verbrennung.		やけどには冷たい水がいいです。
+die Narbe	Man sieht die Narbe kaum.		傷跡はほとんど見えません。
+die Schlaflosigkeit	Kaffee ist schlecht bei Schlaflosigkeit.		コーヒーは不眠症に悪いです。
+die Depression	Sie hat ihre Depression überwunden.		彼女はうつ病を乗り越えました。
+die Sucht	Vielleicht habe ich eine Sucht nach Zucker.		砂糖の依存症かもしれません。
+die Narkose	Die Narkose wirkt noch.		麻酔がまだ効いています。
+die Spritze	Ich habe Angst vor der Spritze.		注射器が怖いです。
+der Kinderarzt	Der Kinderarzt ist nett.		小児科医は優しいです。
+die Vorspeise	Die Vorspeise war lecker.		前菜はおいしかったです。
+das Hauptgericht	Ich habe noch kein Hauptgericht gewählt.		まだメイン料理を選んでいません。
+die Spezialität	Was ist Ihre Spezialität?		名物料理は何ですか。
+das Büfett	Am Büfett gibt es viele Nachtische.		ビュッフェにデザートが多いです。
+der Stammgast	Ein Stammgast bekommt Kaffee gratis.		常連はコーヒーが無料です。
+die Serviette	Die Serviette ist auf den Boden gefallen.		ナプキンが床に落ちました。
+der Strohhalm	Ohne Strohhalm, bitte.		ストローなしでお願いします。
+der Zahnstocher	Der Zahnstocher ist abgebrochen.		爪楊枝が折れました。
+der Flaschenöffner	Ich habe es ohne Flaschenöffner aufgemacht.		栓抜きなしで開けました。
+die Konservendose	Zum Abendessen gibt es eine Konservendose.		晩ご飯は缶詰です。
+die Reste	Die Reste sind im Kühlschrank.		残り物は冷蔵庫にあります。
+der Appetit	Ein Spaziergang macht Appetit.		散歩すると食欲が出ます。
+der Bissen	Er hat es mit einem Bissen gegessen.		一口で食べました。
+das Stromkabel	Das Stromkabel ist gerissen.		電線が切れました。
+die Steckdose	Die Steckdose funktioniert nicht.		コンセントが使えません。
+die Batterie	Die Batterie ist leer.		電池が切れました。
+die Reparatur	Die Reparatur war nicht teuer.		修理は高くありませんでした。
+das Ersatzteil	Dieses Ersatzteil gibt es nicht mehr.		この部品はもうありません。
+die Gebrauchsanweisung	Die Gebrauchsanweisung ist zu lang.		取扱説明書が長すぎます。
+die Säge	Diese Säge schneidet nicht gut.		この鋸は切れません。
+die Axt	Er hat den Baum mit der Axt gefällt.		斧で木を切りました。
+die Schaufel	Wir brauchen eine Schaufel für den Schnee.		雪でシャベルが必要です。
+die Wandfarbe	Ich habe weiße Wandfarbe gekauft.		白いペンキを買いました。
+der Riss	Der Riss wird größer.		ひびが大きくなっています。
+der Rost	Entferne den Rost.		錆を落としてください。
+der Schimmel	Im Bad ist Schimmel.		お風呂にカビがあります。
+extrovertiert	Er ist extrovertierter als ich.		彼は私より外向的です。
+introvertiert	Es ist nicht schlimm, introvertiert zu sein.		内向的でも悪くありません。
+gebildet	Er wirkt gebildet.		教養があるように見えます。
+kompetent	Als Arzt ist er kompetent.		彼は有能な医者です。
+muskulös	Er ist sehr muskulös.		彼はとてもたくましいです。
+blass	Er war krank und blass.		彼は病気で青白い顔です。
+elegant	Sein Tanz ist elegant.		彼の踊りは優雅です。
+der Linkshänder	Mein Vater ist auch Linkshänder.		父も左利きです。
+ledig	Ich bin ledig und glücklich.		私は独身で幸せです。
+wohlhabend	Wer wohlhabend ist, hat auch Sorgen.		裕福な人にも悩みがあります。
+der Obdachlose	Der Obdachlose hat Hunger.		そのホームレスは空腹です。
+der Experte	Ihr Vater ist Experte für Wein.		彼女の父はワインの専門家です。
+der Anfänger	Dieses Buch ist gut für einen Anfänger.		この本は初心者にいいです。
+optimistisch	Ich bin optimistisch für die Zukunft.		私は将来に楽観的です。
+pessimistisch	Der Experte ist pessimistisch.		専門家は悲観的です。
+perfekt	Niemand ist perfekt.		完璧な人はいません。
+schrecklich	Der Tag war schrecklich.		ひどい一日でした。
+erstaunlich	Seine Geschichte ist erstaunlich.		彼の話は驚くべきものです。
+lächerlich	Das klingt lächerlich.		滑稽に聞こえます。
+geheimnisvoll	Der Mann ist geheimnisvoll.		彼は神秘的な男です。
+typisch	Das ist typisch für ihn.		彼の典型的なやり方です。
+einzigartig	Seine Stimme ist einzigartig.		彼の声は独特です。
+gewöhnlich	Er ist ganz gewöhnlich.		彼は平凡な人です。
+dringend	Der Anruf ist dringend.		緊急の電話がありました。
+chaotisch	Das Treffen war chaotisch.		会議は混乱しました。
+der freie Platz	Hier ist ein freier Platz.		ここに空席が一つあります。
+unentbehrlich	Mein Handy ist für mich unentbehrlich.		スマホは私に不可欠です。
+ewig	Die Liebe ist ewig.		愛は永遠です。
+inoffiziell	Das Ergebnis ist noch inoffiziell.		結果はまだ非公式です。
+der Nachhilfelehrer	Ich suche einen Nachhilfelehrer.		家庭教師を探しています。
+die Sprachschule	Die Sprachschule ist neben dem Bahnhof.		語学学校は駅の横です。
+das Verb	Wo ist das Verb?		動詞はどこですか。
+das Substantiv	Schreiben Sie ein Substantiv.		名詞を一つ書いてください。
+das Adjektiv	Füge ein Adjektiv hinzu.		形容詞を一つ足してください。
+der Wortschatz	Sie hat einen großen Wortschatz.		彼女は語彙が豊かです。
+der Akzent	Ich mag ihren Akzent.		彼女の訛りが好きです。
+der Tippfehler	Da ist ein Tippfehler.		誤字が一つあります。
+das Lexikon	Dieses Lexikon hat zwanzig Bände.		この百科事典は二十冊です。
+das Diktat	Ich hasse das Diktat.		書き取りは嫌いです。
+die Umfrage	Die Ergebnisse der Umfrage sind da.		アンケートの結果が出ました。
+das Zertifikat	Für diese Arbeit braucht man ein Zertifikat.		この仕事には資格が必要です。
+zögern	Warum fing er an zu zögern?		彼はなぜためらうのですか。
+aufgeben	Ich will nicht aufgeben.		私は諦めるつもりはありません。
+widerstehen	Sie versuchten zu widerstehen.		彼らは抵抗するつもりでした。
+gehorchen	Man muss den Regeln gehorchen.		規則に従うべきです。
+die Versuchung	Ich habe der Versuchung nachgegeben.		誘惑に負けました。
+der Wille	Der Wille reicht.		意志があればできます。
+der Ehrgeiz	Der Ehrgeiz hat ihn zerstört.		野心が彼を滅ぼしました。
+der Entschluss	Mein Entschluss steht fest.		私の決心は固いです。
+ein Risiko eingehen	Ich will nicht ein Risiko eingehen.		私は危険を冒すつもりはありません。
+das Yoga	Yoga ist gut für den Rücken.		ヨガは背中にいいです。
+die Meditation	Ich habe zehn Minuten Meditation gemacht.		瞑想を十分間しました。
+das Joggen	Nach dem Joggen bin ich müde.		ジョギングの後は疲れます。
+die Massage	Die Massage war toll.		マッサージは気持ちよかったです。
+die Atmung	Seine Atmung ist langsam.		彼の呼吸は遅いです。
+der Puls	Der Puls ist schnell.		脈が速いです。
+die Kalorien	Ich zähle keine Kalorien.		私はカロリーを数えません。
+die Haltung	Ändere deine Haltung.		姿勢を変えてください。
+der Schweiß	Es riecht nach Schweiß.		汗のにおいがします。
+schnarchen	Auf der Seite wirst du nicht schnarchen.		横を向けばいびきをかくことはないです。
+gähnen	Ich muss ständig gähnen.		あくびをするのが止まりません。
+der Mittagsschlaf	Ein Mittagsschlaf von 30 Minuten reicht.		昼寝は三十分で十分です。
+die Freundschaft	Unsere Freundschaft ist alt.		私たちの友情は長いです。
+der Bekannte	Ein Bekannter hat mir eine Arbeit besorgt.		知人が仕事を紹介してくれました。
+der Klassenkamerad	Er ist ein alter Klassenkamerad.		彼は昔の同級生です。
+der Mitbewohner	Ich suche einen neuen Mitbewohner.		新しいルームメイトを探しています。
+die Trennung	Nach der Trennung ist er umgezogen.		別れの後彼は引っ越しました。
+die Willkommensfeier	Die Willkommensfeier war schön.		歓迎会は楽しかったです。
+der Gastgeber	Der Gastgeber hat das Essen vorbereitet.		主人が料理を用意しました。
+das Blind Date	Wie war das Blind Date?		お見合いはどうでしたか。
+die Ordnung	Wir brauchen Ordnung.		秩序が必要です。
+der Nachbarort	Ich bin zum Nachbarort gelaufen.		隣町まで歩きました。
+die Teamarbeit	Das war tolle Teamarbeit!		いいチームワークでした！
+der Kieselstein	Das Kind hat einen Kieselstein aufgehoben.		子どもが小石を拾いました。
+der Ziegel	Ein Ziegel ist heruntergefallen!		煉瓦が落ちました！
+der Zement	Wir brauchen einen Sack Zement.		セメントが一袋必要です。
+der Gummi	Es riecht nach Gummi.		ゴムのにおいがします。
+der Diamant	Der Diamant funkelt.		ダイヤモンドが光ります。
+das Schmuckstück	Der Dieb hat ein Schmuckstück gestohlen.		泥棒が宝石を盗みました。
+der Eiswürfel	Der Eiswürfel ist geschmolzen.		氷が溶けました。
+der Wassertropfen	Am Fenster ist ein Wassertropfen.		窓に水滴がついています。
+der Schaum	Die Seife macht Schaum.		石鹸の泡が立ちます。
+die Chemikalie	Man hat eine Chemikalie im Wasser gefunden.		水の中に化学物質がありました。
+das Pulver	Da ist weißes Pulver.		白い粉があります。
+das Etikett	Das Etikett ist abgegangen.		ラベルが取れました。
+der Bahnsteig	Ich warte auf dem Bahnsteig.		乗り場で待っています。
+der Schnellzug	Ich habe den Schnellzug verpasst.		急行列車に乗り遅れました。
+der Waggon	Unser Waggon ist Nummer fünf.		私たちの車両は五番です。
+die Eisenbahn	Opa hat bei der Eisenbahn gearbeitet.		祖父は鉄道で働いていました。
+der Schaffner	Ich frage den Schaffner.		車掌に聞きます。
+der Umstieg	Der Umstieg ist einfach.		乗り換えは簡単です。
+der Helm	Der Helm hat meinen Kopf geschützt.		ヘルメットが頭を守りました。
+der Hubschrauber	Ich höre einen Hubschrauber.		ヘリコプターの音がします。
+der Abschleppwagen	Der Abschleppwagen hat mein Auto mitgenommen.		レッカー車が私の車を運びました。
+die Abkürzung	Nehmen wir die Abkürzung.		近道で行きましょう。
+das Tempolimit	Beachten Sie das Tempolimit.		速度制限を守ってください。
+das Straßenschild	Was bedeutet dieses Straßenschild?		この標識の意味は何ですか。
+das Preisschild	Bitte entfernen Sie das Preisschild.		値札を取ってください。
+der Einkaufswagen	Der Einkaufswagen ist voll.		カートがいっぱいです。
+der Gutschein	Dieser Gutschein gilt ein Jahr.		この商品券は一年使えます。
+gebraucht	Dieses Buch ist gebraucht.		この本は中古です。
+minderwertig	Ich kaufe nichts, was minderwertig ist.		粗悪な物は買いません。
+die Bestellung	Bitte prüfen Sie meine Bestellung.		私の注文を確認してください。
+die Ratenzahlung	Ratenzahlung kostet mehr.		分割払いはもっと高いです。
+ausverkauft	Das rote Modell ist schon ausverkauft.		赤はもう売り切れです。
+der Rabattcoupon	Der Rabattcoupon gilt bis heute.		クーポンは今日までです。
+die Eröffnung	Die Eröffnung ist nächste Woche.		開店は来週です。
+das Sonderangebot	Milch ist heute im Sonderangebot.		牛乳が特価品です。
+das Ökosystem	Wir müssen das Ökosystem schützen.		生態系を守りましょう。
+das Aussterben	Wir müssen das Aussterben verhindern.		絶滅を防ぎましょう。
+das Treibhausgas	Kühe produzieren Treibhausgas.		牛は温室効果ガスを出します。
+die Sonnenenergie	Die Sonnenenergie ist sauber.		太陽光エネルギーはきれいです。
+die Kernenergie	Sie sind gegen Kernenergie.		彼らは原子力に反対です。
+der Nordpol	Am Nordpol gibt es keine Pinguine.		北極にペンギンはいません。
+der Gletscher	Wir sind auf dem Gletscher gelaufen.		氷河の上を歩きました。
+der Äquator	Das Schiff hat den Äquator überquert.		船が赤道を越えました。
+die Atmosphäre	Die Atmosphäre schützt uns.		大気が私たちを守ります。
+die Mülldeponie	Die Mülldeponie stinkt.		ゴミ捨て場は臭いです。
+die Liveübertragung	Er hat in der Liveübertragung einen Fehler gemacht.		生放送で間違えました。
+die Pressekonferenz	Der Präsident gab eine Pressekonferenz.		大統領が記者会見を開きました。
+der Redakteur	Er ist Redakteur bei einer Zeitschrift.		彼は雑誌の編集者です。
+der Leser	Der Autor denkt an den Leser.		作家は読者のことを考えます。
+das Plakat	Dieses Plakat ist alt.		このポスターは古いです。
+die Broschüre	In der Broschüre ist ein Plan.		パンフレットに地図があります。
+der Slogan	Wir brauchen einen neuen Slogan.		新しいスローガンが必要です。
+die Zensur	Sie sind gegen Zensur.		彼らは検閲に反対です。
+die Berühmtheit	Sie ist jetzt eine Berühmtheit.		彼女は今有名人です。
+der Skandal	Der Minister ging wegen dem Skandal.		スキャンダルで大臣が辞めました。
+der Kommentar	Dieser Kommentar ist unhöflich.		この書き込みは失礼です。
+das Feuerwerk	Das Feuerwerk war schön.		花火がきれいでした。
+die Einladung	Ich schreibe eine Einladung.		招待状を書いています。
+der Umzug	Kinder lieben den Umzug.		子供はパレードが好きです。
+das Kostüm	Ich habe das Kostüm selbst gemacht.		衣装を自分で作りました。
+die Maske	Nehmen Sie die Maske ab.		仮面を取ってください。
+das Band	Schneiden Sie das Band durch.		リボンを切ってください。
+der Jahrestag	Er hat den Jahrestag vergessen.		彼は記念日を忘れました。
+der Karneval	Wir haben beim Karneval getanzt.		カーニバルで踊りました。
+der Zauberkünstler	Ich möchte Zauberkünstler werden.		手品師になりたいです。
+der Zaubertrick	Dieser Zaubertrick ist schwer.		その手品は難しいです。
+die Marionette	Diese Marionette ist aus Holz.		この操り人形は木でできています。
+der Drache	Ich habe keine Angst vor dem Drachen.		竜は怖くないです。
+die Fee	Die Fee hat Flügel.		妖精には羽があります。
+die Hexe	Die Hexe hat eine schwarze Katze.		魔女は黒い猫を飼っています。
+der Riese	Der Riese schläft.		巨人が寝ています。
+der Zwerg	Der Zwerg hat Gold gefunden.		小人が金を見つけました。
+das Monster	Dieses Monster ist nett.		その怪物は優しいです。
+der Vampir	Der Vampir kommt nachts heraus.		吸血鬼は夜に出ます。
+die Meerjungfrau	Die Meerjungfrau lebt im Meer.		人魚は海に住んでいます。
+der Zauber	Der Zauber endet um Mitternacht.		魔法は夜中に消えます。
+der Schild	Dieser Schild ist schwer.		この盾は重いです。
+der Thron	Der Thron ist leer.		王座は空いています。
+der Winkel	Messen Sie den Winkel.		角度を測ってください。
+die Kurve	Diese Kurve ist schön.		この曲線は美しいです。
+die gerade Linie	Das ist keine gerade Linie.		これは直線ではありません。
+der Bruch	Dieser Bruch ist schwierig.		この分数は難しいです。
+die Gleichung	Die Gleichung ist falsch.		方程式が間違っています。
+die Breite	Kennen Sie die Breite?		幅が分かりますか。
+die Tiefe	Messen wir die Tiefe.		深さを測りましょう。
+die Höhe	Ich habe die Höhe des Regals geändert.		棚の高さを変えました。
+der Durchmesser	Messen Sie den Durchmesser des Kreises.		円の直径を測ってください。
+das Volumen	Eis hat ein größeres Volumen als Wasser.		氷は水より体積が大きいです。
+die Summe	Prüfen Sie die Summe.		合計を確認してください。
+der Papagei	Unser Papagei ist grün.		うちのオウムは緑色です。
+der Schwan	Der Schwan hat einen langen Hals.		白鳥は首が長いです。
+die Krähe	Die Krähe ist auf dem Dach.		カラスが屋根にいます。
+der Spatz	Der Spatz ist sehr klein.		スズメはとても小さいです。
+der Strauß	Der Strauß läuft schnell.		ダチョウは速く走ります。
+der Hamster	Der Hamster ist entkommen!		ハムスターが逃げました！
+der Igel	Der Igel schläft im Winter.		ハリネズミは冬に眠ります。
+das Nilpferd	Das Nilpferd ist gefährlich.		カバは危険です。
+das Nashorn	Das Nashorn ist bedroht.		サイは絶滅しそうです。
+das Känguru	Das Känguru lebt in Australien.		カンガルーはオーストラリアにいます。
+der Gorilla	Der Gorilla frisst eine Banane.		ゴリラがバナナを食べています。
+der Leopard	Der Leopard jagt nachts.		ヒョウは夜に狩りをします。
+die Babyflasche	Bitte wasch die Babyflasche ab.		哺乳瓶を洗ってください。
+das Babybett	Ich habe das Babybett aufgebaut.		ベビーベッドを組み立てました。
+das Schlaflied	Kennst du dieses Schlaflied?		この子守歌を知っていますか。
+die Rutsche	Gehen wir auf die Rutsche!		滑り台で遊ぼう！
+die Adoption	Sie denken über eine Adoption nach.		彼らは養子縁組を考えています。
+die Schwangerschaft	Kein Alkohol in der Schwangerschaft.		妊娠中はお酒を飲まないでください。
+die Hebamme	Meine Schwester ist Hebamme.		姉は助産師です。
+verwöhnt	Sei nicht so verwöhnt.		わがままを言わないで。
+die Kinderbetreuung	Oma übernimmt die Kinderbetreuung.		祖母が子供の世話をします。
+das Kleinkind	Ein Kleinkind braucht viel Schlaf.		幼児はたくさん寝ます。
+der Hefter	Der Hefter ist kaputt.		ホッチキスが壊れました。
+die Büroklammer	Die Büroklammer ist auf den Boden gefallen.		クリップが床に落ちました。
+der Beamer	Der Beamer funktioniert nicht.		プロジェクターが動きません。
+die Überstunden	Ich hasse Überstunden.		残業は嫌いです。
+die Schichtarbeit	Krankenschwestern machen Schichtarbeit.		看護師は交代勤務です。
+die Kündigung	Ich schreibe meine Kündigung.		辞職の手紙を書きます。
+das Whiteboard	Bitte wischen Sie das Whiteboard ab.		ホワイトボードを消してください。
+das Schwarze Brett	Das Schwarze Brett hat Neuigkeiten.		掲示板にお知らせがあります。
+das Mikrofon	Sprechen Sie in das Mikrofon.		マイクに向かって話してください。
+das Kabel	Fassen Sie das Kabel nicht an.		ケーブルに触らないでください。
+das Tablet	Ich muss das Tablet laden.		タブレットを充電しなければなりません。
+die Drohne	Ich habe mit einer Drohne fotografiert.		ドローンで写真を撮りました。
+die Suchmaschine	Ich habe es mit einer Suchmaschine gefunden.		検索エンジンで見つけました。
+das Emoji	Was bedeutet dieses Emoji?		この絵文字の意味は何ですか。
+der Saugroboter	Die Katze hat Angst vor dem Saugroboter.		猫はロボット掃除機を怖がります。
+der Handyempfang	Der Handyempfang ist in den Bergen schlecht.		山では電波が弱いです。
+die virtuelle Realität	Die virtuelle Realität wirkt echt.		仮想現実は本物のようです。
+der Matrose	Opa war Matrose.		祖父は船員でした。
+das Segel	Der Wind hat das Segel zerrissen.		風で帆が破れました。
+das U-Boot	Ich möchte in einem U-Boot fahren.		潜水艦に乗ってみたいです。
+der Rettungsschwimmer	Heute ist kein Rettungsschwimmer da.		今日はライフセーバーがいません。
+das Rettungsboot	Das Rettungsboot ist hinten am Schiff.		救命ボートは船の後ろにあります。
+die Koralle	Berühren Sie die Koralle nicht.		サンゴに触らないでください。
+die Flut	Vorsicht vor der Flut.		潮に気をつけてください。
+die Möwe	Ich höre eine Möwe.		カモメの声が聞こえます。
+das Kanu	Das Kanu ist umgekippt.		カヌーがひっくり返りました。
+die Sandburg	Eine Welle hat die Sandburg zerstört.		波が砂の城を壊しました。
+die Seefahrt	Die Seefahrt dauert zehn Tage.		航海は十日かかります。
+der Donut	Dieser Donut ist zu süß.		このドーナツは甘すぎます。
+das Croissant	Das Croissant ist noch warm.		クロワッサンはまだ温かいです。
+die Schlagsahne	Ich liebe Schlagsahne.		私は生クリームが大好きです。
+die Limonade	Ich habe die Limonade selbst gemacht.		レモネードを自分で作りました。
+der Kräutertee	Kräutertee ist gesund.		ハーブティーは体にいいです。
+der Milchshake	Der Milchshake ist sehr dick.		ミルクセーキがとても濃いです。
+der Pfannkuchen	Der Pfannkuchen ist verbrannt.		パンケーキが焦げました。
+der Backofen	Der Backofen ist noch heiß.		オーブンはまだ熱いです。
+der Mixer	Der Mixer ist zu laut.		ミキサーがうるさいです。
+der Toaster	Wir brauchen einen neuen Toaster.		新しいトースターが要ります。
+die Schürze	Die Schürze ist schmutzig.		エプロンが汚れています。
+die Tischdecke	Auf der Tischdecke ist ein Fleck.		テーブルクロスに染みがあります。
+knusprig	Ich mag es knusprig.		私はカリカリが好きです。
+fettig	Dieser Käse ist fettig.		このチーズは脂っこいです。
+fad	Ohne Salz ist es fad.		塩がないと味が薄いです。
+verfault	Es riecht verfault.		腐った匂いがします。
+saftig	Das Steak ist saftig.		ステーキがジューシーです。
+zäh	Altes Brot ist zäh.		古いパンは固くて噛めないです。
+cremig	Der Joghurt ist cremig.		ヨーグルトがクリーミーです。
+das Aroma	Welches Aroma mögen Sie?		どんな風味が好きですか。
+angebrannt	Es riecht angebrannt.		焦げた匂いがします。
+gratulieren	Wir müssen ihm gratulieren.		みんなで彼を祝うつもりです。
+trösten	Wie kann ich sie trösten?		どう彼女を慰めるのですか。
+ermutigen	Ich will dich ermutigen.		あなたを励ますために書きます。
+loben	Der Chef will nicht gern loben.		上司は褒めるのが嫌いです。
+ignorieren	Wir können dieses Problem nicht ignorieren.		この問題を無視することはできません。
+unterbrechen	Bitte nicht unterbrechen.		話を遮るのはやめてください。
+necken	Man soll Freunde nicht necken.		友達をからかうのはよくないです。
+bedrohen	Man darf niemanden bedrohen.		誰も脅すべきではありません。
+verraten	Er würde uns nie verraten.		彼が裏切るはずはありません。
+täuschen	Es ist leicht, ihn zu täuschen.		彼を騙すのは簡単です。
+aufsaugen	Pflanzen müssen Wasser aufsaugen.		植物は水を吸収する必要があります。
+sammeln	Ich möchte Münzen sammeln.		コインを収集するつもりです。
+einstürzen	Die Brücke wird einstürzen.		橋が崩れると思います。
+kombinieren	Ich möchte Arbeit und Reisen kombinieren.		仕事と旅行を組み合わせるつもりです。
+explodieren	Der Akku kann explodieren.		電池が爆発することもあります。
+treiben	Kann dieses Boot treiben?		この船は浮くのですか。
+fließen	Lassen Sie das Wasser fließen.		水が流れるまで待ちます。
+einlaufen	Kleidung kann in heißem Wasser einlaufen.		お湯で洗うと服が縮むので注意してください。
+ausbreiten	Ich will die Decke auf dem Gras ausbreiten.		毛布を芝生に広げるつもりです。
+undicht sein	Der Wasserhahn könnte undicht sein.		蛇口が水漏れすることもあります。
+der Freizeitpark	Der Freizeitpark ist voll.		遊園地は人が多いです。
+die Achterbahn	Fahren wir noch mal mit der Achterbahn!		ジェットコースターにまた乗りましょう！
+das Riesenrad	Das Riesenrad dreht sich langsam.		観覧車がゆっくり回ります。
+das Aquarium	Das Aquarium schließt um sechs.		水族館は六時に閉まります。
+der Automat	Der Automat ist kaputt.		自動販売機が壊れています。
+der Flohmarkt	Der Flohmarkt ist am Sonntag.		フリーマーケットは日曜日です。
+der Aussichtspunkt	Vom Aussichtspunkt sieht man das Meer.		展望台から海が見えます。
+das Fernglas	Leih mir bitte das Fernglas.		双眼鏡を貸してください。
+die Sonnencreme	Ich habe die Sonnencreme vergessen.		日焼け止めを忘れました。
+die Sonnenbrille	Ich habe meine Sonnenbrille verloren.		サングラスをなくしました。
+der Sonnenschirm	Der Wind hat den Sonnenschirm weggeweht.		風でパラソルが飛びました。
+die heiße Quelle	Die heiße Quelle hier ist berühmt.		ここの温泉は有名です。
+die Hängematte	Die Hängematte ist zwischen zwei Bäumen.		ハンモックは木の間にあります。
+die Umkleidekabine	Die Umkleidekabine ist frei.		試着室は空いています。
+der Psychologe	Der Psychologe hat ein Buch geschrieben.		その心理学者は本を書きました。
+der Philosoph	Er war ein berühmter Philosoph.		彼は有名な哲学者でした。
+der Historiker	Mein Onkel ist Historiker.		おじは歴史家です。
+der Diplomat	Mein Mann ist Diplomat.		夫は外交官です。
+der Leibwächter	Der Leibwächter ist sehr groß.		ボディーガードはとても背が高いです。
+der Schlüsseldienst	Der Schlüsseldienst hat die Tür geöffnet.		鍵屋がドアを開けました。
+der Optiker	Der Optiker hat meine Augen geprüft.		眼鏡屋で目を調べました。
+der Übersetzer	Er arbeitet zu Hause als Übersetzer.		彼は家で働く翻訳家です。
+der Moderator	Der Moderator ist sehr lustig.		司会者はとても面白いです。
+der Komiker	Mein Bruder ist Komiker.		兄はお笑い芸人です。
+der Erfinder	Wer ist der Erfinder des Telefons?		電話の発明家は誰ですか。
+der Investor	Ein Investor muss die Risiken kennen.		投資家はリスクを知るべきです。
+verschwommen	Ohne Brille ist alles verschwommen.		眼鏡がないとぼやけた世界です。
+unsichtbar	Ich wäre gern unsichtbar.		目に見えない人になりたいです。
+identisch	Meine Tasche ist mit der da identisch.		私のかばんはそれとそっくりです。
+wasserdicht	Meine Tasche ist wasserdicht.		私のかばんは防水です。
+steil	Dieser Hügel ist zu steil.		この丘は急すぎます。
+hohl	Die Wand ist hohl.		壁の中は空洞です。
+rostig	Vorsicht, der Nagel ist rostig.		錆びた釘に注意してください。
+staubig	Der Dachboden ist alt und staubig.		屋根裏は古くてほこりっぽいです。
+düster	Dieses Büro ist zu düster.		この事務所は薄暗いです。
+schlammig	Meine Hose ist schlammig.		ズボンが泥だらけです。
+elastisch	Diese Hose ist elastisch.		伸縮性のあるズボンです。
+tragbar	Ist das Ladegerät tragbar?		充電器は携帯用ですか。
+der Dünger	Nehmen Sie nicht zu viel Dünger.		肥料をあげすぎないでください。
+die Scheune	Die Scheune ist abgebrannt.		納屋が燃えました。
+das Gewächshaus	Im Gewächshaus ist es warm.		温室の中は暖かいです。
+der Weinberg	Dieser Weinberg gehört meiner Familie.		このブドウ畑は家族の物です。
+der Obstgarten	Opa ist im Obstgarten.		祖父は果樹園にいます。
+das Pestizid	Dieses Pestizid ist gefährlich für Bienen.		この農薬はハチに危険です。
+das Vieh	Das Vieh ist auf dem Feld.		家畜が野原にいます。
+der Bienenstock	Im Baum ist ein Bienenstock.		木にハチの巣があります。
+die Windmühle	Die Windmühle dreht sich.		風車が回っています。
+die Landstraße	Die Landstraße ist nachts dunkel.		田舎道は夜暗いです。
+die Vogelscheuche	Die Vogelscheuche trägt einen Hut.		かかしが帽子をかぶっています。
+der Komet	Der Komet hat einen langen Schweif.		彗星は尾が長いです。
+die Sternschnuppe	Ich habe noch nie eine Sternschnuppe gesehen.		流れ星を見たことがありません。
+das Schwarze Loch	Das Schwarze Loch ist geheimnisvoll.		ブラックホールは不思議です。
+die Raumstation	Die Raumstation fliegt um die Erde.		宇宙ステーションは地球を回っています。
+der Magnet	Dieser Magnet ist sehr stark.		この磁石はとても強いです。
+die Bakterie	Diese Bakterie ist nicht gefährlich.		この細菌は危険ではありません。
+die Formel	Diese Formel ist einfach.		この公式は簡単です。
+der Wasserstoff	Dieses Auto fährt mit Wasserstoff.		この車は水素で走ります。
+das Kohlendioxid	Wir atmen Kohlendioxid aus.		人は二酸化炭素を吐きます。
+der Kreisverkehr	Auf dem Kreisverkehr sind Blumen.		ロータリーに花があります。
+die Straßenlaterne	Vor dem Haus steht eine Straßenlaterne.		家の前に街灯があります。
+die Feuerwache	Die Feuerwache ist gleich da.		消防署はすぐそこです。
+der Friedhof	Hinter der Kirche ist ein Friedhof.		教会の後ろに墓地があります。
+das Graffiti	Dieses Graffiti ist Kunst.		この落書きは芸術です。
+die Baustelle	Betreten Sie die Baustelle nicht.		工事現場に入らないでください。
+pfeifen	Ich will pfeifen lernen.		口笛を吹く練習をしたいです。
+klatschen	Alle fangen an zu klatschen.		みんな拍手するようになります。
+beten	Wir können nur beten.		祈ることしかできません。
+schleichen	Sie kann schleichen.		彼女は忍び足で歩くことができます。
+nachahmen	Kannst du diese Stimme nachahmen?		その声を真似することができますか。
+ungeschickt	Der Kellner ist ungeschickt.		その店員は不器用です。
+gesellig	Er ist nicht sehr gesellig.		彼はあまり社交的ではないです。
+listig	Der Plan ist listig.		ずる賢い計画です。
+naiv	Sei nicht so naiv!		そんなにお人よしではだめ！
+feige	Ich bin nicht feige.		私は臆病ではありません。
+empfindlich	Das Kind ist gegen Lärm empfindlich.		その子は音に敏感です。
+abergläubisch	Ich bin nicht abergläubisch.		私は迷信深い人ではありません。
+teilweise	Es ist teilweise meine Schuld.		部分的には私のせいです。
+buchstäblich	Was heißt das buchstäblich?		これは文字通りにはどういう意味ですか。
+im Voraus	Ich habe die Karten im Voraus gekauft.		前もって切符を買いました。
+unterdessen	Setzen Sie sich unterdessen hierhin.		その間にここに座っていてください。
+irgendwie	Ich muss irgendwie nach Hause.		何とかして家に帰らなければなりません。
+die Sommersprosse	Das ist eine Sommersprosse, kein Muttermal.		これはほくろではなくそばかすです。
+die Wimper	Du hast eine Wimper auf der Wange.		頬にまつげが付いています。
+die Rippe	Die gebrochene Rippe tut weh.		折れた肋骨が痛いです。
+die Wirbelsäule	Der Arzt hat meine Wirbelsäule untersucht.		医者が背骨を調べました。
+der Schädel	Im Museum war ein Schädel.		博物館で頭蓋骨を見ました。
+die Faust	Er schlug mit der Faust an die Tür.		彼は拳でドアをたたきました。
+die Handfläche	Meine Handfläche juckt.		手のひらがかゆいです。
+der Zeh	Mein Zeh guckt aus der Socke.		靴下から足の指が出ています。
+die Ferse	Der Schuh reibt an der Ferse.		靴がかかとにこすれます。
+das Blutgefäß	Dieses Blutgefäß ist sehr eng.		この血管はとても細いです。
+das Nasenloch	Dieses Nasenloch ist größer.		こちらの鼻の穴のほうが大きいです。
+der Schluckauf	Mein Schluckauf hört nicht auf.		しゃっくりが止まりません。
+das Asthma	Ich brauche ein Medikament gegen Asthma.		喘息の薬が必要です。
+die Migräne	Ein dunkles Zimmer hilft bei Migräne.		偏頭痛には暗い部屋がいいです。
+der Sonnenbrand	Der Sonnenbrand tut weh.		日焼けが痛いです。
+die Blase	Öffnen Sie die Blase am Fuß nicht.		足の水ぶくれをつぶさないでください。
+die Krücke	Geben Sie mir bitte die Krücke.		松葉杖を取ってください。
+die Trage	Der Patient liegt auf der Trage.		患者が担架に寝ています。
+der Impfstoff	Dieser Impfstoff ist sicher.		このワクチンは安全です。
+der Sirup	Der Sirup ist zu süß.		シロップが甘すぎます。
+der Nagelknipser	Der Nagelknipser ist in der Schublade.		爪切りは引き出しにあります。
+das Moskitonetz	Im Moskitonetz ist ein Loch.		蚊帳に穴があります。
+das Alibi	Ihr Alibi ist falsch.		彼女のアリバイはうそです。
+das Lösegeld	Die Familie hat das Lösegeld bezahlt.		家族が身代金を払いました。
+die Bohrmaschine	Die Bohrmaschine ist sehr laut.		ドリルはとてもうるさいです。
+der Haken	Der Haken ist abgefallen.		フックが取れました。
+der Schlauch	Im Schlauch ist ein Loch.		ホースに穴があります。
+der Schornstein	Wir müssen den Schornstein reinigen.		煙突を掃除しなければなりません。
+die Rolltreppe	Nehmen Sie die Rolltreppe.		エスカレーターに乗ってください。
+das Kreuzworträtsel	Dieses Kreuzworträtsel ist schwer.		このクロスワードは難しいです。
+das Skateboard	Ich möchte ein neues Skateboard.		新しいスケートボードが欲しいです。
+die Murmel	Die blaue Murmel gehört mir.		青いビー玉は私のです。
+die Probe	Die letzte Probe lief gut.		最後のリハーサルはうまくいきました。
+die Wiese	Die Wiese ist voller Blumen.		草原に花がいっぱいです。
+der Sumpf	Gehen Sie nicht durch den Sumpf.		沼を渡らないでください。
+die Schlucht	Ein Fluss fließt durch die Schlucht.		川が峡谷を流れています。
+die Lava	Aus dem Vulkan kommt Lava.		火山から溶岩が出ています。
+die Oase	Dieser Park ist eine Oase in der Stadt.		この公園は町のオアシスです。
+der Slang	Ich verstehe den Slang der Jugend nicht.		私は若者のスラングが分かりません。
+die Staatsbürgerschaft	Sie hat die doppelte Staatsbürgerschaft.		彼女は市民権を二つ持っています。
+der Muttersprachler	Ich möchte wie ein Muttersprachler sprechen.		ネイティブスピーカーのように話したいです。
+der Bildhauer	Kennen Sie diesen Bildhauer?		この彫刻家を知っていますか。
+der Bergarbeiter	Ein Bergarbeiter lebt gefährlich.		鉱夫の仕事は危険です。
+der Hirte	Der Hirte zählt die Schafe.		羊飼いが羊を数えています。
+die Nonne	Meine Tante ist Nonne.		おばは修道女です。

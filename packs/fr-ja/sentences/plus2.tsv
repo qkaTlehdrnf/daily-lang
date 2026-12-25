@@ -1,0 +1,582 @@
+# N3+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+首都	首都 に 住みたい です。	しゅと に すみたい です。	Je veux vivre dans la capitale.
+郊外	郊外 は 静か です。	こうがい は しずか です。	La banlieue est calme.
+高層ビル	ここ に 高層ビル が 建ちます。	ここ に こうそうビル が たちます。	On construit un gratte-ciel ici.
+塔	塔 が 傾いて います。	とう が かたむいて います。	La tour penche.
+噴水	噴水 に 硬貨 を 投げました。	ふんすい に こうか を なげました。	J'ai jeté une pièce dans la fontaine.
+路地	猫 が 路地 に 逃げました。	ねこ が ろじ に にげました。	Le chat s'est enfui dans la ruelle.
+横断歩道	横断歩道 の 前 で 止まって ください。	おうだんほどう の まえ で とまって ください。	Arrêtez-vous avant le passage piéton.
+歩行者	歩行者 に 注意 して ください。	ほこうしゃ に ちゅうい して ください。	Attention au piéton.
+花屋	駅 の 横 に 花屋 が あります。	えき の よこ に はなや が あります。	Il y a un fleuriste à côté de la gare.
+クリーニング店	クリーニング店 は どこ です か。	クリーニングてん は どこ です か。	Où est le pressing ?
+ショーウインドー	ショーウインドー を 見て います。	ショーウインドー を みて います。	Je regarde la vitrine.
+営業時間	営業時間 が 変わりました。	えいぎょうじかん が かわりました。	Les horaires d'ouverture ont changé.
+掘る	犬 は 土 を 掘る の が 好き です。	いぬ は つち を ほる の が すき です。	Les chiens aiment creuser.
+注ぐ	お茶 を 注ぎましょう か。	おちゃ を そそぎましょう か。	Je peux verser le thé ?
+裂く	この 紙 は 裂く の が 簡単 です。	この かみ は さく の が かんたん です。	Ce papier est facile à déchirer.
+包装する	皿 を 包装する 必要 が あります。	さら を ほうそうする ひつよう が あります。	Il faut emballer les assiettes.
+組み立てる	これ は 組み立てる の が 簡単 です。	これ は くみたてる の が かんたん です。	C'est facile à assembler.
+測る	これ は どう 測る の です か。	これ は どう はかる の です か。	Comment mesurer ça ?
+固定する	これ は どこ に 固定する の です か。	これ は どこ に こていする の です か。	Où faut-il fixer ça ?
+掃除機をかける	掃除機をかける こと が できます か。	そうじきをかける こと が できます か。	Peux-tu passer l'aspirateur ?
+こする	染み は 強く こする と いい です。	しみ は つよく こする と いい です。	Il faut frotter la tache fort.
+ほどく	犬 の ひも を ほどく こと が できます か。	いぬ の ひも を ほどく こと が できます か。	Je peux détacher le chien ?
+積む	箱 を 高く 積む の は 危険 です。	はこ を たかく つむ の は きけん です。	Il ne faut pas empiler les cartons trop haut.
+燃やす	ここ で ゴミ を 燃やす の は だめ です。	ここ で ゴミ を もやす の は だめ です。	On ne peut pas brûler les ordures ici.
+取り替える	タイヤ を 取り替える こと が できます か。	タイヤ を とりかえる こと が できます か。	Pouvez-vous changer les pneus ?
+広げる	入口 を 広げる こと が できます か。	いりぐち を ひろげる こと が できます か。	Peut-on élargir la porte ?
+短くする	文章 を 短くする 必要 が あります。	ぶんしょう を みじかくする ひつよう が あります。	Je dois raccourcir le texte.
+凍る	水 は 零度 で 凍る の です。	みず は れいど で こおる の です。	L'eau peut geler à zéro degré.
+消える	問題 は 自然 に 消える もの では ありません。	もんだい は しぜん に きえる もの では ありません。	Le problème ne va pas disparaître tout seul.
+現れる	星 が 現れる 時間 です。	ほし が あらわれる じかん です。	Les étoiles commencent à apparaître.
+回復する	回復する の に 時間 が かかります。	かいふくする の に じかん が かかります。	Il faut du temps pour se rétablir.
+遅らせる	旅行 を 遅らせる の は 嫌 です。	りょこう を おくらせる の は いや です。	Je ne veux pas reporter le voyage.
+キャンセルする	今 キャンセルする こと が できます か。	いま キャンセルする こと が できます か。	Puis-je annuler maintenant ?
+確かめる	もう 一度 確かめる こと が できます か。	もう いちど たしかめる こと が できます か。	Peux-tu vérifier encore une fois ?
+転機	今 が 転機 です。	いま が てんき です。	Nous sommes à un tournant.
+尖った	尖った 屋根 です。	とがった やね です。	Le toit est pointu.
+平ら	地球 は 平ら では ありません。	ちきゅう は たいら では ありません。	Le monde n'est pas plat.
+斜め	壁 が 少し 斜め です。	かべ が すこし ななめ です。	Le mur est un peu incliné.
+曲がった	曲がった 木 です。	まがった き です。	Cet arbre est tordu.
+透明	この 紙 は 透明 です。	この かみ は とうめい です。	Ce papier est transparent.
+滑りやすい	雪 の 道 は 滑りやすい です。	ゆき の みち は すべりやすい です。	Le chemin enneigé est glissant.
+べたべた	ご飯 が べたべた です。	ごはん が べたべた です。	Le riz est trop collant.
+頑丈	橋 は 頑丈 そう です。	はし は がんじょう そう です。	Le pont a l'air solide.
+壊れやすい	この 花瓶 は 壊れやすい です。	この かびん は こわれやすい です。	Ce vase est fragile.
+びっしり	字 が びっしり です。	じ が びっしり です。	Le texte est trop dense.
+逆さま	地図 が 逆さま です よ。	ちず が さかさま です よ。	Tu tiens la carte à l'envers.
+端	テーブル の 端 が 鋭い です。	テーブル の はし が するどい です。	Le bord de la table est coupant.
+隅	猫 が 隅 で 寝て います。	ねこ が すみ で ねて います。	Le chat dort dans le coin.
+穴	ネズミ が 穴 に 入りました。	ネズミ が あな に はいりました。	La souris est entrée dans le trou.
+夜明け	夜明け は きれい です。	よあけ は きれい です。	L'aube est belle.
+夕暮れ	夕暮れ は 静か です。	ゆうぐれ は しずか です。	Le crépuscule est calme.
+日没	日没 は 六時 です。	にちぼつ は ろくじ です。	Le coucher de soleil est à six heures.
+真夜中	もう 真夜中 です。	もう まよなか です。	Il est déjà minuit.
+明後日	明後日 は 休み です。	あさって は やすみ です。	Après-demain, c'est férié.
+一昨日	一昨日 は 雨 でした。	おととい は あめ でした。	Avant-hier, il a plu.
+十年	十年 で 大きく 変わりました。	じゅうねん で おおきく かわりました。	Beaucoup de choses ont changé en une décennie.
+時代	一つ の 時代 が 終わりました。	ひとつ の じだい が おわりました。	Une ère est finie.
+繁忙期	繁忙期 は 高い です。	はんぼうき は たかい です。	C'est cher en haute saison.
+新年	もうすぐ 新年 です。	もうすぐ しんねん です。	C'est bientôt le Nouvel An.
+結婚記念日	彼 は 結婚記念日 を 忘れました。	かれ は けっこんきねんび を わすれました。	Il a oublié l'anniversaire de mariage.
+力	彼 の 力 は すごい です。	かれ の ちから は すごい です。	Sa force est incroyable.
+バランス	仕事 と 生活 の バランス が 大切 です。	しごと と せいかつ の バランス が たいせつ です。	L'équilibre dans la vie est important.
+調和	色 の 調和 が いい です。	いろ の ちょうわ が いい です。	J'aime l'harmonie des couleurs.
+正義	正義 が 勝ちました。	せいぎ が かちました。	La justice a gagné.
+名誉	彼 は 名誉 の ため に 戦います。	かれ は めいよ の ため に たたかいます。	Il se bat pour l'honneur.
+名声	彼女 は 名声 が 欲しく ありません。	かのじょ は めいせい が ほしく ありません。	Elle ne cherche pas la renommée.
+謎	謎 が 解けました。	なぞ が とけました。	Le mystère est résolu.
+特権	それ は 王 の 特権 でした。	それ は おう の とっけん でした。	C'était un privilège du roi.
+復讐	この 映画 は 復讐 の 話 です。	この えいが は ふくしゅう の はなし です。	Ce film parle de vengeance.
+暴力	この 映画 は 暴力 が 多い です。	この えいが は ぼうりょく が おおい です。	Il y a beaucoup de violence dans ce film.
+脅威	この 病気 は 大きな 脅威 です。	この びょうき は おおきな きょうい です。	Cette maladie est une grande menace.
+不在	不在 の 間 に 電話 が ありました。	ふざい の あいだ に でんわ が ありました。	Quelqu'un a appelé pendant ton absence.
+存在	宇宙人 の 存在 を 信じます。	うちゅうにん の そんざい を しんじます。	Je crois à l'existence des extraterrestres.
+構造	文 の 構造 を 見て ください。	ぶん の こうぞう を みて ください。	Regardez la structure de la phrase.
+システム	システム が 止まりました。	システム が とまりました。	Le système est en panne.
+要素	天気 も 一つ の 要素 です。	てんき も ひとつ の ようそ です。	La météo est aussi un facteur.
+基準	基準 は 何 です か。	きじゅん は なん です か。	Quel est le critère ?
+限界	限界 は ありません。	げんかい は ありません。	Il n'y a pas de limite.
+例外	例外 は ありません。	れいがい は ありません。	Il n'y a aucune exception.
+役割	お金 は 大きな 役割 を 果たします。	おかね は おおきな やくわり を はたします。	L'argent joue un grand rôle.
+優先	安全 が 優先 です。	あんぜん が ゆうせん です。	La sécurité est la priorité.
+利点	若さ は 利点 です。	わかさ は りてん です。	La jeunesse est un avantage.
+欠点	何 に でも 欠点 が あります。	なん に でも けってん が あります。	Tout a un inconvénient.
+細部	彼女 は 細部 まで 見ます。	かのじょ は さいぶ まで みます。	Elle voit chaque détail.
+由来	由来 は 誰 も 知りません。	ゆらい は だれ も しりません。	Personne ne connaît son origine.
+象徴	この 象徴 の 意味 は 何 です か。	この しょうちょう の いみ は なん です か。	Que veut dire ce symbole ?
+跡	彼 は 跡 も 残さず 去りました。	かれ は あと も のこさず さりました。	Il est parti sans laisser de trace.
+慎重に	彼女 は 慎重に 運転 します。	かのじょ は しんちょうに うんてん します。	Elle conduit prudemment.
+ちょうど	ちょうど 一時間 かかります。	ちょうど いちじかん かかります。	Ça prend exactement une heure.
+徐々に	彼 は 徐々に 良く なって います。	かれ は じょじょに よく なって います。	Il va mieux petit à petit.
+こっそり	私たち は こっそり 会いました。	わたしたち は こっそり あいました。	Nous nous sommes vus en cachette.
+正直に言うと	正直に言うと おいしく ない です。	しょうじきにいうと おいしく ない です。	Franchement, ce n'est pas bon.
+幸い	幸い 雨 が 止みました。	さいわい あめ が やみました。	Heureusement, la pluie s'est arrêtée.
+残念ながら	残念ながら 切符 は 売り切れ です。	ざんねんながら きっぷ は うりきれ です。	Malheureusement, il n'y a plus de billets.
+間違いなく	間違いなく 家 に います。	まちがいなく いえ に います。	Il est sûrement à la maison.
+主に	客 は 主に 学生 です。	きゃく は おもに がくせい です。	Les clients sont principalement des étudiants.
+無駄に	お金 を 無駄に 使いました。	おかね を むだに つかいました。	Nous avons dépensé l'argent en vain.
+声に出して	彼 は 声に出して 考えます。	かれ は こえにだして かんがえます。	Il pense à voix haute.
+自ら	自ら 言いたい です。	みずから いいたい です。	Je veux le dire en personne.
+いずれにせよ	いずれにせよ もう 遅い です。	いずれにせよ もう おそい です。	De toute façon, c'est trop tard.
+ロビー	ロビー が 広い です。	ロビー が ひろい です。	Le hall est grand.
+フロント	フロント は 二十四時間 です。	フロント は にじゅうよんじかん です。	La réception est ouverte 24 heures sur 24.
+二人部屋	二人部屋 は いくら です か。	ふたりべや は いくら です か。	Combien coûte la chambre double ?
+展望台	展望台 は 無料 です。	てんぼうだい は むりょう です。	Le belvédère est gratuit.
+旅行会社	旅行会社 は 閉まって います。	りょこうかいしゃ は しまって います。	L'agence de voyages est fermée.
+入場料	入場料 が また 上がりました。	にゅうじょうりょう が また あがりました。	Le prix d'entrée a encore augmenté.
+時差	時差 は 数日 続きます。	じさ は すうじつ つづきます。	Le décalage horaire dure quelques jours.
+リゾート	リゾート で 一週間 過ごします。	リゾート で いっしゅうかん すごします。	Nous passons une semaine dans une station balnéaire.
+遊覧船	遊覧船 に 乗りたい です。	ゆうらんせん に のりたい です。	Je veux prendre un bateau de croisière.
+寺院	寺院 で は 静か に して ください。	じいん で は しずか に して ください。	Silence dans le temple, s'il vous plaît.
+大聖堂	大聖堂 は 広場 の 横 です。	だいせいどう は ひろば の よこ です。	La cathédrale est à côté de la place.
+地元の人	地元の人 は ここ で 食べます。	じもとのひと は ここ で たべます。	Chaque habitant du coin mange ici.
+身分証明書	身分証明書 を 家 に 忘れました。	みぶんしょうめいしょ を いえ に わすれました。	J'ai oublié ma carte d'identité à la maison.
+証明書	証明書 は どこ で もらえます か。	しょうめいしょ は どこ で もらえます か。	Où puis-je obtenir le certificat ?
+申込書	申込書 は あそこ に あります。	もうしこみしょ は あそこ に あります。	Le formulaire est là-bas.
+判子	判子 が ありません。	はんこ が ありません。	Je n'ai pas le tampon.
+ATM	ATM が 故障 して います。	ATM が こしょう して います。	Le distributeur est en panne.
+クレジットカード	クレジットカード を なくしました。	クレジットカード を なくしました。	J'ai perdu ma carte de crédit.
+口座番号	この 口座番号 は 違います。	この こうざばんごう は ちがいます。	Ce numéro de compte est faux.
+手数料	手数料 が 高すぎます。	てすうりょう が たかすぎます。	Les frais sont trop élevés.
+電気代の請求書	今回 の 電気代の請求書 は 高い です。	こんかい の でんきだいのせいきゅうしょ は たかい です。	Cette facture d'électricité est élevée.
+有効期限	有効期限 が 過ぎて います。	ゆうこうきげん が すぎて います。	La date d'expiration est passée.
+生年月日	生年月日 は いつ です か。	せいねんがっぴ は いつ です か。	Quelle est votre date de naissance ?
+国籍	彼 は 国籍 が 二つ あります。	かれ は こくせき が ふたつ あります。	Il a une deuxième nationalité.
+ビザ	ビザ は 明日 まで です。	ビザ は あした まで です。	Mon visa finit demain.
+書留	書留 が 届きました。	かきとめ が とどきました。	Une lettre recommandée est arrivée.
+郵便受け	鍵 は 郵便受け に あります。	かぎ は ゆうびんうけ に あります。	La clé est dans la boîte aux lettres.
+郵便配達員	犬 が 郵便配達員 に 吠えます。	いぬ が ゆうびんはいたついん に ほえます。	Le chien aboie après le facteur de la poste.
+非常口	非常口 を ふさがない で ください。	ひじょうぐち を ふさがない で ください。	Ne bloquez pas la sortie de secours.
+消火器	消火器 を 使えます か。	しょうかき を つかえます か。	Sais-tu utiliser un extincteur ?
+消防車	消防車 は 赤い です。	しょうぼうしゃ は あかい です。	Le camion de pompiers est rouge.
+爆発	爆発 の 音 を 聞きました。	ばくはつ の おと を ききました。	J'ai entendu l'explosion.
+煙	煙 で 目 が 痛い です。	けむり で め が いたい です。	La fumée me pique les yeux.
+炎	ろうそく の 炎 を 見ます。	ろうそく の ほのお を みます。	Je regarde la flamme de la bougie.
+毒	蛇 の 毒 は 危険 です。	へび の どく は きけん です。	Le poison du serpent est dangereux.
+誘拐	この 本 は 誘拐 の 話 です。	この ほん は ゆうかい の はなし です。	Ce livre raconte un enlèvement.
+人質	人質 を 救いました。	ひとじち を すくいました。	Ils ont sauvé l'otage.
+手錠	手錠 が きつい です。	てじょう が きつい です。	Les menottes sont trop serrées.
+指紋	指紋 で スマホ を 開きます。	しもん で スマホ を ひらきます。	J'ouvre mon téléphone avec mon empreinte digitale.
+監視カメラ	ここ に 監視カメラ が あります。	ここ に かんしカメラ が あります。	Il y a une caméra de surveillance ici.
+救助隊員	彼 は 救助隊員 です。	かれ は きゅうじょたいいん です。	Il est secouriste.
+応急処置	応急処置 は 命 を 救います。	おうきゅうしょち は いのち を すくいます。	Les premiers secours sauvent des vies.
+軟膏	この 軟膏 は 一日 二回 です。	この なんこう は いちにち にかい です。	Utilisez cette pommade deux fois par jour.
+抗生物質	抗生物質 は 風邪 に 効きません。	こうせいぶっしつ は かぜ に ききません。	Un antibiotique n'aide pas contre le rhume.
+痛み止め	痛み止め を 飲みました。	いたみどめ を のみました。	J'ai pris un antidouleur.
+ビタミン	毎日 ビタミン を 飲みます。	まいにち ビタミン を のみます。	Je prends une vitamine tous les jours.
+たんぱく質	もっと たんぱく質 を 取りましょう。	もっと たんぱくしつ を とりましょう。	Tu dois manger plus de protéine.
+発疹	発疹 が かゆい です。	ほっしん が かゆい です。	L'éruption cutanée gratte.
+あざ	あざ が まだ 消えません。	あざ が まだ きえません。	Le bleu est encore là.
+やけど	やけど に は 冷たい 水 が いい です。	やけど に は つめたい みず が いい です。	L'eau froide est bonne pour une brûlure.
+傷跡	傷跡 は ほとんど 見えません。	きずあと は ほとんど みえません。	On voit à peine la cicatrice.
+不眠症	コーヒー は 不眠症 に 悪い です。	コーヒー は ふみんしょう に わるい です。	Le café est mauvais pour l'insomnie.
+うつ病	彼女 は うつ病 を 乗り越えました。	かのじょ は うつびょう を のりこえました。	Elle a surmonté sa dépression.
+依存症	砂糖 の 依存症 か もしれません。	さとう の いぞんしょう か もしれません。	J'ai peut-être une addiction au sucre.
+麻酔	麻酔 が まだ 効いて います。	ますい が まだ きいて います。	L'anesthésie agit encore.
+注射器	注射器 が 怖い です。	ちゅうしゃき が こわい です。	J'ai peur de la seringue.
+小児科医	小児科医 は 優しい です。	しょうにかい は やさしい です。	Le pédiatre est gentil.
+ウェイター	ウェイター が メニュー を 持って きました。	ウェイター が メニュー を もって きました。	Le serveur a apporté le menu.
+前菜	前菜 は おいしかった です。	ぜんさい は おいしかった です。	L'entrée était délicieuse.
+メイン料理	まだ メイン料理 を 選んで いません。	まだ メインりょうり を えらんで いません。	Je n'ai pas encore choisi le plat principal.
+名物料理	名物料理 は 何 です か。	めいぶつりょうり は なん です か。	Quelle est votre spécialité ?
+ビュッフェ	ビュッフェ に デザート が 多い です。	ビュッフェ に デザート が おおい です。	Il y a beaucoup de desserts au buffet.
+常連	常連 は コーヒー が 無料 です。	じょうれん は コーヒー が むりょう です。	Un habitué a le café gratuit.
+ナプキン	ナプキン が 床 に 落ちました。	ナプキン が ゆか に おちました。	La serviette est tombée par terre.
+ストロー	ストロー なし で お願いします。	ストロー なし で おねがいします。	Sans paille, s'il vous plaît.
+爪楊枝	爪楊枝 が 折れました。	つまようじ が おれました。	Le cure-dent s'est cassé.
+栓抜き	栓抜き なし で 開けました。	せんぬき なし で あけました。	Je l'ai ouvert sans ouvre-bouteille.
+缶詰	晩ご飯 は 缶詰 です。	ばんごはん は かんづめ です。	Le dîner, c'est une boîte de conserve.
+残り物	残り物 は 冷蔵庫 に あります。	のこりもの は れいぞうこ に あります。	Les restes sont dans le frigo.
+食欲	散歩 する と 食欲 が 出ます。	さんぽ する と しょくよく が でます。	Une promenade donne de l'appétit.
+一口	一口 で 食べました。	ひとくち で たべました。	Il l'a mangé en une bouchée.
+電線	電線 が 切れました。	でんせん が きれました。	Le fil électrique est cassé.
+コンセント	コンセント が 使えません。	コンセント が つかえません。	La prise de courant ne marche pas.
+電池	電池 が 切れました。	でんち が きれました。	La pile est vide.
+修理	修理 は 高く ありません でした。	しゅうり は たかく ありません でした。	La réparation n'était pas chère.
+部品	この 部品 は もう ありません。	この ぶひん は もう ありません。	Cette pièce de rechange n'existe plus.
+取扱説明書	取扱説明書 が 長すぎます。	とりあつかいせつめいしょ が ながすぎます。	Le mode d'emploi est trop long.
+鋸	この 鋸 は 切れません。	この のこぎり は きれません。	Cette scie ne coupe pas bien.
+斧	斧 で 木 を 切りました。	おの で き を きりました。	Il a abattu l'arbre avec une hache.
+シャベル	雪 で シャベル が 必要 です。	ゆき で シャベル が ひつよう です。	Il faut une pelle pour la neige.
+ペンキ	白い ペンキ を 買いました。	しろい ペンキ を かいました。	J'ai acheté de la peinture murale blanche.
+ひび	ひび が 大きく なって います。	ひび が おおきく なって います。	La fissure grandit.
+錆	錆 を 落として ください。	さび を おとして ください。	Enlève la rouille.
+カビ	お風呂 に カビ が あります。	おふろ に カビ が あります。	Il y a de la moisissure dans la salle de bains.
+外向的	彼 は 私 より 外向的 です。	かれ は わたし より がいこうてき です。	Il est plus extraverti que moi.
+内向的	内向的 で も 悪く ありません。	ないこうてき で も わるく ありません。	Ce n'est pas mal d'être introverti.
+教養がある	教養がある よう に 見えます。	きょうようがある よう に みえます。	Il a l'air cultivé.
+有能	彼 は 有能 な 医者 です。	かれ は ゆうのう な いしゃ です。	C'est un médecin compétent.
+たくましい	彼 は とても たくましい です。	かれ は とても たくましい です。	Il est très musclé.
+青白い	彼 は 病気 で 青白い 顔 です。	かれ は びょうき で あおじろい かお です。	Il était malade et blême.
+優雅	彼 の 踊り は 優雅 です。	かれ の おどり は ゆうが です。	Il est élégant quand il danse.
+左利き	父 も 左利き です。	ちち も ひだりきき です。	Mon père est aussi gaucher.
+独身	私 は 独身 で 幸せ です。	わたし は どくしん で しあわせ です。	Je suis célibataire et heureux.
+裕福	裕福 な 人 に も 悩み が あります。	ゆうふく な ひと に も なやみ が あります。	Un homme aisé a aussi des soucis.
+ホームレス	その ホームレス は 空腹 です。	その ホームレス は くうふく です。	Le sans-abri a faim.
+専門家	彼女 の 父 は ワイン の 専門家 です。	かのじょ の ちち は ワイン の せんもんか です。	Son père est expert en vin.
+初心者	この 本 は 初心者 に いい です。	この ほん は しょしんしゃ に いい です。	Ce livre est bien pour un débutant.
+楽観的	私 は 将来 に 楽観的 です。	わたし は しょうらい に らっかんてき です。	Je suis optimiste pour l'avenir.
+悲観的	専門家 は 悲観的 です。	せんもんか は ひかんてき です。	L'expert est pessimiste.
+完璧	完璧 な 人 は いません。	かんぺき な ひと は いません。	Personne n'est parfait.
+ひどい	ひどい 一日 でした。	ひどい いちにち でした。	Ce jour était terrible.
+驚くべき	彼 の 話 は 驚くべき もの です。	かれ の はなし は おどろくべき もの です。	Son récit est étonnant.
+滑稽	滑稽 に 聞こえます。	こっけい に きこえます。	Ça a l'air ridicule.
+神秘的	彼 は 神秘的 な 男 です。	かれ は しんぴてき な おとこ です。	C'est un homme mystérieux.
+典型的	彼 の 典型的 な やり方 です。	かれ の てんけいてき な やりかた です。	C'est typique de lui.
+独特	彼 の 声 は 独特 です。	かれ の こえ は どくとく です。	Sa voix est unique.
+平凡	彼 は 平凡 な 人 です。	かれ は へいぼん な ひと です。	C'est un homme ordinaire.
+緊急	緊急 の 電話 が ありました。	きんきゅう の でんわ が ありました。	Il y a un appel urgent.
+混乱	会議 は 混乱 しました。	かいぎ は こんらん しました。	Le débat était chaotique.
+空席	ここ に 空席 が 一つ あります。	ここ に くうせき が ひとつ あります。	Il y a une place libre ici.
+不可欠	スマホ は 私 に 不可欠 です。	スマホ は わたし に ふかけつ です。	Mon téléphone m'est essentiel.
+永遠	愛 は 永遠 です。	あい は えいえん です。	L'amour est éternel.
+非公式	結果 は まだ 非公式 です。	けっか は まだ ひこうしき です。	Le résultat est encore officieux.
+家庭教師	家庭教師 を 探して います。	かていきょうし を さがして います。	Je cherche un professeur particulier.
+語学学校	語学学校 は 駅 の 横 です。	ごがくがっこう は えき の よこ です。	L'école de langues est à côté de la gare.
+動詞	動詞 は どこ です か。	どうし は どこ です か。	Où est le verbe ?
+名詞	名詞 を 一つ 書いて ください。	めいし を ひとつ かいて ください。	Écrivez un nom commun.
+形容詞	形容詞 を 一つ 足して ください。	けいようし を ひとつ たして ください。	Ajoutez un adjectif.
+語彙	彼女 は 語彙 が 豊か です。	かのじょ は ごい が ゆたか です。	Elle a un vocabulaire riche.
+訛り	彼女 の 訛り が 好き です。	かのじょ の なまり が すき です。	J'aime son accent.
+誤字	誤字 が 一つ あります。	ごじ が ひとつ あります。	Il y a une faute de frappe.
+百科事典	この 百科事典 は 二十冊 です。	この ひゃっかじてん は にじゅっさつ です。	Cette encyclopédie a vingt volumes.
+書き取り	書き取り は 嫌い です。	かきとり は きらい です。	Je déteste la dictée.
+アンケート	アンケート の 結果 が 出ました。	アンケート の けっか が でました。	Les résultats du sondage sont là.
+資格	この 仕事 に は 資格 が 必要 です。	この しごと に は しかく が ひつよう です。	Ce travail demande un brevet.
+ためらう	彼 は なぜ ためらう の です か。	かれ は なぜ ためらう の です か。	Pourquoi a-t-il commencé à hésiter ?
+辞退する	丁寧に 辞退する こと が できます。	ていねいに じたいする こと が できます。	Tu peux décliner poliment.
+諦める	私 は 諦める つもり は ありません。	わたし は あきらめる つもり は ありません。	Je ne veux pas abandonner.
+抵抗する	彼ら は 抵抗する つもり でした。	かれら は ていこうする つもり でした。	Ils ont essayé de résister.
+従う	規則 に 従う べき です。	きそく に したがう べき です。	Tu dois obéir aux règles.
+誘惑	誘惑 に 負けました。	ゆうわく に まけました。	J'ai cédé à la tentation.
+意志	意志 が あれば できます。	いし が あれば できます。	Il suffit d'avoir de la volonté.
+野心	野心 が 彼 を 滅ぼしました。	やしん が かれ を ほろぼしました。	L'ambition l'a détruit.
+決心	私 の 決心 は 固い です。	わたし の けっしん は かたい です。	Ma résolution est ferme.
+危険を冒す	私 は 危険を冒す つもり は ありません。	わたし は きけんをおかす つもり は ありません。	Je ne veux pas prendre un risque.
+ヨガ	ヨガ は 背中 に いい です。	ヨガ は せなか に いい です。	Le yoga est bon pour le dos.
+瞑想	瞑想 を 十分間 しました。	めいそう を じゅっぷんかん しました。	J'ai fait dix minutes de méditation.
+ジョギング	ジョギング の 後 は 疲れます。	ジョギング の あと は つかれます。	Je suis fatigué après le footing.
+マッサージ	マッサージ は 気持ちよかった です。	マッサージ は きもちよかった です。	Le massage était super.
+呼吸	彼 の 呼吸 は 遅い です。	かれ の こきゅう は おそい です。	Sa respiration est lente.
+脈	脈 が 速い です。	みゃく が はやい です。	Le pouls est rapide.
+カロリー	私 は カロリー を 数えません。	わたし は カロリー を かぞえません。	Je ne compte pas les calories.
+姿勢	姿勢 を 変えて ください。	しせい を かえて ください。	Change de posture.
+汗	汗 の におい が します。	あせ の におい が します。	Ça sent la sueur.
+いびきをかく	横 を 向けば いびきをかく こと は ない です。	よこ を むけば いびきをかく こと は ない です。	Sur le côté, tu ne vas pas ronfler.
+あくびをする	あくびをする の が 止まりません。	あくびをする の が とまりません。	Je n'arrête pas de bâiller.
+昼寝	昼寝 は 三十分 で 十分 です。	ひるね は さんじゅっぷん で じゅうぶん です。	Une sieste de 30 minutes suffit.
+友情	私たち の 友情 は 長い です。	わたしたち の ゆうじょう は ながい です。	Notre amitié est ancienne.
+知人	知人 が 仕事 を 紹介 して くれました。	ちじん が しごと を しょうかい して くれました。	Une connaissance m'a trouvé un travail.
+同級生	彼 は 昔 の 同級生 です。	かれ は むかし の どうきゅうせい です。	C'est un ancien camarade de classe.
+ルームメイト	新しい ルームメイト を 探して います。	あたらしい ルームメイト を さがして います。	Je cherche un nouveau colocataire.
+別れ	別れ の 後 彼 は 引っ越しました。	わかれ の あと かれ は ひっこしました。	Après la rupture, il a déménagé.
+歓迎会	歓迎会 は 楽しかった です。	かんげいかい は たのしかった です。	La fête de bienvenue était sympa.
+主人	主人 が 料理 を 用意 しました。	しゅじん が りょうり を ようい しました。	L'hôte a préparé le repas.
+集まり	集まり に 行けません。	あつまり に いけません。	Je ne peux pas aller à la réunion entre amis.
+お見合い	お見合い は どう でした か。	おみあい は どう でした か。	Comment était le rendez-vous arrangé ?
+秩序	秩序 が 必要 です。	ちつじょ が ひつよう です。	Il faut de l'ordre public.
+隣町	隣町 まで 歩きました。	となりまち まで あるきました。	J'ai marché jusqu'à la ville voisine.
+チームワーク	いい チームワーク でした！	いい チームワーク でした！	C'était un beau travail d'équipe !
+小石	子ども が 小石 を 拾いました。	こども が こいし を ひろいました。	L'enfant a ramassé un caillou.
+煉瓦	煉瓦 が 落ちました！	れんが が おちました！	Une brique est tombée !
+セメント	セメント が 一袋 必要 です。	セメント が ひとふくろ ひつよう です。	Il faut un sac de ciment.
+ゴム	ゴム の におい が します。	ゴム の におい が します。	Ça sent le caoutchouc.
+ダイヤモンド	ダイヤモンド が 光ります。	ダイヤモンド が ひかります。	Le diamant brille.
+宝石	泥棒 が 宝石 を 盗みました。	どろぼう が ほうせき を ぬすみました。	Le voleur a volé un bijou.
+氷	氷 が 溶けました。	こおり が とけました。	Le glaçon a fondu.
+水滴	窓 に 水滴 が ついて います。	まど に すいてき が ついて います。	Il y a une goutte d'eau sur la fenêtre.
+泡	石鹸 の 泡 が 立ちます。	せっけん の あわ が たちます。	Le savon fait de la mousse.
+化学物質	水 の 中 に 化学物質 が ありました。	みず の なか に かがくぶっしつ が ありました。	On a trouvé un produit chimique dans l'eau.
+粉	白い 粉 が あります。	しろい こな が あります。	Il y a de la poudre blanche.
+ラベル	ラベル が 取れました。	ラベル が とれました。	L'étiquette s'est décollée.
+乗り場	乗り場 で 待って います。	のりば で まって います。	J'attends sur le quai.
+急行列車	急行列車 に 乗り遅れました。	きゅうこうれっしゃ に のりおくれました。	J'ai raté le train express.
+車両	私たち の 車両 は 五番 です。	わたしたち の しゃりょう は ごばん です。	Notre wagon est le numéro cinq.
+鉄道	祖父 は 鉄道 で 働いて いました。	そふ は てつどう で はたらいて いました。	Papi travaillait au chemin de fer.
+車掌	車掌 に 聞きます。	しゃしょう に ききます。	Je vais demander au contrôleur.
+乗り換え	乗り換え は 簡単 です。	のりかえ は かんたん です。	La correspondance est facile.
+ヘルメット	ヘルメット が 頭 を 守りました。	ヘルメット が あたま を まもりました。	Le casque a protégé ma tête.
+ヘリコプター	ヘリコプター の 音 が します。	ヘリコプター の おと が します。	J'entends un hélicoptère.
+レッカー車	レッカー車 が 私 の 車 を 運びました。	レッカーしゃ が わたし の くるま を はこびました。	La dépanneuse a pris ma voiture.
+近道	近道 で 行きましょう。	ちかみち で いきましょう。	Prenons le raccourci.
+速度制限	速度制限 を 守って ください。	そくどせいげん を まもって ください。	Respectez la limitation de vitesse.
+標識	この 標識 の 意味 は 何 です か。	この ひょうしき の いみ は なん です か。	Que veut dire ce panneau ?
+値札	値札 を 取って ください。	ねふだ を とって ください。	Enlevez l'étiquette de prix, s'il vous plaît.
+カート	カート が いっぱい です。	カート が いっぱい です。	Le chariot est plein.
+商品券	この 商品券 は 一年 使えます。	この しょうひんけん は いちねん つかえます。	Ce bon d'achat est valable un an.
+中古	この 本 は 中古 です。	この ほん は ちゅうこ です。	Ce livre est d'occasion.
+粗悪	粗悪 な 物 は 買いません。	そあく な もの は かいません。	Je n'achète rien de mauvaise qualité.
+注文	私 の 注文 を 確認 して ください。	わたし の ちゅうもん を かくにん して ください。	Vérifiez ma commande, s'il vous plaît.
+分割払い	分割払い は もっと 高い です。	ぶんかつはらい は もっと たかい です。	Le paiement échelonné coûte plus cher.
+売り切れ	赤 は もう 売り切れ です。	あか は もう うりきれ です。	Le modèle rouge est déjà épuisé.
+クーポン	クーポン は 今日 まで です。	クーポン は きょう まで です。	Le bon de réduction finit aujourd'hui.
+開店	開店 は 来週 です。	かいてん は らいしゅう です。	L'ouverture est la semaine prochaine.
+特価品	牛乳 が 特価品 です。	ぎゅうにゅう が とっかひん です。	Le lait est en promotion spéciale.
+生態系	生態系 を 守りましょう。	せいたいけい を まもりましょう。	Il faut protéger l'écosystème.
+絶滅	絶滅 を 防ぎましょう。	ぜつめつ を ふせぎましょう。	Il faut empêcher l'extinction.
+温室効果ガス	牛 は 温室効果ガス を 出します。	うし は おんしつこうかガス を だします。	Les vaches produisent du gaz à effet de serre.
+太陽光エネルギー	太陽光エネルギー は きれい です。	たいようこうエネルギー は きれい です。	L'énergie solaire est propre.
+原子力	彼ら は 原子力 に 反対 です。	かれら は げんしりょく に はんたい です。	Ils sont contre l'énergie nucléaire.
+北極	北極 に ペンギン は いません。	ほっきょく に ペンギン は いません。	Il n'y a pas de manchots au pôle Nord.
+氷河	氷河 の 上 を 歩きました。	ひょうが の うえ を あるきました。	Nous avons marché sur le glacier.
+赤道	船 が 赤道 を 越えました。	ふね が せきどう を こえました。	Le bateau a passé l'équateur.
+大気	大気 が 私たち を 守ります。	たいき が わたしたち を まもります。	L'atmosphère nous protège.
+ゴミ捨て場	ゴミ捨て場 は 臭い です。	ゴミすてば は くさい です。	La décharge sent mauvais.
+生放送	生放送 で 間違えました。	なまほうそう で まちがえました。	Il s'est trompé pendant la diffusion en direct.
+記者会見	大統領 が 記者会見 を 開きました。	だいとうりょう が きしゃかいけん を ひらきました。	Le président a tenu une conférence de presse.
+編集者	彼 は 雑誌 の 編集者 です。	かれ は ざっし の へんしゅうしゃ です。	Il est rédacteur dans un magazine.
+読者	作家 は 読者 の こと を 考えます。	さっか は どくしゃ の こと を かんがえます。	L'écrivain pense au lecteur.
+ポスター	この ポスター は 古い です。	この ポスター は ふるい です。	Cette affiche est ancienne.
+パンフレット	パンフレット に 地図 が あります。	パンフレット に ちず が あります。	Il y a un plan dans la brochure.
+スローガン	新しい スローガン が 必要 です。	あたらしい スローガン が ひつよう です。	Il nous faut un nouveau slogan.
+検閲	彼ら は 検閲 に 反対 です。	かれら は けんえつ に はんたい です。	Ils sont contre la censure.
+有名人	彼女 は 今 有名人 です。	かのじょ は いま ゆうめいじん です。	Elle est une célébrité maintenant.
+スキャンダル	スキャンダル で 大臣 が 辞めました。	スキャンダル で だいじん が やめました。	Le ministre est parti à cause du scandale.
+書き込み	この 書き込み は 失礼 です。	この かきこみ は しつれい です。	Ce commentaire est impoli.
+招待状	招待状 を 書いて います。	しょうたいじょう を かいて います。	J'écris un carton d'invitation.
+パレード	子供 は パレード が 好き です。	こども は パレード が すき です。	Les enfants adorent le défilé.
+衣装	衣装 を 自分 で 作りました。	いしょう を じぶん で つくりました。	J'ai fait le déguisement moi-même.
+仮面	仮面 を 取って ください。	かめん を とって ください。	Enlevez le masque.
+リボン	リボン を 切って ください。	リボン を きって ください。	Coupez le ruban.
+カーニバル	カーニバル で 踊りました。	カーニバル で おどりました。	Nous avons dansé au carnaval.
+手品師	手品師 に なりたい です。	てじなし に なりたい です。	Je veux être magicien.
+操り人形	この 操り人形 は 木 で できて います。	この あやつりにんぎょう は き で できて います。	Cette marionnette est en bois.
+竜	竜 は 怖く ない です。	りゅう は こわく ない です。	Je n'ai pas peur du dragon.
+妖精	妖精 に は 羽 が あります。	ようせい に は はね が あります。	La fée a des ailes.
+魔女	魔女 は 黒い 猫 を 飼って います。	まじょ は くろい ねこ を かって います。	La sorcière a un chat noir.
+巨人	巨人 が 寝て います。	きょじん が ねて います。	Le géant dort.
+小人	小人 が 金 を 見つけました。	こびと が きん を みつけました。	Le nain a trouvé de l'or.
+怪物	その 怪物 は 優しい です。	その かいぶつ は やさしい です。	Ce monstre est gentil.
+吸血鬼	吸血鬼 は 夜 に 出ます。	きゅうけつき は よる に でます。	Le vampire sort la nuit.
+人魚	人魚 は 海 に 住んで います。	にんぎょ は うみ に すんで います。	La sirène vit dans la mer.
+魔法	魔法 は 夜中 に 消えます。	まほう は よなか に きえます。	La magie finit à minuit.
+盾	この 盾 は 重い です。	この たて は おもい です。	Ce bouclier est lourd.
+お城	お城 を 見学 しました。	おしろ を けんがく しました。	Nous avons visité le château.
+王座	王座 は 空いて います。	おうざ は あいて います。	Le trône est vide.
+角度	角度 を 測って ください。	かくど を はかって ください。	Mesurez l'angle.
+曲線	この 曲線 は 美しい です。	この きょくせん は うつくしい です。	Cette courbe est belle.
+直線	これ は 直線 では ありません。	これ は ちょくせん では ありません。	Ce n'est pas une ligne droite.
+立方体	氷 は 立方体 の 形 です。	こおり は りっぽうたい の かたち です。	La glace a la forme d'un cube.
+分数	この 分数 は 難しい です。	この ぶんすう は むずかしい です。	Cette fraction est difficile.
+方程式	方程式 が 間違って います。	ほうていしき が まちがって います。	L'équation est fausse.
+幅	幅 が 分かります か。	はば が わかります か。	Connaissez-vous la largeur ?
+深さ	深さ を 測りましょう。	ふかさ を はかりましょう。	Mesurons la profondeur.
+直径	円 の 直径 を 測って ください。	えん の ちょっけい を はかって ください。	Mesurez le diamètre du cercle.
+体積	氷 は 水 より 体積 が 大きい です。	こおり は みず より たいせき が おおきい です。	La glace a un plus grand volume que l'eau.
+合計	合計 を 確認 して ください。	ごうけい を かくにん して ください。	Vérifiez la somme.
+オウム	うち の オウム は 緑色 です。	うち の オウム は みどりいろ です。	Notre perroquet est vert.
+白鳥	白鳥 は 首 が 長い です。	はくちょう は くび が ながい です。	Le cygne a un long cou.
+カラス	カラス が 屋根 に います。	カラス が やね に います。	Le corbeau est sur le toit.
+スズメ	スズメ は とても 小さい です。	スズメ は とても ちいさい です。	Le moineau est très petit.
+ダチョウ	ダチョウ は 速く 走ります。	ダチョウ は はやく はしります。	L'autruche court vite.
+ハムスター	ハムスター が 逃げました！	ハムスター が にげました！	Le hamster s'est échappé !
+ハリネズミ	ハリネズミ は 冬 に 眠ります。	ハリネズミ は ふゆ に ねむります。	Le hérisson dort en hiver.
+カバ	カバ は 危険 です。	カバ は きけん です。	L'hippopotame est dangereux.
+サイ	サイ は 絶滅 しそう です。	サイ は ぜつめつ しそう です。	Le rhinocéros est menacé.
+カンガルー	カンガルー は オーストラリア に います。	カンガルー は オーストラリア に います。	Le kangourou vit en Australie.
+ゴリラ	ゴリラ が バナナ を 食べて います。	ゴリラ が バナナ を たべて います。	Le gorille mange une banane.
+ヒョウ	ヒョウ は 夜 に 狩り を します。	ヒョウ は よる に かり を します。	Le léopard chasse la nuit.
+哺乳瓶	哺乳瓶 を 洗って ください。	ほにゅうびん を あらって ください。	Lave le biberon, s'il te plaît.
+ベビーベッド	ベビーベッド を 組み立てました。	ベビーベッド を くみたてました。	J'ai monté le berceau.
+子守歌	この 子守歌 を 知って います か。	この こもりうた を しって います か。	Connais-tu cette berceuse ?
+滑り台	滑り台 で 遊ぼう！	すべりだい で あそぼう！	Allons sur le toboggan !
+養子縁組	彼ら は 養子縁組 を 考えて います。	かれら は ようしえんぐみ を かんがえて います。	Ils pensent à l'adoption.
+妊娠	妊娠 中 は お酒 を 飲まない で ください。	にんしん なか は おさけ を のまない で ください。	Pas d'alcool pendant la grossesse.
+助産師	姉 は 助産師 です。	あね は じょさんし です。	Ma sœur est sage-femme.
+世話	祖母 が 子供 の 世話 を します。	そぼ が こども の せわ を します。	Mamie s'occupe de la garde d'enfants.
+幼児	幼児 は たくさん 寝ます。	ようじ は たくさん ねます。	Un tout-petit a besoin de beaucoup dormir.
+ホッチキス	ホッチキス が 壊れました。	ホッチキス が こわれました。	L'agrafeuse est cassée.
+クリップ	クリップ が 床 に 落ちました。	クリップ が ゆか に おちました。	Le trombone est tombé par terre.
+はんこ	はんこ が ありません。	はんこ が ありません。	Il n'y a pas de tampon.
+プロジェクター	プロジェクター が 動きません。	プロジェクター が うごきません。	Le vidéoprojecteur ne marche pas.
+交代勤務	看護師 は 交代勤務 です。	かんごし は こうたいきんむ です。	Les infirmières font du travail posté.
+辞職	辞職 の 手紙 を 書きます。	じしょく の てがみ を かきます。	J'écris ma lettre de démission.
+年金	年金 が 少なすぎます。	ねんきん が すくなすぎます。	La pension de retraite est trop petite.
+研修生	私 は ここ の 研修生 です。	わたし は ここ の けんしゅうせい です。	Je suis stagiaire ici.
+ホワイトボード	ホワイトボード を 消して ください。	ホワイトボード を けして ください。	Effacez le tableau blanc, s'il vous plaît.
+掲示板	掲示板 に お知らせ が あります。	けいじばん に おしらせ が あります。	Il y a des nouvelles sur le tableau d'affichage.
+マイク	マイク に 向かって 話して ください。	マイク に むかって はなして ください。	Parlez dans le micro.
+ケーブル	ケーブル に 触らない で ください。	ケーブル に さわらない で ください。	Ne touchez pas le câble.
+タブレット	タブレット を 充電 しなければ なりません。	タブレット を じゅうでん しなければ なりません。	Je dois charger la tablette.
+ドローン	ドローン で 写真 を 撮りました。	ドローン で しゃしん を とりました。	J'ai pris des photos avec un drone.
+検索エンジン	検索エンジン で 見つけました。	けんさくエンジン で みつけました。	Je l'ai trouvé avec un moteur de recherche.
+絵文字	この 絵文字 の 意味 は 何 です か。	この えもじ の いみ は なん です か。	Que veut dire cet émoji ?
+ロボット掃除機	猫 は ロボット掃除機 を 怖がります。	ねこ は ロボットそうじき を こわがります。	Le chat a peur de l'aspirateur robot.
+電波	山 で は 電波 が 弱い です。	やま で は でんぱ が よわい です。	Le réseau est faible à la montagne.
+仮想現実	仮想現実 は 本物 の よう です。	かそうげんじつ は ほんもの の よう です。	La réalité virtuelle semble vraie.
+船員	祖父 は 船員 でした。	そふ は せんいん でした。	Papi était marin.
+帆	風 で 帆 が 破れました。	かぜ で ほ が やぶれました。	Le vent a déchiré la voile.
+潜水艦	潜水艦 に 乗って みたい です。	せんすいかん に のって みたい です。	J'aimerais monter dans un sous-marin.
+ライフセーバー	今日 は ライフセーバー が いません。	きょう は ライフセーバー が いません。	Il n'y a pas de maître-nageur aujourd'hui.
+救命ボート	救命ボート は 船 の 後ろ に あります。	きゅうめいボート は ふね の うしろ に あります。	Le canot de sauvetage est à l'arrière du bateau.
+サンゴ	サンゴ に 触らない で ください。	サンゴ に さわらない で ください。	Ne touchez pas le corail.
+潮	潮 に 気 を つけて ください。	しお に き を つけて ください。	Attention à la marée.
+カモメ	カモメ の 声 が 聞こえます。	カモメ の こえ が きこえます。	J'entends une mouette.
+カヌー	カヌー が ひっくり返りました。	カヌー が ひっくりかえりました。	Le canoë s'est retourné.
+砂の城	波 が 砂の城 を 壊しました。	なみ が すなのしろ を こわしました。	Une vague a détruit le château de sable.
+航海	航海 は 十日 かかります。	こうかい は とうか かかります。	La navigation dure dix jours.
+ドーナツ	この ドーナツ は 甘すぎます。	この ドーナツ は あますぎます。	Ce beignet est trop sucré.
+クロワッサン	クロワッサン は まだ 温かい です。	クロワッサン は まだ あたたかい です。	Le croissant est encore chaud.
+生クリーム	私 は 生クリーム が 大好き です。	わたし は なまクリーム が だいすき です。	J'adore la crème chantilly.
+レモネード	レモネード を 自分 で 作りました。	レモネード を じぶん で つくりました。	J'ai fait la citronnade moi-même.
+ハーブティー	ハーブティー は 体 に いい です。	ハーブティー は からだ に いい です。	La tisane est bonne pour la santé.
+ミルクセーキ	ミルクセーキ が とても 濃い です。	ミルクセーキ が とても こい です。	Le milk-shake est très épais.
+パンケーキ	パンケーキ が 焦げました。	パンケーキ が こげました。	La crêpe est brûlée.
+角氷	角氷 が 溶けました。	かくごおり が とけました。	Le glaçon a fondu.
+オーブン	オーブン は まだ 熱い です。	オーブン は まだ あつい です。	Le four est encore chaud.
+ミキサー	ミキサー が うるさい です。	ミキサー が うるさい です。	Le mixeur est trop bruyant.
+トースター	新しい トースター が 要ります。	あたらしい トースター が いります。	Il nous faut un nouveau grille-pain.
+エプロン	エプロン が 汚れて います。	エプロン が よごれて います。	Le tablier est sale.
+テーブルクロス	テーブルクロス に 染み が あります。	テーブルクロス に しみ が あります。	Il y a une tache sur la nappe.
+カリカリ	私 は カリカリ が 好き です。	わたし は カリカリ が すき です。	Je l'aime bien croustillant.
+脂っこい	この チーズ は 脂っこい です。	この チーズ は あぶらっこい です。	Ce fromage est gras.
+味が薄い	塩 が ない と 味が薄い です。	しお が ない と あじがうすい です。	Sans sel, c'est fade.
+生	生 で 食べられます か。	なま で たべられます か。	On peut le manger cru ?
+腐った	腐った 匂い が します。	くさった におい が します。	Ça sent le pourri.
+ジューシー	ステーキ が ジューシー です。	ステーキ が ジューシー です。	Le steak est juteux.
+クリーミー	ヨーグルト が クリーミー です。	ヨーグルト が クリーミー です。	Le yaourt est crémeux.
+風味	どんな 風味 が 好き です か。	どんな ふうみ が すき です か。	Quelle saveur aimez-vous ?
+焦げた	焦げた 匂い が します。	こげた におい が します。	Ça sent le brûlé.
+祝う	みんな で 彼 を 祝う つもり です。	みんな で かれ を いわう つもり です。	Il faut le féliciter.
+慰める	どう 彼女 を 慰める の です か。	どう かのじょ を なぐさめる の です か。	Comment la consoler ?
+励ます	あなた を 励ます ため に 書きます。	あなた を はげます ため に かきます。	Je veux t'encourager.
+批判する	彼 を 批判する つもり は ない です。	かれ を ひはんする つもり は ない です。	Je ne veux pas le critiquer.
+無視する	この 問題 を 無視する こと は できません。	この もんだい を むしする こと は できません。	On ne peut pas ignorer ce problème.
+話を遮る	話を遮る の は やめて ください。	はなしをさえぎる の は やめて ください。	Il ne faut pas interrompre.
+からかう	友達 を からかう の は よく ない です。	ともだち を からかう の は よく ない です。	Il ne faut pas taquiner ses amis.
+脅す	誰 も 脅す べき では ありません。	だれ も おどす べき では ありません。	Il ne faut menacer personne.
+裏切る	彼 が 裏切る はず は ありません。	かれ が うらぎる はず は ありません。	Il ne va jamais nous trahir.
+騙す	彼 を 騙す の は 簡単 です。	かれ を だます の は かんたん です。	Il est facile de le tromper.
+吸収する	植物 は 水 を 吸収する 必要 が あります。	しょくぶつ は みず を きゅうしゅうする ひつよう が あります。	Les plantes doivent absorber de l'eau.
+収集する	コイン を 収集する つもり です。	コイン を しゅうしゅうする つもり です。	Je veux collectionner des pièces.
+崩れる	橋 が 崩れる と 思います。	はし が くずれる と おもいます。	Le pont va s'effondrer.
+組み合わせる	仕事 と 旅行 を 組み合わせる つもり です。	しごと と りょこう を くみあわせる つもり です。	Je veux combiner travail et voyage.
+爆発する	電池 が 爆発する こと も あります。	でんち が ばくはつする こと も あります。	La batterie peut exploser.
+浮く	この 船 は 浮く の です か。	この ふね は うく の です か。	Ce bateau peut-il flotter ?
+流れる	水 が 流れる まで 待ちます。	みず が ながれる まで まちます。	Laissez couler l'eau.
+縮む	お湯 で 洗う と 服 が 縮む ので 注意 して ください。	おゆ で あらう と ふく が ちぢむ ので ちゅうい して ください。	Les vêtements peuvent rétrécir à l'eau chaude.
+分ける	ケーキ を 四つ に 分ける つもり です。	ケーキ を よっつ に わける つもり です。	Il faut partager le gâteau en quatre.
+積み上げる	椅子 は 積み上げる こと が できます。	いす は つみあげる こと が できます。	On peut empiler les chaises.
+水漏れする	蛇口 が 水漏れする こと も あります。	じゃぐち が みずもれする こと も あります。	Le robinet risque de fuir.
+適応する	適応する の は 簡単 では ありません。	てきおうする の は かんたん では ありません。	Ce n'est pas facile de s'adapter.
+ジェットコースター	ジェットコースター に また 乗りましょう！	ジェットコースター に また のりましょう！	Refaisons les montagnes russes !
+観覧車	観覧車 が ゆっくり 回ります。	かんらんしゃ が ゆっくり まわります。	La grande roue tourne lentement.
+水族館	水族館 は 六時 に 閉まります。	すいぞくかん は ろくじ に しまります。	L'aquarium ferme à six heures.
+自動販売機	自動販売機 が 壊れて います。	じどうはんばいき が こわれて います。	Le distributeur de boissons est en panne.
+フリーマーケット	フリーマーケット は 日曜日 です。	フリーマーケット は にちようび です。	Le marché aux puces est le dimanche.
+双眼鏡	双眼鏡 を 貸して ください。	そうがんきょう を かして ください。	Prête-moi les jumelles, s'il te plaît.
+日焼け止め	日焼け止め を 忘れました。	ひやけとめ を わすれました。	J'ai oublié la crème solaire.
+サングラス	サングラス を なくしました。	サングラス を なくしました。	J'ai perdu mes lunettes de soleil.
+パラソル	風 で パラソル が 飛びました。	かぜ で パラソル が とびました。	Le vent a emporté le parasol.
+ハンモック	ハンモック は 木 の 間 に あります。	ハンモック は き の あいだ に あります。	Le hamac est entre deux arbres.
+ピクニック	雨 で ピクニック は 中止 です。	あめ で ピクニック は ちゅうし です。	Le pique-nique est annulé à cause de la pluie.
+試着室	試着室 は 空いて います。	しちゃくしつ は あいて います。	La cabine d'essayage est libre.
+心理学者	その 心理学者 は 本 を 書きました。	その しんりがくしゃ は ほん を かきました。	Le psychologue a écrit un livre.
+哲学者	彼 は 有名 な 哲学者 でした。	かれ は ゆうめい な てつがくしゃ でした。	C'était un philosophe célèbre.
+歴史家	おじ は 歴史家 です。	おじ は れきしか です。	Mon oncle est historien.
+外交官	夫 は 外交官 です。	おっと は がいこうかん です。	Mon mari est diplomate.
+ボディーガード	ボディーガード は とても 背 が 高い です。	ボディーガード は とても せ が たかい です。	Le garde du corps est très grand.
+鍵屋	鍵屋 が ドア を 開けました。	かぎや が ドア を あけました。	Le serrurier a ouvert la porte.
+眼鏡屋	眼鏡屋 で 目 を 調べました。	めがねや で め を しらべました。	L'opticien a vérifié mes yeux.
+翻訳家	彼 は 家 で 働く 翻訳家 です。	かれ は いえ で はたらく ほんやくか です。	Il travaille à la maison comme traducteur.
+司会者	司会者 は とても 面白い です。	しかいしゃ は とても おもしろい です。	Le présentateur est très drôle.
+お笑い芸人	兄 は お笑い芸人 です。	あに は おわらいげいにん です。	Mon frère est humoriste.
+発明家	電話 の 発明家 は 誰 です か。	でんわ の はつめいか は だれ です か。	Qui est l'inventeur du téléphone ?
+投資家	投資家 は リスク を 知る べき です。	とうしか は リスク を しる べき です。	Un investisseur doit connaître les risques.
+ぼやけた	眼鏡 が ない と ぼやけた 世界 です。	めがね が ない と ぼやけた せかい です。	Sans lunettes, tout est flou.
+湿っぽい	コート は まだ 湿っぽい です。	コート は まだ しめっぽい です。	Le manteau est encore humide.
+目に見えない	目に見えない 人 に なりたい です。	めにみえない ひと に なりたい です。	J'aimerais être invisible.
+そっくり	私 の かばん は それ と そっくり です。	わたし の かばん は それ と そっくり です。	Mon sac est identique à celui-là.
+防水	私 の かばん は 防水 です。	わたし の かばん は ぼうすい です。	Mon sac est imperméable.
+空洞	壁 の 中 は 空洞 です。	かべ の なか は くうどう です。	Le mur est creux.
+錆びた	錆びた 釘 に 注意 して ください。	さびた くぎ に ちゅうい して ください。	Attention, ce clou est rouillé.
+ほこりっぽい	屋根裏 は 古くて ほこりっぽい です。	やねうら は ふるくて ほこりっぽい です。	Le grenier est vieux et poussiéreux.
+巨大	その 犬 は 巨大 でした。	その いぬ は きょだい でした。	Le chien était énorme.
+薄暗い	この 事務所 は 薄暗い です。	この じむしょ は うすぐらい です。	Ce bureau est trop sombre.
+泥だらけ	ズボン が 泥だらけ です。	ズボン が どろだらけ です。	Mon pantalon est boueux.
+伸縮性のある	伸縮性のある ズボン です。	しんしゅくせいのある ズボン です。	Ce pantalon est élastique.
+携帯用	充電器 は 携帯用 です か。	じゅうでんき は けいたいよう です か。	Le chargeur est-il portatif ?
+肥料	肥料 を あげすぎない で ください。	ひりょう を あげすぎない で ください。	N'utilisez pas trop d'engrais.
+納屋	納屋 が 燃えました。	なや が もえました。	La grange a brûlé.
+温室	温室 の 中 は 暖かい です。	おんしつ の なか は あたたかい です。	Il fait chaud dans la serre.
+ブドウ畑	この ブドウ畑 は 家族 の 物 です。	この ブドウばたけ は かぞく の もの です。	Ce vignoble est à ma famille.
+果樹園	祖父 は 果樹園 に います。	そふ は かじゅえん に います。	Papi est dans le verger.
+農薬	この 農薬 は ハチ に 危険 です。	この のうやく は ハチ に きけん です。	Ce pesticide est dangereux pour les abeilles.
+家畜	家畜 が 野原 に います。	かちく が のはら に います。	Le bétail est dans le champ.
+ハチの巣	木 に ハチの巣 が あります。	き に ハチのす が あります。	Il y a une ruche dans l'arbre.
+風車	風車 が 回って います。	ふうしゃ が まわって います。	Le moulin à vent tourne.
+田舎道	田舎道 は 夜 暗い です。	いなかみち は よる くらい です。	La route de campagne est sombre la nuit.
+かかし	かかし が 帽子 を かぶって います。	かかし が ぼうし を かぶって います。	L'épouvantail porte un chapeau.
+彗星	彗星 は 尾 が 長い です。	すいせい は お が ながい です。	La comète a une longue queue.
+流れ星	流れ星 を 見た こと が ありません。	ながれぼし を みた こと が ありません。	Je n'ai jamais vu d'étoile filante.
+ブラックホール	ブラックホール は 不思議 です。	ブラックホール は ふしぎ です。	Le trou noir est mystérieux.
+宇宙ステーション	宇宙ステーション は 地球 を 回って います。	うちゅうステーション は ちきゅう を まわって います。	La station spatiale tourne autour de la Terre.
+研究室	彼女 は 研究室 で 働いて います。	かのじょ は けんきゅうしつ で はたらいて います。	Elle travaille dans un laboratoire.
+磁石	この 磁石 は とても 強い です。	この じしゃく は とても つよい です。	Cet aimant est très fort.
+公式	この 公式 は 簡単 です。	この こうしき は かんたん です。	Cette formule est simple.
+水素	この 車 は 水素 で 走ります。	この くるま は すいそ で はしります。	Cette voiture roule à l'hydrogène.
+二酸化炭素	人 は 二酸化炭素 を 吐きます。	ひと は にさんかたんそ を はきます。	Nous rejetons du dioxyde de carbone.
+ロータリー	ロータリー に 花 が あります。	ロータリー に はな が あります。	Il y a des fleurs sur le rond-point.
+街灯	家 の 前 に 街灯 が あります。	いえ の まえ に がいとう が あります。	Il y a un lampadaire devant la maison.
+市役所	市役所 で 結婚 しました。	しやくしょ で けっこん しました。	Nous nous sommes mariés à la mairie.
+警察署	警察署 は 駅 の 隣 です。	けいさつしょ は えき の となり です。	Le commissariat est à côté de la gare.
+消防署	消防署 は すぐ そこ です。	しょうぼうしょ は すぐ そこ です。	La caserne de pompiers est juste là.
+記念碑	記念碑 の 前 で 会いましょう。	きねんひ の まえ で あいましょう。	Rendez-vous devant le monument.
+墓地	教会 の 後ろ に 墓地 が あります。	きょうかい の うしろ に ぼち が あります。	Il y a un cimetière derrière l'église.
+落書き	この 落書き は 芸術 です。	この らくがき は げいじゅつ です。	Ce graffiti est de l'art.
+工事現場	工事現場 に 入らない で ください。	こうじげんば に はいらない で ください。	N'entrez pas sur le chantier.
+口笛を吹く	口笛を吹く 練習 を したい です。	くちぶえをふく れんしゅう を したい です。	Je veux apprendre à siffler.
+拍手する	みんな 拍手する よう に なります。	みんな はくしゅする よう に なります。	Tout le monde commence à applaudir.
+悲鳴を上げる	悲鳴を上げる 必要 は ありません。	ひめいをあげる ひつよう は ありません。	Ce n'est pas la peine de hurler.
+忍び足で歩く	彼女 は 忍び足で歩く こと が できます。	かのじょ は しのびあしであるく こと が できます。	Elle sait marcher sur la pointe des pieds.
+真似する	その 声 を 真似する こと が できます か。	その こえ を まねする こと が できます か。	Peux-tu imiter cette voix ?
+救助する	全員 を 救助する こと が できました。	ぜんいん を きゅうじょする こと が できました。	Ils ont pu secourir tout le monde.
+参加する	誰 でも 参加する こと が できます。	だれ でも さんかする こと が できます。	Tout le monde peut participer.
+かく	背中 を かく の を 手伝って。	せなか を かく の を てつだって。	Peux-tu me gratter le dos ?
+野心的	野心的 な 計画 です。	やしんてき な けいかく です。	Le plan est ambitieux.
+不器用	その 店員 は 不器用 です。	その てんいん は ぶきよう です。	Le serveur est maladroit.
+社交的	彼 は あまり 社交的 では ない です。	かれ は あまり しゃこうてき では ない です。	Il n'est pas très sociable.
+ずる賢い	ずる賢い 計画 です。	ずるがしこい けいかく です。	C'est un plan rusé.
+お人よし	そんな に お人よし では だめ！	そんな に おひとよし では だめ！	Ne sois pas si naïf !
+臆病	私 は 臆病 では ありません。	わたし は おくびょう では ありません。	Je ne suis pas lâche.
+敏感	その 子 は 音 に 敏感 です。	その こ は おと に びんかん です。	L'enfant est sensible au bruit.
+内気	彼 は 内気 です が 親切 です。	かれ は うちき です が しんせつ です。	Il est introverti mais gentil.
+迷信深い	私 は 迷信深い 人 では ありません。	わたし は めいしんぶかい ひと では ありません。	Je ne suis pas superstitieux.
+慎重	山 で は 慎重 に。	やま で は しんちょう に。	Soyez prudent en montagne.
+めったに	彼 は めったに 笑いません。	かれ は めったに わらいません。	Il rit rarement.
+わざと	彼 は わざと 遅れて 来ました。	かれ は わざと おくれて きました。	Il est venu exprès en retard.
+部分的に	部分的に は 私 の せい です。	ぶぶんてきに は わたし の せい です。	C'est en partie ma faute.
+個人的に	彼 を 個人的に 知って います。	かれ を こじんてきに しって います。	Je le connais personnellement.
+一時的に	一時的に 兄 の 家 に 住んで います。	いちじてきに あに の いえ に すんで います。	Je vis temporairement chez mon frère.
+文字通り	これ は 文字通り に は どういう 意味 です か。	これ は もじとおり に は どういう いみ です か。	Qu'est-ce que ça veut dire littéralement ?
+前もって	前もって 切符 を 買いました。	まえもって きっぷ を かいました。	J'ai acheté les billets à l'avance.
+その間に	その間に ここ に 座って いて ください。	そのあいだに ここ に すわって いて ください。	Pendant ce temps, asseyez-vous ici.
+何とかして	何とかして 家 に 帰らなければ なりません。	なんとかして いえ に かえらなければ なりません。	Je dois rentrer d'une manière ou d'une autre.
+そばかす	これ は ほくろ では なく そばかす です。	これ は ほくろ では なく そばかす です。	C'est une tache de rousseur, pas un grain de beauté.
+まつげ	頬 に まつげ が 付いて います。	ほお に まつげ が ついて います。	Tu as un cil sur la joue.
+肋骨	折れた 肋骨 が 痛い です。	おれた ろっこつ が いたい です。	La côte cassée me fait mal.
+背骨	医者 が 背骨 を 調べました。	いしゃ が せぼね を しらべました。	Le médecin a examiné ma colonne vertébrale.
+頭蓋骨	博物館 で 頭蓋骨 を 見ました。	はくぶつかん で ずがいこつ を みました。	J'ai vu un crâne au musée.
+拳	彼 は 拳 で ドア を たたきました。	かれ は こぶし で ドア を たたきました。	Il a tapé du poing sur la porte.
+手のひら	手のひら が かゆい です。	てのひら が かゆい です。	Ma paume me démange.
+足の指	靴下 から 足の指 が 出て います。	くつした から あしのゆび が でて います。	Mon orteil sort de la chaussette.
+かかと	靴 が かかと に こすれます。	くつ が かかと に こすれます。	La chaussure frotte mon talon.
+血管	この 血管 は とても 細い です。	この けっかん は とても ほそい です。	Ce vaisseau sanguin est très étroit.
+鼻の穴	こちら の 鼻の穴 の ほう が 大きい です。	こちら の はなのあな の ほう が おおきい です。	Cette narine est plus grande.
+しゃっくり	しゃっくり が 止まりません。	しゃっくり が とまりません。	Mon hoquet ne s'arrête pas.
+喘息	喘息 の 薬 が 必要 です。	ぜんそく の くすり が ひつよう です。	Il me faut un médicament pour l'asthme.
+偏頭痛	偏頭痛 に は 暗い 部屋 が いい です。	へんずつう に は くらい へや が いい です。	Une pièce sombre aide contre la migraine.
+日焼け	日焼け が 痛い です。	ひやけ が いたい です。	Le coup de soleil fait mal.
+水ぶくれ	足 の 水ぶくれ を つぶさない で ください。	あし の みずぶくれ を つぶさない で ください。	Ne percez pas l'ampoule au pied.
+松葉杖	松葉杖 を 取って ください。	まつばづえ を とって ください。	Donnez-moi la béquille, s'il vous plaît.
+担架	患者 が 担架 に 寝て います。	かんじゃ が たんか に ねて います。	Le patient est sur le brancard.
+ワクチン	この ワクチン は 安全 です。	この ワクチン は あんぜん です。	Ce vaccin est sûr.
+シロップ	シロップ が 甘すぎます。	シロップ が あますぎます。	Le sirop est trop sucré.
+爪切り	爪切り は 引き出し に あります。	つめきり は ひきだし に あります。	Le coupe-ongles est dans le tiroir.
+蚊帳	蚊帳 に 穴 が あります。	かや に あな が あります。	Il y a un trou dans la moustiquaire.
+手がかり	まだ 手がかり が ありません。	まだ てがかり が ありません。	Il n'y a pas encore d'indice.
+アリバイ	彼女 の アリバイ は うそ です。	かのじょ の アリバイ は うそ です。	Son alibi est faux.
+身代金	家族 が 身代金 を 払いました。	かぞく が みのしろきん を はらいました。	La famille a payé la rançon.
+ドリル	ドリル は とても うるさい です。	ドリル は とても うるさい です。	La perceuse est très bruyante.
+フック	フック が 取れました。	フック が とれました。	Le crochet est tombé.
+ホース	ホース に 穴 が あります。	ホース に あな が あります。	Il y a un trou dans le tuyau d'arrosage.
+煙突	煙突 を 掃除 しなければ なりません。	えんとつ を そうじ しなければ なりません。	Il faut nettoyer la cheminée.
+エスカレーター	エスカレーター に 乗って ください。	エスカレーター に のって ください。	Prenez l'escalator.
+クロスワード	この クロスワード は 難しい です。	この クロスワード は むずかしい です。	Ces mots croisés sont difficiles.
+スケートボード	新しい スケートボード が 欲しい です。	あたらしい スケートボード が ほしい です。	Je veux une nouvelle planche à roulettes.
+ビー玉	青い ビー玉 は 私 の です。	あおい ビーだま は わたし の です。	La bille bleue est à moi.
+リハーサル	最後 の リハーサル は うまく いきました。	さいご の リハーサル は うまく いきました。	La dernière répétition s'est bien passée.
+草原	草原 に 花 が いっぱい です。	そうげん に はな が いっぱい です。	La prairie est pleine de fleurs.
+沼	沼 を 渡らない で ください。	ぬま を わたらない で ください。	Ne traversez pas le marais.
+峡谷	川 が 峡谷 を 流れて います。	かわ が きょうこく を ながれて います。	Une rivière traverse le canyon.
+溶岩	火山 から 溶岩 が 出て います。	かざん から ようがん が でて います。	La lave sort du volcan.
+霜	霜 が 溶けました。	しも が とけました。	Le givre a fondu.
+オアシス	この 公園 は 町 の オアシス です。	この こうえん は まち の オアシス です。	Ce parc est une oasis dans la ville.
+スラング	私 は 若者 の スラング が 分かりません。	わたし は わかもの の スラング が わかりません。	Je ne comprends pas l'argot des jeunes.
+市民権	彼女 は 市民権 を 二つ 持って います。	かのじょ は しみんけん を ふたつ もって います。	Elle a une double citoyenneté.
+ネイティブスピーカー	ネイティブスピーカー の よう に 話したい です。	ネイティブスピーカー の よう に はなしたい です。	Je veux parler comme un locuteur natif.
+彫刻家	この 彫刻家 を 知って います か。	この ちょうこくか を しって います か。	Connaissez-vous ce sculpteur ?
+鉱夫	鉱夫 の 仕事 は 危険 です。	こうふ の しごと は きけん です。	Le métier de mineur est dangereux.
+羊飼い	羊飼い が 羊 を 数えて います。	ひつじかい が ひつじ を かぞえて います。	Le berger compte les moutons.
+修道女	おば は 修道女 です。	おば は しゅうどうじょ です。	Ma tante est religieuse.

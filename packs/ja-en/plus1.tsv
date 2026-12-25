@@ -1,0 +1,700 @@
+# B2+ ① · 英語 (ja) — scripts/build-pairs.mjs 가 packs/ko-en/plus1.tsv + trans/en/ja/plus1.tsv 로 만든 파일입니다. 직접 고치지 마세요.
+## 交渉と合意 🤝
+negotiate	/nɪˈɡoʊʃiˌeɪt/	交渉する	I want to negotiate the price.		値段を交渉するつもりです。
+agreement	/əˈɡriːmənt/	合意	We reached an agreement.		私たちは合意に達しました。
+compromise	/ˈkɑːmprəˌmaɪz/	妥協	We need a compromise.		妥協が必要です。
+condition	/kənˈdɪʃən/	条件	There is one condition.		条件が一つあります。
+proposal	/prəˈpoʊzəl/	提案	That's a good proposal.		いい提案ですね。
+signature	/ˈsɪɡnɪtʃər/	署名	We need your signature here.		ここに署名が必要です。
+cooperate	/koʊˈɑːpəˌreɪt/	協力する	We have to cooperate.		私たちは協力するべきです。
+partner	/ˈpɑːrtnər/	パートナー	He is my partner.		彼は私のパートナーです。
+interest	/ˈɪntrəst/	利益	It is in everyone's interest.		それはみんなの利益です。
+give in	/ɡɪv ɪn/	譲る	He doesn't want to give in.		彼は譲る気がありません。
+conflict	/ˈkɑːnflɪkt/	対立	I want to avoid a conflict.		対立を避けたいです。
+mediate	/ˈmiːdiˌeɪt/	仲裁する	Who can mediate?		誰が仲裁するのですか。
+## 会社の組織 🏢
+department	/dɪˈpɑːrtmənt/	部署	Which department do you work in?		どの部署で働いていますか。
+headquarters	/hɛdˈkwɔːrtərz/	本社	The headquarters are in Seoul.		本社はソウルにあります。
+branch	/bræntʃ/	支店	We opened a new branch.		新しい支店を開きました。
+secretary	/ˈsɛkrətri/	秘書	Please ask the secretary.		秘書に聞いてください。
+intern	/ˈɪntɜːrn/	インターン	He is the new intern.		彼は新しいインターンです。
+founder	/ˈfaʊndər/	創業者	The founder is still young.		創業者はまだ若いです。
+staff	/stæf/	スタッフ	The staff are very kind.		スタッフはとても親切です。
+duties	/ˈduːtiz/	業務	These duties are not hard.		この業務は難しくないです。
+minutes	/ˈmɪnɪts/	議事録	Please send me the minutes.		議事録を送ってください。
+working hours	/ˈwɜːrkɪŋ ˈaʊərz/	勤務時間	The working hours are long.		勤務時間が長いです。
+paid leave	/peɪd liːv/	有給休暇	How much paid leave do you get?		有給休暇は何日ですか。
+## お金と投資 💰
+stock	/stɑːk/	株	That stock went up.		その株は上がりました。
+interest on savings	/ˈɪntrəst ɑːn ˈseɪvɪŋz/	利子	The interest on savings is too high.		利子が高すぎます。
+real estate	/ˈriːəl ɪˈsteɪt/	不動産	He invests in real estate.		彼は不動産に投資します。
+exchange rate	/ɛksˈtʃeɪndʒ reɪt/	為替レート	The exchange rate is good today.		今日の為替レートはいいです。
+banknote	/ˈbænnoʊt/	お札	I found a banknote on the floor.		床でお札を見つけました。
+coin	/kɔɪn/	硬貨	Do you have a coin?		硬貨がありますか。
+vault	/vɔːlt/	金庫	The vault is open.		金庫が開いています。
+bankruptcy	/ˈbæŋkrʌptsi/	破産	Bankruptcy is terrible.		破産は怖いです。
+fortune	/ˈfɔːrtʃən/	財産	He lost his fortune.		彼は財産を失いました。
+transfer money	/ˈtrænsfɜːr ˈmʌni/	送金する	I want to transfer money abroad.		海外に送金するつもりです。
+accountant	/əˈkaʊntənt/	会計士	The accountant checks the numbers.		会計士が数字を確認します。
+## 家探し 🏠
+landlord	/ˈlændlɔːrd/	大家	The landlord lives upstairs.		大家は上の階に住んでいます。
+tenant	/ˈtɛnənt/	入居者	The new tenant is quiet.		新しい入居者は静かです。
+deposit	/dɪˈpɑːzɪt/	敷金	How much is the deposit?		敷金はいくらですか。
+studio	/ˈstuːdɪˌoʊ/	ワンルーム	She lives in a studio.		彼女はワンルームに住んでいます。
+balcony	/ˈbælkəni/	ベランダ	There are flowers on the balcony.		ベランダに花があります。
+basement	/ˈbeɪsmənt/	地下室	The basement is dark.		地下室は暗いです。
+attic	/ˈætɪk/	屋根裏部屋	There are many boxes in the attic.		屋根裏部屋に箱がたくさんあります。
+ceiling	/ˈsiːlɪŋ/	天井	The ceiling is high.		天井が高いです。
+hallway	/ˈhɔːlweɪ/	廊下	It's at the end of the hallway.		廊下の奥にあります。
+garage	/ɡəˈrɑːʒ/	ガレージ	The car is in the garage.		車はガレージにあります。
+fence	/fɛns/	柵	The fence is low.		柵が低いです。
+doorbell	/ˈdɔːrbɛl/	チャイム	The doorbell is broken.		チャイムが壊れています。
+## 法律と裁判 ⚖️
+courthouse	/ˈkɔːrthaʊs/	裁判所	The courthouse is downtown.		裁判所は町の中心にあります。
+suspect	/ˈsʌspɛkt/	容疑者	The police are looking for the suspect.		警察が容疑者を探しています。
+victim	/ˈvɪktɪm/	被害者	The victim is in the hospital.		被害者は病院にいます。
+murder	/ˈmɜːrdər/	殺人	It was murder.		それは殺人でした。
+fine	/faɪn/	罰金	I paid a fine.		罰金を払いました。
+fraud	/frɔːd/	詐欺	This is fraud!		これは詐欺です！
+illegal	/ɪˈliːɡəl/	違法	That is illegal.		それは違法です。
+legal	/ˈliːɡəl/	合法	This is completely legal.		これは完全に合法です。
+sue	/suː/	訴える	He wants to sue the company.		彼は会社を訴えるつもりです。
+defend	/dɪˈfɛnd/	弁護する	The lawyer will defend him.		弁護士が彼を弁護する予定です。
+confess	/kənˈfɛs/	自白する	He wants to confess.		彼は自白するつもりです。
+detective	/dɪˈtɛktɪv/	探偵	The detective found a clue.		探偵が手がかりを見つけました。
+## 政治と外交 🌐
+ambassador	/əmˈbæsədər/	大使	The ambassador arrives tomorrow.		大使が明日着きます。
+embassy	/ˈɛmbəsi/	大使館	Where is the embassy?		大使館はどこですか。
+parliament	/ˈpɑːrləmənt/	国会	Parliament is discussing the law.		国会がその法律を話し合います。
+mayor	/ˈmeɪər/	市長	The mayor visited the school.		市長が学校を訪れました。
+candidate	/ˈkændɪˌdeɪt/	候補者	That candidate is famous.		その候補者は有名です。
+dictator	/dɪkˈteɪtər/	独裁者	The dictator is dead.		独裁者が死にました。
+revolution	/ˌrɛvəˈluːʃən/	革命	The revolution has begun.		革命が始まりました。
+treaty	/ˈtriːti/	条約	The two countries signed a treaty.		二つの国が条約に署名しました。
+flag	/flæɡ/	国旗	Which country's flag is this?		これはどこの国旗ですか。
+refugee	/ˌrɛfjuˈdʒiː/	難民	He is a refugee.		彼は難民です。
+protester	/prəˈtɛstər/	デモ参加者	One protester was hurt.		デモ参加者が一人けがをしました。
+speech	/spiːtʃ/	演説	His speech was long.		彼の演説は長かったです。
+## 戦争と軍隊 🪖
+soldier	/ˈsoʊldʒər/	軍人	The soldier is young.		その軍人は若いです。
+army	/ˈɑːrmi/	軍隊	He is in the army.		彼は軍隊にいます。
+weapon	/ˈwɛpən/	武器	Drop the weapon!		武器を捨てろ！
+gun	/ɡʌn/	銃	A gun is dangerous.		銃は危険です。
+bomb	/bɑːm/	爆弾	The bomb exploded.		爆弾が爆発しました。
+enemy	/ˈɛnəmi/	敵	He is not my enemy.		彼は私の敵ではありません。
+battle	/ˈbætəl/	戦闘	The battle lasted two days.		戦闘は二日続きました。
+victory	/ˈvɪktəri/	勝利	We are celebrating the victory.		勝利を祝います。
+defeat	/dɪˈfiːt/	敗北	He accepted defeat.		彼は敗北を認めました。
+attack	/əˈtæk/	攻撃する	They want to attack at night.		彼らは夜に攻撃するつもりです。
+surrender	/səˈrɛndər/	降伏する	They had to surrender.		彼らは降伏するしかありませんでした。
+hero	/ˈhɪroʊ/	英雄	He is a real hero.		彼は本当の英雄です。
+## 体の中 1 🧬
+muscle	/ˈmʌsəl/	筋肉	This muscle hurts.		この筋肉が痛いです。
+lung	/lʌŋ/	肺	Smoking is bad for the lung.		たばこは肺に悪いです。
+liver	/ˈlɪvər/	肝臓	The liver is an important organ.		肝臓は大切な臓器です。
+kidney	/ˈkɪdni/	腎臓	He is missing one kidney.		彼は腎臓が一つありません。
+nerve	/nɜːrv/	神経	The nerve is damaged.		神経が傷ついています。
+cell	/sɛl/	細胞	A cell is very small.		細胞はとても小さいです。
+elbow	/ˈɛlboʊ/	肘	My elbow hurts.		肘が痛いです。
+wrist	/rɪst/	手首	My wrist is swollen.		手首が腫れました。
+ankle	/ˈæŋkəl/	足首	I twisted my ankle.		足首をひねりました。
+## 体の中 2 🧬
+thumb	/θʌm/	親指	I cut my thumb.		親指を切りました。
+fingernail	/ˈfɪŋɡərˌneɪl/	爪	My fingernail broke.		爪が割れました。
+forehead	/ˈfɔːrhɛd/	おでこ	Your forehead is hot.		おでこが熱いです。
+cheek	/tʃiːk/	頬	She kisses the child's cheek.		彼女は子どもの頬にキスします。
+chin	/tʃɪn/	顎	There is sauce on your chin.		顎にソースがついています。
+lip	/lɪp/	唇	My lip is dry.		唇が乾いています。
+tongue	/tʌŋ/	舌	I burned my tongue.		舌をやけどしました。
+eyebrow	/ˈaɪbraʊ/	眉毛	His eyebrow is thick.		彼の眉毛は濃いです。
+## 病院で 1 🩺
+operating room	/ˈɑːpəˌreɪtɪŋ ruːm/	手術室	The operating room is on the second floor.		手術室は二階です。
+waiting room	/ˈweɪtɪŋ ruːm/	待合室	Please wait in the waiting room.		待合室でお待ちください。
+bandage	/ˈbændɪdʒ/	包帯	We need to change the bandage.		包帯を替えましょう。
+band-aid	/ˈbændˌeɪd/	絆創膏	Do you have a band-aid?		絆創膏はありますか。
+wheelchair	/ˈwiːltʃɛr/	車椅子	He uses a wheelchair.		彼は車椅子を使います。
+virus	/ˈvaɪrəs/	ウイルス	This virus is dangerous.		このウイルスは危険です。
+germ	/dʒɜːrm/	細菌	A germ can be anywhere.		細菌はどこにでもいます。
+cancer	/ˈkænsər/	がん	He beat cancer.		彼はがんに勝ちました。
+## 病院で 2 🩺
+diabetes	/ˌdaɪəˈbiːtiːz/	糖尿病	My mother has diabetes.		母は糖尿病です。
+blood pressure	/blʌd ˈprɛʃər/	血圧	I'll check your blood pressure.		血圧を測ります。
+pregnant	/ˈprɛɡnənt/	妊娠中	She is pregnant.		彼女は妊娠中です。
+vomit	/ˈvɑːmɪt/	吐く	I think I'm going to vomit.		吐くかもしれません。
+sneeze	/sniːz/	くしゃみ	Flowers make me sneeze.		花のせいでくしゃみが出ます。
+thermometer	/θɜːrˈmɑːmɪtər/	体温計	Where is the thermometer?		体温計はどこですか。
+side effect	/saɪd ɪˈfɛkt/	副作用	Is there a side effect?		副作用はありますか。
+## 台所の道具 1 🍳
+spoon	/spuːn/	スプーン	Another spoon, please.		スプーンをもう一つください。
+fork	/fɔːrk/	フォーク	The fork fell.		フォークが落ちました。
+knife	/naɪf/	包丁	This knife is sharp.		この包丁はよく切れます。
+plate	/pleɪt/	皿	The plate broke.		皿が割れました。
+bowl	/boʊl/	お椀	Pour water into the bowl.		お椀に水を入れます。
+pot	/pɑːt/	鍋	The pot is hot.		鍋が熱いです。
+frying pan	/ˈfraɪɪŋ pæn/	フライパン	Put oil in the frying pan.		フライパンに油を入れてください。
+## 台所の道具 2 🍳
+kettle	/ˈkɛtəl/	やかん	The kettle is boiling.		やかんが沸いています。
+microwave	/ˈmaɪkroʊˌweɪv/	電子レンジ	Heat it in the microwave.		電子レンジで温めてください。
+cutting board	/ˈkʌtɪŋ bɔːrd/	まな板	Please wash the cutting board.		まな板を洗ってください。
+lid	/lɪd/	蓋	Put the lid on.		蓋を閉めてください。
+tray	/treɪ/	お盆	Put the cups on the tray.		コップをお盆に置いてください。
+sink	/sɪŋk/	流し台	The dishes are in the sink.		食器は流し台にあります。
+faucet	/ˈfɔːsɪt/	蛇口	Please turn off the faucet.		蛇口を閉めてください。
+## 野菜と穀物 🥕
+cucumber	/ˈkjuːkʌmbər/	きゅうり	Cucumber is refreshing.		きゅうりはさっぱりしています。
+cabbage	/ˈkæbɪdʒ/	キャベツ	Slice the cabbage thinly.		キャベツを薄く切ってください。
+spinach	/ˈspɪnɪtʃ/	ほうれん草	Spinach is good for you.		ほうれん草は体にいいです。
+mushroom	/ˈmʌʃruːm/	きのこ	This mushroom is poisonous.		このきのこには毒があります。
+eggplant	/ˈɛɡplənt/	なす	Please grill the eggplant.		なすを焼いてください。
+pumpkin	/ˈpʌmpkɪn/	かぼちゃ	The pumpkin is very big.		かぼちゃがとても大きいです。
+corn	/kɔːrn/	とうもろこし	The corn is sweet.		とうもろこしは甘いです。
+bean	/biːn/	豆	A bean has a lot of protein.		豆はたんぱく質が多いです。
+garlic	/ˈɡɑːrlɪk/	にんにく	It smells of garlic.		にんにくのにおいがします。
+ginger	/ˈdʒɪndʒər/	生姜	I drink ginger tea.		生姜のお茶を飲みます。
+wheat	/wiːt/	小麦	Bread is made from wheat.		パンは小麦から作ります。
+peanut	/ˈpiːnʌt/	ピーナッツ	I have a peanut allergy.		ピーナッツのアレルギーがあります。
+## 果物とナッツ 🍇
+peach	/piːtʃ/	桃	The peach is very sweet.		桃はとても甘いです。
+pear	/pɛr/	梨	The pear is juicy.		梨は水分が多いです。
+cherry	/ˈtʃɛri/	さくらんぼ	There is a cherry on the cake.		ケーキの上にさくらんぼがあります。
+lemon	/ˈlɛmən/	レモン	The lemon is sour.		レモンは酸っぱいです。
+pineapple	/ˈpaɪnæpəl/	パイナップル	A pineapple is hard to cut.		パイナップルは切りにくいです。
+mango	/ˈmæŋɡoʊ/	マンゴー	The mango is ripe.		マンゴーが熟しました。
+plum	/plʌm/	プラム	The plum fell from the tree.		プラムが木から落ちました。
+coconut	/ˈkoʊkəˌnʌt/	ココナッツ	The coconut is white inside.		ココナッツは中が白いです。
+walnut	/ˈwɔːlnʌt/	くるみ	The walnut is too hard.		くるみが硬すぎます。
+seed	/siːd/	種	Plant the seed.		種を植えてください。
+peel	/piːl/	皮	Can I eat the peel?		皮を食べてもいいですか。
+ripe	/raɪp/	熟した	The fruit is ripe.		熟した果物です。
+## 調味料とおやつ 1 🧂
+vinegar	/ˈvɪnɪɡər/	酢	Add a little vinegar.		酢を少し入れてください。
+soy sauce	/sɔɪ sɔːs/	醤油	Pass me the soy sauce, please.		醤油を取ってください。
+honey	/ˈhʌni/	蜂蜜	I put honey on my bread.		パンに蜂蜜を塗ります。
+jam	/dʒæm/	ジャム	I like strawberry jam best.		いちごジャムが一番好きです。
+cookie	/ˈkʊki/	クッキー	Can I have another cookie?		クッキーをもう一つ食べてもいいですか。
+candy	/ˈkændi/	飴	Candy is bad for your teeth.		飴は歯に悪いです。
+chocolate	/ˈtʃɑːklət/	チョコレート	Do you like chocolate?		チョコレートは好きですか。
+## 調味料とおやつ 2 🧂
+ice cream	/aɪs kriːm/	アイスクリーム	I want some ice cream.		アイスクリームが食べたいです。
+champagne	/ʃæmˈpeɪn/	シャンパン	We celebrate with champagne.		シャンパンでお祝いします。
+wine	/waɪn/	ワイン	Would you like a glass of wine?		ワインを一杯いかがですか。
+orange juice	/ˈɔːrɪndʒ dʒuːs/	オレンジジュース	I drink orange juice in the morning.		朝オレンジジュースを飲みます。
+yogurt	/ˈjoʊɡərt/	ヨーグルト	I put fruit in my yogurt.		ヨーグルトに果物を入れます。
+tasteless	/ˈteɪstləs/	味気ない	The soup is tasteless.		スープが味気ないです。
+## 魚介と肉 🦞
+shrimp	/ʃrɪmp/	海老	I grilled a shrimp.		海老を焼きました。
+crab	/kræb/	蟹	A crab walks sideways.		蟹は横に歩きます。
+squid	/skwɪd/	イカ	The squid is chewy.		イカは硬いです。
+salmon	/ˈsæmən/	鮭	I'm grilling salmon.		鮭を焼きます。
+tuna	/ˈtuːnə/	マグロ	A tuna sandwich, please.		マグロのサンドをください。
+oyster	/ˈɔɪstər/	牡蠣	Have you ever eaten a raw oyster?		牡蠣を食べたことがありますか。
+sausage	/ˈsɔːsɪdʒ/	ソーセージ	I'll grill you a sausage.		ソーセージを焼きますね。
+ham	/hæm/	ハム	I ate bread and ham.		パンとハムを食べました。
+lamb	/læm/	羊肉	I've never eaten lamb.		羊肉を食べたことがありません。
+turkey	/ˈtɜːrki/	七面鳥	We eat turkey at Christmas.		クリスマスに七面鳥を食べます。
+fishbone	/ˈfɪʃboʊn/	小骨	Watch out for a fishbone.		小骨に気をつけてください。
+vegetarian	/ˌvɛdʒɪˈtɛriən/	ベジタリアン	My brother is a vegetarian.		弟はベジタリアンです。
+## 家の道具 1 🧹
+broom	/bruːm/	ほうき	Where is the broom?		ほうきはどこですか。
+bucket	/ˈbʌkɪt/	バケツ	Fill the bucket with water.		バケツに水を入れてください。
+rag	/ræɡ/	雑巾	Wipe it with a rag.		雑巾で拭いてください。
+hammer	/ˈhæmər/	金槌	Lend me a hammer.		金槌を貸してください。
+nail	/neɪl/	釘	There is a nail in the wall.		壁に釘があります。
+screw	/skruː/	ねじ	One screw is missing.		ねじが一つ足りません。
+scissors	/ˈsɪzərz/	はさみ	I cut paper with scissors.		はさみで紙を切ります。
+## 家の道具 2 🧹
+ladder	/ˈlædər/	はしご	Please hold the ladder.		はしごを押さえてください。
+rope	/roʊp/	縄	Pull the rope.		縄を引いてください。
+glue	/ɡluː/	接着剤	The glue is dry.		接着剤が乾きました。
+light bulb	/laɪt bʌlb/	電球	I need to change the light bulb.		電球を替えなければなりません。
+flashlight	/ˈflæʃlaɪt/	懐中電灯	Turn on the flashlight.		懐中電灯をつけてください。
+switch	/swɪtʃ/	スイッチ	The switch is next to the door.		スイッチはドアの横です。
+## 部屋の物 1 🛏️
+pillow	/ˈpɪloʊ/	枕	The pillow is too high.		枕が高すぎます。
+blanket	/ˈblæŋkɪt/	毛布	Do you have another blanket?		毛布をもう一枚ください。
+quilt	/kwɪlt/	布団	I sleep under a quilt.		布団をかけて寝ます。
+curtain	/ˈkɜːrtən/	カーテン	Please open the curtain.		カーテンを開けてください。
+carpet	/ˈkɑːrpɪt/	カーペット	The cat is on the carpet.		猫がカーペットの上にいます。
+drawer	/drɔːr/	引き出し	The socks are in the drawer.		靴下は引き出しにあります。
+shelf	/ʃɛlf/	棚	The book is on the shelf.		本は棚にあります。
+## 部屋の物 2 🛏️
+closet	/ˈklɑːzɪt/	クローゼット	The closet is full.		クローゼットがいっぱいです。
+alarm clock	/əˈlɑːrm klɑːk/	目覚まし時計	The alarm clock didn't ring.		目覚まし時計が鳴りませんでした。
+picture frame	/ˈpɪktʃər freɪm/	額縁	The picture frame fell.		額縁が落ちました。
+vase	/veɪs/	花瓶	Put water in the vase.		花瓶に水を入れてください。
+fan	/fæn/	扇風機	Shall I turn on the fan?		扇風機をつけましょうか。
+bathtub	/ˈbæθtʌb/	浴槽	I'm filling the bathtub.		浴槽にお湯を入れます。
+## 服とアクセサリー 👗
+sweater	/ˈswɛtər/	セーター	Put on a sweater.		セーターを着てください。
+vest	/vɛst/	ベスト	He is wearing a black vest.		彼は黒いベストを着ています。
+suit	/suːt/	スーツ	I wear a suit for the interview.		面接でスーツを着ます。
+tie	/taɪ/	ネクタイ	Do I have to wear a tie?		ネクタイは必要ですか。
+belt	/bɛlt/	ベルト	I need a belt.		ベルトが必要です。
+glove	/ɡlʌv/	手袋	I lost a glove.		手袋を片方なくしました。
+scarf	/skɑːrf/	マフラー	Put on your scarf.		マフラーをしてください。
+button	/ˈbʌtən/	ボタン	A button came off.		ボタンが取れました。
+pocket	/ˈpɑːkɪt/	ポケット	The key is in my pocket.		鍵はポケットにあります。
+sleeve	/sliːv/	袖	The sleeve is too long.		袖が長すぎます。
+necklace	/ˈnɛkləs/	ネックレス	I gave her a necklace.		ネックレスを贈りました。
+earring	/ˈɪrɪŋ/	イヤリング	One earring is missing.		イヤリングが一つありません。
+## 布とスタイル 1 🧥
+fabric	/ˈfæbrɪk/	布	This fabric is soft.		この布は柔らかいです。
+cotton	/ˈkɑːtən/	綿	This shirt is cotton.		このシャツは綿です。
+leather	/ˈlɛðər/	革	I like the smell of leather.		革のにおいが好きです。
+silk	/sɪlk/	絹	Silk is expensive.		絹は高いです。
+wool	/wʊl/	ウール	Wool is warm.		ウールは暖かいです。
+needle	/ˈniːdəl/	針	I need a needle.		針が必要です。
+thread	/θrɛd/	糸	The thread is too short.		糸が短すぎます。
+## 布とスタイル 2 🧥
+sew	/soʊ/	縫う	I can't sew.		服を縫うのは苦手です。
+stain	/steɪn/	染み	This stain won't come out.		この染みは落ちません。
+fashion	/ˈfæʃən/	流行	She is interested in fashion.		彼女は流行に興味があります。
+pattern	/ˈpætərn/	模様	I like this pattern.		この模様が好きです。
+striped	/straɪpt/	縞模様	He is wearing a striped shirt.		彼は縞模様のシャツを着ています。
+loose	/luːs/	ゆるい	These pants are too loose.		このズボンはゆるいです。
+## 身だしなみ 1 💄
+makeup	/ˈmeɪkʌp/	化粧	She doesn't wear makeup.		彼女は化粧をしません。
+lipstick	/ˈlɪpstɪk/	口紅	I bought a red lipstick.		赤い口紅を買いました。
+perfume	/ˈpɜːrfjuːm/	香水	This perfume smells good.		この香水はいい香りです。
+comb	/koʊm/	櫛	Can I borrow your comb?		櫛を貸してくれますか。
+toothbrush	/ˈtuːθbrʌʃ/	歯ブラシ	I need a new toothbrush.		新しい歯ブラシが必要です。
+toothpaste	/ˈtuːθpeɪst/	歯磨き粉	The toothpaste is almost gone.		歯磨き粉がもうすぐなくなります。
+shampoo	/ʃæmˈpuː/	シャンプー	I got shampoo in my eyes.		シャンプーが目に入りました。
+## 身だしなみ 2 💄
+shave	/ʃeɪv/	ひげを剃る	I have to shave every morning.		毎朝ひげを剃る習慣です。
+beard	/bɪrd/	ひげ	He is growing a beard.		彼はひげを伸ばしています。
+bald	/bɔːld/	はげ	My father is bald.		父ははげです。
+curly	/ˈkɜːrli/	くせ毛	Her hair is curly.		彼女はくせ毛です。
+wrinkle	/ˈrɪŋkəl/	しわ	I have a wrinkle by my eye.		目の横にしわができました。
+tattoo	/tæˈtuː/	タトゥー	He has a tattoo on his arm.		腕にタトゥーがあります。
+## 野生の動物 🦊
+fox	/fɑːks/	狐	The fox stole a chicken.		狐が鶏を盗みました。
+wolf	/wʊlf/	狼	The wolf howls at the moon.		狼が月に向かって鳴きます。
+deer	/dɪr/	鹿	I saw a deer on the road.		道で鹿を見ました。
+giraffe	/dʒɪˈræf/	キリン	The giraffe has a long neck.		キリンは首が長いです。
+zebra	/ˈziːbrə/	シマウマ	The zebra runs fast.		シマウマは速く走ります。
+camel	/ˈkæməl/	ラクダ	The camel lives in the desert.		ラクダは砂漠に住んでいます。
+squirrel	/ˈskwɜːrəl/	リス	The squirrel climbs the tree.		リスが木に登ります。
+frog	/frɑːɡ/	カエル	The frog is green.		カエルは緑色です。
+turtle	/ˈtɜːrtəl/	亀	The turtle is slow.		亀は遅いです。
+crocodile	/ˈkrɑːkəˌdaɪl/	ワニ	There is a crocodile in the river.		川にワニがいます。
+bat	/bæt/	コウモリ	The bat flies at night.		コウモリは夜飛びます。
+tail	/teɪl/	尻尾	The dog wags its tail.		犬が尻尾を振ります。
+## 海と空の生き物 🐋
+whale	/weɪl/	鯨	The whale is not a fish.		鯨は魚ではありません。
+dolphin	/ˈdɑːlfɪn/	イルカ	The dolphin is very smart.		イルカはとても賢いです。
+shark	/ʃɑːrk/	サメ	I'm afraid of the shark.		サメが怖いです。
+octopus	/ˈɑːktəpəs/	タコ	The octopus has eight arms.		タコは足が八本です。
+penguin	/ˈpɛŋɡwɪn/	ペンギン	The penguin can't fly.		ペンギンは飛べません。
+eagle	/ˈiːɡəl/	鷲	The eagle flies high.		鷲が高く飛んでいます。
+owl	/aʊl/	フクロウ	The owl sleeps during the day.		フクロウは昼寝ます。
+pigeon	/ˈpɪdʒən/	鳩	The pigeon is eating bread.		鳩がパンを食べています。
+wing	/wɪŋ/	羽	The bird hurt its wing.		鳥が羽をけがしました。
+feather	/ˈfɛðər/	羽毛	A feather is light.		羽毛は軽いです。
+nest	/nɛst/	巣	There is a nest in the tree.		木に巣があります。
+seashell	/ˈsiːʃɛl/	貝殻	I picked up a seashell on the beach.		海で貝殻を拾いました。
+## 虫と農場 🐝
+ant	/ænt/	蟻	The ant is carrying sugar.		蟻が砂糖を運んでいます。
+bee	/biː/	蜂	A bee stung me.		蜂に刺されました。
+spider	/ˈspaɪdər/	蜘蛛	There is a spider in the bathroom!		お風呂に蜘蛛がいます！
+butterfly	/ˈbʌtərˌflaɪ/	蝶	I saw a yellow butterfly.		黄色い蝶を見ました。
+mosquito	/məˈskiːtoʊ/	蚊	The mosquito is annoying.		蚊がうるさいです。
+housefly	/ˈhaʊsflaɪ/	ハエ	There is a housefly in the soup.		スープにハエがいます。
+farm	/fɑːrm/	農場	My uncle has a farm.		おじは農場を持っています。
+goat	/ɡoʊt/	山羊	The goat eats everything.		山羊は何でも食べます。
+donkey	/ˈdɑːŋki/	ロバ	The donkey is stubborn.		ロバは頑固です。
+harvest	/ˈhɑːrvɪst/	収穫	The harvest is good this year.		今年は収穫がいいです。
+plant a tree	/plænt ə triː/	植える	I want to plant a tree in the garden.		庭に木を植えるつもりです。
+tractor	/ˈtræktər/	トラクター	The farmer drives the tractor.		農家の人がトラクターを運転します。
+## 木と花 🌳
+root	/ruːt/	根	This tree has a deep root.		この木は根が深いです。
+twig	/twɪɡ/	小枝	The bird is sitting on a twig.		鳥が小枝に止まっています。
+rose	/roʊz/	薔薇	I bought a rose.		薔薇を一本買いました。
+sunflower	/ˈsʌnflaʊər/	ひまわり	The sunflower is taller than me.		ひまわりは私より高いです。
+tulip	/ˈtuːlɪp/	チューリップ	The tulip blooms in spring.		チューリップは春に咲きます。
+bouquet	/buːˈkeɪ/	花束	I got a bouquet.		花束をもらいました。
+pine	/paɪn/	松	There is a pine on the mountain.		山に松があります。
+bamboo	/bæmˈbuː/	竹	Pandas eat bamboo.		パンダは竹を食べます。
+cactus	/ˈkæktəs/	サボテン	A cactus needs little water.		サボテンは水があまり要りません。
+lawn	/lɔːn/	芝生	Let's sit on the lawn.		芝生に座りましょう。
+bloom	/bluːm/	咲く	The roses will bloom soon.		もうすぐ薔薇が咲くでしょう。
+flowerpot	/ˈflaʊərˌpɑːt/	植木鉢	The flowerpot is broken.		植木鉢が割れました。
+## 風景と地形 🏞️
+waterfall	/ˈwɔːtərˌfɔːl/	滝	The waterfall is very high.		滝はとても高いです。
+cave	/keɪv/	洞窟	It's cold in the cave.		洞窟の中は寒いです。
+cliff	/klɪf/	崖	Don't go near the cliff.		崖に近づかないでください。
+rock	/rɑːk/	岩	I sat on a rock.		岩の上に座りました。
+mud	/mʌd/	泥	There is mud on my shoes.		靴に泥がつきました。
+dust	/dʌst/	埃	There is a lot of dust on the desk.		机の上に埃が多いです。
+summit	/ˈsʌmɪt/	頂上	We finally reached the summit!		やっと頂上に着きました！
+continent	/ˈkɑːntɪnənt/	大陸	Asia is a big continent.		アジアは大きな大陸です。
+coast	/koʊst/	海岸	We walked along the coast.		海岸を歩きました。
+hill	/hɪl/	丘	My house is on a hill.		家は丘の上にあります。
+water source	/ˈwɔːtər sɔːrs/	泉	The water source is very clear.		泉の水は澄んでいます。
+## 天気と災害 ⛈️
+rainbow	/ˈreɪnboʊ/	虹	A rainbow came out after the rain.		雨の後に虹が出ました。
+drizzle	/ˈdrɪzəl/	小雨	There is a light drizzle.		小雨が降っています。
+hail	/heɪl/	雹	The hail damaged the car.		雹で車が傷つきました。
+avalanche	/ˈævəˌlænʃ/	雪崩	Watch out for an avalanche.		雪崩に注意してください。
+shelter	/ˈʃɛltər/	避難所	The shelter is at the school.		避難所は学校です。
+survivor	/sərˈvaɪvər/	生存者	There is one survivor.		生存者が一人います。
+ruins	/ˈruːɪnz/	廃墟	The castle is in ruins now.		城は今廃墟です。
+## 車と運転 🚗
+wheel	/wiːl/	車輪	A wheel came off.		車輪が一つ外れました。
+tire	/ˈtaɪər/	タイヤ	The tire is flat.		タイヤの空気がありません。
+engine	/ˈɛndʒɪn/	エンジン	Please turn off the engine.		エンジンを止めてください。
+brake	/breɪk/	ブレーキ	Hit the brake!		ブレーキを踏んで！
+steering wheel	/ˈstɪrɪŋ wiːl/	ハンドル	Hold the steering wheel with both hands.		両手でハンドルを握ってください。
+seat belt	/siːt bɛlt/	シートベルト	Fasten your seat belt.		シートベルトを締めてください。
+gasoline	/ˈɡæsəˌliːn/	ガソリン	There is almost no gasoline.		ガソリンがほとんどありません。
+gas station	/ɡæs ˈsteɪʃən/	ガソリンスタンド	Where is the next gas station?		次のガソリンスタンドはどこですか。
+truck	/trʌk/	トラック	The truck is blocking the road.		トラックが道をふさいでいます。
+motorcycle	/ˈmoʊtərˌsaɪkəl/	バイク	A motorcycle is fast.		バイクは速いです。
+overtake	/ˌoʊvərˈteɪk/	追い越す	You can't overtake here.		ここで追い越すのは禁止です。
+tunnel	/ˈtʌnəl/	トンネル	The tunnel is long.		トンネルは長いです。
+## 飛行機と船 1 ✈️
+pilot	/ˈpaɪlət/	パイロット	The pilot greeted us.		パイロットが挨拶しました。
+flight attendant	/flaɪt əˈtɛndənt/	客室乗務員	I asked the flight attendant for water.		客室乗務員に水を頼みました。
+passenger	/ˈpæsɪndʒər/	乗客	One passenger is sick.		乗客が一人病気です。
+boarding pass	/ˈbɔːrdɪŋ pæs/	搭乗券	Please show your boarding pass.		搭乗券を見せてください。
+take off	/teɪk ɔːf/	離陸する	The plane is about to take off.		飛行機が離陸する時間です。
+land	/lænd/	着陸する	We will land soon.		もうすぐ着陸する予定です。
+runway	/ˈrʌnweɪ/	滑走路	The plane is on the runway.		飛行機は滑走路にいます。
+## 飛行機と船 2 ✈️
+aisle seat	/ˈaɪəl siːt/	通路	An aisle seat, please.		通路側の席をお願いします。
+captain	/ˈkæptɪn/	船長	The captain knows the sea well.		船長は海をよく知っています。
+lighthouse	/ˈlaɪthaʊs/	灯台	The lighthouse guides the ships.		灯台が船を導きます。
+anchor	/ˈæŋkər/	錨	Raise the anchor!		錨を上げろ！
+life jacket	/laɪf ˈdʒækɪt/	救命胴衣	Put on your life jacket.		救命胴衣を着てください。
+seasickness	/ˈsiːsɪknəs/	船酔い	I suffer from seasickness.		私は船酔いします。
+## 学校と試験 🎓
+principal	/ˈprɪnsɪpəl/	校長	The principal is strict.		校長は厳しいです。
+kindergarten	/ˈkɪndərˌɡɑːrtən/	幼稚園	My daughter goes to kindergarten.		娘は幼稚園に通っています。
+elementary school	/ˌɛlɪˈmɛntəri skuːl/	小学校	The elementary school is near my house.		小学校は家の近くです。
+high school	/haɪ skuːl/	高校	We met in high school.		高校で会いました。
+school uniform	/skuːl ˈjuːnɪˌfɔːrm/	制服	We have to wear a school uniform.		制服を着なければなりません。
+class timetable	/klæs ˈtaɪmteɪbəl/	時間割	This is the new class timetable.		これが新しい時間割です。
+recess	/ˈriːsɛs/	休み時間	The children play at recess.		子どもは休み時間に遊びます。
+cafeteria	/ˌkæfɪˈtɪriə/	食堂	I have lunch in the cafeteria.		食堂で昼ご飯を食べます。
+dormitory	/ˈdɔːrmɪˌtɔːri/	寮	I live in a dormitory.		寮に住んでいます。
+copy	/ˈkɑːpi/	書き写す	You mustn't copy in an exam.		答えを書き写すのはだめです。
+underline	/ˌʌndərˈlaɪn/	下線を引く	You have to underline this word.		この単語に下線を引くこと。
+notes	/noʊts/	メモ	Show me your notes.		メモを見せてください。
+## 文房具と机 ✏️
+eraser	/ɪˈreɪsər/	消しゴム	Lend me an eraser.		消しゴムを貸してください。
+ruler	/ˈruːlər/	定規	Draw a line with a ruler.		定規で線を引いてください。
+pencil	/ˈpɛnsəl/	鉛筆	Please write with a pencil.		鉛筆で書いてください。
+notebook	/ˈnoʊtbʊk/	ノート	Write it in your notebook.		ノートに書いてください。
+envelope	/ˈɑːnvəˌloʊp/	封筒	I put the letter in the envelope.		手紙を封筒に入れます。
+postage stamp	/ˈpoʊstɪdʒ stæmp/	切手	One postage stamp, please.		切手を一枚ください。
+postcard	/ˈpoʊstkɑːrd/	葉書	I sent a postcard from Paris.		パリから葉書を送りました。
+calendar	/ˈkæləndər/	カレンダー	There is a calendar on the wall.		壁にカレンダーがあります。
+calculator	/ˈkælkjʊˌleɪtər/	電卓	Can I use a calculator?		電卓を使ってもいいですか。
+printer	/ˈprɪntər/	プリンター	The printer is out of paper.		プリンターに紙がありません。
+sticky tape	/ˈstɪki teɪp/	テープ	Fix it with sticky tape.		テープで貼ってください。
+trash can	/træʃ kæn/	ゴミ箱	Throw it in the trash can.		ゴミ箱に捨ててください。
+## 科学の話 🔬
+physics	/ˈfɪzɪks/	物理	Physics is hard.		物理は難しいです。
+chemistry	/ˈkɛmɪstri/	化学	Chemistry class is fun.		化学の授業は面白いです。
+biology	/baɪˈɑːlədʒi/	生物学	Biology studies life.		生物学は命を研究します。
+atom	/ˈætəm/	原子	You can't see an atom.		原子は目に見えません。
+oxygen	/ˈɑːksɪdʒən/	酸素	People need oxygen.		人には酸素が必要です。
+gas	/ɡæs/	ガス	I smell gas!		ガスのにおいがします！
+gravity	/ˈɡrævɪti/	重力	Gravity is weak on the moon.		月は重力が弱いです。
+microscope	/ˈmaɪkrəˌskoʊp/	顕微鏡	Look through the microscope.		顕微鏡で見てください。
+lab	/læb/	実験室	She works in a lab.		彼女は実験室で働いています。
+evolution	/ˌɛvəˈluːʃən/	進化	Evolution is very slow.		進化はとても遅いです。
+gene	/dʒiːn/	遺伝子	This gene decides eye color.		この遺伝子が目の色を決めます。
+liquid	/ˈlɪkwɪd/	液体	Water is a liquid.		水は液体です。
+## 宇宙と数 1 🚀
+astronaut	/ˈæstrəˌnɔːt/	宇宙飛行士	The astronaut walked on the moon.		宇宙飛行士が月を歩きました。
+rocket	/ˈrɑːkɪt/	ロケット	The rocket goes up into the sky.		ロケットが空へ上がります。
+satellite	/ˈsætəˌlaɪt/	衛星	The satellite takes pictures.		衛星が写真を撮ります。
+galaxy	/ˈɡæləksi/	銀河	Our galaxy is very big.		私たちの銀河はとても大きいです。
+alien	/ˈeɪliən/	宇宙人	Do you believe in an alien?		宇宙人を信じますか。
+telescope	/ˈtɛlɪˌskoʊp/	望遠鏡	I look at the stars with a telescope.		望遠鏡で星を見ます。
+add	/æd/	足す	You have to add three to two.		二に三を足すと五です。
+## 宇宙と数 2 🚀
+multiply	/ˌmʌltɪˈplaɪ/	掛け算	You multiply three by four.		三と四の掛け算です。
+divide	/dɪˈvaɪd/	割り算	You have to divide ten by two.		十と二の割り算です。
+average	/ˈævrɪdʒ/	平均	The average is seven.		平均は七です。
+percentage	/pərˈsɛntɪdʒ/	割合	What is the percentage?		割合はどのくらいですか。
+triangle	/ˈtraɪæŋɡəl/	三角形	Draw a triangle.		三角形を描いてください。
+circle	/ˈsɜːrkəl/	円形	Stand in the circle.		円形の中に立ってください。
+## 映画と放送 🎬
+film director	/fɪlm dɪˈrɛktər/	監督	The film director is talking to the actor.		監督が俳優に話しています。
+actress	/ˈæktrəs/	女優	The actress won a prize.		その女優は賞をもらいました。
+leading role	/ˈliːdɪŋ roʊl/	主役	She has the leading role.		彼女が主役です。
+horror movie	/ˈhɔːrər ˈmuːvi/	ホラー映画	I don't watch a horror movie at night.		夜はホラー映画を見ません。
+comedy	/ˈkɑːmədi/	コメディ	I want to watch a comedy today.		今日はコメディが見たいです。
+documentary	/ˌdɑːkjuːˈmɛntəri/	ドキュメンタリー	It's a documentary about whales.		鯨のドキュメンタリーです。
+comic book	/ˈkɑːmɪk bʊk/	漫画	He is reading a comic book.		彼は漫画を読んでいます。
+subtitles	/ˈsʌbtaɪtəlz/	字幕	The subtitles are too small.		字幕が小さすぎます。
+TV channel	/ˌtiːˈviː ˈtʃænəl/	チャンネル	Let's watch another TV channel.		別のチャンネルにしましょう。
+remote control	/rɪˈmoʊt kənˈtroʊl/	リモコン	Where is the remote control?		リモコンはどこですか。
+record	/rɪˈkɔːrd/	録画する	I want to record the game.		試合を録画するつもりです。
+plot	/plɑːt/	あらすじ	The plot is simple.		あらすじは単純です。
+## 音楽と楽器 🎻
+piano	/piˈænoʊ/	ピアノ	She plays the piano well.		彼女はピアノが上手です。
+guitar	/ɡɪˈtɑːr/	ギター	I'm learning the guitar.		ギターを習っています。
+violin	/vaɪəˈlɪn/	バイオリン	The violin sounds beautiful.		バイオリンの音が美しいです。
+drum	/drʌm/	太鼓	The drum is loud.		太鼓の音が大きいです。
+flute	/fluːt/	フルート	He plays the flute.		彼はフルートを吹きます。
+choir	/ˈkwaɪər/	合唱団	I sing in a choir.		合唱団で歌っています。
+rhythm	/ˈrɪðəm/	リズム	I like this rhythm.		このリズムが好きです。
+melody	/ˈmɛlədi/	メロディー	The melody is sad.		メロディーが悲しいです。
+composer	/kəmˈpoʊzər/	作曲家	This composer was deaf.		この作曲家は耳が聞こえませんでした。
+lyrics	/ˈlɪrɪks/	歌詞	I know all the lyrics.		歌詞を全部覚えました。
+loudspeaker	/ˈlaʊdspiːkər/	スピーカー	The loudspeaker doesn't work.		スピーカーが壊れています。
+headphones	/ˈhɛdfoʊnz/	イヤホン	I left my headphones at home.		イヤホンを家に忘れました。
+## 文章と文学 📚
+literature	/ˈlɪtərɪtʃər/	文学	She loves literature.		彼女は文学が好きです。
+fairy tale	/ˈfɛri teɪl/	童話	I read the child a fairy tale.		子どもに童話を読みます。
+legend	/ˈlɛdʒənd/	伝説	There is a legend about this mountain.		この山には伝説があります。
+paragraph	/ˈpærəˌɡræf/	段落	Read the first paragraph.		最初の段落を読んでください。
+chapter	/ˈtʃæptər/	章	The last chapter is the best.		最後の章が一番いいです。
+publisher	/ˈpʌblɪʃər/	出版社	The publisher rejected the book.		出版社が本を断りました。
+poet	/ˈpoʊɪt/	詩人	The poet died young.		その詩人は若くして死にました。
+topic	/ˈtɑːpɪk/	テーマ	What is the topic?		テーマは何ですか。
+quote	/kwoʊt/	引用	Who is this quote from?		この引用は誰の言葉ですか。
+first draft	/fɜːrst dræft/	下書き	This is only a first draft.		これはただの下書きです。
+summarize	/ˈsʌməˌraɪz/	要約する	Can you summarize this text?		この文章を要約する宿題です。
+spelling	/ˈspɛlɪŋ/	綴り	The spelling is wrong.		綴りが間違っています。
+## 美術と写真 🎨
+paintbrush	/ˈpeɪntbrʌʃ/	筆	Wash the paintbrush.		筆を洗ってください。
+paint	/peɪnt/	絵の具	The paint is still wet.		絵の具がまだ乾いていません。
+portrait	/ˈpɔːrtrɪt/	肖像画	This is a portrait of the king.		これは王様の肖像画です。
+statue	/ˈstætʃuː/	像	Let's meet in front of the statue.		像の前で会いましょう。
+masterpiece	/ˈmæstərˌpiːs/	傑作	This painting is a masterpiece.		この絵は傑作です。
+art gallery	/ɑːrt ˈɡæləri/	画廊	The art gallery closes at six.		画廊は六時に閉まります。
+pottery	/ˈpɑːtəri/	陶器	This pottery is handmade.		この陶器は手作りです。
+design	/dɪˈzaɪn/	デザイン	The design is simple.		デザインがシンプルです。
+lens	/lɛnz/	レンズ	The lens is dirty.		レンズが汚れています。
+photographer	/fəˈtɑːɡrəfər/	写真家	The photographer told us to smile.		写真家が「笑って」と言いました。
+black and white	/blæk ænd waɪt/	白黒	This photo is black and white.		この写真は白黒です。
+color in	/ˈkʌlər ɪn/	色を塗る	The child likes to color in pictures.		子どもは色を塗るのが好きです。
+## スポーツ 🏅
+volleyball	/ˈvɑːlɪˌbɔːl/	バレーボール	We play volleyball on the beach.		浜辺でバレーボールをします。
+boxing	/ˈbɑːksɪŋ/	ボクシング	Boxing is dangerous.		ボクシングは危険です。
+skiing	/ˈskiːɪŋ/	スキー	In winter, skiing is the best.		冬はスキーが一番です。
+ice skating	/aɪs ˈskeɪtɪŋ/	スケート	I want to learn ice skating.		スケートを習いたいです。
+marathon	/ˈmærəˌθɑːn/	マラソン	She finished the marathon.		彼女はマラソンを完走しました。
+Olympics	/əˈlɪmpɪks/	オリンピック	The Olympics are every four years.		オリンピックは四年に一度です。
+medal	/ˈmɛdəl/	メダル	He won a medal.		彼はメダルを取りました。
+champion	/ˈtʃæmpiən/	チャンピオン	Her husband is a champion.		彼女の夫はチャンピオンです。
+referee	/ˌrɛfəˈriː/	審判	The referee stopped the game.		審判が試合を止めました。
+stadium	/ˈsteɪdiəm/	競技場	The stadium is full of people.		競技場は人でいっぱいです。
+world record	/wɜːrld ˈrɛkərd/	記録	He broke the world record.		世界記録を破りました。
+cheer	/tʃɪr/	応援する	We're going to cheer for our team.		チームを応援するために行きます。
+## アウトドア 🏕️
+camping	/ˈkæmpɪŋ/	キャンプ	We're going camping this weekend.		週末キャンプに行きます。
+tent	/tɛnt/	テント	Let's put up the tent.		テントを張りましょう。
+sleeping bag	/ˈsliːpɪŋ bæɡ/	寝袋	The sleeping bag is warm.		寝袋は暖かいです。
+campfire	/ˈkæmpfaɪər/	焚き火	We sat by the campfire.		焚き火のそばに座りました。
+compass	/ˈkʌmpəs/	コンパス	The compass points north.		コンパスは北を指します。
+fishing	/ˈfɪʃɪŋ/	魚釣り	Dad likes fishing.		父は魚釣りが好きです。
+hunter	/ˈhʌntər/	猟師	The hunter is in the forest.		猟師が森にいます。
+path	/pæθ/	小道	Follow this path.		この小道を行ってください。
+adventure	/ədˈvɛntʃər/	冒険	It was a great adventure.		それは素敵な冒険でした。
+explore	/ɛkˈsplɔːr/	探検する	I want to explore this island.		この島を探検するつもりです。
+swimming pool	/ˈswɪmɪŋ puːl/	プール	The hotel has a swimming pool.		ホテルにプールがあります。
+swimsuit	/ˈswɪmsuːt/	水着	Bring your swimsuit.		水着を持ってきてください。
+## 遊びとおもちゃ 1 🎲
+doll	/dɑːl/	人形	The child is playing with a doll.		子どもが人形で遊んでいます。
+puzzle	/ˈpʌzəl/	パズル	The puzzle is missing a piece.		パズルのピースが一つありません。
+chess	/tʃɛs/	チェス	Can you play chess?		チェスができますか。
+dice	/daɪs/	サイコロ	Roll the dice.		サイコロを振ってください。
+balloon	/bəˈluːn/	風船	The balloon popped.		風船が割れました。
+kite	/kaɪt/	凧	The kite is flying high.		凧が高く上がっています。
+swing	/swɪŋ/	ブランコ	The child is on the swing.		子どもがブランコに乗っています。
+## 遊びとおもちゃ 2 🎲
+playground	/ˈpleɪɡraʊnd/	遊び場	There are many children at the playground.		遊び場に子どもが多いです。
+magic	/ˈmædʒɪk/	手品	I'll show you some magic.		手品を見せます。
+circus	/ˈsɜːrkəs/	サーカス	The circus is in town.		サーカスが町に来ました。
+clown	/klaʊn/	ピエロ	The clown makes the children laugh.		ピエロが子どもを笑わせます。
+riddle	/ˈrɪdəl/	なぞなぞ	I have a riddle for you.		なぞなぞを一つ出します。
+hide	/haɪd/	隠れる	The cat likes to hide under the bed.		猫はベッドの下に隠れることが好きです。
+## いい性格 🧩
+modest	/ˈmɑːdɪst/	謙虚	He is very modest.		彼はとても謙虚です。
+loyal	/ˈlɔɪəl/	忠実	A dog is loyal.		犬は忠実です。
+diligent	/ˈdɪlɪdʒənt/	勤勉	My brother is more diligent than me.		兄は私より勤勉です。
+curiosity	/ˌkjʊriˈɑːsəti/	好奇心	Children have a lot of curiosity.		子どもは好奇心が強いです。
+patience	/ˈpeɪʃəns/	忍耐	I have no patience.		私は忍耐が足りません。
+courage	/ˈkɜːrɪdʒ/	勇気	Have courage.		勇気を出してください。
+wisdom	/ˈwɪzdəm/	知恵	Wisdom comes with age.		知恵は年とともに増えます。
+kindness	/ˈkaɪndnəs/	親切心	Thank you for your kindness.		あなたの親切心に感謝します。
+talent	/ˈtælənt/	才能	She has a talent for music.		彼女は音楽の才能があります。
+genius	/ˈdʒiːniəs/	天才	That child is a genius.		その子は天才です。
+charming	/ˈtʃɑːrmɪŋ/	魅力的	He is really charming.		彼はとても魅力的です。
+realistic	/riːəˈlɪstɪk/	現実的	Let's be realistic.		現実的に考えましょう。
+## 悪い態度 😤
+stubborn	/ˈstʌbərn/	頑固	My husband is stubborn.		夫は頑固です。
+cruel	/ˈkruːəl/	残酷	That was cruel.		それは残酷でした。
+greedy	/ˈɡriːdi/	欲張り	He is too greedy.		彼はとても欲張りです。
+arrogant	/ˈærəɡənt/	傲慢	That actor is arrogant.		その俳優は傲慢です。
+careless	/ˈkɛrləs/	不注意	It was a careless mistake.		不注意な間違いでした。
+coward	/ˈkaʊərd/	臆病者	He is a coward.		彼は臆病者です。
+liar	/ˈlaɪər/	嘘つき	You are a liar!		嘘つき！
+moody	/ˈmuːdi/	気まぐれ	He is as moody as the weather.		天気のように気まぐれです。
+indifferent	/ɪnˈdɪfrənt/	無関心	He is indifferent to everything.		彼は何にでも無関心です。
+aggressive	/əˈɡrɛsɪv/	攻撃的	That dog is aggressive.		その犬は攻撃的です。
+talkative	/ˈtɔːkətɪv/	おしゃべり	The taxi driver was talkative.		運転手さんはおしゃべりでした。
+boast	/boʊst/	自慢する	He likes to boast.		彼は自慢するのが好きです。
+## いろいろな感情 😮
+terror	/ˈtɛrər/	恐怖	She screamed in terror.		恐怖で叫びました。
+despair	/dɪˈspɛr/	絶望	Don't give in to despair.		絶望しないでください。
+passion	/ˈpæʃən/	情熱	Music is his passion.		音楽は彼の情熱です。
+homesickness	/ˈhoʊmsɪknəs/	ホームシック	I suffer from homesickness.		ホームシックになりました。
+admiration	/ˌædməˈreɪʃən/	感心	I have great admiration for her.		彼女には感心します。
+relief	/rɪˈliːf/	安堵	What a relief!		安堵しました！
+disgust	/dɪsˈɡʌst/	嫌悪	He turned away in disgust.		彼は嫌悪を感じました。
+pity	/ˈpɪti/	哀れみ	I don't need your pity.		哀れみはいりません。
+tragedy	/ˈtrædʒədi/	悲劇	It was a great tragedy.		それは大きな悲劇でした。
+miracle	/ˈmɪrəkəl/	奇跡	It's a miracle!		これは奇跡です！
+nightmare	/ˈnaɪtmɛr/	悪夢	I had a nightmare last night.		昨夜悪夢を見ました。
+grin	/ɡrɪn/	微笑み	She has a beautiful grin.		彼女の微笑みは美しいです。
+## 思考と心 🧠
+memory	/ˈmɛməri/	記憶力	I have a bad memory.		私は記憶力が悪いです。
+logic	/ˈlɑːdʒɪk/	論理	There is no logic in that.		それには論理がありません。
+instinct	/ˈɪnstɪŋkt/	本能	Follow your instinct.		本能に従ってください。
+conscience	/ˈkɑːnʃəns/	良心	I have a clear conscience.		私は良心に恥じません。
+soul	/soʊl/	魂	He sold his soul.		彼は魂を売りました。
+philosophy	/fɪˈlɑːsəfi/	哲学	He studies philosophy.		彼は哲学を勉強しています。
+concept	/ˈkɑːnsɛpt/	概念	This concept is new.		この概念は新しいです。
+prejudice	/ˈprɛdʒədɪs/	偏見	That is a prejudice.		それは偏見です。
+misunderstanding	/ˌmɪsʌndərˈstændɪŋ/	誤解	It's a misunderstanding.		それは誤解です。
+illusion	/ɪˈluːʒən/	幻想	It's only an illusion.		それは幻想にすぎません。
+attention	/əˈtɛnʃən/	集中力	Your attention, please.		集中力が必要です。
+power of imagination	/ˈpaʊər ʌv ɪˌmædʒɪˈneɪʃən/	想像力	Children have great power of imagination.		子どもは想像力が豊かです。
+## 話す・伝える 1 🗣️
+swear	/swɛr/	誓う	I can swear it.		誓うことができます。
+compliment	/ˈkɑːmplɪmənt/	褒め言葉	Thanks for the compliment.		褒め言葉をありがとう。
+insult	/ˈɪnsʌlt/	侮辱	That's an insult!		それは侮辱です！
+scold	/skoʊld/	責める	Please don't scold me.		私を責めるのはやめてください。
+complaint	/kəmˈpleɪnt/	不平	I have a complaint.		不平が一つあります。
+yell	/jɛl/	怒鳴る	You don't have to yell.		怒鳴るのはやめてください。
+mumble	/ˈmʌmbəl/	つぶやく	He tends to mumble.		彼はいつもつぶやく人です。
+## 話す・伝える 2 🗣️
+hint	/hɪnt/	ヒント	I'll give you a hint.		ヒントをあげます。
+presentation	/ˌprɛzənˈteɪʃən/	プレゼン	My presentation is tomorrow.		私のプレゼンは明日です。
+metaphor	/ˈmɛtəˌfɔːr/	例え	It's just a metaphor.		それはただの例えです。
+proverb	/ˈprɑːvɜːrb/	ことわざ	This is an old proverb.		これは古いことわざです。
+interpreter	/ɪnˈtɜːrprɪtər/	通訳者	We need an interpreter.		通訳者が必要です。
+mother tongue	/ˈmʌðər tʌŋ/	母語	Korean is my mother tongue.		韓国語が私の母語です。
+dialect	/ˈdaɪəlɛkt/	方言	Grandma speaks a dialect.		祖母は方言を話します。
+## 体の動き 🏃
+crawl	/krɔːl/	這う	The baby can crawl now.		赤ちゃんはもう這うことができます。
+slip	/slɪp/	滑る	You can slip on the ice.		氷の上は滑るかもしれません。
+turn over	/tɜːrn ˈoʊvər/	裏返す	Please turn over the card.		カードを裏返す番です。
+hug	/hʌɡ/	抱きしめる	I want to hug my mom.		母を抱きしめるつもりです。
+kiss	/kɪs/	キス	He gave her a kiss.		彼は彼女にキスをしました。
+applause	/əˈplɔːz/	拍手	The applause went on for a long time.		拍手が長く続きました。
+chew	/tʃuː/	噛む	You have to chew slowly.		ゆっくり噛むことが大切です。
+swallow	/ˈswɑːloʊ/	飲み込む	My throat hurts, I can't swallow.		喉が痛くて飲み込むことができません。
+lick	/lɪk/	なめる	The dog wants to lick my hand.		犬が私の手をなめるのです。
+scratch	/skrætʃ/	掻く	You mustn't scratch.		掻くのはだめです。
+kneel down	/niːl daʊn/	ひざまずく	He wants to kneel down to pray.		彼は祈るためにひざまずくのです。
+choke	/tʃoʊk/	窒息する	A child could choke on this.		子どもがこれで窒息するかもしれません。
+## 親戚と家族 1 👪
+grandparents	/ˈɡrændpɛrənts/	祖父母	My grandparents live in the country.		祖父母は田舎に住んでいます。
+cousin	/ˈkʌzən/	いとこ	My cousin came to visit.		いとこが遊びに来ました。
+nephew	/ˈnɛfjuː/	甥	My nephew is three.		甥は三歳です。
+niece	/niːs/	姪	My niece sings well.		姪は歌が上手です。
+uncle	/ˈʌŋkəl/	おじ	My uncle is a chef.		おじは料理人です。
+aunt	/ænt/	おば	My aunt made a cake.		おばがケーキを作りました。
+twins	/twɪnz/	双子	They are twins.		彼らは双子です。
+## 親戚と家族 2 👪
+only child	/ˈoʊnli tʃaɪld/	一人っ子	I am an only child.		私は一人っ子です。
+mother-in-law	/ˈmʌðərɪnˌlɔː/	義母	My mother-in-law is kind.		義母は親切です。
+daughter-in-law	/ˈdɔːtərɪnˌlɔː/	嫁	My daughter-in-law is a doctor.		嫁は医者です。
+ancestor	/ˈænsɛstər/	先祖	His ancestor was a farmer.		彼の先祖は農民でした。
+orphan	/ˈɔːrfən/	孤児	He was an orphan.		彼は孤児でした。
+widow	/ˈwɪdoʊ/	未亡人	She became a widow young.		彼女は若くして未亡人になりました。
+## 人生の段階 1 🍼
+birth	/bɜːrθ/	誕生	We are celebrating the birth of the baby.		赤ちゃんの誕生を祝います。
+infant	/ˈɪnfənt/	赤ちゃん	The infant is crying.		赤ちゃんが泣いています。
+diaper	/ˈdaɪpər/	おむつ	We need to change the diaper.		おむつを替えましょう。
+stroller	/ˈstroʊlər/	ベビーカー	Please fold the stroller.		ベビーカーを畳んでください。
+childhood	/ˈtʃaɪldhʊd/	子供時代	I had a happy childhood.		幸せな子供時代でした。
+teenager	/ˈtiːneɪdʒər/	十代	My son is a teenager.		息子は十代です。
+adult	/əˈdʌlt/	成人	One adult and two children, please.		成人一人と子ども二人です。
+## 人生の段階 2 🍼
+old man	/oʊld mæn/	老人	The old man is sitting on a bench.		老人がベンチに座っています。
+bride	/braɪd/	花嫁	The bride is so beautiful.		花嫁はとてもきれいです。
+groom	/ɡruːm/	花婿	The groom is nervous.		花婿は緊張しています。
+honeymoon	/ˈhʌnɪˌmuːn/	新婚旅行	Where are you going on your honeymoon?		新婚旅行はどこに行きますか。
+funeral	/ˈfjuːnərəl/	葬式	The funeral is on Friday.		葬式は金曜日です。
+grave	/ɡreɪv/	墓	I put flowers on the grave.		墓に花を供えました。
+inheritance	/ɪnˈhɛrɪtəns/	遺産	He bought a house with his inheritance.		彼は遺産で家を買いました。
+## 宗教と信仰 1 🛕
+god	/ɡɑːd/	神様	Do you believe in a god?		神様を信じますか。
+heaven	/ˈhɛvən/	天国	This island is like heaven.		この島は天国のようです。
+hell	/hɛl/	地獄	War is hell.		戦争は地獄です。
+angel	/ˈeɪndʒəl/	天使	You are my angel.		あなたは私の天使です。
+devil	/ˈdɛvəl/	悪魔	He says he saw the devil.		彼は悪魔を見たと言います。
+ghost	/ɡoʊst/	幽霊	There is a ghost in this house.		この家には幽霊がいます。
+prayer	/prɛr/	祈り	She said a short prayer.		彼女は短い祈りをしました。
+## 宗教と信仰 2 🛕
+monk	/mʌŋk/	僧侶	The monk lives in the mountains.		僧侶は山に住んでいます。
+priest	/priːst/	神父	The priest blessed us.		神父が祝福してくれました。
+Bible	/ˈbaɪbəl/	聖書	Grandma reads the Bible every day.		祖母は毎日聖書を読みます。
+Christmas	/ˈkrɪsməs/	クリスマス	Christmas is coming soon.		もうすぐクリスマスです。
+Easter	/ˈiːstər/	復活祭	At Easter we look for eggs.		復活祭に卵を探します。
+superstition	/ˌsuːpərˈstɪʃən/	迷信	It's just superstition.		それはただの迷信です。
+fate	/feɪt/	運命	It was fate.		それは運命でした。
+## 歴史と王国 👑
+king	/kɪŋ/	王様	The king lives in a castle.		王様は城に住んでいます。
+queen	/kwiːn/	女王	The queen waved.		女王が手を振りました。
+prince	/prɪns/	王子	The prince came on a horse.		王子は馬で来ました。
+princess	/ˈprɪnsɛs/	お姫様	The princess is in the tower.		お姫様は塔にいます。
+kingdom	/ˈkɪŋdəm/	王国	It was a small kingdom.		小さな王国でした。
+empire	/ˈɛmpaɪər/	帝国	The empire fell.		帝国が滅びました。
+slave	/sleɪv/	奴隷	The slave wanted freedom.		奴隷は自由を望みました。
+crown	/kraʊn/	王冠	The crown is made of gold.		王冠は金でできています。
+treasure	/ˈtrɛʒər/	宝物	There is a treasure on the island.		島に宝物が隠されています。
+sword	/sɔːrd/	剣	The sword is very sharp.		その剣はとても鋭いです。
+knight	/naɪt/	騎士	The knight fought the dragon.		騎士は竜と戦いました。
+archaeologist	/ˌɑːrkiːˈɑːləˌdʒɪst/	考古学者	The archaeologist discovered an old city.		考古学者が古い町を発見しました。
+## コンピューターとネット 1 💻
+keyboard	/ˈkiːbɔːrd/	キーボード	I spilled coffee on the keyboard.		キーボードにコーヒーをこぼしました。
+computer mouse	/kəmˈpjuːtər maʊs/	マウス	The computer mouse isn't moving.		マウスが動きません。
+laptop	/ˈlæptɑːp/	ノートパソコン	The laptop is too heavy.		ノートパソコンが重すぎます。
+folder	/ˈfoʊldər/	フォルダー	The photos are in this folder.		写真はこのフォルダーにあります。
+link	/lɪŋk/	リンク	I'll send you the link.		リンクを送ります。
+username	/ˈjuːzərˌneɪm/	ユーザー名	Enter your username.		ユーザー名を入力してください。
+hacker	/ˈhækər/	ハッカー	A hacker stole the password.		ハッカーがパスワードを盗みました。
+## コンピューターとネット 2 💻
+update	/ˈʌpdeɪt/	更新	There is an update.		更新があります。
+settings	/ˈsɛtɪŋz/	設定	Open the settings.		設定を開いてください。
+make a copy	/meɪk ə ˈkɑːpi/	コピーする	I want to make a copy of the file.		ファイルをコピーするつもりです。
+charger	/ˈtʃɑːrdʒər/	充電器	Do you have a charger?		充電器はありますか。
+notification	/ˌnoʊtɪfɪˈkeɪʃən/	通知	I turned off the notification.		通知をオフにしました。
+online store	/ˈɑːnlaɪn stɔːr/	オンラインショップ	This online store is cheap.		このオンラインショップは安いです。
+## 産業と貿易 🏭
+export	/ˈɛkspɔːrt/	輸出	Export is important for this country.		この国は輸出が重要です。
+import	/ˈɪmpɔːrt/	輸入	The import of rice went up.		米の輸入が増えました。
+warehouse	/ˈwɛrhaʊs/	倉庫	The warehouse is full of boxes.		倉庫は箱でいっぱいです。
+raw material	/rɔː məˈtɪriəl/	原料	The raw material got expensive.		原料が高くなりました。
+petroleum	/pəˈtroʊliːəm/	石油	The price of petroleum went up.		石油の値段が上がりました。
+coal	/koʊl/	石炭	Coal is black.		石炭は黒いです。
+electricity	/ɪlɛkˈtrɪsɪti/	電気	The electricity is out.		電気が止まりました。
+steel	/stiːl/	鋼鉄	This bridge is made of steel.		この橋は鋼鉄でできています。
+copper	/ˈkɑːpər/	銅	This pot is copper.		この鍋は銅です。
+supply	/səˈplaɪ/	供給	The water supply stopped.		水の供給が止まりました。
+demand	/dɪˈmænd/	需要	The demand is very high.		需要がとても大きいです。
+rival	/ˈraɪvəl/	ライバル	He is my rival.		彼は私のライバルです。
+## 職業 1 👷
+baker	/ˈbeɪkər/	パン職人	The baker gets up early.		パン職人は早く起きます。
+butcher	/ˈbʊtʃər/	肉屋	I bought meat from the butcher.		肉屋で肉を買いました。
+hairdresser	/ˈhɛrdrɛsər/	美容師	The hairdresser is cutting hair.		美容師が髪を切ります。
+tailor	/ˈteɪlər/	仕立て屋	The tailor shortened the pants.		仕立て屋がズボンを短くしました。
+mechanic	/mɪˈkænɪk/	整備士	The mechanic is fixing the car.		整備士が車を直します。
+plumber	/ˈplʌmər/	配管工	The plumber is coming tomorrow.		配管工が明日来ます。
+electrician	/ɪlɛkˈtrɪʃən/	電気工事士	The electrician fixed the light.		電気工事士が電気を直しました。
+## 職業 2 👷
+carpenter	/ˈkɑːrpəntər/	大工	The carpenter made a table.		大工が机を作りました。
+fisherman	/ˈfɪʃərmən/	漁師	The fisherman leaves early.		漁師は朝早く出かけます。
+pharmacist	/ˈfɑːrməˌsɪst/	薬剤師	Ask the pharmacist.		薬剤師に聞いてください。
+vet	/vɛt/	獣医	I took the cat to the vet.		猫を獣医に連れていきました。
+security guard	/sɪˈkjʊrɪti ɡɑːrd/	警備員	The security guard opened the door.		警備員がドアを開けてくれました。
+babysitter	/ˈbeɪbɪˌsɪtər/	ベビーシッター	We need a babysitter tonight.		今夜ベビーシッターが必要です。

@@ -1,0 +1,530 @@
+# HSK 4+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+美国	我去美国留学。	Wǒ qù Měiguó liúxué.	I'm going to study in the United States.
+加拿大	我姨妈住在加拿大。	Wǒ yímā zhù zài Jiānádà.	My aunt lives in Canada.
+墨西哥	我在墨西哥看到了金字塔。	Wǒ zài Mòxīgē kàndào le jīnzìtǎ.	We saw pyramids in Mexico.
+古巴	我们在古巴跳了一夜舞。	Wǒmen zài Gǔbā tiào le yí yè wǔ.	We danced all night in Cuba.
+巴西	巴西说葡萄牙语。	Bāxī shuō Pútáoyáyǔ.	They speak Portuguese in Brazil.
+阿根廷	探戈来自阿根廷。	Tàngē láizì Āgēntíng.	Tango comes from Argentina.
+智利	这瓶葡萄酒产自智利。	Zhè píng pútaojiǔ chǎnzì Zhìlì.	This wine is from Chile.
+秘鲁	土豆来自秘鲁。	Tǔdòu láizì Bìlǔ.	Potatoes come from Peru.
+哥伦比亚	我在哥伦比亚有朋友。	Wǒ zài Gēlúnbǐyà yǒu péngyou.	I have friends in Colombia.
+非洲	狮子生活在非洲。	Shīzi shēnghuó zài Fēizhōu.	Lions live in Africa.
+埃及	埃及非常干燥。	Āijí fēicháng gānzào.	Egypt is very dry.
+摩洛哥	有船去摩洛哥。	Yǒu chuán qù Móluògē.	A ferry goes to Morocco.
+肯尼亚	我在肯尼亚看到了长颈鹿。	Wǒ zài Kěnníyà kàndào le chángjǐnglù.	We saw giraffes in Kenya.
+尼日利亚	那位歌手来自尼日利亚。	Nà wèi gēshǒu láizì Nírìlìyà.	The singer is from Nigeria.
+南非	南非七月是冬天。	Nánfēi qī yuè shì dōngtiān.	July is winter in South Africa.
+澳大利亚	我在澳大利亚工作了一年。	Wǒ zài Àodàlìyà gōngzuò le yì nián.	I worked in Australia for a year.
+新西兰	新西兰很远。	Xīnxīlán hěn yuǎn.	New Zealand is very far away.
+英语	我在学英语。	Wǒ zài xué Yīngyǔ.	I'm learning English.
+日语	我喜欢日语。	Wǒ xǐhuan Rìyǔ.	I like Japanese.
+韩语	这个用韩语怎么说？	Zhège yòng Hányǔ zěnme shuō?	How do you say this in Korean?
+法语	我在学校学过法语。	Wǒ zài xuéxiào xué guò Fǎyǔ.	I learned French at school.
+德语	我会一点德语。	Wǒ huì yì diǎn Déyǔ.	I speak a little German.
+西班牙语	我想学西班牙语。	Wǒ xiǎng xué Xībānyáyǔ.	I want to learn Spanish.
+意大利语	他意大利语说得很流利。	Tā Yìdàlìyǔ shuō de hěn liúlì.	He speaks Italian very well.
+俄语	你学过俄语吗？	Nǐ xué guò Éyǔ ma?	Have you ever studied Russian?
+阿拉伯语	我妈妈说阿拉伯语。	Wǒ māma shuō Ālābóyǔ.	My mother speaks Arabic.
+葡萄牙语	我通过歌曲学葡萄牙语。	Wǒ tōngguò gēqǔ xué Pútáoyáyǔ.	I learn Portuguese from songs.
+拉丁语	医生以前要学拉丁语。	Yīshēng yǐqián yào xué Lādīngyǔ.	Doctors used to learn Latin.
+基督教	我读了一本关于基督教的书。	Wǒ dú le yì běn guānyú Jīdūjiào de shū.	I read a book about Christianity.
+佛教	他对佛教很感兴趣。	Tā duì Fójiào hěn gǎn xìngqù.	He is interested in Buddhism.
+伊斯兰教	伊斯兰教产生于七世纪。	Yīsīlánjiào chǎnshēng yú qī shìjì.	Islam began in the 7th century.
+印度教	在印度教中牛是神圣的。	Zài Yìndùjiào zhōng niú shì shénshèng de.	Cows are sacred in Hinduism.
+犹太教	犹太教是很古老的宗教。	Yóutàijiào shì hěn gǔlǎo de zōngjiào.	Judaism is a very old religion.
+教皇	选出了新教皇。	Xuǎnchū le xīn jiàohuáng.	They elected the Pope today.
+感恩节	感恩节是星期四。	Gǎn'ēnjié shì xīngqīsì.	Thanksgiving is always on a Thursday.
+万圣节	万圣节是十月三十一日。	Wànshèngjié shì shí yuè sānshíyī rì.	Halloween is on October 31.
+圣诞树	礼物在圣诞树下。	Lǐwù zài Shèngdànshù xià.	The gifts are under the Christmas tree.
+圣诞老人	孩子们相信有圣诞老人。	Háizimen xiāngxìn yǒu Shèngdàn Lǎorén.	Kids believe in Santa Claus.
+情人节	我忘了情人节！	Wǒ wàng le Qíngrénjié!	I forgot Valentine's Day!
+春节	春节一般在二月。	Chūnjié yìbān zài èr yuè.	Lunar New Year is usually in February.
+国庆节	国庆节银行休息。	Guóqìngjié yínháng xiūxi.	Banks close on a public holiday.
+水星	水星很小。	Shuǐxīng hěn xiǎo.	Mercury is a tiny planet.
+金星	金星非常热。	Jīnxīng fēicháng rè.	Venus is extremely hot.
+木星	木星有很多卫星。	Mùxīng yǒu hěn duō wèixīng.	Jupiter has many moons.
+土星	我用望远镜看到了土星。	Wǒ yòng wàngyuǎnjìng kàndào le tǔxīng.	I saw Saturn through a telescope.
+极光	我们去北方看极光。	Wǒmen qù běifāng kàn jíguāng.	We went north to see the northern lights.
+地平线	地平线上能看到船。	Dìpíngxiàn shang néng kàndào chuán.	I see a ship on the horizon.
+月光	月光照着大海。	Yuèguāng zhào zhe dàhǎi.	Moonlight shines on the sea.
+微风	我喜欢海边的微风。	Wǒ xǐhuan hǎibiān de wēifēng.	I love the sea breeze.
+暴风雪	我们在暴风雪中迷路了。	Wǒmen zài bàofēngxuě zhōng mílù le.	We got lost in the blizzard.
+雪花	雪花落在我鼻子上。	Xuěhuā luò zài wǒ bízi shang.	A snowflake landed on my nose.
+露水	露水打湿了鞋。	Lùshuǐ dǎshī le xié.	The dew made my shoes wet.
+热浪	热浪来了要多喝水。	Rèlàng lái le yào duōhēshuǐ.	Drink a lot during a heat wave.
+雨季	雨季衣服干不了。	Yǔjì yīfu gān bu liǎo.	Nothing dries in the rainy season.
+消防员	儿子想当消防员。	Érzi xiǎng dāng xiāofángyuán.	My son wants to be a firefighter.
+外科医生	这位外科医生很有名。	Zhè wèi wàikē yīshēng hěn yǒumíng.	This surgeon is famous.
+图书管理员	问问图书管理员。	Wènwèn túshū guǎnlǐyuán.	Ask the librarian.
+收银员	把卡给收银员。	Bǎ kǎ gěi shōuyínyuán.	Give your card to the cashier.
+园丁	园丁星期一来。	Yuándīng xīngqī yì lái.	The gardener comes on Mondays.
+清洁工	我们在找新的清洁工。	Wǒmen zài zhǎo xīn de qīngjiégōng.	We need a new cleaner.
+模特	这个模特很高。	Zhège mótè hěn gāo.	The fashion model is very tall.
+运动员	他是优秀的运动员。	Tā shì yōuxiù de yùndòngyuán.	He is a great athlete.
+音乐家	我朋友是音乐家。	Wǒ péngyou shì yīnyuèjiā.	My friend is a musician.
+舞蹈演员	舞蹈演员每天练习。	Wǔdǎo yǎnyuán měi tiān liànxí.	A dancer trains every day.
+政治家	那位政治家很诚实。	Nà wèi zhèngzhìjiā hěn chéngshí.	She is an honest politician.
+经济学家	他是银行的经济学家。	Tā shì yínháng de jīngjìxuéjiā.	He is an economist at a bank.
+数学家	他是伟大的数学家。	Tā shì wěidà de shùxuéjiā.	He was a great mathematician.
+前台接待	前台接待会说三种语言。	Qiántái jiēdài huì shuō sān zhǒng yǔyán.	The receptionist speaks three languages.
+出租车司机	我给出租车司机看了地址。	Wǒ gěi chūzūchē sījī kàn le dìzhǐ.	I showed the taxi driver the address.
+顾问	我们需要一位顾问。	Wǒmen xūyào yí wèi gùwèn.	We need a counselor.
+探险家	探险家没有回来。	Tànxiǎnjiā méiyǒu huílái.	The explorer never came back.
+海盗	孩子穿着海盗的衣服。	Háizi chuān zhe hǎidào de yīfu.	The boy is dressed as a pirate.
+头目	头目是谁？	Tóumù shì shéi?	Who is the ringleader?
+乞丐	乞丐坐在车站前。	Qǐgài zuò zài chēzhàn qián.	A beggar sits outside the station.
+贵族	他是个穷贵族。	Tā shì ge qióng guìzú.	He was a poor nobleman.
+汤勺	汤勺很烫。	Tāngsháo hěn tàng.	The ladle is hot.
+马克杯	我的马克杯碎了。	Wǒ de mǎkèbēi suì le.	My mug broke.
+秤	秤坏了。	Chèng huài le.	The kitchen scale is broken.
+筛子	我需要一个筛子。	Wǒ xūyào yí ge shāizi.	I need a strainer.
+漏斗	漏斗太小了。	Lòudǒu tài xiǎo le.	The funnel is too small.
+擀面杖	我找不到擀面杖。	Wǒ zhǎo bú dào gǎnmiànzhàng.	I can't find the rolling pin.
+保鲜膜	保鲜膜用完了。	Bǎoxiānmó yòng wán le.	We're out of plastic wrap.
+铝箔	不要把铝箔放进微波炉。	Bú yào bǎ lǚbó fàngjìn wēibōlú.	Never microwave aluminum foil.
+杯垫	这个杯垫是木头的。	Zhège bēidiàn shì mùtou de.	This coaster is made of wood.
+煤气灶	我们买了新煤气灶。	Wǒmen mǎi le xīn méiqìzào.	We bought a gas stove.
+电饭锅	没有电饭锅我活不了。	Méiyǒu diànfànguō wǒ huó bù le.	I can't live without my rice cooker.
+玻璃罐	我打不开玻璃罐。	Wǒ dǎ bù kāi bōliguàn.	I can't open this glass jar.
+保温杯	我把保温杯忘在家里了。	Wǒ bǎ bǎowēnbēi wàng zài jiā li le.	I left my thermos at home.
+急诊室	我在急诊室等了四个小时。	Wǒ zài jízhěnshì děng le sì ge xiǎoshí.	We waited four hours in the emergency room.
+过敏	春天我过敏很严重。	Chūntiān wǒ guòmǐn hěn yánzhòng.	My allergy is worse in spring.
+肥胖	儿童肥胖在增加。	Értóng féipàng zài zēngjiā.	Obesity in children is rising.
+食物中毒	夏天食物中毒多。	Xiàtiān shíwù zhòngdú duō.	Food poisoning is common in summer.
+便秘	我便秘三天了。	Wǒ biànmì sān tiān le.	I've had constipation for three days.
+腹泻	腹泻时要多喝水。	Fùxiè shí yào duōhēshuǐ.	Drink water if you have diarrhea.
+肺炎	肺炎可能很危险。	Fèiyán kěnéng hěn wēixiǎn.	Pneumonia can be dangerous.
+痴呆症	痴呆症会影响记忆。	Chīdāizhèng huì yǐngxiǎng jìyì.	Dementia affects memory.
+蛀牙	糖果会引起蛀牙。	Tángguǒ huì yǐnqǐ zhùyá.	Candy can give you a cavity.
+假牙	假牙在杯子里。	Jiǎyá zài bēizi li.	The dentures are in the glass.
+牙套	我戴了两年牙套。	Wǒ dài le liǎng nián yátào.	I wore braces for two years.
+助听器	有了助听器，我听得很清楚。	Yǒu le zhùtīngqì, wǒ tīng de hěn qīngchu.	I hear well with my hearing aid.
+隐形眼镜	这副隐形眼镜让我眼睛疼。	Zhè fù yǐnxíng yǎnjìng ràng wǒ yǎnjing téng.	This contact lens hurts.
+安眠药	茶比安眠药好。	Chá bǐ ānmiányào hǎo.	Tea is better than a sleeping pill.
+传染性	笑也有传染性。	Xiào yě yǒu chuánrǎnxìng.	Laughter is contagious.
+护理	他在家接受护理。	Tā zài jiā jiēshòu hùlǐ.	He gets nursing care at home.
+语境	在语境中学习单词。	Zài yǔjìng zhōng xuéxí dāncí.	Learn words in context.
+手段	没有别的手段。	Méiyǒu bié de shǒuduàn.	We have no other means.
+意图	我不明白他的意图。	Wǒ bù míngbai tā de yìtú.	I don't know his intention.
+阶段	那只是一个阶段。	Nà zhǐshì yí ge jiēduàn.	It's just a phase.
+障碍	钱是最大的障碍。	Qián shì zuì dà de zhàng'ài.	Money is the biggest obstacle.
+差距	我们要缩小差距。	Wǒmen yào suōxiǎo chājù.	We must close the gap.
+倾向	这种倾向会继续。	Zhè zhǒng qīngxiàng huì jìxù.	This tendency will continue.
+规模	没有人知道问题的规模。	Méiyǒu rén zhīdào wèntí de guīmó.	No one knows the scale of the problem.
+可能性	没有别的可能性吗？	Méiyǒu bié de kěnéngxìng ma?	Is there another possibility?
+必要性	我看到了改变的必要性。	Wǒ kàndào le gǎibiàn de bìyàoxìng.	Change is a necessity.
+灾难	我们避免了灾难。	Wǒmen bìmiǎn le zāinàn.	We avoided a calamity.
+牺牲	成功需要牺牲。	Chénggōng xūyào xīshēng.	Success takes sacrifice.
+宽恕	他请求宽恕。	Tā qǐngqiú kuānshù.	He asked for forgiveness.
+尊严	她有尊严地离开了。	Tā yǒu zūnyán de líkāi le.	She left with dignity.
+第一印象	我的第一印象是错的。	Wǒ de dì-yī yìnxiàng shì cuò de.	My first impression was wrong.
+和好	该和好了。	Gāi héhǎo le.	It's time for reconciliation.
+闲话	那只是闲话。	Nà zhǐshì xiánhuà.	It's just gossip.
+隐私生活	他不谈自己的隐私生活。	Tā bù tán zìjǐ de yǐnsī shēnghuó.	He never talks about his private life.
+单恋	单恋很痛苦。	Dānliàn hěn tòngkǔ.	Unrequited love hurts.
+归属感	团队给人归属感。	Tuánduì gěi rén guīshǔgǎn.	A team gives a sense of belonging.
+死对头	英雄打败了死对头。	Yīngxióng dǎbài le sǐduìtou.	The hero beats his archenemy.
+热情款待	这个村子以热情款待闻名。	Zhège cūnzi yǐ rèqíng kuǎndài wénmíng.	The village is famous for its hospitality.
+小菜一碟	对我来说是小菜一碟。	Duì wǒ lái shuō shì xiǎocài yìdié.	For me, it's a piece of cake.
+消磨时间	需要点东西消磨时间。	Xūyào diǎn dōngxi xiāomó shíjiān.	I need something to kill time.
+转眼之间	一年转眼之间就过去了。	Yì nián zhuǎnyǎn zhījiān jiù guòqù le.	The year passed in the blink of an eye.
+一举两得	骑车上班一举两得。	Qíchē shàngbān yìjǔ-liǎngdé.	Cycling to work kills two birds with one stone.
+冰山一角	我们只看到冰山一角。	Wǒmen zhǐ kàndào bīngshān yìjiǎo.	We only see the tip of the iceberg.
+泄露秘密	人很容易泄露秘密。	Rén hěn róngyì xièlòu mìmì.	It's easy to spill the beans.
+高兴极了	我高兴极了！	Wǒ gāoxìng jíle!	I'm over the moon!
+死胡同	谈判走进了死胡同。	Tánpàn zǒujìn le sǐhútòng.	The talks reached a dead end.
+最后一刻	最后一刻计划变了。	Zuìhòu yíkè jìhuà biàn le.	Our plans changed at the last minute.
+千载难逢的机会	我错过了千载难逢的机会。	Wǒ cuò guò le qiānzǎi-nánféng de jīhuì.	I missed a golden opportunity.
+替罪羊	我不是替罪羊。	Wǒ bú shì tìzuìyáng.	I won't be your scapegoat.
+恶性循环	要打破恶性循环。	Yào dǎpò èxìng xúnhuán.	We must break the vicious circle.
+善意的谎言	每个人有时都会说善意的谎言。	Měi ge rén yǒushí dōu huì shuō shànyì de huǎngyán.	Everyone tells a white lie sometimes.
+虎头蛇尾	真是虎头蛇尾。	Zhēnshì hǔtóu-shéwěi.	What an anticlimax!
+手帕	他用手帕擦眼泪。	Tā yòng shǒupà cā yǎnlèi.	He wiped his tears with a handkerchief.
+零钱包	零钱包空了。	Língqiánbāo kōng le.	My coin purse is empty.
+钥匙扣	这个钥匙扣是小熊形状。	Zhège yàoshikòu shì xiǎoxióng xíngzhuàng.	My key ring is a little bear.
+打火机	这个打火机坏了。	Zhège dǎhuǒjī huài le.	This cigarette lighter doesn't work.
+火柴	我只剩一根火柴了。	Wǒ zhǐ shèng yì gēn huǒchái le.	I have one match left.
+烟灰缸	请给我烟灰缸。	Qǐng gěi wǒ yānhuīgāng.	Could I have an ashtray?
+香烟	你有香烟吗？	Nǐ yǒu xiāngyān ma?	Do you have a cigarette?
+放大镜	我们用放大镜看蚂蚁。	Wǒmen yòng fàngdàjìng kàn mǎyǐ.	We looked at an ant with a magnifying glass.
+手镯	手镯断了。	Shǒuzhuó duàn le.	My bracelet broke.
+胸针	她把胸针别在大衣上。	Tā bǎ xiōngzhēn bié zài dàyī shang.	She wore a brooch on her coat.
+别针	我用别针固定了。	Wǒ yòng biézhēn gùdìng le.	I fixed it with a safety pin.
+眼罩	飞机上发了眼罩。	Fēijī shang fā le yǎnzhào.	They gave us a sleep mask on the plane.
+耳塞	没有耳塞我睡不着。	Méiyǒu ěrsāi wǒ shuì bu zháo.	I can't sleep without earplugs.
+扩音器	扩音器太吵了。	Kuòyīnqì tài chǎo le.	The megaphone is too loud.
+喷雾	喷雾用完了。	Pēnwù yòng wán le.	The spray can is empty.
+电池	电池没电了。	Diànchí méi diàn le.	The dry battery is dead.
+接线板	接线板的线太短。	Jiēxiànbǎn de xiàn tài duǎn.	The extension cord is too short.
+温控器	温控器坏了。	Wēnkòngqì huài le.	The thermostat is broken.
+烟雾报警器	每个房间都有烟雾报警器。	Měi ge fángjiān dōu yǒu yānwù bàojǐngqì.	Every room has a smoke detector.
+彩色铅笔	彩色铅笔断了。	Cǎisè qiānbǐ duàn le.	The colored pencil broke.
+转笔刀	我找不到转笔刀。	Wǒ zhǎo bú dào zhuànbǐdāo.	I can't find my pencil sharpener.
+荧光笔	黄色荧光笔没水了。	Huángsè yíngguāngbǐ méi shuǐ le.	My yellow highlighter is dry.
+笔袋	我把笔袋忘在家里了。	Wǒ bǎ bǐdài wàng zài jiā li le.	I left my pencil case at home.
+粉笔	你手上有粉笔灰。	Nǐ shǒu shang yǒu fěnbǐhuī.	There's chalk on your hands.
+小本子	我该买新的小本子了。	Wǒ gāi mǎi xīn de xiǎoběnzi le.	I need a new pocket notebook.
+便利贴	请把号码写在便利贴上。	Qǐng bǎ hàomǎ xiě zài biànlìtiē shang.	Write the number on a sticky note.
+出勤	老师在检查出勤。	Lǎoshī zài jiǎnchá chūqín.	The teacher checks attendance.
+成绩单	成绩单不太好。	Chéngjìdān bú tài hǎo.	My report card isn't good.
+开除学籍	开除学籍很少见。	Kāichú xuéjí hěn shǎo jiàn.	Expulsion from school is rare.
+参观学习	参观学习真有意思。	Cānguān xuéxí zhēn yǒu yìsi.	The field trip was fun.
+社团	社团星期四活动。	Shètuán xīngqīsì huódòng.	The after-school club meets on Thursday.
+面包车	外面有一辆白色面包车。	Wàimiàn yǒu yí liàng báisè miànbāochē.	There's a white van outside.
+小型摩托车	小型摩托车被偷了。	Xiǎoxíng mótuōchē bèi tōu le.	My motor scooter was stolen.
+电动汽车	电动汽车需要充电。	Diàndòng qìchē xūyào chōngdiàn.	I need to charge my electric car.
+跑车	跑车保险很贵。	Pǎochē bǎoxiǎn hěn guì.	A sports car costs a lot.
+房车	我们睡在房车里。	Wǒmen shuì zài fángchē li.	We sleep in the camper van.
+敞篷车	我租了一辆敞篷车。	Wǒ zū le yí liàng chǎngpéngchē.	I rented a convertible.
+三轮车	我的第一辆三轮车是红色的。	Wǒ de dìyīliàng sānlúnchē shì hóngsè de.	My first tricycle was red.
+车灯	车灯太亮了。	Chēdēng tài liàng le.	That headlight is too bright.
+后视镜	后视镜碎了。	Hòushìjìng suì le.	The rearview mirror is cracked.
+喇叭	喇叭坏了。	Lǎba huài le.	The car horn doesn't work.
+雨刮器	我需要新的雨刮器。	Wǒ xūyào xīn de yǔguāqì.	I need a new windshield wiper.
+车牌	那辆车没有车牌。	Nà liàng chē méiyǒu chēpái.	The car had no license plate.
+踏板	踩踏板！	Cǎi tàbǎn!	Push the pedal!
+鞍座	请把鞍座调低。	Qǐng bǎ ānzuò tiáodī.	Lower the bike saddle.
+绕行路	绕行路让我们晚了半小时。	Ràoxínglù ràng wǒmen wǎn le bàn xiǎoshí.	The detour cost us half an hour.
+抛锚	车抛锚了，我们耽误了两个小时。	Chē pāomáo le, wǒmen dānwù le liǎng ge xiǎoshí.	The breakdown cost us two hours.
+鹳	鹳的腿很长。	Guàn de tuǐ hěn cháng.	A stork has long legs.
+海星	海星有五条手臂。	Hǎixīng yǒu wǔ tiáo shǒubì.	A starfish has five arms.
+海草	海草粘在我脚上了。	Hǎicǎo zhān zài wǒ jiǎo shang le.	There's seaweed on my foot.
+阵雨	会有阵雨。	Huì yǒu zhènyǔ.	A rain shower is expected.
+狂风	一阵狂风把门关上了。	Yí zhèn kuángfēng bǎ mén guān shang le.	A gust of wind slammed the door.
+寒潮	寒潮把水管冻住了。	Háncháo bǎ shuǐguǎn dòngzhù le.	The pipes froze in the cold snap.
+天气预报	天气预报错了。	Tiānqì yùbào cuò le.	The weather forecast was wrong.
+零下	气温降到了零下。	Qìwēn jiàngdào le língxià.	Temperatures fell below freezing.
+冰柱	冰柱可能会掉下来。	Bīngzhù kěnéng huì diào xiàlái.	The icicle may fall.
+水坑	我踩到了水坑。	Wǒ cǎi dào le shuǐkēng.	I stepped in a puddle.
+热身	热身十分钟就够了。	Rèshēn shí fēn zhōng jiù gòu le.	The warm-up takes ten minutes.
+俯卧撑	我一个俯卧撑也做不了。	Wǒ yí ge fǔwòchēng yě zuòbù le.	I can't do a single push-up.
+仰卧起坐	仰卧起坐很累。	Yǎngwò qǐzuò hěn lèi.	A sit-up is hard work.
+哑铃	慢慢举起哑铃。	Mànmàn jǔqǐ yǎlíng.	Lift the dumbbell slowly.
+力量训练	力量训练对骨头也好。	Lìliàng xùnliàn duì gǔtou yěhǎo.	Strength training helps your bones.
+耐力	游泳能锻炼耐力。	Yóuyǒng néng duànliàn nàilì.	Swimming builds endurance.
+体脂	我测了体脂。	Wǒ cè le tǐzhī.	We measured my body fat.
+营养	每种营养都有作用。	Měi zhǒng yíngyǎng dōu yǒu zuòyòng.	Every nutrient has its role.
+碳水化合物	淀粉也是碳水化合物。	Diànfěn yě shì tànshuǐ huàhéwù.	Starch is also a carbohydrate.
+膳食纤维	多吃膳食纤维。	Duō chī shànshí xiānwéi.	Eat more dietary fiber.
+血糖	我每天量血糖。	Wǒ měi tiān liáng xuètáng.	I check my blood sugar daily.
+过劳	过劳很危险。	Guòláo hěn wēixiǎn.	Overwork is dangerous.
+熟睡	他正在熟睡。	Tā zhèngzài shúshuì.	He is in a sound sleep.
+珍珠	这颗珍珠是真的。	Zhè kē zhēnzhū shì zhēn de.	This pearl is real.
+红宝石	王冠上镶着红宝石。	Wángguān shang xiāng zhe hóngbǎoshí.	There's a ruby in the crown.
+绿宝石	她戴着绿宝石戒指。	Tā dài zhe lǜbǎoshí jièzhǐ.	She wore an emerald ring.
+蓝宝石	他送给她一颗蓝宝石。	Tā sòng gěi tā yì kē lánbǎoshí.	He gave her a sapphire.
+玉石	这个杯子是玉石做的。	Zhège bēizi shì yùshí zuò de.	This cup is made of jade.
+首饰盒	首饰盒是空的。	Shǒushìhé shì kōng de.	The jewelry box was empty.
+青绿色	她穿着青绿色的裙子。	Tā chuān zhe qīnglǜsè de qúnzi.	She wore a turquoise dress.
+米色	墙是米色的。	Qiáng shì mǐsè de.	The walls are beige.
+深蓝色	他的西装是深蓝色的。	Tā de xīzhuāng shì shēnlánsè de.	His suit is navy blue.
+淡紫色	房间是淡紫色的。	Fángjiān shì dànzǐsè de.	The room is lavender.
+格子	这块桌布是格子的。	Zhè kuài zhuōbù shì gézi de.	The tablecloth is checkered.
+圆点	他系着圆点领带。	Tā jì zhe yuándiǎn lǐngdài.	His tie has polka dots.
+褪色	海报褪色了。	Hǎibào tuìshǎi le.	The poster is faded.
+将军	他爷爷是将军。	Tā yéye shì jiāngjūn.	His grandfather was a general.
+导弹	他们发射了导弹。	Tāmen fāshè le dǎodàn.	They fired a missile.
+坦克	博物馆里有一辆老坦克。	Bówùguǎn li yǒu yí liàng lǎo tǎnkè.	The museum has an old army tank.
+子弹	医生取出了子弹。	Yīshēng qǔchū le zǐdàn.	The doctor removed the bullet.
+大炮	城堡里有一门旧大炮。	Chéngbǎo li yǒu yì mén jiù dàpào.	There's an old cannon in the castle.
+盔甲	盔甲非常重。	Kuījiǎ fēicháng zhòng.	The armor is very heavy.
+长矛	长矛很尖。	Chángmáo hěn jiān.	The spear is sharp.
+弓箭	弓箭是用木头做的。	Gōngjiàn shì yòng mùtou zuò de.	The bow and arrow is made of wood.
+箭头	箭头射中了靶子。	Jiàntóu shè zhōng le bǎzi.	The arrow hit the target.
+海军	海军派了两艘船。	Hǎijūn pài le liǎng sōu chuán.	The navy sent two ships.
+空军	空军帮助了救援。	Kōngjūn bāngzhù le jiùyuán.	The air force helped the rescue.
+降落伞	他背着降落伞跳了下去。	Tā bēi zhe jiàngluòsǎn tiào le xiàqù.	He jumped with a parachute.
+步枪	步枪上了子弹。	Bùqiāng shang le zǐdàn.	The rifle is loaded.
+巡逻	巡逻时找到了孩子。	Xúnluó shí zhǎodào le háizi.	The patrol found the lost child.
+老兵	爷爷是老兵。	Yéye shì lǎobīng.	Grandpa is a war veteran.
+平民	他是平民，不是士兵。	Tā shì píngmín, bú shì shìbīng.	He is a civilian, not a soldier.
+埋伏	那是埋伏！	Nà shì máifú!	It was an ambush!
+包围	城市挺过了包围。	Chéngshì tǐng guò le bāowéi.	The city survived the siege.
+撤退	军队现在不能撤退。	Jūnduì xiànzài bù néng chètuì.	The army can't retreat now.
+兵役	兵役制度结束了。	Bīngyì zhìdù jiéshù le.	Conscription has ended.
+战斗机	战斗机的声音很大。	Zhàndòujī de shēngyīn hěn dà.	The fighter jet is very loud.
+军舰	军舰沉没了。	Jūnjiàn chénmò le.	The warship sank.
+战友	他是我的老战友。	Tā shì wǒ de lǎo zhànyǒu.	He is an old comrade.
+巫师	巫师打开了门。	Wūshī dǎkāi le mén.	The wizard opened the door.
+魔杖	我没有魔杖。	Wǒ méiyǒu mózhàng.	I don't have a magic wand.
+魔药	魔药是绿色的。	Móyào shì lǜsè de.	The potion is green.
+僵尸	我今天像个僵尸。	Wǒ jīntiān xiàng ge jiāngshī.	I feel like a zombie today.
+狼人	他扮成了狼人。	Tā bànchéng le lángrén.	He dressed up as a werewolf.
+独角兽	女儿喜欢独角兽。	Nǚ'ér xǐhuan dújiǎoshòu.	My daughter loves the unicorn.
+凤凰	凤凰是神话里的鸟。	Fènghuáng shì shénhuà li de niǎo.	The phoenix is a mythical bird.
+迷宫	这个市场像迷宫。	Zhège shìchǎng xiàng mígōng.	This market is like a maze.
+长生不老	长生不老也可能是诅咒。	Chángshēng-bùlǎo yě kěnéng shì zǔzhòu.	Immortality could be a curse.
+预言	他不相信那个预言。	Tā bù xiāngxìn nàge yùyán.	He didn't believe the prophecy.
+阴间	一条狗守着阴间。	Yì tiáo gǒu shǒu zhe yīnjiān.	A dog guards the underworld.
+转世	这部电影讲的是转世。	Zhè bù diànyǐng jiǎng de shì zhuǎnshì.	The film is about reincarnation.
+精灵	精灵住在森林里。	Jīnglíng zhù zài sēnlín li.	An elf lives in the forest.
+鬼屋	游乐园里有鬼屋。	Yóulèyuán li yǒu guǐwū.	There's a haunted house at the park.
+时光机	他乘时光机回到了过去。	Tā chéng shíguāngjī huídào le guòqù.	The time machine took him to the past.
+平行宇宙	平行宇宙的我是富人。	Píngxíng yǔzhòu de wǒ shì fùrén.	I'm rich in a parallel universe.
+守护神	他们向守护神祈祷。	Tāmen xiàng shǒuhùshén qídǎo.	They prayed to the guardian spirit.
+猎巫	很多人死于猎巫。	Hěn duō rén sǐyú lièwū.	Many died in the witch hunt.
+爵士乐	这家酒吧演奏爵士乐。	Zhè jiā jiǔbā yǎnzòu juéshìyuè.	They play jazz in this bar.
+嘻哈	她跟着嘻哈音乐跳舞。	Tā gēn zhe xīhā yīnyuè tiàowǔ.	She dances to hip-hop.
+古典音乐	古典音乐不无聊。	Gǔdiǎn yīnyuè bù wúliáo.	Classical music isn't boring.
+歌剧	这部歌剧长三个小时。	Zhè bù gējù cháng sān ge xiǎoshí.	The opera lasts three hours.
+民歌	这是一首古老的民歌。	Zhè shì yì shǒu gǔlǎo de míngē.	It's an old folk song.
+国歌	奏国歌时大家都站起来。	Zòuguógē shí dàjiā dōu zhàn qǐlai.	Everyone stands for the national anthem.
+二重唱	二重唱很美。	Èrchóngchàng hěn měi.	The duet was beautiful.
+返场	她返场时唱了一首歌。	Tā fǎnchǎng shí chàng le yì shǒu gē.	She sang a song as an encore.
+竖琴	她弹竖琴。	Tā tán shùqín.	She plays the harp.
+萨克斯	我买了新萨克斯。	Wǒ mǎi le xīn sàkèsī.	I bought a new saxophone.
+手风琴	手风琴很重。	Shǒufēngqín hěn zhòng.	The accordion is heavy.
+口琴	你会吹口琴吗？	Nǐ huì chuī kǒuqín ma?	Can you play the harmonica?
+竖笛	竖笛很容易。	Shùdí hěn róngyì.	The recorder flute is easy.
+管风琴	他是管风琴演奏者。	Tā shì guǎnfēngqín yǎnzòuzhě.	He plays the pipe organ.
+和弦	他弹了一个和弦。	Tā tán le yí ge héxián.	He plays a musical chord.
+八度	一个八度有八个音。	Yí ge bādù yǒu bā ge yīn.	An octave has eight notes.
+播放列表	这个播放列表真好。	Zhège bōfàng lièbiǎo zhēnhǎo.	I love this playlist.
+音乐厅	新音乐厅开放了。	Xīn yīnyuètīng kāifàng le.	A new concert hall opened.
+芭蕾舞	我们去看了芭蕾舞。	Wǒmen qù kàn le bālěiwǔ.	We went to see a ballet.
+探戈	他们跳了探戈。	Tāmen tiào le tàngē.	They danced a tango.
+华尔兹	华尔兹是三拍子。	Huá'ěrzī shì sān pāizi.	A waltz has three beats.
+编舞	编舞真棒。	Biānwǔ zhēnbàng.	The choreography is amazing.
+科幻	这不是科幻小说。	Zhè bú shì kēhuàn xiǎoshuō.	This isn't science fiction.
+动画片	这是我最喜欢的动画片。	Zhè shì wǒ zuì xǐhuan de dònghuàpiàn.	It's my favorite animated film.
+爱情喜剧	又是爱情喜剧！	Yòu shì àiqíng xǐjù!	Another romantic comedy!
+惊悚片	他每年写一部惊悚片。	Tā měi nián xiě yí bù jīngsǒngpiàn.	He writes a thriller every year.
+西部片	这是经典的西部片。	Zhè shì jīngdiǎn de xībùpiàn.	It's a classic western film.
+剧情反转	好一个剧情反转！	Hǎo yí ge jùqíng fǎnzhuǎn!	What a plot twist!
+大团圆	这个故事不是大团圆。	Zhège gùshi bú shì dàtuányuán.	The story has no happy ending.
+肥皂剧	我的生活像肥皂剧。	Wǒ de shēnghuó xiàng féizàojù.	My life is a soap opera.
+综艺节目	这个综艺节目很搞笑。	Zhège zōngyì jiémù hěn gǎoxiào.	This variety show is funny.
+问答节目	我想参加问答节目。	Wǒ xiǎng cānjiā wèndá jiémù.	I want to be on a quiz show.
+一集	我错过了最后一集。	Wǒ cuò guò le zuìhòu yì jí.	I missed the last episode.
+配音	比起配音，我更喜欢字幕。	Bǐqǐ pèiyīn, wǒ gèng xǐhuan zìmù.	I prefer subtitles to dubbing.
+配音演员	他想当配音演员。	Tā xiǎng dāng pèiyīn yǎnyuán.	He wants to be a voice actor.
+群众演员	群众演员不说话。	Qúnzhòng yǎnyuán bù shuōhuà.	The film extra doesn't speak.
+替身演员	替身演员的工作很危险。	Tìshēn yǎnyuán de gōngzuò hěn wēixiǎn.	A stuntman has a dangerous job.
+首映式	我拿到了首映式的票。	Wǒ nádào le shǒuyìngshì de piào.	I got tickets to the movie premiere.
+红毯	红毯准备好了。	Hóngtǎn zhǔnbèi hǎo le.	The red carpet is ready.
+广告时间	广告时间太长了。	Guǎnggào shíjiān tài cháng le.	The commercial break is too long.
+扫地	谁来扫地打扫厨房？	Shéi lái sǎodì dǎsǎo chúfáng?	Who will sweep the kitchen?
+擦干净	我要把眼镜擦干净。	Wǒ yào bǎ yǎnjìng cā gānjìng.	I need to wipe my glasses.
+冲洗	头发要冲洗干净。	Tóufa yào chōngxǐ gānjìng.	Rinse your hair well.
+浸泡	我要把衬衫浸泡一下。	Wǒ yào bǎ chènshān jìnpào yíxià.	I'll soak the shirt.
+刷洗	我得刷洗地板。	Wǒ děi shuāxǐ dìbǎn.	I had to scrub the floor.
+擦亮	要把地板擦亮。	Yào bǎ dìbǎn cāliàng.	We must polish the floor.
+插上电源	我忘了给灯插上电源。	Wǒ wàng le gěi dēng chāshàng diànyuán.	I forgot to plug in the lamp.
+拔掉插头	晚上要把电视拔掉插头。	Wǎnshang yào bǎ diànshì bádiào chātóu.	Unplug the TV at night.
+关掉	手机必须关掉。	Shǒujī bìxū guān diào.	Switch off your phones.
+调低	请把电视声音调低。	Qǐng bǎ diànshì shēngyīn tiáodī.	Please turn down the TV.
+整理好	我们要把办公室整理好。	Wǒmen yào bǎ bàngōngshì zhěnglǐ hǎo.	Let's tidy up the office.
+拆开	孩子们想拆开礼物。	Háizimen xiǎng chāikāi lǐwù.	The kids want to unwrap their gifts.
+扣上扣子	他会自己扣上扣子。	Tā huì zìjǐ kòushàng kòuzi.	He can button up his shirt.
+拧干	你能把抹布拧干吗？	Nǐ néng bǎ mābù nínggàn ma?	Can you wring out the cloth?
+溢出来	河水可能会溢出来。	Héshuǐ kěnéng huì yìchūlái.	The river may overflow.
+弄洒	孩子们常把水弄洒。	Háizimen cháng bǎ shuǐ nòngsǎ.	Kids often spill water.
+拧紧	我得把腰带拧紧一点。	Wǒ děi bǎ yāodài nǐngjǐn yì diǎn.	I need to tighten my belt.
+松开	把螺丝松开。	Bǎ luósī sōngkāi.	Loosen the screws first.
+磨快	厨师要会把刀磨快。	Chúshī yào huì bǎ dāo mókuài.	A cook must sharpen the knives.
+称重	行李需要称重。	Xínglǐ xūyào chēngzhòng.	We have to weigh our bags.
+加满	要给您加满吗？	Yào gěi nín jiāmǎn ma?	Can I refill your glass?
+通风	厨房要开窗通风。	Chúfáng yào kāichuāng tōngfēng.	You should air out the kitchen.
+倒垃圾	我忘了倒垃圾。	Wǒ wàng le dào lājī.	I forgot to take out the trash.
+眨眼	光太强，我一直眨眼。	Guāng tài qiáng, wǒ yìzhí zhǎyǎn.	Bright light makes me blink.
+使眼色	我看见他使眼色。	Wǒ kànjiàn tā shǐyǎnsè.	I saw him wink.
+皱眉	你为什么总是皱眉？	Nǐ wèishénme zǒngshì zhòuméi?	Why do you always frown?
+耸肩	别耸肩。	Bié sǒngjiān.	Don't shrug.
+发抖	淋湿的狗开始发抖。	Línshī de gǒu kāishǐ fādǒu.	The wet dog started to shiver.
+脸红	我看见她脸红。	Wǒ kànjiàn tā liǎnhóng.	I saw her blush.
+昏倒	他看到血就会昏倒。	Tā kàndào xuè jiù huì hūndào.	He may faint at the sight of blood.
+盯着看	盯着看别人很不礼貌。	Dīng zhe kàn biéren hěn bù lǐmào.	It's rude to stare.
+瞥一眼	我只想瞥一眼。	Wǒ zhǐ xiǎng piē yì yǎn.	I just want a glance.
+偷看	他想偷看。	Tā xiǎng tōukàn.	He wanted to peek.
+摇摇晃晃	我看见他在街上摇摇晃晃。	Wǒ kànjiàn tā zài jiē shang yáoyáo-huànghuàng.	I saw him stagger in the street.
+瘸着走	他受了伤，瘸着走。	Tā shòuleshāng, qué zhe zǒu.	He has a limp from his injury.
+蹲下	爷爷不能蹲下。	Yéye bù néng dūnxià.	My grandpa can't crouch.
+依偎	她想在沙发上依偎着。	Tā xiǎng zài shāfā shang yīwēi zhe.	She wants to cuddle on the sofa.
+打耳光	绝不能对孩子打耳光。	Juébùnéng duì háizi dǎ'ěrguāng.	Never slap a child.
+挥拳打	不许挥拳打人。	Bù xǔ huīquán dǎ rén.	Don't punch anyone.
+戳	不要戳我！	Bú yào chuō wǒ!	Don't poke me!
+吐口水	您可以在这里吐口水。	Nín kěyǐ zài zhèlǐ tǔ kǒushuǐ.	You can spit here.
+眯着眼	我要眯着眼才看得清。	Wǒ yào mī zhe yǎn cái kàn de qīng.	I have to squint to read it.
+谁也不	谁也不在家。	Shéi yě bù zài jiā.	Nobody is home.
+无论谁	无论谁都要付钱。	Wúlùn shéi dōu yào fùqián.	Whoever it is must pay.
+无论什么	他无论什么都吃。	Tā wúlùn shénme dōu chī.	He eats whatever he sees.
+无论哪里	无论哪里我都跟你去。	Wúlùn nǎlǐ wǒ dōu gēn nǐ qù.	I'll go wherever you go.
+有人	有人拿走了我的伞。	Yǒu rén názǒu le wǒ de sǎn.	Someone took my umbrella.
+什么也没	他什么也没说。	Tā shénme yě méi shuō.	He said nothing.
+两个都	两个都对。	Liǎng gè dōu duì.	Both are right.
+其中一个	其中一个就行。	Qízhōng yí gè jiù xíng.	Either one is fine.
+好几个	我在那儿有好几个朋友。	Wǒ zài nàr yǒu hǎojǐ gè péngyou.	I have several friends there.
+两三个	需要两三个鸡蛋。	Xūyào liǎng sān gè jīdàn.	We need a couple of eggs.
+几十个	我有几十本书。	Wǒ yǒu jǐ shí běn shū.	I have dozens of books.
+其余的	其余的给你。	Qíyú de gěi nǐ.	You can keep the rest.
+足够多的	有足够多的食物。	Yǒu zúgòu duō de shíwù.	There's plenty of food.
+前者	前者更便宜。	Qiánzhě gèng piányi.	The former is cheaper.
+后者	我选后者。	Wǒ xuǎn hòuzhě.	I choose the latter.
+某个	需要某个程度的勇气。	Xūyào mǒugè chéngdù de yǒngqì.	You need a certain courage.
+一个接一个	问题一个接一个地出现。	Wèntí yí gè jiē yí gè de chūxiàn.	Problems came one after another.
+听说	听说那家店关门了。	Tīngshuō nà jiā diàn guānmén le.	Apparently, the shop closed.
+但愿	但愿他平安。	Dànyuàn tā píng'ān.	Hopefully, he is safe.
+想必	火车想必晚点了。	Huǒchē xiǎngbì wǎndiǎn le.	The train is presumably late.
+大致	大致需要两个小时。	Dàzhì xūyào liǎng ge xiǎoshí.	It takes roughly two hours.
+不断地	电话不断地响。	Diànhuà búduàn de xiǎng.	The phone constantly rings.
+分别	A和B分别是十欧元和二十欧元。	A hé B fēnbié shì shí ōuyuán hé èrshí ōuyuán.	A and B cost ten and twenty euros respectively.
+同样地	我同样地认为。	Wǒ tóngyàng de rènwéi.	I likewise think so.
+彻底地	警察彻底地调查了。	Jǐngchá chèdǐ de diàochá le.	The police checked it thoroughly.
+轻轻地	她轻轻地抱着宝宝。	Tā qīngqīng de bào zhe bǎobao.	She held the baby gently.
+坚决地	我坚决地相信这一点。	Wǒ jiānjué de xiāngxìn zhè yì diǎn.	I firmly believe that.
+简要地	我们简要地谈了谈。	Wǒmen jiǎnyào de tán le tán.	We talked briefly.
+自动	文件会自动保存。	Wénjiàn huì zìdòng bǎocún.	It saves automatically.
+背下来	我把号码背下来了。	Wǒ bǎ hàomǎ bèi xiàlái le.	She knows the number by heart.
+随机	名字是随机抽的。	Míngzi shì suíjī chōu de.	Names were chosen at random.
+一步一步	我们一步一步来。	Wǒmen yí bù yí bù lái.	We go step by step.
+面对面	他们面对面坐着。	Tāmen miànduìmiàn zuò zhe.	They sat face to face.
+并排	两个人并排着。	Liǎng ge rén bìngpái zhe.	They are side by side.
+里外翻	袜子里外翻了。	Wàzi lǐwài fān le.	His socks are inside out.
+来来回回	船来来回回地开。	Chuán láilái-huíhuí de kāi.	The boat goes back and forth.
+从今以后	从今以后要小心。	Cóng jīn yǐhòu yào xiǎoxīn.	Be careful from now on.
+到目前为止	到目前为止来了三个人。	Dào mùqián wéizhǐ lái le sān ge rén.	So far, three people have come.
+最多也就	他最多也就第三名。	Tā zuìduō yě jiù dìsānmíng.	He'll be third at best.
+公开地	我们公开地谈了谈。	Wǒmen gōngkāi de tán le tán.	We talked openly.
+榛子	松鼠把榛子藏起来了。	Sōngshǔ bǎ zhēnzi cáng qǐlai le.	The squirrel hid a hazelnut.
+栗子	我们在树林里捡栗子。	Wǒmen zài shùlín li jiǎn lìzi.	I picked up a chestnut in the forest.
+腰果	腰果来自巴西。	Yāoguǒ láizì Bāxī.	The cashew comes from Brazil.
+开心果	这颗开心果打不开。	Zhè kē kāixīnguǒ dǎ bù kāi.	This pistachio won't open.
+葡萄干	葡萄干是晒干的葡萄。	Pútaogān shì shàigàn de pútao.	A raisin is a dried grape.
+杏子	我吃了一个杏子。	Wǒ chī le yí ge xìngzi.	I ate an apricot.
+树莓	这颗树莓很酸。	Zhè kē shùméi hěn suān.	This raspberry is sour.
+葡萄柚	葡萄柚有点苦。	Pútaoyòu yǒudiǎn kǔ.	Grapefruit is a bit bitter.
+青柠	青柠是绿色的。	Qīngníng shì lǜsè de.	The lime is green.
+石榴	我买了一个熟石榴。	Wǒ mǎi le yí ge shú shíliu.	I bought a ripe pomegranate.
+柿子	我吃了一个柿子。	Wǒ chī le yí ge shìzi.	I ate a persimmon.
+木瓜	我喜欢木瓜。	Wǒ xǐhuan mùguā.	I like papaya.
+椰枣	我喝咖啡时吃椰枣。	Wǒ hē kāfēi shí chī yēzǎo.	Try a date palm fruit with coffee.
+蔓越莓	我喝蔓越莓汁。	Wǒ hē mànyuèméi zhī.	I drink cranberry juice.
+西葫芦	我们烤了西葫芦。	Wǒmen kǎo le xīhúlú.	We grilled a zucchini.
+芦笋	盘子里还有芦笋。	Pánzi li hái yǒu lúsǔn.	There's asparagus left on the plate.
+芹菜	汤里放点芹菜。	Tāng li fàngdiǎn qíncài.	Put some celery in the soup.
+大葱	大葱熟了。	Dàcōng shú le.	The leek is cooked.
+甜菜	我做了甜菜沙拉。	Wǒ zuò le tiáncài shālā.	I made a beetroot salad.
+豆芽	豆芽又便宜又好吃。	Dòuyá yòu piányi yòu hǎochī.	Bean sprouts are cheap.
+鹰嘴豆	鹰嘴豆是圆的。	Yīngzuǐdòu shì yuán de.	A chickpea is round.
+豌豆	一颗豌豆掉了。	Yì kē wāndòu diào le.	A green pea fell.
+大豆	大豆来自亚洲。	Dàdòu láizì Yàzhōu.	The soybean comes from Asia.
+莲藕	把莲藕炸着吃。	Bǎ lián'ǒu zhá zhe chī.	We fried the lotus root.
+辣椒	请不要放辣椒。	Qǐng bú yào fàng làjiāo.	No chili pepper, please.
+青椒	红青椒更甜。	Hóng qīngjiāo gèng tián.	A red bell pepper is sweeter.
+贻贝	把每个贻贝都洗干净。	Bǎ měi ge yíbèi dōu xǐ gānjìng.	Wash each mussel well.
+鳀鱼	披萨上有鳀鱼。	Pīsà shang yǒu tíyú.	There's anchovy on the pizza.
+鳕鱼	今天吃鳕鱼。	Jīntiān chī xuěyú.	We're having cod today.
+鳗鱼	鳗鱼很贵。	Mányú hěn guì.	Eel is expensive.
+沙丁鱼	沙丁鱼是小鱼。	Shādīngyú shì xiǎoyú.	A sardine is a small fish.
+鲱鱼	他钓到了一条鲱鱼。	Tā diàodào le yì tiáo fēiyú.	He caught a herring.
+扇贝	扇贝很嫩。	Shànbèi hěn nèn.	The scallop is tender.
+培根	把培根煎得脆脆的。	Bǎ péigēn jiān de cuìcuì de.	Fry the bacon until crispy.
+小牛肉	我点了小牛肉。	Wǒ diǎn le xiǎoniúròu.	I ordered the veal.
+火鸡肉	火鸡肉有点干。	Huǒjīròu yǒudiǎn gān.	The roast turkey is dry.
+瘦肉	瘦肉脂肪少。	Shòuròu zhīfáng shǎo.	Lean meat has little fat.
+牛肉干	牛肉干可以放很久。	Niúròugān kěyǐ fàng hěn jiǔ.	Beef jerky lasts a long time.
+红椒粉	红椒粉让菜变红。	Hóngjiāofěn ràng cài biànhóng.	Paprika powder makes it red.
+藏红花	米饭因为藏红花变黄了。	Mǐfàn yīnwèi zànghónghuā biàn huáng le.	The rice is yellow from saffron.
+迷迭香	迷迭香很香。	Mídiéxiāng hěn xiāng.	The rosemary smells good.
+百里香	花园里长着百里香。	Huāyuán li cháng zhe bǎilǐxiāng.	Thyme grows in our garden.
+丁香	热红酒里放丁香。	Rè hóngjiǔ li fàng dīngxiāng.	Put a clove in the hot wine.
+花生酱	花生酱吃完了。	Huāshēngjiàng chī wán le.	We're out of peanut butter.
+枫糖浆	枫糖浆来自加拿大。	Fēngtángjiāng láizì Jiānádà.	Maple syrup comes from Canada.
+土豆泥	宝宝喜欢土豆泥。	Bǎobao xǐhuan tǔdòuní.	The baby likes mashed potatoes.
+麦片	往麦片里倒牛奶。	Wǎng màipiàn li dào niúnǎi.	Pour milk on the cereal.
+果干	果干很甜。	Guǒgān hěn tián.	Dried fruit is sweet.
+果冻	果冻还很软。	Guǒdòng hái hěn ruǎn.	The jelly is still soft.
+薯片	薯片很咸。	Shǔpiàn hěn xián.	Potato chips are salty.
+爆米花	爆米花真香。	Bàomǐhuā zhēn xiāng.	The popcorn smells good.
+酸奶油	酸奶油坏了。	Suānnǎiyóu huài le.	The sour cream has gone bad.
+外卖	外卖好了。	Wàimài hǎo le.	The takeout is ready.
+套餐	套餐包括饮料。	Tàocān bāokuò yǐnliào.	The set menu includes a drink.
+纯素食者	这个蛋糕是纯素食者能吃的吗？	Zhège dàngāo shì chún sùshízhě néng chī de ma?	Is this cake vegan?
+回味	这种酒回味很好。	Zhè zhǒng jiǔ huíwèi hěn hǎo.	The wine leaves a nice aftertaste.
+口感	口感像肉一样。	Kǒugǎn xiàng ròu yíyàng.	The texture is like meat.
+一人份	请给我一人份。	Qǐng gěi wǒ yìrénfèn.	One portion of fries, please.
+扎啤	扎啤更好喝。	Zhāpí gènghǎo hē.	Draft beer tastes better.
+气泡水	我不喜欢气泡水。	Wǒ bù xǐhuan qìpàoshuǐ.	I don't like sparkling water.
+宿醉	宿醉时要多喝水。	Sùzuì shí yào duōhēshuǐ.	Water helps with a hangover.
+喝醉	喝醉了不要开车。	Hēzuì le bú yào kāichē.	Never drive drunk.
+送餐	这里很流行送餐。	Zhèlǐ hěn liúxíng sòngcān.	Food delivery is popular here.
+开瓶钻	没有开瓶钻打不开酒。	Méiyǒu kāipíngzuàn dǎ bù kāi jiǔ.	You need a corkscrew for this wine.
+开罐器	有开罐器吗？	Yǒu kāiguànqì ma?	Do you have a can opener?
+围嘴	围嘴脏了。	Wéizuǐ zāng le.	The baby bib is dirty.
+执政党	执政党支持这项法律。	Zhízhèngdǎng zhīchí zhè xiàng fǎlǜ.	The ruling party supports the law.
+联合政府	联合政府垮台了。	Liánhé zhèngfǔ kuǎtái le.	The coalition collapsed.
+否决权	五个国家有否决权。	Wǔ ge guójiā yǒu fǒujuéquán.	Five countries have a veto.
+全民公投	全民公投的结果出来了。	Quánmín gōngtóu de jiéguǒ chūlái le.	We have the result of the referendum.
+选票	每张选票都数了。	Měi zhāng xuǎnpiào dōu shǔ le.	Each ballot was counted.
+州长	州长访问了那个地区。	Zhōuzhǎng fǎngwèn le nàge dìqū.	The governor visited the area.
+议员	那个人是议员。	Nàge rén shì yìyuán.	That is the member of parliament.
+内阁	她是内阁里最年轻的。	Tā shì nèigé li zuì niánqīng de.	She is the youngest in the cabinet.
+弹劾	人们要求弹劾他。	Rénmen yāoqiú tánhé tā.	People demanded his impeachment.
+政变	政变失败了。	Zhèngbiàn shībài le.	The coup failed.
+意识形态	我拒绝任何意识形态。	Wǒ jùjué rènhé yìshí xíngtài.	I reject any ideology.
+资本主义	资本主义以竞争为基础。	Zīběn zhǔyì yǐ jìngzhēng wéi jīchǔ.	Capitalism is based on competition.
+社会主义	我在学社会主义的历史。	Wǒ zài xué shèhuì zhǔyì de lìshǐ.	We study the history of socialism.
+爱国心	这首歌充满爱国心。	Zhè shǒugē chōngmǎn àiguóxīn.	The song is full of patriotism.
+女权主义	我读了一本关于女权主义的书。	Wǒ dú le yì běn guānyú nǚquán zhǔyì de shū.	I read a book on feminism.
+发言人	发言人什么也没说。	Fāyánrén shénme yě méi shuō.	The spokesperson said nothing.
+代表团	代表团有十个人。	Dàibiǎotuán yǒu shí ge rén.	The delegation has ten members.
+就职典礼	几千人参加了就职典礼。	Jǐ qiān rén cānjiā le jiùzhí diǎnlǐ.	Thousands attended the inauguration.
+过半数	没有一个党拥有过半数。	Méiyǒu yí ge dǎng yōngyǒu guòbànshù.	No party has an absolute majority.
+说客	说客会见了政治家。	Shuōkè huìjiàn le zhèngzhìjiā.	The lobbyist met a politician.
+推出	计划春天推出。	Jìhuà chūntiān tuīchū.	We plan to launch in spring.
+扩展	扩展太快有风险。	Kuòzhǎn tài kuài yǒu fēngxiǎn.	It's risky to expand too fast.
+裁员	我们不想裁员。	Wǒmen bù xiǎng cáiyuán.	We don't want to lay off staff.
+委派	你应该多委派任务。	Nǐ yīnggāi duō wěipài rènwu.	You need to delegate more.
+监督	我要监督二十个人。	Wǒ yào jiāndū èrshí ge rén.	I have to supervise twenty people.
+协调	你能协调一下日程吗？	Nǐ néng xiétiáo yíxià rìchéng ma?	Can you coordinate the schedule?
+实施	这个计划很难实施。	Zhège jìhuà hěn nán shíshī.	This plan is hard to implement.
+头脑风暴	他们聚在一起头脑风暴。	Tāmen jùzàiyìqǐ tóunǎo fēngbào.	We met to brainstorm.
+赞助	您愿意赞助音乐会吗？	Nín yuànyì zànzhù yīnyuèhuì ma?	Will you sponsor our concert?
+削减成本	怎样才能削减成本？	Zěnyàngcáinéng xuējiǎn chéngběn?	How can we cut costs?
+排优先顺序	我想排优先顺序，家人第一。	Wǒ xiǎng pái yōuxiān shùnxù, jiārén dì-yī.	I want to prioritize my family.
+改期	我的预约得改期。	Wǒ de yùyuē děi gǎiqī.	I have to reschedule my appointment.
+优化	她想优化网站。	Tā xiǎng yōuhuà wǎngzhàn.	She wants to optimize the site.
+盈亏平衡点	盈亏平衡点在哪里？	Yíngkuī pínghéngdiǎn zài nǎ li?	What is the break-even point?
+议程	我把议程发到邮箱了。	Wǒ bǎ yìchéng fādào yóuxiāng le.	I emailed the agenda.
+成交	花了一个月才成交。	Huā le yí ge yuè cái chéngjiāo.	Closing the deal took a month.
+入室小偷	警察不知道入室小偷在哪儿。	Jǐngchá bù zhīdào rùshì xiǎotōu zài nǎr.	The police don't know where the burglar is.
+杀人犯	谁是杀人犯？	Shéi shì shārénfàn?	Who is the murderer?
+纵火	那场火是有人纵火。	Nà chǎng huǒ shì yǒu rén zònghuǒ.	The fire was arson.
+敲诈	他因敲诈被捕。	Tā yīn qiāozhà bèibǔ.	He was arrested for blackmail.
+伪造	这幅画是伪造的。	Zhè fú huà shì wěizào de.	The painting is a forgery.
+假钞	他用假钞付了钱。	Tā yòng jiǎchāo fù le qián.	He paid with counterfeit money.
+黑帮分子	他在电影里演黑帮分子。	Tā zài diànyǐng li yǎn hēibāng fènzǐ.	He plays a gangster in the film.
+毒贩	毒贩逃走了。	Dúfàn táozǒu le.	The drug dealer got away.
+保释金	法官定了保释金。	Fǎguān dìng le bǎoshìjīn.	The judge set bail.
+无期徒刑	无期徒刑太重了。	Wúqī túxíng tài zhòng le.	A life sentence is too harsh.
+缓刑	缓刑两年。	Huǎnxíng liǎng nián.	His probation lasts two years.
+搜查令	需要搜查令。	Xūyào sōuchálìng.	You need a search warrant.
+审讯	他在审讯中招认了。	Tā zài shěnxùn zhòng zhāorèn le.	He confessed during the interrogation.
+连环杀手	连环杀手终于落网。	Liánhuán shāshǒu zhōngyú luòwǎng.	The serial killer was finally caught.
+殴打	他涉嫌殴打他人。	Tā shèxián ōudǎ tārén.	He was charged with assault.
+故意毁物	这不是艺术，是故意毁物。	Zhè bú shì yìshù, shì gùyìhuǐwù.	This is vandalism, not art.
+店内行窃	店内行窃也是犯罪。	Diànnèi hángqiè yě shì fànzuì.	Shoplifting is a crime.
+洗钱	洗钱很难证明。	Xǐqián hěn nán zhèngmíng.	Money laundering is hard to prove.
+肇事逃逸	肇事逃逸是犯罪。	Zhàoshì táoyì shì fànzuì.	A hit-and-run is a crime.
+走私犯	走私犯藏在船上。	Zǒusīfàn cáng zài chuán shang.	The smuggler hid on a ship.
+通缉犯	通缉犯在酒店里被找到了。	Tōngjīfàn zài jiǔdiàn li bèi zhǎodào le.	They found the wanted man in a hotel.
+机智	这是个机智的笑话。	Zhè shì ge jīzhì de xiàohua.	It's a witty joke.
+健忘	我最近很健忘。	Wǒ zuìjìn hěn jiànwàng.	I'm so absent-minded lately.
+挑剔	这位客人很挑剔。	Zhè wèi kèrén hěn tiāotī.	This customer is picky.
+容易上当	别那么容易上当。	Bié nàme róngyì shàngdàng.	Don't be so gullible.
+爱管闲事	我不想爱管闲事。	Wǒ bù xiǎng àiguǎn xiánshì.	I don't want to be nosy.
+沉默寡言	爸爸沉默寡言。	Bàba chénmò-guǎyán.	My father is quite taciturn.
+随和	她很随和。	Tā hěn suíhé.	She is easygoing.
+体贴	他是个体贴的邻居。	Tā shì ge tǐtiē de línjū.	He is a considerate neighbor.
+无情	独裁者十分无情。	Dúcáizhě shífēn wúqíng.	The dictator was ruthless.
+鲁莽	别太鲁莽。	Bié tài lǔmǎng.	Don't be so reckless.
+随性	他很随性。	Tā hěn suíxìng.	He is very spontaneous.
+守时	请务必守时。	Qǐng wùbì shǒushí.	Please be punctual.
+古怪	她的风格很古怪。	Tā de fēnggé hěn gǔguài.	She has an eccentric style.
+优柔寡断	他还是优柔寡断。	Tā háishi yōuróu-guǎduàn.	He is still indecisive.
+思想开放	要思想开放一点。	Yào sīxiǎng kāifàng yì diǎn.	Try to be open-minded.
+小心眼	他很小心眼。	Tā hěn xiǎoxīnyǎn.	He is narrow-minded.
+叛逆	他曾是个叛逆的学生。	Tā céng shì ge pànnì de xuésheng.	He was a rebellious student.
+听话	他是个听话的孩子。	Tā shì ge tīnghuà de háizi.	He was an obedient child.
+自大	真是个自大的人！	Zhēnshì ge zìdà de rén!	What a conceited man!
+小气	给小费别小气。	Gěi xiǎofèi bié xiǎoqi.	Don't be stingy with the tip.

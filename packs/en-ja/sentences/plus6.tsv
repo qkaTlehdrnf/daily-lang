@@ -1,0 +1,596 @@
+# N3+ ⑥ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+精密な	とても 精密な 計画 です。	とても せいみつな けいかく です。	His plan is very precise.
+ささいな	ささい な こと で けんか しないで。	ささい な こと で けんか しないで。	Don't fight over trivial things.
+決定的な	彼 の 助け は 決定的な もの でした。	かれ の たすけ は けっていてきな もの でした。	His help was crucial.
+避けられない	避けられない 争い でした。	さけられない あらそい でした。	The conflict was inevitable.
+もっともらしい	もっともらしい 言い訳 です。	もっともらしい いいわけ です。	His excuse is plausible.
+あいまいな	この 文 は あいまい な 意味 です。	この ぶん は あいまい な いみ です。	This sentence is ambiguous.
+相互の	相互 の 合意 でした。	そうご の ごうい でした。	It was a mutual agreement.
+義務的な	義務的な 授業 です。	ぎむてきな じゅぎょう です。	This course is compulsory.
+任意の	任意 の チップ です。	にんい の チップ です。	The tip is optional.
+人里離れた	人里離れた 島 です。	ひとざとはなれた しま です。	The island is very remote.
+乏しい	仕事 が 乏しい です。	しごと が とぼしい です。	Work is scarce.
+豊かな	豊かな 朝ご飯 です。	ゆたかな あさごはん です。	Breakfast is abundant.
+広大な	ロシア は 広大 な 国 です。	ロシア は こうだい な くに です。	Russia is a vast country.
+丈夫な	丈夫な 橋 です。	じょうぶな はし です。	This bridge is sturdy.
+使い捨ての	使い捨て の カメラ を 買いました。	つかいすて の カメラ を かいました。	I bought a disposable camera.
+窮屈な	窮屈な アパート です。	きゅうくつな アパート です。	The apartment is cramped.
+居心地のいい	居心地 の いい 喫茶店 です。	いごこち の いい きっさてん です。	I found a cozy café.
+ぼろぼろの	彼 は ぼろぼろの コート を 着て います。	かれ は ぼろぼろの コート を きて います。	He wears a shabby coat.
+豪華な	豪華な ヨット です。	ごうかな ヨット です。	His yacht is luxurious.
+醜い	醜い 帽子 でした。	みにくい ぼうし でした。	The hat was hideous.
+気まずい	気まずい 瞬間 でした。	きまずい しゅんかん でした。	It was an awkward moment.
+鮮やかな	鮮やかな 記憶 です。	あざやかな きおく です。	It's a vivid memory.
+厳かな	厳かな 声 でした。	おごそかな こえ でした。	His tone was solemn.
+神聖な	神聖な 山 です。	しんせいな やま です。	The mountain is sacred.
+時代遅れの	時代遅れの スタイル です。	じだいおくれの スタイル です。	His style is outdated.
+熱帯の	熱帯の 木 です。	ねったいの き です。	This is a tropical tree.
+国内の	国内 の 市場 は 小さい です。	こくない の しじょう は ちいさい です。	The domestic market is small.
+世界的な	世界的な 成功 でした。	せかいてきな せいこう でした。	It was a global success.
+習得する	言葉 を 習得 する に は 時間 が かかります。	ことば を しゅうとく する に は じかん が かかります。	It takes time to acquire a language.
+所有する	多く を 所有 する 必要 は ありません。	おおく を しょゆう する ひつよう は ありません。	You don't need to possess much.
+浮かび上がる	真実 が 浮かび上がる でしょう。	しんじつ が うかびあがる でしょう。	The truth will emerge.
+消え去る	彼 は 消え去る つもり でした。	かれ は きえさる つもり でした。	He wanted to vanish.
+高める	質 を 高める 必要 が あります。	しつ を たかめる ひつよう が あります。	We must enhance the quality.
+経る	町 は 大きな 変化 を 経る でしょう。	まち は おおきな へんか を へる でしょう。	The city will undergo big changes.
+おろそかにする	友達 を おろそかにする の は 簡単 です。	ともだち を おろそかにする の は かんたん です。	It's easy to neglect friends.
+見捨てる	船 を 見捨てる しか ありません でした。	ふね を みすてる しか ありません でした。	They had to abandon the ship.
+刺激を与える	パリ は 芸術家 に 刺激を与える 町 です。	パリ は げいじゅつか に しげきをあたえる まち です。	Paris can inspire an artist.
+値する	私 は これ に 値する こと を しました か。	わたし は これ に あたいする こと を しました か。	What did I do to deserve this?
+頼る	運 に 頼る の は だめ です。	うん に たよる の は だめ です。	Don't rely on luck.
+言い張る	そんな に 言い張る の は よくない です。	そんな に いいはる の は よくない です。	Don't insist so much.
+禁じる	暴力 を 禁じる べき です。	ぼうりょく を きんじる べき です。	We must forbid violence.
+除外する	誰 も 除外 する べき で は ありません。	だれ も じょがい する べき で は ありません。	Don't exclude anyone.
+上回る	費用 が 予算 を 上回る でしょう。	ひよう が よさん を うわまわる でしょう。	Costs may exceed the budget.
+追求する	彼女 は 目標 を 追求 する つもり です。	かのじょ は もくひょう を ついきゅう する つもり です。	She wants to pursue her goal.
+克服する	この 危機 を 克服 する こと が できます。	この きき を こくふく する こと が できます。	We can overcome this crisis.
+直面する	彼女 は 過去 に 直面 する しか ありません でした。	かのじょ は かこ に ちょくめん する しか ありません でした。	She had to confront her past.
+隠し通す	彼 は 怒り を 隠し通す つもり です。	かれ は いかり を かくしとおす つもり です。	He wants to conceal his anger.
+明かす	情報源 を 明かす こと は できません。	じょうほうげん を あかす こと は できません。	I can't reveal my source.
+明確にする	その 点 を 明確にする こと が できます か。	その てん を めいかくにする こと が できます か。	Could you clarify that?
+分類する	これ を どう 分類 する の です か。	これ を どう ぶんるい する の です か。	How do you classify this?
+記念する	この 出来事 を 記念 する 予定 です。	この できごと を きねん する よてい です。	We will commemorate this event.
+孫	孫 が 週末 に 来ます。	まご が しゅうまつ に きます。	My grandchild comes on weekends.
+義理の父	義理 の 父 と 仲 が いい です。	ぎり の ちち と なか が いい です。	I get along with my father-in-law.
+婿	婿 が 夕食 を 作りました。	むこ が ゆうしょく を つくりました。	My son-in-law cooked dinner.
+義理の兄	義理 の 兄 は 面白い 人 です。	ぎり の あに は おもしろい ひと です。	My brother-in-law is very funny.
+婚約者	婚約者 は どこ です か。	こんやくしゃ は どこ です か。	Where is the fiancé?
+継母	シンデレラ の 継母 は 意地悪 です。	シンデレラ の ままはは は いじわる です。	Cinderella has a mean stepmother.
+代母	代母 から 贈り物 が 来ました。	だいぼ から おくりもの が きました。	My godmother sent a gift.
+子孫	子孫 は みんな 何か を もらいました。	しそん は みんな なにか を もらいました。	Every descendant got something.
+相続人	王 が 死んで 相続人 が いません でした。	おう が しんで そうぞくにん が いません でした。	The king died without an heir.
+配偶者	配偶 者 も 来られます。	はいぐう しゃ も こられます。	Your spouse can come too.
+独身男性	隣 に 独身男性 が 住んで います。	となり に どくしんだんせい が すんで います。	A bachelor lives next door.
+やもめ	やもめ の 男性 が また 結婚 しました。	やもめ の だんせい が また けっこん しました。	The widower married again.
+三つ子	三つ子 は そっくり です。	みつご は そっくり です。	The triplets look the same.
+家系図	家系図 の この 人 は 誰 です か。	かけいず の この ひと は だれ です か。	Who is this on the family tree?
+曽祖父	曽祖父 は 百歳 まで 生きました。	そそふ は ひゃくさい まで いきました。	My great-grandfather lived to 100.
+世帯	どの 世帯 も 一つ もらいます。	どの せたい も ひとつ もらいます。	Every household gets one.
+稼ぎ手	稼ぎ手 が 仕事 を 失いました。	かせぎて が しごと を うしないました。	The breadwinner lost his job.
+おしゃぶり	おしゃぶり が 落ちました。	おしゃぶり が おちました。	The baby dropped her pacifier.
+揺りかご	揺りかご を 揺らします。	ゆりかご を ゆらします。	Rock the cradle gently.
+離乳食	服 に 離乳食 が つきました。	ふく に りにゅうしょく が つきました。	There's baby food on my shirt.
+母乳	母乳 を 冷やして おいて ください。	ぼにゅう を ひやして おいて ください。	Keep the breast milk cold.
+粉ミルク	粉ミルク は 高い です。	こなミルク は たかい です。	Baby formula is expensive.
+がらがら	木 の がらがら を 買いました。	き の がらがら を かいました。	I bought a wooden baby rattle.
+おまる	おまる を 使える よう に なりました。	おまる を つかえる よう に なりました。	He uses the potty now.
+乳歯	乳歯 が 生えて きました。	にゅうし が はえて きました。	Her first baby tooth is here.
+出生証明書	出生 証明 書 を なくしました。	しゅっしょう しょうめい しょ を なくしました。	I lost my birth certificate.
+産休	産休 が もうすぐ 終わります。	さんきゅう が もうすぐ おわります。	My maternity leave ends soon.
+保育園	保育 園 が いっぱい です。	ほいく えん が いっぱい です。	The day care center is full.
+新生児	新生児 が 泣いて います。	しんせいじ が ないて います。	The newborn is crying.
+里親	里親 は 優しい です。	さとおや は やさしい です。	The foster parents are kind.
+ベビーモニター	ベビー モニター を つけて ください。	ベビー モニター を つけて ください。	Turn on the baby monitor.
+足場	足場 から 落ちました。	あしば から おちました。	He fell off the scaffolding.
+ちょうつがい	ちょうつがい に 油 を さします。	ちょうつがい に あぶら を さします。	Oil the hinge.
+梁	梁 に 頭 を ぶつけました。	はり に あたま を ぶつけました。	I hit my head on a wooden beam.
+板	板 が 腐って います。	いた が くさって います。	One plank is rotten.
+砂利	靴 に 砂利 が 入りました。	くつ に じゃり が はいりました。	There's gravel in my shoe.
+アスファルト	アスファルト を 敷きました。	アスファルト を しきました。	They laid new asphalt.
+御影石	台所 の 台 は 御影石 です。	だいどころ の だい は みかげいし です。	The counter is made of granite.
+有刺鉄線	農場 の 周り に 有刺 鉄線 が あります。	のうじょう の まわり に ゆうし てっせん が あります。	There's barbed wire around the farm.
+手すり	手すり に 寄りかからないで ください。	てすり に よりかからないで ください。	Don't lean on the handrail.
+天窓	天窓 から 水 が 漏れます。	てんまど から みず が もれます。	The skylight leaks.
+雨戸	雨戸 は 緑 です。	あまど は みどり です。	The window shutter is green.
+雨どい	雨どい に 落ち葉 が いっぱい です。	あまどい に おちば が いっぱい です。	The rain gutter is full of leaves.
+取っ手	取っ手 を 回して ください。	とって を まわして ください。	Turn the doorknob.
+敷居	彼 は 敷居 を またぎました。	かれ は しきい を またぎました。	He crossed the threshold.
+下水道	下水道 に ネズミ が います。	げすいどう に ネズミ が います。	There are rats in the sewer.
+フローリング	フローリング に しました。	フローリング に しました。	We put in a wooden floor.
+ブルドーザー	黄色い ブルドーザー が 来ました。	きいろい ブルドーザー が きました。	A yellow bulldozer came.
+巻き尺	巻き尺 は どこ ですか。	まきじゃく は どこ ですか。	Where's my tape measure?
+ニス	ニス が まだ 乾いて いません。	ニス が まだ かわいて いません。	The varnish is still wet.
+エレベーター	エレベーター で 上がって ください。	エレベーター で あがって ください。	Take the elevator up.
+シャンデリア	シャンデリア の 掃除 は 大変 です。	シャンデリア の そうじ は たいへん です。	The chandelier is hard to clean.
+ストーブ	ストーブ は 熱い です。	ストーブ は あつい です。	The space heater is hot.
+放熱器	放熱 器 で 靴下 を 乾かします。	ほうねつ き で くつした を かわかします。	Dry your socks on the radiator.
+ボイラー	ボイラー は 地下 に あります。	ボイラー は ちか に あります。	The boiler is in the basement.
+空気清浄機	空気清浄機 は 静か です。	くうきせいじょうき は しずか です。	The air purifier is quiet.
+加湿器	加湿 器 に 水 を 入れます。	かしつ き に みず を いれます。	Fill the humidifier with water.
+給湯器	給湯 器 を 替えました。	きゅうとう き を かえました。	We got a new water heater.
+照明スイッチ	照明 スイッチ が 見つかりません。	しょうめい スイッチ が みつかりません。	I can't find the light switch.
+ブラインド	ブラインド が 動きません。	ブラインド が うごきません。	The window blinds are stuck.
+シャワーヘッド	シャワーヘッド から 水 が 漏れます。	シャワーヘッド から みず が もれます。	The shower head is dripping.
+電子錠	電子錠 が 壊れました。	でんしじょう が こわれました。	The electronic lock is broken.
+玄関マット	鍵 は 玄関 マット の 下 です。	かぎ は げんかん マット の した です。	The key is under the doormat.
+物干し台	物干し 台 は ベランダ に あります。	ものほし だい は ベランダ に あります。	The drying rack is on the balcony.
+電気かみそり	電気かみそり が 壊れました。	でんきかみそり が こわれました。	My electric razor is broken.
+綿棒	クリーム に は 綿棒 を 使って ください。	クリーム に は めんぼう を つかって ください。	Use a cotton swab for the cream.
+デンタルフロス	デンタル フロス は 大切 です。	デンタル フロス は たいせつ です。	The dentist recommends dental floss.
+うがい薬	うがい 薬 が しみます。	うがい くすり が しみます。	This mouthwash burns.
+毛抜き	毛抜き は あります か。	けぬき は あります か。	Do you have tweezers?
+制汗剤	制汗 剤 を 忘れました。	せいかん ざい を わすれました。	I forgot my deodorant.
+リンス	リンス は どこ ですか。	リンス は どこ ですか。	Where is the hair conditioner?
+手の消毒液	手 の 消毒 液 を 使って ください。	て の しょうどく えき を つかって ください。	Please use hand sanitizer.
+ウェットティッシュ	ウェット ティッシュ は ありますか。	ウェット ティッシュ は ありますか。	Do you have a wet wipe?
+生理用ナプキン	生理用ナプキン は あります か。	せいりようナプキン は あります か。	Do you have a sanitary pad?
+ヘアゴム	ヘア ゴム が 切れました。	ヘア ゴム が きれました。	My hair tie broke.
+ヘアピン	ヘア ピン を なくしました。	ヘア ピン を なくしました。	I lost my hairpin.
+かつら	俳優 が かつら を かぶって います。	はいゆう が かつら を かぶって います。	The actor wears a wig.
+マスカラ	マスカラ を つけます。	マスカラ を つけます。	She put on mascara.
+アイシャドー	この アイ シャドー は きれい です。	この アイ シャドー は きれい です。	I like this eye shadow.
+フェイスパック	フェイスパック は 十分 して ください。	フェイスパック は じゅっぷん して ください。	Leave the face mask on for ten minutes.
+パーマ	パーマ が 強すぎます。	パーマ が つよすぎます。	The perm is too curly.
+ふけ	この シャンプー は ふけ に いい です。	この シャンプー は ふけ に いい です。	This shampoo helps with dandruff.
+敏感肌	敏感 肌 用 の クリーム です。	びんかん はだ よう の クリーム です。	This cream is for sensitive skin.
+くまのぬいぐるみ	くま の ぬいぐるみ は 古い です。	くま の ぬいぐるみ は ふるい です。	This teddy bear is very old.
+ジグソーパズル	一緒 に ジグソーパズル を しました。	いっしょ に ジグソーパズル を しました。	We did a jigsaw puzzle together.
+積み木	積み木 を 片付けて ください。	つみき を かたづけて ください。	Put away your building blocks.
+こま	木 の こま を 作りました。	き の こま を つくりました。	Grandpa made a wooden spinning top.
+シーソー	シーソー が 壊れました。	シーソー が こわれました。	The seesaw is broken.
+砂場	砂場 に 猫 が います。	すなば に ねこ が います。	There's a cat in the sandbox.
+トランポリン	庭 に トランポリン が あります。	にわ に トランポリン が あります。	They have a trampoline in the garden.
+メリーゴーラウンド	メリー ゴー ラウンド が 回ります。	メリー ゴー ラウンド が まわります。	The merry-go-round plays music.
+雪だるま	雪だるま が 溶けて います。	ゆきだるま が とけて います。	The snowman is melting.
+雪合戦	雪合戦 で 勝ちました。	ゆきがっせん で かちました。	We won the snowball fight.
+そり	犬 が そり を 引きます。	いぬ が そり を ひきます。	The dogs pull the sled.
+じゃんけん	じゃんけん に 負けました。	じゃんけん に まけました。	I lost at rock-paper-scissors.
+綱引き	綱引き は 力 が 要ります。	つなひき は ちから が いります。	Tug-of-war takes strength.
+宝探し	宝探し は 楽しい です。	たからさがし は たのしい です。	The treasure hunt was fun.
+早口言葉	早口 言葉 は 難しい です。	はやくち ことば は むずかしい です。	This tongue twister is hard.
+紙飛行機	紙 飛行機 が 遠く まで 飛びました。	かみ ひこうき が とおく まで とびました。	The paper airplane flew far.
+バックパック旅行	バックパック 旅行 は 安い です。	バックパック りょこう は やすい です。	Backpacking is cheap.
+ホステル	ホステル は 駅 の 近く です。	ホステル は えき の ちかく です。	The hostel is near the station.
+スイートルーム	スイートルーム は 景色 が いい です。	スイートルーム は けしき が いい です。	The hotel suite has a view.
+ルームサービス	ルームサービス は 高い です。	ルームサービス は たかい です。	Room service is expensive.
+モーニングコール	モーニング コール が ありません でした。	モーニング コール が ありません でした。	I never got my wake-up call.
+忘れ物センター	かばん は 忘れ物 センター に ありました。	かばん は わすれもの センター に ありました。	My bag was at the lost and found.
+乗り継ぎ	乗り継ぎ の 時間 が 短い です。	のりつぎ の じかん が みじかい です。	The layover is too short.
+直行便	直行 便 の ほう が 高い です。	ちょっこう びん の ほう が たかい です。	A direct flight costs more.
+搭乗口	搭乗 口 は どこ ですか。	とうじょう ぐち は どこ ですか。	Where is the boarding gate?
+窓側の席	窓側 の 席 が 好き です。	まどがわ の せき が すき です。	I like the window seat.
+乱気流	まもなく 乱気流 です。	まもなく らんきりゅう です。	We expect some turbulence.
+免税店	免税 店 は 閉まって います。	めんぜい みせ は しまって います。	The duty-free shop is closed.
+旅行ガイド	旅行 ガイド は 四 か国語 を 話します。	りょこう ガイド は よん かこくご を はなします。	The tour guide speaks four languages.
+ガイドブック	古い ガイド ブック です。	ふるい ガイド ブック です。	This guidebook is out of date.
+ヒッチハイク	ヒッチ ハイク は 危ない です。	ヒッチ ハイク は あぶない です。	Hitchhiking can be dangerous.
+登山道	登山 道 は 五 キロ です。	とざん どう は ご キロ です。	The hiking trail is five kilometers long.
+キャンプ場	キャンプ 場 は いっぱい です。	キャンプ じょう は いっぱい です。	The campsite is full.
+日帰り旅行	日帰り 旅行 に ちょうど いい です。	ひがえり りょこう に ちょうど いい です。	It's perfect for a day trip.
+旅行保険	旅行保険 で 病院代 を 払いました。	りょこうほけん で びょういんだい を はらいました。	Travel insurance paid the hospital.
+ウインドーショッピング	ウインドー ショッピング は ただ です。	ウインドー ショッピング は ただ です。	Window shopping is free.
+在庫一掃セール	在庫 一掃 セール で 買いました。	ざいこ いっそう セール で かいました。	I got it at a clearance sale.
+新品	彼女 の 携帯 は 新品 です。	かのじょ の けいたい は しんぴん です。	Her phone is brand-new.
+送料	送料 は いくら です か。	そうりょう は いくら です か。	How much is the delivery fee?
+不良品	不良 品 は 交換 します。	ふりょう ひん は こうかん します。	We replace any defective product.
+バーコード	バー コード を 読み取ります。	バー コード を よみとります。	Scan the barcode, please.
+レジ	レジ に 列 が あります。	レジ に れつ が あります。	There's a line at the checkout counter.
+買い物袋	買い物 袋 が 破れました。	かいもの ふくろ が やぶれました。	The shopping bag tore.
+在庫切れ	今 は 在庫 切れ です。	いま は ざいこ ぎれ です。	Sorry, it's out of stock.
+高級品	高級品 は 高い です。	こうきゅうひん は たかい です。	Luxury goods are expensive.
+マネキン	マネキン が 人 に 見えました。	マネキン が ひと に みえました。	The mannequin looks real.
+返品規則	返品 規則 を 読んで ください。	へんぴん きそく を よんで ください。	Read the return policy.
+通帳	通帳 に お金 が ありません。	つうちょう に おかね が ありません。	There's no money in my bankbook.
+送金	海外送金 は 二日 かかります。	かいがいそうきん は ふつか かかります。	A money transfer takes two days.
+担保	銀行 は 担保 を 求めます。	ぎんこう は たんぽ を もとめます。	The bank wants collateral.
+保証人	父 が 保証 人 です。	ちち が ほしょう ひと です。	My father is my guarantor.
+高利貸し	高利貸し が お金 を 要求 して います。	こうりがし が おかね を ようきゅう して います。	The loan shark wants his money.
+お小遣い	毎週 お小遣い を もらいます。	まいしゅう おこづかい を もらいます。	I get pocket money every week.
+寄付	どんな 寄付 でも 助かります。	どんな きふ でも たすかります。	Every donation helps.
+請求書	請求 書 に 間違い が あります。	せいきゅう しょ に まちがい が あります。	There's a mistake on the invoice.
+富	富 は 幸せ を くれません。	とみ は しあわせ を くれません。	Wealth doesn't bring happiness.
+健康診断	健康 診断 の 結果 は 良かった です。	けんこう しんだん の けっか は よかった です。	The checkup went well.
+血液検査	血液 検査 は すぐ 終わります。	けつえき けんさ は すぐ おわります。	The blood test is quick.
+超音波検査	超音波 検査 は 痛く ありません。	ちょうおんぱ けんさ は いたく ありません。	The ultrasound doesn't hurt.
+縫合	縫合 した ところ が まだ 痛い です。	ほうごう した ところ が まだ いたい です。	My surgical stitches still hurt.
+集中治療室	彼女 は 集中治療室 を 出ました。	かのじょ は しゅうちゅうちりょうしつ を でました。	She left the intensive care unit.
+隔離	隔離 は 寂しかった です。	かくり は さびしかった です。	Quarantine was lonely.
+インフルエンザ	インフルエンザ が はやって います。	インフルエンザ が はやって います。	The flu is going around.
+水ぼうそう	水ぼうそう は かゆい です。	みずぼうそう は かゆい です。	Chickenpox is very itchy.
+はしか	はしか は うつりやすい です。	はしか は うつりやすい です。	Measles is very contagious.
+関節炎	関節 炎 で 手 が 痛い です。	かんせつ えん で て が いたい です。	Arthritis makes my hands hurt.
+捻挫	捻挫 は 冷やして ください。	ねんざ は ひやして ください。	Put ice on the sprain.
+こむら返り	泳いで いて こむら返り が 起きました。	およいで いて こむらがえり が おきました。	He got a cramp while swimming.
+熱中症	彼 は 熱中症 に なりました。	かれ は ねっちゅうしょう に なりました。	He got heatstroke.
+凍傷	手袋 は 凍傷 を 防ぎます。	てぶくろ は とうしょう を ふせぎます。	Gloves protect you from frostbite.
+脳震とう	脳震とう に は 休み が 必要 です。	のうしんとう に は やすみ が ひつよう です。	A concussion needs rest.
+昏睡状態	昏睡 状態 から 覚めました。	こんすい じょうたい から さめました。	He woke up from a coma.
+血液型	私 の 血液型 は O型 です。	わたし の けつえきがた は おーがた です。	My blood type is O.
+提供者	提供者 は 匿名 です。	ていきょうしゃ は とくめい です。	The donor is anonymous.
+目薬	目薬 が しみます。	めぐすり が しみます。	These eye drops sting.
+せき止めシロップ	せき 止め シロップ は 甘い です。	せき どめ シロップ は あまい です。	This cough syrup is too sweet.
+救急箱	車 に 救急箱 が あります。	くるま に きゅうきゅうばこ が あります。	There's a first-aid kit in the car.
+服用量	服用 量 が 多すぎます。	ふくよう りょう が おおすぎます。	The dose is too high.
+盲腸炎	盲腸炎 かも しれません。	もうちょうえん かも しれません。	It could be appendicitis.
+ビデオ会議	ビデオ 会議 が 切れました。	ビデオ かいぎ が きれました。	The video conference was cut off.
+名札	名札 を なくしました。	なふだ を なくしました。	I lost my name tag.
+事務用品	事務 用品 は 引き出し の 中 です。	じむ ようひん は ひきだし の なか です。	The office supplies are in the drawer.
+シュレッダー	シュレッダー が 詰まりました。	シュレッダー が つまりました。	The paper shredder is jammed.
+書類棚	書類 棚 の 鍵 を 閉めて ください。	しょるい たな の かぎ を しめて ください。	Lock the filing cabinet.
+名刺	名刺 が もう ありません。	めいし が もう ありません。	I have no business card left.
+給与明細	給与 明細 に 間違い が あります。	きゅうよ めいさい に まちがい が あります。	There's a mistake on my payslip.
+ボーナス	今年 は ボーナス が ありません。	ことし は ボーナス が ありません。	There's no bonus this year.
+昇給	やっと 昇給 しました。	やっと しょうきゅう しました。	I finally got a pay raise!
+試用期間	試用期間 に 合格 しました。	しようきかん に ごうかく しました。	I passed my probation period.
+退職金	退職 金 は いくら ですか。	たいしょく きん は いくら ですか。	How much is the severance pay?
+通勤	通勤 の 時 に 本 を 読みます。	つうきん の とき に ほん を よみます。	I read during my commute.
+ラッシュアワー	ラッシュ アワー を 避けましょう。	ラッシュ アワー を さけましょう。	Avoid the rush hour.
+フリーランス	フリーランス は 自分 が 社長 です。	フリーランス は じぶん が しゃちょう です。	A freelancer is his own boss.
+起業家	起業家 は 危険 を 引き受けます。	きぎょうか は きけん を ひきうけます。	An entrepreneur takes risks.
+見本市	見本 市 は 月曜日 から です。	みほん し は げつようび から です。	The trade fair opens on Monday.
+承認	承認 を 待って います。	しょうにん を まって います。	We're waiting for approval.
+刺しゅう	この 刺しゅう は とても 細かい です。	この ししゅう は とても こまかい です。	The embroidery is very fine.
+折り紙	折り紙 は 楽しい です。	おりがみ は たのしい です。	Origami is fun.
+書道	書道 は 忍耐 が 必要 です。	しょどう は にんたい が ひつよう です。	Calligraphy takes patience.
+ミシン	ミシン が 壊れました。	ミシン が こわれました。	The sewing machine is broken.
+毛糸	青い 毛糸 が 要ります。	あおい けいと が いります。	I need some blue yarn.
+ベルベット	赤い ベルベット の カーテン です。	あかい ベルベット の カーテン です。	The curtains are red velvet.
+麻の布	麻 の 布 は しわ に なります。	あさ の ぬの は しわ に なります。	Linen wrinkles easily.
+レースの布	白い レース の 布 が 好き です。	しろい レース の ぬの が すき です。	I like the white lace.
+つぎ当て	つぎ当て が 取れました。	つぎあて が とれました。	The cloth patch came off.
+画架	画架 を 窓 の そば に 置きます。	がか を まど の そば に おきます。	Put the easel by the window.
+水彩画	この 水彩画 は いくら ですか。	この すいさいが は いくら ですか。	How much is this watercolor?
+油絵	油絵 は まだ 乾いて いません。	あぶらえ は まだ かわいて いません。	The oil painting is still wet.
+クレヨン	赤い クレヨン が 折れました。	あかい クレヨン が おれました。	The red crayon broke.
+窯	窯 は とても 熱い です。	かま は とても あつい です。	The kiln is very hot.
+スクラップブック	古い スクラップ ブック を 見つけました。	ふるい スクラップ ブック を みつけました。	I found an old scrapbook.
+彫刻刀	彫刻刀 は 鋭い です。	ちょうこくとう は するどい です。	The carving knife is sharp.
+色紙	色紙 を 切って ください。	いろがみ を きって ください。	Cut the colored paper.
+ウェディングドレス	ウェディング ドレス を 借りました。	ウェディング ドレス を かりました。	She rented her wedding dress.
+結婚指輪	彼 は 結婚 指輪 を しません。	かれ は けっこん ゆびわ を しません。	He doesn't wear a wedding ring.
+披露宴	披露宴 で 踊りました。	ひろうえん で おどりました。	We danced at the wedding reception.
+新郎の付添人	新郎 の 付添人 が 話しました。	しんろう の つきそいにん が はなしました。	The best man gave a speech.
+新婦の付添人	新婦 の 付添人 に なって くれる?	しんぷ の つきそいにん に なって くれる?	Will you be my bridesmaid?
+サプライズパーティー	サプライズ パーティー は 秘密 です。	サプライズ パーティー は ひみつ です。	The surprise party is a secret.
+引っ越し祝い	引っ越し祝い に ワイン を 持って いきました。	ひっこしいわい に ワイン を もって いきました。	I brought wine to the housewarming party.
+招待客リスト	招待 客 リスト が 長すぎます。	しょうたい きゃく リスト が ながすぎます。	The guest list is too long.
+服装規定	服装規定 は 厳しい です。	ふくそうきてい は きびしい です。	The dress code is strict.
+紙吹雪	髪 に 紙 吹雪 が ついて います。	かみ に かみ ふぶき が ついて います。	There's confetti in your hair.
+葬儀場	葬儀 場 は 静か でした。	そうぎ じょう は しずか でした。	The funeral home was quiet.
+棺	六人 で 棺 を 運びました。	ろくにん で ひつぎ を はこびました。	Six men carried the coffin.
+花輪	門 に 花輪 が かかって います。	もん に はなわ が かかって います。	There's a wreath on the door.
+お悔やみ	彼女 は お悔やみ を 言いました。	かのじょ は おくやみ を いいました。	She offered her condolences.
+死亡記事	死亡 記事 は 短かった です。	しぼう きじ は みじかかった です。	The obituary was short.
+火葬	日本 では 火葬 が 普通 です。	にほん では かそう が ふつう です。	Cremation is common in Japan.
+灰	灰 だけ 残りました。	はい だけ のこりました。	Only ashes were left.
+墓石	墓石 は とても 古い です。	はかいし は とても ふるい です。	The tombstone is very old.
+追悼	今日 は 追悼 の 日 です。	きょう は ついとう の ひ です。	Today is a day of remembrance.
+楽観	楽観 できる 理由 が あります。	らっかん できる りゆう が あります。	There's reason for optimism.
+悲観	彼 の 悲観 に 疲れました。	かれ の ひかん に つかれました。	I'm tired of his pessimism.
+熱意	彼 の 熱意 は 周り に うつります。	かれ の ねつい は まわり に うつります。	His enthusiasm is contagious.
+挫折感	挫折 感 は よく 分かります。	ざせつ かん は よく わかります。	I understand your frustration.
+悔恨	悔恨 で 眠れません でした。	かいこん で ねむれません でした。	Remorse kept him awake.
+感謝の気持ち	それ は 感謝の気持ち の 涙 でした。	それ は かんしゃのきもち の なみだ でした。	Those were tears of gratitude.
+屈辱	彼 は あの 屈辱 を 忘れません でした。	かれ は あの くつじょく を わすれません でした。	He never forgot the humiliation.
+軽蔑	彼女 は 軽蔑 を 隠しません。	かのじょ は けいべつ を かくしません。	She doesn't hide her contempt.
+誇り	彼 は 誇り が 高い です。	かれ は ほこり が たかい です。	He has a lot of pride.
+孤独	彼女 は 孤独 を 怖がって います。	かのじょ は こどく を こわがって います。	She is afraid of solitude.
+心の平和	ヨガ で 心 の 平和 を 得ます。	ヨガ で こころ の へいわ を えます。	Yoga gives me inner peace.
+燃え尽き症候群	休み は 燃え尽き症候群 を 防ぎます。	やすみ は もえつきしょうこうぐん を ふせぎます。	Rest prevents burnout.
+自制心	自制心 は 身 に つけられます。	じせいしん は み に つけられます。	You can learn self-control.
+決意	彼 は 決意 で 勝ちました。	かれ は けつい で かちました。	He won through determination.
+畏敬	彼 は 畏敬 の 念 で 黙りました。	かれ は いけい の ねん で だまりました。	He was silent with awe.
+入学試験	入学 試験 は 二月 です。	にゅうがく しけん は にがつ です。	The entrance exam is in February.
+中間テスト	中間テスト に 落ちました。	ちゅうかんテスト に おちました。	I failed the midterm exam.
+口頭試験	口頭試験 は 短かった です。	こうとうしけん は みじかかった です。	The oral exam was short.
+カンニング	彼 は カンニング が 見つかりました。	かれ は カンニング が みつかりました。	He was caught cheating.
+選択問題	これ は 選択問題 です。	これ は せんたくもんだい です。	This is a multiple-choice question.
+交換留学生	去年 交換 留学生 でした。	きょねん こうかん りゅうがくせい でした。	I was an exchange student last year.
+新入生	新入生 が 道 に 迷いました。	しんにゅうせい が みち に まよいました。	A freshman got lost.
+卒業生	卒業生 が 話しました。	そつぎょうせい が はなしました。	An alumnus gave a speech.
+キャンパス	キャンパス の 中 に 住んで います。	キャンパス の なか に すんで います。	I live on campus.
+講義室	講義 室 は どこ ですか。	こうぎ しつ は どこ ですか。	Where is the lecture hall?
+塾	塾 は 高い です。	じゅく は たかい です。	Cram school is expensive.
+全寮制の学校	全寮 制 の 学校 は 厳しい です。	ぜんりょう せい の がっこう は きびしい です。	Boarding school has strict rules.
+専門学校	専門 学校 を 卒業 しました。	せんもん がっこう を そつぎょう しました。	I finished vocational school.
+大学院	大学院 は 二年 です。	だいがくいん は にねん です。	Graduate school takes two years.
+目次	目次 は 二 ページ です。	もくじ は に ページ です。	The table of contents is on page two.
+付録	付録 を 読みましたか。	ふろく を よみましたか。	Did you read the appendix?
+用語集	用語集 で 単語 を 調べて ください。	ようごしゅう で たんご を しらべて ください。	Check the word in the glossary.
+単語カード	単語 カード を めくって ください。	たんご カード を めくって ください。	Turn the flash card over.
+泡立てる	クリーム を 泡立てる つもり です。	クリーム を あわだてる つもり です。	I'll whisk the cream.
+振りかける	最後 に チーズ を 振りかける と いい です。	さいご に チーズ を ふりかける と いい です。	Sprinkle cheese on it at the end.
+溶かす	薬 を 水 に 溶かす こと。	くすり を みず に とかす こと。	Dissolve the tablet in water.
+解凍する	冷蔵庫 で 解凍 する と いい です。	れいぞうこ で かいとう する と いい です。	Defrost it in the fridge overnight.
+予熱する	十分 予熱 する 必要 が あります。	じゅっぷん よねつ する ひつよう が あります。	Preheat it for ten minutes.
+つぶす	にんにく を つぶす の を 手伝って。	にんにく を つぶす の を てつだって。	Can you mash the garlic?
+炒める	ご飯 を 炒める つもり です。	ごはん を いためる つもり です。	I'm going to stir-fry the rice.
+揚げる	芋 を 揚げる つもり です。	いも を あげる つもり です。	I'll deep-fry the potatoes.
+オーブンで焼く	栗 を オーブンで焼く つもり です。	くり を オーブンでやく つもり です。	We're going to roast chestnuts.
+発酵する	一週間 発酵 する まで 待ちます。	いっしゅうかん はっこう する まで まちます。	Let it ferment for a week.
+ひく	こしょう を ひく の を 手伝って。	こしょう を ひく の を てつだって。	Can you grind some pepper?
+温め直す	ピザ を 温め直す だけ です。	ピザ を あたためなおす だけ です。	You can reheat the pizza.
+冷やす	デザート を 二時間 冷やす こと。	デザート を にじかん ひやす こと。	Chill the dessert for two hours.
+詰め物をする	七面鳥 に 詰め物をする 必要 が あります。	しちめんちょう に つめものをする ひつよう が あります。	We have to stuff the turkey.
+盛り付ける	レモン で 盛り付ける こと も できます。	レモン で もりつける こと も できます。	You can garnish it with lemon.
+食卓に出す	夕食 は いつ 食卓に出す の です か。	ゆうしょく は いつ しょくたくにだす の です か。	When will you serve dinner?
+炭火で焼く	今日 は 炭火で焼く つもり です。	きょう は すみびでやく つもり です。	I want to barbecue today.
+お世辞を言う	お世辞 を 言う つもり は ありません。	おせじ を いう つもり は ありません。	I'm not trying to flatter you.
+あざける	彼 は 人 を あざける の が 好き です。	かれ は ひと を あざける の が すき です。	He likes to mock others.
+和解する	和解 する 時 です。	わかい する とき です。	It's time to make up after a fight.
+プロポーズする	彼 は パリ で プロポーズ する つもり です。	かれ は パリ で プロポーズ する つもり です。	He wants to propose marriage in Paris.
+口説く	私 を 口説く つもり です か。	わたし を くどく つもり です か。	Are you trying to flirt with me?
+浮気する	浮気 する の は 悪い こと です。	うわき する の は わるい こと です。	It's wrong to cheat on someone.
+子どもを育てる	彼女 は 一人 で 子ども を 育てる しか ありません。	かのじょ は ひとり で こども を そだてる しか ありません。	She has to raise a child alone.
+世話をする	彼女 は 祖母 の 世話をする 必要 が あります。	かのじょ は そぼ の せわをする ひつよう が あります。	She has to look after Grandma.
+一緒に過ごす	今夜 は 一緒に過ごす 予定 です。	こんや は いっしょにすごす よてい です。	We're going to hang out tonight.
+連絡を取り合う	連絡を取り合う こと が できます か。	れんらくをとりあう こと が できます か。	Can we keep in touch?
+見送る	お客さん を 見送る 必要 が あります。	おきゃくさん を みおくる ひつよう が あります。	We have to see off the guests.
+迎えに行く	子ども を 迎えに行く こと が できます か。	こども を むかえにいく こと が できます か。	Can you pick up the kids?
+車で送る	駅 まで 車で送る こと が できます か。	えき まで くるまでおくる こと が できます か。	Can you give me a ride to the station?
+ばったり会う	彼女 は 元 彼 に ばったり会う の が 嫌 です。	かのじょ は もと かれ に ばったりあう の が いや です。	She doesn't want to bump into her ex.
+甘やかす	子ども を 甘やかす の は よくありません。	こども を あまやかす の は よくありません。	You shouldn't spoil a child too much.
+バックする	バック する の が 下手 です。	バック する の が へた です。	I can't reverse the car well.
+加速する	なぜ ここ で 加速 する の です か。	なぜ ここ で かそく する の です か。	Why accelerate here?
+ブレーキをかける	ゆっくり ブレーキをかける と いい です。	ゆっくり ブレーキをかける と いい です。	You have to apply the brakes gently.
+車線	右 の 車線 は 工事 中 です。	みぎ の しゃせん は こうじ なか です。	The right traffic lane is closed.
+一方通行	一方通行 を 逆 に 走りました。	いっぽうつうこう を ぎゃく に はしりました。	He drove the wrong way on a one-way street.
+スピード違反	スピード 違反 は 危険 です。	スピード いはん は きけん です。	Speeding is dangerous.
+飲酒運転	彼 は 飲酒運転 で 免許 を 失いました。	かれ は いんしゅうんてん で めんきょ を うしないました。	He lost his license for drunk driving.
+居眠り運転	居眠り 運転 で 事故 が 起きました。	いねむり うんてん で じこ が おきました。	Drowsy driving caused the accident.
+レッカー移動する	トラック を レッカー移動 する 必要 が あります。	トラック を レッカーいどう する ひつよう が あります。	They have to tow away the truck.
+パンク	パンク で 遅れました。	パンク で おくれました。	We were late because of a flat tire.
+交通カード	交通カード を ここ に 当てて ください。	こうつうカード を ここ に あてて ください。	Tap your transit card here.
+路肩	路肩 を 走らないで ください。	ろかた を はしらないで ください。	Don't drive on the road shoulder.
+中古車	中古車 は 安い です。	ちゅうこしゃ は やすい です。	A used car is cheaper.
+潟	潟 で 泳ぎました。	かた で およぎました。	We swam in the lagoon.
+噴火口	噴火口 まで 登りました。	ふんかこう まで のぼりました。	We climbed up to the crater.
+砂丘	砂丘 は 高さ 三十 メートル です。	さきゅう は たかさ さんじゅう メートル です。	The sand dune is 30 meters high.
+氷山	氷山 が 溶けて います。	ひょうざん が とけて います。	The iceberg is melting.
+諸島	諸島 を 船 で 回りました。	しょとう を ふね で まわりました。	We sailed around the archipelago.
+川岸	川岸 に 木 が 生えて います。	かわぎし に き が はえて います。	Trees grow along the riverbank.
+渦	川 に 渦 が あります。	かわ に うず が あります。	There's a whirlpool in the river.
+標高	標高 は 二千 メートル です。	ひょうこう は にせん メートル です。	The altitude is 2,000 meters.
+緯度	二つ の 町 は 緯度 が 同じ です。	ふたつ の まち は いど が おなじ です。	Both cities have the same latitude.
+経度	経度 と は 何 です か。	けいど と は なん です か。	What is longitude?
+半球	北 半球 は 今 冬 です。	きた はんきゅう は いま ふゆ です。	It's winter in the northern hemisphere.
+大都市	大都市 の 生活 は 忙しい です。	だいとし の せいかつ は いそがしい です。	Life in a metropolis is hectic.
+県	県 に よって 違います。	けん に よって ちがいます。	Each province is different.
+町の外れ	工場 は 町 の 外れ に あります。	こうじょう は まち の はずれ に あります。	The factory is on the outskirts.
+満潮	満潮 の 時 は 浜 が 消えます。	まんちょう の とき は はま が きえます。	The beach disappears at high tide.
+干潮	今 は 干潮 です。	いま は かんちょう です。	It's low tide now.
+バール	バール が 必要 です。	バール が ひつよう です。	We need a crowbar.
+手押し車	手押し車 が いっぱい です。	ておしぐるま が いっぱい です。	The wheelbarrow is too full.
+チェーンソー	チェーン ソー は 危ない です。	チェーン ソー は あぶない です。	A chainsaw is dangerous.
+芝刈り機	芝刈り機 を 借りました。	しばかりき を かりました。	I borrowed a lawn mower.
+じょうろ	じょうろ は 物置 に あります。	じょうろ は ものおき に あります。	The watering can is in the shed.
+熊手	熊手 を 踏みました。	くまで を ふみました。	I stepped on the rake.
+ちり取り	ちり取り は ほうき の 横 です。	ちりとり は ほうき の よこ です。	The dustpan is next to the broom.
+ゴム手袋	ゴム 手袋 に 穴 が 開きました。	ゴム てぶくろ に あな が あきました。	There's a hole in my rubber gloves.
+モバイルバッテリー	旅行 に モバイル バッテリー を 持って 行きます。	りょこう に モバイル バッテリー を もって いきます。	I take a power bank on trips.
+変換プラグ	変換 プラグ を ホテル に 忘れました。	へんかん プラグ を ホテル に わすれました。	I left my plug adapter at the hotel.
+三脚	カメラ を 三脚 に のせます。	カメラ を さんきゃく に のせます。	Put the camera on the tripod.
+画びょう	地図 を 画びょう で 留めました。	ちず を がびょう で とめました。	Hold the map with a thumbtack.
+輪ゴム	輪ゴム が 切れました。	わゴム が きれました。	The rubber band snapped.
+瞬間接着剤	指 に 瞬間 接着剤 が つきました。	ゆび に しゅんかん せっちゃくざい が つきました。	I have super glue on my fingers.
+おがくず	ハムスター が おがくず で 寝ます。	ハムスター が おがくず で ねます。	The hamster sleeps in sawdust.
+かご	彼女 は 卵 の かご を 持って います。	かのじょ は たまご の かご を もって います。	She is carrying a basket of eggs.
+樽	樽 は 空 です。	たる は から です。	The barrel is empty.
+チューブ	チューブ は ほとんど 空 です。	チューブ は ほとんど から です。	The tube is almost empty.
+食パン一斤	食パン 一斤 で 足ります。	しょくパン いっきん で たります。	One loaf of bread is enough.
+くず	くず も 残って いません。	くず も のこって いません。	Not a crumb was left.
+斑点	肌 に 赤い 斑点 が あります。	はだ に あかい はんてん が あります。	There's a red spot on your skin.
+らせん	らせん を 描いて ください。	らせん を かいて ください。	Draw a spiral.
+円筒	円筒 の 高さ を 測ります。	えんとう の たかさ を はかります。	Measure the height of the cylinder.
+ピラミッド	ピラミッド は 王 の 墓 です。	ピラミッド は おう の はか です。	The pyramid is a king's tomb.
+十字架	彼女 は 金 の 十字架 を つけて います。	かのじょ は きん の じゅうじか を つけて います。	She wears a gold cross.
+星印	星印 の 欄 は 必須 です。	ほしじるし の らん は ひっす です。	Fields with an asterisk are required.
+矢印	矢印 は 左 を 指して います。	やじるし は ひだり を さして います。	The direction arrow points left.
+一つかみ	アーモンド を 一つかみ 食べました。	アーモンド を ひとつかみ たべました。	I ate a handful of almonds.
+層	机 に ほこり の 層 が あります。	つくえ に ほこり の そう が あります。	A layer of dust covers the desk.
+スクロールする	彼 は 何時間 も スクロール する こと が あります。	かれ は なんじかん も スクロール する こと が あります。	He can scroll for hours.
+入力する	住所 を 入力 する こと が できます か。	じゅうしょ を にゅうりょく する こと が できます か。	Can you type the address?
+削除する	この メール は 削除 する こと が できます。	この メール は さくじょ する こと が できます。	You can delete this email.
+ログアウトする	どう ログアウト する の です か。	どう ログアウト する の です か。	How do I log out?
+インストールする	新しい ソフト を インストール する つもり です。	あたらしい ソフト を インストール する つもり です。	I want to install a new program.
+再起動する	携帯 を 再 起動 する 時間 です。	けいたい を さい きどう する じかん です。	I have to restart my phone.
+ブロックする	人 を ブロック する 方法 は 何 です か。	ひと を ブロック する ほうほう は なん です か。	How do I block someone?
+ミュートにする	携帯 を ミュートにする つもり です。	けいたい を ミュートにする つもり です。	I want to mute my phone.
+ズームする	地図 を ズーム する 必要 が あります。	ちず を ズーム する ひつよう が あります。	You have to zoom in on the map.
+同期する	連絡先 を 同期 する つもり です。	れんらくさき を どうき する つもり です。	I want to sync my contacts.
+ブラウザ	ブラウザ が 遅い です。	ブラウザ が おそい です。	My web browser is slow.
+ブックマーク	この ブックマーク を 消して ください。	この ブックマーク を けして ください。	Delete this bookmark.
+機内モード	私 の 携帯 は 機内モード です。	わたし の けいたい は きないモード です。	My phone is in airplane mode.
+着信音	着信音 が 面白い です。	ちゃくしんおん が おもしろい です。	Your ringtone is funny.
+留守番電話	留守番 電話 を 聞いて ください。	るすばん でんわ を きいて ください。	Check your voicemail.
+ショートメール	ショート メール が 届きません。	ショート メール が とどきません。	I didn't get your text message.
+グループチャット	グループ チャット を 抜けました。	グループ チャット を ぬけました。	He left the group chat.
+ポッドキャスト	この ポッド キャスト は 面白い です。	この ポッド キャスト は おもしろい です。	I recommend this podcast.
+インフルエンサー	インフル エンサー が 店 を 紹介 しました。	インフル エンサー が みせ を しょうかい しました。	An influencer recommended this shop.
+タッチパネル	タッチ パネル で 注文 して ください。	タッチ パネル で ちゅうもん して ください。	Order on the touch screen.
+逆説	この 逆説 を 説明 できますか。	この ぎゃくせつ を せつめい できますか。	Can you explain this paradox?
+原則	彼 は 原則 を 曲げません。	かれ は げんそく を まげません。	He never breaks a principle.
+能力	それ は 私 の 能力 を 超えて います。	それ は わたし の のうりょく を こえて います。	It's beyond my ability.
+つまずき	彼 は その つまずき から 学びました。	かれ は その つまずき から まなびました。	He learned from the setback.
+成果	成果 を 待ちましょう。	せいか を まちましょう。	Let's wait for the outcome.
+抜け穴	抜け穴 を ふさぐ べき です。	ぬけあな を ふさぐ べき です。	We must close this loophole.
+二重基準	二重 基準 が 嫌い です。	にじゅう きじゅん が きらい です。	I hate a double standard.
+最後の手段	警察 は 最後の手段 です。	けいさつ は さいごのしゅだん です。	The police are the last resort.
+死角	ここ が 車 の 死角 です。	ここ が くるま の しかく です。	This is the car's blind spot.
+負担	借金 は 重い 負担 です。	しゃっきん は おもい ふたん です。	Debt is a heavy burden.
+対照	二人 の 間 に は 大きな 対照 が あります。	ふたり の あいだ に は おおきな たいしょう が あります。	There's a big contrast between them.
+信頼性	この 話 に は 信頼性 が ありません。	この はなし に は しんらいせい が ありません。	The story has no credibility.
+欠陥	小さな 欠陥 を 見つけました。	ちいさな けっかん を みつけました。	I found a small flaw.
+衝撃	衝撃 は とても 大きかった です。	しょうげき は とても おおきかった です。	The impact was enormous.
+誠実さ	誠実さ が 一番 大切 です。	せいじつさ が いちばん たいせつ です。	Integrity matters more than money.
+慈悲	慈悲 を 求めました。	じひ を もとめました。	They begged for mercy.
+予防策	予防 策 を 取りました。	よぼう さく を とりました。	We took every precaution.
+品ぞろえ	品ぞろえ が あまり よくない です。	しなぞろえ が あまり よくない です。	There isn't much variety of choices.
+弱点	誰 に でも 弱点 が あります。	だれ に でも じゃくてん が あります。	Everyone has a weakness.
+展望	彼女 に は はっきり した 展望 が あります。	かのじょ に は はっきり した てんぼう が あります。	She has a clear vision.
+特性	この 特性 は 父親 から 来て います。	この とくせい は ちちおや から きて います。	This trait comes from his father.
+嘆願書	嘆願書 に 一万人 が 署名 しました。	たんがんしょ に いちまんにん が しょめい しました。	The petition has 10,000 signatures.
+不買運動	不買 運動 で 売り上げ が 落ちました。	ふばい うんどう で うりあげ が おちました。	The boycott reduced sales.
+チャリティーイベント	チャリティー イベント で 歌いました。	チャリティー イベント で うたいました。	She sang at a charity event.
+募金	病院 の ため の 募金 です。	びょういん の ため の ぼきん です。	This is fundraising for the hospital.
+社会階層	社会階層 と は 何 です か。	しゃかいかいそう と は なん です か。	What is a social class?
+ヘイトスピーチ	ヘイトスピーチ を 報告 して ください。	ヘイトスピーチ を ほうこく して ください。	Report hate speech.
+家庭内暴力	家庭内暴力 は 犯罪 です。	かていないぼうりょく は はんざい です。	Domestic violence is a crime.
+セクハラ	彼女 は セクハラ を 報告 しました。	かのじょ は セクハラ を ほうこく しました。	She reported sexual harassment.
+動物の権利	動物の権利 に ついて の 映画 です。	どうぶつのけんり に ついて の えいが です。	The film is about animal rights.
+ひとり親	この 家 に は ひとり親 が 住んで います。	この いえ に は ひとりおや が すんで います。	There is a single parent in this house.
+引退	引退 したら 旅行 します。	いんたい したら りょこう します。	We'll travel after retirement.
+リハビリ施設	彼女 は リハビリ施設 に 三か月 いました。	かのじょ は リハビリしせつ に さんかげつ いました。	She spent three months in a rehab center.
+心の健康	運動 は 心 の 健康 に いい です。	うんどう は こころ の けんこう に いい です。	Exercise is good for your mental health.
+仕事と生活のバランス	仕事と生活のバランス は 大切 です。	しごととせいかつのバランス は たいせつ です。	Work-life balance is important.
+都市化	都市化 が この 谷 を 変えました。	としか が この たに を かえました。	Urbanization changed this valley.
+人口過剰	この 町 は 人口過剰 に 苦しんで います。	この まち は じんこうかじょう に くるしんで います。	The city suffers from overpopulation.
+人手不足	人手不足 が ひどく なって います。	ひとでふそく が ひどく なって います。	The labor shortage is getting worse.
+頭脳流出	頭脳流出 を 止める べき です。	ずのうりゅうしゅつ を とめる べき です。	We must stop the brain drain.
+ほくろ	この ほくろ は 新しい です。	この ほくろ は あたらしい です。	This mole is new.
+目のクマ	化粧 で 目 の クマ を 隠します。	けしょう で め の クマ を かくします。	Makeup hides dark circles.
+ほお骨	彼女 の ほお骨 に あざ が あります。	かのじょ の ほおぼね に あざ が あります。	There's a bruise on her cheekbone.
+ポニーテール	ポニー テール が 楽 です。	ポニー テール が らく です。	A ponytail is practical.
+白髪	白髪 を 一本 抜きました。	しらが を いっぽん ぬきました。	I pulled out a gray hair.
+もみあげ	もみあげ を 短く して ください。	もみあげ を みじかく して ください。	Trim my sideburns, please.
+ピアスの穴	ピアスの穴 は 痛かった です か。	ピアスのあな は いたかった です か。	Did the piercing hurt?
+ビール腹	ビール 腹 を 減らしたい です。	ビール ばら を へらしたい です。	I want to lose this potbelly.
+ぽっちゃりした	小さく て ぽっちゃり した 赤ちゃん です。	ちいさく て ぽっちゃり した あかちゃん です。	The baby is small and plump.
+ハンサムな	その 俳優 は ハンサム です。	その はいゆう は ハンサム です。	The actor is handsome.
+童顔	童顔 で 十五歳 に 見えます。	どうがん で じゅうごさい に みえます。	With that baby face, he looks 15.
+表情	表情 を 見て ください。	ひょうじょう を みて ください。	Look at his facial expression.
+身ぶり	この 身ぶり は ここ で は 「いいえ」 の 意味 です。	この みぶり は ここ で は 「いいえ」 の いみ です。	This gesture means "no" here.
+ポーカーフェイス	ポーカーフェイス を 保って ください。	ポーカーフェイス を たもって ください。	Keep a poker face.
+広い肩幅	彼女 は 広い肩幅 が 好き です。	かのじょ は ひろいかたはば が すき です。	She likes broad shoulders.
+そっくりさん	大統領 の そっくりさん です。	だいとうりょう の そっくりさん です。	He is a lookalike of the president.
+遺伝学	遺伝学 は 進歩 が 速い です。	いでんがく は しんぽ が はやい です。	Genetics is moving fast.
+抗体	抗体 が ウイルス と 戦います。	こうたい が ウイルス と たたかいます。	An antibody fights the virus.
+幹細胞	幹細胞 を 研究 して います。	かんさいぼう を けんきゅう して います。	We are studying a stem cell.
+酵素	つば に 酵素 が あります。	つば に こうそ が あります。	There's an enzyme in saliva.
+神経細胞	神経細胞 は とても 長く 生きます。	しんけいさいぼう は とても ながく いきます。	A neuron lives a very long time.
+原子核	電子 は 原子核 の 周り を 回ります。	でんし は げんしかく の まわり を まわります。	Electrons move around the nucleus.
+磁場	鳥 は 磁場 を 感じます。	とり は じば を かんじます。	Birds can sense the magnetic field.
+半導体	どの 携帯 に も 半導体 が 入って います。	どの けいたい に も はんどうたい が はいって います。	Every phone contains a semiconductor.
+バイオ技術	バイオ技術 で 新しい 薬 を 作ります。	バイオぎじゅつ で あたらしい くすり を つくります。	Biotechnology creates new drugs.
+光年	その 星 は 一 光年 離れて います。	その ほし は いち こうねん はなれて います。	The star is one light-year away.
+ビッグバン	ビッグ バン の 前 は 何 ですか。	ビッグ バン の まえ は なん ですか。	What was before the big bang?
+無重力	無重力 は 骨 を 弱く します。	むじゅうりょく は ほね を よわく します。	Weightlessness weakens your bones.
+加速度	加速度 を 計算 します。	かそくど を けいさん します。	Calculate the acceleration.
+密度	金 の 密度 は いくつ です か。	きん の みつど は いくつ です か。	What is the density of gold?
+蒸発	蒸発 の 後 に 塩 が 残ります。	じょうはつ の あと に しお が のこります。	Evaporation leaves salt behind.
+ビーカー	ビーカー が 割れました。	ビーカー が われました。	The beaker broke.
+白衣	白衣 に しみ が あります。	はくい に しみ が あります。	There's a stain on my lab coat.
+宇宙探査機	宇宙 探査 機 が 写真 を 送りました。	うちゅう たんさ き が しゃしん を おくりました。	The space probe sent photos.
+量子コンピューター	彼ら は 量子コンピューター を 作りました。	かれら は りょうしコンピューター を つくりました。	They built a quantum computer.
+以前は	彼 は 以前 は 銀行 で 働いて いました。	かれ は いぜん は ぎんこう で はたらいて いました。	He previously worked at a bank.
+もともと	ここ は もともと 劇場 でした。	ここ は もともと げきじょう でした。	This was originally a theater.
+最初は	最初 は 彼 が 嫌い でした。	さいしょ は かれ が きらい でした。	I didn't like him at first.
+直ちに	直ちに 医者 が 必要 です。	ただちに いしゃ が ひつよう です。	We need a doctor at once.
+長い目で見れば	長い目で見れば あなた の 役 に 立ちます。	ながいめでみれば あなた の やく に たちます。	It will help you in the long run.
+これきり	この 店 は これきり 閉まります。	この みせ は これきり しまります。	The shop closed for good.
+いきなり	いきなり 彼 は 笑い出しました。	いきなり かれ は わらいだしました。	All of a sudden, he laughed.
+突如	彼女 は 突如 出て 行きました。	かのじょ は とつじょ でて いきました。	She left out of the blue.
+日に日に	日に日に 寒く なります。	ひにひに さむく なります。	It's getting colder day by day.
+ある程度	ある 程度 分かります。	ある ていど わかります。	I understand to some extent.
+概して	概して いい 年 でした。	がいして いい とし でした。	On the whole, it was a good year.
+要するに	要するに 答え は 「いいえ」 です。	ようするに こたえ は 「いいえ」 です。	In short, the answer is no.
+言うまでもなく	言うまでもなく 無料 です。	いうまでもなく むりょう です。	Needless to say, it's free.
+厳密に言うと	厳密 に 言う と 違法 です。	げんみつ に いう と いほう です。	Strictly speaking, it's illegal.
+まず初めに	まず 初め に 手 を 洗います。	まず はじめ に て を あらいます。	First of all, wash your hands.
+一目で	一目で 恋 に 落ちました。	ひとめで こい に おちました。	At first glance, I was in love.
+遅くても	遅くても 八時 に 帰ります。	おそくても はちじ に かえります。	I'll be back by eight at the latest.
+一つずつ	箱 を 一つずつ 開けました。	はこ を ひとつずつ あけました。	I opened the boxes one by one.
+バッタ	バッタ を 捕まえました。	バッタ を つかまえました。	I caught a grasshopper.
+コオロギ	コオロギ が 家 に 入りました。	コオロギ が いえ に はいりました。	A cricket got into the house.
+蛾	壁 に 蛾 が います。	かべ に が が います。	There's a moth on the wall.
+テントウムシ	テントウムシ は 幸運 を 運びます。	テントウムシ は こううん を はこびます。	A ladybug brings good luck.
+スズメバチ	スズメバチ に 気 を つけて。	スズメバチ に き を つけて。	Watch out for that wasp!
+ノミ	ノミ は とても 遠く まで 跳びます。	ノミ は とても とおく まで とびます。	A flea can jump very far.
+ダニ	ダニ を 取る 必要 が あります。	ダニ を とる ひつよう が あります。	You have to remove the tick.
+ムカデ	浴槽 に ムカデ が います。	よくそう に ムカデ が います。	There's a centipede in the bathtub!
+サソリ	サソリ の しっぽ に 毒 が あります。	サソリ の しっぽ に どく が あります。	The scorpion has a poisonous tail.
+ホタル	川 で ホタル を 見ました。	かわ で ホタル を みました。	I saw a firefly by the river.
+カマキリ	この カマキリ は 緑色 です。	この カマキリ は みどりいろ です。	This praying mantis is green.
+ホッキョクグマ	ホッキョクグマ は 泳ぐ の が 上手 です。	ホッキョクグマ は およぐ の が じょうず です。	The polar bear swims very well.
+ハイエナ	ハイエナ が 肉 を 取りました。	ハイエナ が にく を とりました。	A hyena stole the meat.
+スカンク	犬 が スカンク を 追いました。	いぬ が スカンク を おいました。	The dog chased a skunk.
+ナマケモノ	ナマケモノ は 一日中 寝ます。	ナマケモノ は いちにちじゅう ねます。	A sloth sleeps most of the day.
+カモノハシ	カモノハシ は オーストラリア に 住んで います。	カモノハシ は オーストラリア に すんで います。	The platypus lives in Australia.
+タツノオトシゴ	タツノオトシゴ は 魚 です。	タツノオトシゴ は さかな です。	A seahorse is actually a fish.
+ヤマアラシ	ヤマアラシ の とげ は 長い です。	ヤマアラシ の とげ は ながい です。	A porcupine has long spines.
+子犬	子犬 が 靴 を かみました。	こいぬ が くつ を かみました。	The puppy chewed my shoe.
+子猫	子猫 が ボール で 遊んで います。	こねこ が ボール で あそんで います。	The kitten plays with a ball.
+ひよこ	ひよこ は 母親 に ついて 行きます。	ひよこ は ははおや に ついて いきます。	The chick follows its mother.
+オタマジャクシ	池 に オタマジャクシ が います。	いけ に オタマジャクシ が います。	There's a tadpole in the pond.
+リード	リード を 離して しまいました。	リード を はなして しまいました。	I dropped the leash.
+犬小屋	犬 は 犬小屋 で 寝ます。	いぬ は いぬごや で ねます。	The dog sleeps in the doghouse.
+水槽	水槽 に 魚 が 三匹 います。	すいそう に さかな が さんひき います。	There are three fish in the fish tank.
+かぎ爪	ワシ の かぎ爪 が 折れました。	ワシ の かぎづめ が おれました。	The eagle broke a claw.
+ひづめ	ひづめ を 全部 洗って ください。	ひづめ を ぜんぶ あらって ください。	Clean each hoof.
+たてがみ	彼女 は 馬 の たてがみ を とかします。	かのじょ は うま の たてがみ を とかします。	She brushes the horse's mane.
+牙	オオカミ の 牙 が 抜けました。	オオカミ の きば が ぬけました。	The wolf lost a fang.
+ヒナギク	彼女 は 髪 に ヒナギク を つけて います。	かのじょ は かみ に ヒナギク を つけて います。	She has a daisy in her hair.
+カーネーション	彼 は 赤い カーネーション を つけて いました。	かれ は あかい カーネーション を つけて いました。	He wore a red carnation.
+タンポポ	庭 に タンポポ が 生えて います。	にわ に タンポポ が はえて います。	A dandelion is growing in the yard.
+ワラビ	この ワラビ は 水 が 必要 です。	この ワラビ は みず が ひつよう です。	This fern needs water.
+ツタ	ツタ を 切る 必要 が あります。	ツタ を きる ひつよう が あります。	We need to cut the ivy.
+四つ葉のクローバー	四つ葉のクローバー は 幸運 を 運びます。	よつばのクローバー は こううん を はこびます。	A four-leaf clover brings luck.
+ハスの花	ハス の 花 は 朝 開きます。	ハス の はな は あさ ひらきます。	The lotus opens in the morning.
+菊	彼 は お墓 に 菊 を 置きました。	かれ は おはか に きく を おきました。	He laid a chrysanthemum on the grave.
+アジサイ	青い アジサイ が 好き です。	あおい アジサイ が すき です。	I love this blue hydrangea.
+ケシ	この ケシ は 赤い です。	この ケシ は あかい です。	The poppy is red.
+とげ	指 に とげ が 刺さりました。	ゆび に とげ が ささりました。	I've got a thorn in my finger.
+つぼみ	最初 の つぼみ が 見えます。	さいしょ の つぼみ が みえます。	I can see the first bud.
+切り株	切り株 を 抜きました。	きりかぶ を ぬきました。	We removed the tree stump.
+花壇	花壇 に 水 を やりました。	かだん に みず を やりました。	I watered the flower bed.
+堆肥	自分 で 堆肥 を 作って います。	じぶん で たいひ を つくって います。	We make our own compost.
+剪定ばさみ	剪定 ばさみ で 枝 を 切ります。	せんてい ばさみ で えだ を きります。	Cut the branch with pruning shears.
+本の虫	本の虫 へ の プレゼント です。	ほんのむし へ の プレゼント です。	It's a gift for a bookworm.
+夜型	夜型の人 は 朝 が 嫌い です。	よるがたのひと は あさ が きらい です。	A night owl hates mornings.
+朝型	朝 型 に なりたい です。	あさ がた に なりたい です。	I want to be an early bird.
+仕事中毒	仕事 中毒 の 人 は 休みません。	しごと ちゅうどく の ひと は やすみません。	A workaholic never rests.
+完璧主義者	そんな に 完璧主義者 に ならない で。	そんな に かんぺきしゅぎしゃ に ならない で。	Don't be such a perfectionist.
+泣き虫	私 は 泣き虫 じゃ ありません。	わたし は なきむし じゃ ありません。	I'm not a crybaby!
+真似っ子	弟 は 真似 っ子 です。	おとうと は まね っこ です。	My brother is a copycat.
+いたずらっ子	いたずらっ子 は 出て 行きました。	いたずらっこ は でて いきました。	The troublemaker left.
+おしゃべりな人	本当 に おしゃべり です ね！	ほんとう に おしゃべり です ね！	What a chatterbox!
+けち	けち に ならない で ください。	けち に ならない で ください。	Don't be a penny pincher.
+大食い	大食い の 人 が 全部 食べました。	おおぐい の ひと が ぜんぶ たべました。	The big eater ate it all.
+グルメ	グルメ な 人 は この 店 が 好き です。	グルメ な ひと は この みせ が すき です。	Every foodie loves this place.
+夢見る人	世界 には 夢 見る 人 が 必要 です。	せかい には ゆめ みる ひと が ひつよう です。	The world needs a dreamer.
+変わり者	みんな 私 を 変わり者 だ と 思って います。	みんな わたし を かわりもの だ と おもって います。	People think I'm a weirdo.
+新人	新人 が 点 を 入れました。	しんじん が てん を いれました。	The rookie scored a goal.
+弱者	弱者 が 勝ちました。	じゃくしゃ が かちました。	The underdog won!
+ペナルティーキック	ペナルティー キック を 外しました。	ペナルティー キック を はずしました。	He missed the penalty kick.
+オフサイド	オフサイド を 説明 して ください。	オフサイド を せつめい して ください。	Explain offside to me.
+コーナーキック	また コーナー キック です。	また コーナー キック です。	It's another corner kick.
+オウンゴール	オウンゴール で 負けました。	オウンゴール で まけました。	We lost because of an own goal.
+ハーフタイム	ハーフ タイム は 十五 分 です。	ハーフ タイム は じゅうご ふん です。	Halftime lasts fifteen minutes.
+控えの選手	控え の 選手 が 点 を 入れました。	ひかえ の せんしゅ が てん を いれました。	A substitute scored the winner.
+リレー	リレー は 四人 で 走ります。	リレー は よにん で はしります。	A relay race needs four runners.
+走り幅跳び	彼 は 走り幅跳び で 優勝 しました。	かれ は はしりはばとび で ゆうしょう しました。	He won the long jump.
+走り高跳び	彼 は 走り高跳び の チャンピオン です。	かれ は はしりたかとび の チャンピオン です。	He is a high jump champion.
+短距離走	短距離走 は 十秒 かかりました。	たんきょりそう は じゅうびょう かかりました。	The sprint lasted ten seconds.
+レスリング	レスリング は 古い スポーツ です。	レスリング は ふるい スポーツ です。	Wrestling is an ancient sport.
+ビリヤード	ビリヤード が 上手 です ね。	ビリヤード が じょうず です ね。	He's good at billiards.
+ボウリング	ボウリング が 好き です。	ボウリング が すき です。	I like bowling.
+ホームラン	初めて の ホーム ラン でした。	はじめて の ホーム ラン でした。	It was his first home run.
+フィギュアスケート	フィギュアスケート は 優雅 です。	フィギュアスケート は ゆうが です。	Figure skating is so elegant.
+バンジージャンプ	バンジー ジャンプ は 怖い です。	バンジー ジャンプ は こわい です。	Bungee jumping scares me.
+スカイダイビング	スカイ ダイビング は 高い です。	スカイ ダイビング は たかい です。	Skydiving is expensive.
+金メダル	金メダル が 彼 の 夢 です。	きんメダル が かれ の ゆめ です。	A gold medal is his dream.
+トロフィー	トロフィー は 棚 に あります。	トロフィー は たな に あります。	The trophy is on the shelf.
+ドーピング	ドーピング は 深刻 な 問題 です。	ドーピング は しんこく な もんだい です。	Doping is a serious problem.
+スポーツマンシップ	スポーツマンシップ は 勝利 より 大切 です。	スポーツマンシップ は しょうり より たいせつ です。	Sportsmanship matters more than winning.
+需要と供給	需要と供給 の 法則 です。	じゅようときょうきゅう の ほうそく です。	It's the law of supply and demand.
+生活費	生活費 が また 上がりました。	せいかつひ が また あがりました。	The cost of living went up again.
+購買力	インフレ は 購買力 を 下げます。	インフレ は こうばいりょく を さげます。	Inflation reduces purchasing power.
+純利益	純 利益 は いくら ですか。	じゅん りえき は いくら ですか。	What was the net profit?
+固定費	固定 費 を 減らしましょう。	こてい ひ を へらしましょう。	We must reduce every fixed cost.
+年収	彼 の 年収 が 増えました。	かれ の ねんしゅう が ふえました。	His annual income has grown.
+ポートフォリオ	ポートフォリオ が 下がりました。	ポートフォリオ が さがりました。	My portfolio lost value.
+暗号資産	彼 は 新しい 暗号資産 を 買いました。	かれ は あたらしい あんごうしさん を かいました。	He bought a new cryptocurrency.
+貿易赤字	貿易赤字 を 減らす べき です。	ぼうえきあかじ を へらす べき です。	We must cut the trade deficit.
+信用格付け	銀行 が 信用格付け を 調べます。	ぎんこう が しんようかくづけ を しらべます。	The bank checks your credit rating.
+無利子	無利子 で 払えます。	むりし で はらえます。	You can pay interest-free.
+貯金箱	貯金 箱 が いっぱい です。	ちょきん はこ が いっぱい です。	My piggy bank is full.

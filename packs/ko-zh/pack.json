@@ -11,14 +11,62 @@
   "tones": true,
   "writing": true,
   "hello": "你好",
-  "levels": "HSK 1~4",
+  "levels": "HSK 1~4+",
   "courses": [
-    { "level": "HSK 1", "file": "hsk1.tsv" },
-    { "level": "HSK 2", "file": "hsk2.tsv" },
-    { "level": "HSK 3", "file": "hsk3.tsv" },
-    { "level": "HSK 4", "file": "hsk4.tsv" }
+    {
+      "level": "HSK 1",
+      "file": "hsk1.tsv"
+    },
+    {
+      "level": "HSK 2",
+      "file": "hsk2.tsv"
+    },
+    {
+      "level": "HSK 3",
+      "file": "hsk3.tsv"
+    },
+    {
+      "level": "HSK 4",
+      "file": "hsk4.tsv"
+    },
+    {
+      "level": "HSK 4+ ①",
+      "file": "plus1.tsv"
+    },
+    {
+      "level": "HSK 4+ ②",
+      "file": "plus2.tsv"
+    },
+    {
+      "level": "HSK 4+ ③",
+      "file": "plus3.tsv"
+    },
+    {
+      "level": "HSK 4+ ④",
+      "file": "plus4.tsv"
+    },
+    {
+      "level": "HSK 4+ ⑤",
+      "file": "plus5.tsv"
+    },
+    {
+      "level": "HSK 4+ ⑥",
+      "file": "plus6.tsv"
+    }
   ],
-  "sentences": ["sentences/hsk1.tsv", "sentences/hsk2.tsv", "sentences/hsk3.tsv", "sentences/hsk4.tsv"],
+  "sentences": [
+    "sentences/hsk1.tsv",
+    "sentences/hsk2.tsv",
+    "sentences/hsk3.tsv",
+    "sentences/hsk4.tsv",
+    "sentences/plus1.tsv",
+    "sentences/plus2.tsv",
+    "sentences/plus3.tsv",
+    "sentences/plus4.tsv",
+    "sentences/plus5.tsv",
+    "sentences/plus6.tsv"
+  ],
   "extraWords": "extra.txt",
-  "strokes": "strokes.json"
+  "strokes": "strokes.json",
+  "phrases": "../phrases.tsv"
 }

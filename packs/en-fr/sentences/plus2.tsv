@@ -1,0 +1,563 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+la capitale	Je veux vivre dans la capitale.		I want to live in the capital city.
+la banlieue	La banlieue est calme.		The suburb is quiet.
+le gratte-ciel	On construit un gratte-ciel ici.		They are building a skyscraper here.
+la tour	La tour penche.		The tower is leaning.
+la fontaine	J'ai jeté une pièce dans la fontaine.		I threw a coin in the fountain.
+la ruelle	Le chat s'est enfui dans la ruelle.		The cat ran into the alley.
+le passage piéton	Arrêtez-vous avant le passage piéton.		Stop before the crosswalk.
+le piéton	Attention au piéton.		Watch out for the pedestrian.
+la librairie	Cette librairie est ouverte tard.		This bookstore is open late.
+le fleuriste	Il y a un fleuriste à côté de la gare.		There is a flower shop by the station.
+le pressing	Où est le pressing ?		Where is the dry cleaner's?
+la vitrine	Je regarde la vitrine.		I'm looking at the shop window.
+les horaires d'ouverture	Les horaires d'ouverture ont changé.		The opening hours have changed.
+creuser	Les chiens aiment creuser.		Dogs like to dig.
+verser	Je peux verser le thé ?		Shall I pour the tea?
+déchirer	Ce papier est facile à déchirer.		This paper is easy to tear.
+emballer	Il faut emballer les assiettes.		We have to wrap the plates.
+assembler	C'est facile à assembler.		This is easy to assemble.
+mesurer	Comment mesurer ça ?		How do you measure this?
+fixer	Où faut-il fixer ça ?		Where do I attach this?
+passer l'aspirateur	Peux-tu passer l'aspirateur ?		Can you vacuum clean, please?
+frotter	Il faut frotter la tache fort.		You have to rub the stain hard.
+détacher	Je peux détacher le chien ?		Can I untie the dog?
+empiler	Il ne faut pas empiler les cartons trop haut.		Don't pile up the boxes too high.
+brûler	On ne peut pas brûler les ordures ici.		You can't burn trash here.
+élargir	Peut-on élargir la porte ?		Can you widen the door?
+raccourcir	Je dois raccourcir le texte.		I have to shorten the text.
+fondre	Le chocolat va fondre au soleil.		The chocolate will melt in the sun.
+geler	L'eau peut geler à zéro degré.		Water can freeze at zero degrees.
+disparaître	Le problème ne va pas disparaître tout seul.		The problem won't disappear by itself.
+apparaître	Les étoiles commencent à apparaître.		The stars begin to appear.
+se rétablir	Il faut du temps pour se rétablir.		It takes time to get well.
+reporter	Je ne veux pas reporter le voyage.		I don't want to postpone the trip.
+annuler	Puis-je annuler maintenant ?		Can I cancel now?
+vérifier	Peux-tu vérifier encore une fois ?		Can you double-check it?
+le tournant	Nous sommes à un tournant.		We are at a turning point.
+pointu	Le toit est pointu.		The roof is pointed.
+plat	Le monde n'est pas plat.		The Earth is not flat.
+incliné	Le mur est un peu incliné.		The wall is a bit slanted.
+tordu	Cet arbre est tordu.		That tree is crooked.
+transparent	Ce papier est transparent.		This paper is transparent.
+glissant	Le chemin enneigé est glissant.		The snowy path is slippery.
+collant	Le riz est trop collant.		The rice is too sticky.
+solide	Le pont a l'air solide.		The bridge looks solid.
+fragile	Ce vase est fragile.		This vase is fragile.
+dense	Le texte est trop dense.		The text is too dense.
+à l'envers	Tu tiens la carte à l'envers.		You're holding the map upside down.
+le bord	Le bord de la table est coupant.		The edge of the table is sharp.
+le coin	Le chat dort dans le coin.		The cat sleeps in the nook.
+le trou	La souris est entrée dans le trou.		The mouse went into the hole.
+l'aube	L'aube est belle.		The dawn is beautiful.
+le crépuscule	Le crépuscule est calme.		Dusk is quiet.
+le coucher de soleil	Le coucher de soleil est à six heures.		Sunset is at six.
+après-demain	Après-demain, c'est férié.		The day after tomorrow is a holiday.
+avant-hier	Avant-hier, il a plu.		It rained the day before yesterday.
+la décennie	Beaucoup de choses ont changé en une décennie.		A lot changed in a decade.
+l'ère	Une ère est finie.		An era has ended.
+la haute saison	C'est cher en haute saison.		It's expensive in high season.
+le Nouvel An	C'est bientôt le Nouvel An.		New Year is coming soon.
+l'anniversaire de mariage	Il a oublié l'anniversaire de mariage.		He forgot the wedding anniversary.
+la force	Sa force est incroyable.		His strength is amazing.
+l'équilibre	L'équilibre dans la vie est important.		Balance in life is important.
+l'harmonie	J'aime l'harmonie des couleurs.		I like the harmony of the colors.
+la justice	La justice a gagné.		Justice won.
+l'honneur	Il se bat pour l'honneur.		He fights for honor.
+la renommée	Elle ne cherche pas la renommée.		She doesn't want fame.
+le mystère	Le mystère est résolu.		The mystery is solved.
+le privilège	C'était un privilège du roi.		It was a privilege of the king.
+la vengeance	Ce film parle de vengeance.		This movie is about revenge.
+la violence	Il y a beaucoup de violence dans ce film.		There is a lot of violence in this movie.
+la menace	Cette maladie est une grande menace.		This disease is a big threat.
+l'absence	Quelqu'un a appelé pendant ton absence.		Someone called in your absence.
+l'existence	Je crois à l'existence des extraterrestres.		I believe in the existence of aliens.
+la structure	Regardez la structure de la phrase.		Look at the structure of the sentence.
+le système	Le système est en panne.		The system is down.
+le facteur	La météo est aussi un facteur.		The weather is a factor too.
+le critère	Quel est le critère ?		What is the criterion?
+la limite	Il n'y a pas de limite.		There is no limit.
+l'exception	Il n'y a aucune exception.		There is no exception.
+le rôle	L'argent joue un grand rôle.		Money plays a big role.
+la priorité	La sécurité est la priorité.		Safety is the priority.
+l'avantage	La jeunesse est un avantage.		Youth is an advantage.
+l'inconvénient	Tout a un inconvénient.		Everything has a disadvantage.
+le détail	Elle voit chaque détail.		She sees every detail.
+l'origine	Personne ne connaît son origine.		Nobody knows its origin.
+le symbole	Que veut dire ce symbole ?		What does this symbol mean?
+la trace	Il est parti sans laisser de trace.		He left without a trace.
+prudemment	Elle conduit prudemment.		She drives carefully.
+exactement	Ça prend exactement une heure.		It takes exactly one hour.
+petit à petit	Il va mieux petit à petit.		He is gradually getting better.
+en cachette	Nous nous sommes vus en cachette.		We secretly met.
+franchement	Franchement, ce n'est pas bon.		Honestly, it's not good.
+heureusement	Heureusement, la pluie s'est arrêtée.		Fortunately, the rain stopped.
+malheureusement	Malheureusement, il n'y a plus de billets.		Unfortunately, the tickets are sold out.
+sûrement	Il est sûrement à la maison.		He is surely at home.
+principalement	Les clients sont principalement des étudiants.		The customers are mostly students.
+en vain	Nous avons dépensé l'argent en vain.		We spent the money in vain.
+à voix haute	Il pense à voix haute.		He thinks aloud.
+en personne	Je veux le dire en personne.		I want to say it in person.
+de toute façon	De toute façon, c'est trop tard.		In any case, it's too late.
+le hall	Le hall est grand.		The lobby is large.
+la réception	La réception est ouverte 24 heures sur 24.		The front desk is open 24 hours.
+la chambre double	Combien coûte la chambre double ?		How much is a double room?
+le belvédère	Le belvédère est gratuit.		The observation deck is free.
+l'agence de voyages	L'agence de voyages est fermée.		The travel agency is closed.
+le prix d'entrée	Le prix d'entrée a encore augmenté.		The entrance fee went up again.
+le décalage horaire	Le décalage horaire dure quelques jours.		Jet lag lasts a few days.
+la station balnéaire	Nous passons une semaine dans une station balnéaire.		We're spending a week at a resort.
+le bateau de croisière	Je veux prendre un bateau de croisière.		I want to go on a cruise ship.
+le temple	Silence dans le temple, s'il vous plaît.		Be quiet in the Buddhist temple.
+la cathédrale	La cathédrale est à côté de la place.		The cathedral is next to the square.
+l'habitant du coin	Chaque habitant du coin mange ici.		Every local person eats here.
+la carte d'identité	J'ai oublié ma carte d'identité à la maison.		I left my ID card at home.
+le certificat	Où puis-je obtenir le certificat ?		Where do I get the certificate?
+le formulaire	Le formulaire est là-bas.		The form is over there.
+le tampon	Je n'ai pas le tampon.		I don't have the rubber stamp.
+le distributeur	Le distributeur est en panne.		The cash machine is out of order.
+la carte de crédit	J'ai perdu ma carte de crédit.		I lost my credit card.
+le numéro de compte	Ce numéro de compte est faux.		This account number is wrong.
+la facture d'électricité	Cette facture d'électricité est élevée.		This electricity bill is high.
+la date d'expiration	La date d'expiration est passée.		The expiry date has passed.
+la date de naissance	Quelle est votre date de naissance ?		What is your date of birth?
+la nationalité	Il a une deuxième nationalité.		He has a second nationality.
+le visa	Mon visa finit demain.		My visa ends tomorrow.
+la lettre recommandée	Une lettre recommandée est arrivée.		A registered letter has come.
+la boîte aux lettres	La clé est dans la boîte aux lettres.		The key is in the mailbox.
+le facteur de la poste	Le chien aboie après le facteur de la poste.		The dog barks at the mail carrier.
+la sortie de secours	Ne bloquez pas la sortie de secours.		Don't block the emergency exit.
+l'extincteur	Sais-tu utiliser un extincteur ?		Can you use a fire extinguisher?
+le camion de pompiers	Le camion de pompiers est rouge.		The fire truck is red.
+l'explosion	J'ai entendu l'explosion.		I heard the explosion.
+la fumée	La fumée me pique les yeux.		The smoke hurts my eyes.
+la flamme	Je regarde la flamme de la bougie.		I watch the flame of the candle.
+le poison	Le poison du serpent est dangereux.		Snake poison is dangerous.
+l'enlèvement	Ce livre raconte un enlèvement.		This book is about a kidnapping.
+l'otage	Ils ont sauvé l'otage.		They saved the hostage.
+les menottes	Les menottes sont trop serrées.		The handcuffs are too tight.
+l'empreinte digitale	J'ouvre mon téléphone avec mon empreinte digitale.		I open my phone with my fingerprint.
+la caméra de surveillance	Il y a une caméra de surveillance ici.		There is a security camera here.
+le secouriste	Il est secouriste.		He is a rescue worker.
+les premiers secours	Les premiers secours sauvent des vies.		First aid saves lives.
+la pommade	Utilisez cette pommade deux fois par jour.		Use this ointment twice a day.
+l'antibiotique	Un antibiotique n'aide pas contre le rhume.		An antibiotic doesn't help with a cold.
+l'antidouleur	J'ai pris un antidouleur.		I took a painkiller.
+la vitamine	Je prends une vitamine tous les jours.		I take a vitamin every day.
+la protéine	Tu dois manger plus de protéine.		You should eat more protein.
+l'éruption cutanée	L'éruption cutanée gratte.		The rash itches.
+la brûlure	L'eau froide est bonne pour une brûlure.		Cold water is good for a burn.
+la cicatrice	On voit à peine la cicatrice.		You can hardly see the scar.
+l'insomnie	Le café est mauvais pour l'insomnie.		Coffee is bad for insomnia.
+la dépression	Elle a surmonté sa dépression.		She overcame her depression.
+l'addiction	J'ai peut-être une addiction au sucre.		Maybe I have a sugar addiction.
+l'anesthésie	L'anesthésie agit encore.		The anesthesia is still working.
+la seringue	J'ai peur de la seringue.		I'm afraid of the syringe.
+le pédiatre	Le pédiatre est gentil.		The pediatrician is kind.
+l'entrée	L'entrée était délicieuse.		The appetizer was delicious.
+le plat principal	Je n'ai pas encore choisi le plat principal.		I haven't chosen a main course yet.
+la spécialité	Quelle est votre spécialité ?		What is your specialty?
+le buffet	Il y a beaucoup de desserts au buffet.		There are many desserts at the buffet.
+l'habitué	Un habitué a le café gratuit.		A regular customer gets free coffee.
+la paille	Sans paille, s'il vous plaît.		Without a straw, please.
+le cure-dent	Le cure-dent s'est cassé.		The toothpick broke.
+l'ouvre-bouteille	Je l'ai ouvert sans ouvre-bouteille.		I opened it without a bottle opener.
+la boîte de conserve	Le dîner, c'est une boîte de conserve.		Dinner is canned food.
+les restes	Les restes sont dans le frigo.		The leftovers are in the fridge.
+l'appétit	Une promenade donne de l'appétit.		A walk gives you an appetite.
+la bouchée	Il l'a mangé en une bouchée.		He ate it in one bite.
+le fil électrique	Le fil électrique est cassé.		The electric wire is broken.
+la prise de courant	La prise de courant ne marche pas.		The power outlet doesn't work.
+la pile	La pile est vide.		The battery is dead.
+la réparation	La réparation n'était pas chère.		The repair work was not expensive.
+la pièce de rechange	Cette pièce de rechange n'existe plus.		This spare part is no longer made.
+le mode d'emploi	Le mode d'emploi est trop long.		The instruction manual is too long.
+la scie	Cette scie ne coupe pas bien.		This handsaw doesn't cut well.
+la hache	Il a abattu l'arbre avec une hache.		He cut down the tree with an axe.
+la pelle	Il faut une pelle pour la neige.		We need a shovel for the snow.
+la peinture murale	J'ai acheté de la peinture murale blanche.		I bought white house paint.
+la fissure	La fissure grandit.		The crack is getting bigger.
+la rouille	Enlève la rouille.		Remove the rust.
+la moisissure	Il y a de la moisissure dans la salle de bains.		There is mold in the bathroom.
+extraverti	Il est plus extraverti que moi.		He is more outgoing than me.
+introverti	Ce n'est pas mal d'être introverti.		It's not bad to be introverted.
+cultivé	Il a l'air cultivé.		He seems well-educated.
+compétent	C'est un médecin compétent.		He is a competent doctor.
+musclé	Il est très musclé.		He is very muscular.
+blême	Il était malade et blême.		He was sick and pale.
+élégant	Il est élégant quand il danse.		His dance is elegant.
+gaucher	Mon père est aussi gaucher.		My father is left-handed too.
+célibataire	Je suis célibataire et heureux.		I'm single and happy.
+aisé	Un homme aisé a aussi des soucis.		A wealthy man has worries too.
+le sans-abri	Le sans-abri a faim.		The homeless person is hungry.
+l'expert	Son père est expert en vin.		Her father is a wine expert.
+le débutant	Ce livre est bien pour un débutant.		This book is good for a beginner.
+optimiste	Je suis optimiste pour l'avenir.		I'm optimistic about the future.
+pessimiste	L'expert est pessimiste.		The expert is pessimistic.
+parfait	Personne n'est parfait.		Nobody is perfect.
+terrible	Ce jour était terrible.		It was a terrible day.
+étonnant	Son récit est étonnant.		His story is amazing.
+ridicule	Ça a l'air ridicule.		It sounds ridiculous.
+mystérieux	C'est un homme mystérieux.		He is a mysterious man.
+typique	C'est typique de lui.		That's typical of him.
+unique	Sa voix est unique.		His voice is unique.
+ordinaire	C'est un homme ordinaire.		He is an ordinary man.
+urgent	Il y a un appel urgent.		There was an urgent call.
+chaotique	Le débat était chaotique.		The meeting was chaotic.
+la place libre	Il y a une place libre ici.		There is a vacant seat here.
+essentiel	Mon téléphone m'est essentiel.		My phone is essential to me.
+éternel	L'amour est éternel.		Love is eternal.
+officieux	Le résultat est encore officieux.		The result is still unofficial.
+le professeur particulier	Je cherche un professeur particulier.		I'm looking for a tutor.
+l'école de langues	L'école de langues est à côté de la gare.		The language school is by the station.
+le verbe	Où est le verbe ?		Where is the verb?
+le nom commun	Écrivez un nom commun.		Write one noun.
+l'adjectif	Ajoutez un adjectif.		Add an adjective.
+le vocabulaire	Elle a un vocabulaire riche.		She has a rich vocabulary.
+l'accent	J'aime son accent.		I like her accent.
+la faute de frappe	Il y a une faute de frappe.		There is a typo.
+l'encyclopédie	Cette encyclopédie a vingt volumes.		This encyclopedia has twenty volumes.
+la dictée	Je déteste la dictée.		I hate dictation.
+le sondage	Les résultats du sondage sont là.		The results of the survey are out.
+le brevet	Ce travail demande un brevet.		This job needs a professional license.
+hésiter	Pourquoi a-t-il commencé à hésiter ?		Why did he start to hesitate?
+décliner	Tu peux décliner poliment.		You can politely decline.
+abandonner	Je ne veux pas abandonner.		I don't want to give up.
+résister	Ils ont essayé de résister.		They tried to resist.
+obéir	Tu dois obéir aux règles.		You must obey the rules.
+la tentation	J'ai cédé à la tentation.		I gave in to temptation.
+la volonté	Il suffit d'avoir de la volonté.		All you need is willpower.
+l'ambition	L'ambition l'a détruit.		Ambition destroyed him.
+la résolution	Ma résolution est ferme.		My resolve is firm.
+prendre un risque	Je ne veux pas prendre un risque.		I don't want to take a risk.
+le yoga	Le yoga est bon pour le dos.		Yoga is good for your back.
+la méditation	J'ai fait dix minutes de méditation.		I did ten minutes of meditation.
+le footing	Je suis fatigué après le footing.		I'm tired after jogging.
+le massage	Le massage était super.		The massage was great.
+la respiration	Sa respiration est lente.		His breathing is slow.
+le pouls	Le pouls est rapide.		The pulse is fast.
+les calories	Je ne compte pas les calories.		I don't count calories.
+la posture	Change de posture.		Change your posture.
+la sueur	Ça sent la sueur.		It smells of sweat.
+ronfler	Sur le côté, tu ne vas pas ronfler.		You won't snore on your side.
+bâiller	Je n'arrête pas de bâiller.		I can't help it, I have to yawn.
+la sieste	Une sieste de 30 minutes suffit.		A nap of 30 minutes is enough.
+l'amitié	Notre amitié est ancienne.		Our friendship is old.
+le camarade de classe	C'est un ancien camarade de classe.		He is an old classmate.
+le colocataire	Je cherche un nouveau colocataire.		I'm looking for a new roommate.
+la rupture	Après la rupture, il a déménagé.		After the breakup he moved.
+la fête de bienvenue	La fête de bienvenue était sympa.		The welcome party was fun.
+l'hôte	L'hôte a préparé le repas.		The host prepared the food.
+la réunion entre amis	Je ne peux pas aller à la réunion entre amis.		I can't go to the get-together.
+le rendez-vous arrangé	Comment était le rendez-vous arrangé ?		How was the blind date?
+l'ordre public	Il faut de l'ordre public.		We need public order.
+la ville voisine	J'ai marché jusqu'à la ville voisine.		I walked to the neighboring town.
+le travail d'équipe	C'était un beau travail d'équipe !		That was great teamwork!
+le caillou	L'enfant a ramassé un caillou.		The child picked up a pebble.
+la brique	Une brique est tombée !		A brick fell!
+le ciment	Il faut un sac de ciment.		We need a bag of cement.
+le caoutchouc	Ça sent le caoutchouc.		It smells of rubber.
+le diamant	Le diamant brille.		The diamond sparkles.
+le bijou	Le voleur a volé un bijou.		The thief stole a jewel.
+le glaçon	Le glaçon a fondu.		The ice cube melted.
+la goutte d'eau	Il y a une goutte d'eau sur la fenêtre.		There is a drop of water on the window.
+la mousse	Le savon fait de la mousse.		The soap makes foam.
+le produit chimique	On a trouvé un produit chimique dans l'eau.		They found a chemical in the water.
+la poudre	Il y a de la poudre blanche.		There is some white powder.
+l'étiquette	L'étiquette s'est décollée.		The label came off.
+le quai	J'attends sur le quai.		I'm waiting on the train platform.
+le train express	J'ai raté le train express.		I missed the express train.
+le wagon	Notre wagon est le numéro cinq.		Our train car is number five.
+le chemin de fer	Papi travaillait au chemin de fer.		Grandpa worked for the railway.
+le contrôleur	Je vais demander au contrôleur.		I'll ask the train conductor.
+la correspondance	La correspondance est facile.		The transfer is easy.
+le casque	Le casque a protégé ma tête.		The helmet protected my head.
+l'hélicoptère	J'entends un hélicoptère.		I hear a helicopter.
+la dépanneuse	La dépanneuse a pris ma voiture.		The tow truck took my car.
+le raccourci	Prenons le raccourci.		Let's take the shortcut.
+la limitation de vitesse	Respectez la limitation de vitesse.		Respect the speed limit.
+le panneau	Que veut dire ce panneau ?		What does this road sign mean?
+l'étiquette de prix	Enlevez l'étiquette de prix, s'il vous plaît.		Please take off the price tag.
+le chariot	Le chariot est plein.		The shopping cart is full.
+le bon d'achat	Ce bon d'achat est valable un an.		This gift card is good for a year.
+d'occasion	Ce livre est d'occasion.		This book is second-hand.
+de mauvaise qualité	Je n'achète rien de mauvaise qualité.		I don't buy shoddy things.
+la commande	Vérifiez ma commande, s'il vous plaît.		Please check my purchase order.
+le paiement échelonné	Le paiement échelonné coûte plus cher.		Installment payment costs more.
+épuisé	Le modèle rouge est déjà épuisé.		The red one is already sold out.
+le bon de réduction	Le bon de réduction finit aujourd'hui.		The coupon ends today.
+l'ouverture	L'ouverture est la semaine prochaine.		The store opening is next week.
+la promotion spéciale	Le lait est en promotion spéciale.		Milk is on special offer.
+l'écosystème	Il faut protéger l'écosystème.		We must protect the ecosystem.
+l'extinction	Il faut empêcher l'extinction.		We must stop the extinction.
+le gaz à effet de serre	Les vaches produisent du gaz à effet de serre.		Cows produce greenhouse gas.
+l'énergie solaire	L'énergie solaire est propre.		Solar energy is clean.
+l'énergie nucléaire	Ils sont contre l'énergie nucléaire.		They are against nuclear power.
+le pôle Nord	Il n'y a pas de manchots au pôle Nord.		There are no penguins at the North Pole.
+le glacier	Nous avons marché sur le glacier.		We walked on the glacier.
+l'équateur	Le bateau a passé l'équateur.		The ship crossed the equator.
+l'atmosphère	L'atmosphère nous protège.		The atmosphere protects us.
+la décharge	La décharge sent mauvais.		The garbage dump smells bad.
+la diffusion en direct	Il s'est trompé pendant la diffusion en direct.		He made a mistake during the live broadcast.
+la conférence de presse	Le président a tenu une conférence de presse.		The president held a press conference.
+le rédacteur	Il est rédacteur dans un magazine.		He is a magazine editor.
+le lecteur	L'écrivain pense au lecteur.		The writer thinks of the reader.
+l'affiche	Cette affiche est ancienne.		This poster is old.
+la brochure	Il y a un plan dans la brochure.		There is a map in the brochure.
+le slogan	Il nous faut un nouveau slogan.		We need a new slogan.
+la censure	Ils sont contre la censure.		They are against censorship.
+la célébrité	Elle est une célébrité maintenant.		She is a celebrity now.
+le scandale	Le ministre est parti à cause du scandale.		The minister resigned over the scandal.
+le commentaire	Ce commentaire est impoli.		This online comment is rude.
+le feu d'artifice	Le feu d'artifice était beau.		The fireworks were beautiful.
+le carton d'invitation	J'écris un carton d'invitation.		I'm writing an invitation.
+le défilé	Les enfants adorent le défilé.		Children love the parade.
+le déguisement	J'ai fait le déguisement moi-même.		I made the costume myself.
+le masque	Enlevez le masque.		Take off the mask.
+le ruban	Coupez le ruban.		Cut the ribbon.
+le carnaval	Nous avons dansé au carnaval.		We danced at the carnival.
+le magicien	Je veux être magicien.		I want to be a magician.
+le tour de magie	Ce tour de magie est difficile.		That magic trick is hard.
+la marionnette	Cette marionnette est en bois.		This puppet is made of wood.
+le dragon	Je n'ai pas peur du dragon.		I'm not afraid of the dragon.
+la fée	La fée a des ailes.		The fairy has wings.
+la sorcière	La sorcière a un chat noir.		The witch has a black cat.
+le géant	Le géant dort.		The giant is sleeping.
+le nain	Le nain a trouvé de l'or.		The dwarf found gold.
+le monstre	Ce monstre est gentil.		That monster is kind.
+le vampire	Le vampire sort la nuit.		The vampire comes out at night.
+la sirène	La sirène vit dans la mer.		The mermaid lives in the sea.
+le bouclier	Ce bouclier est lourd.		This shield is heavy.
+le trône	Le trône est vide.		The throne is empty.
+l'angle	Mesurez l'angle.		Measure the angle.
+la courbe	Cette courbe est belle.		This curve is beautiful.
+la ligne droite	Ce n'est pas une ligne droite.		This is not a straight line.
+le cube	La glace a la forme d'un cube.		The ice is in the shape of a cube.
+la fraction	Cette fraction est difficile.		This fraction is difficult.
+l'équation	L'équation est fausse.		The equation is wrong.
+la largeur	Connaissez-vous la largeur ?		Do you know the width?
+la profondeur	Mesurons la profondeur.		Let's measure the depth.
+la hauteur	J'ai changé la hauteur de l'étagère.		I changed the height of the shelf.
+le diamètre	Mesurez le diamètre du cercle.		Measure the diameter of the circle.
+le volume	La glace a un plus grand volume que l'eau.		Ice has a larger volume than water.
+la somme	Vérifiez la somme.		Check the sum total.
+le perroquet	Notre perroquet est vert.		Our parrot is green.
+le cygne	Le cygne a un long cou.		The swan has a long neck.
+le corbeau	Le corbeau est sur le toit.		The crow is on the roof.
+le moineau	Le moineau est très petit.		The sparrow is very small.
+l'autruche	L'autruche court vite.		The ostrich runs fast.
+le hamster	Le hamster s'est échappé !		The hamster escaped!
+le hérisson	Le hérisson dort en hiver.		The hedgehog sleeps in winter.
+l'hippopotame	L'hippopotame est dangereux.		The hippo is dangerous.
+le rhinocéros	Le rhinocéros est menacé.		The rhino is endangered.
+le kangourou	Le kangourou vit en Australie.		The kangaroo lives in Australia.
+le gorille	Le gorille mange une banane.		The gorilla is eating a banana.
+le léopard	Le léopard chasse la nuit.		The leopard hunts at night.
+le biberon	Lave le biberon, s'il te plaît.		Please wash the baby bottle.
+le berceau	J'ai monté le berceau.		I put the crib together.
+la berceuse	Connais-tu cette berceuse ?		Do you know this lullaby?
+le toboggan	Allons sur le toboggan !		Let's go on the playground slide!
+l'adoption	Ils pensent à l'adoption.		They are thinking about adoption.
+la grossesse	Pas d'alcool pendant la grossesse.		Don't drink alcohol during pregnancy.
+la sage-femme	Ma sœur est sage-femme.		My sister is a midwife.
+la garde d'enfants	Mamie s'occupe de la garde d'enfants.		Grandma does the childcare.
+le tout-petit	Un tout-petit a besoin de beaucoup dormir.		A toddler needs a lot of sleep.
+l'agrafeuse	L'agrafeuse est cassée.		The stapler is broken.
+le trombone	Le trombone est tombé par terre.		The paper clip fell on the floor.
+le vidéoprojecteur	Le vidéoprojecteur ne marche pas.		The projector doesn't work.
+les heures supplémentaires	Je déteste les heures supplémentaires.		I hate overtime.
+le travail posté	Les infirmières font du travail posté.		Nurses do shift work.
+la démission	J'écris ma lettre de démission.		I'm writing my resignation letter.
+la pension de retraite	La pension de retraite est trop petite.		The pension is too small.
+le tableau blanc	Effacez le tableau blanc, s'il vous plaît.		Please clean the whiteboard.
+le tableau d'affichage	Il y a des nouvelles sur le tableau d'affichage.		There is news on the bulletin board.
+le micro	Parlez dans le micro.		Speak into the microphone.
+le câble	Ne touchez pas le câble.		Don't touch the cable.
+la prise	Cette pièce n'a qu'une prise.		This room has only one power socket.
+la tablette	Je dois charger la tablette.		I have to charge the tablet computer.
+le drone	J'ai pris des photos avec un drone.		I took photos with a drone.
+le moteur de recherche	Je l'ai trouvé avec un moteur de recherche.		I found it with a search engine.
+l'émoji	Que veut dire cet émoji ?		What does this emoji mean?
+l'aspirateur robot	Le chat a peur de l'aspirateur robot.		The cat is afraid of the robot vacuum.
+la réalité virtuelle	La réalité virtuelle semble vraie.		Virtual reality feels real.
+le marin	Papi était marin.		Grandpa was a sailor.
+la voile	Le vent a déchiré la voile.		The wind tore the sail.
+le sous-marin	J'aimerais monter dans un sous-marin.		I'd like to go in a submarine.
+le maître-nageur	Il n'y a pas de maître-nageur aujourd'hui.		There is no lifeguard today.
+le canot de sauvetage	Le canot de sauvetage est à l'arrière du bateau.		The lifeboat is at the back of the ship.
+le corail	Ne touchez pas le corail.		Don't touch the coral.
+la marée	Attention à la marée.		Watch out for the tide.
+la mouette	J'entends une mouette.		I hear a seagull.
+le canoë	Le canoë s'est retourné.		The canoe turned over.
+le château de sable	Une vague a détruit le château de sable.		A wave destroyed the sandcastle.
+la navigation	La navigation dure dix jours.		The voyage by sea takes ten days.
+le beignet	Ce beignet est trop sucré.		This doughnut is too sweet.
+le croissant	Le croissant est encore chaud.		The croissant is still warm.
+la crème chantilly	J'adore la crème chantilly.		I love whipped cream.
+la citronnade	J'ai fait la citronnade moi-même.		I made the lemonade myself.
+la tisane	La tisane est bonne pour la santé.		Herbal tea is good for you.
+le milk-shake	Le milk-shake est très épais.		The milkshake is very thick.
+la crêpe	La crêpe est brûlée.		The pancake is burnt.
+le mixeur	Le mixeur est trop bruyant.		The blender is too loud.
+le grille-pain	Il nous faut un nouveau grille-pain.		We need a new toaster.
+le tablier	Le tablier est sale.		The apron is dirty.
+la nappe	Il y a une tache sur la nappe.		There is a stain on the tablecloth.
+croustillant	Je l'aime bien croustillant.		I like it crispy.
+gras	Ce fromage est gras.		This cheese is greasy.
+pourri	Ça sent le pourri.		It smells rotten.
+juteux	Le steak est juteux.		The steak is juicy.
+coriace	Le vieux pain est coriace.		Old bread is tough to chew.
+crémeux	Le yaourt est crémeux.		The yogurt is creamy.
+la saveur	Quelle saveur aimez-vous ?		Which flavor do you like?
+brûlé	Ça sent le brûlé.		It smells burnt.
+féliciter	Il faut le féliciter.		We have to congratulate him.
+consoler	Comment la consoler ?		How can I comfort her?
+faire des compliments	Le chef n'aime pas faire des compliments.		My boss doesn't like to praise people.
+ignorer	On ne peut pas ignorer ce problème.		We can't ignore this problem.
+interrompre	Il ne faut pas interrompre.		Please don't interrupt.
+taquiner	Il ne faut pas taquiner ses amis.		You shouldn't tease your friends.
+menacer	Il ne faut menacer personne.		You must not threaten anyone.
+trahir	Il ne va jamais nous trahir.		He would never betray us.
+tromper	Il est facile de le tromper.		It's easy to deceive him.
+absorber	Les plantes doivent absorber de l'eau.		Plants need to absorb water.
+collectionner	Je veux collectionner des pièces.		I want to collect coins.
+s'effondrer	Le pont va s'effondrer.		I think the bridge will collapse.
+combiner	Je veux combiner travail et voyage.		I want to combine work and travel.
+exploser	La batterie peut exploser.		The battery can explode.
+flotter	Ce bateau peut-il flotter ?		Can this boat float?
+couler	Laissez couler l'eau.		Let the water flow.
+rétrécir	Les vêtements peuvent rétrécir à l'eau chaude.		Clothes can shrink in hot water.
+étaler	Je vais étaler la couverture sur l'herbe.		I'll spread out the blanket on the grass.
+fuir	Le robinet risque de fuir.		The tap might leak.
+le parc d'attractions	Le parc d'attractions est plein de monde.		The amusement park is crowded.
+les montagnes russes	Refaisons les montagnes russes !		Let's ride the roller coaster again!
+la grande roue	La grande roue tourne lentement.		The Ferris wheel turns slowly.
+l'aquarium	L'aquarium ferme à six heures.		The aquarium closes at six.
+le distributeur de boissons	Le distributeur de boissons est en panne.		The vending machine is broken.
+le marché aux puces	Le marché aux puces est le dimanche.		The flea market is on Sunday.
+le point de vue panoramique	On voit la mer du point de vue panoramique.		You can see the sea from the lookout point.
+les jumelles	Prête-moi les jumelles, s'il te plaît.		Lend me the binoculars, please.
+la crème solaire	J'ai oublié la crème solaire.		I forgot the sunscreen.
+les lunettes de soleil	J'ai perdu mes lunettes de soleil.		I lost my sunglasses.
+le parasol	Le vent a emporté le parasol.		The wind blew away the beach umbrella.
+la source chaude	La source chaude d'ici est célèbre.		The hot spring here is famous.
+le hamac	Le hamac est entre deux arbres.		The hammock is between two trees.
+la cabine d'essayage	La cabine d'essayage est libre.		The fitting room is free.
+le psychologue	Le psychologue a écrit un livre.		The psychologist wrote a book.
+le philosophe	C'était un philosophe célèbre.		He was a famous philosopher.
+l'historien	Mon oncle est historien.		My uncle is a historian.
+le diplomate	Mon mari est diplomate.		My husband is a diplomat.
+l'agent de sécurité	Appelez l'agent de sécurité.		Call the security guard.
+le garde du corps	Le garde du corps est très grand.		The bodyguard is very tall.
+le serrurier	Le serrurier a ouvert la porte.		The locksmith opened the door.
+l'opticien	L'opticien a vérifié mes yeux.		The optician checked my eyes.
+le traducteur	Il travaille à la maison comme traducteur.		He works from home as a translator.
+le présentateur	Le présentateur est très drôle.		The TV host is very funny.
+l'humoriste	Mon frère est humoriste.		My brother is a comedian.
+l'inventeur	Qui est l'inventeur du téléphone ?		Who is the inventor of the telephone?
+l'investisseur	Un investisseur doit connaître les risques.		An investor must know the risks.
+flou	Sans lunettes, tout est flou.		Without glasses, everything is blurry.
+invisible	J'aimerais être invisible.		I'd like to be invisible.
+identique	Mon sac est identique à celui-là.		My bag is identical to that one.
+imperméable	Mon sac est imperméable.		My bag is waterproof.
+raide	Ce coteau est trop raide.		This hill is too steep.
+creux	Le mur est creux.		The wall is hollow.
+rouillé	Attention, ce clou est rouillé.		Careful, that nail is rusty.
+poussiéreux	Le grenier est vieux et poussiéreux.		The attic is old and dusty.
+boueux	Mon pantalon est boueux.		My pants are muddy.
+élastique	Ce pantalon est élastique.		These pants are elastic.
+portatif	Le chargeur est-il portatif ?		Is the charger portable?
+l'engrais	N'utilisez pas trop d'engrais.		Don't use too much fertilizer.
+la grange	La grange a brûlé.		The barn burned down.
+la serre	Il fait chaud dans la serre.		It's warm in the greenhouse.
+le vignoble	Ce vignoble est à ma famille.		This vineyard belongs to my family.
+le verger	Papi est dans le verger.		Grandpa is in the orchard.
+le pesticide	Ce pesticide est dangereux pour les abeilles.		This pesticide is dangerous for bees.
+le bétail	Le bétail est dans le champ.		The livestock is in the field.
+la ruche	Il y a une ruche dans l'arbre.		There is a beehive in the tree.
+le moulin à vent	Le moulin à vent tourne.		The windmill is turning.
+la route de campagne	La route de campagne est sombre la nuit.		The country road is dark at night.
+l'épouvantail	L'épouvantail porte un chapeau.		The scarecrow is wearing a hat.
+la comète	La comète a une longue queue.		The comet has a long tail.
+l'étoile filante	Je n'ai jamais vu d'étoile filante.		I have never seen a shooting star.
+le trou noir	Le trou noir est mystérieux.		The black hole is mysterious.
+la station spatiale	La station spatiale tourne autour de la Terre.		The space station goes around the Earth.
+le laboratoire	Elle travaille dans un laboratoire.		She works in a laboratory.
+l'aimant	Cet aimant est très fort.		This magnet is very strong.
+la bactérie	Cette bactérie n'est pas dangereuse.		These bacteria are not dangerous.
+la formule	Cette formule est simple.		This formula is simple.
+l'hydrogène	Cette voiture roule à l'hydrogène.		This car runs on hydrogen.
+le dioxyde de carbone	Nous rejetons du dioxyde de carbone.		We breathe out carbon dioxide.
+le rond-point	Il y a des fleurs sur le rond-point.		There are flowers on the roundabout.
+le lampadaire	Il y a un lampadaire devant la maison.		There is a streetlight in front of the house.
+le commissariat	Le commissariat est à côté de la gare.		The police station is next to the train station.
+la caserne de pompiers	La caserne de pompiers est juste là.		The fire station is right there.
+le cimetière	Il y a un cimetière derrière l'église.		There is a cemetery behind the church.
+le graffiti	Ce graffiti est de l'art.		This graffiti is art.
+le chantier	N'entrez pas sur le chantier.		Don't enter the construction site.
+siffler	Je veux apprendre à siffler.		I want to learn to whistle.
+applaudir	Tout le monde commence à applaudir.		Everyone starts to clap.
+enlacer	Je peux enlacer le bébé ?		Can I hug the baby?
+prier	On ne peut que prier.		We can only pray.
+marcher sur la pointe des pieds	Elle sait marcher sur la pointe des pieds.		She can tiptoe.
+imiter	Peux-tu imiter cette voix ?		Can you imitate that voice?
+secourir	Ils ont pu secourir tout le monde.		They were able to rescue everyone.
+ambitieux	Le plan est ambitieux.		The plan is ambitious.
+maladroit	Le serveur est maladroit.		The waiter is clumsy.
+sociable	Il n'est pas très sociable.		He's not very sociable.
+rusé	C'est un plan rusé.		It's a cunning plan.
+naïf	Ne sois pas si naïf !		Don't be so naive!
+sensible	L'enfant est sensible au bruit.		The child is sensitive to noise.
+superstitieux	Je ne suis pas superstitieux.		I'm not superstitious.
+prudent	Soyez prudent en montagne.		Be cautious in the mountains.
+en partie	C'est en partie ma faute.		It's partly my fault.
+personnellement	Je le connais personnellement.		I know him personally.
+temporairement	Je vis temporairement chez mon frère.		I'm temporarily living with my brother.
+en secret	Ils se sont mariés en secret.		They secretly got married.
+littéralement	Qu'est-ce que ça veut dire littéralement ?		What does this literally mean?
+à l'avance	J'ai acheté les billets à l'avance.		I bought the tickets beforehand.
+pendant ce temps	Pendant ce temps, asseyez-vous ici.		Meanwhile, sit here.
+d'une manière ou d'une autre	Je dois rentrer d'une manière ou d'une autre.		I have to get home somehow.
+la tache de rousseur	C'est une tache de rousseur, pas un grain de beauté.		It's a freckle, not a mole.
+le cil	Tu as un cil sur la joue.		There's an eyelash on your cheek.
+la colonne vertébrale	Le médecin a examiné ma colonne vertébrale.		The doctor examined my spine.
+le crâne	J'ai vu un crâne au musée.		I saw a skull at the museum.
+le poing	Il a tapé du poing sur la porte.		He hit the door with his fist.
+la paume	Ma paume me démange.		My palm itches.
+l'orteil	Mon orteil sort de la chaussette.		My toe is sticking out of my sock.
+le talon	La chaussure frotte mon talon.		The shoe rubs my heel.
+le vaisseau sanguin	Ce vaisseau sanguin est très étroit.		This blood vessel is very narrow.
+la narine	Cette narine est plus grande.		This nostril is bigger.
+le hoquet	Mon hoquet ne s'arrête pas.		My hiccups won't stop.
+l'asthme	Il me faut un médicament pour l'asthme.		I need medicine for my asthma.
+la migraine	Une pièce sombre aide contre la migraine.		A dark room helps with a migraine.
+le coup de soleil	Le coup de soleil fait mal.		The sunburn hurts.
+la béquille	Donnez-moi la béquille, s'il vous plaît.		Give me the crutch, please.
+le brancard	Le patient est sur le brancard.		The patient is on the stretcher.
+le sirop	Le sirop est trop sucré.		The syrup is too sweet.
+le coupe-ongles	Le coupe-ongles est dans le tiroir.		The nail clippers are in the drawer.
+la moustiquaire	Il y a un trou dans la moustiquaire.		There is a hole in the mosquito net.
+l'alibi	Son alibi est faux.		Her alibi is false.
+la rançon	La famille a payé la rançon.		The family paid the ransom.
+la perceuse	La perceuse est très bruyante.		The drill is very loud.
+le crochet	Le crochet est tombé.		The hook came off.
+le tuyau d'arrosage	Il y a un trou dans le tuyau d'arrosage.		There is a hole in the hose.
+la cheminée	Il faut nettoyer la cheminée.		We have to clean the chimney.
+l'escalator	Prenez l'escalator.		Take the escalator.
+les mots croisés	Ces mots croisés sont difficiles.		This crossword is difficult.
+la planche à roulettes	Je veux une nouvelle planche à roulettes.		I want a new skateboard.
+la bille	La bille bleue est à moi.		The blue marble is mine.
+la répétition	La dernière répétition s'est bien passée.		The last rehearsal went well.
+la prairie	La prairie est pleine de fleurs.		The meadow is full of flowers.
+le marais	Ne traversez pas le marais.		Don't cross the swamp.
+le canyon	Une rivière traverse le canyon.		A river runs through the canyon.
+la lave	La lave sort du volcan.		Lava is coming out of the volcano.
+le givre	Le givre a fondu.		The frost has melted.
+l'oasis	Ce parc est une oasis dans la ville.		This park is an oasis in the city.
+l'argot	Je ne comprends pas l'argot des jeunes.		I don't understand the slang of young people.
+la citoyenneté	Elle a une double citoyenneté.		She has dual citizenship.
+le locuteur natif	Je veux parler comme un locuteur natif.		I want to talk like a native speaker.
+le sculpteur	Connaissez-vous ce sculpteur ?		Do you know this sculptor?
+le mineur	Le métier de mineur est dangereux.		The job of a miner is dangerous.
+le berger	Le berger compte les moutons.		The shepherd is counting the sheep.
+la religieuse	Ma tante est religieuse.		My aunt is a nun.

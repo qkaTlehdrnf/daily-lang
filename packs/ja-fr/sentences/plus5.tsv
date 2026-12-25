@@ -1,0 +1,550 @@
+# B2+ ⑤ · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+les États-Unis	Je pars étudier aux États-Unis.		アメリカに留学します。
+le Canada	Ma tante vit au Canada.		おばがカナダに住んでいます。
+le Mexique	On a vu des pyramides au Mexique.		メキシコでピラミッドを見ました。
+Cuba	On a dansé toute la nuit à Cuba.		キューバで一晩中踊りました。
+le Brésil	Le Brésil parle portugais.		ブラジルではポルトガル語を話します。
+l'Argentine	Le tango vient d'Argentine.		タンゴはアルゼンチンの踊りです。
+le Chili	Ce vin vient du Chili.		このワインはチリのです。
+le Pérou	La pomme de terre vient du Pérou.		じゃがいもはペルーから来ました。
+la Colombie	J'ai des amis en Colombie.		コロンビアに友達がいます。
+l'Afrique	Les lions vivent en Afrique.		ライオンはアフリカにいます。
+l'Égypte	L'Égypte est très sèche.		エジプトはとても乾いています。
+le Maroc	Un bateau va au Maroc.		船がモロッコに行きます。
+le Kenya	On a vu des girafes en visitant le Kenya.		ケニアでキリンを見ました。
+le Nigeria	Ce chanteur vient du Nigeria.		その歌手はナイジェリアの人です。
+l'Afrique du Sud	En juillet, c'est l'hiver en Afrique du Sud.		南アフリカは七月が冬です。
+l'Australie	J'ai travaillé un an en Australie.		オーストラリアで一年働きました。
+la Nouvelle-Zélande	La Nouvelle-Zélande est très loin.		ニュージーランドはとても遠いです。
+l'anglais	J'apprends l'anglais.		英語を習っています。
+le chinois	Parlez-vous chinois ?		中国語が話せますか。
+le japonais	Le japonais me plaît.		日本語が好きです。
+le coréen	Comment dit-on ça en coréen ?		これは韓国語で何と言いますか。
+le français	J'ai appris le français à l'école.		学校でフランス語を習いました。
+l'allemand	Je parle un peu allemand.		ドイツ語を少し話します。
+l'espagnol	Je veux apprendre l'espagnol.		スペイン語を習いたいです。
+l'italien	Il parle très bien italien.		彼はイタリア語が上手です。
+le russe	As-tu déjà étudié le russe ?		ロシア語を習ったことがありますか。
+l'arabe	Ma mère parle arabe.		母はアラビア語を話します。
+le portugais	J'apprends le portugais en chansons.		歌でポルトガル語を学びます。
+le latin	Les médecins apprenaient le latin.		昔の医者はラテン語を学びました。
+le christianisme	J'ai lu un livre sur le christianisme.		キリスト教の本を読みました。
+le bouddhisme	Il s'intéresse au bouddhisme.		彼は仏教に興味があります。
+l'islam	L'islam est né au VIIe siècle.		イスラム教は七世紀に生まれました。
+l'hindouisme	La vache est sacrée dans l'hindouisme.		ヒンドゥー教では牛が大切です。
+le judaïsme	Le judaïsme est une religion très ancienne.		ユダヤ教はとても古い宗教です。
+le pape	On a élu le pape.		新しいローマ教皇が決まりました。
+l'Action de grâce	L'Action de grâce tombe un jeudi.		感謝祭は木曜日です。
+Halloween	Halloween est le 31 octobre.		ハロウィンは十月三十一日です。
+le sapin de Noël	Les cadeaux sont sous le sapin de Noël.		プレゼントはクリスマスツリーの下です。
+le père Noël	Les enfants croient au père Noël.		子どもはサンタクロースを信じます。
+la Saint-Valentin	J'ai oublié la Saint-Valentin !		バレンタインデーを忘れました。
+le Nouvel An lunaire	Le Nouvel An lunaire est souvent en février.		旧正月はたいてい二月です。
+le jour férié	La banque ferme chaque jour férié.		祝日は銀行が休みです。
+Mercure	Mercure est une petite planète.		水星はとても小さいです。
+Vénus	Vénus est très chaude.		金星はとても熱いです。
+Jupiter	Jupiter a beaucoup de lunes.		木星には月が多いです。
+Saturne	J'ai vu Saturne au télescope.		望遠鏡で土星を見ました。
+la Voie lactée	Nous vivons dans la Voie lactée.		私たちは天の川の中に住んでいます。
+l'aurore boréale	On est allés voir l'aurore boréale.		オーロラを見に北へ行きました。
+l'horizon	Il y a un bateau à l'horizon.		地平線に船が見えます。
+la lumière du soleil	Il y a beaucoup de lumière du soleil dans la chambre.		部屋に日光が入ります。
+le clair de lune	Le clair de lune éclaire la mer.		月明かりが海を照らします。
+la brise	J'aime la brise de mer.		海のそよ風が好きです。
+la tempête de neige	On s'est perdus dans la tempête de neige.		吹雪で道に迷いました。
+le flocon de neige	Un flocon de neige est tombé sur mon nez.		雪の結晶が鼻に落ちました。
+la rosée	La rosée a mouillé mes chaussures.		露で靴がぬれました。
+la canicule	Buvez beaucoup pendant la canicule.		熱波の時は水を飲んでください。
+la saison des pluies	Rien ne sèche à la saison des pluies.		梅雨は洗濯物が乾きません。
+le chirurgien	Ce chirurgien est célèbre.		この外科医は有名です。
+le bibliothécaire	Demandez au bibliothécaire.		司書に聞いてください。
+le caissier	Donnez la carte au caissier.		レジ係にカードを渡します。
+le jardinier	Le jardinier vient le lundi.		庭師は月曜日に来ます。
+l'agent d'entretien	On cherche un agent d'entretien.		清掃員を探しています。
+le mannequin	Le mannequin est très grand.		モデルはとても背が高いです。
+l'athlète	C'est un grand athlète.		彼はいいスポーツ選手です。
+le musicien	Mon ami est musicien.		友達は音楽家です。
+le danseur	Un danseur s'entraîne chaque jour.		ダンサーは毎日練習します。
+le politicien	C'est un politicien honnête.		その政治家は正直です。
+l'économiste	Il est économiste dans une banque.		彼は銀行の経済学者です。
+le mathématicien	C'était un grand mathématicien.		彼は偉大な数学者でした。
+le réceptionniste	Le réceptionniste parle trois langues.		受付係は三つの言葉ができます。
+le chauffeur de taxi	J'ai montré l'adresse au chauffeur de taxi.		タクシー運転手に住所を見せました。
+l'explorateur	L'explorateur n'est jamais revenu.		探検家は戻りませんでした。
+le pirate	Le garçon est déguisé en pirate.		子どもが海賊の服を着ました。
+le meneur	Qui est le meneur ?		親分は誰ですか。
+le mendiant	Un mendiant est assis devant la gare.		物乞いが駅の前にいます。
+le noble	C'était un noble sans argent.		彼は貧しい貴族でした。
+la louche	La louche est chaude.		おたまが熱いです。
+les baguettes	Mes baguettes sont tombées.		箸が落ちました。
+la grande tasse	Ma grande tasse est cassée.		マグカップが割れました。
+la carafe	La carafe est vide.		水差しは空です。
+la balance	La balance est cassée.		はかりが壊れました。
+la passoire	Il me faut une passoire.		ざるが必要です。
+l'entonnoir	L'entonnoir est trop petit.		じょうごが小さすぎます。
+le rouleau à pâtisserie	Je ne trouve pas le rouleau à pâtisserie.		めん棒が見つかりません。
+le film alimentaire	Il n'y a plus de film alimentaire.		ラップがなくなりました。
+le papier d'aluminium	Pas de papier d'aluminium au micro-ondes !		レンジにアルミホイルはだめです。
+le sous-verre	Ce sous-verre est en bois.		このコースターは木です。
+la cuisinière	On a acheté une cuisinière.		新しいガスコンロを買いました。
+le cuiseur à riz	Je ne peux pas vivre sans cuiseur à riz.		炊飯器がないと困ります。
+le bocal	Je n'arrive pas à ouvrir le bocal.		瓶が開きません。
+la bouteille thermos	J'ai oublié ma bouteille thermos à la maison.		水筒を家に忘れました。
+les urgences	On a attendu quatre heures aux urgences.		救急外来で四時間待ちました。
+l'allergie	Mon allergie empire au printemps.		春はアレルギーがひどいです。
+l'obésité	L'obésité des enfants augmente.		子どもの肥満が増えています。
+l'intoxication alimentaire	L'intoxication alimentaire est fréquente en été.		夏は食中毒が多いです。
+la constipation	J'ai de la constipation depuis trois jours.		三日も便秘です。
+la diarrhée	En cas de diarrhée, buvez beaucoup.		下痢の時は水を飲みます。
+la pneumonie	La pneumonie peut être grave.		肺炎は危ないです。
+la démence	La démence touche la mémoire.		認知症は記憶に影響します。
+la carie	Les bonbons causent la carie.		あめは虫歯の原因です。
+le dentier	Le dentier est dans le verre.		入れ歯はコップの中です。
+l'appareil dentaire	J'ai porté un appareil dentaire deux ans.		歯の矯正は二年かかります。
+l'appareil auditif	J'entends bien avec mon appareil auditif.		補聴器でよく聞こえます。
+la lentille de contact	Cette lentille de contact me fait mal.		このコンタクトレンズは痛いです。
+le somnifère	Une tisane vaut mieux qu'un somnifère.		お茶は睡眠薬よりいいです。
+contagieux	Le rire est contagieux.		笑いはうつりやすいです。
+les soins	Il reçoit des soins à domicile.		彼は家で看護を受けています。
+l'aspect	La sécurité est un aspect important.		安全は大切な側面です。
+le contexte	Apprenez les mots en contexte.		言葉は文脈で覚えましょう。
+la finalité	La vie a une finalité.		人生には目的があります。
+l'intention	J'ignore son intention.		彼の意図が分かりません。
+le processus	J'explique le processus.		過程を説明します。
+la phase	Ce n'est qu'une phase.		これはただの段階です。
+l'obstacle	L'argent est le plus gros obstacle.		お金が一番の障害です。
+l'écart	Il faut réduire l'écart.		格差を減らすべきです。
+le fondement	Il faut un fondement solide.		しっかりした土台が必要です。
+l'ampleur	Personne ne connaît l'ampleur du problème.		問題の規模は誰も知りません。
+la nécessité	Le changement est une nécessité.		変化の必要性が分かります。
+la confusion	La réunion a fini dans la confusion.		会議は混乱の中で終わりました。
+la calamité	On a évité une calamité.		災いを避けました。
+le sacrifice	Le succès demande un sacrifice.		成功には犠牲が必要です。
+la dignité	Elle est partie avec dignité.		彼女は尊厳を持って去りました。
+le patrimoine	Protégeons notre patrimoine.		遺産を守りましょう。
+l'attitude	Une attitude positive aide.		前向きな態度は役に立ちます。
+les bonnes manières	On apprend aux enfants les bonnes manières.		子どもに礼儀を教えます。
+la première impression	Ma première impression était fausse.		私の第一印象は間違いでした。
+la réconciliation	C'est l'heure de la réconciliation.		そろそろ仲直りしましょう。
+la loyauté	La loyauté ne s'achète pas.		忠誠はお金で買えません。
+la trahison	Elle n'a pas pardonné la trahison.		彼女は裏切りを許しませんでした。
+le commérage	Ce n'est qu'un commérage.		それはただの噂話です。
+la vie privée	Il ne parle pas de sa vie privée.		彼は私生活を話しません。
+l'amour impossible	Un amour impossible fait mal.		片思いはつらいです。
+le sentiment d'appartenance	L'équipe crée un sentiment d'appartenance.		チームに一体感があります。
+la réputation	Les mensonges ont ruiné sa réputation.		うそで評判が落ちました。
+l'ennemi juré	Le héros bat son ennemi juré.		英雄が天敵に勝ちます。
+la compassion	Je n'ai pas besoin de compassion.		思いやりは要りません。
+l'indifférence	Son indifférence m'a surpris.		彼の無関心に驚きました。
+l'hospitalité	Ce village est connu pour son hospitalité.		この村はおもてなしで有名です。
+un jeu d'enfant	Pour moi, c'est un jeu d'enfant.		そんなの朝飯前です。
+tuer le temps	Il me faut quelque chose pour tuer le temps.		暇をつぶす本が欲しいです。
+en un clin d'œil	L'année a passé en un clin d'œil.		一年があっという間に過ぎました。
+d'une pierre deux coups	Le vélo, c'est d'une pierre deux coups.		自転車なら一石二鳥です。
+la partie émergée de l'iceberg	On ne voit que la partie émergée de l'iceberg.		見えるのは氷山の一角だけです。
+vendre la mèche	Il est facile de vendre la mèche.		秘密を漏らすのは簡単です。
+aux anges	Je suis aux anges !		私は有頂天です！
+l'impasse	Les discussions sont dans l'impasse.		話し合いは行き止まりです。
+la dernière minute	Tout a changé à la dernière minute.		土壇場で予定が変わりました。
+l'occasion en or	J'ai raté une occasion en or.		絶好の機会を逃しました。
+le bouc émissaire	Je ne suis pas ton bouc émissaire.		私は身代わりではありません。
+le cercle vicieux	Il faut briser le cercle vicieux.		悪循環を断ちましょう。
+le pieux mensonge	Tout le monde dit parfois un pieux mensonge.		誰でも時々罪のないうそをつきます。
+le mouchoir	Il a séché ses larmes avec un mouchoir.		ハンカチで涙をふきました。
+le porte-monnaie	Mon porte-monnaie est vide.		小銭入れが空です。
+le porte-clés	Mon porte-clés est un petit ours.		このキーホルダーはクマの形です。
+le briquet	Ce briquet ne marche pas.		ライターがつきません。
+l'allumette	Il me reste une allumette.		マッチが一本残っています。
+le cendrier	Un cendrier, s'il vous plaît.		灰皿をください。
+la cigarette	Vous avez une cigarette ?		たばこがありますか。
+la loupe	On a regardé la fourmi à la loupe.		虫眼鏡でアリを見ました。
+la montre	Papa m'a donné sa montre.		父が腕時計をくれました。
+le bracelet	Mon bracelet s'est cassé.		ブレスレットが切れました。
+la broche	Elle porte une broche sur son manteau.		ブローチをコートにつけました。
+l'épingle à nourrice	J'ai mis une épingle à nourrice.		安全ピンで留めました。
+la canne	Il a oublié sa canne.		彼は杖を忘れました。
+le masque de nuit	On m'a donné un masque de nuit.		飛行機でアイマスクをもらいました。
+les bouchons d'oreilles	Je ne dors pas sans bouchons d'oreilles.		耳栓がないと眠れません。
+le mégaphone	Le mégaphone est trop fort.		拡声器がうるさいです。
+la bombe aérosol	La bombe aérosol est vide.		スプレーが空です。
+la rallonge	La rallonge est trop courte.		延長コードが短すぎます。
+le thermostat	Le thermostat est cassé.		温度調節器が壊れました。
+le détecteur de fumée	Chaque pièce a un détecteur de fumée.		各部屋に火災報知器があります。
+le crayon de couleur	Le crayon de couleur est cassé.		色鉛筆が折れました。
+le taille-crayon	Je ne trouve pas mon taille-crayon.		鉛筆削りが見つかりません。
+le surligneur	Mon surligneur jaune est sec.		黄色の蛍光ペンが出ません。
+la trousse	J'ai laissé ma trousse à la maison.		筆箱を家に忘れました。
+la craie	Tu as de la craie sur les mains.		手にチョークがついています。
+le tableau noir	Je ne vois pas le tableau noir.		黒板がよく見えません。
+le carnet	Il me faut un nouveau carnet.		新しい手帳が欲しいです。
+le journal intime	Ne lis pas mon journal intime !		私の日記を読まないで。
+le pense-bête	Écris le numéro sur un pense-bête.		付箋に番号を書いてください。
+la présence en cours	On vérifie la présence en cours.		先生が出席を取ります。
+le bulletin scolaire	Mon bulletin scolaire n'est pas bon.		成績表がよくありません。
+le renvoi définitif	Le renvoi définitif est rare.		退学は珍しいです。
+la sortie scolaire	La sortie scolaire était géniale.		見学は楽しかったです。
+le club scolaire	Le club scolaire se réunit le jeudi.		クラブ活動は木曜日にあります。
+la camionnette	Il y a une camionnette blanche dehors.		白いワゴン車が外にいます。
+le scooter	On m'a volé mon scooter.		スクーターを盗まれました。
+la voiture électrique	Je dois charger ma voiture électrique.		電気自動車を充電します。
+la voiture de sport	Une voiture de sport coûte cher.		スポーツカーは高いです。
+le camping-car	On dort dans le camping-car.		キャンピングカーで寝ます。
+la décapotable	J'ai loué une décapotable.		オープンカーを借りました。
+le tricycle	Mon premier tricycle était rouge.		最初の三輪車は赤でした。
+le phare avant	Ce phare avant est trop fort.		ヘッドライトが明るすぎます。
+le rétroviseur	Le rétroviseur est cassé.		バックミラーが割れました。
+le klaxon	Le klaxon ne marche pas.		クラクションが鳴りません。
+l'essuie-glace	Il me faut un nouvel essuie-glace.		新しいワイパーが要ります。
+la plaque d'immatriculation	L'auto n'avait pas de plaque d'immatriculation.		車にナンバープレートがありませんでした。
+la pédale	Appuie sur la pédale !		ペダルを踏んでください。
+la selle	Baisse la selle.		サドルを下げてください。
+la déviation	La déviation nous a coûté une demi-heure.		回り道で三十分遅れました。
+la panne	La panne nous a coûté deux heures.		故障で二時間を失いました。
+le hibou	Il y a un hibou dans l'arbre.		木にフクロウがいます。
+l'étoile de mer	L'étoile de mer a cinq bras.		ヒトデは腕が五本あります。
+l'algue	J'ai une algue au pied.		海藻が足につきました。
+l'averse	Une averse est prévue.		にわか雨が来るでしょう。
+le blizzard	On s'est perdus dans le blizzard.		吹雪で道に迷いました。
+la rafale	Une rafale a claqué la porte.		突風でドアが閉まりました。
+la vague de froid	La vague de froid a gelé les tuyaux.		寒波で水道が凍りました。
+les prévisions météo	Les prévisions météo étaient fausses.		天気予報は外れました。
+en dessous de zéro	La température est tombée en dessous de zéro.		気温が氷点下になりました。
+le glaçon suspendu	Le glaçon suspendu peut tomber.		つららが落ちるかもしれません。
+la flaque	J'ai marché dans une flaque.		水たまりに入りました。
+lourd et humide	Je déteste ce temps lourd et humide.		じめじめした日は嫌いです。
+les étirements	Les étirements sont bons pour le dos.		ストレッチは腰にいいです。
+les abdominaux	Les abdominaux, c'est dur.		腹筋運動はつらいです。
+l'haltère	Soulève l'haltère lentement.		ダンベルをゆっくり上げてください。
+la musculation	La musculation renforce les os.		筋トレは骨にもいいです。
+la masse grasse	On a mesuré ma masse grasse.		体脂肪を測りました。
+la calorie	Chaque calorie compte.		どのカロリーも大事です。
+le nutriment	Chaque nutriment a son rôle.		どの栄養素にも役割があります。
+le glucide	L'amidon est aussi un glucide.		でんぷんも炭水化物です。
+les fibres	Mangez plus de fibres.		食物繊維をもっと取りましょう。
+la glycémie	Je mesure ma glycémie chaque jour.		毎日血糖値を測ります。
+le surmenage	Le surmenage est dangereux.		過労は危ないです。
+le sommeil profond	Il est en plein sommeil profond.		彼は熟睡しています。
+la perle	Cette perle est vraie.		この真珠は本物です。
+le rubis	Il y a un rubis dans la couronne.		王冠にルビーがあります。
+l'émeraude	Elle porte une bague avec une émeraude.		彼女はエメラルドの指輪をしています。
+le saphir	Il lui a offert un saphir.		彼は彼女にサファイアをあげました。
+le jade	Cette coupe est en jade.		この杯は翡翠です。
+la boîte à bijoux	La boîte à bijoux était vide.		宝石箱は空でした。
+turquoise	Elle porte une robe turquoise.		彼女は青緑色のドレスを着ています。
+beige	Le mur est beige.		壁はベージュです。
+bleu marine	Son costume est bleu marine.		彼のスーツは紺色です。
+mauve	La chambre est mauve.		部屋は薄紫色です。
+la rayure	J'aime la rayure blanche.		白い縞模様が好きです。
+à carreaux	C'est une nappe à carreaux.		このテーブルクロスはチェック柄です。
+à pois	Il porte une cravate à pois.		彼は水玉模様のネクタイをしています。
+délavé	Le poster est délavé.		色あせたポスターです。
+le général	Son grand-père était un général.		祖父は将軍でした。
+le missile	Ils ont tiré un missile.		ミサイルを発射しました。
+le char d'assaut	Le musée a un vieux char d'assaut.		博物館に古い戦車があります。
+la balle de fusil	Le médecin a retiré la balle de fusil.		医者が弾丸を取り出しました。
+le canon	Il y a un vieux canon au château.		城に古い大砲があります。
+l'armure	L'armure est très lourde.		鎧はとても重いです。
+la lance	La lance est pointue.		槍は鋭いです。
+l'arc	L'arc est en bois.		弓は木でできています。
+la flèche	La flèche a touché la cible.		矢が的に当たりました。
+la marine	La marine a envoyé deux navires.		海軍が船を二つ送りました。
+l'armée de l'air	L'armée de l'air a aidé les secours.		空軍が救助を手伝いました。
+le parachute	Il a sauté en parachute.		パラシュートで飛び降りました。
+le fusil	Le fusil est chargé.		ライフルに弾が入っています。
+la patrouille	La patrouille a trouvé l'enfant.		パトロール中に子どもを見つけました。
+l'ancien combattant	Papi est un ancien combattant.		祖父は退役軍人です。
+le civil	C'est un civil, pas un soldat.		彼は兵士ではなく民間人です。
+l'embuscade	C'était une embuscade !		それは待ち伏せでした。
+battre en retraite	L'armée ne peut pas battre en retraite maintenant.		軍隊は今撤退することができません。
+le service militaire	Le service militaire est fini.		徴兵制は終わりました。
+l'avion de chasse	L'avion de chasse est très bruyant.		戦闘機の音は大きいです。
+le navire de guerre	Le navire de guerre a coulé.		軍艦が沈みました。
+le camarade	C'est un vieux camarade.		彼は昔からの戦友です。
+le sorcier	Le sorcier a ouvert la porte.		魔法使いがドアを開けました。
+la baguette magique	Je n'ai pas de baguette magique.		魔法の杖はありません。
+la potion	La potion est verte.		魔法の薬は緑色です。
+le zombie	Je suis un vrai zombie aujourd'hui.		今日はゾンビみたいです。
+le loup-garou	Il s'est déguisé en loup-garou.		彼は狼男の格好をしました。
+la licorne	Ma fille adore la licorne.		娘はユニコーンが好きです。
+le phénix	Le phénix est un oiseau mythique.		不死鳥は神話の鳥です。
+le labyrinthe	Ce marché est un labyrinthe.		この市場は迷路のようです。
+l'immortalité	L'immortalité peut être une malédiction.		不死は呪いかもしれません。
+la prophétie	Il ne croyait pas à la prophétie.		彼は予言を信じませんでした。
+les enfers	Un chien garde les enfers.		犬があの世を守っています。
+la réincarnation	Le film parle de réincarnation.		映画は生まれ変わりの話です。
+l'elfe	L'elfe vit dans la forêt.		エルフは森に住んでいます。
+la maison hantée	Il y a une maison hantée au parc.		公園にお化け屋敷があります。
+la machine à remonter le temps	La machine à remonter le temps l'emmène au passé.		タイムマシンで彼は過去に行きました。
+l'univers parallèle	Je suis riche dans un univers parallèle.		並行世界の私はお金持ちです。
+l'esprit protecteur	Ils prient l'esprit protecteur.		守り神にお願いしました。
+la chasse aux sorcières	Beaucoup sont mortes dans la chasse aux sorcières.		魔女狩りの歴史は悲しいです。
+le jazz	On joue du jazz dans ce bar.		この店はジャズを演奏します。
+le hip-hop	Elle danse sur du hip-hop.		彼女はヒップホップで踊ります。
+la musique classique	La musique classique n'est pas ennuyeuse.		クラシック音楽は退屈ではありません。
+l'opéra	L'opéra dure trois heures.		このオペラは三時間です。
+la chanson traditionnelle	C'est une vieille chanson traditionnelle.		これは古い民謡です。
+l'hymne national	Tout le monde se lève pour l'hymne national.		国歌の時はみんな立ちます。
+le duo	Le duo était magnifique.		デュエットはきれいでした。
+le bis	Elle a chanté une chanson en bis.		彼女はアンコールで一曲歌いました。
+la harpe	Elle joue de la harpe.		彼女はハープを弾きます。
+le saxophone	J'ai acheté un saxophone.		新しいサックスを買いました。
+l'accordéon	L'accordéon est lourd.		アコーディオンは重いです。
+l'harmonica	Tu joues de l'harmonica ?		ハーモニカを吹けますか。
+la flûte à bec	La flûte à bec est facile.		リコーダーは簡単です。
+l'orgue	Il joue de l'orgue.		彼はオルガンを弾きます。
+l'accord musical	Il joue un accord musical.		彼は和音を一つ弾きます。
+l'octave	Une octave compte huit notes.		一オクターブには音が八つあります。
+la liste de lecture	J'adore cette liste de lecture.		このプレイリストは最高です。
+la salle de concert	Une nouvelle salle de concert a ouvert.		新しいコンサートホールができました。
+le ballet	On est allés voir un ballet.		バレエを見に行きました。
+le tango	Ils ont dansé un tango.		二人でタンゴを踊りました。
+la valse	La valse a trois temps.		ワルツは三拍子です。
+la chorégraphie	La chorégraphie est superbe.		振り付けがすてきです。
+la science-fiction	Ce n'est pas de la science-fiction.		これはSFではありません。
+le dessin animé	C'est mon dessin animé préféré.		一番好きなアニメです。
+la comédie romantique	Encore une comédie romantique !		またラブコメディーですか。
+le thriller	Il écrit un thriller par an.		彼は毎年スリラーを書きます。
+le western	C'est un western classique.		これは有名な西部劇です。
+le retournement de situation	Quel retournement de situation !		すごいどんでん返しですね！
+la fin heureuse	L'histoire n'a pas de fin heureuse.		ハッピーエンドではありません。
+le feuilleton	Ma vie est un vrai feuilleton.		私の人生は連続ドラマのようです。
+l'émission de variétés	Cette émission de variétés est drôle.		このバラエティー番組は面白いです。
+le jeu télévisé	Je veux participer à un jeu télévisé.		クイズ番組に出たいです。
+l'épisode	J'ai raté le dernier épisode.		最後の一話を見逃しました。
+le doublage	Je préfère les sous-titres au doublage.		吹き替えより字幕がいいです。
+le comédien de doublage	Il veut être comédien de doublage.		彼は声優になりたいです。
+le figurant	Le figurant ne parle pas.		エキストラは話しません。
+le cascadeur	Le cascadeur a un métier dangereux.		スタントマンは危ない仕事です。
+l'avant-première	J'ai des billets pour l'avant-première.		試写会の券をもらいました。
+le tapis rouge	Le tapis rouge est prêt.		レッドカーペットの準備ができました。
+la coupure pub	La coupure pub est trop longue.		コマーシャルが長すぎます。
+balayer	Qui va balayer la cuisine ?		台所を掃くのは誰ですか。
+essuyer	Je dois essuyer mes lunettes.		眼鏡をふき取る必要があります。
+rincer	N'oublie pas de rincer tes cheveux.		髪をよくすすぐといいです。
+faire tremper	Je vais faire tremper la chemise.		シャツを水に浸すつもりです。
+cirer	Il faut cirer le parquet.		床を磨く必要があります。
+brancher	J'ai oublié de brancher la lampe.		ランプをコンセントに差すのを忘れました。
+débrancher	Il faut débrancher la télé la nuit.		夜はテレビのコンセントを抜くといいです。
+éteindre	Il faut éteindre les téléphones.		携帯の電源を切るべきです。
+baisser le son	Il faut baisser le son de la télé.		テレビの音を下げるといいです。
+mettre en ordre	On va mettre en ordre le bureau.		事務所を整頓する予定です。
+déballer	Les enfants veulent déballer les cadeaux.		子どもは贈り物を開封するのが好きです。
+boutonner	Il sait boutonner sa chemise.		彼はシャツのボタンをかけることができます。
+essorer	Tu peux essorer le chiffon ?		雑巾を絞ることができますか。
+déborder	La rivière peut déborder.		川があふれる恐れがあります。
+renverser	Les enfants peuvent souvent renverser l'eau.		子どもはよく水をこぼすんです。
+serrer	Je dois serrer ma ceinture.		ベルトを締める必要があります。
+desserrer	Il faut desserrer la vis.		ねじを緩める必要があります。
+aiguiser	Un chef doit aiguiser ses couteaux.		料理人は包丁を研ぐ必要があります。
+peser	On doit peser les valises.		かばんの重さを量る必要があります。
+remplir à nouveau	Je peux remplir à nouveau votre verre ?		コップに水を補充することができますか。
+aérer	Il faut aérer la cuisine.		台所を換気するといいです。
+sortir les poubelles	J'ai oublié de sortir les poubelles.		ごみを出すのを忘れました。
+cligner des yeux	La lumière me fait cligner des yeux.		光が強くてまばたきするんです。
+faire un clin d'œil	Je l'ai vu faire un clin d'œil.		彼がウインクするのを見ました。
+froncer les sourcils	Pourquoi toujours froncer les sourcils ?		なぜいつも眉をひそめるのですか。
+hausser les épaules	Il ne faut pas hausser les épaules.		肩をすくめるのはやめてください。
+frissonner	Le chien mouillé s'est mis à frissonner.		ぬれた犬が震えるのを見ました。
+rougir	Je l'ai vue rougir.		彼女が赤面するのを見ました。
+s'évanouir	Il peut s'évanouir à la vue du sang.		彼は血を見ると気絶するかもしれません。
+dévisager	C'est impoli de dévisager les gens.		人をじろじろ見るのは失礼です。
+jeter un coup d'œil	Je veux juste jeter un coup d'œil.		ちらっと見るだけでいいです。
+épier	Il voulait épier.		彼はのぞくつもりでした。
+boiter	Sa blessure le fait boiter.		けがで足を引きずるんです。
+s'accroupir	Mon grand-père ne peut pas s'accroupir.		祖父はしゃがむことができません。
+se blottir	Elle veut se blottir sur le canapé.		ソファで寄り添うのが好きです。
+gifler	Il ne faut jamais gifler un enfant.		子どもを平手打ちするのはだめです。
+donner un coup de poing	Interdit de donner un coup de poing !		誰も殴るべきではありません。
+piquer du doigt	Arrête de me piquer du doigt !		つつくのはやめてください！
+cracher	Vous pouvez cracher ici.		ここにつばを吐くことができます。
+plisser les yeux	Je dois plisser les yeux pour lire.		目を細めると見えます。
+l'un l'autre	Ils se connaissent bien l'un l'autre.		彼らは互いによく知っています。
+soi-même	Il faut croire en soi-même.		自らを信じるべきです。
+quiconque	Quiconque entre doit payer.		誰でもお金を払うべきです。
+n'importe quoi	Il mange n'importe quoi.		彼は何でも食べます。
+n'importe où	Avec toi, j'irai n'importe où.		あなたとならどこでも行きます。
+tout le monde	Tout le monde l'aime.		みんな彼が好きです。
+quelqu'un	Quelqu'un a pris mon parapluie.		誰かが私の傘を持って行きました。
+rien	Il n'a rien dit.		彼は何も言いませんでした。
+tous les deux	Vous avez raison tous les deux.		両方正しいです。
+l'un des deux	L'un des deux suffit.		どちらかでいいです。
+plusieurs	J'ai plusieurs amis là-bas.		そこに友達がいくつかの学校にいます。
+deux ou trois	Il faut deux ou trois œufs.		卵が二、三個要ります。
+des dizaines de	J'ai des dizaines de livres.		本が数十冊あります。
+largement assez	Il y a largement assez à manger.		ご飯はたっぷりあります。
+le premier des deux	Le premier des deux est moins cher.		前者のほうが安いです。
+ce dernier	Je choisis ce dernier.		後者を選びます。
+un certain	Il faut un certain courage.		ある程度の勇気が必要です。
+l'un après l'autre	Les problèmes arrivent l'un après l'autre.		次々と問題が起きました。
+autrui	Il pense toujours à autrui.		彼はいつも他人のことを考えます。
+apparemment	Apparemment, le magasin est fermé.		どうやら店は閉まったようです。
+espérons-le	Il va bien, espérons-le.		願わくば無事でいてほしいです。
+sans doute	Le train a sans doute du retard.		おそらく電車が遅れています。
+à peu près	Ça prend à peu près deux heures.		おおよそ二時間かかります。
+simplement	C'est simplement une rumeur.		それは単にうわさです。
+constamment	Le téléphone sonne constamment.		電話が絶えず鳴ります。
+de temps à autre	Je le vois de temps à autre.		たまに彼に会います。
+simultanément	Les deux trains sont partis simultanément.		電車が一斉に出ました。
+respectivement	A et B coûtent respectivement dix et vingt euros.		AとBはそれぞれ十ユーロと二十ユーロです。
+pareillement	Je pense pareillement.		私も同様に思います。
+à fond	La police a tout examiné à fond.		警察が徹底的に調べました。
+doucement	Elle porte le bébé doucement.		赤ちゃんをそっと抱きました。
+fermement	J'y crois fermement.		断固としてそれを信じます。
+brièvement	On a parlé brièvement.		手短に話しました。
+automatiquement	Ça s'enregistre automatiquement.		自動で保存されます。
+par cœur	Elle sait le numéro par cœur.		番号を暗記してください。
+au hasard	Les noms sont tirés au hasard.		無作為に名前を引きました。
+étape par étape	On avance étape par étape.		一歩ずつ進みましょう。
+face à face	Ils sont assis face à face.		面と向かって座りました。
+côte à côte	Ils sont côte à côte.		二人は並んでいます。
+de long en large	Le bateau va de long en large.		船が行ったり来たりします。
+dorénavant	Dorénavant, sois prudent.		これから気をつけてください。
+jusqu'ici	Jusqu'ici, trois personnes sont venues.		今のところ三人来ました。
+au mieux	Il sera troisième, au mieux.		せいぜい三位でしょう。
+en moyenne	En moyenne, les femmes vivent plus longtemps.		平均して女性のほうが長生きです。
+ouvertement	On en a parlé ouvertement.		公然と話しました。
+la noisette	L'écureuil cache une noisette.		リスがヘーゼルナッツを隠しました。
+la châtaigne	J'ai ramassé une châtaigne en forêt.		山で栗を拾いました。
+la noix de cajou	La noix de cajou vient du Brésil.		カシューナッツはブラジルから来ました。
+la pistache	Cette pistache ne s'ouvre pas.		このピスタチオは開きません。
+le raisin sec	Un raisin sec est un raisin séché.		干しぶどうは干したぶどうです。
+l'abricot	J'ai mangé un abricot.		あんずを食べました。
+la framboise	Cette framboise est acide.		このラズベリーは酸っぱいです。
+le pamplemousse	Le pamplemousse est amer.		グレープフルーツは苦いです。
+le citron vert	Le citron vert est vert.		ライムは緑色です。
+la grenade	J'ai acheté une grenade mûre.		熟したざくろを買いました。
+le kaki	J'ai mangé un kaki.		柿を食べました。
+la papaye	J'aime la papaye.		パパイヤが好きです。
+la datte	Prends une datte avec le café.		コーヒーとデーツが合います。
+la canneberge	Je bois du jus de canneberge.		クランベリージュースを飲みます。
+la courgette	On a grillé une courgette.		ズッキーニを焼きました。
+l'asperge	Il reste une asperge dans le plat.		皿にアスパラガスが残っています。
+le céleri	Mets du céleri dans la soupe.		スープにセロリを入れます。
+le poireau	Le poireau est cuit.		長ねぎが煮えました。
+le navet	Le lapin mange un navet.		ウサギがかぶを食べました。
+la betterave	J'ai fait une salade de betterave.		ビーツのサラダを作りました。
+les germes de soja	Les germes de soja sont bon marché.		もやしは安いです。
+le pois chiche	Le pois chiche est rond.		ひよこ豆は丸いです。
+le petit pois	Un petit pois est tombé.		えんどう豆が落ちました。
+le soja	Le soja vient d'Asie.		大豆はアジアから来ました。
+la racine de lotus	On a frit la racine de lotus.		れんこんを揚げます。
+le piment	Sans piment, s'il vous plaît.		唐辛子を入れないでください。
+le poivron	Le poivron rouge est plus doux.		赤いピーマンは甘いです。
+la moule	Lave bien chaque moule.		ムール貝をよく洗ってください。
+l'anchois	Il y a un anchois sur la pizza.		ピザにいわしの稚魚があります。
+le cabillaud	Aujourd'hui, on mange du cabillaud.		今日はたらを食べます。
+l'anguille	L'anguille coûte cher.		うなぎは高いです。
+la sardine	La sardine est un petit poisson.		いわしは小さい魚です。
+le hareng	Il a pêché un hareng.		彼はにしんを釣りました。
+la coquille Saint-Jacques	La coquille Saint-Jacques est tendre.		ホタテは柔らかいです。
+le bacon	Fais griller le bacon.		ベーコンをかりかりに焼きます。
+la dinde rôtie	La dinde rôtie est sèche.		七面鳥の肉はぱさぱさです。
+la viande maigre	La viande maigre a peu de graisse.		赤身は脂が少ないです。
+la viande séchée	La viande séchée se garde longtemps.		ビーフジャーキーは長持ちします。
+le paprika	Le paprika donne une couleur rouge.		パプリカ粉で赤くなります。
+le safran	Le riz est jaune à cause du safran.		サフランでご飯が黄色いです。
+le romarin	Le romarin sent bon.		ローズマリーの香りが好きです。
+le thym	Le thym pousse au jardin.		庭にタイムの葉があります。
+le clou de girofle	Mets un clou de girofle dans le vin chaud.		ワインにクローブを入れます。
+le beurre de cacahuète	Il n'y a plus de beurre de cacahuète.		ピーナッツバターがありません。
+le sirop d'érable	Le sirop d'érable vient du Canada.		メープルシロップはカナダから来ます。
+la purée de pommes de terre	Bébé aime la purée de pommes de terre.		赤ちゃんはマッシュポテトが好きです。
+les céréales	Verse du lait sur les céréales.		シリアルに牛乳をかけます。
+le fruit sec	Le fruit sec est sucré.		ドライフルーツは甘いです。
+la gelée	La gelée est encore molle.		ゼリーはまだ柔らかいです。
+les chips	Les chips sont salées.		ポテトチップスは塩辛いです。
+le pop-corn	Le pop-corn sent bon.		ポップコーンはいいにおいがします。
+la crème aigre	La crème aigre est périmée.		サワークリームが腐りました。
+le wasabi	Pas trop de wasabi, s'il vous plaît.		わさびは少しにしてください。
+le plat à emporter	Le plat à emporter est prêt.		テイクアウトができました。
+le menu du jour	Le menu du jour comprend une boisson.		定食には飲み物が付きます。
+végétalien	Ce gâteau est-il végétalien ?		このケーキは完全菜食主義者も食べられますか。
+l'arrière-goût	Ce vin laisse un bon arrière-goût.		このワインは後味がいいです。
+la texture	La texture ressemble à la viande.		食感が肉に似ています。
+la portion	Une portion de frites, s'il vous plaît.		一人前だけください。
+la bière pression	La bière pression est meilleure.		生ビールのほうがおいしいです。
+l'eau gazeuse	Je n'aime pas l'eau gazeuse.		炭酸水は好きではありません。
+la gueule de bois	L'eau aide contre la gueule de bois.		二日酔いには水がいいです。
+ivre	Ne conduisez jamais en étant ivre.		酔ったまま運転しないでください。
+la livraison de repas	La livraison de repas est populaire ici.		ここでは出前が人気です。
+le tire-bouchon	Il faut un tire-bouchon pour ce vin.		コルク抜きがないと開きません。
+l'ouvre-boîte	Tu as un ouvre-boîte ?		缶切りはありますか。
+le bavoir	Le bavoir est sale.		よだれかけが汚れています。
+le parti au pouvoir	Le parti au pouvoir soutient la loi.		与党はこの法律を支持しています。
+la coalition	La coalition s'est effondrée.		連立政権が終わりました。
+le véto	Cinq pays ont un droit de véto.		五つの国に拒否権があります。
+le référendum	On connaît le résultat du référendum.		国民投票の結果が出ました。
+le bulletin de vote	Chaque bulletin de vote a été compté.		投票用紙を全部数えました。
+le gouverneur	Le gouverneur a visité la région.		知事がその地域を訪れました。
+le député	C'est le député.		あの人が国会議員です。
+le cabinet ministériel	C'est la plus jeune du cabinet ministériel.		彼女は内閣で一番若いです。
+la destitution	Le peuple demandait sa destitution.		人々が弾劾を求めました。
+le coup d'État	Le coup d'État a échoué.		クーデターは失敗しました。
+l'idéologie	Je refuse toute idéologie.		どんなイデオロギーも嫌いです。
+le capitalisme	Le capitalisme repose sur la concurrence.		資本主義は競争が基本です。
+le socialisme	On étudie l'histoire du socialisme.		社会主義の歴史を学びます。
+le patriotisme	Cette chanson est pleine de patriotisme.		この歌は愛国心でいっぱいです。
+le féminisme	J'ai lu un livre sur le féminisme.		フェミニズムの本を読みました。
+le porte-parole	Le porte-parole n'a rien dit.		報道官は何も言いませんでした。
+la délégation	La délégation compte dix personnes.		代表団は十人です。
+l'investiture	Des milliers de gens sont venus à l'investiture.		就任式に数千人が来ました。
+la majorité absolue	Aucun parti n'a la majorité absolue.		過半数を取った党はありません。
+le lobbyiste	Le lobbyiste a rencontré un politicien.		ロビイストが議員に会いました。
+lancer	On veut lancer le produit au printemps.		春に発売する計画です。
+se développer	Il est risqué de se développer trop vite.		急に拡大するのは危険です。
+fusionner	Les entreprises vont bientôt fusionner.		会社はもうすぐ合併する予定です。
+recruter	Il est difficile de recruter du personnel.		スタッフを募集するのは大変です。
+réduire les effectifs	On ne veut pas réduire les effectifs.		人員を削減するつもりはありません。
+déléguer	Tu dois déléguer davantage.		もっと人に任せるべきです。
+superviser	Je dois superviser vingt personnes.		二十人を監督する必要があります。
+coordonner	Tu peux coordonner le planning ?		日程を調整することができますか。
+mettre en œuvre	Ce plan est difficile à mettre en œuvre.		この計画を実行するのは難しいです。
+faire un brainstorming	On s'est réunis pour faire un brainstorming.		アイデアを出し合うために集まりました。
+sponsoriser	Voulez-vous sponsoriser le concert ?		コンサートを後援することができますか。
+faire faillite	Beaucoup de magasins vont faire faillite.		多くの店が倒産するでしょう。
+réduire les coûts	Comment peut-on réduire les coûts ?		どうやって経費を削るのですか。
+donner la priorité	Je veux donner la priorité à ma famille.		家族を優先するつもりです。
+reprogrammer	Je dois reprogrammer mon rendez-vous.		予約の日程を変更する必要があります。
+optimiser	Elle veut optimiser le site.		彼女はサイトを最適化するつもりです。
+le seuil de rentabilité	Quel est le seuil de rentabilité ?		損益分岐点はどこですか。
+l'ordre du jour	J'ai envoyé l'ordre du jour.		議題を送りました。
+la conclusion de l'affaire	La conclusion de l'affaire a pris un mois.		取引成立まで一か月かかりました。
+le cambrioleur	La police ignore où est le cambrioleur.		警察は空き巣がどこにいるか知りません。
+le meurtrier	Qui est le meurtrier ?		殺人犯は誰ですか。
+l'incendie criminel	C'était un incendie criminel.		あの火事は放火でした。
+le chantage	Il a été arrêté pour chantage.		彼はゆすりで捕まりました。
+la falsification	Ce tableau est une falsification.		この絵は偽造です。
+la fausse monnaie	Il a payé avec de la fausse monnaie.		彼は偽札で払いました。
+le gangster	Il joue un gangster dans le film.		彼は暴力団員の役です。
+le trafiquant de drogue	Le trafiquant de drogue s'est enfui.		麻薬密売人が逃げました。
+la prison à vie	La prison à vie, c'est trop dur.		終身刑は厳しすぎます。
+le sursis	Le sursis dure deux ans.		執行猶予は二年です。
+le mandat de perquisition	Il faut un mandat de perquisition.		捜索令状が必要です。
+l'interrogatoire	Il a avoué pendant l'interrogatoire.		取り調べで自白しました。
+le tueur en série	Le tueur en série a été arrêté.		連続殺人犯が捕まりました。
+l'agression	Il est accusé d'agression.		彼は暴行の疑いがあります。
+le vandalisme	C'est du vandalisme, pas de l'art.		これは芸術ではなく器物損壊です。
+le blanchiment d'argent	Le blanchiment d'argent est difficile à prouver.		マネーロンダリングは立証が難しいです。
+le délit de fuite	Le délit de fuite est un crime.		ひき逃げは犯罪です。
+le contrebandier	Le contrebandier se cachait sur un bateau.		密輸業者が船にいました。
+l'homme recherché	On a trouvé l'homme recherché dans un hôtel.		指名手配犯はホテルで見つかりました。
+spirituel	C'est un humour spirituel.		機知に富む冗談です。
+distrait	Je suis distrait ces temps-ci.		最近忘れっぽいです。
+difficile à contenter	Ce client est difficile à contenter.		この客は好みがうるさいです。
+crédule	Ne sois pas si crédule.		だまされやすい人にならないでください。
+taciturne	Mon père est plutôt taciturne.		父は無口なほうです。
+facile à vivre	Elle est facile à vivre.		彼女はおおらかです。
+prévenant	C'est un voisin prévenant.		彼は思いやりのある隣人です。
+impitoyable	Le dictateur était impitoyable.		独裁者は容赦ない人でした。
+imprudent	Ne sois pas si imprudent.		無謀なことはしないでください。
+spontané	Il est très spontané.		彼は気ままな人です。
+ponctuel	Soyez ponctuel, s'il vous plaît.		時間に正確な人でいてください。
+excentrique	Elle a un style excentrique.		風変わりなスタイルです。
+indécis	Il est encore indécis.		彼はまだ優柔不断な人です。
+ouvert d'esprit	Essaie d'être ouvert d'esprit.		心が広い人になってください。
+borné	Il est vraiment borné.		彼は心が狭いです。
+rebelle	C'était un élève rebelle.		反抗的な生徒でした。
+obéissant	C'était un enfant obéissant.		彼は従順な子でした。
+prétentieux	Quel homme prétentieux !		なんてうぬぼれた人でしょう！
+avare	Ne sois pas avare avec le pourboire.		チップにけちな人は嫌いです。
+plein de vie	C'est un quartier plein de vie.		活発な町です。

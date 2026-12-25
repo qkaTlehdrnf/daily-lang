@@ -1,0 +1,596 @@
+# B2+ ② · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+capital city	I want to live in the capital city.		首都に住みたいです。
+suburb	The suburb is quiet.		郊外は静かです。
+skyscraper	They are building a skyscraper here.		ここに高層ビルが建ちます。
+tower	The tower is leaning.		塔が傾いています。
+fountain	I threw a coin in the fountain.		噴水に硬貨を投げました。
+alley	The cat ran into the alley.		猫が路地に逃げました。
+crosswalk	Stop before the crosswalk.		横断歩道の前で止まってください。
+pedestrian	Watch out for the pedestrian.		歩行者に注意してください。
+bookstore	This bookstore is open late.		この本屋は遅くまで開いています。
+flower shop	There is a flower shop by the station.		駅の横に花屋があります。
+dry cleaner's	Where is the dry cleaner's?		クリーニング店はどこですか。
+shop window	I'm looking at the shop window.		ショーウインドーを見ています。
+opening hours	The opening hours have changed.		営業時間が変わりました。
+dig	Dogs like to dig.		犬は土を掘るのが好きです。
+pour	Shall I pour the tea?		お茶を注ぎましょうか。
+tear	This paper is easy to tear.		この紙は裂くのが簡単です。
+wrap	We have to wrap the plates.		皿を包装する必要があります。
+assemble	This is easy to assemble.		これは組み立てるのが簡単です。
+measure	How do you measure this?		これはどう測るのですか。
+attach	Where do I attach this?		これはどこに固定するのですか。
+vacuum clean	Can you vacuum clean, please?		掃除機をかけることができますか。
+rub	You have to rub the stain hard.		染みは強くこするといいです。
+untie	Can I untie the dog?		犬のひもをほどくことができますか。
+pile up	Don't pile up the boxes too high.		箱を高く積むのは危険です。
+burn	You can't burn trash here.		ここでゴミを燃やすのはだめです。
+widen	Can you widen the door?		入口を広げることができますか。
+shorten	I have to shorten the text.		文章を短くする必要があります。
+melt	The chocolate will melt in the sun.		チョコレートは日なたで溶けます。
+freeze	Water can freeze at zero degrees.		水は零度で凍るのです。
+disappear	The problem won't disappear by itself.		問題は自然に消えるものではありません。
+appear	The stars begin to appear.		星が現れる時間です。
+get well	It takes time to get well.		回復するのに時間がかかります。
+postpone	I don't want to postpone the trip.		旅行を遅らせるのは嫌です。
+cancel	Can I cancel now?		今キャンセルすることができますか。
+double-check	Can you double-check it?		もう一度確かめることができますか。
+turning point	We are at a turning point.		今が転機です。
+pointed	The roof is pointed.		尖った屋根です。
+flat	The Earth is not flat.		地球は平らではありません。
+slanted	The wall is a bit slanted.		壁が少し斜めです。
+crooked	That tree is crooked.		曲がった木です。
+transparent	This paper is transparent.		この紙は透明です。
+slippery	The snowy path is slippery.		雪の道は滑りやすいです。
+sticky	The rice is too sticky.		ご飯がべたべたです。
+solid	The bridge looks solid.		橋は頑丈そうです。
+fragile	This vase is fragile.		この花瓶は壊れやすいです。
+dense	The text is too dense.		字がびっしりです。
+upside down	You're holding the map upside down.		地図が逆さまですよ。
+edge	The edge of the table is sharp.		テーブルの端が鋭いです。
+nook	The cat sleeps in the nook.		猫が隅で寝ています。
+hole	The mouse went into the hole.		ネズミが穴に入りました。
+dawn	The dawn is beautiful.		夜明けはきれいです。
+dusk	Dusk is quiet.		夕暮れは静かです。
+sunset	Sunset is at six.		日没は六時です。
+midnight	It's already midnight.		もう真夜中です。
+the day after tomorrow	The day after tomorrow is a holiday.		明後日は休みです。
+the day before yesterday	It rained the day before yesterday.		一昨日は雨でした。
+decade	A lot changed in a decade.		十年で大きく変わりました。
+era	An era has ended.		一つの時代が終わりました。
+high season	It's expensive in high season.		繁忙期は高いです。
+New Year	New Year is coming soon.		もうすぐ新年です。
+wedding anniversary	He forgot the wedding anniversary.		彼は結婚記念日を忘れました。
+strength	His strength is amazing.		彼の力はすごいです。
+balance	Balance in life is important.		仕事と生活のバランスが大切です。
+harmony	I like the harmony of the colors.		色の調和がいいです。
+justice	Justice won.		正義が勝ちました。
+honor	He fights for honor.		彼は名誉のために戦います。
+fame	She doesn't want fame.		彼女は名声が欲しくありません。
+mystery	The mystery is solved.		謎が解けました。
+privilege	It was a privilege of the king.		それは王の特権でした。
+revenge	This movie is about revenge.		この映画は復讐の話です。
+violence	There is a lot of violence in this movie.		この映画は暴力が多いです。
+threat	This disease is a big threat.		この病気は大きな脅威です。
+absence	Someone called in your absence.		不在の間に電話がありました。
+existence	I believe in the existence of aliens.		宇宙人の存在を信じます。
+structure	Look at the structure of the sentence.		文の構造を見てください。
+system	The system is down.		システムが止まりました。
+factor	The weather is a factor too.		天気も一つの要素です。
+criterion	What is the criterion?		基準は何ですか。
+limit	There is no limit.		限界はありません。
+exception	There is no exception.		例外はありません。
+role	Money plays a big role.		お金は大きな役割を果たします。
+priority	Safety is the priority.		安全が優先です。
+advantage	Youth is an advantage.		若さは利点です。
+disadvantage	Everything has a disadvantage.		何にでも欠点があります。
+detail	She sees every detail.		彼女は細部まで見ます。
+origin	Nobody knows its origin.		由来は誰も知りません。
+symbol	What does this symbol mean?		この象徴の意味は何ですか。
+trace	He left without a trace.		彼は跡も残さず去りました。
+carefully	She drives carefully.		彼女は慎重に運転します。
+exactly	It takes exactly one hour.		ちょうど一時間かかります。
+gradually	He is gradually getting better.		彼は徐々に良くなっています。
+secretly	We secretly met.		私たちはこっそり会いました。
+honestly	Honestly, it's not good.		正直に言うとおいしくないです。
+fortunately	Fortunately, the rain stopped.		幸い雨が止みました。
+unfortunately	Unfortunately, the tickets are sold out.		残念ながら切符は売り切れです。
+surely	He is surely at home.		間違いなく家にいます。
+mostly	The customers are mostly students.		客は主に学生です。
+in vain	We spent the money in vain.		お金を無駄に使いました。
+aloud	He thinks aloud.		彼は声に出して考えます。
+in person	I want to say it in person.		自ら言いたいです。
+in any case	In any case, it's too late.		いずれにせよもう遅いです。
+lobby	The lobby is large.		ロビーが広いです。
+front desk	The front desk is open 24 hours.		フロントは二十四時間です。
+double room	How much is a double room?		二人部屋はいくらですか。
+observation deck	The observation deck is free.		展望台は無料です。
+travel agency	The travel agency is closed.		旅行会社は閉まっています。
+entrance fee	The entrance fee went up again.		入場料がまた上がりました。
+jet lag	Jet lag lasts a few days.		時差は数日続きます。
+resort	We're spending a week at a resort.		リゾートで一週間過ごします。
+cruise ship	I want to go on a cruise ship.		遊覧船に乗りたいです。
+Buddhist temple	Be quiet in the Buddhist temple.		寺院では静かにしてください。
+cathedral	The cathedral is next to the square.		大聖堂は広場の横です。
+local person	Every local person eats here.		地元の人はここで食べます。
+ID card	I left my ID card at home.		身分証明書を家に忘れました。
+certificate	Where do I get the certificate?		証明書はどこでもらえますか。
+rubber stamp	I don't have the rubber stamp.		判子がありません。
+cash machine	The cash machine is out of order.		ATMが故障しています。
+credit card	I lost my credit card.		クレジットカードをなくしました。
+account number	This account number is wrong.		この口座番号は違います。
+service fee	The service fee is too high.		手数料が高すぎます。
+electricity bill	This electricity bill is high.		今回の電気代の請求書は高いです。
+expiry date	The expiry date has passed.		有効期限が過ぎています。
+date of birth	What is your date of birth?		生年月日はいつですか。
+nationality	He has a second nationality.		彼は国籍が二つあります。
+visa	My visa ends tomorrow.		ビザは明日までです。
+registered letter	A registered letter has come.		書留が届きました。
+mailbox	The key is in the mailbox.		鍵は郵便受けにあります。
+mail carrier	The dog barks at the mail carrier.		犬が郵便配達員に吠えます。
+emergency exit	Don't block the emergency exit.		非常口をふさがないでください。
+fire extinguisher	Can you use a fire extinguisher?		消火器を使えますか。
+fire truck	The fire truck is red.		消防車は赤いです。
+explosion	I heard the explosion.		爆発の音を聞きました。
+smoke	The smoke hurts my eyes.		煙で目が痛いです。
+flame	I watch the flame of the candle.		ろうそくの炎を見ます。
+poison	Snake poison is dangerous.		蛇の毒は危険です。
+kidnapping	This book is about a kidnapping.		この本は誘拐の話です。
+hostage	They saved the hostage.		人質を救いました。
+handcuffs	The handcuffs are too tight.		手錠がきついです。
+fingerprint	I open my phone with my fingerprint.		指紋でスマホを開きます。
+security camera	There is a security camera here.		ここに監視カメラがあります。
+rescue worker	He is a rescue worker.		彼は救助隊員です。
+first aid	First aid saves lives.		応急処置は命を救います。
+ointment	Use this ointment twice a day.		この軟膏は一日二回です。
+antibiotic	An antibiotic doesn't help with a cold.		抗生物質は風邪に効きません。
+painkiller	I took a painkiller.		痛み止めを飲みました。
+vitamin	I take a vitamin every day.		毎日ビタミンを飲みます。
+protein	You should eat more protein.		もっとたんぱく質を取りましょう。
+rash	The rash itches.		発疹がかゆいです。
+bruise	The bruise is still there.		あざがまだ消えません。
+scar	You can hardly see the scar.		傷跡はほとんど見えません。
+insomnia	Coffee is bad for insomnia.		コーヒーは不眠症に悪いです。
+depression	She overcame her depression.		彼女はうつ病を乗り越えました。
+addiction	Maybe I have a sugar addiction.		砂糖の依存症かもしれません。
+anesthesia	The anesthesia is still working.		麻酔がまだ効いています。
+syringe	I'm afraid of the syringe.		注射器が怖いです。
+pediatrician	The pediatrician is kind.		小児科医は優しいです。
+waiter	The waiter brought the menu.		ウェイターがメニューを持ってきました。
+appetizer	The appetizer was delicious.		前菜はおいしかったです。
+main course	I haven't chosen a main course yet.		まだメイン料理を選んでいません。
+specialty	What is your specialty?		名物料理は何ですか。
+buffet	There are many desserts at the buffet.		ビュッフェにデザートが多いです。
+regular customer	A regular customer gets free coffee.		常連はコーヒーが無料です。
+napkin	The napkin fell on the floor.		ナプキンが床に落ちました。
+straw	Without a straw, please.		ストローなしでお願いします。
+toothpick	The toothpick broke.		爪楊枝が折れました。
+bottle opener	I opened it without a bottle opener.		栓抜きなしで開けました。
+canned food	Dinner is canned food.		晩ご飯は缶詰です。
+leftovers	The leftovers are in the fridge.		残り物は冷蔵庫にあります。
+appetite	A walk gives you an appetite.		散歩すると食欲が出ます。
+bite	He ate it in one bite.		一口で食べました。
+electric wire	The electric wire is broken.		電線が切れました。
+power outlet	The power outlet doesn't work.		コンセントが使えません。
+repair work	The repair work was not expensive.		修理は高くありませんでした。
+spare part	This spare part is no longer made.		この部品はもうありません。
+instruction manual	The instruction manual is too long.		取扱説明書が長すぎます。
+handsaw	This handsaw doesn't cut well.		この鋸は切れません。
+axe	He cut down the tree with an axe.		斧で木を切りました。
+shovel	We need a shovel for the snow.		雪でシャベルが必要です。
+house paint	I bought white house paint.		白いペンキを買いました。
+crack	The crack is getting bigger.		ひびが大きくなっています。
+rust	Remove the rust.		錆を落としてください。
+mold	There is mold in the bathroom.		お風呂にカビがあります。
+outgoing	He is more outgoing than me.		彼は私より外向的です。
+introverted	It's not bad to be introverted.		内向的でも悪くありません。
+well-educated	He seems well-educated.		教養があるように見えます。
+competent	He is a competent doctor.		彼は有能な医者です。
+muscular	He is very muscular.		彼はとてもたくましいです。
+elegant	His dance is elegant.		彼の踊りは優雅です。
+left-handed	My father is left-handed too.		父も左利きです。
+single	I'm single and happy.		私は独身で幸せです。
+wealthy	A wealthy man has worries too.		裕福な人にも悩みがあります。
+homeless person	The homeless person is hungry.		そのホームレスは空腹です。
+expert	Her father is a wine expert.		彼女の父はワインの専門家です。
+beginner	This book is good for a beginner.		この本は初心者にいいです。
+optimistic	I'm optimistic about the future.		私は将来に楽観的です。
+pessimistic	The expert is pessimistic.		専門家は悲観的です。
+perfect	Nobody is perfect.		完璧な人はいません。
+terrible	It was a terrible day.		ひどい一日でした。
+amazing	His story is amazing.		彼の話は驚くべきものです。
+ridiculous	It sounds ridiculous.		滑稽に聞こえます。
+mysterious	He is a mysterious man.		彼は神秘的な男です。
+typical	That's typical of him.		彼の典型的なやり方です。
+unique	His voice is unique.		彼の声は独特です。
+ordinary	He is an ordinary man.		彼は平凡な人です。
+urgent	There was an urgent call.		緊急の電話がありました。
+chaotic	The meeting was chaotic.		会議は混乱しました。
+vacant seat	There is a vacant seat here.		ここに空席が一つあります。
+essential	My phone is essential to me.		スマホは私に不可欠です。
+eternal	Love is eternal.		愛は永遠です。
+unofficial	The result is still unofficial.		結果はまだ非公式です。
+tutor	I'm looking for a tutor.		家庭教師を探しています。
+language school	The language school is by the station.		語学学校は駅の横です。
+verb	Where is the verb?		動詞はどこですか。
+noun	Write one noun.		名詞を一つ書いてください。
+adjective	Add an adjective.		形容詞を一つ足してください。
+vocabulary	She has a rich vocabulary.		彼女は語彙が豊かです。
+accent	I like her accent.		彼女の訛りが好きです。
+typo	There is a typo.		誤字が一つあります。
+encyclopedia	This encyclopedia has twenty volumes.		この百科事典は二十冊です。
+dictation	I hate dictation.		書き取りは嫌いです。
+survey	The results of the survey are out.		アンケートの結果が出ました。
+professional license	This job needs a professional license.		この仕事には資格が必要です。
+hesitate	Why did he start to hesitate?		彼はなぜためらうのですか。
+decline	You can politely decline.		丁寧に辞退することができます。
+give up	I don't want to give up.		私は諦めるつもりはありません。
+resist	They tried to resist.		彼らは抵抗するつもりでした。
+obey	You must obey the rules.		規則に従うべきです。
+temptation	I gave in to temptation.		誘惑に負けました。
+willpower	All you need is willpower.		意志があればできます。
+ambition	Ambition destroyed him.		野心が彼を滅ぼしました。
+resolve	My resolve is firm.		私の決心は固いです。
+take a risk	I don't want to take a risk.		私は危険を冒すつもりはありません。
+yoga	Yoga is good for your back.		ヨガは背中にいいです。
+meditation	I did ten minutes of meditation.		瞑想を十分間しました。
+jogging	I'm tired after jogging.		ジョギングの後は疲れます。
+massage	The massage was great.		マッサージは気持ちよかったです。
+breathing	His breathing is slow.		彼の呼吸は遅いです。
+pulse	The pulse is fast.		脈が速いです。
+calories	I don't count calories.		私はカロリーを数えません。
+posture	Change your posture.		姿勢を変えてください。
+sweat	It smells of sweat.		汗のにおいがします。
+snore	You won't snore on your side.		横を向けばいびきをかくことはないです。
+yawn	I can't help it, I have to yawn.		あくびをするのが止まりません。
+nap	A nap of 30 minutes is enough.		昼寝は三十分で十分です。
+friendship	Our friendship is old.		私たちの友情は長いです。
+acquaintance	An acquaintance found me a job.		知人が仕事を紹介してくれました。
+classmate	He is an old classmate.		彼は昔の同級生です。
+roommate	I'm looking for a new roommate.		新しいルームメイトを探しています。
+breakup	After the breakup he moved.		別れの後彼は引っ越しました。
+welcome party	The welcome party was fun.		歓迎会は楽しかったです。
+host	The host prepared the food.		主人が料理を用意しました。
+get-together	I can't go to the get-together.		集まりに行けません。
+blind date	How was the blind date?		お見合いはどうでしたか。
+public order	We need public order.		秩序が必要です。
+neighboring town	I walked to the neighboring town.		隣町まで歩きました。
+teamwork	That was great teamwork!		いいチームワークでした！
+pebble	The child picked up a pebble.		子どもが小石を拾いました。
+brick	A brick fell!		煉瓦が落ちました！
+cement	We need a bag of cement.		セメントが一袋必要です。
+rubber	It smells of rubber.		ゴムのにおいがします。
+diamond	The diamond sparkles.		ダイヤモンドが光ります。
+jewel	The thief stole a jewel.		泥棒が宝石を盗みました。
+ice cube	The ice cube melted.		氷が溶けました。
+drop of water	There is a drop of water on the window.		窓に水滴がついています。
+foam	The soap makes foam.		石鹸の泡が立ちます。
+chemical	They found a chemical in the water.		水の中に化学物質がありました。
+powder	There is some white powder.		白い粉があります。
+label	The label came off.		ラベルが取れました。
+train platform	I'm waiting on the train platform.		乗り場で待っています。
+express train	I missed the express train.		急行列車に乗り遅れました。
+train car	Our train car is number five.		私たちの車両は五番です。
+railway	Grandpa worked for the railway.		祖父は鉄道で働いていました。
+train conductor	I'll ask the train conductor.		車掌に聞きます。
+transfer	The transfer is easy.		乗り換えは簡単です。
+helmet	The helmet protected my head.		ヘルメットが頭を守りました。
+helicopter	I hear a helicopter.		ヘリコプターの音がします。
+tow truck	The tow truck took my car.		レッカー車が私の車を運びました。
+shortcut	Let's take the shortcut.		近道で行きましょう。
+speed limit	Respect the speed limit.		速度制限を守ってください。
+road sign	What does this road sign mean?		この標識の意味は何ですか。
+price tag	Please take off the price tag.		値札を取ってください。
+shopping cart	The shopping cart is full.		カートがいっぱいです。
+gift card	This gift card is good for a year.		この商品券は一年使えます。
+second-hand	This book is second-hand.		この本は中古です。
+shoddy	I don't buy shoddy things.		粗悪な物は買いません。
+purchase order	Please check my purchase order.		私の注文を確認してください。
+installment payment	Installment payment costs more.		分割払いはもっと高いです。
+sold out	The red one is already sold out.		赤はもう売り切れです。
+coupon	The coupon ends today.		クーポンは今日までです。
+store opening	The store opening is next week.		開店は来週です。
+special offer	Milk is on special offer.		牛乳が特価品です。
+ecosystem	We must protect the ecosystem.		生態系を守りましょう。
+extinction	We must stop the extinction.		絶滅を防ぎましょう。
+greenhouse gas	Cows produce greenhouse gas.		牛は温室効果ガスを出します。
+solar energy	Solar energy is clean.		太陽光エネルギーはきれいです。
+nuclear power	They are against nuclear power.		彼らは原子力に反対です。
+North Pole	There are no penguins at the North Pole.		北極にペンギンはいません。
+glacier	We walked on the glacier.		氷河の上を歩きました。
+equator	The ship crossed the equator.		船が赤道を越えました。
+atmosphere	The atmosphere protects us.		大気が私たちを守ります。
+garbage dump	The garbage dump smells bad.		ゴミ捨て場は臭いです。
+live broadcast	He made a mistake during the live broadcast.		生放送で間違えました。
+press conference	The president held a press conference.		大統領が記者会見を開きました。
+editor	He is a magazine editor.		彼は雑誌の編集者です。
+reader	The writer thinks of the reader.		作家は読者のことを考えます。
+poster	This poster is old.		このポスターは古いです。
+brochure	There is a map in the brochure.		パンフレットに地図があります。
+slogan	We need a new slogan.		新しいスローガンが必要です。
+censorship	They are against censorship.		彼らは検閲に反対です。
+celebrity	She is a celebrity now.		彼女は今有名人です。
+scandal	The minister resigned over the scandal.		スキャンダルで大臣が辞めました。
+online comment	This online comment is rude.		この書き込みは失礼です。
+fireworks	The fireworks were beautiful.		花火がきれいでした。
+invitation	I'm writing an invitation.		招待状を書いています。
+parade	Children love the parade.		子供はパレードが好きです。
+costume	I made the costume myself.		衣装を自分で作りました。
+mask	Take off the mask.		仮面を取ってください。
+ribbon	Cut the ribbon.		リボンを切ってください。
+anniversary	He forgot the anniversary.		彼は記念日を忘れました。
+carnival	We danced at the carnival.		カーニバルで踊りました。
+magician	I want to be a magician.		手品師になりたいです。
+magic trick	That magic trick is hard.		その手品は難しいです。
+puppet	This puppet is made of wood.		この操り人形は木でできています。
+dragon	I'm not afraid of the dragon.		竜は怖くないです。
+fairy	The fairy has wings.		妖精には羽があります。
+witch	The witch has a black cat.		魔女は黒い猫を飼っています。
+giant	The giant is sleeping.		巨人が寝ています。
+dwarf	The dwarf found gold.		小人が金を見つけました。
+monster	That monster is kind.		その怪物は優しいです。
+vampire	The vampire comes out at night.		吸血鬼は夜に出ます。
+mermaid	The mermaid lives in the sea.		人魚は海に住んでいます。
+magic spell	The magic spell ends at midnight.		魔法は夜中に消えます。
+shield	This shield is heavy.		この盾は重いです。
+castle	We visited the castle.		お城を見学しました。
+throne	The throne is empty.		王座は空いています。
+angle	Measure the angle.		角度を測ってください。
+curve	This curve is beautiful.		この曲線は美しいです。
+straight line	This is not a straight line.		これは直線ではありません。
+cube	The ice is in the shape of a cube.		氷は立方体の形です。
+fraction	This fraction is difficult.		この分数は難しいです。
+equation	The equation is wrong.		方程式が間違っています。
+width	Do you know the width?		幅が分かりますか。
+depth	Let's measure the depth.		深さを測りましょう。
+height	I changed the height of the shelf.		棚の高さを変えました。
+diameter	Measure the diameter of the circle.		円の直径を測ってください。
+volume	Ice has a larger volume than water.		氷は水より体積が大きいです。
+sum total	Check the sum total.		合計を確認してください。
+parrot	Our parrot is green.		うちのオウムは緑色です。
+swan	The swan has a long neck.		白鳥は首が長いです。
+crow	The crow is on the roof.		カラスが屋根にいます。
+sparrow	The sparrow is very small.		スズメはとても小さいです。
+ostrich	The ostrich runs fast.		ダチョウは速く走ります。
+hamster	The hamster escaped!		ハムスターが逃げました！
+hedgehog	The hedgehog sleeps in winter.		ハリネズミは冬に眠ります。
+hippo	The hippo is dangerous.		カバは危険です。
+rhino	The rhino is endangered.		サイは絶滅しそうです。
+kangaroo	The kangaroo lives in Australia.		カンガルーはオーストラリアにいます。
+gorilla	The gorilla is eating a banana.		ゴリラがバナナを食べています。
+leopard	The leopard hunts at night.		ヒョウは夜に狩りをします。
+baby bottle	Please wash the baby bottle.		哺乳瓶を洗ってください。
+crib	I put the crib together.		ベビーベッドを組み立てました。
+lullaby	Do you know this lullaby?		この子守歌を知っていますか。
+playground slide	Let's go on the playground slide!		滑り台で遊ぼう！
+adoption	They are thinking about adoption.		彼らは養子縁組を考えています。
+pregnancy	Don't drink alcohol during pregnancy.		妊娠中はお酒を飲まないでください。
+midwife	My sister is a midwife.		姉は助産師です。
+spoiled	Don't be so spoiled.		わがままを言わないで。
+childcare	Grandma does the childcare.		祖母が子供の世話をします。
+toddler	A toddler needs a lot of sleep.		幼児はたくさん寝ます。
+stapler	The stapler is broken.		ホッチキスが壊れました。
+paper clip	The paper clip fell on the floor.		クリップが床に落ちました。
+projector	The projector doesn't work.		プロジェクターが動きません。
+overtime	I hate overtime.		残業は嫌いです。
+shift work	Nurses do shift work.		看護師は交代勤務です。
+resignation	I'm writing my resignation letter.		辞職の手紙を書きます。
+pension	The pension is too small.		年金が少なすぎます。
+trainee	I'm a trainee here.		私はここの研修生です。
+minutes of the meeting	Send me the minutes of the meeting.		議事録を送ってください。
+whiteboard	Please clean the whiteboard.		ホワイトボードを消してください。
+bulletin board	There is news on the bulletin board.		掲示板にお知らせがあります。
+microphone	Speak into the microphone.		マイクに向かって話してください。
+cable	Don't touch the cable.		ケーブルに触らないでください。
+power socket	This room has only one power socket.		この部屋はコンセントが一つだけです。
+tablet computer	I have to charge the tablet computer.		タブレットを充電しなければなりません。
+drone	I took photos with a drone.		ドローンで写真を撮りました。
+search engine	I found it with a search engine.		検索エンジンで見つけました。
+emoji	What does this emoji mean?		この絵文字の意味は何ですか。
+robot vacuum	The cat is afraid of the robot vacuum.		猫はロボット掃除機を怖がります。
+phone signal	The phone signal is weak in the mountains.		山では電波が弱いです。
+virtual reality	Virtual reality feels real.		仮想現実は本物のようです。
+sailor	Grandpa was a sailor.		祖父は船員でした。
+sail	The wind tore the sail.		風で帆が破れました。
+submarine	I'd like to go in a submarine.		潜水艦に乗ってみたいです。
+lifeguard	There is no lifeguard today.		今日はライフセーバーがいません。
+lifeboat	The lifeboat is at the back of the ship.		救命ボートは船の後ろにあります。
+coral	Don't touch the coral.		サンゴに触らないでください。
+tide	Watch out for the tide.		潮に気をつけてください。
+seagull	I hear a seagull.		カモメの声が聞こえます。
+canoe	The canoe turned over.		カヌーがひっくり返りました。
+sandcastle	A wave destroyed the sandcastle.		波が砂の城を壊しました。
+voyage by sea	The voyage by sea takes ten days.		航海は十日かかります。
+doughnut	This doughnut is too sweet.		このドーナツは甘すぎます。
+croissant	The croissant is still warm.		クロワッサンはまだ温かいです。
+whipped cream	I love whipped cream.		私は生クリームが大好きです。
+lemonade	I made the lemonade myself.		レモネードを自分で作りました。
+herbal tea	Herbal tea is good for you.		ハーブティーは体にいいです。
+milkshake	The milkshake is very thick.		ミルクセーキがとても濃いです。
+pancake	The pancake is burnt.		パンケーキが焦げました。
+oven	The oven is still hot.		オーブンはまだ熱いです。
+blender	The blender is too loud.		ミキサーがうるさいです。
+toaster	We need a new toaster.		新しいトースターが要ります。
+apron	The apron is dirty.		エプロンが汚れています。
+tablecloth	There is a stain on the tablecloth.		テーブルクロスに染みがあります。
+crispy	I like it crispy.		私はカリカリが好きです。
+greasy	This cheese is greasy.		このチーズは脂っこいです。
+bland	Without salt it's bland.		塩がないと味が薄いです。
+raw	Can you eat it raw?		生で食べられますか。
+rotten	It smells rotten.		腐った匂いがします。
+juicy	The steak is juicy.		ステーキがジューシーです。
+tough to chew	Old bread is tough to chew.		古いパンは固くて噛めないです。
+creamy	The yogurt is creamy.		ヨーグルトがクリーミーです。
+flavor	Which flavor do you like?		どんな風味が好きですか。
+burnt	It smells burnt.		焦げた匂いがします。
+congratulate	We have to congratulate him.		みんなで彼を祝うつもりです。
+comfort	How can I comfort her?		どう彼女を慰めるのですか。
+encourage	I want to encourage you.		あなたを励ますために書きます。
+praise	My boss doesn't like to praise people.		上司は褒めるのが嫌いです。
+criticize	I don't want to criticize him.		彼を批判するつもりはないです。
+ignore	We can't ignore this problem.		この問題を無視することはできません。
+interrupt	Please don't interrupt.		話を遮るのはやめてください。
+tease	You shouldn't tease your friends.		友達をからかうのはよくないです。
+threaten	You must not threaten anyone.		誰も脅すべきではありません。
+betray	He would never betray us.		彼が裏切るはずはありません。
+deceive	It's easy to deceive him.		彼を騙すのは簡単です。
+brag	There's no need to brag.		自慢するのはやめて。
+absorb	Plants need to absorb water.		植物は水を吸収する必要があります。
+collect	I want to collect coins.		コインを収集するつもりです。
+collapse	I think the bridge will collapse.		橋が崩れると思います。
+combine	I want to combine work and travel.		仕事と旅行を組み合わせるつもりです。
+explode	The battery can explode.		電池が爆発することもあります。
+float	Can this boat float?		この船は浮くのですか。
+flow	Let the water flow.		水が流れるまで待ちます。
+shrink	Clothes can shrink in hot water.		お湯で洗うと服が縮むので注意してください。
+split	We have to split the cake in four.		ケーキを四つに分けるつもりです。
+spread out	I'll spread out the blanket on the grass.		毛布を芝生に広げるつもりです。
+stack	You can stack the chairs.		椅子は積み上げることができます。
+leak	The tap might leak.		蛇口が水漏れすることもあります。
+adapt	It's not easy to adapt.		適応するのは簡単ではありません。
+amusement park	The amusement park is crowded.		遊園地は人が多いです。
+roller coaster	Let's ride the roller coaster again!		ジェットコースターにまた乗りましょう！
+Ferris wheel	The Ferris wheel turns slowly.		観覧車がゆっくり回ります。
+aquarium	The aquarium closes at six.		水族館は六時に閉まります。
+vending machine	The vending machine is broken.		自動販売機が壊れています。
+flea market	The flea market is on Sunday.		フリーマーケットは日曜日です。
+lookout point	You can see the sea from the lookout point.		展望台から海が見えます。
+binoculars	Lend me the binoculars, please.		双眼鏡を貸してください。
+sunscreen	I forgot the sunscreen.		日焼け止めを忘れました。
+sunglasses	I lost my sunglasses.		サングラスをなくしました。
+beach umbrella	The wind blew away the beach umbrella.		風でパラソルが飛びました。
+hot spring	The hot spring here is famous.		ここの温泉は有名です。
+hammock	The hammock is between two trees.		ハンモックは木の間にあります。
+picnic	The picnic is canceled because of the rain.		雨でピクニックは中止です。
+fitting room	The fitting room is free.		試着室は空いています。
+psychologist	The psychologist wrote a book.		その心理学者は本を書きました。
+philosopher	He was a famous philosopher.		彼は有名な哲学者でした。
+historian	My uncle is a historian.		おじは歴史家です。
+diplomat	My husband is a diplomat.		夫は外交官です。
+bodyguard	The bodyguard is very tall.		ボディーガードはとても背が高いです。
+locksmith	The locksmith opened the door.		鍵屋がドアを開けました。
+optician	The optician checked my eyes.		眼鏡屋で目を調べました。
+translator	He works from home as a translator.		彼は家で働く翻訳家です。
+TV host	The TV host is very funny.		司会者はとても面白いです。
+comedian	My brother is a comedian.		兄はお笑い芸人です。
+inventor	Who is the inventor of the telephone?		電話の発明家は誰ですか。
+investor	An investor must know the risks.		投資家はリスクを知るべきです。
+blurry	Without glasses, everything is blurry.		眼鏡がないとぼやけた世界です。
+damp	The coat is still damp.		コートはまだ湿っぽいです。
+invisible	I'd like to be invisible.		目に見えない人になりたいです。
+identical	My bag is identical to that one.		私のかばんはそれとそっくりです。
+waterproof	My bag is waterproof.		私のかばんは防水です。
+steep	This hill is too steep.		この丘は急すぎます。
+hollow	The wall is hollow.		壁の中は空洞です。
+rusty	Careful, that nail is rusty.		錆びた釘に注意してください。
+dusty	The attic is old and dusty.		屋根裏は古くてほこりっぽいです。
+enormous	The dog was enormous.		その犬は巨大でした。
+dimly lit	This office is too dimly lit.		この事務所は薄暗いです。
+muddy	My pants are muddy.		ズボンが泥だらけです。
+elastic	These pants are elastic.		伸縮性のあるズボンです。
+portable	Is the charger portable?		充電器は携帯用ですか。
+fertilizer	Don't use too much fertilizer.		肥料をあげすぎないでください。
+barn	The barn burned down.		納屋が燃えました。
+greenhouse	It's warm in the greenhouse.		温室の中は暖かいです。
+vineyard	This vineyard belongs to my family.		このブドウ畑は家族の物です。
+orchard	Grandpa is in the orchard.		祖父は果樹園にいます。
+pesticide	This pesticide is dangerous for bees.		この農薬はハチに危険です。
+livestock	The livestock is in the field.		家畜が野原にいます。
+beehive	There is a beehive in the tree.		木にハチの巣があります。
+windmill	The windmill is turning.		風車が回っています。
+country road	The country road is dark at night.		田舎道は夜暗いです。
+scarecrow	The scarecrow is wearing a hat.		かかしが帽子をかぶっています。
+comet	The comet has a long tail.		彗星は尾が長いです。
+shooting star	I have never seen a shooting star.		流れ星を見たことがありません。
+black hole	The black hole is mysterious.		ブラックホールは不思議です。
+space station	The space station goes around the Earth.		宇宙ステーションは地球を回っています。
+laboratory	She works in a laboratory.		彼女は研究室で働いています。
+magnet	This magnet is very strong.		この磁石はとても強いです。
+bacteria	These bacteria are not dangerous.		この細菌は危険ではありません。
+formula	This formula is simple.		この公式は簡単です。
+hydrogen	This car runs on hydrogen.		この車は水素で走ります。
+carbon dioxide	We breathe out carbon dioxide.		人は二酸化炭素を吐きます。
+intersection	This intersection is dangerous.		この交差点は危険です。
+roundabout	There are flowers on the roundabout.		ロータリーに花があります。
+streetlight	There is a streetlight in front of the house.		家の前に街灯があります。
+city hall	We got married at the city hall.		市役所で結婚しました。
+police station	The police station is next to the train station.		警察署は駅の隣です。
+fire station	The fire station is right there.		消防署はすぐそこです。
+monument	Let's meet at the monument.		記念碑の前で会いましょう。
+cemetery	There is a cemetery behind the church.		教会の後ろに墓地があります。
+graffiti	This graffiti is art.		この落書きは芸術です。
+construction site	Don't enter the construction site.		工事現場に入らないでください。
+whistle	I want to learn to whistle.		口笛を吹く練習をしたいです。
+clap	Everyone starts to clap.		みんな拍手するようになります。
+scream	There's no need to scream.		悲鳴を上げる必要はありません。
+pray	We can only pray.		祈ることしかできません。
+tiptoe	She can tiptoe.		彼女は忍び足で歩くことができます。
+hurry	There's no need to hurry.		急ぐ必要はありません。
+imitate	Can you imitate that voice?		その声を真似することができますか。
+rescue	They were able to rescue everyone.		全員を救助することができました。
+participate	Anyone can participate.		誰でも参加することができます。
+ambitious	The plan is ambitious.		野心的な計画です。
+clumsy	The waiter is clumsy.		その店員は不器用です。
+sociable	He's not very sociable.		彼はあまり社交的ではないです。
+cunning	It's a cunning plan.		ずる賢い計画です。
+naive	Don't be so naive!		そんなにお人よしではだめ！
+cowardly	I am not cowardly.		私は臆病ではありません。
+sensitive	The child is sensitive to noise.		その子は音に敏感です。
+superstitious	I'm not superstitious.		私は迷信深い人ではありません。
+cautious	Be cautious in the mountains.		山では慎重に。
+rarely	He rarely laughs.		彼はめったに笑いません。
+deliberately	He deliberately came late.		彼はわざと遅れて来ました。
+partly	It's partly my fault.		部分的には私のせいです。
+personally	I know him personally.		彼を個人的に知っています。
+frankly	Frankly, I'm tired.		正直に言うと疲れました。
+temporarily	I'm temporarily living with my brother.		一時的に兄の家に住んでいます。
+literally	What does this literally mean?		これは文字通りにはどういう意味ですか。
+hardly	I hardly know him.		彼のことはほとんど知りません。
+beforehand	I bought the tickets beforehand.		前もって切符を買いました。
+somehow	I have to get home somehow.		何とかして家に帰らなければなりません。
+freckle	It's a freckle, not a mole.		これはほくろではなくそばかすです。
+eyelash	There's an eyelash on your cheek.		頬にまつげが付いています。
+rib	The broken rib hurts.		折れた肋骨が痛いです。
+spine	The doctor examined my spine.		医者が背骨を調べました。
+skull	I saw a skull at the museum.		博物館で頭蓋骨を見ました。
+fist	He hit the door with his fist.		彼は拳でドアをたたきました。
+palm	My palm itches.		手のひらがかゆいです。
+toe	My toe is sticking out of my sock.		靴下から足の指が出ています。
+heel	The shoe rubs my heel.		靴がかかとにこすれます。
+blood vessel	This blood vessel is very narrow.		この血管はとても細いです。
+nostril	This nostril is bigger.		こちらの鼻の穴のほうが大きいです。
+hiccups	My hiccups won't stop.		しゃっくりが止まりません。
+asthma	I need medicine for my asthma.		喘息の薬が必要です。
+migraine	A dark room helps with a migraine.		偏頭痛には暗い部屋がいいです。
+sunburn	The sunburn hurts.		日焼けが痛いです。
+blister	Don't pop the blister on your foot.		足の水ぶくれをつぶさないでください。
+crutch	Give me the crutch, please.		松葉杖を取ってください。
+stretcher	The patient is on the stretcher.		患者が担架に寝ています。
+vaccine	This vaccine is safe.		このワクチンは安全です。
+syrup	The syrup is too sweet.		シロップが甘すぎます。
+nail clippers	The nail clippers are in the drawer.		爪切りは引き出しにあります。
+mosquito net	There is a hole in the mosquito net.		蚊帳に穴があります。
+clue	There is no clue yet.		まだ手がかりがありません。
+alibi	Her alibi is false.		彼女のアリバイはうそです。
+ransom	The family paid the ransom.		家族が身代金を払いました。
+drill	The drill is very loud.		ドリルはとてもうるさいです。
+hook	The hook came off.		フックが取れました。
+hose	There is a hole in the hose.		ホースに穴があります。
+chimney	We have to clean the chimney.		煙突を掃除しなければなりません。
+escalator	Take the escalator.		エスカレーターに乗ってください。
+crossword	This crossword is difficult.		このクロスワードは難しいです。
+skateboard	I want a new skateboard.		新しいスケートボードが欲しいです。
+marble	The blue marble is mine.		青いビー玉は私のです。
+rehearsal	The last rehearsal went well.		最後のリハーサルはうまくいきました。
+meadow	The meadow is full of flowers.		草原に花がいっぱいです。
+swamp	Don't cross the swamp.		沼を渡らないでください。
+canyon	A river runs through the canyon.		川が峡谷を流れています。
+lava	Lava is coming out of the volcano.		火山から溶岩が出ています。
+frost	The frost has melted.		霜が溶けました。
+oasis	This park is an oasis in the city.		この公園は町のオアシスです。
+slang	I don't understand the slang of young people.		私は若者のスラングが分かりません。
+citizenship	She has dual citizenship.		彼女は市民権を二つ持っています。
+native speaker	I want to talk like a native speaker.		ネイティブスピーカーのように話したいです。
+sculptor	Do you know this sculptor?		この彫刻家を知っていますか。
+miner	The job of a miner is dangerous.		鉱夫の仕事は危険です。
+shepherd	The shepherd is counting the sheep.		羊飼いが羊を数えています。
+nun	My aunt is a nun.		おばは修道女です。

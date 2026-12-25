@@ -1,0 +1,632 @@
+# B2+ ① · extra examples — scripts/build-pairs.mjs 가 만든 파일입니다.
+negotiate	It takes time to negotiate.		Es braucht Zeit zu verhandeln.
+agreement	There is no agreement yet.		Es gibt noch keine Vereinbarung.
+compromise	This is a good compromise.		Das ist ein guter Kompromiss.
+condition	That condition is too hard.		Diese Bedingung ist zu hart.
+proposal	He refused my proposal.		Er hat meinen Vorschlag abgelehnt.
+signature	Where is the signature?		Wo ist die Unterschrift?
+cooperate	He doesn't want to cooperate.		Er will nicht zusammenarbeiten.
+partner	I'm looking for a partner.		Ich suche einen Partner.
+interest	He only thinks of his own interest.		Er denkt nur an sein eigenes Interesse.
+give in	Sometimes you have to give in.		Manchmal muss man nachgeben.
+conflict	The conflict got worse.		Der Konflikt wurde schlimmer.
+mediate	She wants to mediate between them.		Sie will zwischen ihnen vermitteln.
+department	Our department is small.		Unsere Abteilung ist klein.
+headquarters	I'm going to headquarters tomorrow.		Morgen fahre ich in die Zentrale.
+branch	The branch is near the station.		Die Filiale ist am Bahnhof.
+secretary	The secretary is busy now.		Die Sekretärin ist gerade beschäftigt.
+intern	The intern comes early every day.		Der Praktikant kommt jeden Tag früh.
+founder	He is the founder of this company.		Er ist der Gründer dieser Firma.
+staff	We are short of staff.		Uns fehlt Personal.
+duties	He knows the duties well.		Er kennt die Tätigkeit gut.
+minutes	Who is writing the minutes?		Wer schreibt das Protokoll?
+working hours	What are your working hours?		Wie ist die Arbeitszeit?
+paid leave	Paid leave is important.		Der bezahlte Urlaub ist wichtig.
+stock	He bought one stock.		Er hat eine Aktie gekauft.
+interest on savings	I have to pay interest on savings.		Ich muss die Zinsen bezahlen.
+real estate	Real estate is expensive.		Eine Immobilie ist teuer.
+exchange rate	What is the exchange rate?		Wie ist der Wechselkurs?
+banknote	This banknote is fake.		Dieser Geldschein ist falsch.
+coin	This coin is old.		Diese Münze ist alt.
+vault	The money is in the vault.		Das Geld ist im Tresor.
+bankruptcy	The company avoided bankruptcy.		Die Firma hat den Bankrott vermieden.
+fortune	Her fortune is huge.		Ihr Vermögen ist riesig.
+transfer money	Can I transfer money here?		Kann ich hier Geld überweisen?
+accountant	My brother is an accountant.		Mein Bruder ist Buchhalter.
+landlord	I'll call the landlord.		Ich rufe den Vermieter an.
+tenant	I'm looking for a tenant.		Ich suche einen Mieter.
+deposit	I got the deposit back.		Ich habe die Kaution zurückbekommen.
+studio	This studio is bright.		Dieses Einzimmerapartment ist hell.
+balcony	The balcony is big.		Der Balkon ist groß.
+basement	The bicycle is in the basement.		Das Fahrrad ist im Keller.
+attic	The attic is hot in summer.		Der Dachboden ist im Sommer heiß.
+ceiling	The ceiling is white.		Die Decke ist weiß.
+hallway	The hallway is long.		Der Flur ist lang.
+garage	Please close the garage door.		Bitte die Tür der Garage schließen.
+fence	The dog jumped over the fence.		Der Hund ist über den Zaun gesprungen.
+doorbell	Did you hear the doorbell?		Hast du die Klingel gehört?
+courthouse	I have to go to the courthouse tomorrow.		Ich muss morgen ins Gerichtsgebäude.
+suspect	The suspect ran away.		Der Verdächtige ist geflohen.
+victim	We must help the victim.		Wir müssen dem Opfer helfen.
+murder	This book is about a murder.		In diesem Buch geht es um einen Mord.
+fine	The fine is high.		Die Geldstrafe ist hoch.
+fraud	Beware of fraud.		Vorsicht vor Betrug.
+illegal	Is it illegal here?		Ist das hier illegal?
+legal	Is that legal?		Ist das legal?
+sue	You can sue.		Sie können klagen.
+defend	Who will defend me?		Wer wird mich verteidigen?
+confess	You should confess.		Du musst gestehen.
+detective	I want to be a detective.		Ich möchte Detektiv werden.
+ambassador	I spoke with the ambassador.		Ich habe mit dem Botschafter gesprochen.
+embassy	The embassy is closed today.		Die Botschaft ist heute geschlossen.
+parliament	There are many people in front of parliament.		Vor dem Parlament sind viele Leute.
+mayor	The new mayor is a woman.		Der neue Bürgermeister ist eine Frau.
+candidate	She is a good candidate.		Sie ist ein guter Kandidat.
+dictator	The dictator was cruel.		Der Diktator war grausam.
+revolution	The revolution changed everything.		Die Revolution hat alles verändert.
+treaty	This treaty is important.		Dieser Friedensvertrag ist wichtig.
+flag	The flag is red and white.		Die Flagge ist rot und weiß.
+refugee	The refugee needs a home.		Der Flüchtling braucht ein Zuhause.
+protester	The protester shouted.		Der Demonstrant hat geschrien.
+speech	I have to prepare a speech.		Ich muss eine Rede vorbereiten.
+soldier	My grandfather was a soldier.		Mein Großvater war Soldat.
+army	The army entered the city.		Die Armee kam in die Stadt.
+weapon	He had no weapon.		Er hatte keine Waffe.
+gun	The police officer has a gun.		Der Polizist hat eine Pistole.
+bomb	They found an old bomb.		Sie haben eine alte Bombe gefunden.
+enemy	The enemy is near.		Der Feind ist nah.
+battle	Many people died in the battle.		Viele Menschen starben in der Schlacht.
+victory	It was a big victory.		Es war ein großer Sieg.
+defeat	The defeat was painful.		Die Niederlage war schmerzhaft.
+attack	This dog can attack.		Dieser Hund kann angreifen.
+surrender	We will not surrender.		Wir werden uns nicht ergeben.
+hero	Every child loves a hero.		Jedes Kind liebt einen Helden.
+muscle	The heart is a muscle.		Das Herz ist ein Muskel.
+lung	The doctor is listening to the lung.		Der Arzt hört die Lunge ab.
+liver	Alcohol is bad for the liver.		Alkohol ist schlecht für die Leber.
+kidney	She needs a kidney.		Sie braucht eine Niere.
+nerve	This nerve goes to the arm.		Dieser Nerv geht bis zum Arm.
+cell	I saw a cell under the microscope.		Ich habe eine Zelle unter dem Mikroskop gesehen.
+elbow	I hit my elbow.		Ich habe mir den Ellbogen gestoßen.
+wrist	She has a thin wrist.		Sie hat ein dünnes Handgelenk.
+ankle	My ankle still hurts.		Der Knöchel tut noch weh.
+thumb	The baby is sucking a thumb.		Das Baby lutscht am Daumen.
+fingernail	The fingernail is too long.		Der Fingernagel ist zu lang.
+forehead	He has a wide forehead.		Er hat eine breite Stirn.
+cheek	One cheek is red.		Die Wange ist rot.
+chin	My chin hurts.		Mein Kinn tut weh.
+lip	I bit my lip.		Ich habe mir auf die Lippe gebissen.
+tongue	Show me your tongue.		Zeigen Sie mir die Zunge.
+eyebrow	She raised an eyebrow.		Sie hob eine Augenbraue.
+operating room	You can't enter the operating room.		Man darf den Operationssaal nicht betreten.
+waiting room	The waiting room is full.		Das Wartezimmer ist voll.
+bandage	The bandage is too tight.		Der Verband ist zu eng.
+band-aid	I put a band-aid on the cut.		Ich habe ein Pflaster auf die Wunde geklebt.
+wheelchair	I'll push the wheelchair.		Ich schiebe den Rollstuhl.
+virus	The virus spreads fast.		Das Virus verbreitet sich schnell.
+germ	Soap kills the germ.		Seife tötet den Keim.
+cancer	They found the cancer early.		Man hat den Krebs früh gefunden.
+diabetes	Sweets are bad for diabetes.		Süßes ist schlecht bei Diabetes.
+blood pressure	The blood pressure is high.		Der Blutdruck ist hoch.
+pregnant	My sister is pregnant.		Meine Schwester ist schwanger.
+vomit	The child started to vomit.		Das Kind fing an, sich zu übergeben.
+sneeze	I have to sneeze.		Ich muss niesen.
+thermometer	The thermometer says 38 degrees.		Das Thermometer zeigt 38 Grad.
+side effect	Sleepiness is a side effect.		Müdigkeit ist eine Nebenwirkung.
+spoon	I eat with a spoon.		Ich esse mit einem Löffel.
+fork	Do you have a fork?		Haben Sie eine Gabel?
+knife	Be careful with the knife.		Sei vorsichtig mit dem Messer.
+plate	There is bread on the plate.		Auf dem Teller liegt Brot.
+bowl	This bowl is empty.		Diese Schüssel ist leer.
+pot	I boil water in the pot.		Ich koche Wasser im Topf.
+frying pan	This frying pan is heavy.		Diese Pfanne ist schwer.
+kettle	I bought a new kettle.		Ich habe einen neuen Wasserkocher gekauft.
+microwave	The microwave is broken.		Die Mikrowelle ist kaputt.
+cutting board	The cutting board is made of wood.		Das Schneidebrett ist aus Holz.
+lid	The lid won't open.		Der Deckel geht nicht auf.
+tray	The tray is heavy.		Das Tablett ist schwer.
+sink	The sink is clogged.		Das Spülbecken ist verstopft.
+faucet	The faucet is leaking.		Der Wasserhahn tropft.
+cucumber	I put cucumber in the salad.		Ich gebe Gurke in den Salat.
+cabbage	I'm making cabbage soup.		Ich mache eine Suppe mit Kohl.
+spinach	The child hates spinach.		Das Kind mag keinen Spinat.
+mushroom	I found a mushroom in the forest.		Ich habe im Wald einen Pilz gefunden.
+eggplant	The eggplant is purple.		Die Aubergine ist lila.
+pumpkin	I like pumpkin soup.		Ich mag Suppe aus Kürbis.
+corn	The chicken is eating corn.		Das Huhn frisst Mais.
+bean	I planted a bean.		Ich habe eine Bohne gepflanzt.
+garlic	No garlic, please.		Bitte keinen Knoblauch.
+ginger	Ginger is good for a cold.		Ingwer ist gut gegen Erkältung.
+wheat	He grows wheat.		Er baut Weizen an.
+peanut	Have a peanut.		Nimm eine Erdnuss.
+peach	One peach, please.		Einen Pfirsich, bitte.
+pear	This pear is still hard.		Diese Birne ist noch hart.
+cherry	This cherry is sour.		Diese Kirsche ist sauer.
+lemon	I put lemon in my tea.		Ich gebe Zitrone in den Tee.
+pineapple	There is pineapple on the pizza.		Auf der Pizza ist Ananas.
+mango	I drink mango juice.		Ich trinke Saft aus Mango.
+plum	Do you want a plum?		Willst du eine Pflaume?
+coconut	How do you open a coconut?		Wie öffnet man eine Kokosnuss?
+walnut	The squirrel is eating a walnut.		Das Eichhörnchen frisst eine Walnuss.
+seed	This seed is very small.		Dieser Samen ist sehr klein.
+peel	The peel is thick.		Die Schale ist dick.
+ripe	This melon isn't ripe yet.		Diese Melone ist noch nicht reif.
+vinegar	The smell of vinegar is strong.		Der Essig riecht stark.
+soy sauce	We're out of soy sauce.		Die Sojasoße ist alle.
+honey	Bees make honey.		Bienen machen Honig.
+jam	Grandma is making jam.		Oma kocht Marmelade.
+cookie	This cookie is crispy.		Dieser Keks ist knusprig.
+candy	I gave the child some candy.		Ich habe dem Kind ein Bonbon gegeben.
+chocolate	The chocolate melted.		Die Schokolade ist geschmolzen.
+ice cream	The ice cream is melting.		Das Eis schmilzt.
+champagne	The champagne is cold.		Der Champagner ist kalt.
+wine	This wine is expensive.		Dieser Wein ist teuer.
+orange juice	There is no orange juice.		Es gibt keinen Orangensaft.
+yogurt	The yogurt is in the fridge.		Der Joghurt ist im Kühlschrank.
+tasteless	Without salt it's tasteless.		Ohne Salz ist es geschmacklos.
+shrimp	I have a shrimp allergy.		Ich bin gegen die Garnele allergisch.
+crab	I saw a crab on the beach.		Ich habe am Strand eine Krabbe gesehen.
+squid	I like fried squid.		Ich mag gebratenen Tintenfisch.
+salmon	Salmon is pink.		Der Lachs ist rosa.
+tuna	The tuna swims fast.		Der Thunfisch schwimmt schnell.
+oyster	This oyster is fresh.		Diese Auster ist frisch.
+sausage	The sausage is salty.		Die Wurst ist salzig.
+ham	Please slice the ham thinly.		Bitte schneiden Sie den Schinken dünn.
+lamb	The lamb is tender.		Das Lammfleisch ist zart.
+turkey	A turkey is bigger than a chicken.		Ein Truthahn ist größer als ein Huhn.
+fishbone	A fishbone is stuck in my throat.		Mir steckt eine Gräte im Hals.
+vegetarian	A vegetarian doesn't eat meat.		Ein Vegetarier isst kein Fleisch.
+broom	I sweep the floor with a broom.		Ich fege den Boden mit dem Besen.
+bucket	There is a hole in the bucket.		Der Eimer hat ein Loch.
+rag	The rag is dirty.		Der Lappen ist schmutzig.
+hammer	The hammer is too heavy.		Der Hammer ist zu schwer.
+nail	I stepped on a nail.		Ich bin auf einen Nagel getreten.
+screw	Tighten the screw.		Zieh die Schraube fest.
+scissors	The scissors don't cut.		Die Schere schneidet nicht.
+ladder	He fell off the ladder.		Er ist von der Leiter gefallen.
+rope	The rope broke.		Das Seil ist gerissen.
+glue	I fixed it with glue.		Ich habe es mit Klebstoff geklebt.
+light bulb	The light bulb burned out.		Die Glühbirne ist kaputt.
+flashlight	It's dark; we need a flashlight.		Es ist dunkel, wir brauchen eine Taschenlampe.
+switch	Press the switch.		Drück den Schalter.
+pillow	I bought a new pillow.		Ich habe ein neues Kissen gekauft.
+blanket	This blanket is warm.		Diese Wolldecke ist warm.
+quilt	The quilt is on the floor.		Die Bettdecke liegt auf dem Boden.
+curtain	The curtain is blue.		Der Vorhang ist blau.
+carpet	We have to clean the carpet.		Wir müssen den Teppich reinigen.
+drawer	The drawer won't open.		Die Schublade geht nicht auf.
+shelf	The shelf is empty.		Das Regal ist leer.
+closet	The coat is in the closet.		Der Mantel ist im Schrank.
+alarm clock	I set the alarm clock for seven.		Ich habe den Wecker auf sieben gestellt.
+picture frame	I put the photo in a picture frame.		Ich habe das Foto in einen Bilderrahmen gesteckt.
+vase	Who broke the vase?		Wer hat die Vase zerbrochen?
+fan	The fan is loud.		Der Ventilator ist laut.
+bathtub	We don't have a bathtub.		Wir haben keine Badewanne.
+sweater	This sweater is warm.		Dieser Pullover ist warm.
+vest	The vest is too small.		Die Weste ist zu klein.
+suit	The suit looks good on you.		Der Anzug steht dir gut.
+tie	The red tie is nice.		Die rote Krawatte ist schön.
+belt	This belt is leather.		Dieser Gürtel ist aus Leder.
+glove	Is this your glove?		Ist das dein Handschuh?
+scarf	This scarf is soft.		Dieser Schal ist weich.
+button	Can you sew on the button?		Kannst du den Knopf annähen?
+pocket	There is a hole in my pocket.		Meine Hosentasche hat ein Loch.
+sleeve	There is a stain on the sleeve.		Auf dem Ärmel ist ein Fleck.
+necklace	This necklace is silver.		Diese Halskette ist aus Silber.
+earring	I found the earring!		Ich habe den Ohrring gefunden!
+fabric	I have to buy more fabric.		Ich muss mehr Stoff kaufen.
+cotton	Cotton is good for summer.		Baumwolle ist gut für den Sommer.
+leather	Is this real leather?		Ist das echtes Leder?
+silk	This dress is silk.		Dieses Kleid ist aus Seide.
+wool	This is pure wool.		Das ist reine Wolle.
+needle	I pricked my hand with a needle.		Ich habe mich mit der Nadel in die Hand gestochen.
+thread	Do you have red thread?		Hast du einen roten Faden?
+sew	Grandma taught me to sew.		Oma hat mir das Nähen beigebracht.
+stain	It's a coffee stain.		Das ist ein Fleck von Kaffee.
+fashion	Fashion changes fast.		Die Mode ändert sich schnell.
+pattern	The pattern is too complicated.		Das Muster ist zu kompliziert.
+striped	This cat is striped.		Diese Katze ist gestreift.
+loose	I like loose clothes.		Ich mag es locker.
+makeup	I don't wear makeup.		Ich trage keine Schminke.
+lipstick	How much is this lipstick?		Was kostet dieser Lippenstift?
+perfume	I put on too much perfume.		Ich habe zu viel Parfüm benutzt.
+comb	The comb is in the bag.		Der Kamm ist in der Tasche.
+toothbrush	I forgot my toothbrush.		Ich habe meine Zahnbürste vergessen.
+toothpaste	Please buy toothpaste.		Kauf bitte Zahnpasta.
+shampoo	This shampoo smells nice.		Dieses Shampoo riecht gut.
+shave	He doesn't like to shave.		Er mag es nicht, sich zu rasieren.
+beard	His beard is white.		Sein Bart ist weiß.
+bald	He was bald at thirty.		Mit dreißig war er kahl.
+curly	The baby's hair is curly.		Das Haar des Babys ist lockig.
+wrinkle	A wrinkle is natural.		Eine Falte ist natürlich.
+tattoo	Does a tattoo hurt?		Tut ein Tattoo weh?
+fox	The fox has a long tail.		Der Fuchs hat einen langen Schwanz.
+wolf	A wolf looks like a dog.		Der Wolf sieht aus wie ein Hund.
+deer	The deer eats grass.		Der Hirsch frisst Gras.
+giraffe	The giraffe eats leaves.		Die Giraffe frisst Blätter.
+zebra	The zebra is black and white.		Das Zebra ist schwarz-weiß.
+camel	I have ridden a camel.		Ich bin schon auf einem Kamel geritten.
+squirrel	There is a squirrel in the park.		Im Park ist ein Eichhörnchen.
+frog	The frog jumped into the water.		Der Frosch ist ins Wasser gesprungen.
+turtle	A turtle lives a long time.		Eine Schildkröte lebt lange.
+crocodile	The crocodile has many teeth.		Das Krokodil hat viele Zähne.
+bat	There is a bat in the cave.		In der Höhle ist eine Fledermaus.
+tail	I stepped on the cat's tail.		Ich bin der Katze auf den Schwanz getreten.
+whale	I saw a whale from the boat.		Ich habe vom Schiff einen Wal gesehen.
+dolphin	The dolphin jumped!		Der Delfin ist gesprungen!
+shark	The shark is coming closer!		Der Hai kommt näher!
+octopus	The octopus hid under a rock.		Die Krake hat sich unter einem Felsen versteckt.
+penguin	This penguin is cute.		Dieser Pinguin ist süß.
+eagle	The eagle has good eyes.		Der Adler hat gute Augen.
+owl	I hear an owl at night.		Nachts höre ich eine Eule.
+pigeon	There is a pigeon on the roof.		Auf dem Dach sitzt eine Taube.
+wing	The wing is beautiful.		Der Flügel ist schön.
+feather	I picked up a white feather.		Ich habe eine weiße Feder aufgehoben.
+nest	There are three eggs in the nest.		Im Nest sind drei Eier.
+seashell	This seashell is pretty.		Diese Muschel ist hübsch.
+ant	The ant is very small.		Die Ameise ist sehr klein.
+bee	The bee is on the flower.		Die Biene ist auf der Blume.
+spider	A spider is not an insect.		Die Spinne ist kein Insekt.
+butterfly	The butterfly flew away.		Der Schmetterling ist weggeflogen.
+mosquito	A mosquito bit me.		Eine Mücke hat mich gestochen.
+housefly	I caught the housefly.		Ich habe die Fliege gefangen.
+farm	There are many animals on the farm.		Auf dem Bauernhof gibt es viele Tiere.
+goat	They make cheese from goat milk.		Aus der Milch der Ziege macht man Käse.
+donkey	The donkey carries the load.		Der Esel trägt die Last.
+harvest	The harvest starts in autumn.		Die Ernte beginnt im Herbst.
+plant a tree	You can plant a tree in spring.		Im Frühling kann man einen Baum pflanzen.
+tractor	The tractor is noisy.		Der Traktor ist laut.
+root	The root needs water.		Die Wurzel braucht Wasser.
+twig	The twig broke.		Der Ast ist abgebrochen.
+rose	A rose has thorns.		Eine Rose hat Dornen.
+sunflower	The sunflower is yellow.		Die Sonnenblume ist gelb.
+tulip	One red tulip, please.		Eine rote Tulpe, bitte.
+bouquet	This bouquet is for Mom.		Dieser Blumenstrauß ist für Mama.
+pine	The pine is green in winter too.		Die Kiefer ist auch im Winter grün.
+bamboo	Bamboo grows fast.		Bambus wächst schnell.
+cactus	Don't touch the cactus.		Fass den Kaktus nicht an.
+lawn	I have to mow the lawn.		Ich muss den Rasen mähen.
+bloom	This tree can bloom in April.		Dieser Baum kann im April blühen.
+flowerpot	There is a flowerpot by the window.		Am Fenster steht ein Blumentopf.
+waterfall	I can hear the waterfall.		Ich höre den Wasserfall.
+cave	This cave is very old.		Diese Höhle ist sehr alt.
+cliff	You can see the sea from the cliff.		Von der Klippe sieht man das Meer.
+rock	The rock is slippery.		Der Felsen ist rutschig.
+mud	Pigs like mud.		Schweine mögen Schlamm.
+dust	The dust makes me cough.		Der Staub bringt mich zum Husten.
+summit	There is snow on the summit.		Auf dem Gipfel liegt Schnee.
+continent	Africa is a hot continent.		Afrika ist ein heißer Kontinent.
+coast	The coast is beautiful.		Die Küste ist schön.
+hill	The hill is not high.		Der Hügel ist nicht hoch.
+water source	We found a water source in the forest.		Wir haben im Wald eine Quelle gefunden.
+rainbow	The rainbow is beautiful.		Der Regenbogen ist schön.
+drizzle	It's just drizzle; no umbrella needed.		Es ist nur Nieselregen, kein Schirm nötig.
+hail	There was hail yesterday.		Gestern gab es Hagel.
+avalanche	The avalanche hit the village.		Die Lawine traf das Dorf.
+shelter	Go to the shelter!		Gehen Sie in die Notunterkunft!
+survivor	The survivor needs water.		Der Überlebende braucht Wasser.
+ruins	The ruins are very old.		Die Ruine ist sehr alt.
+wheel	The bicycle wheel is bent.		Das Rad vom Fahrrad ist verbogen.
+tire	A new tire is expensive.		Ein neuer Reifen ist teuer.
+engine	The engine sounds strange.		Der Motor klingt komisch.
+brake	The brake doesn't work.		Die Bremse funktioniert nicht.
+steering wheel	The steering wheel is on the left.		Das Lenkrad ist links.
+seat belt	A seat belt saves lives.		Der Sicherheitsgurt rettet Leben.
+gasoline	Gasoline went up again.		Benzin ist wieder teurer geworden.
+gas station	Let's meet at the gas station.		Treffen wir uns an der Tankstelle.
+truck	He drives a truck.		Er fährt einen Lastwagen.
+motorcycle	Can you ride a motorcycle?		Kannst du Motorrad fahren?
+overtake	He wants to overtake us.		Er will uns überholen.
+tunnel	We go through the tunnel.		Wir fahren durch den Tunnel.
+pilot	I want to be a pilot.		Ich möchte Pilot werden.
+flight attendant	My sister is a flight attendant.		Meine Schwester ist Flugbegleiterin.
+passenger	The last passenger is on board.		Der letzte Passagier ist an Bord.
+boarding pass	I lost my boarding pass.		Ich habe meine Bordkarte verloren.
+take off	We can't take off because of the fog.		Wegen Nebel können wir nicht abheben.
+land	The plane can land here.		Das Flugzeug kann hier landen.
+runway	The runway is short.		Die Landebahn ist kurz.
+aisle seat	I prefer an aisle seat.		Ich nehme lieber einen Gangplatz.
+captain	I want to talk to the captain.		Ich möchte mit dem Kapitän sprechen.
+lighthouse	Let's walk to the lighthouse.		Gehen wir zum Leuchtturm.
+anchor	The anchor is very heavy.		Der Anker ist sehr schwer.
+life jacket	The life jacket is under the seat.		Die Schwimmweste ist unter dem Sitz.
+seasickness	Do you have something for seasickness?		Haben Sie etwas gegen die Seekrankheit?
+principal	I want to see the principal.		Ich möchte den Schulleiter sprechen.
+kindergarten	Kindergarten opens at nine.		Der Kindergarten öffnet um neun.
+elementary school	She teaches at an elementary school.		Sie unterrichtet an der Grundschule.
+high school	I miss high school.		Ich vermisse das Gymnasium.
+school uniform	I don't like the school uniform.		Ich mag die Uniform nicht.
+class timetable	I lost my class timetable.		Ich habe meinen Stundenplan verloren.
+recess	Recess lasts ten minutes.		Die Pause dauert zehn Minuten.
+cafeteria	The cafeteria is cheap.		Die Mensa ist billig.
+dormitory	The dormitory is noisy.		Das Wohnheim ist laut.
+copy	You have to copy this sentence.		Du musst diesen Satz abschreiben.
+underline	I like to underline the important parts.		Ich mag es, Wichtiges zu unterstreichen.
+notes	Where are my notes?		Wo sind meine Notizen?
+eraser	The eraser is under the desk.		Der Radiergummi ist unter dem Tisch.
+ruler	This ruler is 30 centimeters long.		Dieses Lineal ist 30 Zentimeter lang.
+pencil	The pencil broke.		Der Bleistift ist abgebrochen.
+notebook	I bought a new notebook.		Ich habe ein neues Heft gekauft.
+envelope	The envelope is empty.		Der Umschlag ist leer.
+postage stamp	This postage stamp is rare.		Diese Briefmarke ist selten.
+postcard	The postcard is pretty.		Die Postkarte ist schön.
+calendar	I'll write it on the calendar.		Ich schreibe es in den Kalender.
+calculator	The calculator is broken.		Der Taschenrechner ist kaputt.
+printer	The new printer is fast.		Der neue Drucker ist schnell.
+sticky tape	We need more sticky tape.		Wir brauchen mehr Klebeband.
+trash can	The trash can is full.		Der Papierkorb ist voll.
+physics	He teaches physics.		Er unterrichtet Physik.
+chemistry	I studied chemistry at university.		Ich habe Chemie studiert.
+biology	I'm reading a biology book.		Ich lese ein Buch über Biologie.
+atom	The atom is the basis of everything.		Das Atom ist die Basis von allem.
+oxygen	There is little oxygen on the mountain.		Auf dem Berg gibt es wenig Sauerstoff.
+gas	Did you turn off the gas?		Hast du das Gas ausgemacht?
+gravity	The apple falls because of gravity.		Der Apfel fällt wegen der Schwerkraft.
+microscope	This microscope is expensive.		Dieses Mikroskop ist teuer.
+lab	Don't eat in the lab.		Bitte nicht im Labor essen.
+evolution	It's a book about evolution.		Es ist ein Buch über die Evolution.
+gene	Scientists found a new gene.		Forscher haben ein neues Gen gefunden.
+liquid	What is this liquid?		Was ist diese Flüssigkeit?
+astronaut	My son wants to be an astronaut.		Mein Sohn will Astronaut werden.
+rocket	The rocket leaves tomorrow.		Die Rakete startet morgen.
+satellite	The moon is a satellite of the Earth.		Der Mond ist ein Satellit der Erde.
+galaxy	There are many stars in the galaxy.		In der Galaxie gibt es viele Sterne.
+alien	The alien is green.		Der Außerirdische ist grün.
+telescope	I got a telescope for my birthday.		Ich habe zum Geburtstag ein Teleskop bekommen.
+add	He can add numbers.		Er kann Zahlen addieren.
+multiply	The child is learning to multiply.		Das Kind lernt zu multiplizieren.
+divide	It's harder to divide.		Es ist schwerer zu dividieren.
+average	It's above the average.		Es liegt über dem Durchschnitt.
+percentage	The percentage is high.		Der Prozentsatz ist hoch.
+triangle	A triangle has three sides.		Ein Dreieck hat drei Seiten.
+circle	The child is drawing a circle.		Das Kind malt einen Kreis.
+film director	He is a famous film director.		Er ist ein berühmter Regisseur.
+actress	She wants to be an actress.		Sie will Schauspielerin werden.
+leading role	Who has the leading role?		Wer spielt die Hauptrolle?
+horror movie	This horror movie is really scary.		Dieser Horrorfilm ist wirklich gruselig.
+comedy	That comedy isn't funny.		Diese Komödie ist nicht lustig.
+documentary	Did you see the documentary?		Hast du den Dokumentarfilm gesehen?
+comic book	This comic book is fun.		Dieser Comic ist lustig.
+subtitles	Please turn on the subtitles.		Mach bitte die Untertitel an.
+TV channel	This TV channel only shows news.		Dieser Fernsehsender zeigt nur Nachrichten.
+remote control	The remote control has no batteries.		Die Fernbedienung hat keine Batterien.
+record	How do I record a video?		Wie kann ich ein Video aufnehmen?
+plot	I didn't understand the plot.		Ich habe die Handlung nicht verstanden.
+piano	The piano is in the living room.		Das Klavier ist im Wohnzimmer.
+guitar	This guitar is old.		Diese Gitarre ist alt.
+violin	The violin is difficult.		Die Geige ist schwierig.
+drum	The child is beating the drum.		Das Kind schlägt die Trommel.
+flute	The flute is light.		Die Flöte ist leicht.
+choir	The choir was wonderful.		Der Chor war wunderbar.
+rhythm	The rhythm is too fast.		Der Rhythmus ist zu schnell.
+melody	The melody stays in my head.		Die Melodie bleibt mir im Kopf.
+composer	Who is your favorite composer?		Wer ist dein liebster Komponist?
+lyrics	The lyrics are beautiful.		Der Liedtext ist schön.
+loudspeaker	I bought a new loudspeaker.		Ich habe einen neuen Lautsprecher gekauft.
+headphones	These headphones sound good.		Diese Kopfhörer klingen gut.
+literature	I want to read Korean literature.		Ich möchte koreanische Literatur lesen.
+fairy tale	It's just a fairy tale.		Das ist nur ein Märchen.
+legend	The legend is very old.		Die Legende ist sehr alt.
+paragraph	This paragraph is too long.		Dieser Absatz ist zu lang.
+chapter	I'll read one more chapter.		Ich lese noch ein Kapitel.
+publisher	I work for a publisher.		Ich arbeite bei einem Verlag.
+poet	He is a poet and a painter.		Er ist Dichter und Maler.
+topic	Let's change the topic.		Wechseln wir das Thema.
+quote	I'll start with a quote.		Ich beginne mit einem Zitat.
+first draft	I finished the first draft.		Ich habe den Entwurf fertig.
+summarize	It's hard to summarize in one sentence.		Es ist schwer, das in einem Satz zusammenzufassen.
+spelling	English spelling is hard.		Die englische Rechtschreibung ist schwer.
+paintbrush	I need a thinner paintbrush.		Ich brauche einen dünneren Pinsel.
+paint	There is no blue paint.		Es gibt keine blaue Farbe zum Malen.
+portrait	He painted my portrait.		Er hat mein Porträt gemalt.
+statue	The statue is famous.		Die Statue ist berühmt.
+masterpiece	He left behind a masterpiece.		Er hat ein Meisterwerk hinterlassen.
+art gallery	She opened an art gallery.		Sie hat eine Galerie eröffnet.
+pottery	I'm learning pottery.		Ich lerne, wie man Keramik macht.
+design	I like this design better.		Dieses Design gefällt mir besser.
+lens	Don't touch the lens.		Fass das Objektiv nicht an.
+photographer	He is a wedding photographer.		Er ist Fotograf für Hochzeiten.
+black and white	Old movies were black and white.		Alte Filme waren schwarz-weiß.
+color in	You can color in this flower.		Du kannst diese Blume ausmalen.
+volleyball	Volleyball is fun.		Volleyball macht Spaß.
+boxing	He practices boxing.		Er übt das Boxen.
+skiing	Skiing is expensive.		Skifahren ist teuer.
+ice skating	Ice skating is hard.		Eislaufen ist schwer.
+marathon	The marathon is 42 kilometers.		Der Marathon ist 42 Kilometer lang.
+Olympics	I'm watching the Olympics.		Ich schaue die Olympischen Spiele.
+medal	The medal is heavy.		Die Medaille ist schwer.
+champion	The champion lost!		Der Weltmeister hat verloren!
+referee	The referee was wrong.		Der Schiedsrichter lag falsch.
+stadium	The new stadium is very big.		Das neue Stadion ist sehr groß.
+world record	That world record is old.		Dieser Rekord der Welt ist alt.
+cheer	Will you cheer for me?		Wirst du mich anfeuern?
+camping	Camping is fun.		Zelten macht Spaß.
+tent	The tent is wet.		Das Zelt ist nass.
+sleeping bag	Don't forget your sleeping bag.		Vergiss deinen Schlafsack nicht.
+campfire	The campfire went out.		Das Lagerfeuer ist aus.
+compass	We need a compass.		Wir brauchen einen Kompass.
+fishing	Fishing takes patience.		Angeln braucht Geduld.
+hunter	The hunter has two dogs.		Der Jäger hat zwei Hunde.
+path	The path is narrow.		Der Pfad ist schmal.
+adventure	He loves adventure.		Er liebt das Abenteuer.
+explore	We can explore the cave.		Wir können die Höhle erforschen.
+swimming pool	The swimming pool is cold.		Das Schwimmbad ist kalt.
+swimsuit	This swimsuit is too small.		Dieser Badeanzug ist zu klein.
+doll	This doll was my grandma's.		Diese Puppe gehörte meiner Oma.
+puzzle	I finished the puzzle!		Ich habe das Puzzle fertig!
+chess	Grandpa taught me chess.		Opa hat mir Schach beigebracht.
+dice	Where are the dice?		Wo ist der Würfel?
+balloon	I want the red balloon, please.		Ich möchte den roten Luftballon.
+kite	We fly a kite in the park.		Wir lassen im Park einen Drachen steigen.
+swing	The swing is broken.		Die Schaukel ist kaputt.
+playground	The playground is over there.		Der Spielplatz ist dort drüben.
+magic	Children love magic.		Kinder lieben Zauberei.
+circus	I went to the circus as a child.		Als Kind war ich im Zirkus.
+clown	I'm afraid of the clown.		Ich habe Angst vor dem Clown.
+riddle	This riddle is too easy.		Dieses Rätsel ist zu leicht.
+hide	Where can I hide?		Wo kann man sich verstecken?
+modest	Stay modest, even with success.		Bleib bescheiden, auch mit Erfolg.
+loyal	He is a loyal friend.		Als Freund ist er treu.
+diligent	That student is diligent.		Dieser Schüler ist fleißig.
+curiosity	I opened the box out of curiosity.		Ich habe die Kiste aus Neugier geöffnet.
+patience	Thank you for your patience.		Danke für Ihre Geduld.
+courage	His courage is amazing.		Sein Mut ist unglaublich.
+wisdom	There is wisdom in her words.		In ihren Worten liegt Weisheit.
+kindness	Kindness costs nothing.		Freundlichkeit kostet nichts.
+talent	Talent is not enough.		Talent allein reicht nicht.
+genius	I'm not a genius.		Ich bin kein Genie.
+charming	This village is charming.		Dieses Dorf ist charmant.
+realistic	This plan is not realistic.		Dieser Plan ist nicht realistisch.
+stubborn	Don't be so stubborn.		Sei nicht so stur.
+cruel	The world is sometimes cruel.		Die Welt ist manchmal grausam.
+greedy	Don't be greedy.		Sei nicht gierig.
+arrogant	It sounded arrogant.		Es klang arrogant.
+careless	He is careless when driving.		Beim Fahren ist er nachlässig.
+coward	I'm not a coward.		Ich bin kein Feigling.
+liar	Nobody believes a liar.		Niemand glaubt einem Lügner.
+moody	My son is often moody.		Mein Sohn ist oft launisch.
+indifferent	Don't act so indifferent.		Tu nicht so gleichgültig.
+aggressive	Why are you so aggressive?		Warum bist du so aggressiv?
+talkative	He gets talkative when he drinks.		Er wird gesprächig, wenn er trinkt.
+boast	I don't want to boast.		Ich will nicht angeben.
+terror	I saw terror in his eyes.		Ich sah den Schrecken in seinen Augen.
+despair	He sang in despair.		Er sang in seiner Verzweiflung.
+passion	She speaks with passion.		Sie spricht mit Leidenschaft.
+homesickness	Homesickness goes away.		Das Heimweh geht vorbei.
+admiration	Everyone looked in admiration.		Alle schauten voller Bewunderung.
+relief	She cried with relief.		Sie weinte vor Erleichterung.
+disgust	I feel disgust.		Ich fühle Ekel.
+pity	I feel pity for that dog.		Ich habe Mitleid mit dem Hund.
+tragedy	The story ends in tragedy.		Die Geschichte endet als Tragödie.
+miracle	We need a miracle.		Wir brauchen ein Wunder.
+nightmare	The trip was a nightmare.		Die Reise war ein Albtraum.
+grin	He answered with a grin.		Er antwortete mit einem Lächeln.
+memory	Her memory is amazing.		Ihr Gedächtnis ist unglaublich.
+logic	I don't understand your logic.		Ich verstehe deine Logik nicht.
+instinct	It's just instinct.		Das ist nur Instinkt.
+conscience	He has no conscience.		Er hat kein Gewissen.
+soul	Music is good for the soul.		Musik tut der Seele gut.
+philosophy	That is my philosophy of life.		Das ist meine Philosophie des Lebens.
+concept	Please explain the concept.		Erklären Sie bitte den Begriff.
+prejudice	Please listen without prejudice.		Hören Sie bitte ohne Vorurteil zu.
+misunderstanding	There was a misunderstanding.		Es gab ein Missverständnis.
+illusion	Don't live in an illusion.		Leb nicht in einer Illusion.
+attention	This work needs attention.		Diese Arbeit braucht Aufmerksamkeit.
+power of imagination	Use your power of imagination.		Benutz deine Fantasie.
+swear	He has to swear in court.		Er muss vor Gericht schwören.
+compliment	That's a compliment.		Das ist ein Kompliment.
+insult	I won't accept an insult.		Ich akzeptiere keine Beleidigung.
+scold	Mom will scold me.		Mama wird mit mir schimpfen.
+complaint	He always has a complaint.		Er hat immer eine Beschwerde.
+yell	I was so angry I wanted to yell.		Ich war so wütend, ich wollte brüllen.
+mumble	I heard someone mumble.		Ich hörte jemanden murmeln.
+hint	I got the hint.		Ich habe den Hinweis verstanden.
+presentation	The presentation was very good.		Der Vortrag war sehr gut.
+metaphor	That's a good metaphor.		Das ist eine gute Metapher.
+proverb	What does this proverb mean?		Was bedeutet dieses Sprichwort?
+interpreter	Her son is an interpreter.		Ihr Sohn ist Dolmetscher.
+mother tongue	What is your mother tongue?		Was ist deine Muttersprache?
+dialect	This dialect is hard to understand.		Dieser Dialekt ist schwer zu verstehen.
+crawl	The baby started to crawl.		Das Baby hat angefangen zu krabbeln.
+slip	Be careful not to slip.		Pass auf, nicht ausrutschen!
+turn over	You have to turn over the fish.		Du musst den Fisch umdrehen.
+hug	Can I hug you?		Darf ich dich umarmen?
+kiss	I remember my first kiss.		Ich erinnere mich an den ersten Kuss.
+applause	A big round of applause, please!		Einen großen Applaus, bitte!
+chew	This meat is hard to chew.		Dieses Fleisch ist schwer zu kauen.
+swallow	This pill is easy to swallow.		Diese Tablette ist leicht zu schlucken.
+lick	You mustn't lick the plate.		Man soll den Teller nicht lecken.
+scratch	The cat might scratch.		Die Katze kann kratzen.
+kneel down	You must kneel down before the king.		Man muss vor dem König niederknien.
+choke	I thought I would choke.		Ich dachte, ich würde ersticken.
+grandparents	I often visit my grandparents.		Ich besuche oft meine Großeltern.
+cousin	He is my cousin.		Er ist mein Cousin.
+nephew	I bought my nephew a book.		Ich habe meinem Neffen ein Buch gekauft.
+niece	It's my niece's birthday.		Meine Nichte hat Geburtstag.
+uncle	My uncle is coming to the airport.		Mein Onkel kommt zum Flughafen.
+aunt	My aunt lives alone.		Meine Tante lebt allein.
+twins	The twins look the same.		Die Zwillinge sehen gleich aus.
+only child	An only child is sometimes lonely.		Ein Einzelkind ist manchmal einsam.
+mother-in-law	My mother-in-law is coming tomorrow.		Meine Schwiegermutter kommt morgen.
+daughter-in-law	She gets along with her daughter-in-law.		Sie versteht sich gut mit ihrer Schwiegertochter.
+ancestor	This is the house of our ancestor.		Dieses Haus baute ein Vorfahre.
+orphan	They adopted the orphan.		Sie haben das Waisenkind adoptiert.
+widow	The widow lives alone.		Die Witwe lebt allein.
+birth	Birth is a miracle.		Die Geburt ist ein Wunder.
+infant	An infant sleeps a lot.		Ein Säugling schläft viel.
+diaper	We don't have a diaper left.		Wir haben keine Windel mehr.
+stroller	The baby is asleep in the stroller.		Das Baby schläft im Kinderwagen.
+childhood	I remember my childhood.		Ich erinnere mich an meine Kindheit.
+teenager	A teenager needs a lot of sleep.		Ein Teenager braucht viel Schlaf.
+adult	This film is for an adult.		Dieser Film ist für Erwachsene.
+old man	The old man walks slowly.		Der alte Mann geht langsam.
+bride	The bride is crying.		Die Braut weint.
+groom	The groom is late!		Der Bräutigam ist zu spät!
+honeymoon	The honeymoon was perfect.		Die Flitterwochen waren perfekt.
+funeral	Many people came to the funeral.		Viele Leute kamen zur Beerdigung.
+grave	They found the grave of a king.		Sie haben das Grab eines Königs gefunden.
+inheritance	They fought over the inheritance.		Sie haben um das Erbe gestritten.
+god	He is the god of the sea.		Er ist der Gott des Meeres.
+heaven	Is there a heaven?		Gibt es das Paradies?
+hell	The subway in summer is hell.		Die U-Bahn im Sommer ist die Hölle.
+angel	An angel has wings.		Ein Engel hat Flügel.
+devil	The devil is red.		Der Teufel ist rot.
+ghost	Have you ever seen a ghost?		Hast du schon mal ein Gespenst gesehen?
+prayer	It's time for prayer.		Es ist Zeit für das Gebet.
+monk	The monk rings the bell.		Der Mönch läutet die Glocke.
+priest	I talked to the priest.		Ich habe mit dem Priester gesprochen.
+Bible	This Bible is very old.		Diese Bibel ist sehr alt.
+Christmas	What are you doing for Christmas?		Was machst du an Weihnachten?
+Easter	Easter is in spring.		Ostern ist im Frühling.
+superstition	I don't believe in superstition.		Ich glaube nicht an Aberglauben.
+fate	Can you change fate?		Kann man das Schicksal ändern?
+king	The king was very young.		Der König war sehr jung.
+queen	I want to meet the queen.		Ich möchte die Königin treffen.
+prince	The prince is lonely.		Der Prinz ist einsam.
+princess	My daughter wants to be a princess.		Meine Tochter will Prinzessin sein.
+kingdom	The kingdom lasted a hundred years.		Das Königreich bestand hundert Jahre.
+empire	It was a strong empire.		Es war ein mächtiges Kaiserreich.
+slave	I'm not your slave.		Ich bin nicht dein Sklave.
+crown	Who stole the crown?		Wer hat die Krone gestohlen?
+treasure	We found the treasure!		Wir haben den Schatz gefunden!
+sword	He drew his sword.		Er zog sein Schwert.
+knight	The knight kept his word.		Der Ritter hielt sein Wort.
+archaeologist	I wanted to be an archaeologist.		Ich wollte Archäologe werden.
+keyboard	This keyboard is quiet.		Diese Tastatur ist leise.
+computer mouse	I need a new computer mouse.		Ich brauche eine neue Maus.
+laptop	I work on my laptop in a café.		Ich arbeite im Café am Laptop.
+folder	The folder is empty.		Der Ordner ist leer.
+link	The link doesn't work.		Der Link funktioniert nicht.
+username	This username is taken.		Dieser Benutzername ist schon vergeben.
+hacker	The hacker was just playing.		Der Hacker hat nur gespielt.
+update	The update takes a long time.		Das Update dauert lange.
+settings	You can change the language in the settings.		Man kann die Sprache in den Einstellungen ändern.
+make a copy	Can you make a copy?		Kannst du es kopieren?
+charger	I left my charger at the hotel.		Ich habe mein Ladegerät im Hotel vergessen.
+notification	You have a new notification.		Du hast eine neue Benachrichtigung.
+online store	She opened an online store.		Sie hat einen Onlineshop eröffnet.
+export	The export of rice fell.		Der Export von Reis ist gesunken.
+import	The import of fruit is forbidden.		Der Import von Obst ist verboten.
+warehouse	He works in a warehouse.		Er arbeitet in einem Lager.
+raw material	There is not enough raw material.		Der Rohstoff fehlt.
+petroleum	They discovered petroleum.		Sie haben Erdöl entdeckt.
+coal	Coal pollutes the air.		Kohle verschmutzt die Luft.
+electricity	We must save electricity.		Wir müssen Strom sparen.
+steel	Steel is very strong.		Stahl ist sehr stark.
+copper	The thief stole copper.		Der Dieb hat Kupfer gestohlen.
+supply	The supply is too small.		Die Versorgung reicht nicht.
+demand	Demand grows in summer.		Im Sommer steigt die Nachfrage.
+rival	The rival won.		Der Rivale hat gewonnen.
+baker	The baker bakes bread.		Der Bäcker backt Brot.
+butcher	The butcher sharpens his knife.		Der Metzger schärft sein Messer.
+hairdresser	My hairdresser is kind.		Meine Friseurin ist nett.
+tailor	I know a good tailor.		Ich kenne einen guten Schneider.
+mechanic	I called a mechanic.		Ich habe einen Mechaniker gerufen.
+plumber	The plumber is expensive.		Der Klempner ist teuer.
+electrician	We need an electrician.		Wir brauchen einen Elektriker.
+carpenter	My grandfather was a carpenter.		Mein Großvater war Tischler.
+fisherman	The fisherman caught a big fish.		Der Fischer hat einen großen Fisch gefangen.
+pharmacist	The pharmacist recommended this.		Der Apotheker hat dieses Mittel empfohlen.
+vet	The vet loves animals.		Der Tierarzt liebt Tiere.
+security guard	There is a security guard at night.		Nachts gibt es einen Wachmann.
+babysitter	The children like the babysitter.		Die Kinder mögen den Babysitter.
