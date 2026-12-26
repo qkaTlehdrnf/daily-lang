@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.21.0';
+const APP_VERSION = '0.21.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.21.1', '맞힌 뒤 정답과 계속 버튼이 너무 빨리 사라지지 않게, 단어는 3초·문장은 4초 이상 보여 줘요. 기다리지 않고 계속을 누르면 바로 넘어가요', 'After a correct answer, the solution and the Continue button now stay for at least 3 seconds for words and 4 for sentences. Tap Continue to move on right away', '正解した後、答えと「続ける」ボタンがすぐ消えないように、単語は3秒以上、文は4秒以上表示します。ボタンを押せばすぐ次へ進みます', 'Après une bonne réponse, la solution et le bouton pour continuer restent au moins 3 secondes pour un mot et 4 pour une phrase. Touchez le bouton pour avancer tout de suite', 'Nach einer richtigen Antwort bleiben Lösung und Weiter-Knopf mindestens 3 Sekunden bei Wörtern und 4 bei Sätzen stehen. Mit einem Tipp auf den Knopf geht es sofort weiter', 'Al acertar, la solución y el botón para continuar se quedan al menos 3 segundos con palabras y 4 con frases. Toca el botón para seguir enseguida', '答对后，答案和“继续”按钮不再很快消失：单词至少显示3秒，句子至少4秒。点按钮可以马上进入下一题'],
   ['0.21.0', '반복 문제에 "뜻을 보고 문장 고르기" 5지선다가 섞여 나와요. 보기마다 병음 같은 읽기와 🔊 발음이 붙고, 틀리면 맞힐 때까지 다시 나와요. 식당·호텔·택시·쇼핑·직장·약속·공항처럼 출장과 여행에서 바로 쓰는 문장 96개도 새로 넣었어요', 'Reviews now mix in “choose the sentence” questions with 5 choices. Every choice shows its reading and a 🔊 button, and a sentence you miss comes back until you get it right. Also new: 96 ready-to-use sentences for restaurants, hotels, taxis, shopping, work, appointments and airports', '復習に「意味に合う文を選ぶ」5択問題が混ざって出ます。選択肢ごとに読み方と🔊が付き、間違えると正解するまでまた出ます。レストラン・ホテル・タクシー・買い物・仕事・約束・空港ですぐ使える文も96個増えました', 'Les révisions contiennent maintenant des questions « choisir la phrase » à 5 choix. Chaque choix a un bouton 🔊, et une phrase ratée revient jusqu\'à la bonne réponse. Nouveau aussi : 96 phrases utiles au restaurant, à l\'hôtel, en taxi, pour les achats, le travail, les rendez-vous et l\'aéroport', 'In Wiederholungen kommen jetzt Fragen „Wähle den Satz“ mit 5 Antworten vor. Jede Antwort hat eine 🔊-Taste, und ein falsch beantworteter Satz kommt wieder, bis er stimmt. Neu sind auch 96 Sätze für Restaurant, Hotel, Taxi, Einkaufen, Arbeit, Verabredungen und Flughafen', 'Los repasos ahora incluyen preguntas de «elige la frase» con 5 opciones. Cada opción tiene un botón 🔊, y la frase que falles vuelve a salir hasta que aciertes. También hay 96 frases nuevas para restaurantes, hoteles, taxis, compras, trabajo, citas y aeropuertos', '复习中会穿插“看意思选句子”的五选一题。每个选项都有读音和🔊发音，答错的句子会反复出现，直到答对。还新增了96个餐厅、酒店、出租车、购物、工作、约会、机场等场景的实用句子'],
   ['0.20.0', '단어가 또 두 배로 늘었어요! 일곱 언어 모두 약 2,400개에서 약 4,500~4,700개로, 새 단어마다 예문 2개씩. 정치·법·의학·경제·과학·관용 표현까지 넓혔어요. 새 단원은 과정 맨 뒤(③~⑥)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words again! All seven languages go from about 2,400 to 4,500–4,700 words, each new word with 2 example sentences, now covering politics, law, medicine, business, science and set phrases. New units come at the end (③–⑥), so your progress is unchanged', '単語がまた2倍になりました！7言語すべて約2,400語から約4,500〜4,700語へ、新しい単語には例文が2つずつ付きます。政治・法律・医学・経済・科学・慣用表現まで広がりました。新しいユニットはコースの最後（③〜⑥）に続くので、記録はそのままです', 'Encore deux fois plus de mots ! Les sept langues passent d’environ 2 400 à 4 500–4 700 mots, avec 2 phrases d’exemple par nouveau mot : politique, droit, médecine, économie, sciences et expressions. Les nouvelles unités sont à la fin (③ à ⑥) : vos progrès ne changent pas', 'Noch einmal doppelt so viele Wörter! Alle sieben Sprachen wachsen von etwa 2.400 auf 4.500–4.700 Wörter, jedes neue Wort mit 2 Beispielsätzen: Politik, Recht, Medizin, Wirtschaft, Wissenschaft und feste Wendungen. Die neuen Lektionen stehen am Ende (③–⑥), dein Lernstand bleibt erhalten', '¡Otra vez el doble de palabras! Los siete idiomas pasan de unas 2400 a entre 4500 y 4700 palabras, cada palabra nueva con 2 frases de ejemplo: política, derecho, medicina, economía, ciencia y expresiones hechas. Las unidades nuevas van al final (③ a ⑥), así que tu progreso no cambia', '单词又翻了一倍！七种语言都从约2400个增加到约4500～4700个，每个新单词配2个例句，涵盖政治、法律、医学、经济、科学和惯用表达。新单元接在课程最后（③～⑥），学习记录保持不变'],
   ['0.19.0', '이제 일곱 언어 모두 서로 배울 수 있어요! 외국인을 위한 한국어 과정(영어·중국어·일본어·프랑스어·독일어·스페인어로 배우는 한국어, 단어 약 2,500개)과 중국어로 배우는 과정·중국어 화면이 생겼어요', 'Learn Korean! A new Korean course for English, Chinese, Japanese, French, German and Spanish speakers (about 2,500 words, with romanization). Chinese speakers can now use the app in Chinese and learn all six other languages', '韓国語が学べるようになりました！約2,500語、ローマ字の読み付きです。中国語で学ぶコースと中国語の画面も加わりました', 'Apprenez le coréen ! Un nouveau cours d’environ 2 500 mots, avec la romanisation. L’app est aussi disponible en chinois, avec des cours pour les sinophones', 'Lerne Koreanisch! Ein neuer Kurs mit etwa 2.500 Wörtern und Umschrift. Die App gibt es jetzt auch auf Chinesisch, mit Kursen für Chinesischsprachige', '¡Aprende coreano! Un curso nuevo de unas 2500 palabras, con romanización. La app también está en chino, con cursos para hablantes de chino', '现在可以用中文学习了！新增用中文学习韩语、英语、日语、法语、德语和西班牙语的课程，应用界面也有中文了'],
@@ -4363,7 +4364,7 @@ function showWrite(e) {
   startQuiz();
 }
 
-const AUTO_NEXT_MS = 1000;
+const AUTO_NEXT_MS = 3000, AUTO_NEXT_SENTENCE_MS = 4000;
 function result(ok, w, opt = {}) {
   let untilRight = false;
   S.total++;
@@ -4419,9 +4420,9 @@ function result(ok, w, opt = {}) {
   let gone = false;
   const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); document.body.style.paddingBottom = ''; next(); };
   cont.addEventListener('click', go);
-  // 맞히면 1초 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
+  // 맞히면 잠시(단어 3초, 문장 4초 이상) 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
   // 발음이 끝나기 전에 넘어가지 않게, 긴 말(문장)일수록 조금 더 기다립니다
-  const wait = Math.max(AUTO_NEXT_MS, state.settings.autoSpeak && canSpeak() ? 500 + [...said].length * 300 : 0);
+  const wait = Math.max(opt.sentence ? AUTO_NEXT_SENTENCE_MS : AUTO_NEXT_MS, state.settings.autoSpeak && canSpeak() ? 500 + [...said].length * 300 : 0);
   if (auto) panel.querySelector('.auto-bar').style.animationDuration = wait + 'ms';
   const timer = auto ? setTimeout(go, wait) : null;
   setTimeout(() => cont.focus(), 50);

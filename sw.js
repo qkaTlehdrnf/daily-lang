@@ -1,6 +1,6 @@
 /* 오프라인에서도 열리고, 온라인이면 항상 최신 버전을 받는 서비스 워커
    (언어팩 단어 데이터는 app.js 가 IndexedDB에 저장합니다) */
-const CACHE = 'daily-lang-v35';
+const CACHE = 'daily-lang-v36';
 const CORE = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'packs/index.json', 'vendor/hanzi-writer.min.js', 'native.js', 'icons/icon-192.png'];
 
 self.addEventListener('install', e => {
