@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.21.0';
+const APP_VERSION = '0.21.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.21.1', '문제를 맞힌 뒤에도 정답 화면이 저절로 넘어가지 않아요. 이제 계속 버튼을 눌러야 다음 문제로 가요', 'The answer screen no longer moves on by itself after a correct answer. It stays until you tap Continue', '正解しても答えの画面が自動で進まなくなりました。「続ける」を押すと次の問題へ進みます', 'Après une bonne réponse, l’écran de la solution ne passe plus tout seul. Il reste jusqu’à ce que vous touchiez « Continuer »', 'Nach einer richtigen Antwort geht es nicht mehr von selbst weiter. Die Lösung bleibt stehen, bis du auf „Weiter“ tippst', 'Al acertar, la pantalla de la solución ya no avanza sola. Se queda hasta que toques «Continuar»', '答对后，答案画面不再自动跳过。点“继续”才会进入下一题'],
   ['0.21.0', '반복 문제에 "뜻을 보고 문장 고르기" 5지선다가 섞여 나와요. 보기마다 병음 같은 읽기와 🔊 발음이 붙고, 틀리면 맞힐 때까지 다시 나와요. 식당·호텔·택시·쇼핑·직장·약속·공항처럼 출장과 여행에서 바로 쓰는 문장 96개도 새로 넣었어요', 'Reviews now mix in “choose the sentence” questions with 5 choices. Every choice shows its reading and a 🔊 button, and a sentence you miss comes back until you get it right. Also new: 96 ready-to-use sentences for restaurants, hotels, taxis, shopping, work, appointments and airports', '復習に「意味に合う文を選ぶ」5択問題が混ざって出ます。選択肢ごとに読み方と🔊が付き、間違えると正解するまでまた出ます。レストラン・ホテル・タクシー・買い物・仕事・約束・空港ですぐ使える文も96個増えました', 'Les révisions contiennent maintenant des questions « choisir la phrase » à 5 choix. Chaque choix a un bouton 🔊, et une phrase ratée revient jusqu\'à la bonne réponse. Nouveau aussi : 96 phrases utiles au restaurant, à l\'hôtel, en taxi, pour les achats, le travail, les rendez-vous et l\'aéroport', 'In Wiederholungen kommen jetzt Fragen „Wähle den Satz“ mit 5 Antworten vor. Jede Antwort hat eine 🔊-Taste, und ein falsch beantworteter Satz kommt wieder, bis er stimmt. Neu sind auch 96 Sätze für Restaurant, Hotel, Taxi, Einkaufen, Arbeit, Verabredungen und Flughafen', 'Los repasos ahora incluyen preguntas de «elige la frase» con 5 opciones. Cada opción tiene un botón 🔊, y la frase que falles vuelve a salir hasta que aciertes. También hay 96 frases nuevas para restaurantes, hoteles, taxis, compras, trabajo, citas y aeropuertos', '复习中会穿插“看意思选句子”的五选一题。每个选项都有读音和🔊发音，答错的句子会反复出现，直到答对。还新增了96个餐厅、酒店、出租车、购物、工作、约会、机场等场景的实用句子'],
   ['0.20.0', '단어가 또 두 배로 늘었어요! 일곱 언어 모두 약 2,400개에서 약 4,500~4,700개로, 새 단어마다 예문 2개씩. 정치·법·의학·경제·과학·관용 표현까지 넓혔어요. 새 단원은 과정 맨 뒤(③~⑥)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words again! All seven languages go from about 2,400 to 4,500–4,700 words, each new word with 2 example sentences, now covering politics, law, medicine, business, science and set phrases. New units come at the end (③–⑥), so your progress is unchanged', '単語がまた2倍になりました！7言語すべて約2,400語から約4,500〜4,700語へ、新しい単語には例文が2つずつ付きます。政治・法律・医学・経済・科学・慣用表現まで広がりました。新しいユニットはコースの最後（③〜⑥）に続くので、記録はそのままです', 'Encore deux fois plus de mots ! Les sept langues passent d’environ 2 400 à 4 500–4 700 mots, avec 2 phrases d’exemple par nouveau mot : politique, droit, médecine, économie, sciences et expressions. Les nouvelles unités sont à la fin (③ à ⑥) : vos progrès ne changent pas', 'Noch einmal doppelt so viele Wörter! Alle sieben Sprachen wachsen von etwa 2.400 auf 4.500–4.700 Wörter, jedes neue Wort mit 2 Beispielsätzen: Politik, Recht, Medizin, Wirtschaft, Wissenschaft und feste Wendungen. Die neuen Lektionen stehen am Ende (③–⑥), dein Lernstand bleibt erhalten', '¡Otra vez el doble de palabras! Los siete idiomas pasan de unas 2400 a entre 4500 y 4700 palabras, cada palabra nueva con 2 frases de ejemplo: política, derecho, medicina, economía, ciencia y expresiones hechas. Las unidades nuevas van al final (③ a ⑥), así que tu progreso no cambia', '单词又翻了一倍！七种语言都从约2400个增加到约4500～4700个，每个新单词配2个例句，涵盖政治、法律、医学、经济、科学和惯用表达。新单元接在课程最后（③～⑥），学习记录保持不变'],
   ['0.19.0', '이제 일곱 언어 모두 서로 배울 수 있어요! 외국인을 위한 한국어 과정(영어·중국어·일본어·프랑스어·독일어·스페인어로 배우는 한국어, 단어 약 2,500개)과 중국어로 배우는 과정·중국어 화면이 생겼어요', 'Learn Korean! A new Korean course for English, Chinese, Japanese, French, German and Spanish speakers (about 2,500 words, with romanization). Chinese speakers can now use the app in Chinese and learn all six other languages', '韓国語が学べるようになりました！約2,500語、ローマ字の読み付きです。中国語で学ぶコースと中国語の画面も加わりました', 'Apprenez le coréen ! Un nouveau cours d’environ 2 500 mots, avec la romanisation. L’app est aussi disponible en chinois, avec des cours pour les sinophones', 'Lerne Koreanisch! Ein neuer Kurs mit etwa 2.500 Wörtern und Umschrift. Die App gibt es jetzt auch auf Chinesisch, mit Kursen für Chinesischsprachige', '¡Aprende coreano! Un curso nuevo de unas 2500 palabras, con romanización. La app también está en chino, con cursos para hablantes de chino', '现在可以用中文学习了！新增用中文学习韩语、英语、日语、法语、德语和西班牙语的课程，应用界面也有中文了'],
@@ -284,7 +285,6 @@ const UI_TEXT = {
     '켜기': 'On',
     '끄기': 'Off',
     '자동 발음': 'Auto pronunciation',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'When correct, show the answer briefly and move on automatically',
     '말하기 문제': 'Speaking exercises',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'This browser doesn\'t support speech recognition, so other exercises replace speaking.',
     '발음 테스트': 'Test voice',
@@ -646,7 +646,6 @@ const UI_TEXT = {
     '켜기': 'オン',
     '끄기': 'オフ',
     '자동 발음': '自動で発音',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': '正解したら答えを少し見せて自動で次へ',
     '말하기 문제': 'スピーキング問題',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'このブラウザは音声認識に対応していないため、スピーキングの代わりにほかの問題が出ます。',
     '발음 테스트': '音声テスト',
@@ -1008,7 +1007,6 @@ const UI_TEXT = {
     '켜기': 'Activé',
     '끄기': 'Désactivé',
     '자동 발음': 'Prononciation automatique',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Si c\'est juste, montrer la réponse un instant puis passer automatiquement',
     '말하기 문제': 'Exercices oraux',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Ce navigateur ne gère pas la reconnaissance vocale : d\'autres exercices remplacent l\'oral.',
     '발음 테스트': 'Tester la voix',
@@ -1370,7 +1368,6 @@ const UI_TEXT = {
     '켜기': 'An',
     '끄기': 'Aus',
     '자동 발음': 'Automatische Aussprache',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Bei richtiger Antwort kurz die Lösung zeigen und automatisch weitermachen',
     '말하기 문제': 'Sprechübungen',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Dieser Browser unterstützt keine Spracherkennung, daher ersetzen andere Übungen das Sprechen.',
     '발음 테스트': 'Stimme testen',
@@ -1732,7 +1729,6 @@ const UI_TEXT = {
     '켜기': 'Activado',
     '끄기': 'Desactivado',
     '자동 발음': 'Pronunciación automática',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': 'Al acertar, mostrar un momento la solución y seguir automáticamente',
     '말하기 문제': 'Ejercicios de habla',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': 'Este navegador no admite reconocimiento de voz, así que otros ejercicios sustituyen a los de habla.',
     '발음 테스트': 'Probar la voz',
@@ -2094,7 +2090,6 @@ const UI_TEXT = {
     '켜기': '开',
     '끄기': '关',
     '자동 발음': '自动发音',
-    '맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기': '答对后短暂显示答案，然后自动进入下一题',
     '말하기 문제': '口语题',
     '이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.': '此浏览器不支持语音识别，会用其他题目代替口语题。',
     '발음 테스트': '测试发音',
@@ -2242,7 +2237,7 @@ const uiLocale = () => UI_LOCALE[uiLang] || 'en-US';
 /* ================= 저장 ================= */
 const defaultState = () => ({
   schema: SCHEMA,
-  settings: { native: null, lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true, autoNext: true,
+  settings: { native: null, lang: null, dailyGoal: 20, sound: true, autoSpeak: true, speaking: true,
     // 알림(안드로이드 앱): remind = 그날 공부 안 했으면 remindStart시부터 밤 10시까지 remindEvery시간마다 계속
     //                    push = 예문·복습 문제 알림. 'every' 몇 시간마다(9~21시) / 'times' 고른 시각 / 'off'
     remind: true, remindStart: 18, remindEvery: 1, push: 'times', pushEvery: 3, pushHours: [9, 13] },
@@ -4363,7 +4358,6 @@ function showWrite(e) {
   startQuiz();
 }
 
-const AUTO_NEXT_MS = 1000;
 function result(ok, w, opt = {}) {
   let untilRight = false;
   S.total++;
@@ -4389,7 +4383,6 @@ function result(ok, w, opt = {}) {
   const said = opt.sentence ? w.ex : w.word;
   if (state.settings.autoSpeak) speak(said);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'].map(x => tr(x));
-  const auto = ok && state.settings.autoNext !== false;
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
@@ -4402,7 +4395,7 @@ function result(ok, w, opt = {}) {
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
       ${ok || S.kind === 'test' ? '' : `<p class="small">${tr(untilRight ? '이 문장은 맞힐 때까지 다시 나와요.' : '이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
-      <button class="btn-block" id="cont">${tr('계속')}${auto ? '<i class="auto-bar"></i>' : ''}</button>
+      <button class="btn-block" id="cont">${tr('계속')}</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
@@ -4417,13 +4410,8 @@ function result(ok, w, opt = {}) {
   }
   const cont = panel.querySelector('#cont');
   let gone = false;
-  const go = () => { if (gone) return; gone = true; clearTimeout(timer); panel.remove(); document.body.style.paddingBottom = ''; next(); };
+  const go = () => { if (gone) return; gone = true; panel.remove(); document.body.style.paddingBottom = ''; next(); };
   cont.addEventListener('click', go);
-  // 맞히면 1초 뒤 저절로 다음 문제로 (설정에서 끌 수 있어요). 틀렸을 때는 정답을 볼 수 있게 기다립니다.
-  // 발음이 끝나기 전에 넘어가지 않게, 긴 말(문장)일수록 조금 더 기다립니다
-  const wait = Math.max(AUTO_NEXT_MS, state.settings.autoSpeak && canSpeak() ? 500 + [...said].length * 300 : 0);
-  if (auto) panel.querySelector('.auto-bar').style.animationDuration = wait + 'ms';
-  const timer = auto ? setTimeout(go, wait) : null;
   setTimeout(() => cont.focus(), 50);
 }
 
@@ -5318,7 +5306,6 @@ function settings() {
     <section class="card stack"><h2>${tr('소리')}</h2>
       <div class="row spread"><span>${tr('효과음')}</span>${seg('sound', [[1, tr('켜기')], [0, tr('끄기')]], st.sound ? 1 : 0)}</div>
       <div class="row spread"><span>${tr('자동 발음')}</span>${seg('auto', [[1, tr('켜기')], [0, tr('끄기')]], st.autoSpeak ? 1 : 0)}</div>
-      <div class="row spread"><span>${tr('맞히면 정답을 잠깐 보여 주고 자동으로 넘어가기')}</span>${seg('autonext', [[1, tr('켜기')], [0, tr('끄기')]], st.autoNext !== false ? 1 : 0)}</div>
       <div class="row spread"><span>${tr('말하기 문제')}</span>${seg('speaking', [[1, tr('켜기')], [0, tr('끄기')]], st.speaking ? 1 : 0)}</div>
       ${hasListen() ? '' : `<p class="small muted">${tr('이 브라우저는 음성 인식을 지원하지 않아 말하기 문제 대신 다른 문제가 나와요.')}</p>`}
       ${!lang ? '' : canSpeak() ? `<button class="btn-ghost" id="testvoice">🔊 ${tr('발음 테스트')} (${esc(lang.hello)}) · ${tr('목소리 {n}개', { n: voices.length })}</button>` : `<p class="small muted">${tr('이 브라우저는 음성 읽기를 지원하지 않아요.')}</p>`}
@@ -5350,7 +5337,6 @@ function settings() {
   bindCloudSection();
   on('[data-goal]', 'click', e => { st.dailyGoal = Number(e.currentTarget.dataset.goal); save(); settings(); });
   on('[data-sound]', 'click', e => { st.sound = e.currentTarget.dataset.sound === '1'; save(); settings(); });
-  on('[data-autonext]', 'click', e => { st.autoNext = e.currentTarget.dataset.autonext === '1'; save(); settings(); });
   on('[data-auto]', 'click', e => { st.autoSpeak = e.currentTarget.dataset.auto === '1'; save(); settings(); });
   on('[data-speaking]', 'click', e => { st.speaking = e.currentTarget.dataset.speaking === '1'; save(); settings(); });
   on('#testvoice', 'click', () => speak(lang.hello, 0.85, true));
