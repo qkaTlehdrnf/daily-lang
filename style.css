@@ -70,7 +70,7 @@ button:disabled { opacity: .45; cursor: default; }
 .pill.goal { z-index: 0; }
 
 /* 하단 탭 */
-.bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); max-width: 520px; margin: 0 auto; background: var(--card); border-top: 1px solid var(--line); padding: 6px 8px calc(env(safe-area-inset-bottom) + 6px); }
+.bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: grid; grid-template-columns: repeat(5, 1fr); max-width: 520px; margin: 0 auto; background: var(--card); border-top: 1px solid var(--line); padding: 6px 8px calc(env(safe-area-inset-bottom) + 6px); }
 .bottom-nav button { background: none; border: none; display: grid; place-items: center; gap: 0; font-size: 12px; color: var(--muted); padding: 6px 0; border-radius: 12px; }
 .bottom-nav button span { font-size: 22px; filter: grayscale(1); opacity: .7; }
 .bottom-nav button.on { color: var(--accent); background: var(--accent-soft); }
@@ -325,3 +325,45 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .weak-row { align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .weak-row > span:last-child { white-space: nowrap; }
 .weak h3 { margin: 6px 0 0; font-size: 15px; }
+
+/* 5지선다: 두 칸 배열에서 마지막 하나는 한 줄 전체 */
+.options.grid2 > .option:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* 이해 못한 문장 고르기 */
+.result-inner { max-height: 82dvh; overflow-y: auto; }
+.result .hard-open { width: 100%; margin-top: 6px; }
+.sent-pick { display: grid; gap: 8px; color: var(--ink); }
+.sent-pick[hidden] { display: none; }
+.sent-row { display: flex; gap: 10px; align-items: center; padding: 10px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); cursor: pointer; }
+.sent-row.on { border-color: var(--gold); background: var(--gold-soft); }
+.sent-row .sent-check, .sheet .sent-row .sent-check { flex: none; width: 40px; min-width: 40px; height: 40px; min-height: 40px; padding: 0; border: none; border-radius: 50%; background: var(--line); box-shadow: none; font-size: 20px; filter: grayscale(1); opacity: .55; }
+.sent-row.on .sent-check { background: var(--gold); filter: none; opacity: 1; }
+.sent-body { flex: 1; min-width: 0; }
+.sent-body .zh { font-size: 17px; line-height: 1.5; }
+.sent-mean { color: var(--muted); }
+.sent-row.on .sent-mean { color: var(--ink); font-weight: 700; }
+
+/* 시험 */
+.level-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.level-tabs button { flex: none; border: 2px solid var(--line); background: var(--card); border-radius: 99px; padding: 8px 14px; font-weight: 700; font-size: 15px; }
+.level-tabs button.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.exam-row { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px 14px; text-align: left; background: none; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-weight: 600; }
+.exam-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--line); }
+.exam-bar i { display: block; height: 100%; background: var(--good); }
+.one-line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; font-weight: 500; }
+.exam-text { display: grid; gap: 6px; font-size: 18px; line-height: 1.6; }
+.exam-text.short { font-size: 22px; text-align: center; }
+.exam-text .blank { display: inline-block; width: 3.2em; border-bottom: 2px solid var(--accent); margin: 0 3px; }
+.exam-text u, .exam-list u { text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.exam-q { font-size: 18px; font-weight: 700; line-height: 1.5; }
+.options .option.exam-opt { font-size: 20px; font-weight: 500; overflow-wrap: anywhere; }
+.options .option.exam-opt.sent { font-size: 17px; text-align: left; }
+.exam-fb { display: grid; gap: 8px; }
+.exam-fb.good { border: 2px solid var(--good); } .exam-fb.bad { border: 2px solid var(--bad); }
+.exam-fb.good .result-title { color: var(--good); } .exam-fb.bad .result-title { color: var(--bad); }
+.exam-answer { font-size: 21px; font-weight: 700; }
+.exam-why { line-height: 1.55; }
+.tile.zh.long { font-size: 16px; text-align: left; line-height: 1.45; }
+.exam-sheet { max-height: 88dvh; overflow-y: auto; }
+.exam-list { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.exam-list .good { color: var(--good); font-weight: 700; }
