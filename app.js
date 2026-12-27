@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.23.0';
+const APP_VERSION = '0.24.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.24.0', '채점 화면에서 모르는 단어나 글자를 누르면 바로 뜻이 나와요. 문제 카드, 보기, 정답 문장, 시험 지문까지 모두 눌러 볼 수 있고, 조사·관사나 모양이 바뀐 동사도 뜻을 보여 줘요. 눌러 본 단어와 그 문장은 맞혔더라도 복습에 더 자주 나와요(되돌리기도 돼요)', 'After answering, tap any word or character to see its meaning: in the question, the choices, the answer and exam texts, including small words and changed verb forms. Words you look up, and their sentences, come up more often in reviews even if you were right (you can undo it)', '答え合わせの画面で、知らない単語や文字をタップするとすぐ意味が出ます。問題、選択肢、正解の文、試験の本文まで、助詞や活用した動詞も見られます。調べた単語とその文は、正解でも復習にもっと出ます（元に戻すこともできます）', 'Après la correction, touchez un mot ou un caractère pour voir son sens : question, choix, réponse et textes d’examen, y compris les petits mots et les verbes conjugués. Les mots consultés et leurs phrases reviennent plus souvent en révision, même après une bonne réponse (annulation possible)', 'Nach dem Antworten kannst du jedes Wort oder Zeichen antippen und siehst die Bedeutung: in Frage, Auswahl, Lösung und Prüfungstexten, auch bei kleinen Wörtern und gebeugten Verben. Nachgeschlagene Wörter und ihre Sätze kommen öfter in Wiederholungen, auch wenn du richtig lagst (lässt sich rückgängig machen)', 'Después de responder, toca cualquier palabra o carácter para ver su significado: en la pregunta, las opciones, la respuesta y los textos de examen, incluidas palabras pequeñas y verbos conjugados. Las palabras que consultes y sus frases saldrán más en los repasos, aunque hayas acertado (se puede deshacer)', '判分后，点不认识的单词或汉字就能马上看到意思：题目、选项、正确句子、考试短文都可以点，虚词和变形的动词也有解释。查过的单词和所在的句子，即使答对了也会更常出现在复习里（可以撤销）'],
   ['0.23.0', '시험 탭이 생겼어요! HSK·JLPT·TOEIC·DELF·Goethe·DELE·TOPIK 유형을 따라 새로 만든 문제 617개를 유형별로 풀거나 시간을 재며 모의고사로 풀 수 있어요. 객관식은 모두 5지선다가 되고 “모르겠어요” 버튼이 생겼어요. 맞혔더라도 이해 못한 문장이 있으면 골라 두세요. 뜻을 보여 주고 복습에 자주 다시 내요', 'New Exam tab! 617 new questions modeled on HSK, JLPT, TOEIC, DELF, Goethe, DELE and TOPIK, by question type or as a timed mock test. Multiple choice now has 5 choices and an “I don’t know” button. Even when you’re right, you can mark sentences you didn’t understand, and they come back often in reviews', '「試験」タブができました！HSK・JLPT・TOEIC・DELF・Goethe・DELE・TOPIKの形式にならった新しい問題617問を、形式別にも、時間を計る模擬試験でも解けます。選択問題は5択になり「わかりません」ボタンが付きました。正解でも、わからなかった文を選んでおけば復習で何度も出ます', 'Nouvel onglet Examen ! 617 questions inédites sur le modèle du HSK, JLPT, TOEIC, DELF, Goethe, DELE et TOPIK, par type ou en examen blanc chronométré. Les QCM ont maintenant 5 choix et un bouton « Je ne sais pas ». Même après une bonne réponse, marquez les phrases non comprises : elles reviendront souvent', 'Neuer Tab „Prüfung“! 617 neue Aufgaben nach dem Muster von HSK, JLPT, TOEIC, DELF, Goethe, DELE und TOPIK, nach Aufgabentyp oder als Probeprüfung mit Zeit. Auswahlaufgaben haben jetzt 5 Antworten und einen Knopf „Weiß ich nicht“. Auch bei richtiger Antwort kannst du unverstandene Sätze markieren; sie kommen dann oft wieder', '¡Nueva pestaña Examen! 617 preguntas nuevas según el modelo de HSK, JLPT, TOEIC, DELF, Goethe, DELE y TOPIK, por tipo o como simulacro con tiempo. Las preguntas tienen ahora 5 opciones y un botón «No lo sé». Aunque aciertes, puedes marcar las frases que no entendiste y volverán a menudo en los repasos', '新增“考试”页！617道仿HSK、JLPT、TOEIC、DELF、Goethe、DELE、TOPIK题型的新题，可以按题型练习，也可以计时模拟考试。选择题都改为五选一，并增加“不知道”按钮。即使答对了，也可以选出没看懂的句子，它们会经常出现在复习里'],
   ['0.22.0', '새로 배우는 것보다 복습을 더 많이 해요. 새 단어 레슨도 문제의 절반 이상이 전에 배운 단어이고, 복습할 단어가 쌓이면 새 단어보다 복습을 먼저 권해요. 한 번에 복습하는 단어도 12개에서 20개로 늘었어요', 'You now review more than you learn. Over half the questions in new-word lessons are words you already learned, and when reviews pile up the app suggests them before new words. A review now covers up to 20 words instead of 12', '新しい学習より復習が多くなりました。新しい単語のレッスンでも問題の半分以上が前に習った単語で、復習がたまると新しい単語より先に復習をすすめます。1回の復習も12語から20語に増えました', 'Vous révisez maintenant plus que vous n’apprenez. Dans les leçons de nouveaux mots, plus de la moitié des questions portent sur des mots déjà appris, et si les révisions s’accumulent, l’appli les propose d’abord. Une révision couvre jusqu’à 20 mots au lieu de 12', 'Du wiederholst jetzt mehr, als du neu lernst. Auch in Lektionen mit neuen Wörtern geht es in über der Hälfte der Fragen um bekannte Wörter, und wenn sich Wiederholungen ansammeln, schlägt die App sie zuerst vor. Eine Wiederholung umfasst bis zu 20 statt 12 Wörter', 'Ahora repasas más de lo que aprendes. En las lecciones de palabras nuevas, más de la mitad de las preguntas son de palabras ya aprendidas, y si se acumulan repasos, la app los propone primero. Cada repaso incluye hasta 20 palabras en vez de 12', '现在复习比学新内容更多。新单词课里一半以上的题目是以前学过的单词，待复习的单词积累起来时，会建议先复习再学新词。每次复习的单词也从12个增加到20个'],
   ['0.21.2', '업데이트할 때 깃허브 페이지로 넘어가지 않아요. 바뀐 내용만 앱 안에서 바로 받아 적용해요', 'Updates no longer send you to GitHub. The app downloads just what changed and applies it right here', 'アップデートのときにGitHubのページへ移動しなくなりました。変わった部分だけをアプリ内で受け取ってすぐ適用します', 'Les mises à jour ne vous envoient plus sur GitHub. L’appli télécharge seulement ce qui a changé et l’applique directement', 'Updates führen nicht mehr zu GitHub. Die App lädt nur das Geänderte und wendet es direkt an', 'Las actualizaciones ya no te llevan a GitHub. La app descarga solo lo que cambió y lo aplica aquí mismo', '更新时不再跳转到GitHub页面。应用内只下载有变化的内容并直接应用'],
@@ -84,6 +85,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Tap a question to check it and mark sentences you didn\'t get.',
     '이해 못한 문장': 'Didn\'t get it',
     '이해 못한 문장이 있어요': 'I didn\'t get every sentence',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': 'Tap a word you don\'t know to see its meaning. It will come up more often in reviews.',
+    '복습에 더 자주 나와요': 'More often in reviews',
+    '되돌리기': 'Undo',
+    '되돌렸어요': 'Undone',
+    '이 단어는 아직 사전에 없어요.': 'This word isn\'t in the dictionary yet.',
+    '문장 뜻': 'Sentence',
     '이해 못했어요': 'I didn\'t get it',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Pick every sentence you didn\'t understand. They\'ll come back often in your reviews.',
     '경성': 'Neutral tone',
@@ -475,6 +482,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': '押して解説を見て、わからなかった文を選んでください。',
     '이해 못한 문장': 'わからなかった文',
     '이해 못한 문장이 있어요': 'わからない文があります',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': '知らない単語をタップすると意味が見られ、復習にもっと出ます。',
+    '복습에 더 자주 나와요': '復習にもっと出ます',
+    '되돌리기': '元に戻す',
+    '되돌렸어요': '元に戻しました',
+    '이 단어는 아직 사전에 없어요.': 'この単語はまだ辞書にありません。',
+    '문장 뜻': '文の意味',
     '이해 못했어요': 'わかりませんでした',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'わからなかった文をすべて選んでください。復習で何度も出ます。',
     '경성': '軽声',
@@ -866,6 +879,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Touchez une question pour la revoir et marquer les phrases non comprises.',
     '이해 못한 문장': 'Phrase non comprise',
     '이해 못한 문장이 있어요': 'Il y a des phrases que je n\'ai pas comprises',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': 'Touchez un mot inconnu pour voir son sens. Il reviendra plus souvent en révision.',
+    '복습에 더 자주 나와요': 'Plus souvent en révision',
+    '되돌리기': 'Annuler',
+    '되돌렸어요': 'Annulé',
+    '이 단어는 아직 사전에 없어요.': 'Ce mot n\'est pas encore dans le dictionnaire.',
+    '문장 뜻': 'Sens de la phrase',
     '이해 못했어요': 'Pas compris',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Choisissez toutes les phrases non comprises. Elles reviendront souvent dans vos révisions.',
     '경성': 'Ton neutre',
@@ -1257,6 +1276,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Tippe auf eine Aufgabe und markiere Sätze, die du nicht verstanden hast.',
     '이해 못한 문장': 'Nicht verstanden',
     '이해 못한 문장이 있어요': 'Ich habe nicht jeden Satz verstanden',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': 'Tippe auf ein unbekanntes Wort, um seine Bedeutung zu sehen. Es kommt dann öfter in Wiederholungen.',
+    '복습에 더 자주 나와요': 'Öfter in Wiederholungen',
+    '되돌리기': 'Rückgängig',
+    '되돌렸어요': 'Rückgängig gemacht',
+    '이 단어는 아직 사전에 없어요.': 'Dieses Wort ist noch nicht im Wörterbuch.',
+    '문장 뜻': 'Satzbedeutung',
     '이해 못했어요': 'Nicht verstanden',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Wähle alle Sätze, die du nicht verstanden hast. Sie kommen oft in der Wiederholung vor.',
     '경성': 'Neutraler Ton',
@@ -1648,6 +1673,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Toca una pregunta para revisarla y marcar las frases que no entendiste.',
     '이해 못한 문장': 'Frase no entendida',
     '이해 못한 문장이 있어요': 'Hay frases que no entendí',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': 'Toca una palabra que no sepas para ver su significado. Saldrá más a menudo en los repasos.',
+    '복습에 더 자주 나와요': 'Más a menudo en los repasos',
+    '되돌리기': 'Deshacer',
+    '되돌렸어요': 'Deshecho',
+    '이 단어는 아직 사전에 없어요.': 'Esta palabra aún no está en el diccionario.',
+    '문장 뜻': 'Significado de la frase',
     '이해 못했어요': 'No lo entendí',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Elige todas las frases que no entendiste. Volverán a menudo en tus repasos.',
     '경성': 'Tono neutro',
@@ -2039,6 +2070,12 @@ const UI_TEXT = {
     '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': '点开查看讲解，并选出没看懂的句子。',
     '이해 못한 문장': '没看懂的句子',
     '이해 못한 문장이 있어요': '有没看懂的句子',
+    '모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.': '点不认识的单词可以看意思，它会更常出现在复习里。',
+    '복습에 더 자주 나와요': '会更常出现在复习里',
+    '되돌리기': '撤销',
+    '되돌렸어요': '已撤销',
+    '이 단어는 아직 사전에 없어요.': '词典里还没有这个词。',
+    '문장 뜻': '句子意思',
     '이해 못했어요': '没看懂',
     '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': '选出所有没看懂的句子。它们会经常出现在复习里。',
     '경성': '轻声',
@@ -2534,7 +2571,7 @@ function updateMemory(c, ok, today) {
     c.reps++;
     c.last = today;
   }
-  c.due = addDays(today, Math.max(1, Math.round(c.s)));
+  c.due = addDays(today, c.look === today ? 1 : Math.max(1, Math.round(c.s)));  // 오늘 뜻을 찾아본 단어는 맞혔어도 내일 다시
   return c;
 }
 
@@ -3126,7 +3163,6 @@ function render(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
 function on(sel, ev, fn) { $app.querySelectorAll(sel).forEach(el => el.addEventListener(ev, fn)); }
 function bindSpeak(root = $app) {
   root.querySelectorAll('[data-say]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); speak(el.dataset.say); }));
-  root.querySelectorAll('[data-tok]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); showGloss(el); }));
 }
 
 /* 병음: 성조 표시 다루기 */
@@ -3300,45 +3336,1091 @@ function koLookup(tok, me) {
   }
   return best;
 }
-// 예문을 눌러 볼 수 있는 단어로 보여 주기 (미니 사전). me: 지금 배우는 단어는 강조
-function glossSentence(s, me) {
-  if (lang.script === 'hangul') {
-    return s.split(/([가-힣]+)/).map(part => {
-      const w = isHangul(part[0] || '') && koLookup(part, me);
-      return w ? `<span class="tok" data-tok="${esc(w.word)}"${me && w.id === me.id ? ' data-me="1"' : ''}>${esc(part)}</span>` : esc(part);
-    }).join('');
+/* 도움말 낱말: 단어 목록에 없는 조사·관사·대명사와 모양이 크게 바뀌는 말. 문장 속 아무 말이나 눌러도 뜻이 나오게 합니다.
+   "a b = 뜻 | English"  a, b 는 뜻이 같은 말 (한자·가나는 "글자[읽기]"). 뜻은 한국어와 영어만 있고, 다른 화면 언어에서는 영어로 보입니다.
+   "go < went gone"  went, gone 은 단어 목록의 go 를 보여 줍니다. */
+const GLOSS_TEXT = {
+  en: `the = 그 (이미 아는 것 앞) | the
+a an = 하나의, 어떤 | a, an
+be is am are was were been being 's 're 'm = ~이다, 있다 (be) | to be
+to = ~에게, ~로; (동사 앞) ~하는 것 | to
+of = ~의 | of
+this these = 이것, 이 | this, these
+time times = 시간, 때; ~번 | time
+live lives lived living = 살다; 생활 | to live
+night nights = 밤 | night
+tonight = 오늘 밤 | tonight
+baby babies = 아기 | baby
+well = 잘 | well
+home = 집, 집으로 | home
+great = 아주 좋은, 훌륭한 | great
+nice = 좋은, 친절한 | nice
+food = 음식 | food
+next = 다음의 | next
+man men = 남자 | man
+way = 길; 방법 | way
+end ends ended = 끝나다; 끝 | end
+world = 세계 | world
+everything = 모든 것 | everything
+something = 무언가 | something
+anything = 무엇이든, 아무것도 | anything
+anyone = 누구든, 아무도 | anyone
+place places = 장소 | place
+part parts = 부분 | part
+body = 몸 | body
+parents parent = 부모 | parent
+grandma grandmother = 할머니 | grandmother
+grandpa grandfather = 할아버지 | grandfather
+mom = 엄마 | mom
+dad = 아빠 | dad
+front = 앞 | front
+line = 줄, 선 | line
+point = 점, 요점 | point
+second = 두 번째; 초 | second
+used = 사용된, 중고의; (used to) ~하곤 했다 | used
+ready = 준비된 | ready
+clear = 분명한, 맑은 | clear
+pretty = 예쁜; 꽤 | pretty
+dark = 어두운 | dark
+fun = 재미있는, 재미 | fun
+hate hates = 몹시 싫어하다 | to hate
+talk talks talked = 이야기하다 | to talk
+try tried tries trying = 해 보다, 노력하다 | to try
+care = 돌봄, 신경 쓰다 | care
+hit = 치다, 때리다 | to hit
+photo photos = 사진 | photo
+english = 영어 | English
+korea = 한국 | Korea
+that those = 저것, 그; ~라는 것 | that, those
+have has had having 've = 가지고 있다; ~한 적 있다 | to have
+at = ~에(서) (한 지점·시각) | at
+for = ~을 위해; ~동안 | for
+with = ~와 함께, ~을 가지고 | with
+without = ~ 없이 | without
+from = ~에서부터 | from
+by = ~옆에; ~까지; ~에 의해 | by
+into = ~ 안으로 | into
+through = ~을 통해서 | through
+against = ~에 반대하여, ~에 기대어 | against
+as = ~처럼, ~로서; ~할 때 | as
+than = ~보다 | than
+about = ~에 대해; 약 | about
+around = 주위에; 약 | around
+over = ~ 위로; 끝난 | over
+off = 떨어져, 꺼진 | off
+out = 밖으로 | out
+up = 위로 | up
+down = 아래로 | down
+away = 멀리, 떨어져 | away
+not = ~않다 | not
+i = 나는 | I
+me = 나를, 나에게 | me
+my = 나의 | my
+mine = 나의 것 | mine
+you = 너, 당신 | you
+your yours = 너의, 당신의 | your
+he = 그는 | he
+him = 그를 | him
+his = 그의 | his
+she = 그녀는 | she
+her hers = 그녀의, 그녀를 | her
+it = 그것 | it
+its = 그것의 | its
+we = 우리는 | we
+us = 우리를, 우리에게 | us
+our ours = 우리의 | our
+they = 그들은 | they
+them = 그들을 | them
+their theirs = 그들의 | their
+there = 거기; (there is) ~이 있다 | there
+it's = 그것은 ~이다 (it is) | it is
+that's = 그것은 ~이다 (that is) | that is
+there's = ~이 있다 (there is) | there is
+what's = 무엇이 ~이니 (what is) | what is
+he's = 그는 ~이다 (he is) | he is, he has
+she's = 그녀는 ~이다 (she is) | she is, she has
+i'm = 나는 ~이다 (I am) | I am
+we're = 우리는 ~이다 (we are) | we are
+you're = 너는 ~이다 (you are) | you are
+they're = 그들은 ~이다 (they are) | they are
+i'll we'll you'll he'll she'll it'll they'll = ~할 것이다 (will) | will
+i'd we'd you'd he'd she'd they'd = ~하고 싶다, ~할 텐데 (would) | would, had
+i've we've you've they've = ~한 적 있다, ~했다 (have) | have
+let's = ~하자 | let us
+don't doesn't = ~하지 않다 | do not
+didn't = ~하지 않았다 | did not
+isn't aren't = ~이 아니다 | is not, are not
+wasn't weren't = ~이 아니었다 | was not, were not
+can't cannot = ~할 수 없다 | can not
+couldn't = ~할 수 없었다 | could not
+won't = ~하지 않을 것이다 | will not
+wouldn't = ~하지 않을 것이다 | would not
+shouldn't = ~하면 안 된다 | should not
+haven't hasn't hadn't = ~하지 않았다 | have not
+do does did doing done = 하다; (질문·부정을 만드는 말) | to do
+will shall = ~할 것이다 | will
+would = ~할 텐데, ~하고 싶다 | would
+can = ~할 수 있다 | can
+could = ~할 수 있었다; ~해 주시겠어요 | could
+may might = ~일지도 모른다; ~해도 된다 | may, might
+must = ~해야 한다 | must
+should = ~하는 게 좋다 | should
+another = 또 하나의, 다른 | another
+other others = 다른 | other
+any = 어떤 ~도, 조금이라도 | any
+each = 각각의 | each
+just = 방금; 그냥 | just
+even = ~조차, 심지어 | even
+own = 자기 자신의 | own
+people = 사람들 | people
+children = 아이들 | children
+got get gets getting gotten = 얻다, 받다; ~하게 되다 | to get
+make < made making
+buy < bought
+find < found
+go < went gone goes going
+come < came coming
+see < saw seen
+take < took taken taking
+break < broke broken
+give < gave given giving
+win < won winning
+fall < fell fallen
+eat < ate eaten
+forget < forgot forgotten
+send < sent
+begin < began begun
+catch < caught
+write < wrote written writing
+meet < met
+pay < paid
+hear < heard
+sell < sold
+wear < wore worn
+steal < stole stolen
+sit < sat sitting
+drive < drove driven driving
+spend < spent
+build < built
+hide < hid hidden
+grow < grew grown
+say < said
+sing < sang sung
+fly < flew flown flies
+tooth < teeth
+woman < women
+foot < feet
+good < better best
+bad < worse worst
+leave < left leaves
+keep < kept
+sleep < slept
+know < knew known
+think < thought
+tell < told
+lose < lost losing
+drink < drank drunk
+speak < spoke spoken
+read < read
+run < ran running
+swim < swam swum
+teach < taught
+bring < brought
+feel < felt
+stand < stood
+hold < held
+choose < chose chosen
+ride < rode ridden
+draw < drew drawn
+throw < threw thrown
+wake < woke woken
+fight < fought
+shake < shook shaken
+freeze < froze frozen
+lend < lent
+lead < led
+understand < understood
+become < became
+rise < rose risen
+sink < sank sunk
+hang < hung
+bite < bit bitten
+shoot < shot
+stick < stuck
+mean < meant
+lie < lay lain lying
+die < dying
+child < kids`,
+  fr: `plaît = 마음에 들다; (s'il te/vous plaît) 부탁해요 | pleases; please
+besoin = 필요 (avoir besoin de) | need
+mal = 아픔; 나쁘게 | pain; badly
+monde = 세계; (tout le monde) 모두 | world
+vite = 빨리 | quickly
+près = 가까이 | near
+fort forte = 강한; 세게 | strong
+là = 거기 | there
+gens = 사람들 | people
+moins = 덜 | less
+aussi = ~도, 또한 | also
+haut haute = 높은 | high
+bas basse = 낮은 | low
+habiter habite habitent = 살다 | to live
+bébé = 아기 | baby
+homme hommes = 남자, 사람 | man
+côté = 옆, 쪽 | side
+chose choses = 것, 일 | thing
+fois = ~번 | times
+le la les l' = 그 (정관사); 그것을 | the; it, them
+un une = 하나의, 어떤 | a, an
+des = 몇몇의; ~의 | some; of the
+du = ~의; 약간의 (de + le) | of the; some
+de d' = ~의, ~로부터 | of, from
+au aux = ~에 (à + le/les) | to the, at the
+à = ~에, ~에게 | to, at
+en = ~에, ~로; 그것을 | in; of it
+y = 거기에 | there
+est es suis sommes êtes sont était étais étaient étions sera serai soit sois soyez été être = ~이다, 있다 (être) | to be
+ai as a avons avez ont avait avais avaient eu aura aurai aie ait avoir = 가지고 있다; ~했다 (avoir) | to have
+ce cet cette c' = 이, 그; 이것은 | this, that; it
+ces = 이, 그 (여러 개) | these, those
+ça cela = 그것 | that, it
+que qu' = ~라는 것; 무엇; ~보다 | that; what; than
+qui = 누구; ~하는 | who
+ne n' = (pas 등과 함께) ~않다 | not
+pas = ~않다 | not
+plus = 더; 더 이상 (~않다) | more; no more
+faut = ~해야 한다 (falloir) | it is necessary
+je j' = 나는 | I
+me m' = 나를, 나에게 | me
+moi = 나 (강조) | me
+tu = 너는 | you
+te t' = 너를, 너에게 | you
+toi = 너 (강조) | you
+il = 그는, 그것은 | he, it
+elle = 그녀는, 그것은 | she, it
+on = 우리는, 사람들은 | we, one
+nous = 우리 | we, us
+vous = 당신, 여러분 | you
+ils elles = 그들은 | they
+lui = 그에게, 그녀에게; 그 | him, her
+leur leurs = 그들의; 그들에게 | their; to them
+se s' = 자기 자신을; (s'il) 만약 | oneself; if
+soi = 자기 자신 | oneself
+mon ma mes = 나의 | my
+ton ta tes = 너의 | your
+son sa ses = 그의, 그녀의 | his, her
+notre nos = 우리의 | our
+votre vos = 당신의 | your
+pour = ~을 위해 | for
+par = ~으로, ~에 의해; ~마다 | by; per
+avec = ~와 함께 | with
+sans = ~ 없이 | without
+sur = ~ 위에 | on
+sous = ~ 아래에 | under
+dans = ~ 안에 | in
+chez = ~의 집에 | at someone's place
+contre = ~에 반대하여 | against
+depuis = ~부터 (지금까지) | since
+et = 그리고 | and
+ou = 또는 | or
+mais = 하지만 | but
+si = 만약; 그렇게 | if; so
+comme = ~처럼 | like, as
+quel quelle quels quelles = 어떤, 무슨 | which, what
+tout toute tous toutes = 모든, 전부 | all
+chaque = 각각의, ~마다 | each
+autre autres = 다른 | other
+bien = 잘 | well
+mieux = 더 잘 | better
+peu = 조금 | little
+voici voilà = 여기 ~이 있다 | here is
+an ans = 년, 살 | year
+aller < va vais vas vont allons allez allé allée ira irai aille
+faire < fait fais font faisons faites faisait fera faite
+vouloir < veux veut veulent voulons voulez voudrais voudrait voulu voulais voulait
+pouvoir < peux peut peuvent pouvons pouvez pourrais pourrait pu pouvait
+devoir < dois doit doivent devons devez dû devrais
+savoir < sais sait savent savons savez su sache
+voir < vois voit voient voyons voyez vu vue
+prendre < prends prend prennent prenons prenez pris prise
+apprendre < apprends apprend apprennent appris
+comprendre < comprends comprend comprennent compris
+mettre < mets met mettent mettons mettez mis mise
+venir < viens vient viennent venons venez venu venue
+tenir < tiens tient tenez tenu
+devenir < deviens devient devenu devenue
+revenir < reviens revient revenu
+dire < dis dit disent dites
+lire < lis lit lisent lu lue
+écrire < écris écrit écrivent écrite
+boire < bois boit boivent buvons bu
+dormir < dors dort dorment dormi
+sortir < sors sort sortent sorti
+partir < pars part partent partez parti partie
+sentir < sens sent sentent senti
+servir < sers sert servent
+vivre < vis vit vivent vécu
+croire < crois croit croient cru
+connaître < connais connaît connaissent connu connue
+ouvrir < ouvre ouvres ouvrez ouvert ouverte
+offrir < offre offert
+recevoir < reçois reçoit reçu
+plaire < plaît plu
+pleuvoir < pleut plu
+naître < né née
+mourir < meurt mort morte
+perdre < perd perds perdu perdue
+beau < belle bel belles beaux
+nouveau < nouvel nouvelle nouvelles nouveaux
+vieux < vieille vieil vieilles
+bon < bonne bonnes bons meilleur meilleure
+blanc < blanche blanches
+long < longue longues
+sec < sèche
+frais < fraîche
+gros < grosse
+faux < fausse
+cher < chère chères
+œil < yeux`,
+  de: `können kann kannst könnt konnte konnten könnte könnten gekonnt = ~할 수 있다 (können) | can
+müssen muss musst müsst musste mussten = ~해야 한다 (müssen) | must
+wollen will willst wollte wollten wollt = ~하고 싶다, 원하다 (wollen) | to want
+sollen soll sollst sollte sollten = ~해야 한다, ~하라고 한다 (sollen) | should
+dürfen darf darfst dürft durfte = ~해도 된다 (dürfen) | may
+brauchen brauche braucht brauchst = 필요하다 | to need
+stehen steht stehe stehst stand = 서 있다, 있다 | to stand
+liegen liegt liege lag = 누워 있다, 놓여 있다 | to lie
+wohnen wohne wohnt wohnst = 살다 | to live
+dauern dauert dauerte = (시간이) 걸리다 | to last
+beginnen beginnt begann = 시작하다 | to begin
+gehört = 들었다; ~의 것이다 | heard; belongs to
+tun tut = 하다; (weh tun) 아프다 | to do
+weh = 아픈 | painful
+fehlt fehlen = 없다, 모자라다 | to be missing
+kaputt = 고장 난 | broken
+hoch = 높은 | high
+stark = 강한 | strong
+baby = 아기 | baby
+oma = 할머니 | grandma
+opa = 할아버지 | grandpa
+leute = 사람들 | people
+seite seiten = 쪽, 면; 옆 | page, side
+vorbei = 지나간, 끝난 | over, past
+wieder = 다시 | again
+gerade = 지금 막 | just now
+zurück = 뒤로, 돌아 | back
+wenig = 적은 | little
+welt = 세계 | world
+vorsicht = 조심 | caution
+toll = 멋진 | great
+der die das den dem des = 그 (정관사) | the
+ein eine einen einem einer eines = 하나의, 어떤 | a, an
+kein keine keinen keinem keiner = ~이 없는, 아닌 | no, not a
+ist sind bin bist war waren warst wart sei seid gewesen wäre sein = ~이다, 있다 (sein) | to be
+hat habe haben hast habt hatte hatten gehabt hätte hätten = 가지고 있다; ~했다 (haben) | to have
+wird werde werden wirst wurde wurden worden würde würden geworden = ~이 되다; ~할 것이다 (werden) | to become; will
+nicht = ~않다 | not
+ich = 나는 | I
+mich = 나를 | me
+mir = 나에게 | to me
+du = 너는 | you
+dich = 너를 | you
+dir = 너에게 | to you
+er = 그는 | he
+ihn = 그를 | him
+ihm = 그에게 | to him
+sie = 그녀는, 그들은; (Sie) 당신 | she, they; you
+es = 그것 | it
+wir = 우리는 | we
+uns = 우리를, 우리에게 | us
+ihr ihre ihren ihrem ihrer = 그녀의, 그들의; 너희; (Ihr) 당신의 | her, their; your
+euch euer eure = 너희를, 너희의 | you, your
+sich = 자기 자신을 | oneself
+man = 사람들은 (일반적으로) | one, people
+mein meine meinen meinem meiner = 나의 | my
+dein deine deinen deinem deiner = 너의 | your
+seine seinen seinem seiner = 그의 | his
+unser unsere unseren unserem unserer = 우리의 | our
+dieser diese dieses diesen diesem = 이 | this, these
+jeder jede jedes jeden jedem = 모든, ~마다 | every
+alle alles allen = 모든, 전부 | all
+andere anderen anderer anderes = 다른 | other
+viele vielen viel = 많은 | many, much
+welche welcher welches welchen = 어느, 어떤 | which
+im = ~ 안에 (in + dem) | in the
+ins = ~ 안으로 (in + das) | into the
+in = ~ 안에 | in
+am = ~에 (an + dem) | at the, on the
+ans = ~에 (an + das) | to the
+an = ~에, ~ 옆에 | at, on
+aufs = ~ 위로 (auf + das) | onto the
+auf = ~ 위에 | on
+zu = ~로, ~에게; 너무 | to; too
+zum zur = ~로, ~에 (zu + dem/der) | to the
+vom = ~로부터 (von + dem) | from the
+von = ~의, ~로부터 | of, from
+beim = ~할 때, ~에서 (bei + dem) | at the, while
+bei = ~ 곁에, ~에서 | at, near
+mit = ~와 함께, ~을 타고 | with, by
+für = ~을 위해 | for
+um = ~시에; ~ 주위에 | at; around
+aus = ~에서 (밖으로) | out of, from
+nach = ~ 후에; ~로 | after; to
+über = ~ 위로; ~에 대해 | over; about
+gegen = ~에 반대하여, ~쯤 | against
+durch = ~을 통해서 | through
+ohne = ~ 없이 | without
+seit = ~부터 (지금까지) | since
+bis = ~까지 | until
+als = ~했을 때; ~보다 | when; than
+und = 그리고 | and
+oder = 또는 | or
+aber = 하지만 | but
+dass = ~라는 것 | that
+wenn = ~하면, ~할 때 | if, when
+weil = ~때문에 | because
+ab = ~부터; (동사에 붙어) 떨어져 | from; off
+weg = 멀리, 없어진 | away, gone
+auch = ~도, 또한 | also
+so = 그렇게 | so
+da = 거기; ~이니까 | there; since
+etwas = 무언가, 조금 | something
+gern gerne = 즐겨, 기꺼이 | gladly
+mal = 번; 한번 | time(s); once
+mögen < mag magst möchte möchten möchtest
+wissen < weiß weißt wusste gewusst
+geben < gibt gibst gib gab gaben gegeben
+nehmen < nimmt nimmst nimm nahm genommen
+essen < isst iss aß gegessen
+lesen < liest lies las gelesen
+sehen < sieht siehst sah sahen gesehen
+sprechen < spricht sprichst sprach gesprochen
+helfen < hilft hilfst hilf half geholfen
+treffen < trifft traf getroffen
+fahren < fährt fährst fuhr gefahren
+schlafen < schläft schläfst schlief geschlafen
+laufen < läuft läufst lief gelaufen
+tragen < trägt trägst trug getragen
+fallen < fällt fiel gefallen
+gefallen < gefällt gefiel
+halten < hält hältst hielt gehalten
+lassen < lässt lass ließ gelassen
+waschen < wäscht wasch gewaschen
+gehen < ging gingen gegangen geh
+kommen < kam kamen gekommen komm
+bekommen < bekam bekamen
+finden < fand fanden gefunden
+beginnen < begann begonnen
+verlieren < verlor verloren
+gewinnen < gewann gewonnen
+trinken < trank getrunken
+schreiben < schrieb geschrieben
+bleiben < blieb geblieben
+stehen < stand gestanden
+verstehen < verstand verstanden
+sitzen < saß gesessen
+liegen < lag gelegen
+bringen < brachte gebracht
+denken < dachte gedacht
+tun < tut tat getan
+ziehen < zog gezogen
+fliegen < flog geflogen
+steigen < stieg gestiegen
+stehlen < stahl gestohlen
+schwimmen < schwamm geschwommen
+singen < sang gesungen
+schließen < schloss geschlossen
+fressen < frisst fraß
+wachsen < wächst wuchs gewachsen
+sterben < stirbt starb gestorben
+brechen < bricht brach gebrochen
+vergessen < vergisst vergiss vergaß
+gut < besser beste besten bessere
+viel < mehr meisten
+gern < lieber
+hoch < höher hohe hohen hoher
+groß < größer größte
+Kind < Kinder Kindern
+Haus < Häuser hause`,
+  es: `favor = 부탁; (por favor) 부탁해요 | favor; please
+vivir vive vivo viven vivimos vives vivía = 살다 | to live
+vida = 삶, 생명 | life
+durar duró dura = (시간이) 이어지다 | to last
+encanta encantan = 아주 좋아하다 | to love
+largo larga largos largas = 긴 | long
+primer primero primera = 첫 번째 | first
+último última = 마지막 | last
+vez veces = ~번 | time(s)
+hombre hombres = 남자 | man
+despacio = 천천히 | slowly
+mismo misma = 같은 | same
+lado = 옆, 쪽 | side
+mundo = 세계; (todo el mundo) 모두 | world
+junto juntos = 함께 | together
+cualquier = 어떤 ~든 | any
+el la los las = 그 (정관사); 그것을 | the; it, them
+un una unos unas = 하나의, 어떤 | a, an
+lo = 그것을; ~것 | it; the thing
+de = ~의, ~로부터 | of, from
+del = ~의 (de + el) | of the
+al = ~에게, ~로 (a + el) | to the
+a = ~에게, ~로 | to
+gente = 사람들 | people
+papá = 아빠 | dad
+mamá = 엄마 | mom
+sala = 방, 거실 | room
+en = ~에, ~ 안에 | in, on
+con = ~와 함께, ~을 가지고 | with
+sin = ~ 없이 | without
+por = ~때문에, ~을 통해 | for, by
+para = ~을 위해 | for, in order to
+desde = ~부터 | from, since
+hasta = ~까지 | until
+entre = ~ 사이에 | between
+contra = ~에 반대하여 | against
+sobre = ~ 위에, ~에 대해 | on, about
+tras = ~ 뒤에, ~ 후에 | after
+es soy eres son somos sea seas era eran fui sido ser = ~이다 (ser) | to be
+fue fueron = ~였다; 갔다 (ser·ir) | was; went
+está estoy estás están estamos estaba estaban estuvo esté estar = (어디에·어떤 상태로) 있다 (estar) | to be (place, state)
+hay había hubo haya = ~이 있다 (haber) | there is, there are
+ha he has han hemos haber = ~했다 (haber) | have (done)
+que = ~라는 것; ~하는; ~보다 | that; which; than
+qué = 무엇, 무슨 | what
+me = 나를, 나에게 | me
+mí = 나 (전치사 뒤) | me
+yo = 나는 | I
+tú = 너는 | you
+te = 너를, 너에게 | you
+ti = 너 (전치사 뒤) | you
+él = 그는 | he
+ella = 그녀는 | she
+usted ustedes = 당신, 여러분 | you
+nosotros = 우리는 | we
+nos = 우리를, 우리에게 | us
+ellos ellas = 그들은 | they
+se = 자기 자신을; 그에게 | oneself; to him/her
+le les = 그에게, 당신에게 | to him/her/you
+mi mis = 나의 | my
+tu tus = 너의 | your
+su sus = 그의, 그녀의, 당신의 | his, her, your
+nuestro nuestra nuestros nuestras = 우리의 | our
+este esta estos estas esto = 이, 이것 | this, these
+ese esa esos esas eso = 그, 그것 | that, those
+todo toda todos todas = 모든, 전부 | all
+cada = 각각의, ~마다 | each
+otro otra otros otras = 다른, 또 하나의 | other, another
+mucho mucha muchos muchas = 많은 | much, many
+algún alguna algunos algunas = 어떤, 몇몇의 | some
+algo = 무언가 | something
+gran = 큰, 훌륭한 | great, big
+buen < bueno
+bueno < buen buena buenos buenas
+malo < mal mala
+más = 더 | more
+menos = 덜 | less
+tan = 그렇게, 아주 | so
+bien = 잘 | well
+mal = 나쁘게; 아픈 | badly
+no = 아니다, ~않다 | no, not
+ni = ~도 아니고 | neither, nor
+y e = 그리고 | and
+o = 또는 | or
+pero = 하지만 | but
+si = 만약 | if
+como = ~처럼 | like, as
+cuando = ~할 때 | when
+aún = 아직 | still, yet
+solo = 오직, 혼자 | only, alone
+hace = 한다; ~ 전에; (날씨가) ~하다 | does, makes; ago
+tener < tiene tengo tienes tienen tenemos tuvo tuve tenía tendrá ten
+querer < quiero quiere quieres quieren queremos quería quiso quisiera
+ir < voy va vas van vamos vaya iba ido
+poder < puede puedo puedes pueden podemos podía pudo podría puedas
+hacer < hago haces hacen hacemos hice hizo hicimos hecho haz haga hará
+venir < viene vengo vienes vienen vino ven
+decir < dice digo dicen dijo dije dicho di
+saber < sé sabe sabes supo
+dar < da doy das dan dio di dado dé
+ver < veo ve ves vemos vi vio vimos visto
+poner < pone pongo pones puso puse puesto pon
+salir < sale salgo salen salió sal
+traer < trae traigo trajo trajeron
+oír < oigo oye oyes oyó
+caer < cae cayó caen cayeron
+leer < leo lee lees leyó
+conocer < conozco conoce
+dormir < duerme duermo duermen durmió
+morir < muere murió muerto
+jugar < juega juego juegan jugamos
+romper < roto rota rompió
+abrir < abierto abierta abre abrió
+escribir < escrito escribe
+volver < vuelve vuelvo volvió vuelto vuelven
+pedir < pide pido pidió
+sentir < siento siente sintió
+oler < huele huelen
+soler < suele suelen
+construir < construye construyeron construyó`,
+  ja: `は = ~은/는 | (topic)
+が = ~이/가; ~지만 | (subject); but
+を = ~을/를 | (object)
+に = ~에, ~에게 | to, at, in
+へ = ~로, ~에 | to, toward
+で = ~에서; ~로 (수단) | at; by, with
+と = ~와/과; ~라고 | and, with; that
+の = ~의; ~것 | 's, of
+も = ~도 | also, too
+や = ~이나, ~랑 | and (such as)
+か = ~까? (질문) | (question)
+ね = ~네요, ~죠? | right?
+よ = ~요 (알려 주는 말) | (emphasis)
+な = ~한; ~하지 마 | (adjective ending)
+から = ~부터; ~때문에 | from; because
+まで = ~까지 | until, to
+より = ~보다 | than
+だけ = ~만 | only
+しか = ~밖에 | only, nothing but
+ので = ~때문에 | because
+のに = ~인데도 | even though
+には = ~에는 | in, at (topic)
+では = ~에서는; 그럼 | at (topic); then
+とは = ~란, ~와는 | with (topic)
+ながら = ~하면서 | while
+たり = ~하거나 | doing things like
+ば = ~하면 | if
+ても でも = ~해도, ~라도 | even if
+て = ~하고, ~해서 | and (then)
+た = ~했다 | (past)
+たら = ~하면, ~했더니 | if, when
+ない なかった なく なくて = ~않다, 없다 | not
+ないで = ~하지 않고; ~하지 마세요 | without doing; don't
+なければ = ~하지 않으면 | if not
+です = ~입니다 | is, are
+でした = ~였습니다 | was, were
+だ = ~이다 | is
+だった = ~였다 | was
+でしょう だろう = ~이겠지요 | probably
+ではありません じゃありません じゃない ではない = ~이 아닙니다 | is not
+ます = ~합니다 | (polite)
+ました = ~했습니다 | (polite past)
+ません = ~하지 않습니다 | (polite negative)
+ませんでした = ~하지 않았습니다 | did not
+ましょう = ~합시다 | let's
+ましょうか = ~할까요? | shall we?
+ませんか = ~하지 않을래요? | won't you?
+たい = ~하고 싶다 | want to
+たく = ~하고 싶게 | want to
+すぎ すぎます すぎました すぎる = 너무 ~하다 | too much
+やすい = ~하기 쉽다 | easy to
+にくい = ~하기 어렵다 | hard to
+れる られる れます られます れました られました れて られて れた られた = ~되다, ~받다, ~할 수 있다 | is done; can
+せて させて せる させる = ~하게 하다 | to make/let do
+そう = 그렇게; ~할 것 같다 | so; seems
+よう = ~하도록, ~처럼 | so that; like
+こと = 것, 일 | thing, matter
+もの = 것, 물건 | thing
+とき 時 = 때 | when, time
+ため = 위해서, 때문에 | for, because of
+べき = ~해야 하는 | should
+いる います いて いた いました = (사람·동물이) 있다; ~하고 있다 | to be; is doing
+いません いない いなかった = 없다; ~하고 있지 않다 | is not
+ある あります あって あった ありました あり = (물건이) 있다 | there is
+ありません ありませんでした = 없다, 아니다 | there is not
+する します して した しました し = 하다 | to do
+しません しない しなかった = 하지 않다 | do not
+しましょう = 합시다 | let's do
+してください = 해 주세요 | please do
+くださいませんか = ~해 주시겠어요? | would you?
+ください 下さい = 주세요, ~해 주세요 | please (give)
+なる なります なって なった なりました なり = ~이 되다 | to become
+なりません ならない = ~하면 안 된다, 되지 않다 | must; does not become
+できる できます できて できた できました でき = 할 수 있다, 되다 | can, to be able
+できません できない = 할 수 없다 | cannot
+くる 来る 来ます 来て 来た 来ました きて きます きた きました = 오다 | to come
+いく いって いきます いった = 가다; ~해 가다 | to go
+しまう しまいました しまった しまって = ~해 버리다 | end up doing
+おく おきます おいて = ~해 두다 | to do in advance
+みる みます みて みましょう = ~해 보다 | to try
+くれる くれます くれました くれて くれた = (나에게) 해 주다 | to do for me
+あげる あげます あげました = (남에게) 해 주다 | to do for someone
+もらう もらいます もらいました もらって = 받다; ~해 받다 | to receive
+いい よい よく よかった = 좋다; 잘, 자주 | good; well, often
+この = 이 | this
+その = 그 | that
+あの = 저 | that (over there)
+どの = 어느 | which
+これ = 이것 | this
+それ = 그것 | that
+ここ = 여기 | here
+そこ = 거기 | there
+お ご = (공손하게 붙이는 말) | (polite prefix)
+さん = ~씨 | Mr., Ms.
+たち = ~들 | (plural)
+人[ひと] = 사람 | person
+年[ねん・とし] = 해, 년 | year
+月[つき・がつ] = 달, 월 | month, moon
+日[ひ・にち] = 날, 일 | day
+円[えん] = 엔 | yen
+回[かい] = ~번 | times
+本[ほん] = 책; ~자루 | book; (long things)
+分[ふん・ぶん] = 분; 몫 | minute; part
+中[なか・ちゅう] = 안, 가운데 | inside, middle
+家[いえ] = 집 | house
+今[いま] = 지금 | now
+何[なに・なん] = 무엇, 몇 | what
+私[わたし] = 나, 저 | I
+彼[かれ] = 그 | he
+彼女[かのじょ] = 그녀 | she
+入れる 入れます 入れました 入れて 入れた = 넣다 | to put in
+見せる 見せます 見せました 見せて 見せた = 보여 주다 | to show`,
+  zh: `今[jīn] = 지금, 오늘 | now, today
+常[cháng] = 자주 | often
+头[tóu] = 머리 | head
+起[qǐ] = 일어나다 | to rise
+母[mǔ] = 어머니 | mother
+父[fù] = 아버지 | father
+木[mù] = 나무 | wood
+星[xīng] = 별 | star
+天[tiān] = 날, 하늘 | day, sky
+们[men] = ~들 | (plural)
+没[méi] = ~않았다, 없다 | not, not have
+色[sè] = 색 | color
+打[dǎ] = 치다, (전화를) 걸다 | to hit, to call
+儿[ér] = 아이; (말끝에 붙는 소리) | child; (ending)
+话[huà] = 말 | speech, words
+学[xué] = 배우다 | to learn
+车[chē] = 차 | car, vehicle
+面[miàn] = 면, 국수; 쪽 | noodles; side
+饭[fàn] = 밥 | meal, rice
+事[shì] = 일 | matter
+见[jiàn] = 보다, 만나다 | to see
+忘[wàng] = 잊다 | to forget
+时[shí] = 때, 시 | time
+颗[kē] = 알 (작고 둥근 것을 세는 말) | (small round things)
+变[biàn] = 변하다 | to change
+海[hǎi] = 바다 | sea
+睡[shuì] = 자다 | to sleep
+部[bù] = 부분; 편 (영화를 세는 말) | part; (films)
+重[zhòng] = 무겁다 | heavy
+跳[tiào] = 뛰다 | to jump
+强[qiáng] = 강하다 | strong
+停[tíng] = 멈추다 | to stop
+山[shān] = 산 | mountain
+自[zì] = 스스로 | self
+房[fáng] = 집, 방 | house, room
+子[zi] = (명사 끝에 붙는 말) | (noun ending)
+手[shǒu] = 손 | hand
+边[biān] = 쪽, 가 | side
+么[me] = (什么·怎么에 붙는 말) | (suffix)
+美[měi] = 아름답다 | beautiful
+中[zhōng] = 가운데 | middle
+岛[dǎo] = 섬 | island
+前[qián] = 앞 | front, before
+后[hòu] = 뒤 | back, after
+空[kōng] = 비다; 공중 | empty; air
+周[zhōu] = 주 | week
+加[jiā] = 더하다 | to add
+偷[tōu] = 훔치다 | to steal
+杯[bēi] = 잔 | cup
+钟[zhōng] = 시계; 시, 분 | clock
+肉[ròu] = 고기 | meat
+飞[fēi] = 날다 | to fly
+晚[wǎn] = 늦다, 저녁 | late, evening
+早[zǎo] = 이르다, 아침 | early
+跑[pǎo] = 달리다 | to run
+帮[bāng] = 돕다 | to help
+怕[pà] = 무서워하다 | to fear
+名[míng] = 이름 | name
+国[guó] = 나라 | country
+病[bìng] = 병 | illness
+酒[jiǔ] = 술 | alcohol
+付[fù] = 지불하다 | to pay
+板[bǎn] = 판 | board
+感[gǎn] = 느끼다 | to feel
+词[cí] = 단어 | word
+堵[dǔ] = 막히다 | blocked
+的[de] = ~의, ~한 | 's; (modifier)
+了[le] = ~했다 (변화·완료) | (done, change)
+着[zhe] = ~하고 있다 | (ongoing)
+过[guo] = ~한 적 있다 | (experience)
+得[de] = ~하게 (정도) | (degree)
+地[de] = ~하게 | (adverb ending)
+吗[ma] = ~까? | (question)
+呢[ne] = ~는요? | (and…?)
+吧[ba] = ~하자, ~겠지 | (suggestion)
+把[bǎ] = ~을/를 | (object marker)
+被[bèi] = ~당하다 | by (passive)
+给[gěi] = 주다, ~에게 | to give, to
+很[hěn] = 매우 | very
+也[yě] = ~도 | also
+都[dōu] = 모두 | all
+就[jiù] = 바로, 곧 | then, just
+在[zài] = ~에 있다, ~하는 중 | at; doing
+和[hé] = ~와/과 | and
+不[bù] = ~않다 | not
+是[shì] = ~이다 | to be
+有[yǒu] = 있다 | to have
+个[gè] = 개 (세는 말) | (counter)
+这[zhè] = 이 | this
+那[nà] = 저, 그 | that
+上[shàng] = 위 | on, up
+下[xià] = 아래 | under, down
+里[lǐ] = 안 | inside
+出[chū] = 나가다 | to go out
+到[dào] = 도착하다, ~까지 | to arrive, to
+会[huì] = ~할 줄 알다, ~할 것이다 | can, will
+能[néng] = ~할 수 있다 | can
+点[diǎn] = 시; 조금 | o'clock; a bit
+开[kāi] = 열다, 켜다 | to open
+书[shū] = 책 | book
+水[shuǐ] = 물 | water
+家[jiā] = 집 | home
+人[rén] = 사람 | person
+年[nián] = 년 | year
+月[yuè] = 월, 달 | month
+号[hào] = 일, 번호 | number, date
+间[jiān] = 사이; 칸 (방을 세는 말) | between; (rooms)
+关[guān] = 닫다, 끄다 | to close
+完[wán] = 다 끝나다 | to finish
+坏[huài] = 나쁘다, 고장 나다 | bad, broken
+成[chéng] = 되다 | to become
+行[xíng] = 가다; 괜찮다 | to go; OK
+心[xīn] = 마음 | heart
+花[huā] = 꽃; 쓰다 | flower; to spend
+雨[yǔ] = 비 | rain
+路[lù] = 길 | road`,
+};
+const glossWords = () => {
+  if (glossWords.of !== lang) {
+    const m = new Map(); m.forms = new Map();
+    for (const line of (GLOSS_TEXT[lang.to] || '').split('\n').filter(Boolean)) {
+      const [, left, op, right] = /^(.*?) ([=<]) (.*)$/.exec(line);
+      if (op === '<') { right.split(' ').forEach(f => { if (!m.forms.has(f.toLowerCase())) m.forms.set(f.toLowerCase(), left.toLowerCase()); }); continue; }
+      const [ko, en] = right.split(' | ');
+      for (const x of left.split(' ')) { const [, t, r] = /^([^[]+)(?:\[(.*)\])?$/.exec(x); if (!m.has(t)) m.set(t, { r: r || '', k: uiLang === 'ko' ? ko : en }); }
+    }
+    glossWords.of = lang; glossWords.ui = uiLang; glossWords.map = m; tokCache.clear();
   }
+  return glossWords.map;
+};
+/* 문장 속에서 모양이 바뀐 말 → 단어 목록의 기본형 (walked → walk, gehst → gehen, 食べました → 食べる).
+   "끝>바꿀 끝"으로 기본형 후보를 만들고, 그 후보가 단어 목록에 있을 때만 씁니다(없으면 지어내지 않아요). */
+const FORM_RULES = {
+  en: "ies>y ied>y ier>y iest>y ily>y ying>ie ves>f ves>fe s> es> ed> ed>e ing> ing>e er> er>e est> est>e ly>",
+  fr: 's> x> e> es> aux>al euse>eux euses>eux ive>if ves>f ère>er ne> nne>n nnes>n lle>l lles>l tte>t trice>teur é>er ée>er és>er ées>er e>er es>er ez>er ent>er ons>er eons>er ais>er ait>er aient>er ant>er era>er erai>er is>ir it>ir i>ir ie>ir ies>ir issons>ir issez>ir issent>ir issait>ir s>re >re u>re ue>re us>re ent>re ez>re ons>re ait>re t>re ra>re ie>yer ient>yer ies>yer çons>cer',
+  de: 'e> en> er> es> em> n> s> e>en st>en t>en est>en et>en te>en ten>en test>en tet>en ete>en eten>en end>en ende>en enden>en >en st>n t>n te>n >n ere>  eren> erer> ste> sten> ster> stes> le>eln le>el lt>eln lst>eln re>ern nnen>n er>e es>e en>e em>e innen>in',
+  es: 's> es> ces>z a>ar as>ar a>er as>er a>o as>o os>o a> as> e>ar o>ar an>ar amos>ar é>ar ó>ar aste>ar aron>ar aba>ar abas>ar aban>ar ando>ar ado>ar ada>ar ados>ar adas>ar en>ar es>ar emos>ar ará>ar aré>ar qué>car que>car quen>car gué>gar gue>gar guen>gar cé>zar ce>zar cen>zar o>er e>er es>er en>er emos>er í>er ió>er ieron>er ía>er ían>er iendo>er ido>er ida>er an>er erá>er o>ir e>ir es>ir en>ir imos>ir í>ir ió>ir ieron>ir ía>ir ían>ir iendo>ir ido>ir ida>ir a>ir an>ir irá>ir ísimo>o ísima>o ito>o ita>a me> te> se> lo> la> le> nos>',
+};
+const FORM_SWAP = { de: [['äu', 'au'], ['ä', 'a'], ['ö', 'o'], ['ü', 'u']], es: [['ue', 'o'], ['ie', 'e'], ['ue', 'u'], ['i', 'e'], ['u', 'o'], ['á', 'a'], ['é', 'e'], ['í', 'i'], ['ó', 'o']], fr: [['è', 'e'], ['è', 'é'], ['ê', 'e']] };
+function lemmaOf(low, small) {
+  // 한 단어로 된 말만. 명사는 관사를 뗀 꼴(core), 재귀동사(se lever, sich waschen)는 동사만 떼어 찾습니다
+  const find = x => lexicon.get(x) || lexicon.get('se ' + x) || lexicon.get("s'" + x) || lexicon.get('sich ' + x) || (lang.to === 'es' && lexicon.get(x + 'se')) || lexicon.get('to ' + x);
+  // 독일어 명사는 대문자로 쓰므로 소문자로 적힌 말은 명사가 아닙니다 (brauche ≠ Brauch)
+  const hit = x => { const w = find(x); return w && !(small && lang.to === 'de' && /^\p{Lu}/u.test(w.core)) ? w : null; };
+  const forms = glossWords().forms;
+  if (forms.has(low)) { const w = hit(forms.get(low)); if (w) return w; }
+  if (hit(low)) return hit(low);
+  if (low.length < 4) return null;
+  const rules = lemmaOf[lang.to] || (lemmaOf[lang.to] = (FORM_RULES[lang.to] || '').split(/ +/).filter(Boolean).map(r => r.split('>')).sort((a, b) => (/^e?s$/.test(b[0]) - /^e?s$/.test(a[0])) || b[0].length - a[0].length));  // 복수형 먼저, 그다음 긴 끝부터
+  const stems = [];
+  for (const [end, to] of rules) if (low.endsWith(end) && low.length - end.length >= 3 && !(lang.to === 'es' && /^(?:me|te|se|lo|la|le|nos)$/.test(end) && !/[aeií]r$/.test(low.slice(0, -end.length)))) stems.push([low.slice(0, low.length - end.length), to]);
+  for (const [st, to] of stems) { const w = hit(st + to); if (w) return w; }
+  if (lang.to === 'en') for (const [st, to] of stems) if (!to && /([bdgklmnprt])\1$/.test(st)) { const w = hit(st.slice(0, -1)); if (w) return w; }
+  if (lang.to === 'de') {  // 과거분사: gemacht → machen, eingekauft → einkaufen
+    const m = /^(ab|an|auf|aus|ein|mit|vor|zu|zurück|weg|los|her|hin|um|statt|teil|fest)?ge(.{2,}?)(?:e?t|en)$/.exec(low), w = m && (hit((m[1] || '') + m[2] + 'en') || hit((m[1] || '') + m[2] + 'n'));
+    if (w) return w;
+  }
+  for (const [a, b] of FORM_SWAP[lang.to] || []) for (const [st, to] of stems.concat([[low, '']])) {
+    const i = st.lastIndexOf(a);
+    if (i >= 0 && !(!to && i + a.length === st.length)) { const w = hit(st.slice(0, i) + b + st.slice(i + a.length) + to); if (w) return w; }
+  }
+  return null;
+}
+// 일본어 동사·형용사: 어간 + 활용 어미
+const JA_ROW = { う: 'わいえおっ', く: 'かきけこい', ぐ: 'がぎげごい', す: 'さしせそ', つ: 'たちてとっ', ぬ: 'なにねのん', ぶ: 'ばびべぼん', む: 'まみめもん', る: 'らりれろっ' };
+const JA_END = '(?:ませんでした|ませんか|ません|ましょうか|ましょう|ました|ます|なければ|なかった|ないで|なくて|なく|ない|たかった|たくない|たい|たく|たり|たら|た|だら|だ|て|で|られます|られました|られた|られて|られる|れます|れました|れた|れて|れる|ながら|ば|う|)';
+function jaForms() {
+  if (jaForms.of !== lang) {
+    const m = new Map();
+    for (const w of words) {
+      const t = w.word, end = t.slice(-1), st = t.slice(0, -1);
+      if (!st || !(end === 'い' ? /[\u3400-\u9fffしかなさた]$/.test(st) && /い$/.test(w.reading || t) : JA_ROW[end])) continue;
+      if (end !== 'い' && !/[\u3400-\u9fff]/.test(st) && (t.length < 3 || /[うつぬ]$/.test(t))) continue;  // いつ·そう·もう 는 동사가 아닙니다
+      if (/^[一二三四五六七八九]つ$/.test(t)) continue;
+      const add = re => { const k = st[0]; if (!m.has(k)) m.set(k, []); m.get(k).push({ w, st, re: new RegExp(`^${re}$`) }); };
+      if (end === 'い') add('(?:く|くて|かった|くない|くなかった|くありません|くなる|くなって|くなります|くなりました|ければ|そう|すぎ|すぎる|すぎます)');
+      else {
+        const e1 = end === 'る' && /[いきぎしじちにひびみりえけげせぜてでねへべめれ]る$/.test(w.reading || t);
+        if (e1) add(JA_END);
+        add(`[${JA_ROW[end]}]${JA_END}`);
+      }
+      // 勉強する → 勉強します
+      if (t.endsWith('する') && t.length > 2) m.get(st[0]).push({ w, st: t.slice(0, -2), re: /^(?:し|さ)(?:ませんでした|ません|ましょう|ました|ます|ないで|ない|なかった|たい|た|て|れました|れます|れた|れて|)$/ });
+    }
+    jaForms.of = lang; jaForms.map = m;
+  }
+  return jaForms.map;
+}
+const tokCache = new Map();
+// 문장 속 말 하나의 뜻 찾기: 단어 목록 → 도움말 낱말 → 모양이 바뀐 말. { w: 단어 | null, g: { r: 읽기, k: 뜻 } | null }
+function lookTok(text, me) {
+  if (lang.script === 'hangul') return { w: isHangul(text[0]) ? koLookup(text, me) : null, g: null };
+  const gl = glossWords();
+  if (glossWords.ui !== uiLang) { glossWords.of = null; return lookTok(text, me); }
+  if (tokCache.has(text)) return tokCache.get(text);
+  const low = lang.spaced ? text.toLowerCase().replace(/’/g, "'") : text;
+  let w = lexicon.get(low) || null, g = null;
+  if (!w) g = gl.get(low) || null;
+  if (!w && !g) {
+    if (lang.spaced) w = lemmaOf(low, text[0] === low[0]) || (lang.to === 'en' && /'s$/.test(low) ? lookTok(text.slice(0, -2)).w : null);
+    else if (lang.script === 'kana') { const f = (jaForms().get(text[0]) || []).filter(x => text.startsWith(x.st) && x.re.test(text.slice(x.st.length))).sort((a, b) => b.st.length - a.st.length)[0]; w = f ? f.w : null; }
+  }
+  const out = { w, g };
+  tokCache.set(text, out);
+  return out;
+}
+// 문장을 눌러 볼 수 있는 조각으로 나누기: [{ t: 글자 그대로, w: 단어 | null, g: 도움말 낱말 | null, sep: 문장부호 }]
+function glossParts(s, me) {
   if (lang.spaced) {
-    return s.split(/([\p{L}\p{M}'’-]+)/u).map(part => {
-      if (!/\p{L}/u.test(part)) return esc(part);
-      const low = part.toLowerCase().replace(/’/g, "'");
-      let key = lexicon.get(low) ? low : low.replace(/^(l|d|j|c|n|s|m|t|qu)'/, '');
-      if (!lexicon.get(key)) return esc(part);
-      const w = lexicon.get(key);
-      return `<span class="tok" data-tok="${esc(key)}"${me && w.id === me.id ? ' data-me="1"' : ''}>${esc(part)}</span>`;
-    }).join('');
+    const re = lang.script === 'hangul' ? /([가-힣]+)/ : /([\p{L}\p{M}'’-]+)/u;
+    return s.split(re).filter(Boolean).flatMap(t => {
+      if (!/\p{L}/u.test(t)) return [{ t, sep: true }];
+      const hit = lookTok(t, me);
+      if (hit.w || hit.g || !/['’-]/.test(t)) return [{ t, ...hit }];
+      // j'ai → j' + ai, rendez-vous → rendez + - + vous
+      return (t.match(/^[ldjcnsmt]['’]|^qu['’]|-|[^'’-]+['’]?|['’]/giu) || [t]).map(x => (/\p{L}/u.test(x) ? { t: x, ...lookTok(x, me) } : { t: x, sep: true }));
+    });
   }
-  let out = '', i = 0;
-  const clean = [...s];
-  while (i < clean.length) {
-    let len = Math.min(5, clean.length - i), hit = null;
-    for (; len >= 1; len--) { const t = clean.slice(i, i + len).join(''); if (lexicon.get(t)) { hit = t; break; } }
-    if (hit) { out += `<span class="tok" data-tok="${esc(hit)}"${me && hit === me.word ? ' data-me="1"' : ''}>${esc(hit)}</span>`; i += [...hit].length; }
-    else { out += esc(clean[i]); i++; }
+  const cs = [...s], out = [];
+  for (let i = 0; i < cs.length;) {
+    if (!/\p{L}/u.test(cs[i])) { out.push({ t: cs[i++], sep: true }); continue; }
+    let part = null;
+    for (let len = Math.min(9, cs.length - i); len >= 1 && !part; len--) {
+      const t = cs.slice(i, i + len).join(''), hit = lookTok(t, me);
+      if (hit.w || hit.g) part = { t, ...hit };
+    }
+    // 모르는 가타카나 말은 글자로 쪼개지 않고 통째로
+    if (!part) part = { t: (/^[ァ-ヺー]+/.exec(cs.slice(i).join('')) || [cs[i]])[0], w: null, g: null };
+    out.push(part); i += [...part.t].length;
   }
   return out;
 }
-function showGloss(el) {
-  document.querySelectorAll('.gloss').forEach(g => g.remove());
-  const w = lexicon.get(el.dataset.tok);
-  if (!w) return;
-  speak(w.word);
-  const g = document.createElement('span');
-  g.className = 'gloss';
-  g.innerHTML = `<b>${esc(w.word)}</b> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span> ` : ''}${esc(w.meaning)}`;
-  el.appendChild(g);
-  setTimeout(() => g.remove(), 2600);
+const tokSpan = (t, w, me) => `<span class="tok" data-tok="${w ? esc(w.id) : ''}"${me && w && w.id === me.id ? ' data-me="1"' : ''}>${esc(t)}</span>`;
+// 문장을 눌러 볼 수 있게 보여 주기 (미니 사전). me: 지금 배우는 단어는 강조
+function glossSentence(s, me) {
+  return glossParts(s, me).map(p => (p.sep ? esc(p.t) : tokSpan(p.t, p.w, me))).join('');
 }
+// 뜻까지 아는 문장: 단어를 누르면 그 단어와 함께 이 문장도 복습에 자주 나옵니다. x: { t: 문장, r: 읽기, k: 뜻 }
+const sentAttr = x => `data-st="${esc(x.t)}" data-sr="${esc(x.r || '')}" data-sk="${esc(x.k || '')}"`;
+const glossLine = (x, me) => `<span ${sentAttr(x)}>${glossSentence(x.t, me)}</span>`;
+const lineOf = w => ({ t: w.ex, r: w.exReading, k: w.exMeaning });
+
+/* 눌러 본 단어·문장은 아직 모르는 것이므로 복습에 더 자주 냅니다(문제를 맞혔더라도).
+   단어: 안정도를 반으로 줄이고 내일 복습에 올리며, 2주 동안 섞어 내는 점수(mixScore)를 더합니다. 문장: 이해 못한 문장에 넣습니다.
+   하루에 여러 번 눌러도 한 번만 반영합니다. 돌려주는 값은 되돌리는 함수(이미 반영돼 있으면 null) */
+function moreReview(w, sent) {
+  const t = dayKey(), undo = [];
+  const keep = (box, id) => { const old = box[id] && { ...box[id] }; undo.push(() => { if (old) box[id] = old; else delete box[id]; }); };
+  if (w && !w.phrase) {
+    const p = L().words, old = p[w.id];
+    if (!old || old.look !== t) {
+      keep(p, w.id);
+      const c = old ? { ...old, s: Math.max(0.5, old.s * 0.5), reps: (old.reps || 0) + 1 } : updateMemory(null, false, t);
+      c.look = t; c.due = addDays(t, 1);
+      if (old && old.due < c.due) c.due = old.due;
+      p[w.id] = c;
+    }
+  }
+  if (sent && sent.k) {
+    const h = L().hard || (L().hard = {}), id = hardId(sent.t);
+    if (!h[id] || h[id].miss !== t) { keep(h, id); setHard(sent, true); }
+  }
+  if (!undo.length) return null;
+  save(); syncSentRows();
+  return () => { undo.forEach(f => f()); save(); syncSentRows(); };
+}
+// 문장 고르기 목록의 표시를 지금 기록과 맞춥니다
+function syncSentRows() {
+  document.querySelectorAll('.sent-row').forEach(row => {
+    const v = isHard(row.dataset.row);
+    row.classList.toggle('on', v); row.querySelector('.sent-check').setAttribute('aria-pressed', v);
+  });
+}
+// 여러 글자로 된 한자말은 글자마다 뜻을 보여 줍니다. 혼자 쓰이는 뜻이 사전에 없으면 그 글자가 든 단어를 대신 보여 줘요.
+function charRows(text) {
+  const cs = [...new Set([...text].filter(c => /[\u3400-\u9fff]/.test(c)))];
+  return cs.map(c => {
+    const w = c === text ? null : lexicon.get(c), g = c === text ? null : glossWords().get(c);
+    if (w || g) return `<p><b class="zh">${esc(c)}</b> <span class="py">${esc(w ? w.reading : g.r)}</span> ${esc(w ? w.meaning : g.k)}</p>`;
+    const used = words.filter(x => x.word !== text && x.word.includes(c)).sort((a, b) => !!L().words[b.id] - !!L().words[a.id] || a.word.length - b.word.length).slice(0, 2);
+    return used.length ? `<p><b class="zh">${esc(c)}</b> ${used.map(x => `<span class="zh">${esc(x.word)}</span> ${esc(x.meaning)}`).join(' · ')}</p>` : '';
+  }).join('');
+}
+function closeGloss() { document.querySelectorAll('.gloss').forEach(g => g.remove()); }
+// 단어·문장을 눌렀을 때 뜨는 뜻. 다른 곳을 누를 때까지 남아 있습니다.
+function showGloss(el) {
+  closeGloss();
+  const tok = el.closest('[data-tok]'), line = el.closest('[data-st]');
+  const sent = line && { t: line.dataset.st, r: line.dataset.sr, k: line.dataset.sk };
+  let body = '', w = null, say = sent && sent.t;
+  if (tok) {
+    const text = tok.querySelector('.opt-in') ? '' : tok.textContent;
+    w = tok.dataset.tok ? byId(tok.dataset.tok) : null;
+    const g = w ? null : lookTok(text).g;
+    say = w ? w.word : text;
+    const head = w ? w.word : text, py = w ? showReading(w) && w.reading : g && g.r;
+    const chars = lang.spaced || ((w || g) && [...head].length === 1) ? '' : charRows(head);
+    body = `<p class="gloss-head"><b class="zh">${esc(head)}</b>${py ? ` <span class="py">${esc(py)}</span>` : ''}</p>
+      ${w || g ? `<p>${esc(w ? w.meaning : g.k)}</p>` : ''}
+      ${chars ? `<div class="gloss-chars">${chars}</div>` : ''}
+      ${!w && !g ? `${chars ? '' : `<p>${tr('이 단어는 아직 사전에 없어요.')}</p>`}${sent && sent.k ? `<p class="gloss-sub">${tr('문장 뜻')}: ${esc(sent.k)}</p>` : ''}` : ''}`;
+  } else body = `<p class="gloss-head"><b class="zh">${esc(sent.t)}</b></p>${sent.r ? `<p class="py">${esc(sent.r)}</p>` : ''}<p>${esc(sent.k)}</p>`;
+  speak(say);
+  // 문제를 풀다가 누른 것만 복습에 반영합니다(새 단어 소개와 단어장에서 구경한 것은 빼고)
+  const cur = S && S.ex[S.i], quiz = X || (cur && cur.type !== 'intro') || el.closest('.exam-sheet');
+  const can = quiz && ((w && !w.phrase) || (sent && sent.k)), undo = can ? moreReview(w, sent) : null;
+  const pop = document.createElement('div');
+  pop.className = 'gloss';
+  pop.setAttribute('role', 'status');
+  pop.innerHTML = body + (can ? `<p class="gloss-more"><span>🔁 ${tr('복습에 더 자주 나와요')}</span>${undo ? ` <button type="button">${tr('되돌리기')}</button>` : ''}</p>` : '');
+  document.body.appendChild(pop);
+  if (undo) pop.querySelector('.gloss-more button').addEventListener('click', () => { undo(); pop.querySelector('.gloss-more').textContent = tr('되돌렸어요'); });
+  // 누른 곳 바로 아래(자리가 없으면 위), 화면 밖으로 나가지 않게
+  const r = el.getBoundingClientRect(), W = document.documentElement.clientWidth, h = pop.offsetHeight;
+  pop.style.left = Math.max(10, Math.min(r.left + r.width / 2 - pop.offsetWidth / 2, W - pop.offsetWidth - 10)) + 'px';
+  pop.style.top = Math.max(10, Math.min(r.bottom + 8 + h > innerHeight - 10 ? r.top - h - 8 : r.bottom + 8, innerHeight - h - 10)) + 'px';
+}
+document.addEventListener('click', ev => {
+  if (ev.target.closest('.gloss')) return;
+  const el = ev.target.closest('[data-tok]') || (!ev.target.closest('button') && ev.target.closest('.option[data-st]'));
+  if (el) showGloss(el); else closeGloss();
+}, true);
+document.addEventListener('scroll', ev => { if (!(ev.target.closest && ev.target.closest('.gloss'))) closeGloss(); }, true);
+
+/* 채점이 끝난 보기·타일은 답을 고르는 버튼이 아니라 눌러서 뜻을 보는 칸이 됩니다 */
+function openBox(b, html, attr = '') {
+  const d = document.createElement('div');
+  d.className = `${b.className} done`;
+  d.innerHTML = `<span class="opt-in">${html}</span>`;
+  if (attr) { const t = document.createElement('template'); t.innerHTML = `<i ${attr}></i>`; for (const a of t.content.firstChild.attributes) d.setAttribute(a.name, a.value); }
+  b.replaceWith(d);
+}
+function openOptions(e) {
+  $app.querySelectorAll('.options .option').forEach((b, i) => {
+    const o = e.options[i], x = o.x, py = o.reading ? `<span class="opt-py">${esc(o.reading)}</span>` : '';
+    if (!x) return;
+    if (e.mode === 'koSentence') openBox(b, glossLine(lineOf(x)) + py);
+    else if (SENTENCE_CHOICE.has(e.mode)) openBox(b, esc(o.label), sentAttr(lineOf(x)));
+    else openBox(b, esc(o.label), `data-tok="${esc(x.id)}"`);
+  });
+}
+// 문제 카드에 적힌 단어·문장도 눌러 볼 수 있게
+function openPrompt(w) {
+  $app.querySelectorAll('.word-card .hanzi').forEach(el => { if (el.textContent === w.word) el.innerHTML = tokSpan(w.word, w); });
+  if (w.ex) $app.querySelectorAll('.word-card .cloze').forEach(el => { el.innerHTML = glossLine(lineOf(w), w); });
+}
+const openTiles = root => root.querySelectorAll('.tile:not(.used)').forEach(b => openBox(b, glossSentence(b.textContent)));
 
 /* ================= 문제 만들기 =================
    같은 단어를 여러 방향으로 묻습니다: 중→한, 한→중, 소리→중, 소리→뜻, 병음→한자, 문장 속 빈칸 등.
@@ -3424,14 +4506,14 @@ function markWord(sentence, w) {
 const hasTonePattern = w => lang.tones && pinyinParts(w.reading).tones.length === [...w.word].length;
 
 function exChoice(w, mode) {
-  const opt = (v, label = v, cls = '') => ({ v, label, cls });
+  const opt = (v, label = v, cls = '', x = null) => ({ v, label, cls, x });  // x: 이 보기가 나온 단어(채점 뒤 누르면 뜻을 보여 줍니다)
   // 읽기(병음·히라가나) 문제는 읽기가 따로 있는 언어·단어에서만
   if ((mode === 'pinyinWord' || mode === 'wordPinyin') && (!lang.readingQuiz || !showReading(w))) mode = mode === 'pinyinWord' ? 'listen' : 'listenMeaning';
   if ((mode === 'tone' || mode === 'toneNumber') && !lang.tones) mode = 'listen';
   if (mode === 'listen' || mode === 'listenMeaning' || mode === 'listenSentence') if (!canSpeak()) mode = mode === 'listenMeaning' ? 'meaning' : mode === 'listenSentence' ? 'sentenceMeaning' : 'word';
   if (mode === 'tone') {
     const vs = toneVariants(w.reading);
-    if (vs.length >= 2) return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 4)]).map(v => opt(v, v, 'py')), answer: w.reading };
+    if (vs.length >= 2) return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 4)]).map(v => opt(v, v, 'py', v === w.reading ? w : null)), answer: w.reading };
     mode = 'listen';
   }
   if (mode === 'toneNumber') {
@@ -3454,12 +4536,12 @@ function exChoice(w, mode) {
   }
   if (mode === 'contextMeaning') {
     // 문장 속에 표시된 단어의 뜻 고르기 (문장을 보고 뜻을 짐작)
-    if (w.ex && findWord(w.ex, w)) return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'meaning')]).map(x => opt(x.meaning)), answer: w.meaning };
+    if (w.ex && findWord(w.ex, w)) return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'meaning')]).map(x => opt(x.meaning, x.meaning, '', x)), answer: w.meaning };
     mode = 'meaning';
   }
   if (mode === 'cloze') {
     const c = clozeOf(w);
-    if (c) return { type: 'choice', mode, w, sentence: c, options: shuffle([w, ...distractors(w, 4, 'core')]).map(x => opt(x.core, x.core, 'zh')), answer: w.core };
+    if (c) return { type: 'choice', mode, w, sentence: c, options: shuffle([w, ...distractors(w, 4, 'core')]).map(x => opt(x.core, x.core, 'zh', x)), answer: w.core };
     mode = 'word';
   }
   if (mode === 'sentenceMeaning' || mode === 'listenSentence' || mode === 'koSentence') {
@@ -3467,15 +4549,15 @@ function exChoice(w, mode) {
       // 뜻에 맞는 문장 고르기는 보기마다 읽기(병음 등)와 🔊가 붙습니다
       const pickSentence = mode === 'koSentence', key = pickSentence ? 'ex' : 'exMeaning', n = 4;
       const ds = w.hard ? hardDistractors(w, n, key) : w.phrase ? phraseDistractors(w, n) : distractors(w, n, key);
-      if (ds.length === n) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => (pickSentence ? { ...opt(x.ex, x.ex, 'zh sent'), reading: x.exReading, mean: x.exMeaning } : opt(x[key], x[key], 'sent'))), answer: w[key] };
+      if (ds.length === n) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => (pickSentence ? { ...opt(x.ex, x.ex, 'zh sent', x), reading: x.exReading, mean: x.exMeaning } : opt(x[key], x[key], 'sent', x))), answer: w[key] };
     }
     mode = 'meaning';
   }
-  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'word', true)]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
-  if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'reading')]).map(x => opt(x.reading, x.reading, lang.tones ? 'py' : 'py zh')), answer: w.reading };
+  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'word', true)]).map(x => opt(x.word, x.word, 'zh', x)), answer: w.word };
+  if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'reading')]).map(x => opt(x.reading, x.reading, lang.tones ? 'py' : 'py zh', x)), answer: w.reading };
   // meaning(중→한), word(한→중), listen(소리→중), listenMeaning(소리→한)
   const key = mode === 'meaning' || mode === 'listenMeaning' ? 'meaning' : 'word';
-  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, key, mode === 'listen' || mode === 'listenMeaning')]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
+  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, key, mode === 'listen' || mode === 'listenMeaning')]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '', x)), answer: w[key] };
 }
 // 짝 맞추기: 뜻이 겹치는 단어(我们·咱们 = 우리)는 한 판에 같이 넣지 않음
 function exMatch(ws) {
@@ -3557,7 +4639,8 @@ const REVIEW_FIRST = 5;  // 복습할 단어가 이만큼 쌓이면 새 단어�
 function mixScore(c, t) {
   const R = recall(c, t);
   const recent = c.miss ? Math.max(0, 14 - daysBetween(c.miss, t)) / 14 : 0;  // 최근 2주 안에 틀렸으면 가산
-  return 2 * (1 - R) + 0.7 * Math.min(c.lapses || 0, 5) / (1 + c.s / 10) + 2 * recent + (c.due <= t ? 0.8 : 0) + (c.d || 5) / 10;
+  const look = c.look ? Math.max(0, 14 - daysBetween(c.look, t)) / 14 : 0;    // 최근 2주 안에 뜻을 찾아봤으면 가산
+  return 2 * look + 2 * (1 - R) + 0.7 * Math.min(c.lapses || 0, 5) / (1 + c.s / 10) + 2 * recent + (c.due <= t ? 0.8 : 0) + (c.d || 5) / 10;
 }
 // 점수 순으로 고르되, 4자리 중 1자리(최소 1)는 "가장 오래 안 본 단어"에 줍니다.
 // 그래서 아주 오래전에 외운 단어도 레슨마다 조금씩 다시 나와요(빈도만 낮고 빠지지는 않게).
@@ -3720,9 +4803,9 @@ function hardDistractors(w, n, key) {
 function sentPicker(sents, open) {
   const list = `<div class="sent-pick"${open ? '' : ' hidden'}>
       <p class="small">${tr('이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.')}</p>
-      ${sents.map((s, i) => `<div class="sent-row ${isHard(s.t) ? 'on' : ''}" data-si="${i}">
+      ${sents.map((s, i) => `<div class="sent-row ${isHard(s.t) ? 'on' : ''}" data-si="${i}" data-row="${esc(s.t)}">
         <button class="sent-check" aria-pressed="${isHard(s.t)}" aria-label="${tr('이해 못했어요')}">🤔</button>
-        <div class="sent-body"><p class="zh">${glossSentence(s.t)}</p>${s.r ? `<p class="small">${esc(s.r)}</p>` : ''}<p class="sent-mean small">${esc(s.k)}</p></div>
+        <div class="sent-body"><p class="zh">${glossLine(s)}</p>${s.r ? `<p class="small">${esc(s.r)}</p>` : ''}<p class="sent-mean small">${esc(s.k)}</p></div>
         ${canSpeak() ? `<button class="btn-icon speak" data-say="${esc(s.t)}" aria-label="${tr('듣기')}">🔊</button>` : ''}</div>`).join('')}
     </div>`;
   return open ? list : `<button class="btn-ghost btn-block hard-open">🤔 ${tr('이해 못한 문장이 있어요')}</button>${list}`;
@@ -3892,6 +4975,8 @@ function startExam(qs, mock = false) {
 }
 const examClock = ms => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 function examStop() { if (X && X.timer) clearInterval(X.timer); X = null; hush(); }
+// 채점 뒤의 지문: 빈칸·밑줄 표시는 두고 나머지 낱말을 눌러 볼 수 있게
+const examGloss = s => s.split(/(【.+?】|（　）|\(\s+\)|_{3})/).map((p, i) => (i % 2 === 0 ? glossSentence(p) : p[0] === '【' ? `<u>${glossSentence(p.slice(1, -1))}</u>` : examMark(p))).join('');
 function examMark(s) { return esc(s).replace(/【(.+?)】/g, '<u>$1</u>').replace(/（　）|\(\s+\)|_{3}/g, '<span class="blank"></span>'); }
 // 들려줄 말들: 대본 → 묻는 말 → (보기도 듣는 유형이면) 번호와 보기
 function examSpeech(p) {
@@ -3908,6 +4993,7 @@ function examStep() {
   const p = X.list[X.i], { q, options } = p, it = q.it, g = it.g;
   const mute = !canSpeak(), hidden = g.spoken && !mute;
   const pct = Math.round(X.i / X.list.length * 100);
+  const lines = (it.audio.length && mute ? it.audio.map(l => l.replace(/ \| /g, ' ')).concat(q.say || []) : []).concat(it.text.flatMap(l => l.split(' | ')));
   const passage = it.text.length ? `<section class="card exam-text zh ${it.text.join('').length < 40 && it.text.length < 2 ? 'short' : ''}">${it.text.flatMap(l => (l.includes(' | ') ? l.split(' | ') : [l])).map(s => `<p>${examMark(s)}</p>`).join('')}</section>` : '';
   const sound = it.audio.length ? (mute ? `<section class="card exam-text zh">${it.audio.map(l => `<p>${esc(l.replace(/ \| /g, ' '))}</p>`).join('')}${q.say ? `<p><b>${esc(q.say)}</b></p>` : ''}</section>`
     : `<div class="row center-row"><button class="speaker" id="play" aria-label="${tr('듣기')}">🔊</button>${X.mock ? '' : `<button class="speaker slow" id="slow" aria-label="${tr('천천히')}">🐢</button>`}</div>`) : '';
@@ -3950,8 +5036,11 @@ function examStep() {
     if (X.mock) { X.i++; return examStep(); }
     hush();
     sfx(ok ? 'good' : 'bad');
-    $app.querySelectorAll('.exam-opt').forEach(b => { const o = options[Number(b.dataset.i)]; b.disabled = true; if (hidden) { b.textContent = o; b.classList.add('sent'); } if (o === q.answer) b.classList.add('correct'); else if (o === given) b.classList.add('wrong'); });
+    $app.querySelectorAll('.exam-opt').forEach(b => { const o = options[Number(b.dataset.i)]; b.disabled = true; if (hidden) { b.textContent = o; b.classList.add('sent'); } if (o === q.answer) b.classList.add('correct'); else if (o === given) b.classList.add('wrong'); openBox(b, glossSentence(o)); });
     $app.querySelectorAll('#bank .tile, #line .tile, #ans').forEach(b => { b.disabled = true; });
+    $app.querySelectorAll('#bank, #line').forEach(openTiles);
+    $app.querySelectorAll('.exam-text > p').forEach((el, i) => { if (lines[i] != null) el.innerHTML = examGloss(lines[i]); });
+    if (q.q) $app.querySelector('.exam-q').innerHTML = examGloss(q.q);
     document.getElementById('idk').parentElement.remove();
     if (check) check.remove();
     const fb = document.getElementById('feedback');
@@ -3986,9 +5075,10 @@ function examStep() {
 function examDetail(p) {
   const { q } = p, show = v => (q.type === 'O' ? joinTiles(v) : v), knows = examKnows();
   return `<p class="result-title">${p.ok ? `✅ ${tr('정확해요!')}` : `${p.given ? '❌' : '💡'} ${tr('정답은')}`}</p>
-    <p class="zh exam-answer">${esc(show(q.answer))}</p>
-    ${!p.ok && p.given ? `<p class="small muted">${tr('내가 고른 답')}: <span class="zh">${esc(show(p.given))}</span></p>` : ''}
-    ${q.say ? `<p class="small"><span class="zh">${esc(q.say)}</span></p>` : ''}
+    <p class="zh exam-answer">${glossSentence(show(q.answer))}</p>
+    ${!p.ok && p.given ? `<p class="small muted">${tr('내가 고른 답')}: <span class="zh">${glossSentence(show(p.given))}</span></p>` : ''}
+    ${q.say ? `<p class="small"><span class="zh">${glossSentence(q.say)}</span></p>` : ''}
+    <p class="small muted">👆 ${tr('모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.')}</p>
     ${knows && q.why ? `<p class="exam-why">${esc(q.why)}</p>` : ''}
     ${knows ? sentPicker(examSents(q.it), true) : q.it.audio.length ? `<div class="exam-text zh">${examSents(q.it).map(s => `<p>${glossSentence(s.t)}</p>`).join('')}</div>` : ''}`;
 }
@@ -4021,7 +5111,7 @@ function examFinish() {
   on('[data-p]', 'click', e => {
     const p = x.list[Number(e.currentTarget.dataset.p)], sheet = document.createElement('div');
     sheet.className = 'sheet-bg';
-    sheet.innerHTML = `<div class="sheet exam-sheet">${p.q.it.text.length ? `<div class="exam-text zh">${p.q.it.text.flatMap(l => l.split(' | ')).map(s => `<p>${examMark(s)}</p>`).join('')}</div>` : ''}${p.q.q ? `<p class="exam-q zh">${esc(p.q.q)}</p>` : ''}${p.q.type === 'C' ? `<ul class="zh exam-list">${p.options.map(o => `<li class="${o === p.q.answer ? 'good' : ''}">${esc(o)}</li>`).join('')}</ul>` : ''}${examDetail(p)}<button class="btn-block" id="ex-close">${tr('닫기')}</button></div>`;
+    sheet.innerHTML = `<div class="sheet exam-sheet">${p.q.it.text.length ? `<div class="exam-text zh">${p.q.it.text.flatMap(l => l.split(' | ')).map(s => `<p>${examGloss(s)}</p>`).join('')}</div>` : ''}${p.q.q ? `<p class="exam-q zh">${examGloss(p.q.q)}</p>` : ''}${p.q.type === 'C' ? `<ul class="zh exam-list">${p.options.map(o => `<li class="${o === p.q.answer ? 'good' : ''}">${glossSentence(o)}</li>`).join('')}</ul>` : ''}${examDetail(p)}<button class="btn-block" id="ex-close">${tr('닫기')}</button></div>`;
     document.body.appendChild(sheet);
     bindExamDetail(sheet, p);
     const close = () => { hush(); sheet.remove(); };
@@ -4664,6 +5754,7 @@ function showChoice(e) {
     const sentence = ['cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
     let note = '';
     if (e.mode === 'toneNumber') note = `${tr('성조')}: ${toneLabel(e.answer)}`;
+    openOptions(e);
     if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}: ${w.meaning}`;
     result(ok, w, { sentence, note, idk: !btn });
   };
@@ -4755,6 +5846,7 @@ function showBuild(e) {
     const ok = !idk && got === stripPunct(w.ex);
     bank.querySelectorAll('.tile').forEach(t => { t.disabled = true; });
     check.remove(); document.getElementById('idk').parentElement.remove();
+    openTiles(line); openTiles(bank);
     result(ok, w, { sentence: true, idk });
   };
   check.addEventListener('click', () => submit(false));
@@ -4992,18 +6084,20 @@ function result(ok, w, opt = {}) {
   if (state.settings.autoSpeak) speak(said);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'].map(x => tr(x));
   const sents = sentsOf(S.ex[S.i], w);
+  openPrompt(w);
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
     <div class="result-inner">
       <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `${opt.idk ? '💡' : '❌'} ${tr('정답은')}`}</p>
       ${opt.sentence
-        ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
-           ${w.phrase ? '' : `<p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`}`
-        : `<p class="result-head"><span class="zh result-zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
+        ? `<p class="zh result-zh">${glossLine(lineOf(w), w)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
+           ${w.phrase ? '' : `<p class="result-word small"><span class="zh">${tokSpan(w.word, w)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`}`
+        : `<p class="result-head"><span class="zh result-zh">${tokSpan(w.word, w)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} <button class="btn-icon speak" data-say="${esc(w.word)}">🔊</button></p>
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
       ${ok || S.kind === 'test' ? '' : `<p class="small">${tr(untilRight ? '이 문장은 맞힐 때까지 다시 나와요.' : '이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
+      <p class="small result-tip">👆 ${tr('모르는 단어를 누르면 뜻이 보이고, 복습에 더 자주 나와요.')}</p>
       ${sents.length ? sentPicker(sents) : ''}
       <button class="btn-block" id="cont">${tr('계속')}</button>
     </div>`;
@@ -5021,7 +6115,7 @@ function result(ok, w, opt = {}) {
   }
   const cont = panel.querySelector('#cont');
   let gone = false;
-  const go = () => { if (gone) return; gone = true; panel.remove(); document.body.style.paddingBottom = ''; next(); };
+  const go = () => { if (gone) return; gone = true; closeGloss(); panel.remove(); document.body.style.paddingBottom = ''; next(); };
   cont.addEventListener('click', go);
   setTimeout(() => cont.focus(), 50);
 }

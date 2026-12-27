@@ -208,8 +208,14 @@ button:disabled { opacity: .45; cursor: default; }
 .stale { background: #fff8ee; color: var(--accent); border: none; border-radius: 99px; padding: 6px 12px; font-weight: 800; font-size: 14px; box-shadow: 0 3px 0 rgba(0,0,0,.15); }
 .hint.left { text-align: left; }
 .tok { position: relative; border-bottom: 1px dotted var(--muted); cursor: pointer; }
-.gloss { position: absolute; left: 0; top: 120%; z-index: 15; white-space: nowrap; background: var(--ink); color: var(--bg); font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 14px; padding: 6px 10px; border-radius: 10px; animation: fade .15s; }
+.gloss { position: fixed; z-index: 40; max-width: min(320px, calc(100vw - 20px)); max-height: 45dvh; overflow-y: auto; background: var(--ink); color: var(--bg); font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 16px; font-weight: 500; line-height: 1.45; text-align: left; padding: 12px 14px; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.3); animation: fade .15s; display: grid; gap: 4px; }
+.gloss p { margin: 0; overflow-wrap: anywhere; }
 .gloss .py { color: var(--gold); }
+.gloss-head { font-size: 19px; }
+.gloss-chars { display: grid; gap: 3px; font-size: 14px; border-top: 1px solid rgba(128,128,128,.45); padding-top: 6px; margin-top: 2px; }
+.gloss-sub { font-size: 14px; opacity: .85; }
+.gloss-more { display: flex; align-items: center; gap: 10px; font-size: 13px; border-top: 1px solid rgba(128,128,128,.45); padding-top: 6px; }
+.gloss-more button { background: none; border: 1px solid currentColor; color: inherit; border-radius: 99px; min-height: 34px; padding: 4px 12px; font: inherit; font-weight: 700; white-space: nowrap; }
 .type-input { font: inherit; font-size: 22px; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: var(--ink); width: 100%; text-align: center; }
 .type-input:focus { outline: none; border-color: var(--accent); }
 .type-input.correct { border-color: var(--good); background: var(--good-soft); }
@@ -367,3 +373,11 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .exam-sheet { max-height: 88dvh; overflow-y: auto; }
 .exam-list { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
 .exam-list .good { color: var(--good); font-weight: 700; }
+
+/* 채점이 끝난 보기·타일: 눌러서 뜻을 보는 칸 */
+.option.done { display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; opacity: .8; }
+.option.done.correct, .option.done.wrong { opacity: 1; }
+.option.done.sent { justify-content: flex-start; text-align: left; }
+.option.done .opt-in { min-width: 0; overflow-wrap: anywhere; }
+.tile.done { display: inline-flex; align-items: center; }
+.result-tip { opacity: .85; }
