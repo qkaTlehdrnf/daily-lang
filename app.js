@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.21.2';
+const APP_VERSION = '0.22.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.22.0', '새로 배우는 것보다 복습을 더 많이 해요. 새 단어 레슨도 문제의 절반 이상이 전에 배운 단어이고, 복습할 단어가 쌓이면 새 단어보다 복습을 먼저 권해요. 한 번에 복습하는 단어도 12개에서 20개로 늘었어요', 'You now review more than you learn. Over half the questions in new-word lessons are words you already learned, and when reviews pile up the app suggests them before new words. A review now covers up to 20 words instead of 12', '新しい学習より復習が多くなりました。新しい単語のレッスンでも問題の半分以上が前に習った単語で、復習がたまると新しい単語より先に復習をすすめます。1回の復習も12語から20語に増えました', 'Vous révisez maintenant plus que vous n’apprenez. Dans les leçons de nouveaux mots, plus de la moitié des questions portent sur des mots déjà appris, et si les révisions s’accumulent, l’appli les propose d’abord. Une révision couvre jusqu’à 20 mots au lieu de 12', 'Du wiederholst jetzt mehr, als du neu lernst. Auch in Lektionen mit neuen Wörtern geht es in über der Hälfte der Fragen um bekannte Wörter, und wenn sich Wiederholungen ansammeln, schlägt die App sie zuerst vor. Eine Wiederholung umfasst bis zu 20 statt 12 Wörter', 'Ahora repasas más de lo que aprendes. En las lecciones de palabras nuevas, más de la mitad de las preguntas son de palabras ya aprendidas, y si se acumulan repasos, la app los propone primero. Cada repaso incluye hasta 20 palabras en vez de 12', '现在复习比学新内容更多。新单词课里一半以上的题目是以前学过的单词，待复习的单词积累起来时，会建议先复习再学新词。每次复习的单词也从12个增加到20个'],
   ['0.21.2', '업데이트할 때 깃허브 페이지로 넘어가지 않아요. 바뀐 내용만 앱 안에서 바로 받아 적용해요', 'Updates no longer send you to GitHub. The app downloads just what changed and applies it right here', 'アップデートのときにGitHubのページへ移動しなくなりました。変わった部分だけをアプリ内で受け取ってすぐ適用します', 'Les mises à jour ne vous envoient plus sur GitHub. L’appli télécharge seulement ce qui a changé et l’applique directement', 'Updates führen nicht mehr zu GitHub. Die App lädt nur das Geänderte und wendet es direkt an', 'Las actualizaciones ya no te llevan a GitHub. La app descarga solo lo que cambió y lo aplica aquí mismo', '更新时不再跳转到GitHub页面。应用内只下载有变化的内容并直接应用'],
   ['0.21.1', '문제를 맞힌 뒤에도 정답 화면이 저절로 넘어가지 않아요. 이제 계속 버튼을 눌러야 다음 문제로 가요', 'The answer screen no longer moves on by itself after a correct answer. It stays until you tap Continue', '正解しても答えの画面が自動で進まなくなりました。「続ける」を押すと次の問題へ進みます', 'Après une bonne réponse, l’écran de la solution ne passe plus tout seul. Il reste jusqu’à ce que vous touchiez « Continuer »', 'Nach einer richtigen Antwort geht es nicht mehr von selbst weiter. Die Lösung bleibt stehen, bis du auf „Weiter“ tippst', 'Al acertar, la pantalla de la solución ya no avanza sola. Se queda hasta que toques «Continuar»', '答对后，答案画面不再自动跳过。点“继续”才会进入下一题'],
   ['0.21.0', '반복 문제에 "뜻을 보고 문장 고르기" 5지선다가 섞여 나와요. 보기마다 병음 같은 읽기와 🔊 발음이 붙고, 틀리면 맞힐 때까지 다시 나와요. 식당·호텔·택시·쇼핑·직장·약속·공항처럼 출장과 여행에서 바로 쓰는 문장 96개도 새로 넣었어요', 'Reviews now mix in “choose the sentence” questions with 5 choices. Every choice shows its reading and a 🔊 button, and a sentence you miss comes back until you get it right. Also new: 96 ready-to-use sentences for restaurants, hotels, taxis, shopping, work, appointments and airports', '復習に「意味に合う文を選ぶ」5択問題が混ざって出ます。選択肢ごとに読み方と🔊が付き、間違えると正解するまでまた出ます。レストラン・ホテル・タクシー・買い物・仕事・約束・空港ですぐ使える文も96個増えました', 'Les révisions contiennent maintenant des questions « choisir la phrase » à 5 choix. Chaque choix a un bouton 🔊, et une phrase ratée revient jusqu\'à la bonne réponse. Nouveau aussi : 96 phrases utiles au restaurant, à l\'hôtel, en taxi, pour les achats, le travail, les rendez-vous et l\'aéroport', 'In Wiederholungen kommen jetzt Fragen „Wähle den Satz“ mit 5 Antworten vor. Jede Antwort hat eine 🔊-Taste, und ein falsch beantworteter Satz kommt wieder, bis er stimmt. Neu sind auch 96 Sätze für Restaurant, Hotel, Taxi, Einkaufen, Arbeit, Verabredungen und Flughafen', 'Los repasos ahora incluyen preguntas de «elige la frase» con 5 opciones. Cada opción tiene un botón 🔊, y la frase que falles vuelve a salir hasta que aciertes. También hay 96 frases nuevas para restaurantes, hoteles, taxis, compras, trabajo, citas y aeropuertos', '复习中会穿插“看意思选句子”的五选一题。每个选项都有读音和🔊发音，答错的句子会反复出现，直到答对。还新增了96个餐厅、酒店、出租车、购物、工作、约会、机场等场景的实用句子'],
@@ -228,6 +229,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': 'You\'ll keep seeing this sentence until you get it right.',
     '계속': 'Continue',
     '레슨 완료!': 'Lesson complete!',
+    '복습 먼저 하기': 'Review first',
     '복습 완료!': 'Review complete!',
     '연습 완료!': 'Practice complete!',
     '정답률': 'Accuracy',
@@ -590,6 +592,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': 'この文は正解するまでまた出ます。',
     '계속': '続ける',
     '레슨 완료!': 'レッスン完了！',
+    '복습 먼저 하기': '先に復習する',
     '복습 완료!': '復習完了！',
     '연습 완료!': '練習完了！',
     '정답률': '正答率',
@@ -952,6 +955,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': 'Cette phrase reviendra jusqu\'à la bonne réponse.',
     '계속': 'Continuer',
     '레슨 완료!': 'Leçon terminée !',
+    '복습 먼저 하기': 'Réviser d\'abord',
     '복습 완료!': 'Révision terminée !',
     '연습 완료!': 'Entraînement terminé !',
     '정답률': 'Précision',
@@ -1314,6 +1318,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': 'Dieser Satz kommt wieder, bis du ihn richtig hast.',
     '계속': 'Weiter',
     '레슨 완료!': 'Lektion geschafft!',
+    '복습 먼저 하기': 'Zuerst wiederholen',
     '복습 완료!': 'Wiederholung geschafft!',
     '연습 완료!': 'Übung geschafft!',
     '정답률': 'Genauigkeit',
@@ -1676,6 +1681,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': 'Esta frase volverá a salir hasta que aciertes.',
     '계속': 'Continuar',
     '레슨 완료!': '¡Lección completada!',
+    '복습 먼저 하기': 'Repasar primero',
     '복습 완료!': '¡Repaso completado!',
     '연습 완료!': '¡Práctica completada!',
     '정답률': 'Precisión',
@@ -2038,6 +2044,7 @@ const UI_TEXT = {
     '이 문장은 맞힐 때까지 다시 나와요.': '这个句子会反复出现，直到答对为止。',
     '계속': '继续',
     '레슨 완료!': '课程完成！',
+    '복습 먼저 하기': '先复习',
     '복습 완료!': '复习完成！',
     '연습 완료!': '练习完成！',
     '정답률': '正确率',
@@ -2343,7 +2350,9 @@ function updateMemory(c, ok, today) {
     if (!ok) c.miss = today;
   } else {
     const R = recall(c, today);
-    if (ok) {
+    if (ok && c.last === today) {
+      // 같은 날 또 맞힌 것은 간격을 늘리지 않습니다(복습을 많이 섞어도 다음 복습이 멀리 밀리지 않게)
+    } else if (ok) {
       const growth = Math.exp(1.0) * (11 - c.d) * Math.pow(c.s, -0.1) * (Math.exp(1.0 * (1 - R)) - 1);
       c.s = Math.min(MAX_INTERVAL, c.s * (1 + Math.max(0.25, growth)));
       c.d = Math.max(1, c.d - 0.3);
@@ -3326,11 +3335,10 @@ function buildLesson(lesson) {
     ex.push(...spread(ws, ['word', 'contextMeaning', 'listen', 'truefalse', 'listenMeaning', 'pinyinWord']));
     const learned = words.filter(w => L().words[w.id] && !ws.includes(w));
     ex.push(exMatch(ws.length >= 4 ? ws : ws.concat(shuffle(learned).slice(0, 5 - ws.length))));
-    ex.push(...spread(ws, ['word', 'listen']).slice(0, 3));
   } else if (k === 'sound') {
     ex.push(...spread(ws, T ? ['tone', 'listen', 'toneNumber', 'listenMeaning', 'dictation'] : ['listen', 'listenMeaning', 'dictation', ...(lang.readingQuiz ? ['wordPinyin'] : [])]));
     ex.splice(5, 0, exMatch(ws));
-    ex.push(...spread(ws, ['listen', T || lang.readingQuiz ? 'wordPinyin' : 'listenMeaning']).slice(0, 3));
+    ex.push(...spread(ws, ['listen', T || lang.readingQuiz ? 'wordPinyin' : 'listenMeaning']).slice(0, 2));
   } else if (k === 'skill') {
     const short = lang.writing ? shuffle(ws.filter(w => w.word.length <= 2)) : [];
     short.slice(0, 3).forEach(w => ex.push(exWrite(w)));
@@ -3348,7 +3356,10 @@ function buildLesson(lesson) {
 }
 /* 레슨마다 전에 배운 단어를 반드시 섞습니다(교차 연습·인출 연습).
    틀린 적 있는 단어, 최근에 틀린 단어, 잊어 가는 단어일수록 더 자주 뽑힙니다. */
-const MIX_COUNT = { new: 5, sound: 4, skill: 4, sentence: 4, checkpoint: 4 };
+// 새로 나가는 것보다 복습이 많게: 새 단어 레슨은 새 단어 문제 수만큼 섞고(여기에 전에 배운 문장이 더해져 절반을 넘어요),
+// 이미 소개한 단원 단어를 다지는 나머지 레슨은 8문제를 섞습니다.
+const MIX_COUNT = 8;
+const REVIEW_FIRST = 5;  // 복습할 단어가 이만큼 쌓이면 새 단어보다 복습을 먼저 권합니다
 function mixScore(c, t) {
   const R = recall(c, t);
   const recent = c.miss ? Math.max(0, 14 - daysBetween(c.miss, t)) / 14 : 0;  // 최근 2주 안에 틀렸으면 가산
@@ -3369,11 +3380,19 @@ function pickMixWords(exclude, n, pool = words) {
   return scored.concat(picked);
 }
 function mixReview(ex, lesson) {
-  const old = pickMixWords(lesson.words, MIX_COUNT[lesson.kind] || 4);
+  const n = lesson.kind === 'new' ? ex.filter(e => e.type !== 'intro').length : MIX_COUNT;
+  const old = pickMixWords(lesson.words, n);
   if (!old.length) return { ex, mixed: [] };
+  const made = old.map(reviewExercise);
+  // 아직 배운 단어가 적으면 같은 단어를 다른 방향으로 한 번 더
+  old.slice(0, n - old.length).forEach((w, i) => {
+    let e = reviewExercise(w);
+    for (let k = 0; k < 5 && e.mode === made[i].mode; k++) e = reviewExercise(w);
+    made.push(e);
+  });
   // 처음 두 문제(첫 단어 소개) 다음부터 고르게 끼워 넣습니다
-  const start = Math.min(2, ex.length), gap = (ex.length - start) / old.length;
-  old.map(reviewExercise).forEach((e, i) => { e.mixed = true; ex.splice(Math.round(start + gap * i) + i, 0, e); });
+  const start = Math.min(2, ex.length), gap = (ex.length - start) / made.length;
+  made.forEach((e, i) => { e.mixed = true; ex.splice(Math.round(start + gap * i) + i, 0, e); });
   return { ex, mixed: old };
 }
 /* 반복 문제(레슨에 섞는 복습·복습·연습)에 "뜻을 보고 문장 고르기"를 끼웁니다.
@@ -3406,12 +3425,13 @@ function mixSentencePicks(ex, old, n) {
 // 하루에 한 번만 공부해도 예문 5개 이상을 만나요. 모자란 만큼만 더하고, 한 세션 안에서 같은 문장은 두 번 내지 않습니다.
 const MIN_SENTENCES = 5;
 const SENTENCE_CHOICE = new Set(['sentenceMeaning', 'koSentence', 'listenSentence']);
-function ensureSentences(ex, ws) {
+// from: 예문을 먼저 가져올 단어들 (새 단어 레슨은 전에 배운 단어)
+function ensureSentences(ex, ws, from = ws) {
   const mine = ex.filter(e => SENTENCE_CHOICE.has(e.mode));
   let need = MIN_SENTENCES - mine.length;
   if (need <= 0) return { ex, words: ws };
   const used = new Set(mine.map(e => sentKey(e.w.ex))), extra = pickMixWords(ws, need), added = [], made = [];
-  const pool = shuffle(ws).concat(extra);
+  const pool = shuffle(from).concat(extra);
   // 단어마다 하나씩 돌아가고, 단어가 적으면 같은 단어의 다른 예문으로 한 바퀴 더
   for (let round = 0; round < MAX_EXAMPLES && need > 0; round++) {
     for (const w of pool) {
@@ -3422,7 +3442,8 @@ function ensureSentences(ex, ws) {
       const e = exChoice({ ...w, ex: s.zh, exReading: s.py, exMeaning: s.ko }, mode);
       if (e.mode !== mode) continue;
       used.add(sentKey(s.zh)); made.push(e); need--;
-      if (extra.includes(w) && !added.includes(w)) { added.push(w); e.mixed = true; }
+      if (extra.includes(w) && !added.includes(w)) added.push(w);
+      if (extra.includes(w) || from !== ws) e.mixed = true;
     }
   }
   // 고르게 끼워 넣되, 새 단어는 소개한 다음에만
@@ -3441,7 +3462,7 @@ function reviewExercise(w) {
   if (lang.tones && Math.random() < 0.15) return makeEx(w, pick(['tone', 'toneNumber']));
   return makeEx(w, pick(pool));
 }
-function buildReview(pool, limit = 12) {
+function buildReview(pool, limit = 20) {
   const ws = dueWords(pool).slice(0, limit);
   const ex = ws.map(reviewExercise);
   if (ws.length >= 4) ex.splice(Math.min(4, ex.length), 0, exMatch(ws));
@@ -3699,13 +3720,13 @@ function home() {
     <div class="dock-space"></div>
     <div class="dock">
       ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
-      ${due.length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')} <b>${due.length}</b></button>` : ''}
+      ${speedPool().length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')}${due.length ? ` <b>${due.length}</b>` : ''}</button>` : ''}
       ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
   `);
   bindNav();
-  on('#review', 'click', () => startSession('review'));
+  on('#review', 'click', () => runRec({ go: 'review' }));  // 잊어 가는 단어가 없으면 자유 연습
   on('#speed', 'click', startSpeed);
   on('#home-rec', 'click', () => runRec(homeRec));
   on('#update', 'click', e => (upd.live ? applyLiveUpdate(e.currentTarget) : openExternal(upd.url)));
@@ -3724,6 +3745,8 @@ function openLesson(key) {
   const l = allLessons().find(x => x.key === key);
   const u = units[l.unit];
   const done = isDone(l);
+  // 새 단어를 나가기 전에, 쌓인 복습부터 권합니다(그냥 시작할 수도 있어요)
+  const due = !done && l.kind === 'new' ? dueWords().length : 0, first = due >= REVIEW_FIRST;
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `
@@ -3732,11 +3755,13 @@ function openLesson(key) {
       <h2>${l.icon} ${esc(l.title)}</h2>
       <p class="muted small">${esc(l.desc)}</p>
       <div class="chips">${l.words.map(w => `<span class="chip zh">${esc(w.word)}</span>`).join('')}</div>
-      <button class="btn-block" id="go">${done ? tr('다시 하기 (+5 XP)') : tr('시작하기 (+10 XP)')}</button>
+      ${first ? `<p class="small">🔁 ${tr('복습할 단어 {n}개가 기다려요', { n: due })}</p><button class="btn-block" id="go-review">${tr('복습 먼저 하기')}</button>` : ''}
+      <button class="${first ? 'btn-ghost ' : ''}btn-block" id="go">${done ? tr('다시 하기 (+5 XP)') : tr('시작하기 (+10 XP)')}</button>
     </div>`;
   document.body.appendChild(sheet);
   sheet.addEventListener('click', e => { if (e.target === sheet) sheet.remove(); });
   sheet.querySelector('#go').addEventListener('click', () => { sheet.remove(); startSession('lesson', l); });
+  if (first) sheet.querySelector('#go-review').addEventListener('click', () => { sheet.remove(); startSession('review'); });
 }
 
 /* ================= 언어팩 고르기 =================
@@ -3906,15 +3931,15 @@ function showBootProgress(p, d, t) {
 /* ================= 세션 ================= */
 let S = null;
 function startSession(kind, lesson, pool, opt = {}) {
-  let ex, ws;
-  if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); ex = mixSentencePicks(m.ex, m.mixed, 1); ws = lesson.words.concat(m.mixed); }
+  let ex, ws, from;
+  if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); if (lesson.kind === 'new' && m.mixed.length) from = m.mixed; ex = mixSentencePicks(m.ex, m.mixed, 1); ws = lesson.words.concat(m.mixed); }
   else if (kind === 'review') { ({ ex, words: ws } = buildReview(pool || words)); mixSentencePicks(ex, ws, 2); }
   else if (kind === 'focus') ({ ex, words: ws } = buildFocus(pool || words, opt.modes, opt.first));
   else if (kind === 'weakSent') { ({ ex, words: ws } = buildWeakSentences(opt.list)); kind = 'focus'; }
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
-  if (kind !== 'test') ({ ex, words: ws } = ensureSentences(ex, ws));
+  if (kind !== 'test') ({ ex, words: ws } = ensureSentences(ex, ws, from));
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
   if (kind === 'test') Object.assign(S, { target: opt.target, lives: (opt.test && opt.test.lives) || 1, wrong: 0 });
   step();
@@ -4506,6 +4531,7 @@ function finish() {
   const { goalHit, streakUp } = addXp(gain);
   save();
   sfx('done');
+  const due = dueWords().length;  // 아직 복습이 쌓여 있으면 이어서 하도록
   const secs = Math.round((Date.now() - s.start) / 1000);
   render(`
     <div class="spacer"></div>
@@ -4524,9 +4550,11 @@ function finish() {
       ${[...s.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div><p class="small muted">${tr('이 단어들은 내일 복습에 나와요.')}</p></section>` : ''}
     <div class="spacer"></div>
-    <button class="btn-block" id="home">${tr('계속하기')}</button>
+    ${due >= REVIEW_FIRST ? `<button class="btn-block" id="more-review">🔁 ${tr('복습')} (${due})</button>` : ''}
+    <button class="${due >= REVIEW_FIRST ? 'btn-ghost ' : ''}btn-block" id="home">${tr('계속하기')}</button>
   `);
   bindSpeak();
+  on('#more-review', 'click', () => startSession('review'));
   on('#home', 'click', home);
 }
 
