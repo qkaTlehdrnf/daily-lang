@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.22.0';
+const APP_VERSION = '0.23.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.23.0', '시험 탭이 생겼어요! HSK·JLPT·TOEIC·DELF·Goethe·DELE·TOPIK 유형을 따라 새로 만든 문제 617개를 유형별로 풀거나 시간을 재며 모의고사로 풀 수 있어요. 객관식은 모두 5지선다가 되고 “모르겠어요” 버튼이 생겼어요. 맞혔더라도 이해 못한 문장이 있으면 골라 두세요. 뜻을 보여 주고 복습에 자주 다시 내요', 'New Exam tab! 617 new questions modeled on HSK, JLPT, TOEIC, DELF, Goethe, DELE and TOPIK, by question type or as a timed mock test. Multiple choice now has 5 choices and an “I don’t know” button. Even when you’re right, you can mark sentences you didn’t understand, and they come back often in reviews', '「試験」タブができました！HSK・JLPT・TOEIC・DELF・Goethe・DELE・TOPIKの形式にならった新しい問題617問を、形式別にも、時間を計る模擬試験でも解けます。選択問題は5択になり「わかりません」ボタンが付きました。正解でも、わからなかった文を選んでおけば復習で何度も出ます', 'Nouvel onglet Examen ! 617 questions inédites sur le modèle du HSK, JLPT, TOEIC, DELF, Goethe, DELE et TOPIK, par type ou en examen blanc chronométré. Les QCM ont maintenant 5 choix et un bouton « Je ne sais pas ». Même après une bonne réponse, marquez les phrases non comprises : elles reviendront souvent', 'Neuer Tab „Prüfung“! 617 neue Aufgaben nach dem Muster von HSK, JLPT, TOEIC, DELF, Goethe, DELE und TOPIK, nach Aufgabentyp oder als Probeprüfung mit Zeit. Auswahlaufgaben haben jetzt 5 Antworten und einen Knopf „Weiß ich nicht“. Auch bei richtiger Antwort kannst du unverstandene Sätze markieren; sie kommen dann oft wieder', '¡Nueva pestaña Examen! 617 preguntas nuevas según el modelo de HSK, JLPT, TOEIC, DELF, Goethe, DELE y TOPIK, por tipo o como simulacro con tiempo. Las preguntas tienen ahora 5 opciones y un botón «No lo sé». Aunque aciertes, puedes marcar las frases que no entendiste y volverán a menudo en los repasos', '新增“考试”页！617道仿HSK、JLPT、TOEIC、DELF、Goethe、DELE、TOPIK题型的新题，可以按题型练习，也可以计时模拟考试。选择题都改为五选一，并增加“不知道”按钮。即使答对了，也可以选出没看懂的句子，它们会经常出现在复习里'],
   ['0.22.0', '새로 배우는 것보다 복습을 더 많이 해요. 새 단어 레슨도 문제의 절반 이상이 전에 배운 단어이고, 복습할 단어가 쌓이면 새 단어보다 복습을 먼저 권해요. 한 번에 복습하는 단어도 12개에서 20개로 늘었어요', 'You now review more than you learn. Over half the questions in new-word lessons are words you already learned, and when reviews pile up the app suggests them before new words. A review now covers up to 20 words instead of 12', '新しい学習より復習が多くなりました。新しい単語のレッスンでも問題の半分以上が前に習った単語で、復習がたまると新しい単語より先に復習をすすめます。1回の復習も12語から20語に増えました', 'Vous révisez maintenant plus que vous n’apprenez. Dans les leçons de nouveaux mots, plus de la moitié des questions portent sur des mots déjà appris, et si les révisions s’accumulent, l’appli les propose d’abord. Une révision couvre jusqu’à 20 mots au lieu de 12', 'Du wiederholst jetzt mehr, als du neu lernst. Auch in Lektionen mit neuen Wörtern geht es in über der Hälfte der Fragen um bekannte Wörter, und wenn sich Wiederholungen ansammeln, schlägt die App sie zuerst vor. Eine Wiederholung umfasst bis zu 20 statt 12 Wörter', 'Ahora repasas más de lo que aprendes. En las lecciones de palabras nuevas, más de la mitad de las preguntas son de palabras ya aprendidas, y si se acumulan repasos, la app los propone primero. Cada repaso incluye hasta 20 palabras en vez de 12', '现在复习比学新内容更多。新单词课里一半以上的题目是以前学过的单词，待复习的单词积累起来时，会建议先复习再学新词。每次复习的单词也从12个增加到20个'],
   ['0.21.2', '업데이트할 때 깃허브 페이지로 넘어가지 않아요. 바뀐 내용만 앱 안에서 바로 받아 적용해요', 'Updates no longer send you to GitHub. The app downloads just what changed and applies it right here', 'アップデートのときにGitHubのページへ移動しなくなりました。変わった部分だけをアプリ内で受け取ってすぐ適用します', 'Les mises à jour ne vous envoient plus sur GitHub. L’appli télécharge seulement ce qui a changé et l’applique directement', 'Updates führen nicht mehr zu GitHub. Die App lädt nur das Geänderte und wendet es direkt an', 'Las actualizaciones ya no te llevan a GitHub. La app descarga solo lo que cambió y lo aplica aquí mismo', '更新时不再跳转到GitHub页面。应用内只下载有变化的内容并直接应用'],
   ['0.21.1', '문제를 맞힌 뒤에도 정답 화면이 저절로 넘어가지 않아요. 이제 계속 버튼을 눌러야 다음 문제로 가요', 'The answer screen no longer moves on by itself after a correct answer. It stays until you tap Continue', '正解しても答えの画面が自動で進まなくなりました。「続ける」を押すと次の問題へ進みます', 'Après une bonne réponse, l’écran de la solution ne passe plus tout seul. Il reste jusqu’à ce que vous touchiez « Continuer »', 'Nach einer richtigen Antwort geht es nicht mehr von selbst weiter. Die Lösung bleibt stehen, bis du auf „Weiter“ tippst', 'Al acertar, la pantalla de la solución ya no avanza sola. Se queda hasta que toques «Continuar»', '答对后，答案画面不再自动跳过。点“继续”才会进入下一题'],
@@ -58,6 +59,34 @@ const $app = document.getElementById('app');
    {n} 처럼 중괄호로 쓴 곳은 tr('…', { n: 3 }) 으로 채워집니다. */
 const UI_TEXT = {
   en: {
+    '시험': 'Exam',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': 'The exam questions haven\'t been downloaded yet. Connect to the internet and reopen the app.',
+    '어휘·문법': 'Vocabulary & grammar',
+    '읽기': 'Reading',
+    '쓰기': 'Writing',
+    '푼 문제': 'Answered',
+    '틀린 문제': 'Wrong',
+    '모의고사 ({n}문제, {m}분)': 'Mock test ({n} questions, {m} min)',
+    '틀린 문제 다시 풀기 ({n}개)': 'Retry wrong questions ({n})',
+    '이해 못한 문장 복습 ({n}개)': 'Review sentences you didn\'t get ({n})',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': 'These are new practice questions modeled on the real exam. They are not past papers from the test organization, and choices are set to 5.',
+    '순서에 맞게 놓으세요': 'Put them in the right order',
+    '괄호에 들어갈 한자를 쓰세요': 'Write the character for the blank',
+    '듣고 질문에 맞는 답을 고르세요': 'Listen and answer the question you hear',
+    '듣고 알맞은 대답을 고르세요': 'Listen and choose the best reply',
+    '밑줄 친 말에 맞는 것을 고르세요': 'Choose what matches the underlined part',
+    '빈칸에 알맞은 것을 고르세요': 'Choose what fits the blank',
+    '알맞은 답을 고르세요': 'Choose the best answer',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': 'Leaving now ends this set. Stop?',
+    '내가 고른 답': 'Your answer',
+    '모의고사 결과': 'Mock test result',
+    '문제별 풀이': 'Question by question',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Tap a question to check it and mark sentences you didn\'t get.',
+    '이해 못한 문장': 'Didn\'t get it',
+    '이해 못한 문장이 있어요': 'I didn\'t get every sentence',
+    '이해 못했어요': 'I didn\'t get it',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Pick every sentence you didn\'t understand. They\'ll come back often in your reviews.',
+    '경성': 'Neutral tone',
     '병음': 'Pinyin',
     '한자': 'Hanzi',
     '히라가나': 'Hiragana',
@@ -421,6 +450,34 @@ const UI_TEXT = {
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive is coming soon (the app still needs to be registered).',
   },
   ja: {
+    '시험': '試験',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': '試験問題をまだ受け取っていません。インターネットにつないでアプリを開き直してください。',
+    '어휘·문법': '語彙・文法',
+    '읽기': '読解',
+    '쓰기': '書く',
+    '푼 문제': '解いた問題',
+    '틀린 문제': '間違えた問題',
+    '모의고사 ({n}문제, {m}분)': '模擬試験（{n}問・{m}分）',
+    '틀린 문제 다시 풀기 ({n}개)': '間違えた問題をもう一度（{n}問）',
+    '이해 못한 문장 복습 ({n}개)': 'わからなかった文を復習（{n}文）',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': '実際の試験形式にならって新しく作った練習問題です。過去問ではなく、選択肢は5つにそろえています。',
+    '순서에 맞게 놓으세요': '正しい順に並べてください',
+    '괄호에 들어갈 한자를 쓰세요': 'かっこに入る漢字を書いてください',
+    '듣고 질문에 맞는 답을 고르세요': '聞いて質問の答えを選んでください',
+    '듣고 알맞은 대답을 고르세요': '聞いて合う返事を選んでください',
+    '밑줄 친 말에 맞는 것을 고르세요': '下線の言葉に合うものを選んでください',
+    '빈칸에 알맞은 것을 고르세요': '空欄に合うものを選んでください',
+    '알맞은 답을 고르세요': '合う答えを選んでください',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': '今やめると、この問題セットは終わります。やめますか？',
+    '내가 고른 답': '選んだ答え',
+    '모의고사 결과': '模擬試験の結果',
+    '문제별 풀이': '問題ごとの解説',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': '押して解説を見て、わからなかった文を選んでください。',
+    '이해 못한 문장': 'わからなかった文',
+    '이해 못한 문장이 있어요': 'わからない文があります',
+    '이해 못했어요': 'わかりませんでした',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'わからなかった文をすべて選んでください。復習で何度も出ます。',
+    '경성': '軽声',
     '병음': 'ピンイン',
     '한자': '漢字',
     '히라가나': 'ひらがな',
@@ -784,6 +841,34 @@ const UI_TEXT = {
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive は準備中です(アプリの登録が必要です)。',
   },
   fr: {
+    '시험': 'Examen',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': 'Les questions d\'examen ne sont pas encore téléchargées. Connectez-vous à Internet et rouvrez l\'app.',
+    '어휘·문법': 'Vocabulaire et grammaire',
+    '읽기': 'Lecture',
+    '쓰기': 'Écriture',
+    '푼 문제': 'Questions faites',
+    '틀린 문제': 'Erreurs',
+    '모의고사 ({n}문제, {m}분)': 'Examen blanc ({n} questions, {m} min)',
+    '틀린 문제 다시 풀기 ({n}개)': 'Refaire les erreurs ({n})',
+    '이해 못한 문장 복습 ({n}개)': 'Revoir les phrases non comprises ({n})',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': 'Exercices originaux inspirés du vrai examen. Ce ne sont pas des sujets officiels, et il y a 5 choix par question.',
+    '순서에 맞게 놓으세요': 'Remettez dans l\'ordre',
+    '괄호에 들어갈 한자를 쓰세요': 'Écrivez le caractère manquant',
+    '듣고 질문에 맞는 답을 고르세요': 'Écoutez et répondez à la question',
+    '듣고 알맞은 대답을 고르세요': 'Écoutez et choisissez la bonne réponse',
+    '밑줄 친 말에 맞는 것을 고르세요': 'Choisissez ce qui correspond au mot souligné',
+    '빈칸에 알맞은 것을 고르세요': 'Choisissez ce qui convient',
+    '알맞은 답을 고르세요': 'Choisissez la bonne réponse',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': 'Si vous quittez maintenant, cette série s\'arrête. Arrêter ?',
+    '내가 고른 답': 'Votre réponse',
+    '모의고사 결과': 'Résultat de l\'examen blanc',
+    '문제별 풀이': 'Question par question',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Touchez une question pour la revoir et marquer les phrases non comprises.',
+    '이해 못한 문장': 'Phrase non comprise',
+    '이해 못한 문장이 있어요': 'Il y a des phrases que je n\'ai pas comprises',
+    '이해 못했어요': 'Pas compris',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Choisissez toutes les phrases non comprises. Elles reviendront souvent dans vos révisions.',
+    '경성': 'Ton neutre',
     '병음': 'Pinyin',
     '한자': 'Hanzi',
     '히라가나': 'Hiragana',
@@ -1147,6 +1232,34 @@ const UI_TEXT = {
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive arrive bientôt (l’appli doit encore être enregistrée).',
   },
   de: {
+    '시험': 'Prüfung',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': 'Die Prüfungsaufgaben wurden noch nicht geladen. Verbinde dich mit dem Internet und öffne die App erneut.',
+    '어휘·문법': 'Wortschatz & Grammatik',
+    '읽기': 'Lesen',
+    '쓰기': 'Schreiben',
+    '푼 문제': 'Gelöst',
+    '틀린 문제': 'Falsch',
+    '모의고사 ({n}문제, {m}분)': 'Probeprüfung ({n} Aufgaben, {m} Min.)',
+    '틀린 문제 다시 풀기 ({n}개)': 'Falsche Aufgaben wiederholen ({n})',
+    '이해 못한 문장 복습 ({n}개)': 'Unverstandene Sätze wiederholen ({n})',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': 'Neue Übungsaufgaben nach dem Muster der echten Prüfung. Es sind keine Originalaufgaben, und es gibt immer 5 Antworten.',
+    '순서에 맞게 놓으세요': 'Bring sie in die richtige Reihenfolge',
+    '괄호에 들어갈 한자를 쓰세요': 'Schreib das fehlende Schriftzeichen',
+    '듣고 질문에 맞는 답을 고르세요': 'Höre zu und beantworte die Frage',
+    '듣고 알맞은 대답을 고르세요': 'Höre zu und wähle die passende Antwort',
+    '밑줄 친 말에 맞는 것을 고르세요': 'Wähle, was zum unterstrichenen Wort passt',
+    '빈칸에 알맞은 것을 고르세요': 'Wähle, was in die Lücke passt',
+    '알맞은 답을 고르세요': 'Wähle die passende Antwort',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': 'Wenn du jetzt gehst, endet diese Runde. Aufhören?',
+    '내가 고른 답': 'Deine Antwort',
+    '모의고사 결과': 'Ergebnis der Probeprüfung',
+    '문제별 풀이': 'Aufgabe für Aufgabe',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Tippe auf eine Aufgabe und markiere Sätze, die du nicht verstanden hast.',
+    '이해 못한 문장': 'Nicht verstanden',
+    '이해 못한 문장이 있어요': 'Ich habe nicht jeden Satz verstanden',
+    '이해 못했어요': 'Nicht verstanden',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Wähle alle Sätze, die du nicht verstanden hast. Sie kommen oft in der Wiederholung vor.',
+    '경성': 'Neutraler Ton',
     '병음': 'Pinyin',
     '한자': 'Hanzi',
     '히라가나': 'Hiragana',
@@ -1510,6 +1623,34 @@ const UI_TEXT = {
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive kommt bald (die App muss noch registriert werden).',
   },
   es: {
+    '시험': 'Examen',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': 'Las preguntas de examen aún no se han descargado. Conéctate a internet y vuelve a abrir la app.',
+    '어휘·문법': 'Vocabulario y gramática',
+    '읽기': 'Lectura',
+    '쓰기': 'Escritura',
+    '푼 문제': 'Respondidas',
+    '틀린 문제': 'Falladas',
+    '모의고사 ({n}문제, {m}분)': 'Simulacro ({n} preguntas, {m} min)',
+    '틀린 문제 다시 풀기 ({n}개)': 'Repetir las falladas ({n})',
+    '이해 못한 문장 복습 ({n}개)': 'Repasar frases no entendidas ({n})',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': 'Preguntas nuevas según el modelo del examen real. No son exámenes oficiales y siempre hay 5 opciones.',
+    '순서에 맞게 놓으세요': 'Ponlos en el orden correcto',
+    '괄호에 들어갈 한자를 쓰세요': 'Escribe el carácter que falta',
+    '듣고 질문에 맞는 답을 고르세요': 'Escucha y responde a la pregunta',
+    '듣고 알맞은 대답을 고르세요': 'Escucha y elige la mejor respuesta',
+    '밑줄 친 말에 맞는 것을 고르세요': 'Elige lo que corresponde a lo subrayado',
+    '빈칸에 알맞은 것을 고르세요': 'Elige lo que completa el hueco',
+    '알맞은 답을 고르세요': 'Elige la respuesta correcta',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': 'Si sales ahora, termina esta serie. ¿Salir?',
+    '내가 고른 답': 'Tu respuesta',
+    '모의고사 결과': 'Resultado del simulacro',
+    '문제별 풀이': 'Pregunta por pregunta',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': 'Toca una pregunta para revisarla y marcar las frases que no entendiste.',
+    '이해 못한 문장': 'Frase no entendida',
+    '이해 못한 문장이 있어요': 'Hay frases que no entendí',
+    '이해 못했어요': 'No lo entendí',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': 'Elige todas las frases que no entendiste. Volverán a menudo en tus repasos.',
+    '경성': 'Tono neutro',
     '병음': 'Pinyin',
     '한자': 'Hanzi',
     '히라가나': 'Hiragana',
@@ -1873,6 +2014,34 @@ const UI_TEXT = {
     'OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).': 'OneDrive llegará pronto (falta registrar la app).',
   },
   zh: {
+    '시험': '考试',
+    '시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.': '考试题还没有下载。请连接网络后重新打开应用。',
+    '어휘·문법': '词汇·语法',
+    '읽기': '阅读',
+    '쓰기': '写作',
+    '푼 문제': '已做题目',
+    '틀린 문제': '错题',
+    '모의고사 ({n}문제, {m}분)': '模拟考试（{n}题，{m}分钟）',
+    '틀린 문제 다시 풀기 ({n}개)': '重做错题（{n}题）',
+    '이해 못한 문장 복습 ({n}개)': '复习没看懂的句子（{n}句）',
+    '실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.': '这些是仿照真实考试题型新编的练习题，不是官方真题，选项统一为5个。',
+    '순서에 맞게 놓으세요': '请按正确顺序排列',
+    '괄호에 들어갈 한자를 쓰세요': '请写出括号里的汉字',
+    '듣고 질문에 맞는 답을 고르세요': '听录音，选择正确答案',
+    '듣고 알맞은 대답을 고르세요': '听录音，选择合适的回答',
+    '밑줄 친 말에 맞는 것을 고르세요': '选择与画线部分相符的一项',
+    '빈칸에 알맞은 것을 고르세요': '选择适合填空的一项',
+    '알맞은 답을 고르세요': '选择合适的答案',
+    '지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?': '现在退出会结束这组题。要退出吗？',
+    '내가 고른 답': '你的答案',
+    '모의고사 결과': '模拟考试结果',
+    '문제별 풀이': '逐题讲解',
+    '눌러서 풀이를 보고, 이해 못한 문장을 고르세요.': '点开查看讲解，并选出没看懂的句子。',
+    '이해 못한 문장': '没看懂的句子',
+    '이해 못한 문장이 있어요': '有没看懂的句子',
+    '이해 못했어요': '没看懂',
+    '이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.': '选出所有没看懂的句子。它们会经常出现在复习里。',
+    '경성': '轻声',
     '병음': '拼音',
     '한자': '汉字',
     '히라가나': '平假名',
@@ -2737,6 +2906,7 @@ async function loadLanguage(fresh = true) {
   attachExamples(files.slice(p.courses.length, files.length - 1).join('\n'));
   // 실전 표현 파일이 아직 없으면(예전에 받은 팩) 표현 문제만 빠지고, 뒤에서 받으면(refreshPacks) 다시 읽습니다
   phrases = p.phrases ? parsePhrases(await packFile(p.phrases).catch(() => '')) : [];
+  exams = p.exam ? parseExam(await packFile(p.exam).catch(() => '')) : null;
   return true;
 }
 /* 실전 표현: 식당·호텔·택시처럼 출장·여행에서 바로 쓰는 문장. 파일 하나(packs/phrases.tsv)에 일곱 언어가 같이 있어서
@@ -2819,7 +2989,7 @@ function withExample(w, needWord = false, blank = false) {
   const e = pick(pool);
   return { ...w, ex: e.zh, exReading: e.py, exMeaning: e.ko };
 }
-const byId = id => words.find(w => w.id === id) || phrases.find(x => x.id === id);
+const byId = id => (String(id).startsWith('hard:') ? hardWord(id) : words.find(w => w.id === id) || phrases.find(x => x.id === id));
 
 /* 단원 하나 = 레슨 6개 (쉬운 인식 → 떠올리기 → 직접 만들어 내기 순서) */
 const LESSON_KINDS = [
@@ -2868,9 +3038,10 @@ if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = pickVoices;
 const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in window);
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
 // 인터넷이 있어야 하는 목소리는 늦게 나오거나 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다.
-let webSay = 0;
+let webSay = 0, lineSeq = 0;
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
+  lineSeq++;  // 읽던 대화는 멈춥니다
   if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
   const ss = speechSynthesis, my = ++webSay;
   const go = () => {
@@ -2886,6 +3057,26 @@ function speak(text, rate = 0.85, vary = false) {
   // 크롬(특히 안드로이드)은 말하던 걸 끊고 바로 새로 말하면 새 말을 버릴 때가 있어 잠깐 쉬고 말합니다
   if (ss.speaking || ss.pending) { ss.cancel(); setTimeout(go, 60); } else go();
 }
+// 대화 듣기: 한 줄씩 차례로. v(0·1)가 다르면 다른 목소리로 읽습니다. lines: [{ t, v }]
+async function speakLines(lines, rate = 0.95) {
+  if (!canSpeak()) return;
+  const my = ++lineSeq;
+  if (NATIVE) {
+    for (const l of lines) { if (my !== lineSeq) return; await window.Native.speak(l.t, lang.speechLang, rate, false, l.v); if (my !== lineSeq) return; await new Promise(r => setTimeout(r, 350)); }
+    return;
+  }
+  const ss = speechSynthesis; webSay++; ss.cancel();
+  await new Promise(r => setTimeout(r, 60));
+  if (my !== lineSeq) return;
+  const local = voices.filter(v => v.localService), vs = local.length ? local : voices;
+  for (const l of lines) {
+    const u = new SpeechSynthesisUtterance(l.t);
+    u.lang = lang.speechLang; u.rate = rate; u.pitch = l.v ? 1.15 : 0.9;
+    if (vs.length) u.voice = vs[l.v % vs.length];
+    ss.speak(u);
+  }
+}
+function hush() { lineSeq++; webSay++; if (NATIVE) window.Native.stop(); else if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 // 듣기 문제가 화면에 뜨면 버튼을 누르지 않아도 바로 들려줍니다 (화면이 그려진 직후)
 const AUTO_SAY_MS = 60;
 const autoSay = (text, rate, vary) => setTimeout(() => speak(text, rate, vary), AUTO_SAY_MS);
@@ -2947,7 +3138,7 @@ function toneVariants(reading) {
   const pos = chars.map((c, i) => (MARKED[c.toLowerCase()] ? i : -1)).filter(i => i >= 0);
   const out = new Set();
   if (!pos.length) return [];
-  for (let tries = 0; tries < 40 && out.size < 3; tries++) {
+  for (let tries = 0; tries < 60 && out.size < 4; tries++) {
     const c2 = chars.slice();
     const n = pos.length > 1 && Math.random() < 0.4 ? 2 : 1;
     shuffle(pos).slice(0, n).forEach(p => {
@@ -2959,6 +3150,8 @@ function toneVariants(reading) {
     const v = c2.join('');
     if (v !== reading) out.add(v);
   }
+  // 한 음절이면 성조가 넷뿐이라 다섯째 보기는 경성(기호 없음)
+  if (out.size < 4 && pos.length === 1) out.add(chars.map((c, i) => (i === pos[0] ? MARKED[c.toLowerCase()].base : c)).join(''));
   return [...out];
 }
 // "nǐ hǎo" → { letters: "nihao", tones: "33" }
@@ -3217,7 +3410,7 @@ function modeLabel(mode) {
     speak: tr('말하기'), speakSentence: tr('따라 말하기'), write: tr('한자 쓰기'), match: tr('짝 맞추기'), intro: tr('새 단어'),
   }[mode];
 }
-const TONE_NAME = { 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
+const TONE_NAME = { 0: '경성', 1: '1성 ¯', 2: '2성 ˊ', 3: '3성 ˇ', 4: '4성 ˋ' };
 const toneLabel = digits => [...digits].map(d => tr(TONE_NAME[d])).join(' · ');
 function clozeOf(w) {
   const f = findWord(w.ex, w);
@@ -3238,17 +3431,18 @@ function exChoice(w, mode) {
   if (mode === 'listen' || mode === 'listenMeaning' || mode === 'listenSentence') if (!canSpeak()) mode = mode === 'listenMeaning' ? 'meaning' : mode === 'listenSentence' ? 'sentenceMeaning' : 'word';
   if (mode === 'tone') {
     const vs = toneVariants(w.reading);
-    if (vs.length >= 2) return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 3)]).map(v => opt(v, v, 'py')), answer: w.reading };
+    if (vs.length >= 2) return { type: 'choice', mode, w, options: shuffle([w.reading, ...vs.slice(0, 4)]).map(v => opt(v, v, 'py')), answer: w.reading };
     mode = 'listen';
   }
   if (mode === 'toneNumber') {
     if (hasTonePattern(w)) {
       const t = pinyinParts(w.reading).tones, out = new Set([t]);
-      for (let i = 0; i < 30 && out.size < 4; i++) {
+      for (let i = 0; i < 60 && out.size < 5; i++) {
         const a = [...t]; const k = Math.floor(Math.random() * a.length);
         a[k] = String(1 + Math.floor(Math.random() * 4)); if (a.length > 1 && Math.random() < 0.3) { const k2 = (k + 1) % a.length; a[k2] = String(1 + Math.floor(Math.random() * 4)); }
         out.add(a.join(''));
       }
+      if (out.size < 5 && t.length === 1) out.add('0');
       if (out.size >= 3) return { type: 'choice', mode, w, options: shuffle([...out]).map(v => opt(v, toneLabel(v), 'tone-opt')), answer: t };
     }
     mode = 'tone';
@@ -3260,28 +3454,28 @@ function exChoice(w, mode) {
   }
   if (mode === 'contextMeaning') {
     // 문장 속에 표시된 단어의 뜻 고르기 (문장을 보고 뜻을 짐작)
-    if (w.ex && findWord(w.ex, w)) return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'meaning')]).map(x => opt(x.meaning)), answer: w.meaning };
+    if (w.ex && findWord(w.ex, w)) return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'meaning')]).map(x => opt(x.meaning)), answer: w.meaning };
     mode = 'meaning';
   }
   if (mode === 'cloze') {
     const c = clozeOf(w);
-    if (c) return { type: 'choice', mode, w, sentence: c, options: shuffle([w, ...distractors(w, 3, 'core')]).map(x => opt(x.core, x.core, 'zh')), answer: w.core };
+    if (c) return { type: 'choice', mode, w, sentence: c, options: shuffle([w, ...distractors(w, 4, 'core')]).map(x => opt(x.core, x.core, 'zh')), answer: w.core };
     mode = 'word';
   }
   if (mode === 'sentenceMeaning' || mode === 'listenSentence' || mode === 'koSentence') {
     if (w.ex) {
-      // 뜻에 맞는 문장 고르기는 5지선다. 보기마다 읽기(병음 등)와 🔊가 붙습니다
-      const pickSentence = mode === 'koSentence', key = pickSentence ? 'ex' : 'exMeaning', n = pickSentence ? 4 : 3;
-      const ds = w.phrase ? phraseDistractors(w, n) : distractors(w, n, key);
-      if (ds.length === n) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => (pickSentence ? { ...opt(x.ex, x.ex, 'zh sent'), reading: x.exReading } : opt(x[key], x[key], 'sent'))), answer: w[key] };
+      // 뜻에 맞는 문장 고르기는 보기마다 읽기(병음 등)와 🔊가 붙습니다
+      const pickSentence = mode === 'koSentence', key = pickSentence ? 'ex' : 'exMeaning', n = 4;
+      const ds = w.hard ? hardDistractors(w, n, key) : w.phrase ? phraseDistractors(w, n) : distractors(w, n, key);
+      if (ds.length === n) return { type: 'choice', mode, w, options: shuffle([w, ...ds]).map(x => (pickSentence ? { ...opt(x.ex, x.ex, 'zh sent'), reading: x.exReading, mean: x.exMeaning } : opt(x[key], x[key], 'sent'))), answer: w[key] };
     }
     mode = 'meaning';
   }
-  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'word', true)]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
-  if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, 'reading')]).map(x => opt(x.reading, x.reading, lang.tones ? 'py' : 'py zh')), answer: w.reading };
+  if (mode === 'pinyinWord') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'word', true)]).map(x => opt(x.word, x.word, 'zh')), answer: w.word };
+  if (mode === 'wordPinyin') return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, 'reading')]).map(x => opt(x.reading, x.reading, lang.tones ? 'py' : 'py zh')), answer: w.reading };
   // meaning(중→한), word(한→중), listen(소리→중), listenMeaning(소리→한)
   const key = mode === 'meaning' || mode === 'listenMeaning' ? 'meaning' : 'word';
-  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 3, key, mode === 'listen' || mode === 'listenMeaning')]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
+  return { type: 'choice', mode, w, options: shuffle([w, ...distractors(w, 4, key, mode === 'listen' || mode === 'listenMeaning')]).map(x => opt(x[key], x[key], key === 'word' ? 'zh' : '')), answer: w[key] };
 }
 // 짝 맞추기: 뜻이 겹치는 단어(我们·咱们 = 우리)는 한 판에 같이 넣지 않음
 function exMatch(ws) {
@@ -3475,6 +3669,367 @@ function buildPractice() {
   return { ex, words: known };
 }
 
+/* ================= 이해 못한 문장 =================
+   문제를 맞혔더라도 문장을 다 이해하지 못했으면 골라 두고, 뜻을 보고, 나중에 자주 복습합니다.
+   L().hard['hard:문장'] = { t: 문장, r: 읽기, k: 뜻, …기억 카드(단어와 같은 모델) } */
+const hardId = t => `hard:${t}`;
+function hardWord(id) {
+  const c = (L().hard || {})[id];
+  return c && { id, phrase: true, hard: true, topic: `🤔 ${tr('이해 못한 문장')}`, word: c.t, core: c.t, reading: c.r || '', meaning: c.k, ex: c.t, exReading: c.r || '', exMeaning: c.k, examples: [] };
+}
+const isHard = t => !!(L().hard || {})[hardId(t)];
+function setHard(s, onOff) {
+  const h = L().hard || (L().hard = {}), id = hardId(s.t);
+  // 이미 있는 문장을 또 못 이해했으면 틀린 것과 똑같이 간격을 확 줄입니다
+  if (onOff) h[id] = { ...updateMemory(h[id] ? { ...h[id] } : null, false, dayKey()), t: s.t, r: s.r || '', k: s.k };
+  else delete h[id];
+  save();
+}
+const hardDue = () => { const h = L().hard || {}, t = dayKey(); return Object.keys(h).filter(id => h[id].due <= t); };
+// 복습 날이 된 문장(잊어 가는 순서) 먼저, 자리가 남으면 아직 외우지 못한 문장까지 냅니다. 그래서 자주 만나요.
+function pickHards(n) {
+  const h = L().hard || {}, t = dayKey(), ids = Object.keys(h);
+  const by = f => (a, b) => f(h[b]) - f(h[a]);
+  const due = ids.filter(id => h[id].due <= t).sort(by(c => mixScore(c, t)));
+  const soon = ids.filter(id => h[id].due > t && h[id].s < KNOWN_STABILITY).sort(by(c => 1 - recall(c, t)));
+  return due.concat(soon).slice(0, n).map(hardWord);
+}
+const HARD_KINDS = ['sentenceMeaning', 'koSentence', 'listenSentence'];
+function exHard(w, not) {
+  const c = L().hard[w.id] || {}, kinds = HARD_KINDS.filter(k => k !== not && (k !== 'listenSentence' || canSpeak()));
+  // 처음에는 읽고 뜻 고르기부터, 익숙해지면 듣기와 문장 고르기까지
+  const e = exChoice(w, !not && (c.s || 0) < 2 ? 'sentenceMeaning' : pick(kinds));
+  e.mixed = true;
+  return e;
+}
+function mixHards(ex, n) {
+  const made = pickHards(n).map(w => exHard(w)).filter(e => e.type === 'choice' && SENTENCE_CHOICE.has(e.mode));
+  const start = Math.min(2, ex.length), gap = (ex.length - start) / Math.max(1, made.length);
+  made.forEach((e, i) => ex.splice(Math.round(start + gap * (i + 0.5)) + i, 0, e));
+  return ex;
+}
+// 보기: 길이가 비슷한 문장이어야 길이만 보고 고르지 못합니다
+function hardDistractors(w, n, key) {
+  const seen = [w], out = [];
+  const pool = Object.keys(L().hard || {}).map(hardWord).concat(phrases, shuffle(words).slice(0, 400).flatMap(x => (x.examples || []).slice(0, 2).map(e => ({ ex: e.zh, exReading: e.py, exMeaning: e.ko }))));
+  pool.filter(x => x.ex && x.exMeaning).map(x => ({ x, d: Math.abs(x[key].length - w[key].length) + Math.random() * 6 })).sort((a, b) => a.d - b.d)
+    .some(({ x }) => { if (!seen.some(y => clashes(x, y, key))) { seen.push(x); out.push(x); } return out.length >= n; });
+  return out;
+}
+// 문장 고르기 목록. sents: [{ t: 문장, r: 읽기, k: 뜻 }]
+function sentPicker(sents, open) {
+  const list = `<div class="sent-pick"${open ? '' : ' hidden'}>
+      <p class="small">${tr('이해하지 못한 문장을 모두 고르세요. 뜻을 보여 주고, 복습에 자주 다시 내요.')}</p>
+      ${sents.map((s, i) => `<div class="sent-row ${isHard(s.t) ? 'on' : ''}" data-si="${i}">
+        <button class="sent-check" aria-pressed="${isHard(s.t)}" aria-label="${tr('이해 못했어요')}">🤔</button>
+        <div class="sent-body"><p class="zh">${glossSentence(s.t)}</p>${s.r ? `<p class="small">${esc(s.r)}</p>` : ''}<p class="sent-mean small">${esc(s.k)}</p></div>
+        ${canSpeak() ? `<button class="btn-icon speak" data-say="${esc(s.t)}" aria-label="${tr('듣기')}">🔊</button>` : ''}</div>`).join('')}
+    </div>`;
+  return open ? list : `<button class="btn-ghost btn-block hard-open">🤔 ${tr('이해 못한 문장이 있어요')}</button>${list}`;
+}
+function bindSentPicker(root, sents, onOpen = () => {}) {
+  const btn = root.querySelector('.hard-open'), list = root.querySelector('.sent-pick');
+  if (!list) return;
+  const toggle = row => {
+    const s = sents[Number(row.dataset.si)], v = !row.classList.contains('on');
+    row.classList.toggle('on', v); row.querySelector('.sent-check').setAttribute('aria-pressed', v);
+    setHard(s, v);
+  };
+  if (btn) btn.addEventListener('click', () => {
+    btn.remove(); list.hidden = false;
+    if (sents.length === 1 && !isHard(sents[0].t)) toggle(list.querySelector('.sent-row'));  // 하나뿐이면 바로 고른 것으로
+    onOpen();
+  });
+  list.querySelectorAll('.sent-row').forEach(row => row.addEventListener('click', ev => { if (!ev.target.closest('[data-say],[data-tok]')) toggle(row); }));
+}
+// 이 문제에 나온 문장들 (뜻이 맞는 문장 고르기는 보기 문장까지)
+function sentsOf(e, w) {
+  if (!e || !SENTENCE_KINDS.has(e.mode)) return [];
+  const all = [{ t: w.ex, r: w.exReading, k: w.exMeaning }].concat(e.mode === 'koSentence' ? e.options.filter(o => o.mean && o.v !== w.ex).map(o => ({ t: o.v, r: o.reading, k: o.mean })) : []);
+  return all.filter(s => s.t && s.k);
+}
+
+/* ================= 시험 =================
+   실제 시험(HSK·JLPT·TOEIC·DELF·Goethe·DELE·TOPIK)의 문제 유형을 따라 새로 쓴 문제들. packs/exam/<배우는 언어>.txt
+   같은 언어를 배우는 팩은 모두 같은 파일을 씁니다. 형식은 README 의 "시험 문제 파일" 참고.
+   기록: L().exam[문제 id] = { n: 푼 횟수, x: 틀린 횟수, ok: 마지막에 맞혔나, last } */
+let exams = null, X = null;  // X: 지금 풀고 있는 시험 문제 묶음
+const EXAM_SEC = { listen: ['👂', '듣기'], vocab: ['🔤', '어휘·문법'], read: ['📖', '읽기'], write: ['✍️', '쓰기'] };
+const EXAM_SET = 10, MOCK_SIZE = 20, MOCK_SEC = 60;
+const SPEAKER_RE = /^(男|女|M|W|남자|여자)[:：]\s*/;
+const BLANK_RE = /（[^（）]*）|\(\s+\)|_{3}/;
+function examHash(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36); }
+function examSplit(l) {
+  l = l.replace(SPEAKER_RE, '');
+  if (l.includes(' | ')) return l.split(' | ').map(s => s.trim());
+  if (lang.spaced) return [l];
+  return (l.replace(/^A：/, '').replace(/　B：/g, ' ').match(/[^。！？]+[。！？]*[”」]*/g) || [l]).map(s => s.trim()).filter(Boolean);
+}
+function parseExam(text) {
+  const out = { name: '', explain: '', groups: [], qs: [] };
+  let g = null, it = null, ask = {};
+  for (const raw of text.split('\n')) {
+    const l = raw.replace(/\r$/, '');
+    if (l.startsWith('! ')) { const [k, v] = l.slice(2).split(' '); if (k === 'exam') out.name = l.slice(7); else out[k] = v; continue; }
+    if (l.startsWith('@ ')) {
+      const [level, sec, title, flag] = l.slice(2).split('|').map(s => s.trim());
+      g = { level, sec, title, spoken: flag === 'spoken', qs: [], index: out.groups.length };
+      out.groups.push(g); it = null; continue;
+    }
+    if (!l.trim()) { it = null; continue; }
+    if (!g) continue;
+    if (!it) { it = { audio: [], text: [], k: [], qs: [], g }; ask = {}; }
+    const i = l.indexOf(':'), key = l.slice(0, i), v = l.slice(i + 1).trim();
+    if (key === 'A') it.audio.push(v);
+    else if (key === 'T') it.text.push(v);
+    else if (key === 'K') it.k = v.split(' | ');
+    else if (key === 'Q') ask = { q: v };
+    else if (key === 'S') ask = { say: v };
+    else if (key === 'O2') { const q = it.qs[it.qs.length - 1]; q.also = [v]; }
+    else if (key === 'C' || key === 'O' || key === 'W') {
+      const parts = v.split(key === 'O' ? ' / ' : ' | ');
+      const q = { ...ask, it, type: key, answer: key === 'O' ? v : parts[0], options: parts, why: '' };
+      q.id = examHash([g.level, g.title, it.audio[0], it.text[0], ask.q, ask.say, q.answer].join('\n'));
+      ask = {}; it.qs.push(q); g.qs.push(q); out.qs.push(q);
+    } else if (key === 'E' && it.qs.length) it.qs[it.qs.length - 1].why = v;
+  }
+  return out;
+}
+const examTiles = v => v.split(' / ');
+const joinTiles = v => examTiles(v).join(lang.spaced ? ' ' : '');
+// 지문·대본의 문장들. 빈칸은 정답으로 채워서 온전한 문장으로 만듭니다
+function examSents(it) {
+  const first = it.qs[0];
+  const fill = it.qs.find(q => q.type !== 'O' && (!q.q || BLANK_RE.test(q.q)));  // 빈칸을 묻는 문제
+  const lines = it.audio.concat(it.text).flatMap(examSplit).map(s => {
+    let t = s.replace(/[【】]/g, '');
+    if (it.qs.some(q => q.q && /^\(?（?\d[)）]$/.test(q.q))) return t.replace(/[（(](\d)[）)]/g, (m, d) => (it.qs[d - 1] ? it.qs[d - 1].answer : m));
+    if (BLANK_RE.test(t) && fill) t = t.replace(BLANK_RE, fill.answer);
+    return t;
+  });
+  if (first && first.type === 'O') lines.push(joinTiles(first.answer));
+  return lines.map((t, i) => ({ t, r: '', k: it.k[i] || '' }));
+}
+const examKnows = () => !!exams && (exams.explain === uiLang || lang.to === 'ko');  // 풀이와 해석이 있는 언어인지
+const examRec = q => (L().exam || {})[q.id];
+function trackExam(q, ok) {
+  const r = L().exam || (L().exam = {}), c = r[q.id] || (r[q.id] = { n: 0, x: 0 });
+  c.n++; if (!ok) c.x++;
+  c.ok = ok; c.last = dayKey();
+}
+// 안 푼 문제 → 마지막에 틀린 문제 → 오래된 문제 순서로
+function examOrder(qs) {
+  const rank = q => { const c = examRec(q); return !c ? 0 : !c.ok ? 1 : 2; };
+  return shuffle(qs).sort((a, b) => rank(a) - rank(b) || String((examRec(a) || {}).last || '').localeCompare(String((examRec(b) || {}).last || '')));
+}
+// 같은 지문의 문제는 함께 냅니다
+function examTake(qs, n) {
+  const its = [...new Set(examOrder(qs).map(q => q.it))], out = [];
+  for (const it of its) { if (out.length >= n) break; out.push(...it.qs.filter(q => qs.includes(q))); }
+  return out;
+}
+const examWrong = level => exams.qs.filter(q => q.it.g.level === level && examRec(q) && !examRec(q).ok);
+
+function examHome() {
+  tab = 'exam';
+  if (!exams || !exams.qs.length) {
+    render(`${topStats()}<h1>${tr('시험')}</h1><p class="center muted">${tr('시험 문제를 아직 받지 못했어요. 인터넷에 연결하고 앱을 다시 열어 주세요.')}</p>${navBar()}`);
+    return bindNav();
+  }
+  const levels = [...new Set(exams.groups.map(g => g.level))];
+  const level = levels.includes(L().examLevel) ? L().examLevel : levels[0];
+  const groups = exams.groups.filter(g => g.level === level), qs = groups.flatMap(g => g.qs);
+  const done = qs.filter(examRec), wrong = examWrong(level), hards = Object.keys(L().hard || {}).length;
+  const acc = done.length ? Math.round(done.reduce((a, q) => a + (examRec(q).n - examRec(q).x) / examRec(q).n, 0) / done.length * 100) : 0;
+  const mock = Math.min(MOCK_SIZE, qs.length);
+  render(`
+    ${topStats()}
+    <h1>📝 ${esc(exams.name)}</h1>
+    ${levels.length > 1 ? `<div class="level-tabs">${levels.map(x => `<button class="${x === level ? 'on' : ''}" data-level="${esc(x)}">${esc(x)}</button>`).join('')}</div>` : ''}
+    <section class="stats">
+      <div class="card stat"><b>${done.length}/${qs.length}</b><span>${tr('푼 문제')}</span></div>
+      <div class="card stat"><b>${acc}%</b><span>${tr('정답률')}</span></div>
+      <div class="card stat"><b>${wrong.length}</b><span>${tr('틀린 문제')}</span></div>
+    </section>
+    <button class="btn-block" id="mock">⏱️ ${tr('모의고사 ({n}문제, {m}분)', { n: mock, m: Math.round(mock * MOCK_SEC / 60) })}</button>
+    ${wrong.length ? `<button class="btn-ghost" id="ex-wrong">🔁 ${tr('틀린 문제 다시 풀기 ({n}개)', { n: wrong.length })}</button>` : ''}
+    ${hards ? `<button class="btn-ghost" id="ex-hard">🤔 ${tr('이해 못한 문장 복습 ({n}개)', { n: hards })}</button>` : ''}
+    ${Object.entries(EXAM_SEC).map(([sec, [icon, name]]) => {
+      const gs = groups.filter(g => g.sec === sec);
+      return gs.length ? `<section class="card stack"><h2>${icon} ${tr(name)}</h2>${gs.map(g => {
+        const d = g.qs.filter(examRec).length;
+        return `<button class="exam-row" data-group="${g.index}"><span class="grow">${esc(g.title)}</span><span class="small muted">${d}/${g.qs.length}</span><span class="exam-bar"><i style="width:${Math.round(d / g.qs.length * 100)}%"></i></span></button>`;
+      }).join('')}</section>` : '';
+    }).join('')}
+    <p class="hint">${tr('실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.')}</p>
+    ${navBar()}
+  `);
+  bindNav();
+  on('[data-level]', 'click', e => { L().examLevel = e.currentTarget.dataset.level; save(); examHome(); });
+  on('[data-group]', 'click', e => startExam(examTake(exams.groups[Number(e.currentTarget.dataset.group)].qs, EXAM_SET)));
+  on('#ex-wrong', 'click', () => startExam(examTake(wrong, EXAM_SET)));
+  on('#ex-hard', 'click', () => startSession('hard'));
+  on('#mock', 'click', () => {
+    // 영역마다 문제 수에 비례해서 뽑고, 실제 시험처럼 듣기 → 어휘·문법 → 읽기 → 쓰기 순서로
+    const list = [];
+    Object.keys(EXAM_SEC).forEach(sec => { const p = groups.filter(g => g.sec === sec).flatMap(g => g.qs); if (p.length) list.push(...examTake(p, Math.max(1, Math.round(mock * p.length / qs.length)))); });
+    startExam(list, true);
+  });
+}
+function startExam(qs, mock = false) {
+  if (!qs.length) return examHome();
+  X = { mock, i: 0, start: Date.now(), list: qs.map(q => ({ q, options: q.type === 'C' && q.options.length > 2 ? shuffle(q.options) : q.type === 'O' ? shuffle(q.options) : q.options.slice().sort() })) };
+  if (mock) {
+    X.end = Date.now() + qs.length * MOCK_SEC * 1000;
+    X.timer = setInterval(() => {
+      if (!X) return;
+      const left = Math.max(0, X.end - Date.now()), el = document.getElementById('ex-time');
+      if (el) el.textContent = examClock(left);
+      if (!left) examFinish();
+    }, 500);
+  }
+  examStep();
+}
+const examClock = ms => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+function examStop() { if (X && X.timer) clearInterval(X.timer); X = null; hush(); }
+function examMark(s) { return esc(s).replace(/【(.+?)】/g, '<u>$1</u>').replace(/（　）|\(\s+\)|_{3}/g, '<span class="blank"></span>'); }
+// 들려줄 말들: 대본 → 묻는 말 → (보기도 듣는 유형이면) 번호와 보기
+function examSpeech(p) {
+  const { q, options } = p, who = [];
+  const lines = q.it.audio.map(l => { const m = l.match(SPEAKER_RE), s = m ? m[1] : ''; if (!who.includes(s)) who.push(s); return { t: l.replace(SPEAKER_RE, '').replace(/ \| /g, ' '), v: 'WF女여자'.includes(s) && s ? 1 : 0 }; });
+  if (q.say) lines.push({ t: q.say, v: 0 });
+  if (q.it.g.spoken) options.forEach((o, i) => lines.push({ t: `${i + 1}. ${o}`, v: 0 }));
+  return lines;
+}
+function examStep() {
+  if (!X) return;
+  hush();
+  if (X.i >= X.list.length) return examFinish();
+  const p = X.list[X.i], { q, options } = p, it = q.it, g = it.g;
+  const mute = !canSpeak(), hidden = g.spoken && !mute;
+  const pct = Math.round(X.i / X.list.length * 100);
+  const passage = it.text.length ? `<section class="card exam-text zh ${it.text.join('').length < 40 && it.text.length < 2 ? 'short' : ''}">${it.text.flatMap(l => (l.includes(' | ') ? l.split(' | ') : [l])).map(s => `<p>${examMark(s)}</p>`).join('')}</section>` : '';
+  const sound = it.audio.length ? (mute ? `<section class="card exam-text zh">${it.audio.map(l => `<p>${esc(l.replace(/ \| /g, ' '))}</p>`).join('')}${q.say ? `<p><b>${esc(q.say)}</b></p>` : ''}</section>`
+    : `<div class="row center-row"><button class="speaker" id="play" aria-label="${tr('듣기')}">🔊</button>${X.mock ? '' : `<button class="speaker slow" id="slow" aria-label="${tr('천천히')}">🐢</button>`}</div>`) : '';
+  const ask = q.type === 'O' ? tr('순서에 맞게 놓으세요') : q.type === 'W' ? tr('괄호에 들어갈 한자를 쓰세요') : q.q ? '' : it.audio.length ? tr(q.say ? '듣고 질문에 맞는 답을 고르세요' : '듣고 알맞은 대답을 고르세요') : /【/.test(it.text.join('')) ? tr('밑줄 친 말에 맞는 것을 고르세요') : BLANK_RE.test(it.text.join('')) ? tr('빈칸에 알맞은 것을 고르세요') : tr('알맞은 답을 고르세요');
+  const long = options.some(o => o.length > (lang.spaced ? 9 : 5));
+  render(`
+    <div class="topbar">
+      <button class="btn-icon" id="quit" aria-label="${tr('그만하기')}">✕</button>
+      <div class="grow progress"><i style="width:${pct}%"></i></div>
+      <span class="small">${X.i + 1}/${X.list.length}</span>
+      ${X.mock ? `<span class="combo">⏱️ <span id="ex-time">${examClock(X.end - Date.now())}</span></span>` : ''}
+    </div>
+    <span class="mode-tag">📝 ${esc(g.level)} · ${esc(g.title)}</span>
+    ${sound}${passage}
+    ${ask ? `<p class="q">${ask}</p>` : ''}
+    ${q.q ? `<p class="exam-q zh">${esc(q.q)}</p>` : ''}
+    ${q.type === 'C' ? `<div class="options ${long || hidden || options.length === 2 ? '' : 'grid2'}">${options.map((o, i) => (hidden
+        ? `<div class="option-row"><button class="option zh exam-opt" data-i="${i}">${i + 1}</button><button class="btn-icon speak" data-say="${esc(o)}" aria-label="${tr('듣기')}">🔊</button></div>`
+        : `<button class="option zh exam-opt ${long ? 'sent' : ''}" data-i="${i}">${esc(o)}</button>`)).join('')}</div>`
+      : q.type === 'O' ? `<div class="answer-line" id="line"></div><div class="bank" id="bank">${options.map((o, i) => `<button class="tile zh ${o.length > 12 ? 'long' : ''}" data-i="${i}">${esc(o)}</button>`).join('')}</div>`
+      : `<input class="type-input zh" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">`}
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div id="feedback"></div>
+    <div class="spacer"></div>
+    ${q.type === 'C' ? '' : `<button class="btn-block" id="check" disabled>${tr('확인')}</button>`}
+  `);
+  on('#quit', 'click', () => { if (X.i === 0 || confirm(tr('지금 그만두면 이번 문제 묶음이 끝나요. 그만할까요?'))) { examStop(); save(); examHome(); } });
+  bindSpeak();
+  if (it.audio.length && !mute) {
+    const again = rate => speakLines(examSpeech(p), rate);
+    if (!X.list[X.i - 1] || X.list[X.i - 1].q.it !== it || q.say) setTimeout(() => { if (X && X.list[X.i] === p && !p.done) again(0.95); }, AUTO_SAY_MS);
+    on('#play', 'click', () => again(0.95));
+    on('#slow', 'click', () => again(0.6));
+  }
+  const placed = [], check = document.getElementById('check');
+  const answer = (ok, given) => {
+    if (p.done) return;
+    p.done = true; p.ok = ok; p.given = given;
+    trackExam(q, ok); save();
+    if (X.mock) { X.i++; return examStep(); }
+    hush();
+    sfx(ok ? 'good' : 'bad');
+    $app.querySelectorAll('.exam-opt').forEach(b => { const o = options[Number(b.dataset.i)]; b.disabled = true; if (hidden) { b.textContent = o; b.classList.add('sent'); } if (o === q.answer) b.classList.add('correct'); else if (o === given) b.classList.add('wrong'); });
+    $app.querySelectorAll('#bank .tile, #line .tile, #ans').forEach(b => { b.disabled = true; });
+    document.getElementById('idk').parentElement.remove();
+    if (check) check.remove();
+    const fb = document.getElementById('feedback');
+    fb.innerHTML = `<section class="card exam-fb ${ok ? 'good' : 'bad'}">${examDetail(p)}<button class="btn-block" id="cont">${tr('계속')}</button></section>`;
+    bindExamDetail(fb, p);
+    on('#cont', 'click', () => { X.i++; examStep(); });
+    fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  };
+  on('.exam-opt', 'click', e => { const o = options[Number(e.currentTarget.dataset.i)]; answer(o === q.answer, o); });
+  on('#idk', 'click', () => answer(false, null));
+  if (q.type === 'O') {
+    const line = document.getElementById('line');
+    on('#bank .tile', 'click', e => {
+      const t = e.currentTarget;
+      if (t.classList.contains('used') || p.done) return;
+      t.classList.add('used');
+      const c = document.createElement('button');
+      c.className = t.className.replace(' used', ''); c.textContent = t.textContent;
+      c.addEventListener('click', () => { if (p.done) return; c.remove(); t.classList.remove('used'); placed.splice(placed.indexOf(t), 1); check.disabled = placed.length < options.length; });
+      line.appendChild(c); placed.push(t); check.disabled = placed.length < options.length;
+    });
+    check.addEventListener('click', () => { const got = placed.map(t => t.textContent).join(' / '); answer(got === q.answer || (q.also || []).includes(got), got); });
+  }
+  if (q.type === 'W') {
+    const input = document.getElementById('ans'), send = () => { const v = input.value.trim(); if (v) answer(q.options.includes(v), v); };
+    input.addEventListener('input', () => { check.disabled = !input.value.trim(); });
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+    check.addEventListener('click', send);
+  }
+}
+// 정답·풀이·지문의 문장별 뜻 (연습은 답한 바로 뒤, 모의고사는 끝난 뒤에)
+function examDetail(p) {
+  const { q } = p, show = v => (q.type === 'O' ? joinTiles(v) : v), knows = examKnows();
+  return `<p class="result-title">${p.ok ? `✅ ${tr('정확해요!')}` : `${p.given ? '❌' : '💡'} ${tr('정답은')}`}</p>
+    <p class="zh exam-answer">${esc(show(q.answer))}</p>
+    ${!p.ok && p.given ? `<p class="small muted">${tr('내가 고른 답')}: <span class="zh">${esc(show(p.given))}</span></p>` : ''}
+    ${q.say ? `<p class="small"><span class="zh">${esc(q.say)}</span></p>` : ''}
+    ${knows && q.why ? `<p class="exam-why">${esc(q.why)}</p>` : ''}
+    ${knows ? sentPicker(examSents(q.it), true) : q.it.audio.length ? `<div class="exam-text zh">${examSents(q.it).map(s => `<p>${glossSentence(s.t)}</p>`).join('')}</div>` : ''}`;
+}
+function bindExamDetail(root, p) { bindSpeak(root); if (examKnows()) bindSentPicker(root, examSents(p.q.it)); }
+function examFinish() {
+  const x = X;
+  examStop();
+  const done = x.list.filter(p => p.done), right = done.filter(p => p.ok).length, total = x.mock ? x.list.length : done.length;
+  const pct = total ? Math.round(right / total * 100) : 0, gain = !done.length ? 0 : x.mock ? 20 : 10;
+  const { goalHit, streakUp } = gain ? addXp(gain) : {};
+  save(); sfx('done');
+  const secs = Object.entries(EXAM_SEC).map(([k, v]) => ({ v, ps: x.list.filter(p => p.q.it.g.sec === k) })).filter(s => s.ps.length);
+  render(`
+    <div class="spacer"></div>
+    <div class="big-emoji pop">${pct >= 90 ? '🏆' : pct >= 60 ? '🎉' : '💪'}</div>
+    <h1 class="center">${x.mock ? tr('모의고사 결과') : tr('연습 완료!')}</h1>
+    <section class="stats">
+      <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
+      <div class="card stat"><b>${right}/${total}</b><span>${tr('맞힌 문제')}</span></div>
+      <div class="card stat"><b>${pct}%</b><span>${tr('정답률')}</span></div>
+    </section>
+    ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b></section>` : ''}
+    ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
+    ${secs.length > 1 ? `<section class="card stack">${secs.map(s => `<div class="row spread"><span>${s.v[0]} ${tr(s.v[1])}</span><b>${s.ps.filter(p => p.ok).length}/${s.ps.length}</b></div>`).join('')}</section>` : ''}
+    <section class="card stack"><h2>${tr('문제별 풀이')}</h2><p class="small muted">${tr('눌러서 풀이를 보고, 이해 못한 문장을 고르세요.')}</p>
+      ${x.list.map((p, i) => `<button class="exam-row" data-p="${i}"><span>${p.ok ? '✅' : p.given ? '❌' : '💡'}</span><span class="grow zh one-line">${esc((p.q.q || p.q.say || p.q.it.text[0] || p.q.it.audio[0] || joinTiles(p.q.answer)).replace(/[【】]/g, '').replace(SPEAKER_RE, '').replace(/ \| /g, ' '))}</span></button>`).join('')}</section>
+    <button class="btn-block" id="home">${tr('계속하기')}</button>
+  `);
+  on('#home', 'click', examHome);
+  on('[data-p]', 'click', e => {
+    const p = x.list[Number(e.currentTarget.dataset.p)], sheet = document.createElement('div');
+    sheet.className = 'sheet-bg';
+    sheet.innerHTML = `<div class="sheet exam-sheet">${p.q.it.text.length ? `<div class="exam-text zh">${p.q.it.text.flatMap(l => l.split(' | ')).map(s => `<p>${examMark(s)}</p>`).join('')}</div>` : ''}${p.q.q ? `<p class="exam-q zh">${esc(p.q.q)}</p>` : ''}${p.q.type === 'C' ? `<ul class="zh exam-list">${p.options.map(o => `<li class="${o === p.q.answer ? 'good' : ''}">${esc(o)}</li>`).join('')}</ul>` : ''}${examDetail(p)}<button class="btn-block" id="ex-close">${tr('닫기')}</button></div>`;
+    document.body.appendChild(sheet);
+    bindExamDetail(sheet, p);
+    const close = () => { hush(); sheet.remove(); };
+    sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
+    sheet.querySelector('#ex-close').addEventListener('click', close);
+  });
+}
+
 /* ================= 실력 테스트로 건너뛰기 =================
    이미 아는 학습자가 처음부터 차례로 하지 않아도 되게, 건너뛸 단원들의 단어를 고르게 뽑아 시험을 봅니다
    (배치 시험과 같은 원리: 범위에서 표본을 뽑아 숙달 여부를 추정).
@@ -3649,7 +4204,7 @@ function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window
 let tab = 'learn';
 function navBar() {
   const t = (id, icon, label) => `<button class="${tab === id ? 'on' : ''}" data-tab="${id}"><span>${icon}</span>${label}</button>`;
-  return `<nav class="bottom-nav">${t('learn', '🗺️', tr('학습'))}${t('words', '📖', tr('단어장'))}${t('me', '📊', tr('기록'))}${t('settings', '⚙️', tr('설정'))}</nav>`;
+  return `<nav class="bottom-nav">${t('learn', '🗺️', tr('학습'))}${t('exam', '📝', tr('시험'))}${t('words', '📖', tr('단어장'))}${t('me', '📊', tr('기록'))}${t('settings', '⚙️', tr('설정'))}</nav>`;
 }
 function topStats() {
   const goal = state.settings.dailyGoal, xp = todayXp(), pct = Math.min(100, Math.round(xp / goal * 100));
@@ -3662,7 +4217,7 @@ function topStats() {
       <span class="pill goal" title="${tr('오늘 목표')}"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
     </header>`;
 }
-function go(t) { tab = t; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, me: profile, settings })[t](); }
+function go(t) { tab = t; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, exam: examHome, me: profile, settings })[t](); }
 function bindNav() { on('[data-tab]', 'click', e => go(e.currentTarget.dataset.tab)); on('#course', 'click', showCourseSheet); }
 
 function home() {
@@ -3720,7 +4275,7 @@ function home() {
     <div class="dock-space"></div>
     <div class="dock">
       ${upd ? `<button class="dock-btn upd" id="update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
-      ${speedPool().length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')}${due.length ? ` <b>${due.length}</b>` : ''}</button>` : ''}
+      ${speedPool().length ? `<button class="dock-btn" id="review">🔁 ${tr('복습')}${due.length + hardDue().length ? ` <b>${due.length + hardDue().length}</b>` : ''}</button>` : ''}
       ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
@@ -3936,10 +4491,12 @@ function startSession(kind, lesson, pool, opt = {}) {
   else if (kind === 'review') { ({ ex, words: ws } = buildReview(pool || words)); mixSentencePicks(ex, ws, 2); }
   else if (kind === 'focus') ({ ex, words: ws } = buildFocus(pool || words, opt.modes, opt.first));
   else if (kind === 'weakSent') { ({ ex, words: ws } = buildWeakSentences(opt.list)); kind = 'focus'; }
+  else if (kind === 'hard') { ex = pickHards(12).map(w => exHard(w)); ws = []; }
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
-  if (kind !== 'test') ({ ex, words: ws } = ensureSentences(ex, ws, from));
+  if (kind !== 'test' && kind !== 'hard') ({ ex, words: ws } = ensureSentences(ex, ws, from));
+  if (['lesson', 'review', 'practice'].includes(kind)) mixHards(ex, kind === 'lesson' ? 4 : 6);
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
   if (kind === 'test') Object.assign(S, { target: opt.target, lives: (opt.test && opt.test.lives) || 1, wrong: 0 });
   step();
@@ -4088,6 +4645,7 @@ function showChoice(e) {
         return e.mode === 'koSentence' && canSpeak() ? `<div class="option-row">${b}<button class="btn-icon speak" data-say="${esc(o.v)}" aria-label="${tr('듣기')}">🔊</button></div>` : b;
       }).join('')}
     </div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
@@ -4097,16 +4655,20 @@ function showChoice(e) {
     on('#play', 'click', () => speak(sayText, 0.85, vary));
     on('#slow', 'click', () => speak(sayText, 0.45, vary));
   }
-  on('.option', 'click', ev => {
-    const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
+  // btn 이 없으면 "모르겠어요": 틀린 것으로 기록하고 정답을 보여 줍니다
+  const answer = btn => {
+    const ok = !!btn && btn.dataset.v === e.answer;
     $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
-    if (!ok) btn.classList.add('wrong');
+    if (btn && !ok) btn.classList.add('wrong');
+    document.getElementById('idk').parentElement.remove();
     const sentence = ['cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence'].includes(e.mode);
     let note = '';
     if (e.mode === 'toneNumber') note = `${tr('성조')}: ${toneLabel(e.answer)}`;
     if (e.mode === 'truefalse' && e.answer === 'X') note = `${w.word}: ${w.meaning}`;
-    result(ok, w, { sentence, note });
-  });
+    result(ok, w, { sentence, note, idk: !btn });
+  };
+  on('.option', 'click', ev => answer(ev.currentTarget));
+  on('#idk', 'click', () => answer(null));
 }
 
 function showMatch(e) {
@@ -4160,6 +4722,7 @@ function showBuild(e) {
     </section>
     <div class="answer-line" id="line"></div>
     <div class="bank" id="bank">${e.tiles.map((t, i) => `<button class="tile zh" data-i="${i}">${esc(t)}</button>`).join('')}</div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
     <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
@@ -4185,14 +4748,17 @@ function showBuild(e) {
     line.appendChild(c); placed.push(t); refresh();
     speak(t.textContent, 1);
   }));
-  check.addEventListener('click', () => {
+  const submit = idk => {
+    if (check.dataset.locked) return;
     check.dataset.locked = '1';
     const got = placed.map(t => t.textContent).join(lang.spaced ? ' ' : '');
-    const ok = got === stripPunct(w.ex);
+    const ok = !idk && got === stripPunct(w.ex);
     bank.querySelectorAll('.tile').forEach(t => { t.disabled = true; });
-    check.remove();
-    result(ok, w, { sentence: true });
-  });
+    check.remove(); document.getElementById('idk').parentElement.remove();
+    result(ok, w, { sentence: true, idk });
+  };
+  check.addEventListener('click', () => submit(false));
+  on('#idk', 'click', () => submit(true));
 }
 
 /* 직접 입력하기(병음·히라가나·철자): 고르기보다 떠올리기가 더 오래 남는다 */
@@ -4254,7 +4820,7 @@ function showType(e) {
     if (ty === 'kana') input.value = romajiToKana(input.value, true);
     const r = giveUp ? { ok: false, note: '' } : checkTyped(input.value, w);
     input.classList.add(r.ok ? 'correct' : 'wrong');
-    result(r.ok, w, { note: r.note });
+    result(r.ok, w, { note: r.note, idk: giveUp });
   };
   check.addEventListener('click', () => submit(false));
   input.addEventListener('keydown', ev => { if (ev.key === 'Enter' && input.value.trim()) submit(false); });
@@ -4414,22 +4980,23 @@ function result(ok, w, opt = {}) {
     } else {
     // 틀린 단어는 다른 방향으로 한 번 더 묻습니다.
     const cur = S.ex[S.i] && S.ex[S.i].mode;
-    untilRight = cur === 'koSentence';
+    untilRight = cur === 'koSentence' || !!w.hard;
     // 뜻에 맞는 문장 고르기는 같은 문장을 맞힐 때까지 다시 냅니다(보기는 새로 섞어서).
     const again = (opt.sentence ? ['build', 'cloze', 'sentenceMeaning'] : ['meaning', 'word', 'listen', 'listenMeaning', 'pinyinWord']).filter(m => m !== cur);
     // 끝까지 미루지 않고 3~5문제 뒤에 다시 (짧은 간격으로 한 번 더 떠올리기)
-    S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, untilRight ? { ...exChoice(w, 'koSentence'), mixed: S.ex[S.i].mixed } : makeEx(w, pick(again)));
+    S.ex.splice(Math.min(S.ex.length, S.i + 3 + Math.floor(Math.random() * 3)), 0, w.hard ? exHard(w, cur) : untilRight ? { ...exChoice(w, 'koSentence'), mixed: S.ex[S.i].mixed } : makeEx(w, pick(again)));
     }
   }
   // 맞혔든 틀렸든 정답의 발음을 한 번 더 들려줍니다
   const said = opt.sentence ? w.ex : w.word;
   if (state.settings.autoSpeak) speak(said);
   const cheers = ['좋아요!', '정확해요!', '완벽해요!', '잘했어요!', '훌륭해요!'].map(x => tr(x));
+  const sents = sentsOf(S.ex[S.i], w);
   const panel = document.createElement('div');
   panel.className = `result ${ok ? 'good' : 'bad'}`;
   panel.innerHTML = `
     <div class="result-inner">
-      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `❌ ${tr('정답은')}`}</p>
+      <p class="result-title">${ok ? `✅ ${pick(cheers)}${S.combo >= 3 ? ` ${tr('{n}연속!', { n: S.combo })}` : ''}` : `${opt.idk ? '💡' : '❌'} ${tr('정답은')}`}</p>
       ${opt.sentence
         ? `<p class="zh result-zh">${esc(w.ex)} <button class="btn-icon speak" data-say="${esc(w.ex)}">🔊</button></p><p class="small">${esc(w.exReading)}</p><p class="result-mean">${esc(w.exMeaning)}</p>
            ${w.phrase ? '' : `<p class="result-word small"><span class="zh">${esc(w.word)}</span> ${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''} ${esc(w.meaning)}</p>`}`
@@ -4437,10 +5004,12 @@ function result(ok, w, opt = {}) {
            <p class="result-mean">${esc(w.meaning)}</p>`}
       ${opt.note ? `<p class="small">${esc(opt.note)}</p>` : ''}
       ${ok || S.kind === 'test' ? '' : `<p class="small">${tr(untilRight ? '이 문장은 맞힐 때까지 다시 나와요.' : '이 단어는 조금 뒤에 한 번 더 나와요.')}</p>`}
+      ${sents.length ? sentPicker(sents) : ''}
       <button class="btn-block" id="cont">${tr('계속')}</button>
     </div>`;
   document.body.appendChild(panel);
   bindSpeak(panel);
+  bindSentPicker(panel, sents, () => { document.body.style.paddingBottom = panel.offsetHeight + 'px'; });
   // 결과창이 아래 보기를 가리지 않게: 결과창 높이만큼 아래 여백을 늘려 끝까지 스크롤되게 하고,
   // 정답 보기가 결과창에 가려 있으면 그만큼 올려 보여 줍니다.
   const shelf = panel.offsetHeight;
@@ -4462,7 +5031,10 @@ function gradeWords(s) {
   const p = L().words, t = dayKey();
   s.words.forEach(w => { p[w.id] = updateMemory(p[w.id], !s.missed.has(w.id), t); });
   // 실전 표현은 단어 수·통계에 섞이지 않게 따로 둡니다
-  const ps = new Set(s.ex.filter(e => e.w && e.w.phrase).map(e => e.w.id));
+  const ps = new Set(s.ex.filter(e => e.w && e.w.phrase && !e.w.hard).map(e => e.w.id));
+  // 이해 못한 문장: 이번에 새로 고른 것(오늘 표시)은 그대로 두고, 문제로 나온 것만 반영
+  const h = L().hard || {};
+  new Set(s.ex.filter(e => e.w && e.w.hard).map(e => e.w.id)).forEach(id => { if (h[id] && !(h[id].miss === t && !s.missed.has(id))) h[id] = updateMemory(h[id], !s.missed.has(id), t); });
   if (ps.size) { const q = L().phrases || (L().phrases = {}); ps.forEach(id => { q[id] = updateMemory(q[id], !s.missed.has(id), t); }); }
 }
 
@@ -4504,7 +5076,7 @@ function finishTest(s) {
     ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b></section>` : ''}
     ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
     ${s.missed.size ? `<section class="card"><h2>${tr('헷갈린 단어')}</h2><div class="list">
-      ${[...s.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
+      ${[...s.missed].map(byId).filter(Boolean).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div>${pass ? `<p class="small muted">${tr('이 단어들은 내일 복습에 나와요.')}</p>` : ''}</section>` : ''}
     <div class="spacer"></div>
     ${pass ? '' : `<button class="btn-ghost btn-block" id="retry">${tr('다시 도전')}</button>`}
@@ -4526,7 +5098,7 @@ function finish() {
     const prev = L().lessons[s.lesson.key];
     xp = prev ? 5 : 10;  // 이미 끝낸 레슨 반복으로 XP를 쌓기만 하는 걸 막기 위해 절반
     L().lessons[s.lesson.key] = { stars: Math.max(stars, prev ? prev.stars : 0), plays: (prev ? prev.plays : 0) + 1 };
-  } else if (s.kind === 'practice' || s.kind === 'focus') xp = 5;
+  } else if (s.kind === 'practice' || s.kind === 'focus' || s.kind === 'hard') xp = 5;
   const gain = xp + (stars === 3 ? 5 : 0) + (s.bestCombo >= 10 ? 3 : 0);
   const { goalHit, streakUp } = addXp(gain);
   save();
@@ -4547,7 +5119,7 @@ function finish() {
     ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b><p class="small muted">${tr('내일도 한입만 하면 이어져요')}</p></section>` : ''}
     ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
     ${s.missed.size ? `<section class="card"><h2>${tr('헷갈린 단어')}</h2><div class="list">
-      ${[...s.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
+      ${[...s.missed].map(byId).filter(Boolean).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div><p class="small muted">${tr('이 단어들은 내일 복습에 나와요.')}</p></section>` : ''}
     <div class="spacer"></div>
     ${due >= REVIEW_FIRST ? `<button class="btn-block" id="more-review">🔁 ${tr('복습')} (${due})</button>` : ''}
@@ -4607,16 +5179,18 @@ function speedStep() {
     <div class="options ${e.mode === 'truefalse' || e.mode === 'word' || e.mode === 'listen' ? 'grid2' : ''}">
       ${e.options.map(o => `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}</button>`).join('')}
     </div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
     <div class="spacer"></div>
   `);
   on('#sq-quit', 'click', () => { clearInterval(SQ.timer); SQ = null; profile(); });
   if (e.mode === 'listen') { autoSay(w.word, 0.9, true); on('#play', 'click', () => speak(w.word, 0.9, true)); }
-  on('.option', 'click', ev => {
+  const answer = btn => {
     if (!SQ) return;
-    const btn = ev.currentTarget, ok = btn.dataset.v === e.answer;
+    const ok = !!btn && btn.dataset.v === e.answer;
+    document.getElementById('idk').parentElement.remove();
     $app.querySelectorAll('.option').forEach(b => { b.disabled = true; if (b.dataset.v === e.answer) b.classList.add('correct'); });
     if (ok) { SQ.score++; SQ.combo++; SQ.best = Math.max(SQ.best, SQ.combo); sfx('good'); }
-    else { btn.classList.add('wrong'); SQ.wrong++; SQ.combo = 0; SQ.missed.add(w.id); SQ.end -= 3000; sfx('bad'); }
+    else { if (btn) { btn.classList.add('wrong'); SQ.end -= 3000; } SQ.wrong++; SQ.combo = 0; SQ.missed.add(w.id); sfx('bad'); }  // 모르겠어요는 시간을 깎지 않아요
     // 맞혀도 틀려도 정답을 잠깐 보여 주고 발음을 들려줍니다. 이 시간은 60초에서 빼지 않아요.
     const card = $app.querySelector('.word-card');
     card.innerHTML = `<div class="hanzi">${esc(w.word)}</div>${showReading(w) ? `<div class="py big">${esc(w.reading)}</div>` : ''}<div class="meaning big">${esc(w.meaning)}</div>`;
@@ -4625,7 +5199,9 @@ function speedStep() {
     const pause = ok ? 1000 : 1600;
     SQ.paused = true;
     setTimeout(() => { if (SQ) SQ.paused = false; speedStep(); }, pause);
-  });
+  };
+  on('.option', 'click', ev => answer(ev.currentTarget));
+  on('#idk', 'click', () => answer(null));
 }
 function speedEnd() {
   if (!SQ) return;
@@ -4653,7 +5229,7 @@ function speedEnd() {
       <div class="card stat"><b>${Math.max(prevBest, q.score)}</b><span>${tr('최고 기록')}</span></div>
     </section>
     ${q.missed.size ? `<section class="card"><h2>${tr('틀린 단어')}</h2><div class="list">
-      ${[...q.missed].map(byId).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
+      ${[...q.missed].map(byId).filter(Boolean).map(w => `<button class="list-item plain" data-say="${esc(w.word)}"><span class="zh">${esc(w.word)}</span>${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<span class="grow">${esc(w.meaning)}</span></button>`).join('')}
     </div></section>` : ''}
     <div class="spacer"></div>
     <button class="btn-block" id="again">${tr('한 판 더')}</button>
@@ -4855,7 +5431,7 @@ function analyze() {
 // 추천 하나 실행
 function runRec(r) {
   if (!r) return home();
-  if (r.go === 'review') return dueWords().length ? startSession('review') : startSession('practice');
+  if (r.go === 'review') return dueWords().length ? startSession('review') : hardDue().length ? startSession('hard') : startSession('practice');
   if (r.go === 'skill') return startSession('focus', null, words, { modes: skillModes(r.key) });
   if (r.go === 'unit') return startSession('focus', null, units[r.unit].words);
   if (r.go === 'weakWords') return startSession('focus', null, words, { first: weakList().ws.map(x => x.w.id) });
@@ -5115,12 +5691,15 @@ function mergeStates(a, b) {
   for (const [id, lb] of Object.entries(b.langs || {})) {
     const la = out.langs[id] || (out.langs[id] = {});
     for (const [k, v] of Object.entries(lb)) {
-      if (k === 'words' || k === 'phrases') {
+      if (k === 'words' || k === 'phrases' || k === 'hard') {
         const w = la[k] || (la[k] = {});
         for (const [wid, c] of Object.entries(v || {})) if (!w[wid] || newerCard(c, w[wid])) w[wid] = c;
       } else if (k === 'lessons') {
         const ls = la.lessons || (la.lessons = {});
         for (const [key, r] of Object.entries(v || {})) ls[key] = ls[key] ? maxMerge(ls[key], r) : r;
+      } else if (k === 'exam') {
+        const ex = la.exam || (la.exam = {});
+        for (const [q, r] of Object.entries(v || {})) if (!ex[q] || (r.n || 0) > (ex[q].n || 0)) ex[q] = r;
       } else if (k === 'skills') {
         const sk = la.skills || (la.skills = {});
         for (const [key, r] of Object.entries(v || {})) if (!sk[key] || (r.n || 0) > (sk[key].n || 0)) sk[key] = r;
@@ -5457,7 +6036,7 @@ async function boot() {
     window.Native.onBack(() => {
       const sheet = document.querySelector('.sheet-bg');
       if (sheet) return sheet.remove();
-      if (S) return document.getElementById('quit') && document.getElementById('quit').click();
+      if (S || X) return document.getElementById('quit') && document.getElementById('quit').click();
       if (tab !== 'learn') return go('learn');
       window.Native.exit();
     });

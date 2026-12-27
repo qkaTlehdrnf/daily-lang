@@ -180,12 +180,13 @@
     // 말하기. 새 말이 오면 앞의 말은 끊깁니다(플러그인이 QUEUE_FLUSH 로 말해요).
     // - 앱을 켠 직후처럼 음성 엔진이 아직 준비 전이면 잠깐씩 기다렸다가 다시 시도합니다 (전에는 그냥 조용히 넘어갔어요).
     // - 고른 목소리로 실패하면 기본 목소리로 한 번 더 말합니다.
-    async speak(text, lang, rate, vary) {
+    async speak(text, lang, rate, vary, who) {  // who(0·1): 대화 듣기에서 말하는 사람마다 다른 목소리
       if (!TTS) return;
       const my = ++speakSeq;
       if (!voicesOk && voicesFor) loadVoices(voicesFor);
       const base = { text, lang, rate: Math.max(0.3, rate), pitch: 1.0, volume: 1.0, category: 'playback' };
       let opt = vary && nativeVoices.length > 1 ? { ...base, voice: nativeVoices[Math.floor(Math.random() * nativeVoices.length)].index } : base;
+      if (who !== undefined) opt = { ...base, pitch: who ? 1.15 : 0.9, ...(nativeVoices.length > 1 ? { voice: nativeVoices[who % nativeVoices.length].index } : {}) };
       for (let tries = 0; tries < 12 && my === speakSeq; tries++) {
         try { await TTS.speak(opt); return; } catch (e) {
           const msg = String((e && (e.message || e.code)) || e || '');

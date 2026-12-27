@@ -23,7 +23,8 @@ for (const dir of readdirSync('packs', { withFileTypes: true }).filter(d => d.is
   if (meta.extraWords) out.extraWords = p(meta.extraWords);
   if (meta.strokes) out.strokes = p(meta.strokes);
   if (meta.phrases) out.phrases = p(meta.phrases);
-  const list = [...out.courses.map(c => c.file), ...out.sentences, out.extraWords, out.strokes, out.phrases].filter(Boolean);
+  if (meta.exam) out.exam = p(meta.exam);
+  const list = [...out.courses.map(c => c.file), ...out.sentences, out.extraWords, out.strokes, out.phrases, out.exam].filter(Boolean);
   out.files = {};
   let size = 0, words = 0, units = 0, sentences = 0;
   for (const f of list) {
