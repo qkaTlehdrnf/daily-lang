@@ -14,18 +14,21 @@
   const App = plugin('App');
   const FS = plugin('Filesystem');
   const WV = plugin('WebView');
-  const LN = plugin('LocalNotifications');
+  // 옛 APK에는 없는 플러그인은 isPluginAvailable 로 확인합니다(registerPlugin 은 없는 플러그인도 있는 것처럼 돌려줘요)
+  const has = name => isNative && !!C.isPluginAvailable && C.isPluginAvailable(name);
+  const LN = has('LocalNotifications') ? plugin('LocalNotifications') : null;  // v0.15.0 APK부터
   // 이 앱 안에 든 플러그인(MainActivity 에서 등록): v0.16.0 APK부터 있어요
   const Http = plugin('CapacitorHttp');
-  const DA = isNative && C.isPluginAvailable && C.isPluginAvailable('DriveAuth') ? plugin('DriveAuth') : null;
+  const DA = has('DriveAuth') ? plugin('DriveAuth') : null;
 
   /* ---------- 앱 안에서 바로 업데이트 ----------
      설치 파일(APK)을 다시 받지 않고, GitHub main 브랜치에서 바뀐 파일만 내려받아
      앱 저장공간의 web/live 폴더에 넣은 뒤 그 폴더로 화면을 띄웁니다.
      - 무엇이 바뀌었는지는 git 파일 해시(blob sha)로 비교합니다. 앱에 들어 있는 bundle.json 에 각 파일의 해시가 있어요.
      - 내려받은 파일은 해시를 다시 계산해 확인한 뒤에만 씁니다.
-     - 새 기능이 새 네이티브 플러그인을 필요로 하면 package.json 의 nativeMin 을 올립니다.
-       설치된 APK가 그보다 낮으면 바로 업데이트하지 않고 APK를 받으라고 알려 줍니다.
+     - 새 네이티브 플러그인을 쓰는 기능은 그 플러그인이 있을 때만 켜고(hasNotify, hasDrive 처럼) nativeMin 은 올리지 않습니다.
+       옛 APK도 나머지 업데이트는 앱 안에서 계속 받아야 해요. nativeMin 은 새 코드가 옛 APK에서 아예 돌지 않을 때만 올립니다
+       (그러면 설치된 APK가 그보다 낮은 앱은 바로 업데이트하지 않고 APK를 받으라고 알려 줍니다).
      - 새 APK를 설치하면 Capacitor가 저장해 둔 폴더를 무시하고 APK에 든 파일로 시작합니다. */
   // 언어팩(packs/의 단어·예문)은 앱 본체가 아니라 사용자가 고른 것만 app.js 가 따로 받습니다. 목록(packs/index.json)만 앱에 들어 있어요.
   const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'vendor/', 'packs/index.json'];
@@ -52,38 +55,68 @@
     try { const [{ path }, lp] = await Promise.all([WV.getServerBasePath(), livePath()]); return !!path && path.replace(/\/$/, '') === lp.replace(/\/$/, ''); } catch (e) { return false; }
   }
   let prepared = null, running = null;
-  function liveUpdate(repo, onProgress) {
-    if (!running) running = doLiveUpdate(repo, onProgress || (() => {})).finally(() => { running = null; });
+  function liveUpdate(repo, onProgress, current) {
+    if (!running) running = doLiveUpdate(repo, onProgress || (() => {}), current).finally(() => { running = null; });
     return running;
   }
-  async function doLiveUpdate(repo, onProgress) {
+  // 최신 파일 목록을 알아냅니다. 돌려주는 값: { commit, ref, files: {경로: 해시}, got: {경로: 내용}, pkg } (이미 최신이면 null)
+  async function latestFromApi(repo, local) {
+    const br = await getJson(`https://api.github.com/repos/${repo}/branches/main`);
+    const commit = br.commit.sha;
+    if (commit === local.commit) return null;
+    const tree = await getJson(`https://api.github.com/repos/${repo}/git/trees/${br.commit.commit.tree.sha}?recursive=1`);
+    const files = {};
+    tree.tree.forEach(x => { if (x.type === 'blob' && isWeb(x.path)) files[x.path] = x.sha; });
+    return { commit, ref: commit, files, got: {}, pkg: await getJson(rawUrl(repo, commit, 'package.json')) };
+  }
+  // GitHub API는 같은 IP에서 1시간에 60번까지라 통신사 망에서는 막힐 수 있어요.
+  // 그때는 제한이 없는 raw 파일만으로 받습니다: 새 버전의 태그(v버전, android.yml 이 만듦)에서 앱 파일을 모두 받아 비교해요.
+  async function latestFromTag(repo, local, current) {
+    const pkg = await getJson(rawUrl(repo, 'main', 'package.json'));
+    if (!current || !newer(pkg.version, current)) return null;
+    const ref = `v${pkg.version}`, files = {}, got = {};
+    const load = async p => {
+      const r = await fetch(rawUrl(repo, ref, p), { cache: 'no-store' });
+      if (r.status === 404) return false;
+      if (!r.ok) throw new Error(`download ${p}`);
+      got[p] = await r.arrayBuffer(); files[p] = await blobSha(got[p]);
+      return true;
+    };
+    // 꼭 있어야 하는 파일은 sw.js 의 CORE 목록에서 읽습니다 (새로 생긴 파일도 여기에 있어요)
+    if (!(await load('sw.js'))) throw new Error(`no tag ${ref}`);
+    const core = /const CORE = \[([^\]]*)\]/.exec(new TextDecoder().decode(got['sw.js']));
+    if (!core) throw new Error('no core list');
+    const must = [...core[1].matchAll(/'([^']+)'/g)].map(m => m[1]).filter(isWeb);
+    for (const p of new Set([...must, 'index.html', 'app.js', 'native.js'])) if (!got[p] && !(await load(p))) throw new Error(`download ${p}`);
+    // 나머지는 지금 있는 파일들. 새 버전에서 없어진 파일이면 건너뜁니다
+    for (const p of Object.keys(local.files || {})) if (isWeb(p) && !got[p]) await load(p);
+    return { commit: '', ref, files, got, pkg };
+  }
+  async function doLiveUpdate(repo, onProgress, current) {
     if (!FS || !WV) return { status: 'unsupported' };
     if (prepared) return prepared;
     let local;
     try { local = await getJson('bundle.json'); } catch (e) { return { status: 'unsupported' }; }
-    const br = await getJson(`https://api.github.com/repos/${repo}/branches/main`);
-    const commit = br.commit.sha;
-    if (commit === local.commit) return { status: 'none' };
-    const tree = await getJson(`https://api.github.com/repos/${repo}/git/trees/${br.commit.commit.tree.sha}?recursive=1`);
-    const remote = {};
-    tree.tree.forEach(x => { if (x.type === 'blob' && isWeb(x.path)) remote[x.path] = x.sha; });
+    let latest;
+    try { latest = await latestFromApi(repo, local); } catch (e) { latest = await latestFromTag(repo, local, current); }
+    if (!latest) return { status: 'none' };
+    const { commit, ref, files: remote, pkg } = latest;
     const changed = Object.keys(remote).filter(p => remote[p] !== (local.files || {})[p]);
     if (!changed.some(isCode)) return { status: 'none' };
-    const pkg = await getJson(rawUrl(repo, commit, 'package.json'));
     let apk = '';
     try { apk = (await App.getInfo()).version; } catch (e) {}
     if (pkg.nativeMin && (!apk || newer(pkg.nativeMin, apk))) return { status: 'apk', version: pkg.version };
     // 1) 바뀐 파일을 먼저 모두 받아 확인해 둡니다 (중간에 끊겨도 앱이 반쯤 바뀌지 않게)
     const got = {};
-    let n = 0;
     // index.html 은 늘 원본을 받습니다 (지금 화면의 것은 앱이 스크립트를 끼워 넣은 상태일 수 있어서)
     const fetchList = changed.includes('index.html') ? changed : changed.concat('index.html');
     for (const p of fetchList) {
-      const r = await fetch(rawUrl(repo, commit, p), { cache: 'no-store' });
+      if (latest.got[p]) { got[p] = latest.got[p]; continue; }
+      const r = await fetch(rawUrl(repo, ref, p), { cache: 'no-store' });
       if (!r.ok) throw new Error(`download ${p}`);
       const buf = await r.arrayBuffer();
       if (await blobSha(buf) !== remote[p]) throw new Error(`hash ${p}`);
-      got[p] = buf; n++;
+      got[p] = buf;
     }
     // 2) 처음이면 지금 쓰는(APK에 든) 파일을 web/live 로 한 번 옮겨 둡니다
     if (!(await runningLive())) {

@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.21.1';
+const APP_VERSION = '0.21.2';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.21.2', '업데이트할 때 깃허브 페이지로 넘어가지 않아요. 바뀐 내용만 앱 안에서 바로 받아 적용해요', 'Updates no longer send you to GitHub. The app downloads just what changed and applies it right here', 'アップデートのときにGitHubのページへ移動しなくなりました。変わった部分だけをアプリ内で受け取ってすぐ適用します', 'Les mises à jour ne vous envoient plus sur GitHub. L’appli télécharge seulement ce qui a changé et l’applique directement', 'Updates führen nicht mehr zu GitHub. Die App lädt nur das Geänderte und wendet es direkt an', 'Las actualizaciones ya no te llevan a GitHub. La app descarga solo lo que cambió y lo aplica aquí mismo', '更新时不再跳转到GitHub页面。应用内只下载有变化的内容并直接应用'],
   ['0.21.1', '문제를 맞힌 뒤에도 정답 화면이 저절로 넘어가지 않아요. 이제 계속 버튼을 눌러야 다음 문제로 가요', 'The answer screen no longer moves on by itself after a correct answer. It stays until you tap Continue', '正解しても答えの画面が自動で進まなくなりました。「続ける」を押すと次の問題へ進みます', 'Après une bonne réponse, l’écran de la solution ne passe plus tout seul. Il reste jusqu’à ce que vous touchiez « Continuer »', 'Nach einer richtigen Antwort geht es nicht mehr von selbst weiter. Die Lösung bleibt stehen, bis du auf „Weiter“ tippst', 'Al acertar, la pantalla de la solución ya no avanza sola. Se queda hasta que toques «Continuar»', '答对后，答案画面不再自动跳过。点“继续”才会进入下一题'],
   ['0.21.0', '반복 문제에 "뜻을 보고 문장 고르기" 5지선다가 섞여 나와요. 보기마다 병음 같은 읽기와 🔊 발음이 붙고, 틀리면 맞힐 때까지 다시 나와요. 식당·호텔·택시·쇼핑·직장·약속·공항처럼 출장과 여행에서 바로 쓰는 문장 96개도 새로 넣었어요', 'Reviews now mix in “choose the sentence” questions with 5 choices. Every choice shows its reading and a 🔊 button, and a sentence you miss comes back until you get it right. Also new: 96 ready-to-use sentences for restaurants, hotels, taxis, shopping, work, appointments and airports', '復習に「意味に合う文を選ぶ」5択問題が混ざって出ます。選択肢ごとに読み方と🔊が付き、間違えると正解するまでまた出ます。レストラン・ホテル・タクシー・買い物・仕事・約束・空港ですぐ使える文も96個増えました', 'Les révisions contiennent maintenant des questions « choisir la phrase » à 5 choix. Chaque choix a un bouton 🔊, et une phrase ratée revient jusqu\'à la bonne réponse. Nouveau aussi : 96 phrases utiles au restaurant, à l\'hôtel, en taxi, pour les achats, le travail, les rendez-vous et l\'aéroport', 'In Wiederholungen kommen jetzt Fragen „Wähle den Satz“ mit 5 Antworten vor. Jede Antwort hat eine 🔊-Taste, und ein falsch beantworteter Satz kommt wieder, bis er stimmt. Neu sind auch 96 Sätze für Restaurant, Hotel, Taxi, Einkaufen, Arbeit, Verabredungen und Flughafen', 'Los repasos ahora incluyen preguntas de «elige la frase» con 5 opciones. Cada opción tiene un botón 🔊, y la frase que falles vuelve a salir hasta que aciertes. También hay 96 frases nuevas para restaurantes, hoteles, taxis, compras, trabajo, citas y aeropuertos', '复习中会穿插“看意思选句子”的五选一题。每个选项都有读音和🔊发音，答错的句子会反复出现，直到答对。还新增了96个餐厅、酒店、出租车、购物、工作、约会、机场等场景的实用句子'],
   ['0.20.0', '단어가 또 두 배로 늘었어요! 일곱 언어 모두 약 2,400개에서 약 4,500~4,700개로, 새 단어마다 예문 2개씩. 정치·법·의학·경제·과학·관용 표현까지 넓혔어요. 새 단원은 과정 맨 뒤(③~⑥)에 붙어서 지금까지의 기록은 그대로예요', 'Twice the words again! All seven languages go from about 2,400 to 4,500–4,700 words, each new word with 2 example sentences, now covering politics, law, medicine, business, science and set phrases. New units come at the end (③–⑥), so your progress is unchanged', '単語がまた2倍になりました！7言語すべて約2,400語から約4,500〜4,700語へ、新しい単語には例文が2つずつ付きます。政治・法律・医学・経済・科学・慣用表現まで広がりました。新しいユニットはコースの最後（③〜⑥）に続くので、記録はそのままです', 'Encore deux fois plus de mots ! Les sept langues passent d’environ 2 400 à 4 500–4 700 mots, avec 2 phrases d’exemple par nouveau mot : politique, droit, médecine, économie, sciences et expressions. Les nouvelles unités sont à la fin (③ à ⑥) : vos progrès ne changent pas', 'Noch einmal doppelt so viele Wörter! Alle sieben Sprachen wachsen von etwa 2.400 auf 4.500–4.700 Wörter, jedes neue Wort mit 2 Beispielsätzen: Politik, Recht, Medizin, Wirtschaft, Wissenschaft und feste Wendungen. Die neuen Lektionen stehen am Ende (③–⑥), dein Lernstand bleibt erhalten', '¡Otra vez el doble de palabras! Los siete idiomas pasan de unas 2400 a entre 4500 y 4700 palabras, cada palabra nueva con 2 frases de ejemplo: política, derecho, medicina, economía, ciencia y expresiones hechas. Las unidades nuevas van al final (③ a ⑥), así que tu progreso no cambia', '单词又翻了一倍！七种语言都从约2400个增加到约4500～4700个，每个新单词配2个例句，涵盖政治、法律、医学、经济、科学和惯用表达。新单元接在课程最后（③～⑥），学习记录保持不变'],
@@ -409,7 +410,8 @@ const UI_TEXT = {
     '동기화하는 중…': 'Syncing…',
     '동기화하지 못했어요: {e}': 'Could not sync: {e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} was disconnected. Please connect again.',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'Cloud sync needs the new app file (v{v}). Get it with “Check for updates” above.',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': 'To use cloud sync, install the new app file (v{v} or later) once.',
+    '설치 파일 받기': 'Download install file',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'Cloud sync works in the Android app. On the web, use Export and Import below.',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Disconnect? Your progress saved in the cloud is not deleted.',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Your progress syncs with {P}. You can also keep a copy as a file.',
@@ -770,7 +772,8 @@ const UI_TEXT = {
     '동기화하는 중…': '同期しています…',
     '동기화하지 못했어요: {e}': '同期できませんでした: {e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} の接続が切れました。もう一度接続してください。',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'クラウド同期には新しいアプリファイル(v{v})が必要です。上の「アップデートを確認」から入手してください。',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': 'クラウド同期を使うには、新しいインストールファイル（v{v}以降）を一度インストールしてください。',
+    '설치 파일 받기': 'インストールファイルをダウンロード',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'クラウド同期は Android アプリで使えます。Web では下のエクスポート・インポートを使ってください。',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '接続を解除しますか？クラウドに保存された記録は消しません。',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': '学習記録は {P} と同期されます。ファイルとして別に保存することもできます。',
@@ -1131,7 +1134,8 @@ const UI_TEXT = {
     '동기화하는 중…': 'Synchronisation…',
     '동기화하지 못했어요: {e}': 'Synchronisation impossible : {e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} a été déconnecté. Reconnectez-le.',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'La synchro cloud nécessite le nouveau fichier de l’appli (v{v}). Récupérez-le avec « Rechercher des mises à jour » ci-dessus.',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': 'Pour utiliser la synchro cloud, installez une fois le nouveau fichier de l’appli (v{v} ou plus).',
+    '설치 파일 받기': 'Télécharger le fichier d’installation',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'La synchro cloud fonctionne dans l’appli Android. Sur le web, utilisez Exporter et Importer ci-dessous.',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Déconnecter ? Vos progrès enregistrés dans le cloud ne sont pas supprimés.',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Vos progrès sont synchronisés avec {P}. Vous pouvez aussi en garder une copie en fichier.',
@@ -1492,7 +1496,8 @@ const UI_TEXT = {
     '동기화하는 중…': 'Synchronisiere…',
     '동기화하지 못했어요: {e}': 'Synchronisierung fehlgeschlagen: {e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} wurde getrennt. Bitte erneut verbinden.',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'Der Cloud-Sync braucht die neue App-Datei (v{v}). Hol sie dir oben mit „Nach Updates suchen“.',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': 'Für den Cloud-Sync installiere einmal die neue App-Datei (ab v{v}).',
+    '설치 파일 받기': 'Installationsdatei laden',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'Der Cloud-Sync funktioniert in der Android-App. Im Web nutze unten Exportieren und Importieren.',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': 'Trennen? Dein in der Cloud gespeicherter Lernstand wird nicht gelöscht.',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Dein Lernstand wird mit {P} synchronisiert. Du kannst ihn zusätzlich als Datei sichern.',
@@ -1853,7 +1858,8 @@ const UI_TEXT = {
     '동기화하는 중…': 'Sincronizando…',
     '동기화하지 못했어요: {e}': 'No se pudo sincronizar: {e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} se desconectó. Vuelve a conectarlo.',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': 'La sincronización en la nube necesita el nuevo archivo de la app (v{v}). Consíguelo arriba con «Buscar actualizaciones».',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': 'Para usar la sincronización en la nube, instala una vez el nuevo archivo de la app (v{v} o posterior).',
+    '설치 파일 받기': 'Descargar el archivo de instalación',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': 'La sincronización en la nube funciona en la app de Android. En la web, usa Exportar e Importar abajo.',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '¿Desconectar? Tu progreso guardado en la nube no se borra.',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': 'Tu progreso se sincroniza con {P}. También puedes guardar una copia como archivo.',
@@ -2211,7 +2217,8 @@ const UI_TEXT = {
     '동기화하는 중…': '正在同步…',
     '동기화하지 못했어요: {e}': '同步失败：{e}',
     '{P} 연결이 풀렸어요. 다시 연결해 주세요.': '{P} 的连接已断开。请重新连接。',
-    '클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.': '云同步需要新的安装文件（v{v}）。请用上面的“检查更新”下载。',
+    '클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.': '要使用云同步，请安装一次新的安装文件（v{v} 或更高版本）。',
+    '설치 파일 받기': '下载安装文件',
     '클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.': '云同步可在安卓应用中使用。网页版请使用下面的导出和导入。',
     '연결을 끊을까요? 클라우드에 저장된 기록은 지우지 않아요.': '要断开连接吗？云端保存的记录不会删除。',
     '학습 기록은 {P}와 동기화돼요. 파일로도 따로 보관할 수 있어요.': '学习记录会与 {P} 同步。也可以另存为文件。',
@@ -3566,13 +3573,13 @@ async function checkAppUpdate(force = false) {
     // 1) 바뀐 파일만 받아 바로 업데이트 (APK를 다시 설치할 필요 없음)
     if (NATIVE && window.Native.canLiveUpdate) {
       try {
-        const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t));
+        const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t), APP_VERSION);
         if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
         else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
         if (r.status === 'ready' || r.status === 'none') { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
-      } catch (e) { /* 실패하면 아래 APK 확인으로 */ }
+      } catch (e) { updateInfo = null; return null; }  // 잠깐 못 받은 것뿐이라 GitHub의 설치 파일로 보내지 않고 다음에 다시 시도해요
     }
-    // 2) 새 APK가 꼭 필요한 경우(새 네이티브 기능) 또는 바로 업데이트를 못 하는 옛 앱
+    // 2) 설치된 APK가 nativeMin 보다 낮거나 바로 업데이트를 못 하는 옛 앱만 설치 파일로 안내합니다
     updateInfo = await latestRelease();
     localStorage.setItem('daily-lang:update-checked', String(Date.now()));
     return updateInfo;
@@ -3600,6 +3607,16 @@ function showApkButton() {
   box.innerHTML = u ? `<button class="btn-block" id="getapk">⬇️ ${tr('v{v} 설치 파일 받기', { v: esc(u.version) })}</button>
     <p class="small muted">${tr('받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.')}</p>` : '';
   if (u) on('#getapk', 'click', () => openExternal(u.url));
+}
+// 옛 설치 파일에는 없는 기기 기능(알림·클라우드 동기화)을 쓰고 싶을 때만 받는 버튼. 앱 업데이트에는 필요 없어요
+const apkButton = () => `<button class="btn-ghost" data-apk>⬇️ ${tr('설치 파일 받기')}</button>`;
+function bindApkButtons() {
+  on('[data-apk]', 'click', async e => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    try { openExternal((await latestRelease()).url); } catch (er) { btn.textContent = tr('확인하지 못했어요. 인터넷 연결을 확인해 주세요.'); }
+    btn.disabled = false;
+  });
 }
 async function applyLiveUpdate(btn) {
   if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
@@ -4981,7 +4998,7 @@ function notifySection(st) {
   const seg = (attr, items, cur) => `<div class="seg">${items.map(([v, label]) => `<button data-${attr}="${v}" class="${String(v) === String(cur) ? 'on' : ''}">${label}</button>`).join('')}</div>`;
   const head = `<h2>🔔 ${tr('알림')}</h2>`;
   if (!NATIVE) return `<section class="card stack">${head}<p class="small muted">${tr('알림은 안드로이드 앱에서 받을 수 있어요.')}</p></section>`;
-  if (!window.Native.hasNotify) return `<section class="card stack">${head}<p class="small muted">${tr('알림을 받으려면 새 설치 파일(APK)을 한 번 설치해 주세요.')}</p></section>`;
+  if (!window.Native.hasNotify) return `<section class="card stack">${head}<p class="small muted">${tr('알림을 받으려면 새 설치 파일(APK)을 한 번 설치해 주세요.')}</p>${apkButton()}</section>`;
   const hours = st.pushHours || [];
   return `<section class="card stack">${head}
     <div class="row spread"><span>${tr('공부 안 한 날 계속 알리기')}</span>${seg('remind', [[1, tr('켜기')], [0, tr('끄기')]], st.remind ? 1 : 0)}</div>
@@ -5250,7 +5267,7 @@ function cloudSection() {
   const btn = (p, icon, cls = '') => `<button class="btn-ghost ${cls}" data-cloud="${p}" ${CLOUDS[p].ready() ? '' : 'disabled'}>${icon} ${tr(p === 'gdrive' ? '구글 드라이브 연결' : 'OneDrive 연결')}</button>`;
   let body;
   if (!NATIVE) body = `<p class="small muted">${tr('클라우드 동기화는 안드로이드 앱에서 쓸 수 있어요. 웹에서는 아래 내보내기·가져오기를 써 주세요.')}</p>`;
-  else if (!window.Native.hasDrive) body = `<p class="small muted">${tr('클라우드 동기화는 새 설치 파일(v{v})이 필요해요. 위의 업데이트 확인으로 받아 주세요.', { v: CLOUD_NATIVE_MIN })}</p>`;
+  else if (!window.Native.hasDrive) body = `<p class="small muted">${tr('클라우드 동기화를 쓰려면 새 설치 파일(v{v} 이상)을 한 번 설치해 주세요.', { v: CLOUD_NATIVE_MIN })}</p>${apkButton()}`;
   else if (!c.on) body = `${btn('gdrive', '🟢')}${btn('onedrive', '🔷')}${CLOUDS.onedrive.ready() ? '' : `<p class="small muted">${tr('OneDrive 연결은 준비 중이에요(앱 등록이 필요해요).')}</p>`}<p class="small muted" id="cloud-msg"></p>`;
   else {
     const P = tr(cl.name);
@@ -5342,6 +5359,7 @@ function settings() {
   on('#testvoice', 'click', () => speak(lang.hello, 0.85, true));
   on('[data-ext]', 'click', e => { e.preventDefault(); openExternal(e.currentTarget.href); });
   showApkButton();
+  bindApkButtons();
   on('#checkupdate', 'click', async () => {
     const msg = document.getElementById('updmsg');
     msg.textContent = tr('확인하는 중…');
