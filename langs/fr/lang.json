@@ -1,0 +1,73 @@
+{
+  "id": "fr",
+  "names": {
+    "ko": "coréen",
+    "zh": "chinois",
+    "ja": "japonais",
+    "en": "anglais",
+    "de": "allemand",
+    "es": "espagnol"
+  },
+  "course": {
+    "order": 4,
+    "nativeName": "Français",
+    "flag": "🇫🇷",
+    "speechLang": "fr-FR",
+    "script": "latin",
+    "hello": "Bonjour",
+    "levels": "A1~B2+",
+    "articles": [
+      "le",
+      "la",
+      "les",
+      "l'",
+      "un",
+      "une"
+    ],
+    "phrases": "../phrases.tsv",
+    "exam": "../exam/fr.txt",
+    "base": "ko",
+    "levelFiles": [
+      {
+        "level": "A1",
+        "file": "a1.tsv"
+      },
+      {
+        "level": "A2",
+        "file": "a2.tsv"
+      },
+      {
+        "level": "B1",
+        "file": "b1.tsv"
+      },
+      {
+        "level": "B2",
+        "file": "b2.tsv"
+      },
+      {
+        "level": "B2+ ①",
+        "file": "plus1.tsv"
+      },
+      {
+        "level": "B2+ ②",
+        "file": "plus2.tsv"
+      },
+      {
+        "level": "B2+ ③",
+        "file": "plus3.tsv"
+      },
+      {
+        "level": "B2+ ④",
+        "file": "plus4.tsv"
+      },
+      {
+        "level": "B2+ ⑤",
+        "file": "plus5.tsv"
+      },
+      {
+        "level": "B2+ ⑥",
+        "file": "plus6.tsv"
+      }
+    ]
+  }
+}

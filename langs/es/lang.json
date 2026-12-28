@@ -1,0 +1,73 @@
+{
+  "id": "es",
+  "names": {
+    "ko": "coreano",
+    "zh": "chino",
+    "ja": "japonés",
+    "en": "inglés",
+    "fr": "francés",
+    "de": "alemán"
+  },
+  "course": {
+    "order": 6,
+    "nativeName": "Español",
+    "flag": "🇪🇸",
+    "speechLang": "es-ES",
+    "script": "latin",
+    "hello": "Hola",
+    "levels": "A1~B2+",
+    "articles": [
+      "el",
+      "la",
+      "los",
+      "las",
+      "un",
+      "una"
+    ],
+    "phrases": "../phrases.tsv",
+    "exam": "../exam/es.txt",
+    "base": "ko",
+    "levelFiles": [
+      {
+        "level": "A1",
+        "file": "a1.tsv"
+      },
+      {
+        "level": "A2",
+        "file": "a2.tsv"
+      },
+      {
+        "level": "B1",
+        "file": "b1.tsv"
+      },
+      {
+        "level": "B2",
+        "file": "b2.tsv"
+      },
+      {
+        "level": "B2+ ①",
+        "file": "plus1.tsv"
+      },
+      {
+        "level": "B2+ ②",
+        "file": "plus2.tsv"
+      },
+      {
+        "level": "B2+ ③",
+        "file": "plus3.tsv"
+      },
+      {
+        "level": "B2+ ④",
+        "file": "plus4.tsv"
+      },
+      {
+        "level": "B2+ ⑤",
+        "file": "plus5.tsv"
+      },
+      {
+        "level": "B2+ ⑥",
+        "file": "plus6.tsv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "zh",
+  "names": {
+    "ko": "韩语",
+    "ja": "日语",
+    "en": "英语",
+    "fr": "法语",
+    "de": "德语",
+    "es": "西班牙语"
+  },
+  "course": {
+    "order": 1,
+    "nativeName": "中文",
+    "flag": "🇨🇳",
+    "speechLang": "zh-CN",
+    "script": "hanzi",
+    "tones": true,
+    "writing": true,
+    "hello": "你好",
+    "levels": "HSK 1~4+",
+    "extraWords": "extra.txt",
+    "strokes": "strokes.json",
+    "phrases": "../phrases.tsv",
+    "exam": "../exam/zh.txt",
+    "base": "ko",
+    "levelFiles": [
+      {
+        "level": "HSK 1",
+        "file": "hsk1.tsv"
+      },
+      {
+        "level": "HSK 2",
+        "file": "hsk2.tsv"
+      },
+      {
+        "level": "HSK 3",
+        "file": "hsk3.tsv"
+      },
+      {
+        "level": "HSK 4",
+        "file": "hsk4.tsv"
+      },
+      {
+        "level": "HSK 4+ ①",
+        "file": "plus1.tsv"
+      },
+      {
+        "level": "HSK 4+ ②",
+        "file": "plus2.tsv"
+      },
+      {
+        "level": "HSK 4+ ③",
+        "file": "plus3.tsv"
+      },
+      {
+        "level": "HSK 4+ ④",
+        "file": "plus4.tsv"
+      },
+      {
+        "level": "HSK 4+ ⑤",
+        "file": "plus5.tsv"
+      },
+      {
+        "level": "HSK 4+ ⑥",
+        "file": "plus6.tsv"
+      }
+    ]
+  }
+}
