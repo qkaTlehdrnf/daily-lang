@@ -1,0 +1,1421 @@
+{
+ "schema": 2,
+ "langs": {
+  "de": {
+   "names": {
+    "ko": "Koreanisch",
+    "zh": "Chinesisch",
+    "ja": "Japanisch",
+    "en": "Englisch",
+    "fr": "Französisch",
+    "es": "Spanisch"
+   },
+   "course": {
+    "order": 5,
+    "nativeName": "Deutsch",
+    "flag": "🇩🇪",
+    "speechLang": "de-DE",
+    "script": "latin",
+    "hello": "Hallo",
+    "levels": "A1~B2+",
+    "articles": [
+     "der",
+     "die",
+     "das",
+     "ein",
+     "eine"
+    ],
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/de.txt",
+    "courses": [
+     {
+      "level": "A1",
+      "file": "a1.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "de-a1.tsv"
+      ]
+     },
+     {
+      "level": "A2",
+      "file": "a2.tsv",
+      "words": 327,
+      "units": 33,
+      "pools": [
+       "de-a1.tsv",
+       "de-a2.tsv"
+      ]
+     },
+     {
+      "level": "B1",
+      "file": "b1.tsv",
+      "words": 347,
+      "units": 35,
+      "pools": [
+       "de-a1.tsv",
+       "de-a2.tsv",
+       "de-b1.tsv"
+      ]
+     },
+     {
+      "level": "B2",
+      "file": "b2.tsv",
+      "words": 360,
+      "units": 37,
+      "pools": [
+       "de-b1.tsv",
+       "de-b2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ①",
+      "file": "plus1.tsv",
+      "words": 620,
+      "units": 66,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ②",
+      "file": "plus2.tsv",
+      "words": 562,
+      "units": 60,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ③",
+      "file": "plus3.tsv",
+      "words": 551,
+      "units": 61,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ④",
+      "file": "plus4.tsv",
+      "words": 490,
+      "units": 59,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv",
+      "words": 540,
+      "units": 61,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv",
+      "words": 579,
+      "units": 65,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/a1.tsv": ["78f815fb9869572a14e1a404a7d698fdfab352ca", 6139],
+    "course/a2.tsv": ["117da4723616c92bb68b9a1bfcc729b4559e71cd", 13365],
+    "course/b1.tsv": ["a87627da3a9a0150f5817a923676ff50efae4a8b", 15168],
+    "course/b2.tsv": ["7174ee10c12f64a77e27f5db1604acdd39eb912a", 16371],
+    "course/plus1.tsv": ["5c25ca99aa7ca388287965f2d8a09ab6648c002a", 28263],
+    "course/plus2.tsv": ["a51f61bec1adc60b5f9b5b179fd837e23c93c8dd", 27134],
+    "course/plus3.tsv": ["ea52ebc8ae8710a17053681ee13dc51698c0c8fa", 27355],
+    "course/plus4.tsv": ["1951079da05e0bfdf25ad5ffdf203236cf2e7d80", 24468],
+    "course/plus5.tsv": ["106fe339610f17c7a5387286247fcdbf888377e2", 27088],
+    "course/plus6.tsv": ["d8c24e1ffbe8427dd81ebef72c7dd52ebb3d96ee", 30234],
+    "meaning/common-1.tsv": ["3dca84a1b19aa7d7bbbbd19242ed7c0549f8533e", 14186],
+    "meaning/common-2.tsv": ["b0fb2d3deb1c507026b21c7b2e7f853354ebc686", 14354],
+    "meaning/common-3.tsv": ["497a4464b6225345397599a461a2d2f1d8329edd", 13316],
+    "meaning/common-4.tsv": ["987fa6e2234bb2350e7b09cbd4c0697e39dd2928", 12407],
+    "meaning/common-5.tsv": ["397457fc00f9e926dd170d4a3237d704036602ff", 13142],
+    "meaning/common-6.tsv": ["97b23bf8f76797a956cab3426b23e4bd038bbdac", 14364],
+    "meaning/en-a1.tsv": ["03623f831833205660364f78f172dcb8c12c6821", 2565],
+    "meaning/en-a2.tsv": ["92d42600861356d1c277bc4caa2933efb204ff49", 6530],
+    "meaning/en-b1.tsv": ["78401ba88e6308637441c51285dee8c6a33dcb61", 7138],
+    "meaning/en-b2.tsv": ["7ecedee58c528232c7331c3cac601899c0757c3e", 8015],
+    "meaning/es-a1.tsv": ["53f9150500716919169dbbe6d5f4d9994bcbc25f", 2524],
+    "meaning/es-a2.tsv": ["0da216cb655a0ecf694d35cb7ee788945878d994", 6068],
+    "meaning/es-b1.tsv": ["f5472b7f0c0c7b13bc876a8d82293296bb72a592", 6967],
+    "meaning/es-b2.tsv": ["d765eed91e651549abd8261ce4c1bc0fe66e7269", 7360],
+    "meaning/fr-a1.tsv": ["e049aa79c2ad9a7b85a687d5c7783fa8d4dd9fd6", 2507],
+    "meaning/fr-a2.tsv": ["678da8ad0bca6d793778c22915a45c16ad984c46", 5813],
+    "meaning/fr-b1.tsv": ["b3e047792c010e5859cb935d842bd6f5275c18fb", 6737],
+    "meaning/fr-b2.tsv": ["0eb2ee22e80253c2af3b64aebb70359a1ce33968", 7400],
+    "meaning/ja-n3.tsv": ["dacd8bab12a264ca29b1feb06a7b1ea072a34cf7", 11087],
+    "meaning/ja-n4.tsv": ["10fc50e62dfd351c516682cc7d3604abe790a90e", 9991],
+    "meaning/ja-n5.tsv": ["c890522e379abbe32b4e29328add91d986d5d63d", 2644],
+    "meaning/ko-a1.tsv": ["ffd275f8040ed9a627ce71e7ccbdbf8d40152a9a", 4964],
+    "meaning/ko-a2.tsv": ["10efa28faeb0a24e9d8e2491471a356090463b15", 6870],
+    "meaning/ko-b1.tsv": ["6f080dc944cc11bd829e5631eef3d9d6948b3836", 6501],
+    "meaning/ko-b2.tsv": ["d5e162b7ac2d8343d19f1305a1abc334102bf4e2", 7983],
+    "meaning/zh-hsk1.tsv": ["0cab9df24cf10f2b98f311e7f1a3e7d1a609de4c", 2745],
+    "meaning/zh-hsk2.tsv": ["30f63625095a3b7605c18c8d9f80d8c9426095a2", 2958],
+    "meaning/zh-hsk3.tsv": ["49ae6130fea9ce8ff1d3f991f44d747995e4eea2", 6357],
+    "meaning/zh-hsk4.tsv": ["d54016dd0bef4dcaa35442b40fc23395c7498d5b", 13955],
+    "sentence/common-1.tsv": ["d7a2ff411de7d99a47d4b5034ee2a798949d3563", 46711],
+    "sentence/common-2.tsv": ["9d9e5492ee4679de42b61322d60a9911dd3d6632", 46557],
+    "sentence/common-3.tsv": ["0d7654aee5d232f8f6b85e4efc1f3c86caf2ec43", 45583],
+    "sentence/common-4.tsv": ["4abdb470e6a232af0807f476d92535a319666370", 42593],
+    "sentence/common-5.tsv": ["08654d9f62c0a2a336c0e5bc8c2b4a8e9fbc4594", 44164],
+    "sentence/common-6.tsv": ["785fb112eb79b504b701c10086f46edabe8bba7d", 46750],
+    "sentence/de-a1.tsv": ["3dfa3997eb03c1235fe350bfefde3905b8e903c5", 8542],
+    "sentence/de-a2.tsv": ["3c6f2cdbb605bc987c68ab9c83faf394acbf7d3a", 20183],
+    "sentence/de-b1.tsv": ["aa37e94720260dfeb5b4d4587000d7e89a397f2c", 22379],
+    "sentence/de-b2.tsv": ["e102fd0d9f7caeb96ff6a80a341fb579a1529288", 24964],
+    "sentence/en-a1.tsv": ["3132a1a9d404379e73a507b7f8e9dadd61a7d89c", 8981],
+    "sentence/en-a2.tsv": ["3090a074f1c541797322cc46257fc0e9a408b90d", 22116],
+    "sentence/en-b1.tsv": ["43080aba594e0b57f31bbc1d7f31e1ba0978fe04", 23829],
+    "sentence/en-b2.tsv": ["31ca6f99ea3adf43d6ec00680c2ca9d237195e1f", 25159],
+    "sentence/es-a1.tsv": ["13cff6301cb0a3ee3c1decf1440019fe74c40ab7", 8754],
+    "sentence/es-a2.tsv": ["b9d2193d1466254a1fdd1df3aaf34599581472fc", 21242],
+    "sentence/es-b1.tsv": ["efa58d3372d4135f867f73d6cd11c9943ddb0b4a", 23913],
+    "sentence/es-b2.tsv": ["e2c27d225c1e694b03a9eed37e084382e7c1cf60", 24493],
+    "sentence/fr-a1.tsv": ["9932669e1573e32451d64e76581e2dee5991bbb9", 8887],
+    "sentence/fr-a2.tsv": ["f2ed1bbe1414329e50a8607ee6352e7cf9182706", 20683],
+    "sentence/fr-b1.tsv": ["01c5e0e312d88bd13dfe75f47763770723638f90", 22563],
+    "sentence/fr-b2.tsv": ["7074f9cb7931b494b86c71d1d3f0382d19874e0c", 23538],
+    "sentence/ja-n3.tsv": ["2ee081b3fe5796b546f58c22d89a306aec526f60", 35579],
+    "sentence/ja-n4.tsv": ["d8802cb668a583e4f521b5dc72fe657d7f42e25d", 33765],
+    "sentence/ja-n5.tsv": ["fcb40d3c21d366e0b87f7675a5997f36663f33a9", 9295],
+    "sentence/ko-a1.tsv": ["07fb9cd9723000f1b3e310d6cea05fbc10fdd3a6", 17827],
+    "sentence/ko-a2.tsv": ["e5ceebe37e85f034561137b7e652a79241a68353", 27145],
+    "sentence/ko-b1.tsv": ["7aadfd548b7d0c890e4d8ea9ad844b96c713a6e1", 25234],
+    "sentence/ko-b2.tsv": ["b68c86390378bed1d27f1c967c17691db8e2f7fa", 27078],
+    "sentence/zh-hsk1.tsv": ["9443e6f9bcccbed75494fc0ae6904d8c22600cdd", 12383],
+    "sentence/zh-hsk2.tsv": ["948314ad7635a2f6e33903606743ebfe720fc8fc", 13421],
+    "sentence/zh-hsk3.tsv": ["a80dcc7ef9346878a4080f7c3a55f01531f17718", 29797],
+    "sentence/zh-hsk4.tsv": ["38bdafd11b17a7ed6167eede0477432b88bb3fcd", 72033]
+   }
+  },
+  "en": {
+   "names": {
+    "ko": "Korean",
+    "zh": "Chinese",
+    "ja": "Japanese",
+    "fr": "French",
+    "de": "German",
+    "es": "Spanish"
+   },
+   "course": {
+    "order": 2,
+    "nativeName": "English",
+    "flag": "🇺🇸",
+    "speechLang": "en-US",
+    "script": "latin",
+    "hello": "Hello",
+    "levels": "A1~B2+",
+    "articles": [
+     "the",
+     "a",
+     "an"
+    ],
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/en.txt",
+    "courses": [
+     {
+      "level": "A1",
+      "file": "a1.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "en-a1.tsv"
+      ]
+     },
+     {
+      "level": "A2",
+      "file": "a2.tsv",
+      "words": 342,
+      "units": 34,
+      "pools": [
+       "en-a1.tsv",
+       "en-a2.tsv"
+      ]
+     },
+     {
+      "level": "B1",
+      "file": "b1.tsv",
+      "words": 350,
+      "units": 35,
+      "pools": [
+       "en-a2.tsv",
+       "en-b1.tsv"
+      ]
+     },
+     {
+      "level": "B2",
+      "file": "b2.tsv",
+      "words": 348,
+      "units": 38,
+      "pools": [
+       "en-b1.tsv",
+       "en-b2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ①",
+      "file": "plus1.tsv",
+      "words": 631,
+      "units": 68,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ②",
+      "file": "plus2.tsv",
+      "words": 595,
+      "units": 65,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ③",
+      "file": "plus3.tsv",
+      "words": 579,
+      "units": 61,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ④",
+      "file": "plus4.tsv",
+      "words": 538,
+      "units": 65,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv",
+      "words": 565,
+      "units": 63,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv",
+      "words": 613,
+      "units": 67,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/a1.tsv": ["5d8c32e411d923521a7d7ac2ae75fd64f6839146", 5128],
+    "course/a2.tsv": ["e93191ab45ab6fcb717bc287bb7e8b8e2c118697", 11831],
+    "course/b1.tsv": ["d0527c248a193b5fd77a6acd0daadae0245f3370", 12645],
+    "course/b2.tsv": ["e50152f5d6caa507853d551e24e28715b2a81d8f", 13584],
+    "course/plus1.tsv": ["501b9e8ad61b886cf27e807e58ec2edfeef84b60", 24554],
+    "course/plus2.tsv": ["39eaa213c1425c7483160083eb373a215ec46e7c", 25159],
+    "course/plus3.tsv": ["6ff77be345098c7c95fd6c6217855f7bba8a2d9b", 25634],
+    "course/plus4.tsv": ["67595cc324f831d5a5f79f8b368c3eda654c705c", 23602],
+    "course/plus5.tsv": ["efefd4c70d052dd59a5e1f4a9bc590bcce7c0ead", 24910],
+    "course/plus6.tsv": ["5b4b76aad95ca041f9fa229e9ebad7977c7a31f8", 27529],
+    "meaning/common-1.tsv": ["f89b5af98febd07f5745934c35d1f64f9ad35436", 11320],
+    "meaning/common-2.tsv": ["8cc579b7c999a0506f29876690c0b65cd40ca067", 12141],
+    "meaning/common-3.tsv": ["a48bceb62e6192b4edae814591283d65888fce4f", 10773],
+    "meaning/common-4.tsv": ["265d03c7f75bd4039c73f125e1ec9ea69c5cf5c4", 10619],
+    "meaning/common-5.tsv": ["b110b33af788d2e85a18d0be6661f49318ef62aa", 11118],
+    "meaning/common-6.tsv": ["56998ef87988ad61bbbcd28ecaf67f54bb870587", 11874],
+    "meaning/de-a1.tsv": ["75fcef1880cf7f59f92f949fd90b4abbbb669de4", 2183],
+    "meaning/de-a2.tsv": ["684e96ef091bbf3ea72cae358ec9549e76ce44f9", 4849],
+    "meaning/de-b1.tsv": ["ea721e773fd26895db25a5f5723aa9cc2709b047", 5720],
+    "meaning/de-b2.tsv": ["cc9f367676cbe7610bcd37eb8b11d7da11556e6b", 6334],
+    "meaning/es-a1.tsv": ["5980c07a7671687b709f2ae76f4e1265ed5dc74d", 2216],
+    "meaning/es-a2.tsv": ["7b14bbe2c590e6a209dc1777b50b27b5d72e0068", 5279],
+    "meaning/es-b1.tsv": ["b8cdfdc966f2f304b6250b71801521988cbfc528", 6094],
+    "meaning/es-b2.tsv": ["82be504533bdd8d7173df9b2c2c9361265a2d411", 6347],
+    "meaning/fr-a1.tsv": ["4cf2cfb9ee09de9564357e88fbc40a59e7a06b60", 2190],
+    "meaning/fr-a2.tsv": ["0aede29db61dd81c117835a1716fb8b27bdc2f49", 4862],
+    "meaning/fr-b1.tsv": ["f67da83de21a70888ef574e52f78039fa3215067", 5625],
+    "meaning/fr-b2.tsv": ["a24dabe98e3db55e2556978c2ce3462195a666d7", 6193],
+    "meaning/ja-n3.tsv": ["28b0995050d4ad65456382fa0d73358faf9000f8", 9218],
+    "meaning/ja-n4.tsv": ["2d9539487a31816c3deab51f92c7ba15a0159105", 9393],
+    "meaning/ja-n5.tsv": ["c32947af3d540158589da7bc680be1205dd2d8c5", 2396],
+    "meaning/ko-a1.tsv": ["838c59d5d1cbae68451c0cfbfaf0080e5a43bd04", 4246],
+    "meaning/ko-a2.tsv": ["5b7c56d2f7663936a121da23041a305ad1bf238c", 5744],
+    "meaning/ko-b1.tsv": ["6c1eb56ab8ffc6209800bbc1e104c2c48b258ec5", 5238],
+    "meaning/ko-b2.tsv": ["c74f8277c381ab4eba874446bd571f4fc0e59f89", 6395],
+    "meaning/zh-hsk1.tsv": ["a3297d1b05d2849f791978dc467a46ae2562a164", 2718],
+    "meaning/zh-hsk2.tsv": ["3040c9db574454eeef6f94926f1c95431924de9a", 2854],
+    "meaning/zh-hsk3.tsv": ["8a2f64b4784b7977b7b424105a5a196a8bb553f6", 6060],
+    "meaning/zh-hsk4.tsv": ["de982ff9544a0a869982099dc3e003784e2f254e", 13071],
+    "sentence/common-1.tsv": ["b65936200ead2a12d1aad6b2761f02ae68ac985e", 41390],
+    "sentence/common-2.tsv": ["8074fecb9473f77f5dfb13b52625eaafe75117ba", 41834],
+    "sentence/common-3.tsv": ["1ec37aee2b77c4478a2c0e6f7a96247324bbe5cf", 41265],
+    "sentence/common-4.tsv": ["aaa14c6195f45653783333615e53aa8762424fbc", 37439],
+    "sentence/common-5.tsv": ["6a9f96f320b9cc7de019bfed2005b0b83604515c", 38998],
+    "sentence/common-6.tsv": ["f67daa4180032e6bf2aa8436dd40883a6e7b4316", 41482],
+    "sentence/de-a1.tsv": ["af819726651d933532e1ad39dd9744dc387d3c0c", 7908],
+    "sentence/de-a2.tsv": ["3f1619f3c24e0f7ecde51b34b89ef888e330211f", 18428],
+    "sentence/de-b1.tsv": ["effd9f6cee7fc7f069e4b540cc1b30db606ff1b9", 20227],
+    "sentence/de-b2.tsv": ["3ddd7ff123549a11d0de6e22bdebadf324f335d2", 22496],
+    "sentence/en-a1.tsv": ["d0a7a1c24816c23d7a970b694aa39b716a440604", 8007],
+    "sentence/en-a2.tsv": ["6bd0b43efaa047ee57fc9efe7739bfa75a73ea66", 19272],
+    "sentence/en-b1.tsv": ["339ee483e96a9861d7fa1e63f1eed14b4f54012d", 20457],
+    "sentence/en-b2.tsv": ["59cf8dbb90d9d06d1f79adb4ae5291904165e42a", 21138],
+    "sentence/es-a1.tsv": ["9e6e705c3520a9e9102460295e87f03a7aa27113", 7930],
+    "sentence/es-a2.tsv": ["68a8361d82bf760f77b62f012b1d263a350f053b", 19036],
+    "sentence/es-b1.tsv": ["38c062384a1c184f773ba485e85bc089c4f74207", 21504],
+    "sentence/es-b2.tsv": ["5ecf01a0f5353dc42b1e33c39187f4c2dbc949ce", 21785],
+    "sentence/fr-a1.tsv": ["fe066f37d21a077b5a708dbf004bde178c9f4bc3", 7992],
+    "sentence/fr-a2.tsv": ["8f6e84beca92e1127fbc3ec15a9e6ab210ac8ca4", 18483],
+    "sentence/fr-b1.tsv": ["0148280875d0cda240d611710f185bf7a8d3d87e", 19954],
+    "sentence/fr-b2.tsv": ["280067b90768b9b808b36c167d5cb6e527e75f13", 20954],
+    "sentence/ja-n3.tsv": ["06549e465e88c711457d5eedc76c17b20f5e5d99", 30408],
+    "sentence/ja-n4.tsv": ["a43d561a270a0d2535f13c34d819095526017bba", 28975],
+    "sentence/ja-n5.tsv": ["3c3dc75e5a652ba983d454ce2e8cf208bc4447af", 8423],
+    "sentence/ko-a1.tsv": ["0b6cd2c5d5223ab6e8a417eff437473304668e83", 15701],
+    "sentence/ko-a2.tsv": ["762e40047ababb9b81fa2395fafa3562d7f3a6bb", 23860],
+    "sentence/ko-b1.tsv": ["d022eb4dc856c9c067610c50e9ebb153b024827d", 22271],
+    "sentence/ko-b2.tsv": ["743517cf650fc23b73faf491019ee4afefdf4d78", 23673],
+    "sentence/zh-hsk1.tsv": ["ca30228c02214aa9ca8783c7a8ba7d56c496b51b", 11383],
+    "sentence/zh-hsk2.tsv": ["1ebb7cf6a7e2c687b8531e696a8db71d7d6dd5f5", 12080],
+    "sentence/zh-hsk3.tsv": ["d9b0b695d24ba9f07f4cd3dd637e53f4cc72cd27", 26812],
+    "sentence/zh-hsk4.tsv": ["1337262d1523952ac804bcb175c40e5c707c5e08", 63690]
+   }
+  },
+  "es": {
+   "names": {
+    "ko": "coreano",
+    "zh": "chino",
+    "ja": "japonés",
+    "en": "inglés",
+    "fr": "francés",
+    "de": "alemán"
+   },
+   "course": {
+    "order": 6,
+    "nativeName": "Español",
+    "flag": "🇪🇸",
+    "speechLang": "es-ES",
+    "script": "latin",
+    "hello": "Hola",
+    "levels": "A1~B2+",
+    "articles": [
+     "el",
+     "la",
+     "los",
+     "las",
+     "un",
+     "una"
+    ],
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/es.txt",
+    "courses": [
+     {
+      "level": "A1",
+      "file": "a1.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "es-a1.tsv"
+      ]
+     },
+     {
+      "level": "A2",
+      "file": "a2.tsv",
+      "words": 341,
+      "units": 34,
+      "pools": [
+       "es-a1.tsv",
+       "es-a2.tsv"
+      ]
+     },
+     {
+      "level": "B1",
+      "file": "b1.tsv",
+      "words": 348,
+      "units": 35,
+      "pools": [
+       "es-a1.tsv",
+       "es-a2.tsv",
+       "es-b1.tsv"
+      ]
+     },
+     {
+      "level": "B2",
+      "file": "b2.tsv",
+      "words": 346,
+      "units": 35,
+      "pools": [
+       "es-a2.tsv",
+       "es-b1.tsv",
+       "es-b2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ①",
+      "file": "plus1.tsv",
+      "words": 584,
+      "units": 61,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ②",
+      "file": "plus2.tsv",
+      "words": 555,
+      "units": 60,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ③",
+      "file": "plus3.tsv",
+      "words": 544,
+      "units": 61,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ④",
+      "file": "plus4.tsv",
+      "words": 488,
+      "units": 58,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv",
+      "words": 543,
+      "units": 61,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv",
+      "words": 578,
+      "units": 66,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/a1.tsv": ["781dac7a129e72caf0f5045954b4fbf0ad79e7c0", 5839],
+    "course/a2.tsv": ["b2d3974402964e39c2049bfaeff99e9fe907875b", 13592],
+    "course/b1.tsv": ["aa6766aa68cad689cf69926795ddeea031805661", 14642],
+    "course/b2.tsv": ["fcf341db63b885f4388d6d52b12a5b2a7bd83b47", 15407],
+    "course/plus1.tsv": ["7b768cd69fe988212a47a91dcfa20f3a268831f1", 26382],
+    "course/plus2.tsv": ["0e412e4f92a3c4bac7ebc640e8000b9d883bdf38", 26535],
+    "course/plus3.tsv": ["196cbdf9c5e3e2d760cf2e9503ae9e29f44712b3", 27177],
+    "course/plus4.tsv": ["8786b721e807ce5c925f3e28909f50b7c0e1dc93", 23809],
+    "course/plus5.tsv": ["dced71785faabcb211e76250ccf935fd7a3ffe99", 27049],
+    "course/plus6.tsv": ["691dc2d3cd3dd313335ed24d080305e3725cd770", 30420],
+    "meaning/common-1.tsv": ["b657d2493208b614c5186215bc871f29a5f9b847", 13522],
+    "meaning/common-2.tsv": ["cc7e35598760e80bac268eebd4d3921a1850c83e", 14091],
+    "meaning/common-3.tsv": ["baea82c2bcf98abb30a076f7f9280c6b8457e12d", 13197],
+    "meaning/common-4.tsv": ["383e9a92bb8e4b25928064ec997e5b105c521331", 12277],
+    "meaning/common-5.tsv": ["6a1c2403b72cbcabed998d6d7db35bdaf16e3573", 13101],
+    "meaning/common-6.tsv": ["6a053be3b56c4c089845dfff1524fe82a9ecfc6c", 14452],
+    "meaning/de-a1.tsv": ["107b3d9d9b2af81b1623d0dc836e9fb86abfea78", 2505],
+    "meaning/de-a2.tsv": ["68a8c1b614d26bebc97b04994e8482a8195901b0", 5636],
+    "meaning/de-b1.tsv": ["d18c9e222b74ed89c4b8454af1554f0fba4d88a6", 6766],
+    "meaning/de-b2.tsv": ["538fc105e628bb9d4719f23429feeecd1b0d01d2", 7516],
+    "meaning/en-a1.tsv": ["510680cb2b8f9352048557fa27baa4bae52813f8", 2466],
+    "meaning/en-a2.tsv": ["9d8854da0c4edc2cd101ed81e55f2d75e9cf11bf", 6243],
+    "meaning/en-b1.tsv": ["479d5526d47be46e00b11d070b882ee12f0df3bd", 7196],
+    "meaning/en-b2.tsv": ["96cf368cd0e20913422d64a0da7c557d4e6353c7", 7783],
+    "meaning/fr-a1.tsv": ["8d160bb8bac69d45df07c71ed8e98c3daac13c96", 2441],
+    "meaning/fr-a2.tsv": ["a12b83c1d07dc0f7bca9cd8aaabf9606136773b7", 5589],
+    "meaning/fr-b1.tsv": ["0c657b9c19d1b2a5ef9b4dea5d222da9a0439302", 6701],
+    "meaning/fr-b2.tsv": ["3cff34b15266e5943b5a2fd647e8f73f98a0e8be", 7210],
+    "meaning/ja-n3.tsv": ["c88282d10cec1b531ece46370f73a9fbb5b27394", 11550],
+    "meaning/ja-n4.tsv": ["70d6c59222898c37f1a7bb35e10830a10b453a6a", 10112],
+    "meaning/ja-n5.tsv": ["ec73877d9153d87e21f0f6c82521cb26f21cd12c", 2615],
+    "meaning/ko-a1.tsv": ["c6d71a266c79cad733a1e9a009396eda02ef2dbc", 4709],
+    "meaning/ko-a2.tsv": ["40c75b447ef0f64acbd316f6c2f8d96501b66a70", 6706],
+    "meaning/ko-b1.tsv": ["1f33e21a41a00745021f5d03ff55a2294d39b9f0", 6427],
+    "meaning/ko-b2.tsv": ["5709fdb244e84521c34668ee4670d621a4d1d96d", 7854],
+    "meaning/zh-hsk1.tsv": ["475bc048dcdc02d5560e8f23e4b70cb1c27b6f4a", 2791],
+    "meaning/zh-hsk2.tsv": ["0ce194d066489336344294edd5256b30edf13c34", 2926],
+    "meaning/zh-hsk3.tsv": ["206d569aefa8c3e9eeae98d6593c59ad670d85bd", 6378],
+    "meaning/zh-hsk4.tsv": ["e6b1e1321ca0bc315fa8c9a85aebf403d5701fd8", 13888],
+    "sentence/common-1.tsv": ["7bf7dccbc9b76454b990f6a528a721edd9dfaaee", 43068],
+    "sentence/common-2.tsv": ["4bf9531be3822161a3814383dc21d57e238d57fd", 43713],
+    "sentence/common-3.tsv": ["49d642d417e1ff2217f432da7d993805de9c3467", 43168],
+    "sentence/common-4.tsv": ["7c387972beda7e6f8e0554fd092de800ab367b9e", 39758],
+    "sentence/common-5.tsv": ["90156170f5715eecf6c3d1b875bea643e53db781", 41312],
+    "sentence/common-6.tsv": ["be5378891b6d93340ad38dcdee9b1d3a4589263d", 44392],
+    "sentence/de-a1.tsv": ["b6b2cc3d918eac38d0a9875dab92d6d485153053", 8226],
+    "sentence/de-a2.tsv": ["32735daee215c90934bde2817e362e652af75560", 18853],
+    "sentence/de-b1.tsv": ["3ca2fc5dae890c0857b74f584e403b3e468726b6", 20661],
+    "sentence/de-b2.tsv": ["49d29a88cf3b830f7c877dcd76f8d3a007630602", 22965],
+    "sentence/en-a1.tsv": ["c9b21139a72f97b71ff2deea4598c984c1c03c43", 8463],
+    "sentence/en-a2.tsv": ["abd4b5724a7a330f33328f016da54dfb9029849e", 20656],
+    "sentence/en-b1.tsv": ["b7b94868e96ef434e4896aa4bac0558683f22fe9", 22075],
+    "sentence/en-b2.tsv": ["f78dfd2da01a6d4bdd597ab36522db84baa4ce39", 22850],
+    "sentence/es-a1.tsv": ["e35b445f1c89a68d11bf7df55b644cc59c487771", 8332],
+    "sentence/es-a2.tsv": ["528299ffda91a6d90d1d2daaa831c2a49e35d137", 19291],
+    "sentence/es-b1.tsv": ["6ab1601329f49c3b49e1d2ec7ffdf29102ca715d", 21405],
+    "sentence/es-b2.tsv": ["81690b3feff7248540ae5ca0b4c79d3202255747", 21851],
+    "sentence/fr-a1.tsv": ["b3f7aceb71e64513069465f7755cf777ac0d2b82", 8390],
+    "sentence/fr-a2.tsv": ["3261c8c87c337b6c48fbda399dd350a791898929", 19071],
+    "sentence/fr-b1.tsv": ["2c307eb6d98f590991b3c435ced20f9e43973f18", 20441],
+    "sentence/fr-b2.tsv": ["6d85497ce47d4559bc5f2b16b696828ca0f50775", 21456],
+    "sentence/ja-n3.tsv": ["f48d690f06b06b05bd5fdcee50afd5624e3bf7bb", 32040],
+    "sentence/ja-n4.tsv": ["1910ca66be30264156c823190fd4e26bc23ae3b8", 30379],
+    "sentence/ja-n5.tsv": ["dedf32d03fcec94469c0fdeba82ee6976bc2008e", 8782],
+    "sentence/ko-a1.tsv": ["cb1d29b1b7b288203ccbf3f6873da1f388c6cc4e", 16738],
+    "sentence/ko-a2.tsv": ["8a2e74bbb8550ac8d65793201d79a09792ed59ac", 25127],
+    "sentence/ko-b1.tsv": ["d7d74f9f661be85d81214bf71237eb33dd18450f", 23306],
+    "sentence/ko-b2.tsv": ["e72ab6df7a462f7fd82bc9fc6ef58896629c4da7", 24769],
+    "sentence/zh-hsk1.tsv": ["c93bb2a0beb9cb33653d23b0565707f38c9e7a65", 11826],
+    "sentence/zh-hsk2.tsv": ["bf5e0664171d204f817c7fa97fcd90fac863072f", 12408],
+    "sentence/zh-hsk3.tsv": ["40247194a136c917e9a5da12b4ab0489c3cabfb4", 28164],
+    "sentence/zh-hsk4.tsv": ["2c05b9aa5914a56c4e373e5eebff78bf7de02a3f", 67180]
+   }
+  },
+  "fr": {
+   "names": {
+    "ko": "coréen",
+    "zh": "chinois",
+    "ja": "japonais",
+    "en": "anglais",
+    "de": "allemand",
+    "es": "espagnol"
+   },
+   "course": {
+    "order": 4,
+    "nativeName": "Français",
+    "flag": "🇫🇷",
+    "speechLang": "fr-FR",
+    "script": "latin",
+    "hello": "Bonjour",
+    "levels": "A1~B2+",
+    "articles": [
+     "le",
+     "la",
+     "les",
+     "l'",
+     "un",
+     "une"
+    ],
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/fr.txt",
+    "courses": [
+     {
+      "level": "A1",
+      "file": "a1.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "fr-a1.tsv"
+      ]
+     },
+     {
+      "level": "A2",
+      "file": "a2.tsv",
+      "words": 330,
+      "units": 33,
+      "pools": [
+       "fr-a1.tsv",
+       "fr-a2.tsv"
+      ]
+     },
+     {
+      "level": "B1",
+      "file": "b1.tsv",
+      "words": 352,
+      "units": 36,
+      "pools": [
+       "fr-a1.tsv",
+       "fr-a2.tsv",
+       "fr-b1.tsv"
+      ]
+     },
+     {
+      "level": "B2",
+      "file": "b2.tsv",
+      "words": 358,
+      "units": 38,
+      "pools": [
+       "fr-b1.tsv",
+       "fr-b2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ①",
+      "file": "plus1.tsv",
+      "words": 619,
+      "units": 64,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ②",
+      "file": "plus2.tsv",
+      "words": 562,
+      "units": 64,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ③",
+      "file": "plus3.tsv",
+      "words": 559,
+      "units": 61,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ④",
+      "file": "plus4.tsv",
+      "words": 484,
+      "units": 60,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv",
+      "words": 549,
+      "units": 62,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv",
+      "words": 572,
+      "units": 65,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/a1.tsv": ["4b6034f975de7265b72f0df304a745360dd73ecd", 5528],
+    "course/a2.tsv": ["c11a99b81896f981ac4dbdac7983a96b2742a2cc", 12163],
+    "course/b1.tsv": ["90d3938ba423fa6eb9ba1c5d0c0397dc39f48a4b", 13911],
+    "course/b2.tsv": ["b3d4148def49827befc6e1f5a1bb0d655744d837", 14589],
+    "course/plus1.tsv": ["d9dbc1a230319c94073f44b9acb1de22fa389bdb", 25501],
+    "course/plus2.tsv": ["233142bebd39cf8cbf27bb05c60f16d625590389", 25116],
+    "course/plus3.tsv": ["c3685a259b20fde80657ed9a226c82f4bfe5ee4c", 25950],
+    "course/plus4.tsv": ["354b86a10a20f5c6b4c1651353a7b592553d3d6c", 22314],
+    "course/plus5.tsv": ["0c36b95d3406f0cd093406ea6af521d3e3487250", 25726],
+    "course/plus6.tsv": ["090fa8ce391a5c706cacb0c3ee8c5409e896ce4e", 27885],
+    "meaning/common-1.tsv": ["708a0be59306f5aae136aaee76e27f80c6d6d867", 13807],
+    "meaning/common-2.tsv": ["cddd76c127a5b9587ae75467db8362653e69771f", 14322],
+    "meaning/common-3.tsv": ["e6d4a7559d8104cf93670ff773958f4b984e38f5", 13305],
+    "meaning/common-4.tsv": ["7972d2d54716553c78e844c7e665ae37f6bb5bea", 12341],
+    "meaning/common-5.tsv": ["b9ae63e1632f4ae25fa18c971dac71dc94c3963d", 13361],
+    "meaning/common-6.tsv": ["aca6e412dcaed2b0ab3e0a862e66861dd596a8d3", 14685],
+    "meaning/de-a1.tsv": ["df8ac634b9f90512d01c7982fefe59db6eecaf36", 2519],
+    "meaning/de-a2.tsv": ["1364e8a8d468788122a1a7dba998461e62c04bb0", 5375],
+    "meaning/de-b1.tsv": ["570c8d559b9939d8e389073e980282d374c1bb63", 6282],
+    "meaning/de-b2.tsv": ["41a8f2534abf480b8bdcdb812abdf891983e82d4", 6844],
+    "meaning/en-a1.tsv": ["9c4d881b0cfe278a84abef33cab6231f3b4a357a", 2273],
+    "meaning/en-a2.tsv": ["627a15305f59ccd4e1bc824956dee1d312c37df7", 5740],
+    "meaning/en-b1.tsv": ["cdd9120b4c3a0a72d5ce9625cf52e2e4f2b70557", 6309],
+    "meaning/en-b2.tsv": ["bc073c059040d492942a17ac8d4e8fd585eb2202", 6968],
+    "meaning/es-a1.tsv": ["9ee78b12e8a9fb118df1fc09f6c2cc201a2fcc63", 2387],
+    "meaning/es-a2.tsv": ["448434aea60853b04729db958ec7ee6bfb3bea5a", 5722],
+    "meaning/es-b1.tsv": ["214aca9e22b883710581837ae0d26725486eea4c", 6580],
+    "meaning/es-b2.tsv": ["7589f9cf019c4efd50955011df0fd1c317ea5df0", 6764],
+    "meaning/ja-n3.tsv": ["4c16a9f0265e34f1ac0f8b773d122c7c5bf8541f", 9999],
+    "meaning/ja-n4.tsv": ["b8657c590fe7cffb052f09a3fbf46e3029c6fc12", 9370],
+    "meaning/ja-n5.tsv": ["995173273ed0d6156c464b136f626a1df5b85def", 2397],
+    "meaning/ko-a1.tsv": ["2f179b4746e5041a703dcb10486acfa724d7abfc", 4665],
+    "meaning/ko-a2.tsv": ["2f1b9d095bed19a95b3521114712b322410bb916", 6240],
+    "meaning/ko-b1.tsv": ["b6493ae1f2e59ecc6e9d70204db29add59deb1ce", 5748],
+    "meaning/ko-b2.tsv": ["c5970bfffdf5cddce18aa6d9f8206ac99406ac40", 6790],
+    "meaning/zh-hsk1.tsv": ["fcb076f22a8457f8e6c15d56414c33793e639692", 2687],
+    "meaning/zh-hsk2.tsv": ["07fe7aca230541d6152610a38265203d8a7cd583", 2856],
+    "meaning/zh-hsk3.tsv": ["5ef3049d06fd93839ab549e6088ca8354bb0c595", 6069],
+    "meaning/zh-hsk4.tsv": ["7c5af9518d790f51557c37613989fe9499b24c27", 13083],
+    "sentence/common-1.tsv": ["30a94f6db8c55eb31372b75b42856832fd1e7c07", 46194],
+    "sentence/common-2.tsv": ["ee6522602d551990547bf58be9b18165397ff256", 46433],
+    "sentence/common-3.tsv": ["d952eb4c4674685bed3d7ef8af8d538e6acb58cd", 45816],
+    "sentence/common-4.tsv": ["5b38c33916eeeb23d4381ea2413d595269c14fbc", 41829],
+    "sentence/common-5.tsv": ["c8044868b54f195531be8fb6bc26db5cd08b27b7", 44619],
+    "sentence/common-6.tsv": ["3b7328c1f54112cc8e5296d68368d61fcdabc21c", 46891],
+    "sentence/de-a1.tsv": ["6dbcfa7eeaf50f97b72a9187e322d2410ae5434c", 8785],
+    "sentence/de-a2.tsv": ["81a5c281aa8d21f69d1d1ad9ae9bdce011446056", 20110],
+    "sentence/de-b1.tsv": ["091713d3ddb18f3b191bb07b91bbd4c005835d06", 22057],
+    "sentence/de-b2.tsv": ["924b58632ddf8e007eaffd54b89dd10c544caf3a", 24544],
+    "sentence/en-a1.tsv": ["7e5898ce88feb45701785be6e7177f98a92a97f4", 9075],
+    "sentence/en-a2.tsv": ["d5a99143b32dd657ed478dd9b6bde219e21da94d", 22337],
+    "sentence/en-b1.tsv": ["2f51a4924bc1f24ba23e4cec4eea62f20e7f09cd", 23931],
+    "sentence/en-b2.tsv": ["bdc29fd6a35a8218ba969ea0f805f37859b0d9f6", 25101],
+    "sentence/es-a1.tsv": ["6ff31b3543edf5c1911e96cc53044d88f08ae51c", 8784],
+    "sentence/es-a2.tsv": ["05ba9456d1dbdaebb083addc46a350cc2299e2c2", 20923],
+    "sentence/es-b1.tsv": ["78ed8421c1b9537914589f4d0771e96530607530", 23764],
+    "sentence/es-b2.tsv": ["4272a4c878e2f66a77a8335509315abc2ff770b0", 23955],
+    "sentence/fr-a1.tsv": ["e24cb7316c0a51a73acc5856b76307a86be6b587", 8720],
+    "sentence/fr-a2.tsv": ["2cac4086c1de9b80439594918ce06ba18da63ad2", 19831],
+    "sentence/fr-b1.tsv": ["298986e5b48b3ee4f7be459b799f104132df23e9", 21581],
+    "sentence/fr-b2.tsv": ["4c905b05f9bbb232bb1653571e12e24a966fcc7b", 22640],
+    "sentence/ja-n3.tsv": ["280511d7b15282d83b17d36462f59540d45cfa4c", 34796],
+    "sentence/ja-n4.tsv": ["bcd098d5b51c3dcc0b394ab65ab58da48882953b", 33353],
+    "sentence/ja-n5.tsv": ["a2dbbad1e9b284244574b967c87945b83eb14c3f", 9466],
+    "sentence/ko-a1.tsv": ["3dfa3b1d31e64914ec1ef2b2b24a3b26d6d11e64", 18143],
+    "sentence/ko-a2.tsv": ["b63a7e3cec248c08595bdcfb4243d583080a88d9", 27042],
+    "sentence/ko-b1.tsv": ["373bcaf5cfa1b1266faa103adf319b5ecab21e4b", 24927],
+    "sentence/ko-b2.tsv": ["9a8ee7826920a847cfa28c965ca69d4212111123", 26957],
+    "sentence/zh-hsk1.tsv": ["b603ee7fa5e72ba079e043f4b8f572a9eaebfb8a", 12618],
+    "sentence/zh-hsk2.tsv": ["906139b220b00f8ec1fa1e48aa47c8cec87d3fc8", 13480],
+    "sentence/zh-hsk3.tsv": ["9d401570ba897f11248fa5114299f8f494246123", 30514],
+    "sentence/zh-hsk4.tsv": ["3c3a23d1ac0627ac602d4f4f85df2873bd2ff448", 72886]
+   }
+  },
+  "ja": {
+   "names": {
+    "ko": "韓国語",
+    "zh": "中国語",
+    "en": "英語",
+    "fr": "フランス語",
+    "de": "ドイツ語",
+    "es": "スペイン語"
+   },
+   "course": {
+    "order": 3,
+    "nativeName": "日本語",
+    "flag": "🇯🇵",
+    "speechLang": "ja-JP",
+    "script": "kana",
+    "hello": "こんにちは",
+    "levels": "JLPT N5~N3+",
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/ja.txt",
+    "courses": [
+     {
+      "level": "N5",
+      "file": "n5.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "ja-n5.tsv"
+      ]
+     },
+     {
+      "level": "N4",
+      "file": "n4.tsv",
+      "words": 515,
+      "units": 52,
+      "pools": [
+       "ja-n4.tsv",
+       "ja-n5.tsv"
+      ]
+     },
+     {
+      "level": "N3",
+      "file": "n3.tsv",
+      "words": 513,
+      "units": 52,
+      "pools": [
+       "ja-n3.tsv",
+       "ja-n4.tsv",
+       "ja-n5.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ①",
+      "file": "plus1.tsv",
+      "words": 625,
+      "units": 66,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ②",
+      "file": "plus2.tsv",
+      "words": 581,
+      "units": 64,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ③",
+      "file": "plus3.tsv",
+      "words": 560,
+      "units": 60,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ④",
+      "file": "plus4.tsv",
+      "words": 518,
+      "units": 63,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ⑤",
+      "file": "plus5.tsv",
+      "words": 549,
+      "units": 62,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "N3+ ⑥",
+      "file": "plus6.tsv",
+      "words": 595,
+      "units": 66,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/n3.tsv": ["3599bc93ad0b1b2f6fb245099f044af865d0583f", 18988],
+    "course/n4.tsv": ["7b99b2f5e98f9ab7bdc704f55a102b70dfba41f9", 18441],
+    "course/n5.tsv": ["35049425dd781788b886b1cfb7f166079ef9b338", 5307],
+    "course/plus1.tsv": ["95f1966746b73b95f2cc57b408c9911d6e78dfba", 24359],
+    "course/plus2.tsv": ["8639f65fb048edfc15ef18de783444a23ecbd4bd", 24712],
+    "course/plus3.tsv": ["5845f3645d8dc3ada6cbe6232de5d6c90379793a", 23051],
+    "course/plus4.tsv": ["dd15a92ec22c86db66a643ef33dc650d7367ce04", 23069],
+    "course/plus5.tsv": ["f6b0f25d3dedd1a901d84afe8006915dc41eb52c", 25019],
+    "course/plus6.tsv": ["e097a7fdd95a0b918ada68753c5cc1beded48e43", 27701],
+    "meaning/common-1.tsv": ["041e973617994c195b69e2087788725cee885002", 11849],
+    "meaning/common-2.tsv": ["334d561bcae9aebdbe75cacbc7a7201f3f9fa534", 12681],
+    "meaning/common-3.tsv": ["5e7ff26ad420abd14eda47d5ecac84d00fdfdb0d", 10409],
+    "meaning/common-4.tsv": ["1046c6be28264023b19db80270c1c55078d4f178", 11290],
+    "meaning/common-5.tsv": ["7cd33a9236bcdb93ea1595ddf7c408b812c62e25", 12061],
+    "meaning/common-6.tsv": ["fc3f4ac9f512007f58e4b874c9307f7714ddfa38", 13000],
+    "meaning/de-a1.tsv": ["8669350762b394fce86f1c9ebd333afde3c8cfe3", 2489],
+    "meaning/de-a2.tsv": ["791a8ff416bb658746f8d8a81a06b0591cb3c650", 5469],
+    "meaning/de-b1.tsv": ["64b6e160089adc5f92910232c411b31ff04fc5fa", 6340],
+    "meaning/de-b2.tsv": ["0e5916617ce2cba636b81110da256aaf242f7e1e", 6834],
+    "meaning/en-a1.tsv": ["4cd936eb3eb1e8d0f5253b2153dcfbe4f68dc862", 2720],
+    "meaning/en-a2.tsv": ["60fd1ad9a7a625fc41b9b041463d25298e3768e8", 6627],
+    "meaning/en-b1.tsv": ["ed91c0daad9f0e731dfb33a51656074baea90399", 7651],
+    "meaning/en-b2.tsv": ["796e4e2cec11fdf367d51401859525b74db78571", 8280],
+    "meaning/es-a1.tsv": ["91facc4962c5aede67ef667b3a9e7f9cb6d1b37b", 2429],
+    "meaning/es-a2.tsv": ["13146cd830622049ca53ac789e9e65d9a3fae9ec", 5832],
+    "meaning/es-b1.tsv": ["48f0633a59ed3a21d8ce40fe9fad9162eba32848", 6815],
+    "meaning/es-b2.tsv": ["cde8fedfb22cb3cde324cf99d6479358d60c29fa", 6671],
+    "meaning/fr-a1.tsv": ["6a5f712e753638966c464e23b87ac55afc877985", 2612],
+    "meaning/fr-a2.tsv": ["22fd21be3a5453e2f2cd04849c4a46c4c5d79371", 5800],
+    "meaning/fr-b1.tsv": ["8f3a3e60b7fe1a490960b327977447f2ce669569", 6613],
+    "meaning/fr-b2.tsv": ["4492475389ec998f8e2cf0c04ea44ac4c21161db", 7007],
+    "meaning/ko-a1.tsv": ["e37e4895451057243866c672feed313d77852484", 4165],
+    "meaning/ko-a2.tsv": ["8c8bedd994913f517e45ad4fb521757720acc63f", 5886],
+    "meaning/ko-b1.tsv": ["2e72b958de381f55a2bb63bd1975c231f515d659", 5894],
+    "meaning/ko-b2.tsv": ["86ff01b84074260140904f78122bf8deb3146256", 6921],
+    "meaning/zh-hsk1.tsv": ["c013522b9910aa20bc8cb9dde3aee261a530c189", 2775],
+    "meaning/zh-hsk2.tsv": ["e7ee99b8d391b9ec5988b3ff0f51cc3f827ccf42", 2893],
+    "meaning/zh-hsk3.tsv": ["a61d541170882754b0b67bd48258b9c64acea43e", 6453],
+    "meaning/zh-hsk4.tsv": ["815895daf3025d3132b0652d238261642da45b26", 13348],
+    "reading/common-1.tsv": ["e85f46fbabac7236874812e5409815d1883a0e86", 66072],
+    "reading/common-2.tsv": ["828735999d0b0599b45c8d2ef45e9321c9258985", 63917],
+    "reading/common-3.tsv": ["fb62fabb254dce869d06ce68225b9c2cc1706ee3", 64888],
+    "reading/common-4.tsv": ["dc26e090e023ebc388df89270425e2a5e3f5a9e6", 60015],
+    "reading/common-5.tsv": ["31c4f05b96d6db0b29ab4d7b3843bb7810c3d8a8", 62647],
+    "reading/common-6.tsv": ["db87975d750514d6a1ba6151c39774e649488f13", 68289],
+    "reading/ja-n3.tsv": ["1eb8274018bd72231397ec34a628639f6b4fb210", 46636],
+    "reading/ja-n4.tsv": ["53af9151b38c28ac2e3c992cbea71b387191bd4f", 44344],
+    "reading/ja-n5.tsv": ["9d0228fa692dc9181ac76529c99986f7973b8687", 13361],
+    "sentence/common-1.tsv": ["85bc2b68240b5d5f696b907265eef60902f4f548", 59817],
+    "sentence/common-2.tsv": ["8fee18b63bd46a048b1efe143f6872897f2b6afc", 59399],
+    "sentence/common-3.tsv": ["7754e1e9663d3a2e77aa9c9ada1f39c93a900109", 57994],
+    "sentence/common-4.tsv": ["313d6eed0f13dd2f47690d97a7684316d842454a", 54747],
+    "sentence/common-5.tsv": ["88358e7a63c7f967950fb277fc65daed36c36e8f", 57724],
+    "sentence/common-6.tsv": ["b8d77a125b827a9559f963842104d0b729059460", 60577],
+    "sentence/de-a1.tsv": ["9439d1b42d3740d5a4dc4c6c62a8a556d963cd37", 10411],
+    "sentence/de-a2.tsv": ["b33ccb1490dc9ebf9863344e3af8c38e619fb547", 24074],
+    "sentence/de-b1.tsv": ["cb4bb3bb25bc07f81d28155d069cb3ef66786de2", 27156],
+    "sentence/de-b2.tsv": ["51efa8b550af994b51ed7252f4ccba909d84d4f1", 30174],
+    "sentence/en-a1.tsv": ["43a98c4dd10e2858101c141d13f74e88d92ed225", 11151],
+    "sentence/en-a2.tsv": ["c05a18bb1272204ed1fe95c7ea606ffc5082e8fc", 26746],
+    "sentence/en-b1.tsv": ["1acb228a2a0707b87f068dc0b51446e4ded38755", 28364],
+    "sentence/en-b2.tsv": ["280aefe1dd6ab9a060d52b18a1b4c495eff4faa7", 30195],
+    "sentence/es-a1.tsv": ["ecd3917657e41b2a5b2816baefdf0a4372819e42", 10461],
+    "sentence/es-a2.tsv": ["4acae136b074484af9a6d0e30859e8acf955c403", 25298],
+    "sentence/es-b1.tsv": ["aa93b8e6be26ead2c1ea8c4337667763515be70c", 27981],
+    "sentence/es-b2.tsv": ["f374385c5994625903f3f01aaff2dbd191b723bc", 27720],
+    "sentence/fr-a1.tsv": ["4bf142cdda8033dd89f1b5b489e3751353a8ece9", 10672],
+    "sentence/fr-a2.tsv": ["ac88e52f6ae53354df48bf73717574a262cde047", 24609],
+    "sentence/fr-b1.tsv": ["04f2af603c7b1832c8e5522debada2429af9124f", 26655],
+    "sentence/fr-b2.tsv": ["4f1438b217ad3c487b728ad168f7b8b1bd86d3a6", 28002],
+    "sentence/ja-n3.tsv": ["b5fcffd805c881c3155181e07491b440dd558342", 39076],
+    "sentence/ja-n4.tsv": ["d5cf6d8aa5df70880428c7e89cab71472e21c818", 38146],
+    "sentence/ja-n5.tsv": ["668ca0b03017e5bcf04a0b1c55a49d023200e11a", 11378],
+    "sentence/ko-a1.tsv": ["759daf23d588cca79cb7a3eb6ccb82ed03f43f34", 21222],
+    "sentence/ko-a2.tsv": ["e2983dcc334e5f9e8b42e9cdcb59233ba80a90ce", 32698],
+    "sentence/ko-b1.tsv": ["12e6ee3a6af7758fc2dc5569fa5647c7c78b63cd", 29561],
+    "sentence/ko-b2.tsv": ["b60d539ab462db0d11703d51258817ed890677a5", 31920],
+    "sentence/zh-hsk1.tsv": ["a557f0dbb29e5a212777378920732dcc7d2db739", 15330],
+    "sentence/zh-hsk2.tsv": ["8bb15f19809bbd2c67674e1d94773485407dba06", 15765],
+    "sentence/zh-hsk3.tsv": ["57011c9da37398f43bb3ad6505ab452afbc6dad6", 35925],
+    "sentence/zh-hsk4.tsv": ["11c28605ba3a8b91d6a59454379db575ac39c279", 87015]
+   }
+  },
+  "ko": {
+   "names": {
+    "zh": "중국어",
+    "ja": "일본어",
+    "en": "영어",
+    "fr": "프랑스어",
+    "de": "독일어",
+    "es": "스페인어"
+   },
+   "course": {
+    "order": 7,
+    "nativeName": "한국어",
+    "flag": "🇰🇷",
+    "speechLang": "ko-KR",
+    "script": "hangul",
+    "hello": "안녕하세요",
+    "levels": "A1~B2+",
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/ko.txt",
+    "courses": [
+     {
+      "level": "A1",
+      "file": "a1.tsv",
+      "words": 249,
+      "units": 24,
+      "pools": [
+       "ko-a1.tsv"
+      ]
+     },
+     {
+      "level": "A2",
+      "file": "a2.tsv",
+      "words": 376,
+      "units": 37,
+      "pools": [
+       "ko-a2.tsv"
+      ]
+     },
+     {
+      "level": "B1",
+      "file": "b1.tsv",
+      "words": 346,
+      "units": 34,
+      "pools": [
+       "ko-a1.tsv",
+       "ko-a2.tsv",
+       "ko-b1.tsv"
+      ]
+     },
+     {
+      "level": "B2",
+      "file": "b2.tsv",
+      "words": 372,
+      "units": 37,
+      "pools": [
+       "ko-a1.tsv",
+       "ko-a2.tsv",
+       "ko-b1.tsv",
+       "ko-b2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ①",
+      "file": "plus1.tsv",
+      "words": 605,
+      "units": 64,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ②",
+      "file": "plus2.tsv",
+      "words": 564,
+      "units": 62,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ③",
+      "file": "plus3.tsv",
+      "words": 564,
+      "units": 60,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ④",
+      "file": "plus4.tsv",
+      "words": 504,
+      "units": 58,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑤",
+      "file": "plus5.tsv",
+      "words": 538,
+      "units": 61,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "B2+ ⑥",
+      "file": "plus6.tsv",
+      "words": 583,
+      "units": 66,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/a1.tsv": ["f0d380e7236d2965a04eb84219ca0b7795aee5e9", 7117],
+    "course/a2.tsv": ["a36808aafb6b08d6bdba6c9588cd7f40f52e32ca", 11067],
+    "course/b1.tsv": ["774de707b4923e0bac935ab9a05fff7b49f5d3af", 11427],
+    "course/b2.tsv": ["5146a4e7e7a82393c755a52c2ab0c066883d9a95", 12883],
+    "course/plus1.tsv": ["e06dd3d0b21dc9f2bcda935986f11e3438ec35ff", 20490],
+    "course/plus2.tsv": ["8b12c69b14efad847fef0c614b33c8d1b7d7d8aa", 20460],
+    "course/plus3.tsv": ["5742376f6104dffb94ecff05626a903a532613ab", 19652],
+    "course/plus4.tsv": ["0a71bd85baa31584e46339fbf78ed05ee3ac3087", 19075],
+    "course/plus5.tsv": ["a126ea61c4c42be28b8d4843f5516489a29c0e3d", 20464],
+    "course/plus6.tsv": ["e61d11efe93fb721da107f653d434b999e28822b", 22612],
+    "meaning/common-1.tsv": ["ac02f4197bcb087cc8f75e53a110dd94dffbde93", 10827],
+    "meaning/common-2.tsv": ["5482ab68df0c103ef9da8a31f7b3492641b8cdb1", 11436],
+    "meaning/common-3.tsv": ["f39459fa63c81af21f070e6e092c64a4b8a6f763", 9935],
+    "meaning/common-4.tsv": ["b447c44296f205f670fdbde3daaf3779747b30d8", 10757],
+    "meaning/common-5.tsv": ["90b7467ca53f54c62de0b472f855abc1bef631e7", 11189],
+    "meaning/common-6.tsv": ["7a3fdfad635a4309314715d079657da83887f01c", 12038],
+    "meaning/de-a1.tsv": ["e1f068895d3d31bf7c399619a1f81cf28e707107", 2601],
+    "meaning/de-a2.tsv": ["cdc61a23a2e29e92064f5f3905430840adfa8852", 5032],
+    "meaning/de-b1.tsv": ["594c1c66f5da52324aac52c7655a628a0007772d", 5918],
+    "meaning/de-b2.tsv": ["5975826cf032fa667effe6fd2b67dee0d92b9f77", 6235],
+    "meaning/en-a1.tsv": ["a5ede48dc7b4a75aaf7d5907178f9a5c1d02a9e6", 2525],
+    "meaning/en-a2.tsv": ["92de0159f7b426ade6e3f31a453aae8960938266", 6136],
+    "meaning/en-b1.tsv": ["f2ebec6b7f601709e9cfa3b5785c61ee4cbabd84", 6790],
+    "meaning/en-b2.tsv": ["86abfb928b983b2fd48cc336eb6d830d5301a7c0", 7035],
+    "meaning/es-a1.tsv": ["566b2926e19c7f7debec5e4024c67b7ae8b550ac", 2613],
+    "meaning/es-a2.tsv": ["5c8326fa3fb628d05e50eab7e4253f0f42af9da5", 5560],
+    "meaning/es-b1.tsv": ["4a7501573240b941ffbf835a86d58b9f1888618a", 6442],
+    "meaning/es-b2.tsv": ["1ba0919a3f5ea947cc0ea4ab5dc3f30e1c407c62", 6414],
+    "meaning/fr-a1.tsv": ["fb5b79b061c367abe2bbaf4ac168d24b8e5a0d4c", 2614],
+    "meaning/fr-a2.tsv": ["66dece36445db986895c90321a945e13928ebe02", 5132],
+    "meaning/fr-b1.tsv": ["09e5f4b9e34aee3d25f2a9b4dc8b85d3c4748e3d", 6059],
+    "meaning/fr-b2.tsv": ["44e18533f8d63931bfb3373a66872331f29e52e0", 6304],
+    "meaning/ja-n3.tsv": ["0b505a39f32c8f4fb3381e7b803ca9f1f2ba0887", 8066],
+    "meaning/ja-n4.tsv": ["1fb5c5e0ff59055559db7f7fa83c1255f0370f4c", 8351],
+    "meaning/ja-n5.tsv": ["82a3d8c941f65f0da900fc3935831f8323ba8ffa", 2485],
+    "meaning/zh-hsk1.tsv": ["c105dfb1178d8e6578b3826edd7796d707950325", 2628],
+    "meaning/zh-hsk2.tsv": ["5a3e4587104c993b4edae8f629775752cf14af3a", 2860],
+    "meaning/zh-hsk3.tsv": ["31fef01c1a8093e2425e5b9edb742318d96ee4fa", 5940],
+    "meaning/zh-hsk4.tsv": ["f9f5e36f720e3d3add2c114335c227f0bf2ea61a", 12708],
+    "reading/common-1.tsv": ["9cdf37cc84c42056a9eeef778c10e2b0592db365", 40557],
+    "reading/common-2.tsv": ["9403cd3a81623afebb4fbe8480f8c1cd856127b4", 39245],
+    "reading/common-3.tsv": ["88d3b56db0baaddbcc58119fbb8b09913fbbfbae", 41587],
+    "reading/common-4.tsv": ["c4732c7616e56b9a3ff6004441140994b9a2ee25", 36735],
+    "reading/common-5.tsv": ["92897f9100f519fc5e203b746bce3a66496be471", 40137],
+    "reading/common-6.tsv": ["0112822300c6a10646b2ea4b35ce3d630ca45a67", 42975],
+    "reading/ko-a1.tsv": ["f6be45bf6ae3ee0e816f827249342b9606c954e5", 17466],
+    "reading/ko-a2.tsv": ["929f082608b6fcc5e4b959c3c6ba2a45c07fe297", 26326],
+    "reading/ko-b1.tsv": ["007cbf6bfa4eed4175cf9fe933b6e29311260f5b", 24085],
+    "reading/ko-b2.tsv": ["64ae9b0acf742a9298e9b4df0fe5c5b9001a87a3", 25785],
+    "sentence/common-1.tsv": ["531b451bbb907eb94f42f752755d1b7aae1cdf21", 48712],
+    "sentence/common-2.tsv": ["67d93b98bd016c66a5be867b54f6ff4afb80722b", 48497],
+    "sentence/common-3.tsv": ["e20655cc8d28874e00fe5f6fc0c616adeea4f113", 48063],
+    "sentence/common-4.tsv": ["5aadd73b9e2f0459d7a35997dbf372e8b1c47f6a", 44505],
+    "sentence/common-5.tsv": ["b2f98a52fe9eab2ab5013c036a63469bb99b1a3d", 47703],
+    "sentence/common-6.tsv": ["5339e8a71fda5ab8ef4c96a4ae286661a6847245", 49546],
+    "sentence/de-a1.tsv": ["f6b2102d1a827a28ef4aa3183c786fa0b02d3da1", 9819],
+    "sentence/de-a2.tsv": ["96f0b5f77a3b41e74727c1227cfd77216cafbe88", 20482],
+    "sentence/de-b1.tsv": ["d552b6b0e3e611da6cc340629be304b060da2392", 22384],
+    "sentence/de-b2.tsv": ["7518eda35d01c05b7452a92c3692b230e46dc9e1", 24731],
+    "sentence/en-a1.tsv": ["f4231dc6e484299ae10ad0e2642d24efbbdcd1b3", 10191],
+    "sentence/en-a2.tsv": ["041a27a5f9f8c38073104594cfcaf57eae219a55", 23747],
+    "sentence/en-b1.tsv": ["dd2cb3823845a91975619e0ffb334d2105876216", 25216],
+    "sentence/en-b2.tsv": ["8446f920fa37ccc33a75669e957dd7ad234fabba", 26156],
+    "sentence/es-a1.tsv": ["b9b23ea13bf67c35f4398ff25e1a9ecc901bb773", 9799],
+    "sentence/es-a2.tsv": ["e1c1793c2953f77a219f78377e4e11d46fef3d63", 21356],
+    "sentence/es-b1.tsv": ["bbc4bd4b70a19a52730ab98c46cbe50004f2eb98", 23527],
+    "sentence/es-b2.tsv": ["2c70deed40245d878b9965efb46c8fe2c5813bc5", 23721],
+    "sentence/fr-a1.tsv": ["3ff21a05c95577b2dbca34fe484bc6213f3e335d", 9957],
+    "sentence/fr-a2.tsv": ["fa18b6c1b95ead973f76e4c88504ad2a8c312bd7", 20906],
+    "sentence/fr-b1.tsv": ["caa2cc979c9f0fac8be0c7fa81a209fb90b9bb1b", 22482],
+    "sentence/fr-b2.tsv": ["083e3fffc02b6018b839bf40c31a2279080c463c", 23744],
+    "sentence/ja-n3.tsv": ["747cf0895a59fd9c8dc0091fb63a20e5dc009b61", 32163],
+    "sentence/ja-n4.tsv": ["a9c042bbfeedc0a12d0116389491c493e804caaf", 31156],
+    "sentence/ja-n5.tsv": ["56f10705b275aabbf9a25c31ef4d4309a479d9f1", 9307],
+    "sentence/ko-a1.tsv": ["75c1bbd42583053671cc669cb83517d0849b35db", 19274],
+    "sentence/ko-a2.tsv": ["2ed73622ae218c4bee9c3e1650892550deabfce1", 29210],
+    "sentence/ko-b1.tsv": ["fd28a31508fa4e08446e5baebeb09cb50c7a13c7", 26169],
+    "sentence/ko-b2.tsv": ["e5d1b9a8c320b7f72917343d657aa17babd2eeee", 27722],
+    "sentence/zh-hsk1.tsv": ["67572da63a9d2c0f229188a70933510d5a78f6fa", 13491],
+    "sentence/zh-hsk2.tsv": ["d5d81e7f1af0de60f74a13b843b0b2006d700002", 13659],
+    "sentence/zh-hsk3.tsv": ["9536ae90b4c5f7fa78a315ba8aae1dd35786f6b4", 31032],
+    "sentence/zh-hsk4.tsv": ["2122569b6f63caff63d59c8d9fdb02c90cde0ca3", 74558]
+   }
+  },
+  "zh": {
+   "names": {
+    "ko": "韩语",
+    "ja": "日语",
+    "en": "英语",
+    "fr": "法语",
+    "de": "德语",
+    "es": "西班牙语"
+   },
+   "course": {
+    "order": 1,
+    "nativeName": "中文",
+    "flag": "🇨🇳",
+    "speechLang": "zh-CN",
+    "script": "hanzi",
+    "tones": true,
+    "writing": true,
+    "hello": "你好",
+    "levels": "HSK 1~4+",
+    "extraWords": "packs/ko-zh/extra.txt",
+    "strokes": "packs/ko-zh/strokes.json",
+    "phrases": "packs/phrases.tsv",
+    "exam": "packs/exam/zh.txt",
+    "courses": [
+     {
+      "level": "HSK 1",
+      "file": "hsk1.tsv",
+      "words": 150,
+      "units": 15,
+      "pools": [
+       "zh-hsk1.tsv"
+      ]
+     },
+     {
+      "level": "HSK 2",
+      "file": "hsk2.tsv",
+      "words": 146,
+      "units": 14,
+      "pools": [
+       "zh-hsk1.tsv",
+       "zh-hsk2.tsv"
+      ]
+     },
+     {
+      "level": "HSK 3",
+      "file": "hsk3.tsv",
+      "words": 298,
+      "units": 27,
+      "pools": [
+       "zh-hsk1.tsv",
+       "zh-hsk2.tsv",
+       "zh-hsk3.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4",
+      "file": "hsk4.tsv",
+      "words": 598,
+      "units": 60,
+      "pools": [
+       "zh-hsk2.tsv",
+       "zh-hsk3.tsv",
+       "zh-hsk4.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ①",
+      "file": "plus1.tsv",
+      "words": 631,
+      "units": 69,
+      "pools": [
+       "common-1.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ②",
+      "file": "plus2.tsv",
+      "words": 569,
+      "units": 63,
+      "pools": [
+       "common-1.tsv",
+       "common-2.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ③",
+      "file": "plus3.tsv",
+      "words": 561,
+      "units": 61,
+      "pools": [
+       "common-3.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ④",
+      "file": "plus4.tsv",
+      "words": 497,
+      "units": 57,
+      "pools": [
+       "common-4.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ⑤",
+      "file": "plus5.tsv",
+      "words": 529,
+      "units": 60,
+      "pools": [
+       "common-1.tsv",
+       "common-5.tsv"
+      ]
+     },
+     {
+      "level": "HSK 4+ ⑥",
+      "file": "plus6.tsv",
+      "words": 572,
+      "units": 65,
+      "pools": [
+       "common-6.tsv"
+      ]
+     }
+    ]
+   },
+   "files": {
+    "course/hsk1.tsv": ["235b2520943493ebfa7ccb9299e55247edf2b8a4", 5247],
+    "course/hsk2.tsv": ["752fb5351ce9a945285e5fe83c1af5dbf760efea", 5221],
+    "course/hsk3.tsv": ["6ecb90fdfba10fc1481c541bc535a6ce613bc1a6", 10711],
+    "course/hsk4.tsv": ["89ea65fc099da3523add830473d73b2df02a39ac", 21900],
+    "course/plus1.tsv": ["5ceb1e7499a67a2767aef97b003bd62ed380e7e4", 21336],
+    "course/plus2.tsv": ["c0ef37aca737f6107f0843d037ac0b1b99620dd7", 20309],
+    "course/plus3.tsv": ["a581f448549d039d26fc6a4225750667d05e5519", 19913],
+    "course/plus4.tsv": ["9fdf5c70a1c0a8d4b8b12a0e17900deb2b3f41d2", 18149],
+    "course/plus5.tsv": ["aa696edf9435bdabeb8ccb7a6c3e152670b7d1bb", 20076],
+    "course/plus6.tsv": ["32662b804c39cfd3eea1d33cf41796a30820666f", 21738],
+    "meaning/common-1.tsv": ["32a276acedc643b94852de56c9de6cc98b21e823", 10321],
+    "meaning/common-2.tsv": ["5e1dda4ca6b7cdcc4fe6115be76f6844216c9316", 10543],
+    "meaning/common-3.tsv": ["ae22a436715a42f8ee98002d3a7d50fb9dbc39f0", 9229],
+    "meaning/common-4.tsv": ["04dd319fb4d5f9c48d13a22e9d86e4fc61867ef8", 9206],
+    "meaning/common-5.tsv": ["f69cecd708c802bb0f181f27a24ea282d108bb98", 9976],
+    "meaning/common-6.tsv": ["139adddceecd62fc411d4387bc215e20ecac5ef5", 10492],
+    "meaning/de-a1.tsv": ["bc5c82c7358e33ad47812d54e37eec21003b6658", 2439],
+    "meaning/de-a2.tsv": ["28492d8cf2f9e40141c740daa2f598e6eb9a2eb4", 5161],
+    "meaning/de-b1.tsv": ["ae5aaf6afa972734392a705e4244f27f442839a8", 5945],
+    "meaning/de-b2.tsv": ["ea19e954b487fdcff20749ef6853f41fd16d2057", 6435],
+    "meaning/en-a1.tsv": ["42ec891b9849afa7cd36dcd4d550c87900e4eb2a", 2340],
+    "meaning/en-a2.tsv": ["80db1c42457368469907c19111c8fd19c3a6ab7e", 5547],
+    "meaning/en-b1.tsv": ["6800e5f8592ccb0c74d4c3a395703abd6a3047d2", 6352],
+    "meaning/en-b2.tsv": ["0831bb4e7a6d30a3e2e58b7f612954e498d83539", 6262],
+    "meaning/es-a1.tsv": ["77d1783d9bd396d2b2b68524fd47bd290a592997", 2412],
+    "meaning/es-a2.tsv": ["deacf2e94224e7ae4e79bc6a59a39dcdfa5ef2c7", 5414],
+    "meaning/es-b1.tsv": ["53aef007055fdf8dcb7bb5cb7cd01bd9792d3458", 6101],
+    "meaning/es-b2.tsv": ["09c55ef96b715b211c85e369bd705aa04c7f3d5b", 6332],
+    "meaning/fr-a1.tsv": ["16eb7f0d9b979d3f3e6310bb442c00a1aa124e0c", 2499],
+    "meaning/fr-a2.tsv": ["a7a75eacfbf8bcaf3ec7bb0c148b2be7f21a3788", 5269],
+    "meaning/fr-b1.tsv": ["70d0a9169ad4c201a592f059b314a555e24ac1c7", 5947],
+    "meaning/fr-b2.tsv": ["9f51528080f5c0047215822eb7e073a859487dad", 6557],
+    "meaning/ja-n3.tsv": ["ded40e19482e05a2ded95def788ea2c00a61b75d", 8775],
+    "meaning/ja-n4.tsv": ["88e48047d178ae4f399c5288940ecf97ba21a64f", 8342],
+    "meaning/ja-n5.tsv": ["54ae45788d788d77430115237de6734592b90761", 2340],
+    "meaning/ko-a1.tsv": ["44a1fe629159bf180a1e46db5784d3d32f58d04e", 4150],
+    "meaning/ko-a2.tsv": ["473eb623f2f4dc478f2503f18e2bf3eb5a7d1b09", 5139],
+    "meaning/ko-b1.tsv": ["9446a2b97c4aca3090f67a2507529df78307a135", 5150],
+    "meaning/ko-b2.tsv": ["a9584d6657f776ece06dbd5849c010edca41349e", 5751],
+    "reading/common-1.tsv": ["ffc10d0b483be6e14ea6df5f6af88cfcfcaf9540", 43743],
+    "reading/common-2.tsv": ["0fdc147529ff75257066ee7159d4e10f57f327a6", 41746],
+    "reading/common-3.tsv": ["37ca1476e17be5e3ee3338b6dc3b638bcd7debe0", 42610],
+    "reading/common-4.tsv": ["bc0f401e813c2868ddd7566887185a531001aaef", 37371],
+    "reading/common-5.tsv": ["770222991fbf843a15a95e283050f3956d9efb6f", 40573],
+    "reading/common-6.tsv": ["46a8b8b0304e4ad678b75df084b6ada68460e17e", 43250],
+    "reading/zh-hsk1.tsv": ["626ab64525aa7c087697bf502b9777d53185bb2a", 12770],
+    "reading/zh-hsk2.tsv": ["32552bb9cd55eccaf60ed893b433f9dca51418cf", 13318],
+    "reading/zh-hsk3.tsv": ["81b71ce1ceec04bf80de59ea25a922286c48f641", 29656],
+    "reading/zh-hsk4.tsv": ["4953b2f83a48a2b533b2e93142e89eba7a523c04", 71169],
+    "sentence/common-1.tsv": ["3ff318c7981b622d771552ff92734f7d434d47c9", 37404],
+    "sentence/common-2.tsv": ["156587b507e6de1409108732bfe05ebf23133b42", 37527],
+    "sentence/common-3.tsv": ["122919d7be0bf0dc9553f36fa5294b99ce2316bd", 36719],
+    "sentence/common-4.tsv": ["a7e6453100e62935c147067fb59539673840e834", 33972],
+    "sentence/common-5.tsv": ["37734dee23f78489a6fe56672e51173606bcd217", 36335],
+    "sentence/common-6.tsv": ["2749c9df278d6fdfe95be7d566fdf00e90c414d4", 37561],
+    "sentence/de-a1.tsv": ["e67041ab00254ba7c8067c9a236056d90a3a1f10", 7789],
+    "sentence/de-a2.tsv": ["76c548ac01e1b6f1d254fc591bbf4e496376ae59", 18021],
+    "sentence/de-b1.tsv": ["eba41722ccdf0a9243c31d90505435b5b8e656f5", 19647],
+    "sentence/de-b2.tsv": ["b49acf866aee81ad8af5c2f0d126b25f6ef3734f", 21897],
+    "sentence/en-a1.tsv": ["d3c8f86e71c838bdf40a39993c851b779ca4d3d6", 8055],
+    "sentence/en-a2.tsv": ["5e01c76d6933d72cb08b31d0b8c81790643b05e9", 18979],
+    "sentence/en-b1.tsv": ["f6cef1aed97dbd97513de8e1a7486686448a27a0", 20196],
+    "sentence/en-b2.tsv": ["6f059948f93cc7302d975e2c3870a9f88aa7dcfc", 20770],
+    "sentence/es-a1.tsv": ["aec09d7b4f2a96587f69c3043c11cb2d6478c21a", 7887],
+    "sentence/es-a2.tsv": ["2a8b7b26517ae3255e7226fe0732ea5fadbcdead", 18392],
+    "sentence/es-b1.tsv": ["5d569975ec7f97dfee95e60723bfe455962c8f9f", 19833],
+    "sentence/es-b2.tsv": ["31130b42bf386bf20d79e738c232c72678444e64", 20250],
+    "sentence/fr-a1.tsv": ["d7fafb20fe6c18fc47eb8a9eb5c2b9140eb81e0b", 7912],
+    "sentence/fr-a2.tsv": ["297dea0a59a3551ae5a2a2684a7a74a5d4de45d8", 17829],
+    "sentence/fr-b1.tsv": ["dea38907ffa2f65aaefb94579336a0dcdd46e738", 19235],
+    "sentence/fr-b2.tsv": ["5f76720f892181f174e12a3f5d140c9a4268a2d7", 19905],
+    "sentence/ja-n3.tsv": ["f73067dec0f5eb2d95bbea2e1e3f9a36fbde98af", 26919],
+    "sentence/ja-n4.tsv": ["5555f1d4f3dfca368e7aa8fd75f345af6830b0f1", 26169],
+    "sentence/ja-n5.tsv": ["cb5802fd186333ebd7b7ca440dbbe10af4deb720", 7776],
+    "sentence/ko-a1.tsv": ["e9ca846ca1e30c174f165050b03a7265741e316f", 14562],
+    "sentence/ko-a2.tsv": ["58a647765020bab5fcc7c84825bc125f1b56a132", 22150],
+    "sentence/ko-b1.tsv": ["29eceef9a831ef1c1995d6b1f38179f3073b016a", 20639],
+    "sentence/ko-b2.tsv": ["0221786c409861d481284f060815dfd6c6c09f57", 21879],
+    "sentence/zh-hsk1.tsv": ["60bdb2c2da7f99dbeb8536794e049017859d399d", 10686],
+    "sentence/zh-hsk2.tsv": ["8c04249fed499de3e08efb127079bdb5ee05815f", 10947],
+    "sentence/zh-hsk3.tsv": ["353aa1b5d4d51606da368d674c43ceb3e3ec4b9e", 24090],
+    "sentence/zh-hsk4.tsv": ["8bf0846a05d33910f8050000f85f4e4b61ff9ee3", 57171]
+   }
+  }
+ },
+ "shared": {
+  "packs/phrases.tsv": ["4c54cc5dd2a91ebc74c6bb76a4b75b9a0224f51f", 31791],
+  "packs/exam/de.txt": ["d01e38f55609438a1a66631e35cf42c468a221ee", 21382],
+  "packs/exam/en.txt": ["543bfa00c3fd06baa975486e29e8b44b6fb74de9", 34611],
+  "packs/exam/es.txt": ["9937a22c961034750110dea6034541290c721ff1", 21273],
+  "packs/exam/fr.txt": ["d3ec91db40972a8b91960724f78d434fac42e67a", 22562],
+  "packs/exam/ja.txt": ["fc8dc6ea14f5af6834dd080e1bb23daf4c4b10a6", 37683],
+  "packs/exam/ko.txt": ["0d2b7d62b707ccb7a2ee277a096f35eda11d6477", 18042],
+  "packs/ko-zh/extra.txt": ["a4971117146699cd2dd6d5428bf82dc07741bba0", 9676],
+  "packs/ko-zh/strokes.json": ["28dfa0a135153d7feb8ad4a252e42c9068517527", 6349270],
+  "packs/exam/zh.txt": ["085c819a9340d967ceaed7f2979303095148f012", 69260]
+ }
+}
