@@ -1,0 +1,61 @@
+{
+  "id": "ja",
+  "names": {
+    "ko": "韓国語",
+    "zh": "中国語",
+    "en": "英語",
+    "fr": "フランス語",
+    "de": "ドイツ語",
+    "es": "スペイン語"
+  },
+  "course": {
+    "order": 3,
+    "nativeName": "日本語",
+    "flag": "🇯🇵",
+    "speechLang": "ja-JP",
+    "script": "kana",
+    "hello": "こんにちは",
+    "levels": "JLPT N5~N3+",
+    "phrases": "../phrases.tsv",
+    "exam": "../exam/ja.txt",
+    "base": "ko",
+    "levelFiles": [
+      {
+        "level": "N5",
+        "file": "n5.tsv"
+      },
+      {
+        "level": "N4",
+        "file": "n4.tsv"
+      },
+      {
+        "level": "N3",
+        "file": "n3.tsv"
+      },
+      {
+        "level": "N3+ ①",
+        "file": "plus1.tsv"
+      },
+      {
+        "level": "N3+ ②",
+        "file": "plus2.tsv"
+      },
+      {
+        "level": "N3+ ③",
+        "file": "plus3.tsv"
+      },
+      {
+        "level": "N3+ ④",
+        "file": "plus4.tsv"
+      },
+      {
+        "level": "N3+ ⑤",
+        "file": "plus5.tsv"
+      },
+      {
+        "level": "N3+ ⑥",
+        "file": "plus6.tsv"
+      }
+    ]
+  }
+}
