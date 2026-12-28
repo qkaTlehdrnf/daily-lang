@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.24.0';
+const APP_VERSION = '0.25.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.25.0', '중국어 언어팩이 약 7MB에서 1MB대로 가벼워졌어요. 한자 획순 데이터는 쓰기 연습을 하고 싶을 때만 따로 받으면 돼요(설정 → 배울 언어, 또는 “쓰고 말하기” 레슨). 받지 않으면 한자 쓰기 대신 다른 문제가 나와요. 이미 받아 둔 획순은 그대로 쓸 수 있고, 필요 없으면 획순만 지울 수 있어요', 'The Chinese course download shrinks from about 7 MB to just over 1 MB. Stroke order data is now optional: get it only if you want to practice writing hanzi (Settings → Courses, or a “Write & speak” lesson). Without it, you get other questions instead. If you already have it, it keeps working, and you can delete just the stroke data', '中国語コースのダウンロードが約7MBから1MB台に軽くなりました。漢字の書き順データは、書く練習をしたいときだけ別に受け取れます（設定 → コース、または書く・話すレッスン）。受け取らない場合は、漢字を書く問題の代わりに別の問題が出ます。すでにある書き順データはそのまま使え、不要ならそれだけ削除できます', 'Le cours de chinois passe d’environ 7 Mo à un peu plus de 1 Mo. L’ordre des traits est désormais facultatif : téléchargez-le seulement si vous voulez vous exercer à écrire les hanzi (dans les réglages ou une leçon d’écriture). Sans lui, d’autres questions prennent le relais. S’il est déjà téléchargé, il reste utilisable et peut être supprimé séparément', 'Der Chinesischkurs schrumpft von etwa 7 MB auf gut 1 MB. Die Strichreihenfolge ist jetzt optional: Lade sie nur, wenn du Hanzi schreiben üben willst (in den Einstellungen oder in einer Schreiblektion). Ohne sie kommen stattdessen andere Aufgaben. Bereits geladene Daten funktionieren weiter und lassen sich einzeln löschen', 'El curso de chino baja de unos 7 MB a poco más de 1 MB. El orden de los trazos ahora es opcional: descárgalo solo si quieres practicar la escritura de hanzi (en Ajustes o en una lección de escritura). Sin él, salen otras preguntas en su lugar. Si ya lo tienes, sigue funcionando y puedes eliminarlo por separado', '中文课程的下载量从约7MB减到1MB多。汉字笔顺数据改为可选：想练习写汉字时再单独下载（在设置或写作课中）。不下载的话，会用其他题目代替写汉字。已经下载的笔顺可以继续使用，不需要时也可以单独删除'],
   ['0.24.0', '채점 화면에서 모르는 단어나 글자를 누르면 바로 뜻이 나와요. 문제 카드, 보기, 정답 문장, 시험 지문까지 모두 눌러 볼 수 있고, 조사·관사나 모양이 바뀐 동사도 뜻을 보여 줘요. 눌러 본 단어와 그 문장은 맞혔더라도 복습에 더 자주 나와요(되돌리기도 돼요)', 'After answering, tap any word or character to see its meaning: in the question, the choices, the answer and exam texts, including small words and changed verb forms. Words you look up, and their sentences, come up more often in reviews even if you were right (you can undo it)', '答え合わせの画面で、知らない単語や文字をタップするとすぐ意味が出ます。問題、選択肢、正解の文、試験の本文まで、助詞や活用した動詞も見られます。調べた単語とその文は、正解でも復習にもっと出ます（元に戻すこともできます）', 'Après la correction, touchez un mot ou un caractère pour voir son sens : question, choix, réponse et textes d’examen, y compris les petits mots et les verbes conjugués. Les mots consultés et leurs phrases reviennent plus souvent en révision, même après une bonne réponse (annulation possible)', 'Nach dem Antworten kannst du jedes Wort oder Zeichen antippen und siehst die Bedeutung: in Frage, Auswahl, Lösung und Prüfungstexten, auch bei kleinen Wörtern und gebeugten Verben. Nachgeschlagene Wörter und ihre Sätze kommen öfter in Wiederholungen, auch wenn du richtig lagst (lässt sich rückgängig machen)', 'Después de responder, toca cualquier palabra o carácter para ver su significado: en la pregunta, las opciones, la respuesta y los textos de examen, incluidas palabras pequeñas y verbos conjugados. Las palabras que consultes y sus frases saldrán más en los repasos, aunque hayas acertado (se puede deshacer)', '判分后，点不认识的单词或汉字就能马上看到意思：题目、选项、正确句子、考试短文都可以点，虚词和变形的动词也有解释。查过的单词和所在的句子，即使答对了也会更常出现在复习里（可以撤销）'],
   ['0.23.0', '시험 탭이 생겼어요! HSK·JLPT·TOEIC·DELF·Goethe·DELE·TOPIK 유형을 따라 새로 만든 문제 617개를 유형별로 풀거나 시간을 재며 모의고사로 풀 수 있어요. 객관식은 모두 5지선다가 되고 “모르겠어요” 버튼이 생겼어요. 맞혔더라도 이해 못한 문장이 있으면 골라 두세요. 뜻을 보여 주고 복습에 자주 다시 내요', 'New Exam tab! 617 new questions modeled on HSK, JLPT, TOEIC, DELF, Goethe, DELE and TOPIK, by question type or as a timed mock test. Multiple choice now has 5 choices and an “I don’t know” button. Even when you’re right, you can mark sentences you didn’t understand, and they come back often in reviews', '「試験」タブができました！HSK・JLPT・TOEIC・DELF・Goethe・DELE・TOPIKの形式にならった新しい問題617問を、形式別にも、時間を計る模擬試験でも解けます。選択問題は5択になり「わかりません」ボタンが付きました。正解でも、わからなかった文を選んでおけば復習で何度も出ます', 'Nouvel onglet Examen ! 617 questions inédites sur le modèle du HSK, JLPT, TOEIC, DELF, Goethe, DELE et TOPIK, par type ou en examen blanc chronométré. Les QCM ont maintenant 5 choix et un bouton « Je ne sais pas ». Même après une bonne réponse, marquez les phrases non comprises : elles reviendront souvent', 'Neuer Tab „Prüfung“! 617 neue Aufgaben nach dem Muster von HSK, JLPT, TOEIC, DELF, Goethe, DELE und TOPIK, nach Aufgabentyp oder als Probeprüfung mit Zeit. Auswahlaufgaben haben jetzt 5 Antworten und einen Knopf „Weiß ich nicht“. Auch bei richtiger Antwort kannst du unverstandene Sätze markieren; sie kommen dann oft wieder', '¡Nueva pestaña Examen! 617 preguntas nuevas según el modelo de HSK, JLPT, TOEIC, DELF, Goethe, DELE y TOPIK, por tipo o como simulacro con tiempo. Las preguntas tienen ahora 5 opciones y un botón «No lo sé». Aunque aciertes, puedes marcar las frases que no entendiste y volverán a menudo en los repasos', '新增“考试”页！617道仿HSK、JLPT、TOEIC、DELF、Goethe、DELE、TOPIK题型的新题，可以按题型练习，也可以计时模拟考试。选择题都改为五选一，并增加“不知道”按钮。即使答对了，也可以选出没看懂的句子，它们会经常出现在复习里'],
   ['0.22.0', '새로 배우는 것보다 복습을 더 많이 해요. 새 단어 레슨도 문제의 절반 이상이 전에 배운 단어이고, 복습할 단어가 쌓이면 새 단어보다 복습을 먼저 권해요. 한 번에 복습하는 단어도 12개에서 20개로 늘었어요', 'You now review more than you learn. Over half the questions in new-word lessons are words you already learned, and when reviews pile up the app suggests them before new words. A review now covers up to 20 words instead of 12', '新しい学習より復習が多くなりました。新しい単語のレッスンでも問題の半分以上が前に習った単語で、復習がたまると新しい単語より先に復習をすすめます。1回の復習も12語から20語に増えました', 'Vous révisez maintenant plus que vous n’apprenez. Dans les leçons de nouveaux mots, plus de la moitié des questions portent sur des mots déjà appris, et si les révisions s’accumulent, l’appli les propose d’abord. Une révision couvre jusqu’à 20 mots au lieu de 12', 'Du wiederholst jetzt mehr, als du neu lernst. Auch in Lektionen mit neuen Wörtern geht es in über der Hälfte der Fragen um bekannte Wörter, und wenn sich Wiederholungen ansammeln, schlägt die App sie zuerst vor. Eine Wiederholung umfasst bis zu 20 statt 12 Wörter', 'Ahora repasas más de lo que aprendes. En las lecciones de palabras nuevas, más de la mitad de las preguntas son de palabras ya aprendidas, y si se acumulan repasos, la app los propone primero. Cada repaso incluye hasta 20 palabras en vez de 12', '现在复习比学新内容更多。新单词课里一半以上的题目是以前学过的单词，待复习的单词积累起来时，会建议先复习再学新词。每次复习的单词也从12个增加到20个'],
@@ -249,6 +250,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Microphone permission is needed. You can skip with the button below.',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'Speech recognition isn\'t available. Skip with the button below.',
     '획순대로 써 보세요': 'Write it in stroke order',
+    '한자 쓰기 연습 (선택)': 'Hanzi writing practice (optional)',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': 'Get the stroke data to practice writing hanzi by hand. You can learn everything without it, too.',
+    '획순 데이터 {size} 받음': 'Stroke data downloaded ({size})',
+    '획순 받기 ({size})': 'Get stroke data ({size})',
+    '획순 지우기': 'Delete stroke data',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': 'Delete the stroke data? ({size})\nOther questions will replace hanzi writing. You can download it again anytime.',
+    '병음을 입력하고 소리 내어 말하는 연습': 'Type pinyin and speak out loud',
     '획순 보기': 'Show strokes',
     '작게': 'Smaller',
     '크게': 'Bigger',
@@ -646,6 +654,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'マイクの許可が必要です。下のボタンでスキップできます。',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': '音声認識が使えません。下のボタンでスキップしてください。',
     '획순대로 써 보세요': '書き順どおりに書いてください',
+    '한자 쓰기 연습 (선택)': '漢字を書く練習（任意）',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': '書き順データを受け取ると、手で漢字を書く問題が出ます。なくても、ほかの問題ですべて学べます。',
+    '획순 데이터 {size} 받음': '書き順データ受け取り済み（{size}）',
+    '획순 받기 ({size})': '書き順を受け取る（{size}）',
+    '획순 지우기': '書き順を削除',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': '書き順データを削除しますか？（{size}）\n漢字を書く問題の代わりに別の問題が出ます。いつでも受け取り直せます。',
+    '병음을 입력하고 소리 내어 말하는 연습': 'ピンインを入力し、声に出して話す練習',
     '획순 보기': '書き順を見る',
     '작게': '小さく',
     '크게': '大きく',
@@ -1043,6 +1058,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'L\'accès au micro est nécessaire. Vous pouvez passer avec le bouton ci-dessous.',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'La reconnaissance vocale n\'est pas disponible. Passez avec le bouton ci-dessous.',
     '획순대로 써 보세요': 'Écrivez-le dans l\'ordre des traits',
+    '한자 쓰기 연습 (선택)': 'Écriture des hanzi (facultatif)',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': 'Avec les données de traits, vous écrivez les hanzi à la main. Sans elles, vous pouvez tout apprendre avec les autres questions.',
+    '획순 데이터 {size} 받음': 'Données de traits téléchargées ({size})',
+    '획순 받기 ({size})': 'Télécharger les traits ({size})',
+    '획순 지우기': 'Supprimer les traits',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': 'Supprimer les données de traits ? ({size})\nD’autres questions remplaceront l’écriture des hanzi. Vous pourrez les retélécharger à tout moment.',
+    '병음을 입력하고 소리 내어 말하는 연습': 'Saisir le pinyin et parler à voix haute',
     '획순 보기': 'Voir les traits',
     '작게': 'Plus petit',
     '크게': 'Plus grand',
@@ -1440,6 +1462,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Mikrofonzugriff wird benötigt. Mit dem Knopf unten kannst du überspringen.',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'Spracherkennung ist nicht verfügbar. Überspring mit dem Knopf unten.',
     '획순대로 써 보세요': 'Schreib es in der Strichreihenfolge',
+    '한자 쓰기 연습 (선택)': 'Hanzi schreiben üben (optional)',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': 'Mit den Strichdaten schreibst du Hanzi von Hand. Auch ohne sie lernst du alles mit den anderen Aufgaben.',
+    '획순 데이터 {size} 받음': 'Strichdaten geladen ({size})',
+    '획순 받기 ({size})': 'Strichdaten laden ({size})',
+    '획순 지우기': 'Strichdaten löschen',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': 'Strichdaten löschen? ({size})\nStatt Hanzi zu schreiben, bekommst du andere Aufgaben. Du kannst sie jederzeit erneut laden.',
+    '병음을 입력하고 소리 내어 말하는 연습': 'Pinyin tippen und laut sprechen',
     '획순 보기': 'Striche zeigen',
     '작게': 'Kleiner',
     '크게': 'Größer',
@@ -1837,6 +1866,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': 'Hace falta acceso al micrófono. Puedes saltarlo con el botón de abajo.',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': 'El reconocimiento de voz no está disponible. Sáltalo con el botón de abajo.',
     '획순대로 써 보세요': 'Escríbelo siguiendo el orden de los trazos',
+    '한자 쓰기 연습 (선택)': 'Práctica de escritura de hanzi (opcional)',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': 'Con los datos de trazos practicas los hanzi a mano. Sin ellos también puedes aprenderlo todo con las demás preguntas.',
+    '획순 데이터 {size} 받음': 'Datos de trazos descargados ({size})',
+    '획순 받기 ({size})': 'Descargar trazos ({size})',
+    '획순 지우기': 'Eliminar trazos',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': '¿Eliminar los datos de trazos? ({size})\nEn lugar de escribir hanzi saldrán otras preguntas. Puedes volver a descargarlos cuando quieras.',
+    '병음을 입력하고 소리 내어 말하는 연습': 'Escribir en pinyin y hablar en voz alta',
     '획순 보기': 'Mostrar trazos',
     '작게': 'Más pequeño',
     '크게': 'Más grande',
@@ -2234,6 +2270,13 @@ const UI_TEXT = {
     '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.': '需要麦克风权限。可以用下面的按钮跳过。',
     '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.': '无法使用语音识别。请用下面的按钮跳过。',
     '획순대로 써 보세요': '按笔顺写一写',
+    '한자 쓰기 연습 (선택)': '写汉字练习（可选）',
+    '획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.': '下载笔顺数据后，会出现手写汉字的题目。不下载也可以通过其他题目学完全部内容。',
+    '획순 데이터 {size} 받음': '已下载笔顺数据（{size}）',
+    '획순 받기 ({size})': '下载笔顺（{size}）',
+    '획순 지우기': '删除笔顺',
+    '획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.': '要删除笔顺数据吗？（{size}）\n写汉字的题目会换成其他题目。随时可以重新下载。',
+    '병음을 입력하고 소리 내어 말하는 연습': '输入拼音并开口说的练习',
     '획순 보기': '查看笔顺',
     '작게': '缩小',
     '크게': '放大',
@@ -2793,10 +2836,20 @@ const idb = (() => {
 })();
 const PACKS_KEY = 'daily-lang:packs';  // { [팩 id]: { files: {경로: git 해시}, at } }
 function installedPacks() { try { return JSON.parse(localStorage.getItem(PACKS_KEY)) || {}; } catch (e) { return {}; } }
-function setInstalled(all) { try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
+let strokeOwned = null;  // 받아 둔 파일 경로 모음 (hasStrokes가 화면을 그릴 때 아주 자주 불려서 기억해 둡니다)
+function setInstalled(all) { strokeOwned = null; try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
 const isInstalled = id => !!installedPacks()[id];
 const packById = id => allPacks.find(p => p.id === id);
-const packFiles = p => Object.keys(p.files || {});
+// 한자 획순(p.strokes)은 팩의 대부분을 차지해서 팩과 함께 받지 않고, 쓰기 연습을 하고 싶은 사람만 따로 받습니다(installStrokes)
+const packFiles = p => Object.keys(p.files || {}).filter(f => f !== p.strokes);
+const strokeSize = p => (p.strokes && p.files[p.strokes] ? p.files[p.strokes].size : 0);
+const packSize = p => (p.size || 0) - strokeSize(p);
+// 획순 파일은 여러 중국어 팩이 같이 쓰므로, 어느 팩으로 받았든 있으면 됩니다
+function hasStrokes(p) {
+  if (!p || !p.strokes) return false;
+  if (!strokeOwned) strokeOwned = new Set(Object.values(installedPacks()).flatMap(r => Object.keys(r.files || {})));
+  return strokeOwned.has(p.strokes);
+}
 const packUrl = path => (NATIVE ? `${RAW_BASE}${path.split('/').map(encodeURIComponent).join('/')}?t=${Date.now()}` : path);
 const fmtSize = b => (b >= 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)}MB` : `${Math.max(1, Math.round(b / 1024))}KB`);
 async function gitSha(text) {
@@ -2831,6 +2884,8 @@ async function installPack(id, onProgress = () => {}, only = null) {
     shas[f] = (await gitSha(t)) || p.files[f].sha;
   }
   const all = installedPacks();
+  // 획순을 이미 받아 뒀으면 이 팩도 쓰는 것으로 적어 둡니다(다른 중국어 팩을 지워도 남게)
+  if (!only && hasStrokes(p) && await idb.get(p.strokes) != null) shas[p.strokes] = Object.values(all).find(r => r.files && r.files[p.strokes]).files[p.strokes];
   const prev = (all[id] && all[id].files) || {};
   all[id] = { files: only ? { ...prev, ...shas } : shas, at: new Date().toISOString() };
   setInstalled(all);
@@ -2852,6 +2907,20 @@ async function removePack(id) {
   if (rec) await Promise.all(Object.keys(rec.files || {}).filter(f => !keep.has(f)).map(f => idb.del(f)));
   setInstalled(all);
 }
+// 한자 획순만 받기·지우기. 같은 파일을 쓰는 설치된 팩 모두에 적습니다.
+async function installStrokes(p, onProgress) {
+  await installPack(p.id, onProgress, [p.strokes]);
+  const all = installedPacks(), sha = all[p.id].files[p.strokes];
+  for (const id of Object.keys(all)) { const q = packById(id); if (q && q.strokes === p.strokes) all[id].files = { ...all[id].files, [p.strokes]: sha }; }
+  setInstalled(all);
+}
+async function removeStrokes(p) {
+  const all = installedPacks();
+  Object.values(all).forEach(r => { if (r.files) delete r.files[p.strokes]; });
+  setInstalled(all);
+  strokeMap = null;
+  await idb.del(p.strokes);
+}
 // 저장소에서 바뀐 파일만 다시 받기 (설치된 팩 전부, 조용히 뒤에서)
 async function refreshPacks() {
   const all = installedPacks();
@@ -2860,7 +2929,7 @@ async function refreshPacks() {
     const p = packById(id);
     if (!p) continue;
     const have = all[id].files || {};
-    const stale = packFiles(p).filter(f => have[f] !== p.files[f].sha);
+    const stale = packFiles(p).concat(have[p.strokes] && p.files[p.strokes] ? p.strokes : []).filter(f => have[f] !== p.files[f].sha);
     if (!stale.length) continue;
     try { await installPack(id, undefined, stale); if (lang && id === lang.id) changedCurrent = true; } catch (e) { /* 다음에 다시 */ }
   }
@@ -2884,7 +2953,6 @@ async function adoptLegacy(id) {
   if (!p || id !== 'ko-zh') return false;
   const shas = {};
   for (const f of packFiles(p)) {
-    if (f === p.strokes) continue;  // 획순은 쓸 때 따로 찾습니다
     const t = await readLegacy(f);
     if (t == null) return false;
     await idb.set(f, t); shas[f] = 'legacy';
@@ -3043,6 +3111,7 @@ function lessonsOf(unit) {
     ...k,
     title: tr(k.kind === 'sound' && !lang.tones ? '듣기' : k.title),
     desc: tr(k.kind === 'sound' && !lang.tones ? '여러 목소리로 듣고 발음을 구별하는 연습'
+      : k.kind === 'skill' && lang.writing && !canWrite() ? '병음을 입력하고 소리 내어 말하는 연습'
       : k.kind === 'skill' && lang.typing === 'kana' ? '히라가나로 직접 입력하고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
       : k.kind === 'skill' && lang.typing === 'hangul' ? '한글로 직접 쓰고(로마자로 쳐도 돼요) 소리 내어 말하는 연습'
       : k.kind === 'skill' && lang.typing === 'spelling' ? '철자를 직접 쓰고 소리 내어 말하는 연습' : k.desc),
@@ -4583,7 +4652,9 @@ function exType(w, mode = 'type') {
   return { type: 'type', mode, w };
 }
 const exSpeak = (w, sentence = false) => (canListen() ? { type: 'speak', mode: sentence && w.ex ? 'speakSentence' : 'speak', w } : exChoice(w, sentence ? 'listenSentence' : 'word'));
-const exWrite = w => (lang.writing && window.HanziWriter ? { type: 'write', mode: 'write', w } : exType(w, 'koType'));
+// 한자 쓰기는 획순 데이터를 받은 사람에게만 냅니다
+const canWrite = () => !!(lang.writing && window.HanziWriter && hasStrokes(lang));
+const exWrite = w => (canWrite() ? { type: 'write', mode: 'write', w } : exType(w, 'koType'));
 // 문제 하나 만들기: 이름표로 고르면 그 형태로 만들어 줍니다
 const SENTENCE_KINDS = new Set(['build', 'buildListen', 'speakSentence', 'cloze', 'contextMeaning', 'sentenceMeaning', 'listenSentence', 'koSentence']);
 function makeEx(w, kind) {
@@ -4616,9 +4687,9 @@ function buildLesson(lesson) {
     ex.splice(5, 0, exMatch(ws));
     ex.push(...spread(ws, ['listen', T || lang.readingQuiz ? 'wordPinyin' : 'listenMeaning']).slice(0, 2));
   } else if (k === 'skill') {
-    const short = lang.writing ? shuffle(ws.filter(w => w.word.length <= 2)) : [];
+    const short = canWrite() ? shuffle(ws.filter(w => w.word.length <= 2)) : [];
     short.slice(0, 3).forEach(w => ex.push(exWrite(w)));
-    ex.push(...spread(ws, ['type', 'koType', 'speak', 'dictation', 'word']).slice(0, lang.writing ? 8 : 10));
+    ex.push(...spread(ws, ['type', 'koType', 'speak', 'dictation', 'word']).slice(0, canWrite() ? 8 : 10));
     ex.splice(0, ex.length, ...shuffle(ex));
   } else if (k === 'sentence') {
     ex.push(...spread(ws, ['build', 'contextMeaning', 'cloze', 'sentenceMeaning', 'buildListen', 'koSentence', 'listenSentence', 'speakSentence']));
@@ -5392,6 +5463,7 @@ function openLesson(key) {
   const done = isDone(l);
   // 새 단어를 나가기 전에, 쌓인 복습부터 권합니다(그냥 시작할 수도 있어요)
   const due = !done && l.kind === 'new' ? dueWords().length : 0, first = due >= REVIEW_FIRST;
+  const offer = l.kind === 'skill' && lang.writing && window.HanziWriter && strokeSize(lang) && !hasStrokes(lang);
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
   sheet.innerHTML = `
@@ -5402,17 +5474,43 @@ function openLesson(key) {
       <div class="chips">${l.words.map(w => `<span class="chip zh">${esc(w.word)}</span>`).join('')}</div>
       ${first ? `<p class="small">🔁 ${tr('복습할 단어 {n}개가 기다려요', { n: due })}</p><button class="btn-block" id="go-review">${tr('복습 먼저 하기')}</button>` : ''}
       <button class="${first ? 'btn-ghost ' : ''}btn-block" id="go">${done ? tr('다시 하기 (+5 XP)') : tr('시작하기 (+10 XP)')}</button>
+      ${offer ? `<button class="btn-ghost" id="go-strokes">✍️ ${tr('획순 받기 ({size})', { size: fmtSize(strokeSize(lang)) })}</button><p class="small muted">${tr('획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.')}</p>` : ''}
     </div>`;
   document.body.appendChild(sheet);
   sheet.addEventListener('click', e => { if (e.target === sheet) sheet.remove(); });
   sheet.querySelector('#go').addEventListener('click', () => { sheet.remove(); startSession('lesson', l); });
+  if (offer) sheet.querySelector('#go-strokes').addEventListener('click', e => getStrokes(e.currentTarget, lang, () => { sheet.remove(); openLesson(key); }));
   if (first) sheet.querySelector('#go-review').addEventListener('click', () => { sheet.remove(); startSession('review'); });
 }
 
 /* ================= 언어팩 고르기 =================
    처음 켜면 배울 언어를 고르고, 고른 것만 내려받습니다. 설정에서 더 받거나 지울 수 있어요. */
 function packMeta(p) {
-  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · ${tr('단어 {n}개', { n: Number(p.words || 0).toLocaleString(uiLocale()) })} · ${fmtSize(p.size || 0)}`;
+  return `${esc(p.levels || p.courses.map(c => c.level).join(' · '))} · ${tr('단어 {n}개', { n: Number(p.words || 0).toLocaleString(uiLocale()) })} · ${fmtSize(packSize(p))}`;
+}
+// 받아 둔 중국어 팩 아래에 붙는 "한자 쓰기 연습(선택)" 줄
+function strokeRow(p) {
+  if (!strokeSize(p) || !isInstalled(p.id)) return '';
+  const size = fmtSize(strokeSize(p)), has = hasStrokes(p);
+  return `<div class="card pack-row stroke-row">
+      <span class="pack-flag">✍️</span>
+      <div class="grow"><b>${tr('한자 쓰기 연습 (선택)')}</b>
+        <div class="small muted">${has ? tr('획순 데이터 {size} 받음', { size }) : tr('획순 데이터를 받으면 손으로 한자를 쓰는 문제가 나와요. 없어도 다른 문제로 다 배울 수 있어요.')}</div>
+        ${has ? '' : `<button class="btn-small" data-strokes="${esc(p.id)}">⬇️ ${tr('획순 받기 ({size})', { size })}</button>`}</div>
+      ${has ? `<div class="pack-act"><button class="btn-small ghost" data-strokes-del="${esc(p.id)}" aria-label="${tr('획순 지우기')}">🗑</button></div>` : ''}
+    </div>`;
+}
+// 획순 받기 버튼 하나를 눌렀을 때: 버튼에 진행률을 보여 주고, 받으면 after()
+async function getStrokes(btn, p, after) {
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = tr('받는 중…');
+  try { await installStrokes(p, (d, t) => { btn.textContent = `${Math.round(d / t * 100)}%`; }); }
+  catch (e) {
+    btn.disabled = false; btn.textContent = label;
+    return alert(tr('내려받지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요.'));
+  }
+  if (btn.isConnected) after();
 }
 function packRow(p) {
   const inst = isInstalled(p.id), cur = lang && lang.id === p.id;
@@ -5446,10 +5544,17 @@ function bindPackRows(after) {
       after();
     }
   });
+  on('[data-strokes]', 'click', e => getStrokes(e.currentTarget, packById(e.currentTarget.dataset.strokes), after));
+  on('[data-strokes-del]', 'click', async e => {
+    const p = packById(e.currentTarget.dataset.strokesDel);
+    if (!confirm(tr('획순 데이터를 지울까요? ({size})\n한자 쓰기 문제 대신 다른 문제가 나와요. 언제든 다시 받을 수 있어요.', { size: fmtSize(strokeSize(p)) }))) return;
+    await removeStrokes(p);
+    after();
+  });
   on('[data-use]', 'click', e => useCourse(e.currentTarget.dataset.use));
   on('[data-del]', 'click', async e => {
     const p = packById(e.currentTarget.dataset.del);
-    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(p.size || 0) }))) return;
+    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(packSize(p) + (hasStrokes(p) ? strokeSize(p) : 0)) }))) return;
     await removePack(p.id);
     after();
   });
@@ -5487,7 +5592,7 @@ function coursePicker() {
       <p class="muted">${tr('배우고 싶은 언어만 내려받아요. 나중에 설정에서 더 받거나 지울 수 있어요.')}</p>
     </div>
     <div class="row spread native-now"><span class="small muted">${me.flag} ${tr('{L}로 배우는 과정', { L: esc(me.name) })}</span><button class="btn-small ghost" id="change-native">${tr('쓰는 언어 바꾸기')}</button></div>
-    <div class="list packs">${languages.map(packRow).join('')}</div>
+    <div class="list packs">${languages.map(p => packRow(p) + strokeRow(p)).join('')}</div>
     ${backHome()}
   `);
   on('#change-native', 'click', nativePicker);
@@ -5570,7 +5675,7 @@ function showBootProgress(p, d, t) {
   render(`<div class="spacer"></div><div class="center big-emoji">${p.flag}</div>
     <h2 class="center">${tr('{L} 언어팩 받는 중…', { L: esc(p.name) })} <span id="bootpct">${pct}%</span></h2>
     <div class="progress"><i id="bootbar" style="width:${pct}%"></i></div>
-    <p class="center small muted">${tr('처음 한 번만 받아요 ({size})', { size: fmtSize(p.size || 0) })}</p><div class="spacer"></div>`);
+    <p class="center small muted">${tr('처음 한 번만 받아요 ({size})', { size: fmtSize(packSize(p)) })}</p><div class="spacer"></div>`);
 }
 
 /* ================= 세션 ================= */
@@ -7017,7 +7122,7 @@ function settings() {
       <div class="row spread"><span>${nativeById(st.native || 'ko').flag} ${esc(nativeById(st.native || 'ko').name)}</span><button class="btn-small ghost" id="change-native">${tr('바꾸기')}</button></div></section>
     <section class="card stack"><h2>${tr('배울 언어')}</h2>
       <p class="small muted">${tr('{L}로 배우는 과정이에요. 필요한 언어만 받아 두면 앱 용량이 작게 유지돼요. 지워도 학습 기록은 남아요.', { L: esc(nativeById(st.native || 'ko').name) })}</p>
-      ${languages.length ? `<div class="list packs">${languages.map(packRow).join('')}</div>` : `<p class="small muted">${tr('이 언어로 배우는 과정은 아직 준비 중이에요.')}</p>`}</section>
+      ${languages.length ? `<div class="list packs">${languages.map(p => packRow(p) + strokeRow(p)).join('')}</div>` : `<p class="small muted">${tr('이 언어로 배우는 과정은 아직 준비 중이에요.')}</p>`}</section>
     <section class="card stack"><h2>${tr('하루 목표')}</h2>
       ${seg('goal', [[10, tr('가볍게 10')], [20, tr('보통 20')], [30, tr('열심히 30')], [50, tr('집중 50')]], st.dailyGoal)}
       <p class="small muted">${tr('레슨 하나에 10~15 XP예요.')}</p></section>
