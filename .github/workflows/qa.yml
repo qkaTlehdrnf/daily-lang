@@ -1,0 +1,54 @@
+# 검수: 앱에 나가기 전에 틀린 발음, 깨진 화면, 안 맞는 버전 번호를 잡습니다. 하는 일은 qa/README.md
+# PR마다 돌고, main에서는 android.yml 이 불러서 통과해야 릴리스를 만듭니다.
+name: 검수
+
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    name: 발음·예문·버전
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2  # 바로 앞(병합될 main)과 견주려고
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - uses: actions/cache@v4
+        with:
+          path: qa/.cache
+          key: ipa-dict-${{ hashFiles('qa/readings.mjs') }}
+      - run: npm ci --prefix qa --omit=dev
+      - name: 자동 생성 파일이 원본과 같은지
+        run: node scripts/build-langs.mjs --check && node scripts/build-packs.mjs --check
+      - name: 발음과 예문
+        if: always()
+        run: node qa/content.mjs
+      - name: 버전 번호
+        if: always()
+        run: node qa/release.mjs
+        env:
+          QA_BASE: ${{ github.event_name != 'workflow_dispatch' && 'HEAD^1' || '' }}
+
+  app:
+    name: 앱 화면
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: qa/package-lock.json
+      - run: npm ci --prefix qa
+      - run: npx playwright install --with-deps --only-shell chromium
+        working-directory: qa
+      - run: node qa/app.mjs

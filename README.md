@@ -205,7 +205,8 @@ android/                        Capacitor 안드로이드 프로젝트
 capacitor.config.json, scripts/build-web.mjs   앱에 넣을 웹 파일 준비 (언어팩은 넣지 않음)
 scripts/build-packs.mjs         옛 앱(v0.25까지)용 목록 packs/index.json 만들기
 .github/workflows/android.yml   APK 자동 빌드와 릴리스
-.github/workflows/packs.yml     언어팩 목록이 최신인지 확인
+.github/workflows/qa.yml        검수: PR마다 발음·예문·화면·버전 검사 (아래 "검수")
+qa/                             검수 도구와 확인해 둔 목록 (앱에는 들어가지 않음)
 sw.js                           오프라인 캐시
 manifest.webmanifest, icons/    설치용 정보
 vendor/                         Hanzi Writer
@@ -236,7 +237,11 @@ scripts/build-langs.mjs         langs/index.json 과 옛 앱용 packs/<아는 �
 
 문장을 고칠 때는 `langs/<언어>/sentence/`에서 한 줄만 고치면 그 문장을 쓰는 모든 조합에 반영됩니다. 단어를 추가할 때는 안 쓰는 새 번호를 정해 `course`에 적고, 모든 언어의 `sentence`와 `meaning`에 같은 번호로 한 줄씩 넣습니다. 이미 있는 번호는 다른 뜻으로 다시 쓰지 않고, 같은 번호는 모든 언어에서 같은 이름의 파일에 둡니다(앱이 급수마다 필요한 파일만 받습니다).
 
-`node scripts/build-langs.mjs` → `node scripts/build-packs.mjs` 순서로 실행해 함께 커밋합니다. CI가 둘 다 `--check`로 확인합니다.
+`node scripts/build-langs.mjs` → `node scripts/build-packs.mjs` 순서로 실행해 함께 커밋합니다. CI가 둘 다 `--check`로 확인합니다. 단어나 발음을 고쳤으면 검수도 돌려 봅니다([qa/README.md](qa/README.md)).
+
+### 검수 (`qa/`)
+
+PR을 올릴 때마다 단어·예문의 발음을 공개 사전과 견주고, 앱을 실제로 띄워 문제를 풀고, 버전 번호를 확인합니다. 하나라도 걸리면 실패합니다. 하는 일과 걸렸을 때 고치는 방법은 [qa/README.md](qa/README.md)에 있습니다.
 
 만들어진 단어 파일에서 `## 단원 제목 😀` 줄이 새 단원을 시작하고, `#`으로 시작하는 줄은 주석입니다. 단원마다 레슨 6개가 자동으로 만들어집니다.
 

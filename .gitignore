@@ -7,3 +7,6 @@ android/local.properties
 android/app/src/main/assets/public/
 android/capacitor-cordova-android-plugins/
 *.apk
+qa/node_modules/
+qa/.cache/
+qa/todo.tsv
