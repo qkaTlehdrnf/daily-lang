@@ -9,15 +9,22 @@
 //   langs/<언어>/meaning/*.tsv        뜻 번호(g…)·단원 제목 번호(t…) \t 이 언어로 쓴 뜻
 // 번호는 저장소 전체에서 하나뿐이고 바꾸지 않습니다. 파일은 보기 좋게 나눈 것일 뿐, 어느 파일에 있든 번호로 찾습니다.
 // 일본어 예문의 띄어쓰기는 배우는 쪽에서 타일을 나누는 자리라서, 뜻으로 보여 줄 때는 붙입니다.
-//   node scripts/build-langs.mjs          → packs/ 다시 쓰기
+// 같은 번호는 모든 언어에서 같은 이름의 파일(예: common-1.tsv, zh-hsk1.tsv)에 둡니다. 앱이 급수마다 필요한 파일만 받기 위해서예요.
+//
+// 만드는 것: ① langs/index.json: 앱이 읽는 언어 목록(파일·크기·git 해시, 급수마다 필요한 파일 이름). 앱은 이것을 보고 두 언어의 파일을 받아 직접 이어 붙입니다.
+//            ② packs/<조합>/: v0.25 까지의 앱이 읽는 이어 붙인 파일. 옛 앱이 남아 있는 동안만 같이 만듭니다.
+//   node scripts/build-langs.mjs          → 다시 쓰기
 //   node scripts/build-langs.mjs --check  → 최신이 아니거나 빠진 번호가 있으면 실패 (CI용)
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { posix } from 'node:path';
 
 const check = process.argv.includes('--check');
 const errors = [], warnings = [];
 const readLines = p => readFileSync(p, 'utf8').replace(/\r/g, '').split('\n').filter(l => l.trim());
 const fail = list => { console.error(list.slice(0, 40).join('\n') + (list.length > 40 ? `\n… 외 ${list.length - 40}개` : '')); process.exit(1); };
 
+const poolOf = new Map();  // 번호 → 파일 이름 (모든 언어가 같아야 함)
 // 번호 → 글. 한 언어 안에서 같은 번호가 두 번 나오면 오류
 function readTable(dir) {
   const table = new Map();
@@ -28,7 +35,11 @@ function readTable(dir) {
     const where = `${dir}/${f} ${i + 1}번째 줄`;
     if (!/^[sgt][0-9a-z]+$/.test(id) || !text || !text.trim() || rest.length) errors.push(`${where}: "번호 ⇥ 글" 두 칸이어야 해요: ${l}`);
     else if (table.has(id)) errors.push(`${where}: 번호 ${id} 가 두 번 나와요`);
-    else table.set(id, text);
+    else {
+      table.set(id, text);
+      if (!poolOf.has(id)) poolOf.set(id, f);
+      else if (poolOf.get(id) !== f) errors.push(`${where}: 번호 ${id} 는 다른 언어에서 ${poolOf.get(id)} 에 있어요. 같은 이름의 파일에 넣어 주세요`);
+    }
   });
   return table;
 }
@@ -70,6 +81,7 @@ if (errors.length) fail(errors);
 const outputs = new Map();  // 경로 → 내용
 const wanted = new Set();   // 만들어질 팩 폴더
 const used = new Set();     // 과정에서 쓰인 번호
+const without = new Map();  // 언어 → 아직 다 옮기지 않아 뜻을 보여 줄 수 없는 급수 ["zh/hsk1.tsv", …]
 const native = (L, id) => { const t = L.sentence.get(id); return t && L.id === 'ja' ? t.replaceAll(' ', '') : t; };
 
 for (const to of langs.values()) {
@@ -92,7 +104,7 @@ for (const to of langs.values()) {
       const ids = c.rows.flatMap(r => (r.title ? [r.title] : [r.gloss, ...r.sents]));
       const missing = ids.filter(i => !(i[0] === 's' ? from.sentence : from.meaning).has(i));
       // 아직 안 옮긴 급수는 이 조합에서 뺍니다. 일부만 옮긴 급수는 실수로 보되, 옮기는 중인 새 언어(lang.json 의 "partial": true)는 봐줍니다
-      if (missing.length && (from.partial || missing.length === ids.length)) continue;
+      if (missing.length && (from.partial || missing.length === ids.length)) { without.set(from.id, [...(without.get(from.id) || []), `${to.id}/${c.file}`]); continue; }
       if (missing.length) { errors.push(`${id} ${c.file}: ${from.dir} 에 없는 번호 ${missing.length}개 (${missing.slice(0, 5).join(', ')}…)`); continue; }
       courses.push(c);
       // 첫 줄 설명은 예전 생성기가 쓰던 글을 그대로 둡니다. 한 글자라도 달라지면 git 해시가 바뀌어서 모든 사용자가 팩을 다시 받게 됩니다.
@@ -128,6 +140,29 @@ for (const L of langs.values()) {
   if (unused.length) warnings.push(`${L.dir}: 어느 과정에서도 안 쓰는 번호 ${unused.length}개 (${unused.slice(0, 5).join(', ')})`);
 }
 if (warnings.length) console.warn(warnings.join('\n'));
+
+// 앱이 읽는 언어 목록. 조합이 아니라 언어마다 한 칸이라 언어가 늘어도 그만큼만 커집니다
+const fileInfo = p => { const buf = readFileSync(p); return [createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex'), buf.length]; };
+const index = { schema: 2, langs: {}, shared: {} };
+for (const L of langs.values()) {
+  const out = index.langs[L.id] = { names: L.names };
+  if (without.has(L.id)) out.without = without.get(L.id);
+  if (L.course) {
+    const { base, levelFiles, ...info } = L.course;
+    // 여러 조합이 같이 쓰는 파일(획순·보조 단어·실전 표현·시험)은 packs/ 에 있습니다
+    for (const k of ['extraWords', 'strokes', 'phrases', 'exam']) if (info[k]) {
+      info[k] = posix.normalize(`packs/${base}-${L.id}/${info[k]}`);
+      index.shared[info[k]] = fileInfo(info[k]);
+    }
+    out.course = { ...info, courses: L.levels.map(c => ({
+      level: c.level, file: c.file, words: c.rows.filter(r => r.word).length, units: c.rows.filter(r => r.title).length,
+      pools: [...new Set(c.rows.flatMap(r => (r.title ? [r.title] : [r.gloss, ...r.sents])).map(i => poolOf.get(i)))].sort(),
+    })) };
+  }
+  out.files = {};
+  for (const kind of ['course', 'meaning', 'reading', 'sentence']) if (existsSync(`${L.dir}/${kind}`)) for (const f of readdirSync(`${L.dir}/${kind}`).sort()) out.files[`${kind}/${f}`] = fileInfo(`${L.dir}/${kind}/${f}`);
+}
+outputs.set('langs/index.json', JSON.stringify(index, null, 1).replace(/\[\s+("[0-9a-f]{40}"),\s+(\d+)\s+\]/g, '[$1, $2]') + '\n');
 
 // 이 스크립트가 만드는 종류의 파일 중 이제 필요 없는 것 (strokes.json, extra.txt 같은 공용 파일은 건드리지 않습니다)
 const stale = [];

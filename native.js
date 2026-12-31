@@ -30,10 +30,10 @@
        옛 APK도 나머지 업데이트는 앱 안에서 계속 받아야 해요. nativeMin 은 새 코드가 옛 APK에서 아예 돌지 않을 때만 올립니다
        (그러면 설치된 APK가 그보다 낮은 앱은 바로 업데이트하지 않고 APK를 받으라고 알려 줍니다).
      - 새 APK를 설치하면 Capacitor가 저장해 둔 폴더를 무시하고 APK에 든 파일로 시작합니다. */
-  // 언어팩(packs/의 단어·예문)은 앱 본체가 아니라 사용자가 고른 것만 app.js 가 따로 받습니다. 목록(packs/index.json)만 앱에 들어 있어요.
-  const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'vendor/', 'packs/index.json'];
+  // 언어 데이터(langs/, packs/)는 앱 본체가 아니라 사용자가 고른 것만 app.js 가 따로 받습니다. 목록(index.json)만 앱에 들어 있어요.
+  const WEB_ROOTS = ['index.html', 'style.css', 'app.js', 'native.js', 'sw.js', 'manifest.webmanifest', 'icons/', 'vendor/', 'langs/index.json', 'packs/index.json'];
   const isWeb = p => WEB_ROOTS.some(r => (r.endsWith('/') ? p.startsWith(r) : p === r));
-  const isCode = p => isWeb(p) && !p.startsWith('packs/');  // 언어팩 목록은 app.js 가 따로 최신으로 받습니다
+  const isCode = p => isWeb(p) && !/^(langs|packs)\//.test(p);  // 언어팩 목록은 app.js 가 따로 최신으로 받습니다
   const LIVE = 'web/live';
   const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
   async function getJson(url) { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) throw new Error(`${r.status} ${url}`); return r.json(); }

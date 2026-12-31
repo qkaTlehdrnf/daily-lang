@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.25.0';
+const APP_VERSION = '0.26.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.26.0', '언어 데이터를 언어마다 한 벌로 정리했어요. 두 번째 언어부터는 이미 받은 파일을 같이 써서 더 적게 받아요. 처음 한 번 뒤에서 새 파일(언어마다 약 1~2MB)을 받아 바꾸고, 학습 기록은 그대로예요', 'Course data is now stored once per language. From your second course on, files you already have are reused, so downloads are smaller. The app switches over once in the background (about 1–2 MB per course), and your progress stays as it is', '言語データを言語ごとに1つにまとめました。2つ目の言語からは、すでに受け取ったファイルを共有するのでダウンロードが小さくなります。最初に一度だけ裏で新しいファイル（1言語あたり約1〜2MB）に切り替わり、学習記録はそのままです', 'Les données sont désormais rangées une seule fois par langue. Dès le deuxième cours, les fichiers déjà reçus sont réutilisés et le téléchargement est plus léger. L’appli fait le changement une fois en arrière-plan (environ 1 à 2 Mo par cours) et votre progression reste intacte', 'Die Sprachdaten liegen jetzt nur noch einmal pro Sprache vor. Ab dem zweiten Kurs werden vorhandene Dateien mitbenutzt, der Download wird also kleiner. Die App stellt einmalig im Hintergrund um (etwa 1–2 MB pro Kurs), dein Fortschritt bleibt erhalten', 'Los datos ahora se guardan una sola vez por idioma. A partir del segundo curso se reutilizan los archivos que ya tienes, así que la descarga es menor. La app hace el cambio una vez en segundo plano (unos 1–2 MB por curso) y tu progreso no cambia', '语言数据改为每种语言只存一份。从第二门语言开始会共用已下载的文件，下载量更小。应用会在后台自动切换一次（每门课程约1～2MB），学习记录保持不变'],
   ['0.25.0', '중국어 언어팩이 약 7MB에서 1MB대로 가벼워졌어요. 한자 획순 데이터는 쓰기 연습을 하고 싶을 때만 따로 받으면 돼요(설정 → 배울 언어, 또는 “쓰고 말하기” 레슨). 받지 않으면 한자 쓰기 대신 다른 문제가 나와요. 이미 받아 둔 획순은 그대로 쓸 수 있고, 필요 없으면 획순만 지울 수 있어요', 'The Chinese course download shrinks from about 7 MB to just over 1 MB. Stroke order data is now optional: get it only if you want to practice writing hanzi (Settings → Courses, or a “Write & speak” lesson). Without it, you get other questions instead. If you already have it, it keeps working, and you can delete just the stroke data', '中国語コースのダウンロードが約7MBから1MB台に軽くなりました。漢字の書き順データは、書く練習をしたいときだけ別に受け取れます（設定 → コース、または書く・話すレッスン）。受け取らない場合は、漢字を書く問題の代わりに別の問題が出ます。すでにある書き順データはそのまま使え、不要ならそれだけ削除できます', 'Le cours de chinois passe d’environ 7 Mo à un peu plus de 1 Mo. L’ordre des traits est désormais facultatif : téléchargez-le seulement si vous voulez vous exercer à écrire les hanzi (dans les réglages ou une leçon d’écriture). Sans lui, d’autres questions prennent le relais. S’il est déjà téléchargé, il reste utilisable et peut être supprimé séparément', 'Der Chinesischkurs schrumpft von etwa 7 MB auf gut 1 MB. Die Strichreihenfolge ist jetzt optional: Lade sie nur, wenn du Hanzi schreiben üben willst (in den Einstellungen oder in einer Schreiblektion). Ohne sie kommen stattdessen andere Aufgaben. Bereits geladene Daten funktionieren weiter und lassen sich einzeln löschen', 'El curso de chino baja de unos 7 MB a poco más de 1 MB. El orden de los trazos ahora es opcional: descárgalo solo si quieres practicar la escritura de hanzi (en Ajustes o en una lección de escritura). Sin él, salen otras preguntas en su lugar. Si ya lo tienes, sigue funcionando y puedes eliminarlo por separado', '中文课程的下载量从约7MB减到1MB多。汉字笔顺数据改为可选：想练习写汉字时再单独下载（在设置或写作课中）。不下载的话，会用其他题目代替写汉字。已经下载的笔顺可以继续使用，不需要时也可以单独删除'],
   ['0.24.0', '채점 화면에서 모르는 단어나 글자를 누르면 바로 뜻이 나와요. 문제 카드, 보기, 정답 문장, 시험 지문까지 모두 눌러 볼 수 있고, 조사·관사나 모양이 바뀐 동사도 뜻을 보여 줘요. 눌러 본 단어와 그 문장은 맞혔더라도 복습에 더 자주 나와요(되돌리기도 돼요)', 'After answering, tap any word or character to see its meaning: in the question, the choices, the answer and exam texts, including small words and changed verb forms. Words you look up, and their sentences, come up more often in reviews even if you were right (you can undo it)', '答え合わせの画面で、知らない単語や文字をタップするとすぐ意味が出ます。問題、選択肢、正解の文、試験の本文まで、助詞や活用した動詞も見られます。調べた単語とその文は、正解でも復習にもっと出ます（元に戻すこともできます）', 'Après la correction, touchez un mot ou un caractère pour voir son sens : question, choix, réponse et textes d’examen, y compris les petits mots et les verbes conjugués. Les mots consultés et leurs phrases reviennent plus souvent en révision, même après une bonne réponse (annulation possible)', 'Nach dem Antworten kannst du jedes Wort oder Zeichen antippen und siehst die Bedeutung: in Frage, Auswahl, Lösung und Prüfungstexten, auch bei kleinen Wörtern und gebeugten Verben. Nachgeschlagene Wörter und ihre Sätze kommen öfter in Wiederholungen, auch wenn du richtig lagst (lässt sich rückgängig machen)', 'Después de responder, toca cualquier palabra o carácter para ver su significado: en la pregunta, las opciones, la respuesta y los textos de examen, incluidas palabras pequeñas y verbos conjugados. Las palabras que consultes y sus frases saldrán más en los repasos, aunque hayas acertado (se puede deshacer)', '判分后，点不认识的单词或汉字就能马上看到意思：题目、选项、正确句子、考试短文都可以点，虚词和变形的动词也有解释。查过的单词和所在的句子，即使答对了也会更常出现在复习里（可以撤销）'],
   ['0.23.0', '시험 탭이 생겼어요! HSK·JLPT·TOEIC·DELF·Goethe·DELE·TOPIK 유형을 따라 새로 만든 문제 617개를 유형별로 풀거나 시간을 재며 모의고사로 풀 수 있어요. 객관식은 모두 5지선다가 되고 “모르겠어요” 버튼이 생겼어요. 맞혔더라도 이해 못한 문장이 있으면 골라 두세요. 뜻을 보여 주고 복습에 자주 다시 내요', 'New Exam tab! 617 new questions modeled on HSK, JLPT, TOEIC, DELF, Goethe, DELE and TOPIK, by question type or as a timed mock test. Multiple choice now has 5 choices and an “I don’t know” button. Even when you’re right, you can mark sentences you didn’t understand, and they come back often in reviews', '「試験」タブができました！HSK・JLPT・TOEIC・DELF・Goethe・DELE・TOPIKの形式にならった新しい問題617問を、形式別にも、時間を計る模擬試験でも解けます。選択問題は5択になり「わかりません」ボタンが付きました。正解でも、わからなかった文を選んでおけば復習で何度も出ます', 'Nouvel onglet Examen ! 617 questions inédites sur le modèle du HSK, JLPT, TOEIC, DELF, Goethe, DELE et TOPIK, par type ou en examen blanc chronométré. Les QCM ont maintenant 5 choix et un bouton « Je ne sais pas ». Même après une bonne réponse, marquez les phrases non comprises : elles reviendront souvent', 'Neuer Tab „Prüfung“! 617 neue Aufgaben nach dem Muster von HSK, JLPT, TOEIC, DELF, Goethe, DELE und TOPIK, nach Aufgabentyp oder als Probeprüfung mit Zeit. Auswahlaufgaben haben jetzt 5 Antworten und einen Knopf „Weiß ich nicht“. Auch bei richtiger Antwort kannst du unverstandene Sätze markieren; sie kommen dann oft wieder', '¡Nueva pestaña Examen! 617 preguntas nuevas según el modelo de HSK, JLPT, TOEIC, DELF, Goethe, DELE y TOPIK, por tipo o como simulacro con tiempo. Las preguntas tienen ahora 5 opciones y un botón «No lo sé». Aunque aciertes, puedes marcar las frases que no entendiste y volverán a menudo en los repasos', '新增“考试”页！617道仿HSK、JLPT、TOEIC、DELF、Goethe、DELE、TOPIK题型的新题，可以按题型练习，也可以计时模拟考试。选择题都改为五选一，并增加“不知道”按钮。即使答对了，也可以选出没看懂的句子，它们会经常出现在复习里'],
@@ -2773,13 +2774,16 @@ function koKeys(w) {
 }
 
 /* ================= 콘텐츠 받아 오기 =================
-   - 언어팩 목록(packs/index.json): 앱(안드로이드)은 GitHub 저장소의 최신 목록을 받아 오고, 실패하면 마지막으로 받은 것,
+   - 언어 목록(langs/index.json): 앱(안드로이드)은 GitHub 저장소의 최신 목록을 받아 오고, 실패하면 마지막으로 받은 것,
      그것도 없으면 앱에 들어 있는 목록을 씁니다. 웹 버전은 GitHub Pages가 곧 저장소라 그대로 읽습니다.
-   - 언어팩 파일: 고른 팩만 내려받아 IndexedDB에 둡니다. 목록의 git 해시가 바뀐 파일만 다시 받아서,
+   - 언어팩 = 아는 언어 + 배우는 언어. 저장소에는 조합이 아니라 언어마다 한 벌(langs/<언어>/)만 있고, 모든 언어가 같은 문장 번호를 씁니다.
+     앱이 두 언어의 파일을 받아 번호로 이어 붙입니다(joinPack). 언어를 더 받을 때 이미 있는 파일은 다시 받지 않아요.
+   - 받은 파일은 IndexedDB에 둡니다. 목록의 git 해시가 바뀐 파일만 다시 받아서,
      누군가 저장소에 단어를 고치거나 추가하면 앱을 새로 설치하지 않아도 반영됩니다. */
 const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/${REPO_BRANCH}/`;
 const CONTENT_KEY = 'daily-lang:content';
-const CATALOG = 'packs/index.json';
+const CATALOG = 'langs/index.json';
+const OLD_CATALOG = 'packs/index.json';  // v0.25 까지의 조합별 목록. 앱 안 업데이트 직후 인터넷이 끊겨 새 목록이 없을 때만 씁니다
 let contentInfo = { source: 'bundled', at: null };
 function contentCache() { try { return JSON.parse(localStorage.getItem(CONTENT_KEY)) || { files: {}, at: null }; } catch (e) { return { files: {}, at: null }; } }
 function withTimeout(promise, ms) { return Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]); }
@@ -2788,7 +2792,7 @@ async function fetchText(url) {
   if (!r.ok) throw new Error(r.status);
   return r.text();
 }
-// path: 'packs/index.json' 같은 저장소 안의 작은 파일 (목록용)
+// path: 'langs/index.json' 같은 저장소 안의 작은 파일 (목록용)
 async function getContent(path, fresh) {
   if (NATIVE && state.settings.remoteContent !== false) {
     const cache = contentCache();
@@ -2799,6 +2803,7 @@ async function getContent(path, fresh) {
         // 여러 파일을 동시에 받으니, 저장 직전에 다시 읽어서 다른 파일을 덮어쓰지 않게
         const latest = contentCache();
         latest.files[path] = t;
+        delete latest.files[OLD_CATALOG];  // 이제 안 쓰는 옛 목록
         latest.at = new Date().toISOString();
         try { localStorage.setItem(CONTENT_KEY, JSON.stringify(latest)); } catch (e) {}
         contentInfo = { source: 'github', at: latest.at };
@@ -2836,19 +2841,29 @@ const idb = (() => {
 })();
 const PACKS_KEY = 'daily-lang:packs';  // { [팩 id]: { files: {경로: git 해시}, at } }
 function installedPacks() { try { return JSON.parse(localStorage.getItem(PACKS_KEY)) || {}; } catch (e) { return {}; } }
-let strokeOwned = null;  // 받아 둔 파일 경로 모음 (hasStrokes가 화면을 그릴 때 아주 자주 불려서 기억해 둡니다)
-function setInstalled(all) { strokeOwned = null; try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
+let owned = null;  // 받아 둔 파일 경로 → git 해시 (화면을 그릴 때 아주 자주 봐서 기억해 둡니다)
+function setInstalled(all) { owned = null; try { localStorage.setItem(PACKS_KEY, JSON.stringify(all)); } catch (e) {} }
+function ownedFiles() {
+  if (!owned) owned = new Map(Object.values(installedPacks()).flatMap(r => Object.entries(r.files || {})));
+  return owned;
+}
 const isInstalled = id => !!installedPacks()[id];
 const packById = id => allPacks.find(p => p.id === id);
 // 한자 획순(p.strokes)은 팩의 대부분을 차지해서 팩과 함께 받지 않고, 쓰기 연습을 하고 싶은 사람만 따로 받습니다(installStrokes)
 const packFiles = p => Object.keys(p.files || {}).filter(f => f !== p.strokes);
 const strokeSize = p => (p.strokes && p.files[p.strokes] ? p.files[p.strokes].size : 0);
-const packSize = p => (p.size || 0) - strokeSize(p);
+// 화면에 보여 줄 크기. 아직 안 받은 팩은 실제로 더 받아야 할 만큼만(다른 팩과 같이 쓰는 파일은 빼고) 셉니다
+const packSize = p => packFiles(p).filter(f => isInstalled(p.id) || !ownedFiles().has(f)).reduce((a, f) => a + p.files[f].size, 0);
+// 지우면 비는 크기: 다른 팩이 같이 쓰는 파일은 남습니다
+function freedSize(p) {
+  const all = installedPacks(), mine = Object.keys((all[p.id] || {}).files || {});
+  const others = new Set(Object.keys(all).filter(id => id !== p.id).flatMap(id => Object.keys(all[id].files || {})));
+  return mine.filter(f => !others.has(f)).reduce((a, f) => a + (p.files[f] ? p.files[f].size : 0), 0) || packSize(p);
+}
 // 획순 파일은 여러 중국어 팩이 같이 쓰므로, 어느 팩으로 받았든 있으면 됩니다
 function hasStrokes(p) {
   if (!p || !p.strokes) return false;
-  if (!strokeOwned) strokeOwned = new Set(Object.values(installedPacks()).flatMap(r => Object.keys(r.files || {})));
-  return strokeOwned.has(p.strokes);
+  return ownedFiles().has(p.strokes);
 }
 const packUrl = path => (NATIVE ? `${RAW_BASE}${path.split('/').map(encodeURIComponent).join('/')}?t=${Date.now()}` : path);
 const fmtSize = b => (b >= 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)}MB` : `${Math.max(1, Math.round(b / 1024))}KB`);
@@ -2870,25 +2885,39 @@ async function download(path, onBytes) {
   for (;;) { const { done, value } = await reader.read(); if (done) break; t += dec.decode(value, { stream: true }); onBytes(value.length); }
   return t + dec.decode();
 }
-// 언어팩 받기: only 를 주면 그 파일들만 (업데이트). 다 받은 뒤에 한꺼번에 "설치됨"으로 적습니다.
+// 언어팩 받기: only 를 주면 그 파일들만 (업데이트). 이미 받아 둔 같은 파일은 건너뜁니다.
+// 파일끼리 번호로 이어지므로, 모두 받은 뒤에 한꺼번에 저장하고 "설치됨"으로 적습니다(중간에 끊기면 예전 것이 그대로 남게).
 async function installPack(id, onProgress = () => {}, only = null) {
   const p = packById(id);
   if (!p) throw new Error('no-pack');
-  const list = only || packFiles(p);
-  const total = list.reduce((a, f) => a + (p.files[f].size || 0), 0) || 1;
-  let got = 0;
-  const shas = {};
-  for (const f of list) {
-    const t = await download(f, n => { got += n; onProgress(Math.min(got, total), total); });
-    await idb.set(f, t);
-    shas[f] = (await gitSha(t)) || p.files[f].sha;
+  const shas = {}, list = [];
+  for (const f of only || packFiles(p)) {
+    if (ownedFiles().get(f) === p.files[f].sha && await idb.get(f) != null) shas[f] = p.files[f].sha;
+    else list.push(f);
   }
+  const total = list.reduce((a, f) => a + (p.files[f].size || 0), 0) || 1;
+  let got = 0, next = 0;
+  const texts = new Map();
+  const worker = async () => {
+    while (next < list.length) {
+      const f = list[next++];
+      texts.set(f, await download(f, n => { got += n; onProgress(Math.min(got, total), total); }));
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+  for (const [f, t] of texts) { await idb.set(f, t); shas[f] = (await gitSha(t)) || p.files[f].sha; }
   const all = installedPacks();
+  const files = { ...((all[id] && all[id].files) || {}), ...shas };
   // 획순을 이미 받아 뒀으면 이 팩도 쓰는 것으로 적어 둡니다(다른 중국어 팩을 지워도 남게)
-  if (!only && hasStrokes(p) && await idb.get(p.strokes) != null) shas[p.strokes] = Object.values(all).find(r => r.files && r.files[p.strokes]).files[p.strokes];
-  const prev = (all[id] && all[id].files) || {};
-  all[id] = { files: only ? { ...prev, ...shas } : shas, at: new Date().toISOString() };
+  if (hasStrokes(p) && !files[p.strokes] && await idb.get(p.strokes) != null) files[p.strokes] = ownedFiles().get(p.strokes);
+  // 이 팩이 이제 안 쓰는 파일(v0.25 까지의 packs/<조합>/ 파일, 저장소에서 없어진 파일)은 지웁니다. 다 갖춘 다음에만요
+  const drop = packFiles(p).every(f => files[f]) ? Object.keys(files).filter(f => !p.files[f]) : [];
+  drop.forEach(f => { delete files[f]; });
+  all[id] = { files, at: new Date().toISOString() };
+  // 같은 파일을 쓰는 다른 팩에도 새 해시를 적어서 두 번 받지 않게 합니다
+  for (const r of Object.values(all)) for (const f of Object.keys(shas)) if (r.files && r.files[f]) r.files[f] = shas[f];
   setInstalled(all);
+  for (const f of drop) if (!ownedFiles().has(f)) await idb.del(f);
   if (id === (lang && lang.id)) strokeMap = null;
   // 예전 버전이 저장해 둔 중국어 파일은 이제 언어팩에 있으니 지웁니다
   if (id === 'ko-zh') {
@@ -2923,6 +2952,7 @@ async function removeStrokes(p) {
 }
 // 저장소에서 바뀐 파일만 다시 받기 (설치된 팩 전부, 조용히 뒤에서)
 async function refreshPacks() {
+  if (oldCatalog) return false;  // 새 목록을 못 받았으면 옛 파일로 되돌리지 않게
   const all = installedPacks();
   let changedCurrent = false;
   for (const id of Object.keys(all)) {
@@ -2935,44 +2965,83 @@ async function refreshPacks() {
   }
   return changedCurrent;
 }
-// v0.7 까지 중국어만 있던 시절의 파일 위치 (인터넷이 없을 때 기존 사용자의 데이터를 이어 쓰기 위해)
-function legacyPath(path) {
-  const m = path.match(/^packs\/ko-zh\/(.+)$/);
-  return m && !m[1].startsWith('strokes') ? `languages/zh/${m[1]}` : null;
-}
-async function readLegacy(path) {
-  const old = legacyPath(path);
-  if (!old) return null;
-  const c = contentCache();
-  if (c.files[old]) return c.files[old];
-  try { return await fetchText(old); } catch (e) { return null; }
-}
-// 기존 중국어 사용자: 받아 둔 팩이 없으면 자동으로 받습니다. 인터넷이 없으면 예전 위치의 파일로 이어서 씁니다.
-async function adoptLegacy(id) {
-  const p = packById(id);
-  if (!p || id !== 'ko-zh') return false;
-  const shas = {};
-  for (const f of packFiles(p)) {
-    const t = await readLegacy(f);
-    if (t == null) return false;
-    await idb.set(f, t); shas[f] = 'legacy';
-  }
-  const all = installedPacks(); all[id] = { files: shas, at: null, legacy: true }; setInstalled(all);
-  return true;
-}
 async function packFile(path) {
   const t = await idb.get(path);
   if (t != null) return t;
   throw new Error(`missing ${path}`);
 }
 
+let oldCatalog = false;
 async function loadCatalog(fresh) {
   let text;
   // 앱 안 업데이트로 막 바뀐 경우 앱 폴더에 목록이 없을 수 있어서, 그때는 GitHub에서 받아 옵니다
-  try { text = await getContent(CATALOG, fresh); } catch (e) { if (fresh) throw e; text = await getContent(CATALOG, true); }
-  const cat = JSON.parse(text);
-  allPacks = cat.packs || [];
+  try { text = await getContent(CATALOG, fresh); }
+  catch (e) {
+    if (fresh) throw e;
+    try { text = await getContent(CATALOG, true); }
+    catch (e2) { allPacks = JSON.parse(await getContent(OLD_CATALOG, false)).packs || []; oldCatalog = true; filterLanguages(); return; }
+  }
+  allPacks = packsFromLangs(JSON.parse(text));
+  oldCatalog = false;
   filterLanguages();
+}
+// 언어 목록으로 모든 조합(아는 언어 → 배우는 언어)을 만듭니다. files = 그 조합에 필요한 파일
+function packsFromLangs(cat) {
+  const out = [];
+  for (const [to, T] of Object.entries(cat.langs)) if (T.course) for (const [from, F] of Object.entries(cat.langs)) {
+    if (from === to || !F.names[to]) continue;
+    const { courses: all, ...info } = T.course;
+    const courses = all.filter(c => !(F.without || []).includes(`${to}/${c.file}`)).map(c => {
+      const paths = [`langs/${to}/course/${c.file}`];
+      for (const x of c.pools) for (const [l, L, kind] of [[to, T, 'sentence'], [to, T, 'reading'], [from, F, 'sentence'], [from, F, 'meaning']]) if (L.files[`${kind}/${x}`]) paths.push(`langs/${l}/${kind}/${x}`);
+      return { level: c.level, file: c.file, words: c.words, units: c.units, paths };
+    });
+    if (!courses.length) continue;
+    const files = {};
+    const add = (path, [sha, size]) => { files[path] = { sha, size }; };
+    for (const path of courses.flatMap(c => c.paths)) { const [, l, ...rest] = path.split('/'); add(path, cat.langs[l].files[rest.join('/')]); }
+    for (const k of ['extraWords', 'strokes', 'phrases', 'exam']) if (info[k]) add(info[k], cat.shared[info[k]]);
+    const sum = k => courses.reduce((a, c) => a + c[k], 0);
+    out.push({ id: `${from}-${to}`, from, to, name: F.names[to], ...info, courses, files, words: sum('words'), units: sum('units') });
+  }
+  return out.sort((a, b) => (a.order || 99) - (b.order || 99) || a.id.localeCompare(b.id));
+}
+/* 두 언어를 번호로 이어 붙입니다. 돌려주는 값은 급수마다 { level, course: 6열 글, sentences: 4열 글 } (parseCourse·attachExamples 가 읽는 형식)
+   course/<급수>.tsv 의 한 줄 = 단어, 읽기, 뜻 번호, 대표 예문 번호, 추가 예문 번호…  (자세한 형식은 scripts/build-langs.mjs) */
+async function joinPack(p, courses) {
+  const tables = { sentence: new Map(), reading: new Map(), native: new Map(), meaning: new Map() };
+  const paths = [...new Set(courses.flatMap(c => c.paths))];
+  const texts = new Map(await Promise.all(paths.map(async f => [f, await packFile(f)])));
+  for (const f of paths) {
+    const [, l, kind] = f.split('/');
+    if (kind === 'course') continue;
+    const m = tables[kind === 'sentence' && l === p.from ? 'native' : kind];
+    for (const line of texts.get(f).split('\n')) { const i = line.indexOf('\t'); if (i > 0) m.set(line.slice(0, i), line.slice(i + 1)); }
+  }
+  // 일본어 예문의 띄어쓰기는 배우는 쪽에서 타일을 나누는 자리라서, 뜻으로 보여 줄 때는 붙입니다
+  const native = s => (p.from === 'ja' ? tables.native.get(s).replaceAll(' ', '') : tables.native.get(s));
+  return courses.map(c => {
+    const course = [], sentences = [];
+    for (const line of texts.get(c.paths[0]).split('\n')) {
+      if (line.startsWith('## ')) { const [id, emoji] = line.slice(3).split(' '); course.push(`## ${tables.meaning.get(id) || c.level} ${emoji || ''}`); continue; }
+      if (!line || line.startsWith('#')) continue;
+      const [word, reading, gloss, ...ids] = line.split('\t');
+      const ex = ids.filter(s => tables.sentence.has(s) && tables.native.has(s)).map(s => [tables.sentence.get(s), tables.reading.get(s) || '', native(s)]);
+      if (!tables.meaning.has(gloss) || !ex.length) continue;  // 파일이 서로 안 맞는 순간(업데이트 도중)에는 그 단어만 빼고, 다음 확인 때 채워집니다
+      course.push([word, reading, tables.meaning.get(gloss), ...ex[0]].join('\t'));
+      for (const e of ex.slice(1)) sentences.push([word, ...e].join('\t'));
+    }
+    return { level: c.level, course: course.join('\n'), sentences: sentences.join('\n') };
+  });
+}
+// 기기에 있는 파일로 급수들을 읽습니다. v0.25 까지 받아 둔 조합별 파일(packs/<조합>/)만 있으면 그것을 씁니다(새 파일은 뒤에서 받음)
+async function readPack(p) {
+  const have = installedPacks()[p.id].files || {};
+  const ready = oldCatalog ? [] : p.courses.filter(c => c.paths.every(f => have[f]));
+  if (ready.length) return joinPack(p, ready);
+  const old = p.courses.map(c => ({ level: c.level, file: c.file.split('/').pop() })).filter(c => have[`packs/${p.id}/${c.file}`]);
+  if (!old.length) throw new Error(`missing ${p.id}`);
+  return Promise.all(old.map(async c => ({ level: c.level, course: await packFile(`packs/${p.id}/${c.file}`), sentences: await packFile(`packs/${p.id}/sentences/${c.file}`).catch(() => '') })));
 }
 // 배울 언어 목록 = 내가 쓰는 언어로 배우는 팩들
 function filterLanguages() {
@@ -2986,13 +3055,11 @@ async function loadLanguage(fresh = true) {
   const p = id && packById(id);
   if (!p) { lang = null; return false; }
   if (!isInstalled(id)) {
-    let ok = false;
-    try { await installPack(id, (d, t) => showBootProgress(p, d, t)); ok = true; } catch (e) { ok = await adoptLegacy(id); }
-    if (!ok) { lang = null; return false; }
+    try { await installPack(id, (d, t) => showBootProgress(p, d, t)); } catch (e) { lang = null; return false; }
   }
-  let files;
+  let levels;
   try {
-    files = await Promise.all([...p.courses.map(c => packFile(c.file)), ...(p.sentences || []).map(f => packFile(f).catch(() => '')), p.extraWords ? packFile(p.extraWords).catch(() => '') : '']);
+    levels = await readPack(p);
   } catch (e) {
     // 기기 저장소가 지워졌으면 다시 받기
     try { await installPack(id, (d, t) => showBootProgress(p, d, t)); return loadLanguage(false); } catch (e2) { lang = null; return false; }
@@ -3001,14 +3068,14 @@ async function loadLanguage(fresh = true) {
   lang.readingName = tr(lang.readingName); lang.wordName = tr(lang.wordName);
   document.body.dataset.script = lang.script || 'hanzi';
   segMap = new Map(); strokeMap = null; koIndex = null;
-  const parts = p.courses.map((c, i) => parseCourse(files[i], c.level));
+  const parts = levels.map(c => parseCourse(c.course, c.level));
   words = parts.flatMap(x => x.words);
   units = parts.flatMap(x => x.units).map((u, i) => ({ ...u, index: i }));
   lexicon = new Map();
   for (const w of words) { const k = lexKey(w.core); if (!lexicon.has(k)) lexicon.set(k, w); }
-  const extra = files[files.length - 1];
+  const extra = p.extraWords ? await packFile(p.extraWords).catch(() => '') : '';
   if (extra) extra.split(/\s+/).filter(Boolean).forEach(w => { if (!lexicon.has(lexKey(w))) lexicon.set(lexKey(w), null); });
-  attachExamples(files.slice(p.courses.length, files.length - 1).join('\n'));
+  attachExamples(levels.map(c => c.sentences).join('\n'));
   // 실전 표현 파일이 아직 없으면(예전에 받은 팩) 표현 문제만 빠지고, 뒤에서 받으면(refreshPacks) 다시 읽습니다
   phrases = p.phrases ? parsePhrases(await packFile(p.phrases).catch(() => '')) : [];
   exams = p.exam ? parseExam(await packFile(p.exam).catch(() => '')) : null;
@@ -5554,7 +5621,7 @@ function bindPackRows(after) {
   on('[data-use]', 'click', e => useCourse(e.currentTarget.dataset.use));
   on('[data-del]', 'click', async e => {
     const p = packById(e.currentTarget.dataset.del);
-    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(packSize(p) + (hasStrokes(p) ? strokeSize(p) : 0)) }))) return;
+    if (!confirm(tr('{L} 언어팩을 지울까요? ({size})\n학습 기록은 남아 있어서 다시 받으면 이어서 할 수 있어요.', { L: p.name, size: fmtSize(freedSize(p)) }))) return;
     await removePack(p.id);
     after();
   });
@@ -7213,7 +7280,7 @@ async function boot() {
   // 화면은 바로 띄우고, 뒤에서 최신 언어팩 목록을 받아 바뀐 파일만 다시 받습니다
   const before = words.length;
   loadCatalog(true).then(refreshPacks).then(async changed => {
-    if (changed) await loadLanguage(false);
+    if (changed && !S && !X) await loadLanguage(false);  // 문제를 푸는 중이면 다음에 켤 때 새 내용으로
     if (!S && tab === 'learn' && (changed || words.length !== before)) home();
   }).catch(() => {});
   if (NATIVE) {
