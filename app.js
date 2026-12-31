@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.26.0';
+const APP_VERSION = '0.26.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.26.1', '영어 resume(이력서)를 “레주메이”로 바르게 읽어 줘요. 전에는 철자가 같은 “다시 시작하다(리줌)”로 읽고 발음 기호도 그렇게 적혀 있었어요. recall, torment, coordinate의 발음 기호와 tear(찢다)의 소리도 바로잡았어요', 'English “resume” (CV) is now read and written as “REZ-uh-may”, not like the verb “to resume”. Also fixed: the phonetic spelling of recall, torment and coordinate, and the sound of tear (to rip)', '英語の resume（履歴書）を「レジュメイ」と正しく読むようにしました。以前は同じつづりの動詞（再開する）の発音になっていました。recall・torment・coordinate の発音記号と tear（破る）の音も直しました', 'Le mot anglais « resume » (CV) est maintenant prononcé correctement, et non plus comme le verbe « to resume ». Corrigés aussi : la phonétique de recall, torment et coordinate, et le son de tear (déchirer)', 'Das englische „resume“ (Lebenslauf) wird jetzt richtig ausgesprochen und nicht mehr wie das Verb „to resume“. Ebenfalls korrigiert: die Lautschrift von recall, torment und coordinate sowie der Klang von tear (zerreißen)', 'La palabra inglesa «resume» (currículum) ya se pronuncia bien, y no como el verbo «to resume». También se corrigieron la fonética de recall, torment y coordinate y el sonido de tear (rasgar)', '英语 resume（简历）现在读音正确了，之前读成了同形动词“重新开始”的音。同时修正了 recall、torment、coordinate 的音标，以及 tear（撕）的发音'],
   ['0.26.0', '언어 데이터를 언어마다 한 벌로 정리했어요. 두 번째 언어부터는 이미 받은 파일을 같이 써서 더 적게 받아요. 처음 한 번 뒤에서 새 파일(언어마다 약 1~2MB)을 받아 바꾸고, 학습 기록은 그대로예요', 'Course data is now stored once per language. From your second course on, files you already have are reused, so downloads are smaller. The app switches over once in the background (about 1–2 MB per course), and your progress stays as it is', '言語データを言語ごとに1つにまとめました。2つ目の言語からは、すでに受け取ったファイルを共有するのでダウンロードが小さくなります。最初に一度だけ裏で新しいファイル（1言語あたり約1〜2MB）に切り替わり、学習記録はそのままです', 'Les données sont désormais rangées une seule fois par langue. Dès le deuxième cours, les fichiers déjà reçus sont réutilisés et le téléchargement est plus léger. L’appli fait le changement une fois en arrière-plan (environ 1 à 2 Mo par cours) et votre progression reste intacte', 'Die Sprachdaten liegen jetzt nur noch einmal pro Sprache vor. Ab dem zweiten Kurs werden vorhandene Dateien mitbenutzt, der Download wird also kleiner. Die App stellt einmalig im Hintergrund um (etwa 1–2 MB pro Kurs), dein Fortschritt bleibt erhalten', 'Los datos ahora se guardan una sola vez por idioma. A partir del segundo curso se reutilizan los archivos que ya tienes, así que la descarga es menor. La app hace el cambio una vez en segundo plano (unos 1–2 MB por curso) y tu progreso no cambia', '语言数据改为每种语言只存一份。从第二门语言开始会共用已下载的文件，下载量更小。应用会在后台自动切换一次（每门课程约1～2MB），学习记录保持不变'],
   ['0.25.0', '중국어 언어팩이 약 7MB에서 1MB대로 가벼워졌어요. 한자 획순 데이터는 쓰기 연습을 하고 싶을 때만 따로 받으면 돼요(설정 → 배울 언어, 또는 “쓰고 말하기” 레슨). 받지 않으면 한자 쓰기 대신 다른 문제가 나와요. 이미 받아 둔 획순은 그대로 쓸 수 있고, 필요 없으면 획순만 지울 수 있어요', 'The Chinese course download shrinks from about 7 MB to just over 1 MB. Stroke order data is now optional: get it only if you want to practice writing hanzi (Settings → Courses, or a “Write & speak” lesson). Without it, you get other questions instead. If you already have it, it keeps working, and you can delete just the stroke data', '中国語コースのダウンロードが約7MBから1MB台に軽くなりました。漢字の書き順データは、書く練習をしたいときだけ別に受け取れます（設定 → コース、または書く・話すレッスン）。受け取らない場合は、漢字を書く問題の代わりに別の問題が出ます。すでにある書き順データはそのまま使え、不要ならそれだけ削除できます', 'Le cours de chinois passe d’environ 7 Mo à un peu plus de 1 Mo. L’ordre des traits est désormais facultatif : téléchargez-le seulement si vous voulez vous exercer à écrire les hanzi (dans les réglages ou une leçon d’écriture). Sans lui, d’autres questions prennent le relais. S’il est déjà téléchargé, il reste utilisable et peut être supprimé séparément', 'Der Chinesischkurs schrumpft von etwa 7 MB auf gut 1 MB. Die Strichreihenfolge ist jetzt optional: Lade sie nur, wenn du Hanzi schreiben üben willst (in den Einstellungen oder in einer Schreiblektion). Ohne sie kommen stattdessen andere Aufgaben. Bereits geladene Daten funktionieren weiter und lassen sich einzeln löschen', 'El curso de chino baja de unos 7 MB a poco más de 1 MB. El orden de los trazos ahora es opcional: descárgalo solo si quieres practicar la escritura de hanzi (en Ajustes o en una lección de escritura). Sin él, salen otras preguntas en su lugar. Si ya lo tienes, sigue funcionando y puedes eliminarlo por separado', '中文课程的下载量从约7MB减到1MB多。汉字笔顺数据改为可选：想练习写汉字时再单独下载（在设置或写作课中）。不下载的话，会用其他题目代替写汉字。已经下载的笔顺可以继续使用，不需要时也可以单独删除'],
   ['0.24.0', '채점 화면에서 모르는 단어나 글자를 누르면 바로 뜻이 나와요. 문제 카드, 보기, 정답 문장, 시험 지문까지 모두 눌러 볼 수 있고, 조사·관사나 모양이 바뀐 동사도 뜻을 보여 줘요. 눌러 본 단어와 그 문장은 맞혔더라도 복습에 더 자주 나와요(되돌리기도 돼요)', 'After answering, tap any word or character to see its meaning: in the question, the choices, the answer and exam texts, including small words and changed verb forms. Words you look up, and their sentences, come up more often in reviews even if you were right (you can undo it)', '答え合わせの画面で、知らない単語や文字をタップするとすぐ意味が出ます。問題、選択肢、正解の文、試験の本文まで、助詞や活用した動詞も見られます。調べた単語とその文は、正解でも復習にもっと出ます（元に戻すこともできます）', 'Après la correction, touchez un mot ou un caractère pour voir son sens : question, choix, réponse et textes d’examen, y compris les petits mots et les verbes conjugués. Les mots consultés et leurs phrases reviennent plus souvent en révision, même après une bonne réponse (annulation possible)', 'Nach dem Antworten kannst du jedes Wort oder Zeichen antippen und siehst die Bedeutung: in Frage, Auswahl, Lösung und Prüfungstexten, auch bei kleinen Wörtern und gebeugten Verben. Nachgeschlagene Wörter und ihre Sätze kommen öfter in Wiederholungen, auch wenn du richtig lagst (lässt sich rückgängig machen)', 'Después de responder, toca cualquier palabra o carácter para ver su significado: en la pregunta, las opciones, la respuesta y los textos de examen, incluidas palabras pequeñas y verbos conjugados. Las palabras que consultes y sus frases saldrán más en los repasos, aunque hayas acertado (se puede deshacer)', '判分后，点不认识的单词或汉字就能马上看到意思：题目、选项、正确句子、考试短文都可以点，虚词和变形的动词也有解释。查过的单词和所在的句子，即使答对了也会更常出现在复习里（可以撤销）'],
@@ -3212,8 +3213,13 @@ const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in win
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
 // 인터넷이 있어야 하는 목소리는 늦게 나오거나 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다.
 let webSay = 0, lineSeq = 0;
+// 철자는 같고 소리가 다른 말은 음성 엔진이 다른 뜻으로 읽을 때가 있어, 소리 낼 때만 헷갈리지 않는 철자로 바꿉니다(화면 글자는 그대로).
+// 과정에서 가르치는 뜻에 맞춘 것이라, 다른 뜻으로 쓰는 예문을 넣을 때는 여기도 볼 것.
+const SAY_AS = { en: [[/\bresume\b/gi, 'résumé'], [/^tear$/i, 'tare']] };  // 이력서(동사 '다시 시작하다' 아님) · 찢다('눈물' 아님)
+const sayAs = text => (SAY_AS[lang.to] || []).reduce((t, [re, to]) => t.replace(re, to), text);
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
+  text = sayAs(text);
   lineSeq++;  // 읽던 대화는 멈춥니다
   if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
   const ss = speechSynthesis, my = ++webSay;
@@ -3235,7 +3241,7 @@ async function speakLines(lines, rate = 0.95) {
   if (!canSpeak()) return;
   const my = ++lineSeq;
   if (NATIVE) {
-    for (const l of lines) { if (my !== lineSeq) return; await window.Native.speak(l.t, lang.speechLang, rate, false, l.v); if (my !== lineSeq) return; await new Promise(r => setTimeout(r, 350)); }
+    for (const l of lines) { if (my !== lineSeq) return; await window.Native.speak(sayAs(l.t), lang.speechLang, rate, false, l.v); if (my !== lineSeq) return; await new Promise(r => setTimeout(r, 350)); }
     return;
   }
   const ss = speechSynthesis; webSay++; ss.cancel();
@@ -3243,7 +3249,7 @@ async function speakLines(lines, rate = 0.95) {
   if (my !== lineSeq) return;
   const local = voices.filter(v => v.localService), vs = local.length ? local : voices;
   for (const l of lines) {
-    const u = new SpeechSynthesisUtterance(l.t);
+    const u = new SpeechSynthesisUtterance(sayAs(l.t));
     u.lang = lang.speechLang; u.rate = rate; u.pitch = l.v ? 1.15 : 0.9;
     if (vs.length) u.voice = vs[l.v % vs.length];
     ss.speak(u);
