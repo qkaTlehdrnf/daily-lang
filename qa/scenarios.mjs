@@ -131,13 +131,26 @@ const SCENARIOS = {
     for (const kind of ['복습', '레슨']) {
       let skips = 0, all = 0;
       while (await p.now() && all++ < 120) {
-        if ((await p.now()).sound) { if (!skips++) await p.shot(`${kind}-소리문제`); await p.tap('#pass', '건너뛰기'); } else await p.solve();
+        if (!(await p.now()).sound) { await p.solve(all % 7 ? 'right' : 'wrong'); continue; }  // 틀려서 다시 나온 문제도 소리 없이
+        skips++; await p.shot(`${kind}-소리문제`); if ((await p.now()).mode === 'listen') p.check(await p.run(() => [...document.querySelectorAll('#pass, #pass-all')].every(b => b.getBoundingClientRect().bottom <= innerHeight - 24)), `${kind}: 건너뛰기 버튼이 화면 아래로 밀려 안 보임`); await p.tap(await p.has('#pass-all') ? '#pass-all' : '#pass', '소리 문제 모두 건너뛰기');
       }
-      p.note(`${kind} ${all - 1}문제 가운데 소리 문제 ${skips}개를 하나씩 건너뜀`);
+      p.check(skips <= 1, `${kind}에서 소리 문제를 ${skips}번이나 건너뛰어야 함`);
       await p.shot(`${kind}-끝`);
       await p.tap('#home', '계속하기');
       if (kind === '복습') { p.check(!await p.has('.review-gate'), '복습을 끝냈는데 팝업이 또 막음'); await p.tap('.node.current', '다음 레슨'); await p.tap(await p.has('#go') ? '#go' : '#go-review', '시작하기'); }
     }
+    // 시험과 60초 퀴즈도 한 번이면 됩니다
+    await p.tap('[data-tab=exam]', '시험'); await p.tap('#mock', '모의고사'); await p.shot('모의고사');
+    await p.tap('#pass-all', '모의고사의 소리 문제 모두 건너뛰기');
+    const ex = await p.run(() => ({ left: X.list.filter(x => !x.passed && x.q.it.audio.length).length, done: X.list.some(x => x.done), i: X.i, n: X.list.length }));
+    p.check(!ex.left && !ex.done && ex.i < ex.n, `모의고사의 소리 문제가 남거나 푼 것으로 침: ${JSON.stringify(ex)}`);
+    await p.run(() => { examStop(); home(); startSpeed(); SQ.cur = null; while (SQ.cur?.mode !== 'listen') speedStep(); });
+    await p.shot('60초'); await p.tap('#pass-all', '60초 퀴즈의 소리 문제 모두 건너뛰기');
+    p.check(await p.run(() => { for (let i = 0; i < 40; i++) { speedStep(); if (SQ.cur.mode === 'listen') return false; } return SQ.wrong === 0; }), '60초 퀴즈에 소리 문제가 또 나옴');
+    // 실력 테스트는 같은 단어의 소리 없는 문제로 바뀌고 문제 수는 그대로여야 합니다
+    const test = await p.run(() => { clearInterval(SQ.timer); SQ = null; startSession('test', null, null, { target: 5 }); S.ex[0] = makeEx(S.ex[0].w, 'listen'); S.ex[1] = makeEx(S.ex[1].w, 'listen'); const n = S.ex.length; step(); return n; });
+    await p.tap('#pass-all', '실력 테스트의 소리 문제 모두 건너뛰기');
+    p.check(await p.run(n => S.ex.length === n && S.i === 0 && !isSound(S.ex[0]), test), '실력 테스트에서 건너뛴 문제가 그냥 사라짐');
   },
   '전화: 레슨을 반쯤 풀다 전화가 와서 앱이 꺼졌다': async p => {
     await p.open({ learned: 40, due: 0, lessons: 9 });

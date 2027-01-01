@@ -36,7 +36,7 @@ h1, h2 { margin: 0; line-height: 1.25; } h1 { font-size: 26px; } h2 { font-size:
 a { color: inherit; }
 .muted { color: var(--muted); } .small { font-size: 14px; } .center { text-align: center; }
 .row { display: flex; align-items: center; gap: 10px; } .spread { justify-content: space-between; }
-.center-row { justify-content: center; } .grow { flex: 1; } .spacer { flex: 1; min-height: 8px; }
+.center-row { justify-content: center; flex-wrap: wrap; } .grow { flex: 1; } .spacer { flex: 1; min-height: 8px; }
 .stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 body.calm * { pointer-events: none; }
 .zh { font-family: var(--zh); }
@@ -394,3 +394,12 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .option.done .opt-in { min-width: 0; overflow-wrap: anywhere; }
 .tile.done { display: inline-flex; align-items: center; }
 .result-tip { opacity: .85; }
+
+/* 낮은 화면: 듣기 문제에서 건너뛰기 버튼까지 스크롤 없이 보이게 */
+@media (max-height: 780px) {
+  .speaker { width: 68px; height: 68px; font-size: 30px; border-radius: 20px; }
+  .speaker.slow { width: 54px; height: 54px; font-size: 24px; }
+  .card.word-card { padding: 12px 18px; }
+  .options { gap: 7px; }
+  #app .center-row { gap: 6px; }
+}
