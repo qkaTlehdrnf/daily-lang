@@ -53,6 +53,7 @@ class Phone {
     await (await this.ctx.newCDPSession(this.page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 40, bottom: 24 } });
     await this.page.goto('https://phone.test/');
     await this.page.waitForFunction(() => document.getElementById('app')?.textContent.trim());
+    await this.quick();
     if (fresh) return;
     await this.run(async ({ pack, learned, due, lessons }) => {
       state.settings.native = 'ko'; setUiLang('ko'); state.settings.lang = pack;
@@ -68,7 +69,9 @@ class Phone {
   }
   run(fn, arg) { return this.page.evaluate(fn, arg); }
   // 앱이 꺼졌다가 다시 켜짐 (전화나 다른 앱 때문에 안드로이드가 끈 것도 이렇습니다)
-  async reopen() { await this.page.reload(); await this.page.waitForFunction(() => typeof lang !== 'undefined' && lang && document.getElementById('app').textContent.trim()); await this.page.waitForTimeout(150); }
+  async reopen() { await this.page.reload(); await this.page.waitForFunction(() => typeof lang !== 'undefined' && lang && document.getElementById('app').textContent.trim()); await this.page.waitForTimeout(150); await this.quick(); }
+  // 두 번 누름을 막는 짧은 멈춤은 그것을 보는 상황에서만 둡니다 (나머지는 빨리 돌도록 끔)
+  quick() { return this.calm ? null : this.run(() => { calm = () => {}; }); }
   async back() { await this.run(() => window.phone.fire('backButton', {})); await this.page.waitForTimeout(60); }
   // 진짜로 누를 수 있어야 눌립니다: 다른 것에 가리거나 화면에 없으면 실패
   async tap(sel, why) {
@@ -177,6 +180,7 @@ const SCENARIOS = {
     p.check(await p.has('.node.current'), '마친 화면에서 뒤로 가기를 눌러도 학습 화면으로 안 감');
   },
   '빨리 누름: 답을 급하게 두 번 누른다': async p => {
+    p.calm = true;
     await p.open({ learned: 40, due: 0, lessons: 9 });
     let n = 0, lost = 0, twice = 0;
     for (let k = 0; k < 3; k++) {
