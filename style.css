@@ -55,7 +55,7 @@ button { font: inherit; cursor: pointer; color: inherit; }
 button:disabled { opacity: .45; cursor: default; }
 .btn-ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 12px 16px; font-weight: 600; min-height: 50px; box-shadow: none !important; }
 .btn-ghost.btn-block { color: var(--ink); }
-.sheet #go.btn-ghost, .sheet #go-strokes, .review-gate .sheet .btn-ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line); }  /* 복습을 먼저 권할 때는 보조 버튼으로 */
+.sheet #go.btn-ghost, .sheet #go-strokes, .review-gate .sheet .btn-ghost, .update-pop .sheet .btn-ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line); }  /* 복습을 먼저 권할 때는 보조 버튼으로 */
 .danger { color: var(--bad); }
 .btn-icon { min-height: 40px; min-width: 40px; padding: 6px 12px; background: transparent; border: 1px solid var(--line); border-radius: 12px; font-size: 16px; }
 .speak { background: var(--accent-soft); color: var(--accent); border: none; }
@@ -273,6 +273,7 @@ button:disabled { opacity: .45; cursor: default; }
 
 .updated-sheet .big-emoji { font-size: 48px; }
 .updated-sheet .changes { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 6px; text-align: left; }
+.update-pop .changes { max-height: 32vh; overflow-y: auto; }  /* 설명이 길어도 업데이트 버튼이 화면에 남게 */
 
 /* 홈: 진도가 길어져도 바로 누를 수 있게 아래 탭 위에 떠 있는 버튼 */
 .dock { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 9; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 0 12px; pointer-events: none; max-width: 520px; margin: 0 auto; }

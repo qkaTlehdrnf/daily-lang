@@ -52,3 +52,6 @@ jobs:
       - run: npx playwright install --with-deps --only-shell chromium
         working-directory: qa
       - run: node qa/app.mjs
+      - name: 새 버전 팝업과 업데이트
+        if: always()
+        run: node qa/update.mjs
