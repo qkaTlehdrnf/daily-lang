@@ -61,8 +61,8 @@ button:disabled { opacity: .45; cursor: default; }
 .speak { background: var(--accent-soft); color: var(--accent); border: none; }
 .center-self { justify-self: center; }
 
-/* 상단 상태 */
-.top-stats { display: flex; gap: 8px; justify-content: space-between; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 6px 0; }
+/* 상단 상태: 스크롤해도 폰의 상태 표시줄 밑으로 버튼이 들어가지 않게, 표시줄 높이만큼 위쪽 여백까지 같이 붙어 있습니다 */
+.top-stats { display: flex; gap: 8px; justify-content: space-between; position: sticky; top: 0; z-index: 5; background: var(--bg); margin-top: calc(0px - env(safe-area-inset-top)); padding: calc(env(safe-area-inset-top) + 6px) 0 6px; }
 .pill { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); font-weight: 700; font-size: 15px; color: var(--muted); }
 .pill.lit { color: var(--accent); border-color: var(--accent); }
 .pill.goal { color: var(--gold); }
@@ -100,7 +100,7 @@ button:disabled { opacity: .45; cursor: default; }
 
 /* 레슨 시트 */
 .sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 20; display: flex; align-items: flex-end; justify-content: center; animation: fade .15s; }
-.sheet { background: var(--card); width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 18px calc(env(safe-area-inset-bottom) + 22px); display: grid; gap: 12px; animation: up .2s ease-out; color: var(--ink); }
+.sheet { background: var(--card); width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 18px calc(env(safe-area-inset-bottom) + 22px); display: grid; gap: 12px; max-height: calc(100dvh - env(safe-area-inset-top) - 12px); overflow-y: auto; animation: up .2s ease-out; color: var(--ink); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { padding: 4px 10px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 18px; }
 @keyframes up { from { transform: translateY(100%); } }

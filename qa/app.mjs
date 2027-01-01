@@ -33,6 +33,8 @@ async function check(id) {
   const page = await (await browser.newContext({ viewport: { width: 360, height: 740 }, serviceWorkers: 'block' })).newPage();
   const errs = [];
   page.on('pageerror', e => errs.push(e.message));
+  // 요즘 안드로이드는 앱이 상태 표시줄 밑까지 그려집니다. 폰처럼 위 40px, 아래 24px을 가려진 곳으로 둡니다
+  await (await page.context().newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 40, bottom: 24 } });
   await page.goto(url);
   await page.waitForFunction(() => typeof installPack === 'function' && document.getElementById('app')?.textContent.trim());
   const r = await page.evaluate(async ({ id, every, sounds }) => {
@@ -51,6 +53,24 @@ async function check(id) {
     };
     for (const [l, word, to] of sounds) if (l === lang.to && sayAs(word) !== to) bad(`소리: ${word} 를 "${to}"로 읽어야 하는데 "${sayAs(word)}"`);
     home(); look('첫 화면');
+    // 스크롤해도 위에 붙어 있는 버튼이 상태 표시줄에 가리지 않는지
+    const frame = () => new Promise(r => setTimeout(r, 50));
+    for (const t of ['learn', 'exam', 'words', 'me']) {
+      go(t); await frame(); document.body.style.minHeight = '3000px';
+      for (const y of [0, 500]) {
+        scrollTo(0, y); await frame();
+        if (scrollY !== y) bad(`${t}: 스크롤이 안 됨`);
+        const b = document.getElementById('course').getBoundingClientRect();
+        if (b.top < 40) bad(`${t}: ${y}px 내렸을 때 언어 바꾸기 버튼이 상태 표시줄에 가림(위 ${Math.round(b.top)}px)`);
+      }
+      document.body.style.minHeight = '';
+    }
+    showCourseSheet();
+    const sheet = document.querySelector('.sheet'), item = sheet.querySelector('#more-langs');
+    for (let i = 0; i < 12; i++) item.after(item.cloneNode(true));  // 언어를 많이 받은 사람
+    await Promise.all(sheet.getAnimations().map(a => a.finished));
+    if (sheet.getBoundingClientRect().top < 40) bad('언어 고르는 창이 상태 표시줄에 가림');
+    document.querySelector('.sheet-bg').remove(); home();
     const ls = allLessons().filter((_, i) => i % every === 0);
     for (const l of ls) {
       try {
