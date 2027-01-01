@@ -1,9 +1,18 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.26.0';
+const APP_VERSION = '0.29.2';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.29.2', '소리를 들을 수 없을 때 “소리 문제 모두 건너뛰기”를 한 번 누르면 그 레슨·복습·시험·60초 퀴즈의 남은 듣기와 말하기 문제가 나오지 않아요. 틀린 것으로 치지 않고, 다음 레슨에서는 다시 나와요', 'Can’t use sound right now? Tap “Skip all sound questions” once and the remaining listening and speaking questions in that lesson, review, exam or 60-second quiz won’t appear. They don’t count as wrong, and they come back in the next lesson', '音を出せないときは「音の問題をすべてスキップ」を一度押すと、そのレッスン・復習・試験・60秒クイズの残りのリスニングとスピーキングが出なくなります。間違いには数えず、次のレッスンではまた出ます', 'Pas de son possible ? Appuyez une fois sur « Passer toutes les questions audio » et les questions d’écoute et d’oral restantes de la leçon, de la révision, de l’examen ou du quiz de 60 secondes n’apparaîtront plus. Elles ne comptent pas comme fausses et reviennent à la leçon suivante', 'Gerade kein Ton möglich? Tippe einmal auf „Alle Audiofragen überspringen“, und die restlichen Hör- und Sprechaufgaben in dieser Lektion, Wiederholung, Prüfung oder im 60-Sekunden-Quiz erscheinen nicht mehr. Sie zählen nicht als falsch und kommen in der nächsten Lektion wieder', '¿No puedes usar sonido ahora? Toca una vez «Saltar todas las preguntas de audio» y no aparecerán las preguntas de escucha y habla que queden en esa lección, repaso, examen o test de 60 segundos. No cuentan como fallo y vuelven en la siguiente lección', '不方便用声音时，点一次“跳过所有声音题”，本次课程、复习、考试或60秒测验中剩下的听力和口语题就不再出现。不算答错，下一课会重新出现'],
+  ['0.29.1', '실제로 쓰는 상황대로 써 보며 불편한 점을 고쳤어요. 풀다가 전화 등으로 앱이 꺼져도 그날 안에는 “이어서 하기”로 그 자리부터 풀 수 있고, 단어장에 찾기 칸이 생겼어요. 뒤로 가기를 눌렀을 때 60초 퀴즈나 결과 화면에서 앱이 꺼지던 것, 알림을 누르면 보던 시험이 사라지던 것, 급하게 두 번 누르면 정답을 보기 전에 넘어가던 것도 고쳤어요', 'We tried the app the way people really use it and fixed what got in the way. If a call closes the app mid-lesson, “Continue where you left off” picks it up again that day, and the word list now has search. Back no longer closes the app from the 60-second quiz or results, tapping a notification no longer wipes out an exam in progress, and a quick double tap no longer skips the answer', '実際に使う場面を試して、不便なところを直しました。電話などで途中でアプリが閉じても、その日のうちは「続きから始める」で再開でき、単語帳に検索欄ができました。戻るボタンで60秒クイズや結果画面からアプリが閉じる、通知を押すと試験が消える、急いで2回押すと答えを見る前に進む問題も直しました', 'Nous avons essayé l’application en situation réelle et corrigé ce qui gênait. Si un appel ferme l’application en pleine leçon, « Reprendre où vous en étiez » la relance le jour même, et la liste de mots a une recherche. Le bouton retour ne ferme plus l’application depuis le quiz ou les résultats, une notification n’efface plus un examen en cours et un double appui ne saute plus la réponse', 'Wir haben die App in echten Alltagssituationen ausprobiert und Störendes behoben. Schließt ein Anruf die App mitten in der Lektion, geht es am selben Tag mit „Weitermachen“ weiter, und die Wortliste hat jetzt eine Suche. „Zurück“ beendet die App nicht mehr beim 60-Sekunden-Quiz oder im Ergebnis, eine Benachrichtigung löscht keine laufende Prüfung mehr und doppeltes Tippen überspringt die Lösung nicht mehr', 'Probamos la app en situaciones reales y corregimos lo que molestaba. Si una llamada cierra la app a mitad de lección, ese mismo día puedes seguir con «Seguir donde lo dejaste», y la lista de palabras ya tiene buscador. El botón atrás ya no cierra la app en el test de 60 segundos ni en los resultados, tocar una notificación ya no borra un examen en curso y un doble toque ya no se salta la respuesta', '按照实际使用场景试用并修复了不方便的地方。做题途中因来电等原因应用被关闭，当天可以点“从上次的地方继续”接着做；单词本新增搜索框。还修复了在60秒测验或结果页按返回会退出应用、点通知会让正在做的考试消失、快速连点会跳过答案的问题'],
+  ['0.29.0', '새 버전이 나오면 팝업으로 알려 드려요. 무엇이 바뀌었는지 보고 “지금 업데이트”를 누르면 바로 적용돼요. “나중에”를 누르면 그날은 다시 묻지 않아요', 'A popup now tells you when a new version is out. See what changed and tap “Update now” to apply it right away. If you choose “Later”, it won’t ask again that day', '新しいバージョンが出るとポップアップでお知らせします。変更点を見て「今すぐアップデート」を押すとすぐに適用されます。「あとで」を押すと、その日はもう聞きません', 'Une fenêtre vous prévient quand une nouvelle version sort. Regardez ce qui change et touchez « Mettre à jour » pour l’appliquer tout de suite. Avec « Plus tard », elle ne revient pas ce jour-là', 'Ein Fenster meldet jetzt neue Versionen. Sieh dir die Änderungen an und tippe auf „Jetzt aktualisieren“, um sofort zu wechseln. Bei „Später“ wird an dem Tag nicht mehr gefragt', 'Ahora una ventana te avisa cuando hay una versión nueva. Mira qué cambia y toca «Actualizar ahora» para aplicarla al momento. Si eliges «Más tarde», no vuelve a preguntar ese día', '有新版本时会弹窗提醒。看看更新了什么，点“立即更新”马上生效。点“以后再说”，当天就不再提醒'],
+  ['0.28.1', '설정을 바꿀 때마다 화면이 맨 위로 올라가던 것을 고쳤어요. 이제 보던 자리에 그대로 있어요. 단어장과 시험에서 급수를 고를 때, 첫 화면에서 다음 단원을 더 볼 때, 뒤에서 동기화가 끝났을 때도 마찬가지예요', 'Changing a setting no longer jumps the page back to the top. You stay where you were. The same goes for picking a level in Words and Exam, showing more units on the home screen, and when a sync finishes in the background', '設定を変えるたびに画面が一番上に戻っていたのを直しました。見ていた場所にそのまま留まります。単語帳や試験で級を選ぶとき、ホームで次の単元を表示するとき、裏で同期が終わったときも同じです', 'Modifier un réglage ne ramène plus la page tout en haut : vous restez où vous étiez. C’est aussi le cas quand vous choisissez un niveau dans Mots ou Examen, affichez plus d’unités à l’accueil ou quand une synchronisation se termine en arrière-plan', 'Beim Ändern einer Einstellung springt die Seite nicht mehr nach oben. Du bleibst, wo du warst. Das gilt auch, wenn du bei Wörtern oder Prüfung eine Stufe wählst, auf der Startseite weitere Lektionen einblendest oder im Hintergrund eine Synchronisierung endet', 'Al cambiar un ajuste, la página ya no salta al principio: te quedas donde estabas. También al elegir un nivel en Palabras o Examen, al mostrar más unidades en el inicio y cuando termina una sincronización en segundo plano', '更改设置时，页面不再跳回顶部，会停在原来的位置。在单词本和考试里选择级别、在首页显示更多单元，以及后台同步完成时也一样'],
+  ['0.28.0', '앱을 켜면 복습부터 해요. 복습할 것이 있으면 팝업이 바로 뜨고, 그날 첫 복습(최대 20단어)을 끝내야 다른 학습이 열려요. 앱을 내려 뒀다가 30분 뒤나 다음 날 다시 열어도 똑같이 떠요. 한 번 끝낸 날에는 “나중에”로 넘길 수 있어요', 'The app now starts with your review. If anything is due, a popup appears right away, and the first review of the day (up to 20 words) opens everything else. It also appears when you come back after 30 minutes or on a new day. Once you’ve done one that day, you can choose “Later”', 'アプリを開くと、まず復習から始まります。復習するものがあるとすぐにポップアップが出て、その日最初の復習（最大20語）を終えるとほかの学習が開きます。30分以上たってから、または次の日に戻ったときも出ます。その日に1回終えたあとは「あとで」を選べます', 'L’appli commence maintenant par la révision. S’il y a quelque chose à réviser, une fenêtre s’affiche aussitôt, et la première révision du jour (20 mots au maximum) ouvre tout le reste. Elle s’affiche aussi quand vous revenez après 30 minutes ou un autre jour. Une fois la révision du jour faite, vous pouvez choisir « Plus tard »', 'Die App beginnt jetzt mit der Wiederholung. Ist etwas fällig, erscheint sofort ein Fenster, und die erste Wiederholung des Tages (höchstens 20 Wörter) öffnet alles andere. Es erscheint auch, wenn du nach 30 Minuten oder an einem neuen Tag zurückkommst. Nach der ersten Runde des Tages kannst du „Später“ wählen', 'La app empieza ahora por el repaso. Si hay algo pendiente, aparece enseguida una ventana, y el primer repaso del día (hasta 20 palabras) abre todo lo demás. También aparece al volver después de 30 minutos o en un día nuevo. Cuando ya hiciste uno ese día, puedes elegir «Más tarde»', '现在打开应用会先复习。有要复习的内容时会立刻弹出窗口，完成当天第一次复习（最多20个单词）后，其他学习才会打开。离开30分钟以上或第二天再打开时也会弹出。当天完成一次后，可以选择“以后再说”'],
+  ['0.27.0', '듣기와 말하기 문제를 건너뛸 수 있어요. 소리를 듣거나 낼 수 없을 때 ⏭️ 건너뛰기를 누르면 틀린 것으로 치지 않고 넘어가요. 레슨·복습·스피드 퀴즈·시험에서 모두 돼요. 실력 테스트에서는 소리 없이 푸는 문제로 바꿔 줘요', 'You can now skip listening and speaking questions. When you can’t listen or talk, tap ⏭️ Skip to move on without it counting as wrong. It works in lessons, reviews, the speed quiz and exams. In skip-ahead tests you get a question without sound instead', 'リスニングとスピーキングの問題をスキップできるようになりました。音を聞いたり声を出したりできないときに⏭️スキップを押すと、不正解にならずに次へ進みます。レッスン・復習・スピードクイズ・試験で使えます。実力テストでは、音を使わない問題に替わります', 'Vous pouvez maintenant passer les questions d’écoute et d’oral. Si vous ne pouvez pas écouter ou parler, touchez ⏭️ Passer : ce n’est pas compté comme une erreur. Cela marche dans les leçons, les révisions, le quiz rapide et les examens. Dans les tests de niveau, la question est remplacée par une autre sans son', 'Hör- und Sprechaufgaben lassen sich jetzt überspringen. Wenn du gerade nicht hören oder sprechen kannst, tippe auf ⏭️ Überspringen; das zählt nicht als Fehler. Das geht in Lektionen, Wiederholungen, im Schnellquiz und in Prüfungen. Im Einstufungstest bekommst du stattdessen eine Aufgabe ohne Ton', 'Ahora puedes saltar las preguntas de escucha y de habla. Si no puedes escuchar o hablar, toca ⏭️ Saltar y sigues sin que cuente como error. Funciona en lecciones, repasos, el quiz rápido y los exámenes. En las pruebas de nivel se cambia por una pregunta sin sonido', '听力题和口语题现在可以跳过了。不方便听或说的时候，点⏭️跳过就能继续，不算答错。课程、复习、快速测验和考试里都能用。跳级测试中会换成不需要声音的题'],
+  ['0.26.3', '화면을 내린 상태에서도 맨 위의 언어 바꾸기 버튼을 누를 수 있어요. 전에는 폰의 상태 표시줄(시계·배터리)과 겹쳐서 맨 위까지 올려야만 눌렸어요', 'The language button at the top now works even when the page is scrolled. Before, it slid under the phone’s status bar (clock and battery) and only worked after scrolling all the way up', '画面を下にスクロールしていても、一番上の言語切り替えボタンを押せるようになりました。これまではスマホのステータスバー（時計・電池）と重なり、一番上まで戻らないと押せませんでした', 'Le bouton de langue en haut fonctionne maintenant même quand la page a défilé. Avant, il passait sous la barre d’état du téléphone (heure et batterie) et il fallait remonter tout en haut', 'Die Sprachtaste oben funktioniert jetzt auch, wenn die Seite gescrollt ist. Vorher rutschte sie unter die Statusleiste des Handys (Uhr und Akku) und ließ sich erst ganz oben antippen', 'El botón de idioma de arriba ahora funciona aunque hayas bajado por la página. Antes quedaba debajo de la barra de estado del teléfono (hora y batería) y había que subir del todo', '页面向下滚动后，也能点击顶部的切换语言按钮了。以前它会被手机状态栏（时间、电量）挡住，必须滚动到最上面才能点'],
+  ['0.26.2', '일곱 언어의 단어 약 3만 개를 발음 사전과 견줘 잘못된 발음 기호와 읽기 약 400곳을 바로잡았어요(독일어가 가장 많아요). 독일어 합성어처럼 긴 단어가 화면 밖으로 나가던 것도 고쳤어요. 이제 새 버전을 내기 전에 이런 오류를 자동으로 검사해요', 'Checked about 30,000 words in all seven languages against pronunciation dictionaries and fixed about 400 wrong pronunciations and readings (most in German). Long words such as German compounds no longer run off the screen. These checks now run automatically before every update', '7言語の単語約3万語を発音辞書と照らし合わせ、間違っていた発音記号と読みを約400か所直しました（ドイツ語が一番多いです）。ドイツ語の複合語のような長い単語が画面からはみ出す問題も直しました。これからは更新の前に毎回自動で検査します', 'Environ 30 000 mots des sept langues ont été comparés à des dictionnaires de prononciation et environ 400 erreurs de prononciation ou de lecture ont été corrigées (surtout en allemand). Les mots longs, comme les composés allemands, ne débordent plus de l’écran. Ces contrôles sont désormais automatiques avant chaque mise à jour', 'Rund 30.000 Wörter in allen sieben Sprachen wurden mit Aussprachewörterbüchern verglichen und etwa 400 falsche Lautschriften und Lesungen korrigiert (die meisten im Deutschen). Lange Wörter wie deutsche Komposita ragen nicht mehr über den Bildschirm hinaus. Diese Prüfungen laufen jetzt automatisch vor jedem Update', 'Comparamos unas 30 000 palabras de los siete idiomas con diccionarios de pronunciación y corregimos unos 400 errores de pronunciación y lectura (la mayoría en alemán). Las palabras largas, como los compuestos alemanes, ya no se salen de la pantalla. Ahora estas revisiones se hacen automáticamente antes de cada actualización', '把七种语言约3万个单词与发音词典逐一核对，改正了约400处错误的音标和读音（德语最多）。德语复合词这样的长单词也不再超出屏幕。今后每次更新前都会自动检查这类错误'],
+  ['0.26.1', '영어 resume(이력서)를 “레주메이”로 바르게 읽어 줘요. 전에는 철자가 같은 “다시 시작하다(리줌)”로 읽고 발음 기호도 그렇게 적혀 있었어요. recall, torment, coordinate의 발음 기호와 tear(찢다)의 소리도 바로잡았어요', 'English “resume” (CV) is now read and written as “REZ-uh-may”, not like the verb “to resume”. Also fixed: the phonetic spelling of recall, torment and coordinate, and the sound of tear (to rip)', '英語の resume（履歴書）を「レジュメイ」と正しく読むようにしました。以前は同じつづりの動詞（再開する）の発音になっていました。recall・torment・coordinate の発音記号と tear（破る）の音も直しました', 'Le mot anglais « resume » (CV) est maintenant prononcé correctement, et non plus comme le verbe « to resume ». Corrigés aussi : la phonétique de recall, torment et coordinate, et le son de tear (déchirer)', 'Das englische „resume“ (Lebenslauf) wird jetzt richtig ausgesprochen und nicht mehr wie das Verb „to resume“. Ebenfalls korrigiert: die Lautschrift von recall, torment und coordinate sowie der Klang von tear (zerreißen)', 'La palabra inglesa «resume» (currículum) ya se pronuncia bien, y no como el verbo «to resume». También se corrigieron la fonética de recall, torment y coordinate y el sonido de tear (rasgar)', '英语 resume（简历）现在读音正确了，之前读成了同形动词“重新开始”的音。同时修正了 recall、torment、coordinate 的音标，以及 tear（撕）的发音'],
   ['0.26.0', '언어 데이터를 언어마다 한 벌로 정리했어요. 두 번째 언어부터는 이미 받은 파일을 같이 써서 더 적게 받아요. 처음 한 번 뒤에서 새 파일(언어마다 약 1~2MB)을 받아 바꾸고, 학습 기록은 그대로예요', 'Course data is now stored once per language. From your second course on, files you already have are reused, so downloads are smaller. The app switches over once in the background (about 1–2 MB per course), and your progress stays as it is', '言語データを言語ごとに1つにまとめました。2つ目の言語からは、すでに受け取ったファイルを共有するのでダウンロードが小さくなります。最初に一度だけ裏で新しいファイル（1言語あたり約1〜2MB）に切り替わり、学習記録はそのままです', 'Les données sont désormais rangées une seule fois par langue. Dès le deuxième cours, les fichiers déjà reçus sont réutilisés et le téléchargement est plus léger. L’appli fait le changement une fois en arrière-plan (environ 1 à 2 Mo par cours) et votre progression reste intacte', 'Die Sprachdaten liegen jetzt nur noch einmal pro Sprache vor. Ab dem zweiten Kurs werden vorhandene Dateien mitbenutzt, der Download wird also kleiner. Die App stellt einmalig im Hintergrund um (etwa 1–2 MB pro Kurs), dein Fortschritt bleibt erhalten', 'Los datos ahora se guardan una sola vez por idioma. A partir del segundo curso se reutilizan los archivos que ya tienes, así que la descarga es menor. La app hace el cambio una vez en segundo plano (unos 1–2 MB por curso) y tu progreso no cambia', '语言数据改为每种语言只存一份。从第二门语言开始会共用已下载的文件，下载量更小。应用会在后台自动切换一次（每门课程约1～2MB），学习记录保持不变'],
   ['0.25.0', '중국어 언어팩이 약 7MB에서 1MB대로 가벼워졌어요. 한자 획순 데이터는 쓰기 연습을 하고 싶을 때만 따로 받으면 돼요(설정 → 배울 언어, 또는 “쓰고 말하기” 레슨). 받지 않으면 한자 쓰기 대신 다른 문제가 나와요. 이미 받아 둔 획순은 그대로 쓸 수 있고, 필요 없으면 획순만 지울 수 있어요', 'The Chinese course download shrinks from about 7 MB to just over 1 MB. Stroke order data is now optional: get it only if you want to practice writing hanzi (Settings → Courses, or a “Write & speak” lesson). Without it, you get other questions instead. If you already have it, it keeps working, and you can delete just the stroke data', '中国語コースのダウンロードが約7MBから1MB台に軽くなりました。漢字の書き順データは、書く練習をしたいときだけ別に受け取れます（設定 → コース、または書く・話すレッスン）。受け取らない場合は、漢字を書く問題の代わりに別の問題が出ます。すでにある書き順データはそのまま使え、不要ならそれだけ削除できます', 'Le cours de chinois passe d’environ 7 Mo à un peu plus de 1 Mo. L’ordre des traits est désormais facultatif : téléchargez-le seulement si vous voulez vous exercer à écrire les hanzi (dans les réglages ou une leçon d’écriture). Sans lui, d’autres questions prennent le relais. S’il est déjà téléchargé, il reste utilisable et peut être supprimé séparément', 'Der Chinesischkurs schrumpft von etwa 7 MB auf gut 1 MB. Die Strichreihenfolge ist jetzt optional: Lade sie nur, wenn du Hanzi schreiben üben willst (in den Einstellungen oder in einer Schreiblektion). Ohne sie kommen stattdessen andere Aufgaben. Bereits geladene Daten funktionieren weiter und lassen sich einzeln löschen', 'El curso de chino baja de unos 7 MB a poco más de 1 MB. El orden de los trazos ahora es opcional: descárgalo solo si quieres practicar la escritura de hanzi (en Ajustes o en una lección de escritura). Sin él, salen otras preguntas en su lugar. Si ya lo tienes, sigue funcionando y puedes eliminarlo por separado', '中文课程的下载量从约7MB减到1MB多。汉字笔顺数据改为可选：想练习写汉字时再单独下载（在设置或写作课中）。不下载的话，会用其他题目代替写汉字。已经下载的笔顺可以继续使用，不需要时也可以单独删除'],
   ['0.24.0', '채점 화면에서 모르는 단어나 글자를 누르면 바로 뜻이 나와요. 문제 카드, 보기, 정답 문장, 시험 지문까지 모두 눌러 볼 수 있고, 조사·관사나 모양이 바뀐 동사도 뜻을 보여 줘요. 눌러 본 단어와 그 문장은 맞혔더라도 복습에 더 자주 나와요(되돌리기도 돼요)', 'After answering, tap any word or character to see its meaning: in the question, the choices, the answer and exam texts, including small words and changed verb forms. Words you look up, and their sentences, come up more often in reviews even if you were right (you can undo it)', '答え合わせの画面で、知らない単語や文字をタップするとすぐ意味が出ます。問題、選択肢、正解の文、試験の本文まで、助詞や活用した動詞も見られます。調べた単語とその文は、正解でも復習にもっと出ます（元に戻すこともできます）', 'Après la correction, touchez un mot ou un caractère pour voir son sens : question, choix, réponse et textes d’examen, y compris les petits mots et les verbes conjugués. Les mots consultés et leurs phrases reviennent plus souvent en révision, même après une bonne réponse (annulation possible)', 'Nach dem Antworten kannst du jedes Wort oder Zeichen antippen und siehst die Bedeutung: in Frage, Auswahl, Lösung und Prüfungstexten, auch bei kleinen Wörtern und gebeugten Verben. Nachgeschlagene Wörter und ihre Sätze kommen öfter in Wiederholungen, auch wenn du richtig lagst (lässt sich rückgängig machen)', 'Después de responder, toca cualquier palabra o carácter para ver su significado: en la pregunta, las opciones, la respuesta y los textos de examen, incluidas palabras pequeñas y verbos conjugados. Las palabras que consultes y sus frases saldrán más en los repasos, aunque hayas acertado (se puede deshacer)', '判分后，点不认识的单词或汉字就能马上看到意思：题目、选项、正确句子、考试短文都可以点，虚词和变形的动词也有解释。查过的单词和所在的句子，即使答对了也会更常出现在复习里（可以撤销）'],
@@ -193,6 +202,10 @@ const UI_TEXT = {
     '앞에서 본 단어': 'Earlier words',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Tap to hear the pronunciation. The word in the current question isn\'t shown.',
     '문제로 돌아가기': 'Back to the question',
+    '이어서 하기 ({i}/{n})': 'Continue where you left off ({i}/{n})',
+    '단어나 뜻으로 찾기': 'Search words or meanings',
+    '찾는 단어가 없어요.': 'No matching words.',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': 'Showing {m} of {n}. Type more to narrow it down.',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'If you quit now, this lesson\'s progress will be lost. Quit?',
     '예문': 'Example',
     '단어를 누르면 뜻이 보여요': 'Tap a word to see its meaning',
@@ -242,7 +255,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': 'Say it out loud',
     '먼저 듣기': 'Listen first',
     '버튼을 누르고 말하세요': 'Tap the button and speak',
-    '지금은 말할 수 없어요': 'I can\'t speak right now',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'That\'s okay. Listen to the pronunciation and try once more.',
     '듣고 있어요…': 'Listening…',
     '들린 말': 'Heard',
@@ -275,6 +287,14 @@ const UI_TEXT = {
     '계속': 'Continue',
     '레슨 완료!': 'Lesson complete!',
     '복습 먼저 하기': 'Review first',
+    '새 버전이 나왔어요': 'A new version is ready',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'It’s already downloaded. Tap to switch right away. Your learning records stay as they are.',
+    '지금 업데이트': 'Update now',
+    '복습부터 하고 시작해요': 'Let’s review first',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} items are waiting for review. Finish one short review (up to 20 words) and everything else opens.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'You already did today’s review. {n} more are waiting.',
+    '복습 시작': 'Start review',
+    '나중에': 'Later',
     '복습 완료!': 'Review complete!',
     '연습 완료!': 'Practice complete!',
     '정답률': 'Accuracy',
@@ -383,6 +403,7 @@ const UI_TEXT = {
     '테스트 시작': 'Start test',
     '테스트를 보고 이 단원으로 건너뛰기': 'Take a test to skip to this unit',
     '건너뛰기': 'Skip',
+    '소리 문제 모두 건너뛰기': 'Skip all sound questions',
     '테스트로 건너뜀': 'Skipped with a test',
     '이미 아는 부분은 실력 테스트로 건너뛰기': 'Already know some? Skip ahead with a test',
     '남은 기회': 'Mistakes left',
@@ -597,6 +618,10 @@ const UI_TEXT = {
     '앞에서 본 단어': '前に出た単語',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'タップすると発音が聞けます。今の問題の単語は表示されません。',
     '문제로 돌아가기': '問題に戻る',
+    '이어서 하기 ({i}/{n})': '続きから始める（{i}/{n}）',
+    '단어나 뜻으로 찾기': '単語や意味で検索',
+    '찾는 단어가 없어요.': '見つかりませんでした。',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': '{n}件中{m}件を表示中。もう少し長く入力してください。',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': '今やめると、このレッスンの進み具合は消えます。やめますか？',
     '예문': '例文',
     '단어를 누르면 뜻이 보여요': '単語をタップすると意味が見られます',
@@ -646,7 +671,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': '声に出して言ってください',
     '먼저 듣기': 'まず聞く',
     '버튼을 누르고 말하세요': 'ボタンを押して話してください',
-    '지금은 말할 수 없어요': '今は話せません',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': '大丈夫。発音を聞いて、もう一度まねしてみましょう。',
     '듣고 있어요…': '聞いています…',
     '들린 말': '聞こえた言葉',
@@ -679,6 +703,14 @@ const UI_TEXT = {
     '계속': '続ける',
     '레슨 완료!': 'レッスン完了！',
     '복습 먼저 하기': '先に復習する',
+    '새 버전이 나왔어요': '新しいバージョンがあります',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'ダウンロードは済んでいます。押すとすぐに切り替わり、学習記録はそのまま残ります。',
+    '지금 업데이트': '今すぐアップデート',
+    '복습부터 하고 시작해요': 'まず復習しましょう',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '復習が{n}個たまっています。1回分（最大20語）を終えると、ほかの学習も開きます。',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今日の復習は1回終わりました。あと{n}個あります。',
+    '복습 시작': '復習を始める',
+    '나중에': 'あとで',
     '복습 완료!': '復習完了！',
     '연습 완료!': '練習完了！',
     '정답률': '正答率',
@@ -787,6 +819,7 @@ const UI_TEXT = {
     '테스트 시작': 'テスト開始',
     '테스트를 보고 이 단원으로 건너뛰기': 'テストを受けてこのユニットまでスキップ',
     '건너뛰기': 'スキップ',
+    '소리 문제 모두 건너뛰기': '音の問題をすべてスキップ',
     '테스트로 건너뜀': 'テストでスキップ',
     '이미 아는 부분은 실력 테스트로 건너뛰기': '知っている部分は実力テストでスキップ',
     '남은 기회': '残りのチャンス',
@@ -1001,6 +1034,10 @@ const UI_TEXT = {
     '앞에서 본 단어': 'Mots précédents',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Touchez pour écouter la prononciation. Le mot de la question en cours n\'est pas affiché.',
     '문제로 돌아가기': 'Retour à la question',
+    '이어서 하기 ({i}/{n})': 'Reprendre où vous en étiez ({i}/{n})',
+    '단어나 뜻으로 찾기': 'Chercher un mot ou un sens',
+    '찾는 단어가 없어요.': 'Aucun mot trouvé.',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': '{m} sur {n} affichés. Précisez votre recherche.',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Si vous quittez maintenant, la progression de cette leçon sera perdue. Quitter ?',
     '예문': 'Exemple',
     '단어를 누르면 뜻이 보여요': 'Touchez un mot pour voir son sens',
@@ -1050,7 +1087,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': 'Dites-le à voix haute',
     '먼저 듣기': 'Écouter d\'abord',
     '버튼을 누르고 말하세요': 'Touchez le bouton et parlez',
-    '지금은 말할 수 없어요': 'Je ne peux pas parler maintenant',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'Pas de souci. Écoutez la prononciation et réessayez.',
     '듣고 있어요…': 'J\'écoute…',
     '들린 말': 'Entendu',
@@ -1083,6 +1119,14 @@ const UI_TEXT = {
     '계속': 'Continuer',
     '레슨 완료!': 'Leçon terminée !',
     '복습 먼저 하기': 'Réviser d\'abord',
+    '새 버전이 나왔어요': 'Une nouvelle version est prête',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Elle est déjà téléchargée. Touchez pour l’appliquer tout de suite. Vos données d’apprentissage sont conservées.',
+    '지금 업데이트': 'Mettre à jour',
+    '복습부터 하고 시작해요': 'D’abord, on révise',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} éléments à réviser. Terminez une courte révision (20 mots au maximum) et tout le reste s’ouvre.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'La révision du jour est faite. Il en reste {n}.',
+    '복습 시작': 'Commencer la révision',
+    '나중에': 'Plus tard',
     '복습 완료!': 'Révision terminée !',
     '연습 완료!': 'Entraînement terminé !',
     '정답률': 'Précision',
@@ -1191,6 +1235,7 @@ const UI_TEXT = {
     '테스트 시작': 'Commencer le test',
     '테스트를 보고 이 단원으로 건너뛰기': 'Passer un test pour aller à cette unité',
     '건너뛰기': 'Passer',
+    '소리 문제 모두 건너뛰기': 'Passer toutes les questions audio',
     '테스트로 건너뜀': 'Passé grâce à un test',
     '이미 아는 부분은 실력 테스트로 건너뛰기': 'Vous connaissez déjà ? Avancez grâce à un test',
     '남은 기회': 'Erreurs restantes',
@@ -1405,6 +1450,10 @@ const UI_TEXT = {
     '앞에서 본 단어': 'Frühere Wörter',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Tippe, um die Aussprache zu hören. Das Wort der aktuellen Frage wird nicht angezeigt.',
     '문제로 돌아가기': 'Zurück zur Frage',
+    '이어서 하기 ({i}/{n})': 'Weitermachen ({i}/{n})',
+    '단어나 뜻으로 찾기': 'Wort oder Bedeutung suchen',
+    '찾는 단어가 없어요.': 'Keine passenden Wörter.',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': '{m} von {n} angezeigt. Gib mehr ein, um einzugrenzen.',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Wenn du jetzt aufhörst, geht der Fortschritt dieser Lektion verloren. Beenden?',
     '예문': 'Beispiel',
     '단어를 누르면 뜻이 보여요': 'Tippe auf ein Wort, um seine Bedeutung zu sehen',
@@ -1454,7 +1503,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': 'Sag es laut',
     '먼저 듣기': 'Erst anhören',
     '버튼을 누르고 말하세요': 'Tippe auf den Knopf und sprich',
-    '지금은 말할 수 없어요': 'Ich kann gerade nicht sprechen',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'Kein Problem. Hör dir die Aussprache an und versuch es noch einmal.',
     '듣고 있어요…': 'Höre zu…',
     '들린 말': 'Gehört',
@@ -1487,6 +1535,14 @@ const UI_TEXT = {
     '계속': 'Weiter',
     '레슨 완료!': 'Lektion geschafft!',
     '복습 먼저 하기': 'Zuerst wiederholen',
+    '새 버전이 나왔어요': 'Eine neue Version ist da',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Sie ist schon geladen. Tippe, um sofort zu wechseln. Dein Lernstand bleibt erhalten.',
+    '지금 업데이트': 'Jetzt aktualisieren',
+    '복습부터 하고 시작해요': 'Zuerst wird wiederholt',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} Wiederholungen warten. Nach einer kurzen Runde (höchstens 20 Wörter) ist alles andere offen.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Die heutige Wiederholung ist geschafft. {n} warten noch.',
+    '복습 시작': 'Wiederholung starten',
+    '나중에': 'Später',
     '복습 완료!': 'Wiederholung geschafft!',
     '연습 완료!': 'Übung geschafft!',
     '정답률': 'Genauigkeit',
@@ -1595,6 +1651,7 @@ const UI_TEXT = {
     '테스트 시작': 'Test starten',
     '테스트를 보고 이 단원으로 건너뛰기': 'Mit einem Test zu dieser Lektion springen',
     '건너뛰기': 'Überspringen',
+    '소리 문제 모두 건너뛰기': 'Alle Audiofragen überspringen',
     '테스트로 건너뜀': 'Per Test übersprungen',
     '이미 아는 부분은 실력 테스트로 건너뛰기': 'Schon bekannt? Mit einem Test überspringen',
     '남은 기회': 'Verbleibende Fehler',
@@ -1809,6 +1866,10 @@ const UI_TEXT = {
     '앞에서 본 단어': 'Palabras anteriores',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': 'Toca para oír la pronunciación. La palabra de la pregunta actual no se muestra.',
     '문제로 돌아가기': 'Volver a la pregunta',
+    '이어서 하기 ({i}/{n})': 'Seguir donde lo dejaste ({i}/{n})',
+    '단어나 뜻으로 찾기': 'Buscar palabra o significado',
+    '찾는 단어가 없어요.': 'No se encontraron palabras.',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': 'Se muestran {m} de {n}. Escribe más para acotar.',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': 'Si sales ahora, se perderá el progreso de esta lección. ¿Salir?',
     '예문': 'Ejemplo',
     '단어를 누르면 뜻이 보여요': 'Toca una palabra para ver su significado',
@@ -1858,7 +1919,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': 'Dilo en voz alta',
     '먼저 듣기': 'Escucha primero',
     '버튼을 누르고 말하세요': 'Toca el botón y habla',
-    '지금은 말할 수 없어요': 'Ahora no puedo hablar',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': 'No pasa nada. Escucha la pronunciación y vuelve a intentarlo.',
     '듣고 있어요…': 'Escuchando…',
     '들린 말': 'Se ha oído',
@@ -1891,6 +1951,14 @@ const UI_TEXT = {
     '계속': 'Continuar',
     '레슨 완료!': '¡Lección completada!',
     '복습 먼저 하기': 'Repasar primero',
+    '새 버전이 나왔어요': 'Hay una versión nueva',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Ya está descargada. Toca para cambiar al momento. Tu progreso se conserva.',
+    '지금 업데이트': 'Actualizar ahora',
+    '복습부터 하고 시작해요': 'Primero, a repasar',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': 'Hay {n} repasos pendientes. Termina un repaso corto (hasta 20 palabras) y se abre todo lo demás.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Ya hiciste el repaso de hoy. Quedan {n}.',
+    '복습 시작': 'Empezar el repaso',
+    '나중에': 'Más tarde',
     '복습 완료!': '¡Repaso completado!',
     '연습 완료!': '¡Práctica completada!',
     '정답률': 'Precisión',
@@ -1999,6 +2067,7 @@ const UI_TEXT = {
     '테스트 시작': 'Empezar la prueba',
     '테스트를 보고 이 단원으로 건너뛰기': 'Haz una prueba para saltar a esta lección',
     '건너뛰기': 'Saltar',
+    '소리 문제 모두 건너뛰기': 'Saltar todas las preguntas de audio',
     '테스트로 건너뜀': 'Saltada con una prueba',
     '이미 아는 부분은 실력 테스트로 건너뛰기': '¿Ya sabes algo? Salta con una prueba',
     '남은 기회': 'Fallos restantes',
@@ -2213,6 +2282,10 @@ const UI_TEXT = {
     '앞에서 본 단어': '前面的单词',
     '눌러서 발음을 들어 보세요. 지금 문제의 단어는 빠져 있어요.': '点一下听发音。当前题目的单词不会显示。',
     '문제로 돌아가기': '回到题目',
+    '이어서 하기 ({i}/{n})': '从上次的地方继续（{i}/{n}）',
+    '단어나 뜻으로 찾기': '搜索单词或意思',
+    '찾는 단어가 없어요.': '没有找到单词。',
+    '{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.': '共{n}个，只显示{m}个。请输入更多文字。',
     '지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?': '现在退出，本课的进度会丢失。要退出吗？',
     '예문': '例句',
     '단어를 누르면 뜻이 보여요': '点单词可以看意思',
@@ -2262,7 +2335,6 @@ const UI_TEXT = {
     '소리 내어 말해 보세요': '大声说出来',
     '먼저 듣기': '先听一听',
     '버튼을 누르고 말하세요': '按下按钮后说话',
-    '지금은 말할 수 없어요': '现在不方便说话',
     '괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.': '没关系。听听发音，再跟读一次吧。',
     '듣고 있어요…': '正在听…',
     '들린 말': '听到的是',
@@ -2295,6 +2367,14 @@ const UI_TEXT = {
     '계속': '继续',
     '레슨 완료!': '课程完成！',
     '복습 먼저 하기': '先复习',
+    '새 버전이 나왔어요': '有新版本了',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': '已经下载好了，点一下马上更新，学习记录会保留。',
+    '지금 업데이트': '立即更新',
+    '복습부터 하고 시작해요': '先复习再开始',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '有 {n} 项等着复习。完成一次复习（最多20个单词）后，就能进行其他学习。',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今天已经复习过一次了，还有 {n} 项。',
+    '복습 시작': '开始复习',
+    '나중에': '以后再说',
     '복습 완료!': '复习完成！',
     '연습 완료!': '练习完成！',
     '정답률': '正确率',
@@ -2402,6 +2482,7 @@ const UI_TEXT = {
     '테스트 시작': '开始测试',
     '테스트를 보고 이 단원으로 건너뛰기': '通过测试跳到这个单元',
     '건너뛰기': '跳过',
+    '소리 문제 모두 건너뛰기': '跳过所有声音题',
     '테스트로 건너뜀': '已通过测试跳过',
     '이미 아는 부분은 실력 테스트로 건너뛰기': '已经会一些了？通过测试跳级',
     '남은 기회': '剩余机会',
@@ -3212,8 +3293,13 @@ const canSpeak = () => (NATIVE ? window.Native.hasTTS : 'speechSynthesis' in win
 // vary: 여러 목소리로 들려주기(고변이 음성 훈련)
 // 인터넷이 있어야 하는 목소리는 늦게 나오거나 안 나올 수 있어 기기에 깔린 목소리만 섞어 씁니다.
 let webSay = 0, lineSeq = 0;
+// 철자는 같고 소리가 다른 말은 음성 엔진이 다른 뜻으로 읽을 때가 있어, 소리 낼 때만 헷갈리지 않는 철자로 바꿉니다(화면 글자는 그대로).
+// 과정에서 가르치는 뜻에 맞춘 것이라, 다른 뜻으로 쓰는 예문을 넣을 때는 여기도 볼 것.
+const SAY_AS = { en: [[/\bresume\b/gi, 'résumé'], [/^tear$/i, 'tare']] };  // 이력서(동사 '다시 시작하다' 아님) · 찢다('눈물' 아님)
+const sayAs = text => (SAY_AS[lang.to] || []).reduce((t, [re, to]) => t.replace(re, to), text);
 function speak(text, rate = 0.85, vary = false) {
   if (!canSpeak() || !text) return;
+  text = sayAs(text);
   lineSeq++;  // 읽던 대화는 멈춥니다
   if (NATIVE) { window.Native.speak(text, lang.speechLang, rate, vary); return; }
   const ss = speechSynthesis, my = ++webSay;
@@ -3235,7 +3321,7 @@ async function speakLines(lines, rate = 0.95) {
   if (!canSpeak()) return;
   const my = ++lineSeq;
   if (NATIVE) {
-    for (const l of lines) { if (my !== lineSeq) return; await window.Native.speak(l.t, lang.speechLang, rate, false, l.v); if (my !== lineSeq) return; await new Promise(r => setTimeout(r, 350)); }
+    for (const l of lines) { if (my !== lineSeq) return; await window.Native.speak(sayAs(l.t), lang.speechLang, rate, false, l.v); if (my !== lineSeq) return; await new Promise(r => setTimeout(r, 350)); }
     return;
   }
   const ss = speechSynthesis; webSay++; ss.cancel();
@@ -3243,7 +3329,7 @@ async function speakLines(lines, rate = 0.95) {
   if (my !== lineSeq) return;
   const local = voices.filter(v => v.localService), vs = local.length ? local : voices;
   for (const l of lines) {
-    const u = new SpeechSynthesisUtterance(l.t);
+    const u = new SpeechSynthesisUtterance(sayAs(l.t));
     u.lang = lang.speechLang; u.rate = rate; u.pitch = l.v ? 1.15 : 0.9;
     if (vs.length) u.voice = vs[l.v % vs.length];
     ss.speak(u);
@@ -3295,7 +3381,17 @@ function sfx(kind) {
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const pick = a => a[Math.floor(Math.random() * a.length)];
-function render(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
+// screen: 화면 이름. 보던 화면을 다시 그리는 것이면(설정을 바꿨을 때, 뒤에서 동기화가 끝났을 때) 보던 자리에 그대로 두고 true를 돌려줍니다.
+// 다른 화면이거나 이름이 없으면 맨 위부터 보여 줍니다
+let screenNow = '';
+function render(html, screen = '') {
+  const keep = !!screen && screen === screenNow, y = window.scrollY;
+  const x = keep ? $app.querySelector('.level-tabs')?.scrollLeft : 0;  // 옆으로 미는 급수 버튼
+  $app.innerHTML = html; screenNow = screen;
+  window.scrollTo(0, keep ? y : 0);
+  if (x) $app.querySelector('.level-tabs')?.scrollTo(x, 0);
+  return keep;
+}
 function on(sel, ev, fn) { $app.querySelectorAll(sel).forEach(el => el.addEventListener(ev, fn)); }
 function bindSpeak(root = $app) {
   root.querySelectorAll('[data-say]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); speak(el.dataset.say); }));
@@ -4525,7 +4621,8 @@ function showGloss(el) {
   // 누른 곳 바로 아래(자리가 없으면 위), 화면 밖으로 나가지 않게
   const r = el.getBoundingClientRect(), W = document.documentElement.clientWidth, h = pop.offsetHeight;
   pop.style.left = Math.max(10, Math.min(r.left + r.width / 2 - pop.offsetWidth / 2, W - pop.offsetWidth - 10)) + 'px';
-  pop.style.top = Math.max(10, Math.min(r.bottom + 8 + h > innerHeight - 10 ? r.top - h - 8 : r.bottom + 8, innerHeight - h - 10)) + 'px';
+  const top = parseFloat(getComputedStyle($app).paddingTop) - 4;  // 상태 표시줄 높이 + 10 (#app 위쪽 여백이 표시줄 + 14)
+  pop.style.top = Math.max(top, Math.min(r.bottom + 8 + h > innerHeight - 10 ? r.top - h - 8 : r.bottom + 8, innerHeight - h - 10)) + 'px';
 }
 document.addEventListener('click', ev => {
   if (ev.target.closest('.gloss')) return;
@@ -5084,7 +5181,7 @@ function examHome() {
     }).join('')}
     <p class="hint">${tr('실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.')}</p>
     ${navBar()}
-  `);
+  `, `exam:${lang.id}`);
   bindNav();
   on('[data-level]', 'click', e => { L().examLevel = e.currentTarget.dataset.level; save(); examHome(); });
   on('[data-group]', 'click', e => startExam(examTake(exams.groups[Number(e.currentTarget.dataset.group)].qs, EXAM_SET)));
@@ -5127,6 +5224,7 @@ function examSpeech(p) {
 function examStep() {
   if (!X) return;
   hush();
+  while (X.mute && X.i < X.list.length && X.list[X.i].q.it.audio.length) X.list[X.i++].passed = true;
   if (X.i >= X.list.length) return examFinish();
   const p = X.list[X.i], { q, options } = p, it = q.it, g = it.g;
   const mute = !canSpeak(), hidden = g.spoken && !mute;
@@ -5153,7 +5251,7 @@ function examStep() {
         : `<button class="option zh exam-opt ${long ? 'sent' : ''}" data-i="${i}">${esc(o)}</button>`)).join('')}</div>`
       : q.type === 'O' ? `<div class="answer-line" id="line"></div><div class="bank" id="bank">${options.map((o, i) => `<button class="tile zh ${o.length > 12 ? 'long' : ''}" data-i="${i}">${esc(o)}</button>`).join('')}</div>`
       : `<input class="type-input zh" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">`}
-    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button>${it.audio.length && !mute ? passButton(X.list.slice(X.i + 1).some(x => x.q.it.audio.length)) : ''}</div>
     <div id="feedback"></div>
     <div class="spacer"></div>
     ${q.type === 'C' ? '' : `<button class="btn-block" id="check" disabled>${tr('확인')}</button>`}
@@ -5171,8 +5269,8 @@ function examStep() {
     if (p.done) return;
     p.done = true; p.ok = ok; p.given = given;
     trackExam(q, ok); save();
-    if (X.mock) { X.i++; return examStep(); }
-    hush();
+    if (X.mock) { X.i++; calm(300); return examStep(); }
+    hush(); calm(400);
     sfx(ok ? 'good' : 'bad');
     $app.querySelectorAll('.exam-opt').forEach(b => { const o = options[Number(b.dataset.i)]; b.disabled = true; if (hidden) { b.textContent = o; b.classList.add('sent'); } if (o === q.answer) b.classList.add('correct'); else if (o === given) b.classList.add('wrong'); openBox(b, glossSentence(o)); });
     $app.querySelectorAll('#bank .tile, #line .tile, #ans').forEach(b => { b.disabled = true; });
@@ -5184,11 +5282,13 @@ function examStep() {
     const fb = document.getElementById('feedback');
     fb.innerHTML = `<section class="card exam-fb ${ok ? 'good' : 'bad'}">${examDetail(p)}<button class="btn-block" id="cont">${tr('계속')}</button></section>`;
     bindExamDetail(fb, p);
-    on('#cont', 'click', () => { X.i++; examStep(); });
+    on('#cont', 'click', () => { X.i++; calm(300); examStep(); });
     fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
   on('.exam-opt', 'click', e => { const o = options[Number(e.currentTarget.dataset.i)]; answer(o === q.answer, o); });
   on('#idk', 'click', () => answer(false, null));
+  on('#pass', 'click', () => { if (p.done) return; p.passed = true; X.i++; examStep(); });
+  on('#pass-all', 'click', () => { if (p.done) return; X.mute = true; examStep(); });  // 기록과 점수에서 뺍니다
   if (q.type === 'O') {
     const line = document.getElementById('line');
     on('#bank .tile', 'click', e => {
@@ -5224,11 +5324,11 @@ function bindExamDetail(root, p) { bindSpeak(root); if (examKnows()) bindSentPic
 function examFinish() {
   const x = X;
   examStop();
-  const done = x.list.filter(p => p.done), right = done.filter(p => p.ok).length, total = x.mock ? x.list.length : done.length;
+  const done = x.list.filter(p => p.done), right = done.filter(p => p.ok).length, total = x.mock ? x.list.filter(p => !p.passed).length : done.length;
   const pct = total ? Math.round(right / total * 100) : 0, gain = !done.length ? 0 : x.mock ? 20 : 10;
   const { goalHit, streakUp } = gain ? addXp(gain) : {};
   save(); sfx('done');
-  const secs = Object.entries(EXAM_SEC).map(([k, v]) => ({ v, ps: x.list.filter(p => p.q.it.g.sec === k) })).filter(s => s.ps.length);
+  const secs = Object.entries(EXAM_SEC).map(([k, v]) => ({ v, ps: x.list.filter(p => p.q.it.g.sec === k && !p.passed) })).filter(s => s.ps.length);
   render(`
     <div class="spacer"></div>
     <div class="big-emoji pop">${pct >= 90 ? '🏆' : pct >= 60 ? '🎉' : '💪'}</div>
@@ -5242,7 +5342,7 @@ function examFinish() {
     ${goalHit ? `<section class="card center pop"><b>⚡ ${tr('오늘 목표 달성!')}</b></section>` : ''}
     ${secs.length > 1 ? `<section class="card stack">${secs.map(s => `<div class="row spread"><span>${s.v[0]} ${tr(s.v[1])}</span><b>${s.ps.filter(p => p.ok).length}/${s.ps.length}</b></div>`).join('')}</section>` : ''}
     <section class="card stack"><h2>${tr('문제별 풀이')}</h2><p class="small muted">${tr('눌러서 풀이를 보고, 이해 못한 문장을 고르세요.')}</p>
-      ${x.list.map((p, i) => `<button class="exam-row" data-p="${i}"><span>${p.ok ? '✅' : p.given ? '❌' : '💡'}</span><span class="grow zh one-line">${esc((p.q.q || p.q.say || p.q.it.text[0] || p.q.it.audio[0] || joinTiles(p.q.answer)).replace(/[【】]/g, '').replace(SPEAKER_RE, '').replace(/ \| /g, ' '))}</span></button>`).join('')}</section>
+      ${x.list.map((p, i) => `<button class="exam-row" data-p="${i}"><span>${p.passed ? '⏭️' : p.ok ? '✅' : p.given ? '❌' : '💡'}</span><span class="grow zh one-line">${esc((p.q.q || p.q.say || p.q.it.text[0] || p.q.it.audio[0] || joinTiles(p.q.answer)).replace(/[【】]/g, '').replace(SPEAKER_RE, '').replace(/ \| /g, ' '))}</span></button>`).join('')}</section>
     <button class="btn-block" id="home">${tr('계속하기')}</button>
   `);
   on('#home', 'click', examHome);
@@ -5378,7 +5478,7 @@ async function checkAppUpdate(force = false) {
     if (NATIVE && window.Native.canLiveUpdate) {
       try {
         const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t), APP_VERSION);
-        if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
+        if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed, notes: r.notes };
         else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
         if (r.status === 'ready' || r.status === 'none') { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
       } catch (e) { updateInfo = null; return null; }  // 잠깐 못 받은 것뿐이라 GitHub의 설치 파일로 보내지 않고 다음에 다시 시도해요
@@ -5426,6 +5526,45 @@ async function applyLiveUpdate(btn) {
   if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
   try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = tr('앱을 다시 켜 주세요'); }
 }
+/* 새 버전이 있으면 팝업으로 권합니다. "나중에"를 누르면 그 버전은 그날 다시 묻지 않아요(첫 화면의 버튼은 그대로 있음).
+   복습 팝업과 겹치지 않게 이것부터 띄우고, 넘기면 복습 팝업이 나옵니다. */
+const UPDATE_LATER_KEY = 'daily-lang:update-later';
+let updateWait = 0;
+const updatePopup = () => document.querySelector('.update-pop');
+// 새 app.js 의 CHANGES 에서 지금보다 새 버전의 설명만 꺼냅니다. 내려받은 글이라 실행하지 않고 글자로만 읽어요
+function parseChanges(text) {
+  return String(text || '').split('\n').map(l => [...l.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(m => m[1].replace(/\\(.)/g, '$1'))).filter(c => /^\d+\.\d+\.\d+$/.test(c[0] || '') && c[1] && newerThan(c[0], APP_VERSION));
+}
+const changesHtml = notes => notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es, zh]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es, zh })[uiLang] || en || t)}</li>`).join('')}</ul>` : '';
+function updateLater() {
+  try { localStorage.setItem(UPDATE_LATER_KEY, `${updateInfo ? updateInfo.version : ''} ${dayKey()}`); } catch (e) {}
+  const p = updatePopup(); if (p) p.remove();
+  if (tab === 'learn' && lang) showReviewGate();
+}
+function showUpdatePopup() {
+  clearTimeout(updateWait);
+  const u = NATIVE && updateInfo && updateInfo.newer && newerThan(updateInfo.version, APP_VERSION) ? updateInfo : null;
+  if (!u || !lang || S || X || SQ || updatePopup()) return;
+  if (localStorage.getItem(UPDATE_LATER_KEY) === `${u.version} ${dayKey()}`) return;
+  // 다른 창을 보고 있으면 닫을 때까지 기다립니다
+  if (document.querySelector('.sheet-bg:not(.review-gate)')) { updateWait = setTimeout(showUpdatePopup, 1500); return; }
+  closeReviewGate();
+  const pop = document.createElement('div');
+  pop.className = 'sheet-bg update-pop';
+  pop.innerHTML = `<div class="sheet updated-sheet" role="dialog" aria-modal="true" aria-labelledby="up-title">
+      <div class="center big-emoji">✨</div>
+      <h2 class="center" id="up-title">${tr('새 버전이 나왔어요')}</h2>
+      <p class="center muted">v${esc(APP_VERSION)} → <b>v${esc(u.version)}</b></p>
+      ${changesHtml(parseChanges(u.notes))}
+      <p class="center small muted">${tr(u.live ? '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.' : '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.')}</p>
+      <button class="btn-block" id="up-go">${u.live ? tr('지금 업데이트') : `⬇️ ${tr('v{v} 설치 파일 받기', { v: esc(u.version) })}`}</button>
+      <button class="btn-ghost" id="up-later">${tr('나중에')}</button>
+    </div>`;
+  document.body.appendChild(pop);
+  pop.addEventListener('click', ev => { if (ev.target === pop) updateLater(); });
+  pop.querySelector('#up-later').addEventListener('click', updateLater);
+  pop.querySelector('#up-go').addEventListener('click', e => { if (u.live) applyLiveUpdate(e.currentTarget); else { openExternal(u.url); updateLater(); } });
+}
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
 /* ================= 홈: 학습 경로 ================= */
@@ -5445,8 +5584,8 @@ function topStats() {
       <span class="pill goal" title="${tr('오늘 목표')}"><i style="--p:${pct}%"></i>⚡ ${xp}/${goal}</span>
     </header>`;
 }
-function go(t) { tab = t; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, exam: examHome, me: profile, settings })[t](); }
-function bindNav() { on('[data-tab]', 'click', e => go(e.currentTarget.dataset.tab)); on('#course', 'click', showCourseSheet); }
+function go(t) { tab = t; if (t !== 'words') wordQuery = ''; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, exam: examHome, me: profile, settings })[t](); }
+function bindNav() { on('[data-tab]', 'click', e => { screenNow = ''; go(e.currentTarget.dataset.tab); }); on('#course', 'click', showCourseSheet); }
 
 function home() {
   tab = 'learn';
@@ -5490,11 +5629,13 @@ function home() {
   }).join('');
 
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
+  const going = keptSession();
   // 오늘의 추천: 복습(아래 버튼에 이미 있음)·다음 레슨이 아닌, 약한 능력·단원이 있을 때만
   const homeRec = Object.keys(L().words).length >= 10 ? analyze().recs.find(r => r.go === 'skill' || r.go === 'unit' || r.go === 'weakWords') : null;
-  render(`
+  const kept = render(`
     ${topStats()}
     ${cur ? '' : `<section class="card center"><h2>${tr('모든 레슨 완료!')} 🎉</h2><p class="muted">${tr('복습과 자유 연습으로 실력을 유지하세요.')}</p></section>`}
+    ${going ? `<button class="btn-block" id="resume">▶️ ${tr('이어서 하기 ({i}/{n})', { i: going.i, n: going.ex.length })}</button>` : ''}
     ${cur && cur.unit + 1 < units.length ? `<button class="btn-ghost skip-cta" id="skip-test">⏩ ${tr('이미 아는 부분은 실력 테스트로 건너뛰기')}</button>` : ''}
     ${homeRec ? `<button class="btn-ghost rec home-rec" id="home-rec">💡 ${homeRec.icon} ${esc(homeRec.text)}</button>` : ''}
     ${from > 0 ? `<button class="btn-ghost" id="more-before">↑ ${tr('지난 단원 보기')}</button>` : ''}
@@ -5507,10 +5648,11 @@ function home() {
       ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
-  `);
+  `, `learn:${lang.id}`);
   bindNav();
   on('#review', 'click', () => runRec({ go: 'review' }));  // 잊어 가는 단어가 없으면 자유 연습
   on('#speed', 'click', startSpeed);
+  on('#resume', 'click', resumeSession);
   on('#home-rec', 'click', () => runRec(homeRec));
   on('#update', 'click', e => (upd.live ? applyLiveUpdate(e.currentTarget) : openExternal(upd.url)));
   on('[data-unit-review]', 'click', e => startSession('review', null, units[Number(e.currentTarget.dataset.unitReview)].words));
@@ -5519,10 +5661,56 @@ function home() {
   on('#skip-test', 'click', showSkipChooser);
   on('#more-before', 'click', () => { homeExpand.before = true; home(); });
   on('#more-after', 'click', () => { homeExpand.after = true; home(); });
-  const curEl = $app.querySelector('.node.current');
-  if (curEl && !homeExpand.before) setTimeout(() => curEl.scrollIntoView({ block: 'center' }), 0);
+  if (!kept && !going && !homeExpand.before) setTimeout(() => { const cur = $app.querySelector('.node.current'); if (cur) cur.scrollIntoView({ block: 'center' }); }, 0);
+  showUpdatePopup();
+  showReviewGate();
 }
 const homeExpand = { before: false, after: false };
+
+/* 앱을 켜면 복습부터: 복습할 것이 있으면 팝업을 띄웁니다.
+   그날 첫 복습을 끝내기 전에는 닫을 수 없고, 한 번 끝낸 뒤 다시 켰을 때는 "나중에"로 넘길 수 있어요. */
+const GATE_AWAY_MS = 30 * 60e3;  // 이만큼 내려 뒀다 다시 열면 새로 켠 것으로 봅니다
+let gateOn = true, awayAt = 0, awayDay = '';
+function reviewCount() { return lang ? dueWords().length + hardDue().length : 0; }
+function closeReviewGate() { document.querySelectorAll('.review-gate').forEach(g => g.remove()); }
+function gateLater() { gateOn = false; closeReviewGate(); }
+function showReviewGate() {
+  const n = gateOn && !S && !X && !SQ && !updatePopup() ? reviewCount() : 0;  // 새 버전 팝업이 먼저
+  if (!n) return closeReviewGate();
+  const done = L().reviewed === dayKey();
+  const k0 = keptSession(), kept = k0 && (done || k0.kind === 'review' || k0.kind === 'hard') ? k0 : null;  // 필수 복습을 하던 중이면 그 자리부터
+  const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;  // 복습에 문제가 생겨도 고친 버전은 받을 수 있게
+  const html = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="center big-emoji">🔁</div>
+      <h2 class="center" id="gate-title">${tr('복습부터 하고 시작해요')}</h2>
+      <p class="center muted">${tr(done ? '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.' : '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.', { n })}</p>
+      ${kept ? `<button class="btn-block" id="gate-resume">▶️ ${tr('이어서 하기 ({i}/{n})', { i: kept.i, n: kept.ex.length })}</button>` : ''}
+      <button class="${kept ? 'btn-ghost' : 'btn-block'}" id="gate-go">${tr('복습 시작')}</button>
+      ${done ? `<button class="btn-ghost" id="gate-later">${tr('나중에')}</button>` : ''}
+      ${languages.filter(p => isInstalled(p.id)).length > 1 ? `<button class="btn-ghost" id="gate-course">${lang.flag} ${tr('배울 언어 바꾸기')}</button>` : ''}
+      ${upd ? `<button class="btn-ghost" id="gate-update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
+    </div>`;
+  const old = document.querySelector('.review-gate');
+  if (old && old.gateHtml === html) return;  // 뒤에서 첫 화면을 다시 그려도 깜빡이지 않게
+  const gate = old || document.createElement('div');
+  gate.className = 'sheet-bg review-gate';
+  gate.gateHtml = html; gate.innerHTML = html;
+  gate.dataset.lock = done ? '' : '1';
+  if (!old) document.body.appendChild(gate);
+  const tap = (id, fn) => { const b = gate.querySelector(id); if (b) b.addEventListener('click', fn); };
+  tap('#gate-go', () => runRec({ go: 'review' }));
+  tap('#gate-resume', resumeSession);
+  tap('#gate-later', gateLater);
+  tap('#gate-course', () => showCourseSheet(true));
+  tap('#gate-update', e => (upd.live ? applyLiveUpdate(e.currentTarget) : openExternal(upd.url)));
+}
+// 앱을 끄지 않고 내려 뒀다 다시 연 것도 "시작"으로 칩니다 (날이 바뀌었거나 30분 넘게 지났을 때)
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { awayAt = Date.now(); awayDay = dayKey(); return; }
+  if (!awayAt || (awayDay === dayKey() && Date.now() - awayAt < GATE_AWAY_MS)) return;
+  awayAt = 0; gateOn = true;
+  if (!S && !X && !SQ && reviewCount()) home();  // 문제를 푸는 중이면 끝내고 첫 화면으로 올 때 띄웁니다
+});
 
 function openLesson(key) {
   const l = allLessons().find(x => x.key === key);
@@ -5661,7 +5849,7 @@ function coursePicker() {
     <div class="row spread native-now"><span class="small muted">${me.flag} ${tr('{L}로 배우는 과정', { L: esc(me.name) })}</span><button class="btn-small ghost" id="change-native">${tr('쓰는 언어 바꾸기')}</button></div>
     <div class="list packs">${languages.map(p => packRow(p) + strokeRow(p)).join('')}</div>
     ${backHome()}
-  `);
+  `, 'courses');
   on('#change-native', 'click', nativePicker);
   on('#back-home', 'click', () => go('learn'));
   bindPackRows(coursePicker);
@@ -5716,7 +5904,7 @@ function nativePicker() {
   });
 }
 // 위쪽 국기를 누르면: 받아 둔 언어끼리 바로 바꾸기
-function showCourseSheet() {
+function showCourseSheet(only) {  // only: 복습 팝업에서 열면 받아 둔 언어만
   const mine = languages.filter(p => isInstalled(p.id));
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
@@ -5724,14 +5912,14 @@ function showCourseSheet() {
       <h2>${tr('배울 언어 바꾸기')}</h2>
       <div class="list">${mine.map(p => `<div class="list-item plain course-item ${p.id === lang.id ? 'on' : ''}" role="button" tabindex="0" data-course="${esc(p.id)}">
         <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">${tr('배운 단어 {n}개', { n: state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0 })}</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
-        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>
+        ${only === true ? '' : `<div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>`}
       </div>
     </div>`;
   document.body.appendChild(sheet);
   const close = () => sheet.remove();
   sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
   sheet.querySelectorAll('[data-course]').forEach(el => el.addEventListener('click', () => { close(); if (el.dataset.course !== lang.id) useCourse(el.dataset.course); }));
-  sheet.querySelector('#more-langs').addEventListener('click', () => { close(); go('settings'); });
+  if (only !== true) sheet.querySelector('#more-langs').addEventListener('click', () => { close(); go('settings'); });
 }
 // 처음 켤 때 언어팩을 받는 동안 보여 주는 화면
 function showBootProgress(p, d, t) {
@@ -5747,6 +5935,25 @@ function showBootProgress(p, d, t) {
 
 /* ================= 세션 ================= */
 let S = null;
+/* 하던 것 이어서 하기: 전화나 다른 앱 때문에 안드로이드가 앱을 꺼도, 문제마다 적어 둔 자리에서 이어 합니다.
+   스스로 그만두거나 끝내면 지우고, 그날이 지나거나 다른 언어로 바꾸면 쓰지 않습니다. */
+const RESUME_KEY = 'daily-lang:session';
+function keepSession() {
+  if (S.kind === 'test') return;  // 실력 테스트는 처음부터
+  try { localStorage.setItem(RESUME_KEY, JSON.stringify({ ...S, at: lang.id, day: dayKey(), spent: Date.now() - S.start, lesson: S.lesson ? S.lesson.key : null, words: S.words.map(w => w.id), missed: [...S.missed] })); } catch (e) {}
+}
+function dropSession() { try { localStorage.removeItem(RESUME_KEY); } catch (e) {} }
+function keptSession() {
+  try { const k = JSON.parse(localStorage.getItem(RESUME_KEY)); return k && lang && k.at === lang.id && k.day === dayKey() && k.i > 0 && k.i < k.ex.length ? k : null; } catch (e) { return null; }
+}
+function resumeSession() {
+  const k = keptSession(), lesson = k && k.lesson && allLessons().find(l => l.key === k.lesson);
+  if (!k || (k.lesson && !lesson)) { dropSession(); return home(); }
+  closeReviewGate();
+  const { at, day, spent, ...rest } = k;
+  S = { ...rest, lesson: lesson || undefined, words: k.words.map(byId).filter(Boolean), missed: new Set(k.missed), start: Date.now() - spent };
+  step();
+}
 function startSession(kind, lesson, pool, opt = {}) {
   let ex, ws, from;
   if (kind === 'lesson') { const m = mixReview(buildLesson(lesson), lesson); if (lesson.kind === 'new' && m.mixed.length) from = m.mixed; ex = mixSentencePicks(m.ex, m.mixed, 1); ws = lesson.words.concat(m.mixed); }
@@ -5757,6 +5964,8 @@ function startSession(kind, lesson, pool, opt = {}) {
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
+  closeReviewGate();
+  if (updatePopup()) updatePopup().remove();  // 알림을 눌러 바로 들어온 때. 마치고 첫 화면으로 오면 다시 권합니다
   if (kind !== 'test' && kind !== 'hard') ({ ex, words: ws } = ensureSentences(ex, ws, from));
   if (['lesson', 'review', 'practice'].includes(kind)) mixHards(ex, kind === 'lesson' ? 4 : 6);
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
@@ -5801,15 +6010,42 @@ function showSeen() {
 function bindQuit() {
   on('#peek', 'click', showSeen);
   on('#quit', 'click', () => {
-    if (S.i === 0 || confirm(tr('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?'))) { S = null; home(); }
+    if (S.i === 0 || confirm(tr('지금 그만두면 이번 레슨 진행이 사라져요. 그만할까요?'))) { S = null; dropSession(); closeResult(); home(); }
   });
 }
+// 급하게 두 번 누른 손가락이 방금 바뀐 화면의 버튼까지 누르지 않게, 잠깐 누름을 받지 않습니다
+let calmTimer = 0;
+function calm(ms) {
+  document.body.classList.add('calm');
+  clearTimeout(calmTimer);
+  calmTimer = setTimeout(() => document.body.classList.remove('calm'), ms);
+}
+function closeResult() { closeGloss(); document.querySelectorAll('.result').forEach(x => x.remove()); document.body.style.paddingBottom = ''; }
 function step() {
+  // "소리 문제 모두 건너뛰기"를 눌렀으면 남은 듣기·말하기는 보여 주지 않고 넘깁니다
+  for (let e; S.mute && (e = S.ex[S.i]) && isSound(e);) passOne(e);
   if (S.i >= S.ex.length) return finish();
+  keepSession(); calm(300);
   const e = S.ex[S.i];
   ({ intro: showIntro, choice: showChoice, match: showMatch, build: showBuild, type: showType, speak: showSpeak, write: showWrite })[e.type](e);
 }
 function next() { S.i++; step(); }
+/* 듣기·말하기 건너뛰기: 소리를 듣거나 낼 수 없을 때 누릅니다.
+   틀린 것으로 치지 않고 정답률·능력 기록에도 넣지 않습니다. 기억 기록은 gradeWords 가 뺍니다. */
+const LISTEN_MODES = new Set(['listen', 'listenMeaning', 'listenSentence', 'tone', 'toneNumber', 'buildListen', 'dictation']);
+const isSound = e => LISTEN_MODES.has(e.mode) || e.type === 'speak';
+// more: 뒤에 소리 문제가 더 있으면 한 번에 모두 건너뛰는 버튼도 (이번 레슨·시험·퀴즈에서만)
+const passAllButton = (cls = 'btn-icon') => `<button class="${cls}" id="pass-all">🔇 ${tr('소리 문제 모두 건너뛰기')}</button>`;
+const passButton = more => `<button class="btn-icon" id="pass">⏭️ ${tr('건너뛰기')}</button>${more ? passAllButton() : ''}`;
+const moreSound = () => S.ex.slice(S.i + 1).some(isSound);
+function passOne(e) {
+  // 실력 테스트는 그냥 넘기면 안 푼 단어를 아는 것으로 치게 되므로, 같은 단어를 소리 없는 문제로 바꿔 냅니다
+  if (S.kind === 'test') { S.ex[S.i] = exChoice(e.w, e.mode === 'listenMeaning' ? 'meaning' : 'word'); return; }
+  e.passed = true;
+  S.i++;
+}
+function pass() { hush(); passOne(S.ex[S.i]); step(); }
+function passAll() { S.mute = true; pass(); }
 
 function wordBlock(w, withExample = true) {
   return `
@@ -5907,7 +6143,7 @@ function showChoice(e) {
         return e.mode === 'koSentence' && canSpeak() ? `<div class="option-row">${b}<button class="btn-icon speak" data-say="${esc(o.v)}" aria-label="${tr('듣기')}">🔊</button></div>` : b;
       }).join('')}
     </div>
-    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button>${LISTEN_MODES.has(e.mode) ? passButton(moreSound()) : ''}</div>
     <div class="spacer"></div>
   `);
   bindQuit(); bindSpeak();
@@ -5932,6 +6168,8 @@ function showChoice(e) {
   };
   on('.option', 'click', ev => answer(ev.currentTarget));
   on('#idk', 'click', () => answer(null));
+  on('#pass', 'click', pass);
+  on('#pass-all', 'click', passAll);
 }
 
 function showMatch(e) {
@@ -5985,7 +6223,7 @@ function showBuild(e) {
     </section>
     <div class="answer-line" id="line"></div>
     <div class="bank" id="bank">${e.tiles.map((t, i) => `<button class="tile zh" data-i="${i}">${esc(t)}</button>`).join('')}</div>
-    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button>${e.listen ? passButton(moreSound()) : ''}</div>
     <div class="spacer"></div>
     <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
@@ -6023,6 +6261,8 @@ function showBuild(e) {
   };
   check.addEventListener('click', () => submit(false));
   on('#idk', 'click', () => submit(true));
+  on('#pass', 'click', pass);
+  on('#pass-all', 'click', passAll);
 }
 
 /* 직접 입력하기(병음·히라가나·철자): 고르기보다 떠올리기가 더 오래 남는다 */
@@ -6051,7 +6291,7 @@ function showType(e) {
     <section class="card word-card">${prompt}</section>
     <input class="type-input ${ty === 'kana' ? 'zh' : ''}" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="${ty === 'hangul' ? 'text' : 'latin'}" placeholder="${esc(placeholder)}">
     <p class="hint">${esc(hint)}</p>
-    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button>${e.mode === 'dictation' ? passButton(moreSound()) : ''}</div>
     <div class="spacer"></div>
     <button class="btn-block" id="check" disabled>${tr('확인')}</button>
   `);
@@ -6080,7 +6320,7 @@ function showType(e) {
   const submit = giveUp => {
     if (check.dataset.locked) return;
     check.dataset.locked = '1';
-    input.disabled = true; check.remove();
+    input.disabled = true; check.remove(); document.getElementById('idk').parentElement.remove();
     if (ty === 'kana') input.value = romajiToKana(input.value, true);
     const r = giveUp ? { ok: false, note: '' } : checkTyped(input.value, w);
     input.classList.add(r.ok ? 'correct' : 'wrong');
@@ -6089,6 +6329,8 @@ function showType(e) {
   check.addEventListener('click', () => submit(false));
   input.addEventListener('keydown', ev => { if (ev.key === 'Enter' && input.value.trim()) submit(false); });
   on('#idk', 'click', () => submit(true));
+  on('#pass', 'click', pass);
+  on('#pass-all', 'click', passAll);
 }
 
 /* 음성 인식 결과 채점
@@ -6129,7 +6371,8 @@ function showSpeak(e) {
     <div class="row center-row"><button class="mic" id="mic">🎤</button></div>
     <p class="hint" id="heard">${tr('버튼을 누르고 말하세요')}</p>
     <div class="spacer"></div>
-    <button class="btn-ghost btn-block" id="skip">${tr('지금은 말할 수 없어요')}</button>
+    <button class="btn-ghost btn-block" id="pass">⏭️ ${tr('건너뛰기')}</button>
+    ${moreSound() ? passAllButton('btn-ghost btn-block') : ''}
   `);
   bindQuit(); bindSpeak();
   const heard = document.getElementById('heard'), mic = document.getElementById('mic');
@@ -6138,7 +6381,7 @@ function showSpeak(e) {
   const finishSpeak = ok => {
     if (done) return; done = true;
     stopListening();
-    mic.disabled = true; document.getElementById('skip').remove();
+    mic.disabled = true; $app.querySelectorAll('#pass, #pass-all').forEach(b => b.remove());
     result(ok, w, { sentence: sent, note: ok ? '' : tr('괜찮아요. 발음을 듣고 한 번 더 따라 해 보세요.') });
   };
   if (sent) autoSay(w.ex, 0.8);
@@ -6157,8 +6400,9 @@ function showSpeak(e) {
       heard.textContent = tr(er.message === 'denied' ? '마이크 권한이 필요해요. 아래 버튼으로 넘어갈 수 있어요.' : '음성 인식을 쓸 수 없어요. 아래 버튼으로 넘어가세요.');
     } finally { busy = false; mic.classList.remove('on'); }
   });
-  // 건너뛰기는 틀린 것으로 치지 않아요
-  on('#skip', 'click', () => { done = true; stopListening(); next(); });
+  const leave = fn => () => { if (done) return; done = true; stopListening(); fn(); };
+  on('#pass', 'click', leave(pass));
+  on('#pass-all', 'click', leave(passAll));
 }
 
 /* 한자 직접 쓰기 (Hanzi Writer)
@@ -6274,6 +6518,7 @@ function result(ok, w, opt = {}) {
       <button class="btn-block" id="cont">${tr('계속')}</button>
     </div>`;
   document.body.appendChild(panel);
+  calm(400);
   bindSpeak(panel);
   bindSentPicker(panel, sents, () => { document.body.style.paddingBottom = panel.offsetHeight + 'px'; });
   // 결과창이 아래 보기를 가리지 않게: 결과창 높이만큼 아래 여백을 늘려 끝까지 스크롤되게 하고,
@@ -6287,7 +6532,7 @@ function result(ok, w, opt = {}) {
   }
   const cont = panel.querySelector('#cont');
   let gone = false;
-  const go = () => { if (gone) return; gone = true; closeGloss(); panel.remove(); document.body.style.paddingBottom = ''; next(); };
+  const go = () => { if (gone) return; gone = true; closeResult(); next(); };
   cont.addEventListener('click', go);
   setTimeout(() => cont.focus(), 50);
 }
@@ -6295,12 +6540,16 @@ function result(ok, w, opt = {}) {
 /* 기억 기록: 세션 한 번에 단어당 한 번만 반영 */
 function gradeWords(s) {
   const p = L().words, t = dayKey();
-  s.words.forEach(w => { p[w.id] = updateMemory(p[w.id], !s.missed.has(w.id), t); });
+  // 건너뛰기만 하고 한 번도 풀지 않은 단어는 맞힌 것도 틀린 것도 아니라서 기록을 그대로 둡니다(복습할 때가 됐으면 계속 나와요)
+  const idsOf = e => (e.words || [e.w]).filter(Boolean).map(w => w.id);
+  const solved = new Set(s.ex.filter(e => !e.passed && e.type !== 'intro').flatMap(idsOf));
+  const passed = new Set(s.ex.filter(e => e.passed).flatMap(idsOf).filter(id => !solved.has(id)));
+  s.words.filter(w => !passed.has(w.id)).forEach(w => { p[w.id] = updateMemory(p[w.id], !s.missed.has(w.id), t); });
   // 실전 표현은 단어 수·통계에 섞이지 않게 따로 둡니다
-  const ps = new Set(s.ex.filter(e => e.w && e.w.phrase && !e.w.hard).map(e => e.w.id));
+  const ps = new Set(s.ex.filter(e => e.w && e.w.phrase && !e.w.hard && !passed.has(e.w.id)).map(e => e.w.id));
   // 이해 못한 문장: 이번에 새로 고른 것(오늘 표시)은 그대로 두고, 문제로 나온 것만 반영
   const h = L().hard || {};
-  new Set(s.ex.filter(e => e.w && e.w.hard).map(e => e.w.id)).forEach(id => { if (h[id] && !(h[id].miss === t && !s.missed.has(id))) h[id] = updateMemory(h[id], !s.missed.has(id), t); });
+  new Set(s.ex.filter(e => e.w && e.w.hard && !passed.has(e.w.id)).map(e => e.w.id)).forEach(id => { if (h[id] && !(h[id].miss === t && !s.missed.has(id))) h[id] = updateMemory(h[id], !s.missed.has(id), t); });
   if (ps.size) { const q = L().phrases || (L().phrases = {}); ps.forEach(id => { q[id] = updateMemory(q[id], !s.missed.has(id), t); }); }
 }
 
@@ -6355,10 +6604,12 @@ function finishTest(s) {
 
 function finish() {
   const s = S; S = null;
+  dropSession();
   if (s.kind === 'test') return finishTest(s);
   gradeWords(s);
   const acc = s.total ? s.right / s.total : 1;
-  const stars = acc >= 0.95 ? 3 : acc >= 0.8 ? 2 : 1;
+  const none = !s.total && s.ex.some(e => e.passed);  // 모두 건너뛰어서 푼 문제가 없음
+  const stars = none ? 1 : acc >= 0.95 ? 3 : acc >= 0.8 ? 2 : 1;
   let xp = 10;
   if (s.kind === 'lesson') {
     const prev = L().lessons[s.lesson.key];
@@ -6367,6 +6618,7 @@ function finish() {
   } else if (s.kind === 'practice' || s.kind === 'focus' || s.kind === 'hard') xp = 5;
   const gain = xp + (stars === 3 ? 5 : 0) + (s.bestCombo >= 10 ? 3 : 0);
   const { goalHit, streakUp } = addXp(gain);
+  if (!none && (s.kind === 'review' || s.kind === 'hard')) { L().reviewed = dayKey(); gateOn = false; }  // 오늘의 필수 복습 끝(모두 건너뛴 것은 빼고)
   save();
   sfx('done');
   const due = dueWords().length;  // 아직 복습이 쌓여 있으면 이어서 하도록
@@ -6379,7 +6631,7 @@ function finish() {
     ${s.kind === 'lesson' ? `<p class="center stars big-stars">${'★'.repeat(stars)}${'☆'.repeat(3 - stars)}</p>` : ''}
     <section class="stats">
       <div class="card stat xp"><b>+${gain}</b><span>XP</span></div>
-      <div class="card stat"><b>${Math.round(acc * 100)}%</b><span>${tr('정답률')}</span></div>
+      <div class="card stat"><b>${none ? '–' : `${Math.round(acc * 100)}%`}</b><span>${tr('정답률')}</span></div>
       <div class="card stat"><b>${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}</b><span>${tr('걸린 시간')}</span></div>
     </section>
     ${streakUp ? `<section class="card center streak-card pop"><b>🔥 ${tr('{n}일 연속 학습!', { n: state.streak.count })}</b><p class="small muted">${tr('내일도 한입만 하면 이어져요')}</p></section>` : ''}
@@ -6407,7 +6659,7 @@ function speedQuestion() {
   let w;
   do { w = pick(pool); } while (pool.length > 1 && SQ.last === w.id);
   SQ.last = w.id;
-  const modes = ['truefalse', 'truefalse', 'meaning', 'word'].concat(canSpeak() ? ['listen'] : []);
+  const modes = ['truefalse', 'truefalse', 'meaning', 'word'].concat(canSpeak() && !SQ.mute ? ['listen'] : []);
   return exChoice(w, pick(modes));
 }
 function startSpeed() {
@@ -6445,7 +6697,7 @@ function speedStep() {
     <div class="options ${e.mode === 'truefalse' || e.mode === 'word' || e.mode === 'listen' ? 'grid2' : ''}">
       ${e.options.map(o => `<button class="option ${o.cls}" data-v="${esc(o.v)}">${esc(o.label)}</button>`).join('')}
     </div>
-    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button></div>
+    <div class="row center-row"><button class="btn-icon" id="idk">${tr('모르겠어요')}</button>${e.mode === 'listen' ? passButton(true) : ''}</div>
     <div class="spacer"></div>
   `);
   on('#sq-quit', 'click', () => { clearInterval(SQ.timer); SQ = null; profile(); });
@@ -6468,6 +6720,8 @@ function speedStep() {
   };
   on('.option', 'click', ev => answer(ev.currentTarget));
   on('#idk', 'click', () => answer(null));
+  on('#pass', 'click', () => { hush(); speedStep(); });
+  on('#pass-all', 'click', () => { SQ.mute = true; hush(); speedStep(); });
 }
 function speedEnd() {
   if (!SQ) return;
@@ -6507,7 +6761,7 @@ function speedEnd() {
 }
 
 /* ================= 단어장 ================= */
-let wordFilter = 'all';
+let wordFilter = 'all', wordQuery = '';
 function wordList() {
   tab = 'words';
   const p = L().words, t = dayKey();
@@ -6520,24 +6774,47 @@ function wordList() {
   };
   const levels = [...new Set(units.map(u => u.level))];
   const shown = units.filter(u => wordFilter === 'all' || u.level === wordFilter);
-  render(`
-    ${topStats()}
-    <h1>${tr('단어장')}</h1>
-    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? tr('전체') : esc(l)}</button>`).join('')}</div>
-    <p class="small muted">${tr('기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.')}</p>
-    ${shown.map(u => `
-      <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
-      <div class="list">${u.words.map(w => `
+  const item = w => `
         <button class="card list-item" data-word="${esc(w.id)}">
           <span class="zh">${esc(w.word)}</span>
           <span class="grow">${showReading(w) ? `<span class="py">${esc(w.reading)}</span>` : ''}<br><span class="small">${esc(w.meaning)}</span></span>
           ${badge(w)}
-        </button>`).join('')}</div>`).join('')}
+        </button>`;
+  // 악센트·성조를 빼고 쳐도 찾습니다
+  const plain = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  const draw = () => {
+    const q = plain(wordQuery), box = document.getElementById('wl');
+    if (!q) { box.innerHTML = shown.map(u => `
+      <h2 class="section-title">${u.emoji} ${esc(u.title)} <span class="small muted">${esc(u.level)}</span></h2>
+      <div class="list">${u.words.map(item).join('')}</div>`).join(''); return; }
+    // 그 말로 시작하는 단어 → 뜻이 그 말인 단어 → 나머지
+    const hits = shown.flatMap(u => u.words).map(w => {
+      const a = [plain(w.word), plain(coreOf(w.word)), plain(w.reading || ''), plain(w.meaning)];
+      return { w, k: a[0] === q || a[1] === q ? 0 : senses(w.meaning).some(m => plain(m) === q) ? 1 : a[0].startsWith(q) || a[1].startsWith(q) ? 2 : a.some(x => x.includes(q)) || a[2].replace(/ /g, '').includes(q) ? 3 : 9 };
+    }).filter(x => x.k < 9).sort((a, b) => a.k - b.k);
+    const MAX = 50;
+    box.innerHTML = !hits.length ? `<p class="center muted">${tr('찾는 단어가 없어요.')}</p>`
+      : `<div class="list">${hits.slice(0, MAX).map(x => item(x.w)).join('')}</div>${hits.length > MAX ? `<p class="hint">${tr('{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.', { n: hits.length, m: MAX })}</p>` : ''}`;
+  };
+  const y = scrollY;
+  const kept = render(`
+    ${topStats()}
+    <h1>${tr('단어장')}</h1>
+    <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? tr('전체') : esc(l)}</button>`).join('')}</div>
+    <input class="type-input find" id="find" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="🔍 ${tr('단어나 뜻으로 찾기')}" aria-label="${tr('단어나 뜻으로 찾기')}" value="${esc(wordQuery)}">
+    <p class="small muted">${tr('기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.')}</p>
+    <div class="stack" id="wl"></div>
     ${navBar()}
-  `);
+  `, `words:${lang.id}`);
   bindNav(); bindSpeak();
   on('[data-filter]', 'click', e => { wordFilter = e.currentTarget.dataset.filter; wordList(); });
-  on('[data-word]', 'click', e => showWordSheet(byId(e.currentTarget.dataset.word)));
+  draw();
+  if (kept) scrollTo(0, y);  // 목록을 그린 뒤라야 보던 자리로 갈 수 있어요
+  const find = document.getElementById('find');
+  let wait = 0;
+  find.addEventListener('input', () => { wordQuery = find.value; clearTimeout(wait); wait = setTimeout(draw, 120); });
+  find.addEventListener('keydown', e => { if (e.key === 'Enter') find.blur(); });  // 글자판을 내려 결과를 보게
+  document.getElementById('wl').addEventListener('click', e => { const b = e.target.closest('[data-word]'); if (b) showWordSheet(byId(b.dataset.word)); });
 }
 // 단어장에서 단어를 누르면: 발음, 뜻, 예문 여러 개
 // 업데이트가 적용된 뒤 처음 켜졌을 때 "업데이트 완료" 팝업
@@ -6553,7 +6830,7 @@ function showUpdatedPopup() {
       <div class="center big-emoji">🎉</div>
       <h2 class="center">${tr('업데이트 완료!')}</h2>
       <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
-      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es, zh]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es, zh })[uiLang] || en || t)}</li>`).join('')}</ul>` : ''}
+      ${changesHtml(notes)}
       <button class="btn-block" id="upd-ok">${tr('알겠어요')}</button>
     </div>`;
   document.body.appendChild(sheet);
@@ -6808,7 +7085,8 @@ function syncNotifications(force) {
 }
 // 알림을 눌러 앱이 열렸을 때
 function onNotificationTap(extra) {
-  if (!extra || S || !lang) return;
+  if (!extra || S || X || SQ || !lang) return;  // 풀던 것(시험·스피드 퀴즈도)은 그대로 둡니다
+  document.querySelectorAll('.sheet-bg:not(.review-gate)').forEach(x => x.remove());
   if (extra.go === 'word' && L().words[extra.id]) return startSession('focus', null, words, { first: [extra.id] });
   if (extra.go === 'weak') { const a = analyze(); return runRec(a.recs.find(r => r.go === 'skill' || r.go === 'unit') || a.recs[0]); }
   home();
@@ -6853,7 +7131,7 @@ function profile() {
     <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 ${tr('배운 단어로 자유 연습 (+5 XP)')}</button>
     <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ ${tr('60초 스피드 퀴즈')} ${L().speedBest ? `(${tr('최고 {n}점', { n: L().speedBest })})` : learned < SPEED_MIN_WORDS ? `(${tr('단어 {n}개부터', { n: SPEED_MIN_WORDS })})` : ''}</button>
     ${navBar()}
-  `);
+  `, `me:${lang.id}`);
   bindNav();
   on('#practice', 'click', () => startSession('practice'));
   on('#speed', 'click', startSpeed);
@@ -6969,6 +7247,7 @@ function mergeStates(a, b) {
       } else if (k === 'skills') {
         const sk = la.skills || (la.skills = {});
         for (const [key, r] of Object.entries(v || {})) if (!sk[key] || (r.n || 0) > (sk[key].n || 0)) sk[key] = r;
+      } else if (k === 'reviewed') { if (!la[k] || v > la[k]) la[k] = v;  // 마지막으로 복습을 끝낸 날
       } else if (typeof v === 'number') la[k] = Math.max(typeof la[k] === 'number' ? la[k] : -Infinity, v);
       else if (la[k] == null) la[k] = copy(v);
     }
@@ -7219,7 +7498,7 @@ function settings() {
     <section class="card stack"><button class="btn-ghost danger" id="reset">${tr('학습 기록 초기화')}</button></section>
     <p class="hint">${tr('하루한입')} v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
     ${navBar()}
-  `);
+  `, 'settings');
   bindNav();
   bindPackRows(settings);
   on('#change-native', 'click', nativePicker);
@@ -7295,14 +7574,20 @@ async function boot() {
     if (cloudOn()) cloudSync().catch(() => {});
     window.Native.onResume(() => { if (cloudOn() && Date.now() - (cloudInfo().at || 0) > 30 * 60e3) cloudSync().catch(() => {}); });
     window.Native.onPause(() => { if (cloudOn() && cloudDirty) cloudSync().catch(() => {}); });
-    const check = () => checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
+    const check = () => checkAppUpdate().then(u => { if (!u || !u.newer || S || X || SQ) return; if (tab === 'learn') home(); else showUpdatePopup(); });
     check();
     // 앱을 닫지 않고 다시 열었을 때도(뒤에서 깨어남) 확인합니다
     window.Native.onResume(() => { if (Date.now() - Number(localStorage.getItem('daily-lang:update-checked') || 0) > 15 * 60e3) { updateInfo = null; check(); } });
     window.Native.onBack(() => {
-      const sheet = document.querySelector('.sheet-bg');
+      if (document.querySelector('.gloss')) return closeGloss();
+      const sheet = [...document.querySelectorAll('.sheet-bg')].pop();  // 맨 위 창부터
+      if (sheet && sheet.classList.contains('update-pop')) return updateLater();
+      if (sheet && sheet.classList.contains('review-gate')) return sheet.dataset.lock ? window.Native.exit() : gateLater();
       if (sheet) return sheet.remove();
       if (S || X) return document.getElementById('quit') && document.getElementById('quit').click();
+      // 60초 퀴즈 중이거나 결과 화면, 언어 고르는 화면이면 앱을 끄지 않고 그 화면의 나가기 버튼을 누른 것으로
+      const out = document.querySelector('#sq-quit, #app #home, #back-home');
+      if (out) return out.click();
       if (tab !== 'learn') return go('learn');
       window.Native.exit();
     });

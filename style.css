@@ -36,8 +36,9 @@ h1, h2 { margin: 0; line-height: 1.25; } h1 { font-size: 26px; } h2 { font-size:
 a { color: inherit; }
 .muted { color: var(--muted); } .small { font-size: 14px; } .center { text-align: center; }
 .row { display: flex; align-items: center; gap: 10px; } .spread { justify-content: space-between; }
-.center-row { justify-content: center; } .grow { flex: 1; } .spacer { flex: 1; min-height: 8px; }
-.stack { display: grid; gap: 10px; }
+.center-row { justify-content: center; flex-wrap: wrap; } .grow { flex: 1; } .spacer { flex: 1; min-height: 8px; }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+body.calm * { pointer-events: none; }
 .zh { font-family: var(--zh); }
 .py { color: var(--accent); }
 .hint { font-size: 13px; color: var(--muted); text-align: center; }
@@ -55,14 +56,14 @@ button { font: inherit; cursor: pointer; color: inherit; }
 button:disabled { opacity: .45; cursor: default; }
 .btn-ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 12px 16px; font-weight: 600; min-height: 50px; box-shadow: none !important; }
 .btn-ghost.btn-block { color: var(--ink); }
-.sheet #go.btn-ghost, .sheet #go-strokes { background: var(--card); color: var(--ink); border: 2px solid var(--line); }  /* 복습을 먼저 권할 때는 보조 버튼으로 */
+.sheet #go.btn-ghost, .sheet #go-strokes, .review-gate .sheet .btn-ghost, .update-pop .sheet .btn-ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line); }  /* 복습을 먼저 권할 때는 보조 버튼으로 */
 .danger { color: var(--bad); }
 .btn-icon { min-height: 40px; min-width: 40px; padding: 6px 12px; background: transparent; border: 1px solid var(--line); border-radius: 12px; font-size: 16px; }
 .speak { background: var(--accent-soft); color: var(--accent); border: none; }
 .center-self { justify-self: center; }
 
-/* 상단 상태 */
-.top-stats { display: flex; gap: 8px; justify-content: space-between; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 6px 0; }
+/* 상단 상태: 스크롤해도 폰의 상태 표시줄 밑으로 버튼이 들어가지 않게, 표시줄 높이만큼 위쪽 여백까지 같이 붙어 있습니다 */
+.top-stats { display: flex; gap: 8px; justify-content: space-between; position: sticky; top: 0; z-index: 5; background: var(--bg); margin-top: calc(0px - env(safe-area-inset-top)); padding: calc(env(safe-area-inset-top) + 6px) 0 6px; }
 .pill { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); font-weight: 700; font-size: 15px; color: var(--muted); }
 .pill.lit { color: var(--accent); border-color: var(--accent); }
 .pill.goal { color: var(--gold); }
@@ -100,7 +101,7 @@ button:disabled { opacity: .45; cursor: default; }
 
 /* 레슨 시트 */
 .sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 20; display: flex; align-items: flex-end; justify-content: center; animation: fade .15s; }
-.sheet { background: var(--card); width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 18px calc(env(safe-area-inset-bottom) + 22px); display: grid; gap: 12px; animation: up .2s ease-out; color: var(--ink); }
+.sheet { background: var(--card); width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 18px calc(env(safe-area-inset-bottom) + 22px); display: grid; gap: 12px; max-height: calc(100dvh - env(safe-area-inset-top) - 12px); overflow-y: auto; animation: up .2s ease-out; color: var(--ink); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { padding: 4px 10px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 18px; }
 @keyframes up { from { transform: translateY(100%); } }
@@ -137,8 +138,8 @@ button:disabled { opacity: .45; cursor: default; }
 .option:disabled { opacity: .6; }
 @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 
-.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.match .col { display: grid; gap: 10px; align-content: start; }
+.match { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.match .col { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-content: start; }
 .match .option { min-height: 64px; font-size: 15px; }
 .match .option.zh { font-size: 26px; }
 
@@ -167,7 +168,7 @@ button:disabled { opacity: .45; cursor: default; }
 /* 완료 화면 */
 .big-emoji { font-size: 72px; text-align: center; }
 .big-stars { font-size: 36px; color: var(--gold); letter-spacing: 4px; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .stat { text-align: center; padding: 14px 6px; }
 .stat b { display: block; font-size: 22px; }
 .stat span { font-size: 12px; color: var(--muted); }
@@ -182,7 +183,11 @@ button:disabled { opacity: .45; cursor: default; }
 /* 목록 */
 .section-title { margin-top: 8px; }
 .list { display: grid; gap: 8px; }
-.list-item { display: flex; align-items: center; gap: 12px; padding: 12px 14px; text-align: left; width: 100%; font-size: 15px; }
+.list-item { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 14px; text-align: left; width: 100%; font-size: 15px; }
+/* 독일어 합성어처럼 긴 낱말도 화면 밖으로 나가지 않게 */
+.meaning, .q, .option, .list-item > span, .sheet, .result, .tile { overflow-wrap: anywhere; }
+.list-item > span { min-width: 0; }
+.list-item > .grow { flex: 1 1 5.6em; }  /* 글씨를 크게 한 폰에서는 다음 줄로 */
 .list-item.plain { background: none; border: none; padding: 6px 0; }
 .list-item .zh { font-size: 24px; min-width: 64px; }
 .badge { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--line); color: var(--muted); white-space: nowrap; }
@@ -217,6 +222,7 @@ button:disabled { opacity: .45; cursor: default; }
 .gloss-more { display: flex; align-items: center; gap: 10px; font-size: 13px; border-top: 1px solid rgba(128,128,128,.45); padding-top: 6px; }
 .gloss-more button { background: none; border: 1px solid currentColor; color: inherit; border-radius: 99px; min-height: 34px; padding: 4px 12px; font: inherit; font-weight: 700; white-space: nowrap; }
 .type-input { font: inherit; font-size: 22px; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: var(--ink); width: 100%; text-align: center; }
+.type-input.find { font-size: 17px; padding: 10px 14px; text-align: left; }
 .type-input:focus { outline: none; border-color: var(--accent); }
 .type-input.correct { border-color: var(--good); background: var(--good-soft); }
 .type-input.wrong { border-color: var(--bad); background: var(--bad-soft); }
@@ -270,6 +276,7 @@ button:disabled { opacity: .45; cursor: default; }
 
 .updated-sheet .big-emoji { font-size: 48px; }
 .updated-sheet .changes { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 6px; text-align: left; }
+.update-pop .changes { max-height: 32vh; overflow-y: auto; }  /* 설명이 길어도 업데이트 버튼이 화면에 남게 */
 
 /* 홈: 진도가 길어져도 바로 누를 수 있게 아래 탭 위에 떠 있는 버튼 */
 .dock { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 9; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 0 12px; pointer-events: none; max-width: 520px; margin: 0 auto; }
@@ -288,8 +295,11 @@ body[data-script="latin"] { --zh: var(--latin); }
 body[data-script="hangul"] { --zh: var(--ko); }
 body[data-script="latin"] .hanzi { font-size: 44px; letter-spacing: 0; font-weight: 700; overflow-wrap: anywhere; }
 body[data-script="latin"] .option.zh { font-size: 20px; font-weight: 600; }
+body[data-script="latin"] .match .option.zh { font-size: 17px; }
 body[data-script="latin"] .cloze { font-size: 22px; }
 body[data-script="latin"] .list-item .zh { font-size: 18px; min-width: 96px; font-weight: 600; }
+body[data-script="latin"] .list-item.plain { flex-wrap: wrap; column-gap: 12px; row-gap: 0; }
+body[data-script="latin"] .list-item.plain .grow { flex: 1 1 100px; }
 body[data-script="latin"] .chip.zh { font-size: 15px; }
 body[data-script="latin"] .tile.zh { font-size: 18px; }
 body[data-script="latin"] .pinyin { font-size: 18px; }
@@ -305,9 +315,10 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .hint-letters { font-family: ui-monospace, Menlo, monospace; font-size: 22px; letter-spacing: 2px; color: var(--ink); }
 .course-pill { font: inherit; font-weight: 700; font-size: 15px; color: var(--ink); cursor: pointer; }
 .picker-head { text-align: center; display: grid; gap: 6px; padding: 18px 0 4px; }
-.packs { display: grid; gap: 10px; }
-.pack-row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.packs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.pack-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 14px; }
 .pack-flag { font-size: 34px; line-height: 1; }
+.pack-row > .grow { flex: 1 1 6em; }
 .pack-act { display: flex; gap: 6px; align-items: center; }
 .btn-small { border: none; border-radius: 12px; padding: 8px 14px; font-weight: 700; font-size: 15px; background: var(--accent); color: #fff; box-shadow: 0 3px 0 var(--accent-dark); white-space: nowrap; min-width: 64px; }
 .btn-small:disabled { opacity: .6; }
@@ -331,6 +342,7 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .opt { display: flex; flex-direction: column; gap: 6px; }
 .weak-row { align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .weak-row > span:last-child { white-space: nowrap; }
+.weak-row > span:first-child { min-width: 0; overflow-wrap: anywhere; }
 .weak h3 { margin: 6px 0 0; font-size: 15px; }
 
 /* 5지선다: 두 칸 배열에서 마지막 하나는 한 줄 전체 */
@@ -382,3 +394,12 @@ body[data-script="hangul"] .pinyin { font-size: 18px; }
 .option.done .opt-in { min-width: 0; overflow-wrap: anywhere; }
 .tile.done { display: inline-flex; align-items: center; }
 .result-tip { opacity: .85; }
+
+/* 낮은 화면: 듣기 문제에서 건너뛰기 버튼까지 스크롤 없이 보이게 */
+@media (max-height: 780px) {
+  .speaker { width: 68px; height: 68px; font-size: 30px; border-radius: 20px; }
+  .speaker.slow { width: 54px; height: 54px; font-size: 24px; }
+  .card.word-card { padding: 12px 18px; }
+  .options { gap: 7px; }
+  #app .center-row { gap: 6px; }
+}

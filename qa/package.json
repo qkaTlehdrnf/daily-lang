@@ -1,0 +1,13 @@
+{
+  "name": "daily-lang-qa",
+  "private": true,
+  "type": "module",
+  "description": "하루한입 검수 도구. 앱에는 들어가지 않습니다",
+  "dependencies": {
+    "kuromoji": "0.1.2",
+    "pinyin-pro": "3.29.5"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
