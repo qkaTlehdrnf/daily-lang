@@ -100,6 +100,22 @@ async function check(id) {
       }
     }
     profile(); look('기록 화면');
+    // 앱을 켜면 복습 팝업: 그날 첫 복습을 끝내기 전에는 못 닫고, 끝내면 사라지고, 다시 켜면 "나중에"가 생깁니다
+    const gate = () => document.querySelector('.review-gate');
+    L().words = Object.fromEntries(words.slice(0, 30).map(w => [w.id, { s: 1, d: 5, reps: 1, lapses: 0, last: addDays(dayKey(), -3), due: dayKey() }]));
+    delete L().reviewed; gateOn = true; home(); look('복습 팝업');
+    if (!gate()) bad('복습 팝업이 안 뜸');
+    else {
+      gate().click(); if (!gate() || gate().querySelector('#gate-later')) bad('복습 팝업이 첫 복습 전에 닫힘');
+      gate().querySelector('#gate-go').click();
+      if (gate() || !S || S.kind !== 'review') bad('복습 팝업에서 복습이 시작되지 않음');
+      S = null; home(); if (!gate()) bad('복습을 그만두면 팝업이 다시 떠야 함');
+      startSession('review'); S.i = S.ex.length; step(); home();
+      if (gate()) bad('복습을 끝냈는데 팝업이 남음');
+      gateOn = true; home(); look('복습 팝업(두 번째)');
+      if (!gate()?.querySelector('#gate-later')) bad('복습을 끝낸 날인데 "나중에"가 없음'); else gate().querySelector('#gate-later').click();
+      if (gate()) bad('"나중에"를 눌러도 팝업이 남음');
+    }
     return out;
   }, { id, every, sounds }).catch(e => ({ bad: [e.message], lessons: 0, questions: 0, exam: 0 }));
   const bad = [...r.bad, ...errs.map(e => `앱 오류: ${e}`)];

@@ -1,9 +1,10 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.26.2';
+const APP_VERSION = '0.28.0';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
+  ['0.28.0', '앱을 켜면 복습부터 해요. 복습할 것이 있으면 팝업이 바로 뜨고, 그날 첫 복습(최대 20단어)을 끝내야 다른 학습이 열려요. 앱을 내려 뒀다가 30분 뒤나 다음 날 다시 열어도 똑같이 떠요. 한 번 끝낸 날에는 “나중에”로 넘길 수 있어요', 'The app now starts with your review. If anything is due, a popup appears right away, and the first review of the day (up to 20 words) opens everything else. It also appears when you come back after 30 minutes or on a new day. Once you’ve done one that day, you can choose “Later”', 'アプリを開くと、まず復習から始まります。復習するものがあるとすぐにポップアップが出て、その日最初の復習（最大20語）を終えるとほかの学習が開きます。30分以上たってから、または次の日に戻ったときも出ます。その日に1回終えたあとは「あとで」を選べます', 'L’appli commence maintenant par la révision. S’il y a quelque chose à réviser, une fenêtre s’affiche aussitôt, et la première révision du jour (20 mots au maximum) ouvre tout le reste. Elle s’affiche aussi quand vous revenez après 30 minutes ou un autre jour. Une fois la révision du jour faite, vous pouvez choisir « Plus tard »', 'Die App beginnt jetzt mit der Wiederholung. Ist etwas fällig, erscheint sofort ein Fenster, und die erste Wiederholung des Tages (höchstens 20 Wörter) öffnet alles andere. Es erscheint auch, wenn du nach 30 Minuten oder an einem neuen Tag zurückkommst. Nach der ersten Runde des Tages kannst du „Später“ wählen', 'La app empieza ahora por el repaso. Si hay algo pendiente, aparece enseguida una ventana, y el primer repaso del día (hasta 20 palabras) abre todo lo demás. También aparece al volver después de 30 minutos o en un día nuevo. Cuando ya hiciste uno ese día, puedes elegir «Más tarde»', '现在打开应用会先复习。有要复习的内容时会立刻弹出窗口，完成当天第一次复习（最多20个单词）后，其他学习才会打开。离开30分钟以上或第二天再打开时也会弹出。当天完成一次后，可以选择“以后再说”'],
   ['0.26.2', '일곱 언어의 단어 약 3만 개를 발음 사전과 견줘 잘못된 발음 기호와 읽기 약 400곳을 바로잡았어요(독일어가 가장 많아요). 독일어 합성어처럼 긴 단어가 화면 밖으로 나가던 것도 고쳤어요. 이제 새 버전을 내기 전에 이런 오류를 자동으로 검사해요', 'Checked about 30,000 words in all seven languages against pronunciation dictionaries and fixed about 400 wrong pronunciations and readings (most in German). Long words such as German compounds no longer run off the screen. These checks now run automatically before every update', '7言語の単語約3万語を発音辞書と照らし合わせ、間違っていた発音記号と読みを約400か所直しました（ドイツ語が一番多いです）。ドイツ語の複合語のような長い単語が画面からはみ出す問題も直しました。これからは更新の前に毎回自動で検査します', 'Environ 30 000 mots des sept langues ont été comparés à des dictionnaires de prononciation et environ 400 erreurs de prononciation ou de lecture ont été corrigées (surtout en allemand). Les mots longs, comme les composés allemands, ne débordent plus de l’écran. Ces contrôles sont désormais automatiques avant chaque mise à jour', 'Rund 30.000 Wörter in allen sieben Sprachen wurden mit Aussprachewörterbüchern verglichen und etwa 400 falsche Lautschriften und Lesungen korrigiert (die meisten im Deutschen). Lange Wörter wie deutsche Komposita ragen nicht mehr über den Bildschirm hinaus. Diese Prüfungen laufen jetzt automatisch vor jedem Update', 'Comparamos unas 30 000 palabras de los siete idiomas con diccionarios de pronunciación y corregimos unos 400 errores de pronunciación y lectura (la mayoría en alemán). Las palabras largas, como los compuestos alemanes, ya no se salen de la pantalla. Ahora estas revisiones se hacen automáticamente antes de cada actualización', '把七种语言约3万个单词与发音词典逐一核对，改正了约400处错误的音标和读音（德语最多）。德语复合词这样的长单词也不再超出屏幕。今后每次更新前都会自动检查这类错误'],
   ['0.26.1', '영어 resume(이력서)를 “레주메이”로 바르게 읽어 줘요. 전에는 철자가 같은 “다시 시작하다(리줌)”로 읽고 발음 기호도 그렇게 적혀 있었어요. recall, torment, coordinate의 발음 기호와 tear(찢다)의 소리도 바로잡았어요', 'English “resume” (CV) is now read and written as “REZ-uh-may”, not like the verb “to resume”. Also fixed: the phonetic spelling of recall, torment and coordinate, and the sound of tear (to rip)', '英語の resume（履歴書）を「レジュメイ」と正しく読むようにしました。以前は同じつづりの動詞（再開する）の発音になっていました。recall・torment・coordinate の発音記号と tear（破る）の音も直しました', 'Le mot anglais « resume » (CV) est maintenant prononcé correctement, et non plus comme le verbe « to resume ». Corrigés aussi : la phonétique de recall, torment et coordinate, et le son de tear (déchirer)', 'Das englische „resume“ (Lebenslauf) wird jetzt richtig ausgesprochen und nicht mehr wie das Verb „to resume“. Ebenfalls korrigiert: die Lautschrift von recall, torment und coordinate sowie der Klang von tear (zerreißen)', 'La palabra inglesa «resume» (currículum) ya se pronuncia bien, y no como el verbo «to resume». También se corrigieron la fonética de recall, torment y coordinate y el sonido de tear (rasgar)', '英语 resume（简历）现在读音正确了，之前读成了同形动词“重新开始”的音。同时修正了 recall、torment、coordinate 的音标，以及 tear（撕）的发音'],
   ['0.26.0', '언어 데이터를 언어마다 한 벌로 정리했어요. 두 번째 언어부터는 이미 받은 파일을 같이 써서 더 적게 받아요. 처음 한 번 뒤에서 새 파일(언어마다 약 1~2MB)을 받아 바꾸고, 학습 기록은 그대로예요', 'Course data is now stored once per language. From your second course on, files you already have are reused, so downloads are smaller. The app switches over once in the background (about 1–2 MB per course), and your progress stays as it is', '言語データを言語ごとに1つにまとめました。2つ目の言語からは、すでに受け取ったファイルを共有するのでダウンロードが小さくなります。最初に一度だけ裏で新しいファイル（1言語あたり約1〜2MB）に切り替わり、学習記録はそのままです', 'Les données sont désormais rangées une seule fois par langue. Dès le deuxième cours, les fichiers déjà reçus sont réutilisés et le téléchargement est plus léger. L’appli fait le changement une fois en arrière-plan (environ 1 à 2 Mo par cours) et votre progression reste intacte', 'Die Sprachdaten liegen jetzt nur noch einmal pro Sprache vor. Ab dem zweiten Kurs werden vorhandene Dateien mitbenutzt, der Download wird also kleiner. Die App stellt einmalig im Hintergrund um (etwa 1–2 MB pro Kurs), dein Fortschritt bleibt erhalten', 'Los datos ahora se guardan una sola vez por idioma. A partir del segundo curso se reutilizan los archivos que ya tienes, así que la descarga es menor. La app hace el cambio una vez en segundo plano (unos 1–2 MB por curso) y tu progreso no cambia', '语言数据改为每种语言只存一份。从第二门语言开始会共用已下载的文件，下载量更小。应用会在后台自动切换一次（每门课程约1～2MB），学习记录保持不变'],
@@ -277,6 +278,11 @@ const UI_TEXT = {
     '계속': 'Continue',
     '레슨 완료!': 'Lesson complete!',
     '복습 먼저 하기': 'Review first',
+    '복습부터 하고 시작해요': 'Let’s review first',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} items are waiting for review. Finish one short review (up to 20 words) and everything else opens.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'You already did today’s review. {n} more are waiting.',
+    '복습 시작': 'Start review',
+    '나중에': 'Later',
     '복습 완료!': 'Review complete!',
     '연습 완료!': 'Practice complete!',
     '정답률': 'Accuracy',
@@ -681,6 +687,11 @@ const UI_TEXT = {
     '계속': '続ける',
     '레슨 완료!': 'レッスン完了！',
     '복습 먼저 하기': '先に復習する',
+    '복습부터 하고 시작해요': 'まず復習しましょう',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '復習が{n}個たまっています。1回分（最大20語）を終えると、ほかの学習も開きます。',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今日の復習は1回終わりました。あと{n}個あります。',
+    '복습 시작': '復習を始める',
+    '나중에': 'あとで',
     '복습 완료!': '復習完了！',
     '연습 완료!': '練習完了！',
     '정답률': '正答率',
@@ -1085,6 +1096,11 @@ const UI_TEXT = {
     '계속': 'Continuer',
     '레슨 완료!': 'Leçon terminée !',
     '복습 먼저 하기': 'Réviser d\'abord',
+    '복습부터 하고 시작해요': 'D’abord, on révise',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} éléments à réviser. Terminez une courte révision (20 mots au maximum) et tout le reste s’ouvre.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'La révision du jour est faite. Il en reste {n}.',
+    '복습 시작': 'Commencer la révision',
+    '나중에': 'Plus tard',
     '복습 완료!': 'Révision terminée !',
     '연습 완료!': 'Entraînement terminé !',
     '정답률': 'Précision',
@@ -1489,6 +1505,11 @@ const UI_TEXT = {
     '계속': 'Weiter',
     '레슨 완료!': 'Lektion geschafft!',
     '복습 먼저 하기': 'Zuerst wiederholen',
+    '복습부터 하고 시작해요': 'Zuerst wird wiederholt',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} Wiederholungen warten. Nach einer kurzen Runde (höchstens 20 Wörter) ist alles andere offen.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Die heutige Wiederholung ist geschafft. {n} warten noch.',
+    '복습 시작': 'Wiederholung starten',
+    '나중에': 'Später',
     '복습 완료!': 'Wiederholung geschafft!',
     '연습 완료!': 'Übung geschafft!',
     '정답률': 'Genauigkeit',
@@ -1893,6 +1914,11 @@ const UI_TEXT = {
     '계속': 'Continuar',
     '레슨 완료!': '¡Lección completada!',
     '복습 먼저 하기': 'Repasar primero',
+    '복습부터 하고 시작해요': 'Primero, a repasar',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': 'Hay {n} repasos pendientes. Termina un repaso corto (hasta 20 palabras) y se abre todo lo demás.',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Ya hiciste el repaso de hoy. Quedan {n}.',
+    '복습 시작': 'Empezar el repaso',
+    '나중에': 'Más tarde',
     '복습 완료!': '¡Repaso completado!',
     '연습 완료!': '¡Práctica completada!',
     '정답률': 'Precisión',
@@ -2297,6 +2323,11 @@ const UI_TEXT = {
     '계속': '继续',
     '레슨 완료!': '课程完成！',
     '복습 먼저 하기': '先复习',
+    '복습부터 하고 시작해요': '先复习再开始',
+    '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '有 {n} 项等着复习。完成一次复习（最多20个单词）后，就能进行其他学习。',
+    '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今天已经复习过一次了，还有 {n} 项。',
+    '복습 시작': '开始复习',
+    '나중에': '以后再说',
     '복습 완료!': '复习完成！',
     '연습 완료!': '练习完成！',
     '정답률': '正确率',
@@ -5528,8 +5559,51 @@ function home() {
   on('#more-after', 'click', () => { homeExpand.after = true; home(); });
   const curEl = $app.querySelector('.node.current');
   if (curEl && !homeExpand.before) setTimeout(() => curEl.scrollIntoView({ block: 'center' }), 0);
+  showReviewGate();
 }
 const homeExpand = { before: false, after: false };
+
+/* 앱을 켜면 복습부터: 복습할 것이 있으면 팝업을 띄웁니다.
+   그날 첫 복습을 끝내기 전에는 닫을 수 없고, 한 번 끝낸 뒤 다시 켰을 때는 "나중에"로 넘길 수 있어요. */
+const GATE_AWAY_MS = 30 * 60e3;  // 이만큼 내려 뒀다 다시 열면 새로 켠 것으로 봅니다
+let gateOn = true, awayAt = 0, awayDay = '';
+function reviewCount() { return lang ? dueWords().length + hardDue().length : 0; }
+function closeReviewGate() { document.querySelectorAll('.review-gate').forEach(g => g.remove()); }
+function gateLater() { gateOn = false; closeReviewGate(); }
+function showReviewGate() {
+  const n = gateOn && !S && !X && !SQ ? reviewCount() : 0;
+  if (!n) return closeReviewGate();
+  const done = L().reviewed === dayKey();
+  const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;  // 복습에 문제가 생겨도 고친 버전은 받을 수 있게
+  const html = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="center big-emoji">🔁</div>
+      <h2 class="center" id="gate-title">${tr('복습부터 하고 시작해요')}</h2>
+      <p class="center muted">${tr(done ? '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.' : '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.', { n })}</p>
+      <button class="btn-block" id="gate-go">${tr('복습 시작')}</button>
+      ${done ? `<button class="btn-ghost" id="gate-later">${tr('나중에')}</button>` : ''}
+      ${languages.filter(p => isInstalled(p.id)).length > 1 ? `<button class="btn-ghost" id="gate-course">${lang.flag} ${tr('배울 언어 바꾸기')}</button>` : ''}
+      ${upd ? `<button class="btn-ghost" id="gate-update">${upd.live ? `✨ ${tr('v{v} 적용', { v: esc(upd.version) })}` : `⬇️ ${tr('새 버전')}`}</button>` : ''}
+    </div>`;
+  const old = document.querySelector('.review-gate');
+  if (old && old.gateHtml === html) return;  // 뒤에서 첫 화면을 다시 그려도 깜빡이지 않게
+  const gate = old || document.createElement('div');
+  gate.className = 'sheet-bg review-gate';
+  gate.gateHtml = html; gate.innerHTML = html;
+  gate.dataset.lock = done ? '' : '1';
+  if (!old) document.body.appendChild(gate);
+  const tap = (id, fn) => { const b = gate.querySelector(id); if (b) b.addEventListener('click', fn); };
+  tap('#gate-go', () => runRec({ go: 'review' }));
+  tap('#gate-later', gateLater);
+  tap('#gate-course', () => showCourseSheet(true));
+  tap('#gate-update', e => (upd.live ? applyLiveUpdate(e.currentTarget) : openExternal(upd.url)));
+}
+// 앱을 끄지 않고 내려 뒀다 다시 연 것도 "시작"으로 칩니다 (날이 바뀌었거나 30분 넘게 지났을 때)
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { awayAt = Date.now(); awayDay = dayKey(); return; }
+  if (!awayAt || (awayDay === dayKey() && Date.now() - awayAt < GATE_AWAY_MS)) return;
+  awayAt = 0; gateOn = true;
+  if (!S && !X && !SQ && reviewCount()) home();  // 문제를 푸는 중이면 끝내고 첫 화면으로 올 때 띄웁니다
+});
 
 function openLesson(key) {
   const l = allLessons().find(x => x.key === key);
@@ -5723,7 +5797,7 @@ function nativePicker() {
   });
 }
 // 위쪽 국기를 누르면: 받아 둔 언어끼리 바로 바꾸기
-function showCourseSheet() {
+function showCourseSheet(only) {  // only: 복습 팝업에서 열면 받아 둔 언어만
   const mine = languages.filter(p => isInstalled(p.id));
   const sheet = document.createElement('div');
   sheet.className = 'sheet-bg';
@@ -5731,14 +5805,14 @@ function showCourseSheet() {
       <h2>${tr('배울 언어 바꾸기')}</h2>
       <div class="list">${mine.map(p => `<div class="list-item plain course-item ${p.id === lang.id ? 'on' : ''}" role="button" tabindex="0" data-course="${esc(p.id)}">
         <span class="pack-flag">${p.flag}</span><span class="grow"><b>${esc(p.name)}</b><br><span class="small muted">${tr('배운 단어 {n}개', { n: state.langs[p.id] ? Object.keys(state.langs[p.id].words || {}).length : 0 })}</span></span>${p.id === lang.id ? '✓' : ''}</div>`).join('')}
-        <div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>
+        ${only === true ? '' : `<div class="list-item plain" role="button" tabindex="0" id="more-langs"><span class="pack-flag">➕</span><span class="grow">${tr('다른 언어 받기')}</span></div>`}
       </div>
     </div>`;
   document.body.appendChild(sheet);
   const close = () => sheet.remove();
   sheet.addEventListener('click', ev => { if (ev.target === sheet) close(); });
   sheet.querySelectorAll('[data-course]').forEach(el => el.addEventListener('click', () => { close(); if (el.dataset.course !== lang.id) useCourse(el.dataset.course); }));
-  sheet.querySelector('#more-langs').addEventListener('click', () => { close(); go('settings'); });
+  if (only !== true) sheet.querySelector('#more-langs').addEventListener('click', () => { close(); go('settings'); });
 }
 // 처음 켤 때 언어팩을 받는 동안 보여 주는 화면
 function showBootProgress(p, d, t) {
@@ -5764,6 +5838,7 @@ function startSession(kind, lesson, pool, opt = {}) {
   else if (kind === 'test') ({ ex, words: ws } = opt.test || buildTest(opt.target));
   else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
+  closeReviewGate();
   if (kind !== 'test' && kind !== 'hard') ({ ex, words: ws } = ensureSentences(ex, ws, from));
   if (['lesson', 'review', 'practice'].includes(kind)) mixHards(ex, kind === 'lesson' ? 4 : 6);
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
@@ -6374,6 +6449,7 @@ function finish() {
   } else if (s.kind === 'practice' || s.kind === 'focus' || s.kind === 'hard') xp = 5;
   const gain = xp + (stars === 3 ? 5 : 0) + (s.bestCombo >= 10 ? 3 : 0);
   const { goalHit, streakUp } = addXp(gain);
+  if (s.kind === 'review' || s.kind === 'hard') { L().reviewed = dayKey(); gateOn = false; }  // 오늘의 필수 복습 끝
   save();
   sfx('done');
   const due = dueWords().length;  // 아직 복습이 쌓여 있으면 이어서 하도록
@@ -6976,6 +7052,7 @@ function mergeStates(a, b) {
       } else if (k === 'skills') {
         const sk = la.skills || (la.skills = {});
         for (const [key, r] of Object.entries(v || {})) if (!sk[key] || (r.n || 0) > (sk[key].n || 0)) sk[key] = r;
+      } else if (k === 'reviewed') { if (!la[k] || v > la[k]) la[k] = v;  // 마지막으로 복습을 끝낸 날
       } else if (typeof v === 'number') la[k] = Math.max(typeof la[k] === 'number' ? la[k] : -Infinity, v);
       else if (la[k] == null) la[k] = copy(v);
     }
@@ -7307,7 +7384,8 @@ async function boot() {
     // 앱을 닫지 않고 다시 열었을 때도(뒤에서 깨어남) 확인합니다
     window.Native.onResume(() => { if (Date.now() - Number(localStorage.getItem('daily-lang:update-checked') || 0) > 15 * 60e3) { updateInfo = null; check(); } });
     window.Native.onBack(() => {
-      const sheet = document.querySelector('.sheet-bg');
+      const sheet = [...document.querySelectorAll('.sheet-bg')].pop();  // 맨 위 창부터
+      if (sheet && sheet.classList.contains('review-gate')) return sheet.dataset.lock ? window.Native.exit() : gateLater();
       if (sheet) return sheet.remove();
       if (S || X) return document.getElementById('quit') && document.getElementById('quit').click();
       if (tab !== 'learn') return go('learn');
