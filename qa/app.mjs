@@ -1,6 +1,7 @@
 // 하루한입 화면 검수: 실제 앱을 브라우저로 띄워 레슨·복습·시험을 풀어 봅니다. (설명은 qa/README.md)
 //   node qa/app.mjs              → 일곱 언어를 한 번씩 배우고 한 번씩 화면 언어로 쓰는 묶음, 레슨은 띄엄띄엄
 //   node qa/app.mjs --every 1 ko-en → 그 언어팩의 모든 레슨
+//   node qa/app.mjs settings     → 설정 눌러 보기만
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
 import { extname, normalize } from 'node:path';
@@ -27,7 +28,7 @@ const sounds = readFileSync('qa/approved.tsv', 'utf8').split('\n').map(l => l.sp
 
 const browser = await chromium.launch();
 let failed = 0;
-const queue = [...packs];
+const queue = packs.filter(p => p !== 'settings');
 await Promise.all(Array.from({ length: 3 }, async () => { while (queue.length) await check(queue.shift()); }));  // 셋씩 나란히
 async function check(id) {
   const page = await (await browser.newContext({ viewport: { width: 360, height: 740 }, serviceWorkers: 'block' })).newPage();
@@ -152,6 +153,75 @@ async function check(id) {
   failed += bad.length;
   await page.context().close();
 }
+await useSettings();
 await browser.close(); server.close();
 if (failed) process.exit(1);
 console.log('화면 검수 통과');
+
+// 실제로 쓰는 것처럼: 안드로이드 앱(알림·드라이브가 있는 척)의 설정을 내려 가며 단추를 하나씩 손으로 누르고, 누른 단추가 그 자리에 그대로 있는지 봅니다
+async function useSettings() {
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, hasTouch: true, serviceWorkers: 'block' });
+  // 앱이 GitHub에서 받는 언어팩은 이 폴더의 파일로 주고, 나머지 바깥 주소는 막습니다
+  await ctx.route(u => !u.href.startsWith(url), r => {
+    const f = /^https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/main\/((?:langs|packs)\/[^?]+)/.exec(r.request().url());
+    return f ? r.fulfill({ path: normalize(decodeURIComponent(f[1])), headers: { 'access-control-allow-origin': '*' } }) : r.abort();
+  });
+  const page = await ctx.newPage(), bad = [];
+  page.on('pageerror', e => bad.push(`앱 오류: ${e.message}`));
+  page.on('dialog', d => d.accept());
+  await page.addInitScript(() => {
+    const P = {
+      LocalNotifications: { checkPermissions: async () => ({ display: 'granted' }), requestPermissions: async () => ({ display: 'granted' }), createChannel: async () => {}, getPending: async () => ({ notifications: [] }), cancel: async () => {}, schedule: async () => {}, addListener() {} },
+      DriveAuth: { authorize: async () => { throw Object.assign(new Error('offline'), { code: 'OFFLINE' }); } },
+    };
+    window.Capacitor = { isNativePlatform: () => true, isPluginAvailable: n => n in P, Plugins: P };
+  });
+  await page.goto(url);
+  await page.waitForFunction(() => typeof installPack === 'function' && document.getElementById('app')?.textContent.trim());
+  await page.evaluate(async () => {
+    state.settings.native = 'ko'; state.settings.lang = 'ko-zh'; setUiLang('ko');
+    await installPack('ko-zh'); await loadLanguage(false); await installPack('ko-en'); speak = () => {}; sfx = () => {}; gateOn = false;
+  });
+  const settle = () => page.evaluate(() => new Promise(r => setTimeout(r, 60)));
+  const top = sel => page.evaluate(q => { const e = document.querySelector(q); return e && Math.round(e.getBoundingClientRect().top); }, sel);
+  // 단추를 화면 가운데에 놓고 눌러 봅니다
+  const tap = async (where, sel, same = sel) => {
+    await page.evaluate(q => document.querySelector(q).scrollIntoView({ block: 'center' }), sel); await settle();
+    const y = await page.evaluate(() => scrollY), before = await top(same);
+    await page.tap(sel); await settle();
+    const after = await top(same);
+    if (after === null || Math.abs(after - before) > 2) bad.push(`${where}: ${sel} 를 누르니 화면이 튐(${y}px 내려 둔 화면에서 단추 위치 ${before} → ${after})`);
+    return y;
+  };
+  let taps = 0, low = 0;
+  const count = y => { taps++; if (y > 100) low++; };
+  await page.evaluate(() => go('settings'));
+  // 클라우드 연결은 누른 단추가 다른 모양으로 바뀌므로 바로 위 알림 단추의 자리를 봅니다
+  for (const s of ['[data-goal="30"]', '[data-sound="0"]', '[data-auto="0"]', '[data-speaking="0"]', '[data-remind="0"]', '[data-remind="1"]', '[data-rstart="12"]', '[data-revery="3"]', '[data-push="every"]', '[data-pevery="3"]', '[data-push="off"]', '[data-push="times"]', '[data-phour="22"]', '[data-cloud="gdrive"]']) {
+    if (!await page.$(s)) { bad.push(`설정: ${s} 단추가 없음`); continue; }
+    count(await tap('설정', s, s === '[data-cloud="gdrive"]' ? '[data-phour="22"]' : s));
+  }
+  count(await tap('설정', '[data-del="ko-en"]', '[data-pack="ko-en"]'));
+  // 보고 있는 동안 뒤에서 동기화가 끝나 화면을 다시 그릴 때
+  for (const t of ['settings', 'learn', 'words', 'exam', 'me']) {
+    await page.evaluate(x => { document.body.style.minHeight = '3000px'; go(x); }, t); await settle();
+    await page.evaluate(() => scrollTo(0, 400)); await page.evaluate(() => go(tab)); await settle();
+    const y = await page.evaluate(() => scrollY);
+    if (y !== 400) bad.push(`${t}: 보는 중에 다시 그리니 400px → ${y}px`);
+    // 다른 탭으로 가면 맨 위부터 (첫 화면은 지금 레슨이 가운데로)
+    await page.evaluate(x => document.querySelector(`[data-tab="${x}"]`).click(), t === 'settings' ? 'me' : 'settings'); await settle();
+    if (await page.evaluate(() => scrollY)) bad.push(`${t}: 다른 탭으로 갔는데 맨 위가 아님`);
+  }
+  await page.evaluate(() => { document.body.style.minHeight = ''; go('learn'); }); await settle();
+  // 첫 화면: 지금 레슨이 보여야 하고, 아래로 더 보기를 누르면 보던 단원이 그대로 있어야 합니다
+  const seen = await top('.node.current');
+  if (seen === null || seen < 0 || seen > 740) bad.push('첫 화면을 열었는데 지금 레슨이 안 보임');
+  await page.evaluate(() => document.querySelector('#more-after').scrollIntoView({ block: 'center' })); await settle();
+  const y = await page.evaluate(() => scrollY); await page.tap('#more-after'); await settle();
+  if (Math.abs(await page.evaluate(() => scrollY) - y) > 2) bad.push('첫 화면: 다음 단원 더 보기를 누르니 화면이 튐');
+  if (low < 10) bad.push(`설정을 내려서 누른 단추가 ${low}개뿐이라 검사가 안 됨`);
+  console.log(`${bad.length ? '✗' : '✓'} 설정 눌러 보기: 단추 ${taps}개`);
+  bad.forEach(b => console.error('    ' + b));
+  failed += bad.length;
+  await ctx.close();
+}
