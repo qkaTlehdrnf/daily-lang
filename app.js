@@ -1,10 +1,12 @@
 /* 하루한입 — 매일 조금씩, 게임처럼 배우는 언어 앱 */
 'use strict';
 
-const APP_VERSION = '0.28.1';
+const APP_VERSION = '0.29.1';
 // 업데이트 완료 팝업에 보여 줄 바뀐 점 (새 버전을 낼 때 맨 위에 한 줄씩 추가: [버전, 한국어, 영어, 일본어, 프랑스어, 독일어, 스페인어, 중국어] — 일본어부터는 없으면 영어로)
 const CHANGES = [
-  ['0.28.1', '실제로 쓰는 상황대로 써 보며 불편한 점을 고쳤어요. 풀다가 전화 등으로 앱이 꺼져도 그날 안에는 “이어서 하기”로 그 자리부터 풀 수 있고, 단어장에 찾기 칸이 생겼어요. 뒤로 가기를 눌렀을 때 60초 퀴즈나 결과 화면에서 앱이 꺼지던 것, 알림을 누르면 보던 시험이 사라지던 것, 급하게 두 번 누르면 정답을 보기 전에 넘어가던 것도 고쳤어요', 'We tried the app the way people really use it and fixed what got in the way. If a call closes the app mid-lesson, “Continue where you left off” picks it up again that day, and the word list now has search. Back no longer closes the app from the 60-second quiz or results, tapping a notification no longer wipes out an exam in progress, and a quick double tap no longer skips the answer', '実際に使う場面を試して、不便なところを直しました。電話などで途中でアプリが閉じても、その日のうちは「続きから始める」で再開でき、単語帳に検索欄ができました。戻るボタンで60秒クイズや結果画面からアプリが閉じる、通知を押すと試験が消える、急いで2回押すと答えを見る前に進む問題も直しました', 'Nous avons essayé l’application en situation réelle et corrigé ce qui gênait. Si un appel ferme l’application en pleine leçon, « Reprendre où vous en étiez » la relance le jour même, et la liste de mots a une recherche. Le bouton retour ne ferme plus l’application depuis le quiz ou les résultats, une notification n’efface plus un examen en cours et un double appui ne saute plus la réponse', 'Wir haben die App in echten Alltagssituationen ausprobiert und Störendes behoben. Schließt ein Anruf die App mitten in der Lektion, geht es am selben Tag mit „Weitermachen“ weiter, und die Wortliste hat jetzt eine Suche. „Zurück“ beendet die App nicht mehr beim 60-Sekunden-Quiz oder im Ergebnis, eine Benachrichtigung löscht keine laufende Prüfung mehr und doppeltes Tippen überspringt die Lösung nicht mehr', 'Probamos la app en situaciones reales y corregimos lo que molestaba. Si una llamada cierra la app a mitad de lección, ese mismo día puedes seguir con «Seguir donde lo dejaste», y la lista de palabras ya tiene buscador. El botón atrás ya no cierra la app en el test de 60 segundos ni en los resultados, tocar una notificación ya no borra un examen en curso y un doble toque ya no se salta la respuesta', '按照实际使用场景试用并修复了不方便的地方。做题途中因来电等原因应用被关闭，当天可以点“从上次的地方继续”接着做；单词本新增搜索框。还修复了在60秒测验或结果页按返回会退出应用、点通知会让正在做的考试消失、快速连点会跳过答案的问题'],
+  ['0.29.1', '실제로 쓰는 상황대로 써 보며 불편한 점을 고쳤어요. 풀다가 전화 등으로 앱이 꺼져도 그날 안에는 “이어서 하기”로 그 자리부터 풀 수 있고, 단어장에 찾기 칸이 생겼어요. 뒤로 가기를 눌렀을 때 60초 퀴즈나 결과 화면에서 앱이 꺼지던 것, 알림을 누르면 보던 시험이 사라지던 것, 급하게 두 번 누르면 정답을 보기 전에 넘어가던 것도 고쳤어요', 'We tried the app the way people really use it and fixed what got in the way. If a call closes the app mid-lesson, “Continue where you left off” picks it up again that day, and the word list now has search. Back no longer closes the app from the 60-second quiz or results, tapping a notification no longer wipes out an exam in progress, and a quick double tap no longer skips the answer', '実際に使う場面を試して、不便なところを直しました。電話などで途中でアプリが閉じても、その日のうちは「続きから始める」で再開でき、単語帳に検索欄ができました。戻るボタンで60秒クイズや結果画面からアプリが閉じる、通知を押すと試験が消える、急いで2回押すと答えを見る前に進む問題も直しました', 'Nous avons essayé l’application en situation réelle et corrigé ce qui gênait. Si un appel ferme l’application en pleine leçon, « Reprendre où vous en étiez » la relance le jour même, et la liste de mots a une recherche. Le bouton retour ne ferme plus l’application depuis le quiz ou les résultats, une notification n’efface plus un examen en cours et un double appui ne saute plus la réponse', 'Wir haben die App in echten Alltagssituationen ausprobiert und Störendes behoben. Schließt ein Anruf die App mitten in der Lektion, geht es am selben Tag mit „Weitermachen“ weiter, und die Wortliste hat jetzt eine Suche. „Zurück“ beendet die App nicht mehr beim 60-Sekunden-Quiz oder im Ergebnis, eine Benachrichtigung löscht keine laufende Prüfung mehr und doppeltes Tippen überspringt die Lösung nicht mehr', 'Probamos la app en situaciones reales y corregimos lo que molestaba. Si una llamada cierra la app a mitad de lección, ese mismo día puedes seguir con «Seguir donde lo dejaste», y la lista de palabras ya tiene buscador. El botón atrás ya no cierra la app en el test de 60 segundos ni en los resultados, tocar una notificación ya no borra un examen en curso y un doble toque ya no se salta la respuesta', '按照实际使用场景试用并修复了不方便的地方。做题途中因来电等原因应用被关闭，当天可以点“从上次的地方继续”接着做；单词本新增搜索框。还修复了在60秒测验或结果页按返回会退出应用、点通知会让正在做的考试消失、快速连点会跳过答案的问题'],
+  ['0.29.0', '새 버전이 나오면 팝업으로 알려 드려요. 무엇이 바뀌었는지 보고 “지금 업데이트”를 누르면 바로 적용돼요. “나중에”를 누르면 그날은 다시 묻지 않아요', 'A popup now tells you when a new version is out. See what changed and tap “Update now” to apply it right away. If you choose “Later”, it won’t ask again that day', '新しいバージョンが出るとポップアップでお知らせします。変更点を見て「今すぐアップデート」を押すとすぐに適用されます。「あとで」を押すと、その日はもう聞きません', 'Une fenêtre vous prévient quand une nouvelle version sort. Regardez ce qui change et touchez « Mettre à jour » pour l’appliquer tout de suite. Avec « Plus tard », elle ne revient pas ce jour-là', 'Ein Fenster meldet jetzt neue Versionen. Sieh dir die Änderungen an und tippe auf „Jetzt aktualisieren“, um sofort zu wechseln. Bei „Später“ wird an dem Tag nicht mehr gefragt', 'Ahora una ventana te avisa cuando hay una versión nueva. Mira qué cambia y toca «Actualizar ahora» para aplicarla al momento. Si eliges «Más tarde», no vuelve a preguntar ese día', '有新版本时会弹窗提醒。看看更新了什么，点“立即更新”马上生效。点“以后再说”，当天就不再提醒'],
+  ['0.28.1', '설정을 바꿀 때마다 화면이 맨 위로 올라가던 것을 고쳤어요. 이제 보던 자리에 그대로 있어요. 단어장과 시험에서 급수를 고를 때, 첫 화면에서 다음 단원을 더 볼 때, 뒤에서 동기화가 끝났을 때도 마찬가지예요', 'Changing a setting no longer jumps the page back to the top. You stay where you were. The same goes for picking a level in Words and Exam, showing more units on the home screen, and when a sync finishes in the background', '設定を変えるたびに画面が一番上に戻っていたのを直しました。見ていた場所にそのまま留まります。単語帳や試験で級を選ぶとき、ホームで次の単元を表示するとき、裏で同期が終わったときも同じです', 'Modifier un réglage ne ramène plus la page tout en haut : vous restez où vous étiez. C’est aussi le cas quand vous choisissez un niveau dans Mots ou Examen, affichez plus d’unités à l’accueil ou quand une synchronisation se termine en arrière-plan', 'Beim Ändern einer Einstellung springt die Seite nicht mehr nach oben. Du bleibst, wo du warst. Das gilt auch, wenn du bei Wörtern oder Prüfung eine Stufe wählst, auf der Startseite weitere Lektionen einblendest oder im Hintergrund eine Synchronisierung endet', 'Al cambiar un ajuste, la página ya no salta al principio: te quedas donde estabas. También al elegir un nivel en Palabras o Examen, al mostrar más unidades en el inicio y cuando termina una sincronización en segundo plano', '更改设置时，页面不再跳回顶部，会停在原来的位置。在单词本和考试里选择级别、在首页显示更多单元，以及后台同步完成时也一样'],
   ['0.28.0', '앱을 켜면 복습부터 해요. 복습할 것이 있으면 팝업이 바로 뜨고, 그날 첫 복습(최대 20단어)을 끝내야 다른 학습이 열려요. 앱을 내려 뒀다가 30분 뒤나 다음 날 다시 열어도 똑같이 떠요. 한 번 끝낸 날에는 “나중에”로 넘길 수 있어요', 'The app now starts with your review. If anything is due, a popup appears right away, and the first review of the day (up to 20 words) opens everything else. It also appears when you come back after 30 minutes or on a new day. Once you’ve done one that day, you can choose “Later”', 'アプリを開くと、まず復習から始まります。復習するものがあるとすぐにポップアップが出て、その日最初の復習（最大20語）を終えるとほかの学習が開きます。30分以上たってから、または次の日に戻ったときも出ます。その日に1回終えたあとは「あとで」を選べます', 'L’appli commence maintenant par la révision. S’il y a quelque chose à réviser, une fenêtre s’affiche aussitôt, et la première révision du jour (20 mots au maximum) ouvre tout le reste. Elle s’affiche aussi quand vous revenez après 30 minutes ou un autre jour. Une fois la révision du jour faite, vous pouvez choisir « Plus tard »', 'Die App beginnt jetzt mit der Wiederholung. Ist etwas fällig, erscheint sofort ein Fenster, und die erste Wiederholung des Tages (höchstens 20 Wörter) öffnet alles andere. Es erscheint auch, wenn du nach 30 Minuten oder an einem neuen Tag zurückkommst. Nach der ersten Runde des Tages kannst du „Später“ wählen', 'La app empieza ahora por el repaso. Si hay algo pendiente, aparece enseguida una ventana, y el primer repaso del día (hasta 20 palabras) abre todo lo demás. También aparece al volver después de 30 minutos o en un día nuevo. Cuando ya hiciste uno ese día, puedes elegir «Más tarde»', '现在打开应用会先复习。有要复习的内容时会立刻弹出窗口，完成当天第一次复习（最多20个单词）后，其他学习才会打开。离开30分钟以上或第二天再打开时也会弹出。当天完成一次后，可以选择“以后再说”'],
   ['0.27.0', '듣기와 말하기 문제를 건너뛸 수 있어요. 소리를 듣거나 낼 수 없을 때 ⏭️ 건너뛰기를 누르면 틀린 것으로 치지 않고 넘어가요. 레슨·복습·스피드 퀴즈·시험에서 모두 돼요. 실력 테스트에서는 소리 없이 푸는 문제로 바꿔 줘요', 'You can now skip listening and speaking questions. When you can’t listen or talk, tap ⏭️ Skip to move on without it counting as wrong. It works in lessons, reviews, the speed quiz and exams. In skip-ahead tests you get a question without sound instead', 'リスニングとスピーキングの問題をスキップできるようになりました。音を聞いたり声を出したりできないときに⏭️スキップを押すと、不正解にならずに次へ進みます。レッスン・復習・スピードクイズ・試験で使えます。実力テストでは、音を使わない問題に替わります', 'Vous pouvez maintenant passer les questions d’écoute et d’oral. Si vous ne pouvez pas écouter ou parler, touchez ⏭️ Passer : ce n’est pas compté comme une erreur. Cela marche dans les leçons, les révisions, le quiz rapide et les examens. Dans les tests de niveau, la question est remplacée par une autre sans son', 'Hör- und Sprechaufgaben lassen sich jetzt überspringen. Wenn du gerade nicht hören oder sprechen kannst, tippe auf ⏭️ Überspringen; das zählt nicht als Fehler. Das geht in Lektionen, Wiederholungen, im Schnellquiz und in Prüfungen. Im Einstufungstest bekommst du stattdessen eine Aufgabe ohne Ton', 'Ahora puedes saltar las preguntas de escucha y de habla. Si no puedes escuchar o hablar, toca ⏭️ Saltar y sigues sin que cuente como error. Funciona en lecciones, repasos, el quiz rápido y los exámenes. En las pruebas de nivel se cambia por una pregunta sin sonido', '听力题和口语题现在可以跳过了。不方便听或说的时候，点⏭️跳过就能继续，不算答错。课程、复习、快速测验和考试里都能用。跳级测试中会换成不需要声音的题'],
   ['0.26.3', '화면을 내린 상태에서도 맨 위의 언어 바꾸기 버튼을 누를 수 있어요. 전에는 폰의 상태 표시줄(시계·배터리)과 겹쳐서 맨 위까지 올려야만 눌렸어요', 'The language button at the top now works even when the page is scrolled. Before, it slid under the phone’s status bar (clock and battery) and only worked after scrolling all the way up', '画面を下にスクロールしていても、一番上の言語切り替えボタンを押せるようになりました。これまではスマホのステータスバー（時計・電池）と重なり、一番上まで戻らないと押せませんでした', 'Le bouton de langue en haut fonctionne maintenant même quand la page a défilé. Avant, il passait sous la barre d’état du téléphone (heure et batterie) et il fallait remonter tout en haut', 'Die Sprachtaste oben funktioniert jetzt auch, wenn die Seite gescrollt ist. Vorher rutschte sie unter die Statusleiste des Handys (Uhr und Akku) und ließ sich erst ganz oben antippen', 'El botón de idioma de arriba ahora funciona aunque hayas bajado por la página. Antes quedaba debajo de la barra de estado del teléfono (hora y batería) y había que subir del todo', '页面向下滚动后，也能点击顶部的切换语言按钮了。以前它会被手机状态栏（时间、电量）挡住，必须滚动到最上面才能点'],
@@ -284,6 +286,9 @@ const UI_TEXT = {
     '계속': 'Continue',
     '레슨 완료!': 'Lesson complete!',
     '복습 먼저 하기': 'Review first',
+    '새 버전이 나왔어요': 'A new version is ready',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'It’s already downloaded. Tap to switch right away. Your learning records stay as they are.',
+    '지금 업데이트': 'Update now',
     '복습부터 하고 시작해요': 'Let’s review first',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} items are waiting for review. Finish one short review (up to 20 words) and everything else opens.',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'You already did today’s review. {n} more are waiting.',
@@ -696,6 +701,9 @@ const UI_TEXT = {
     '계속': '続ける',
     '레슨 완료!': 'レッスン完了！',
     '복습 먼저 하기': '先に復習する',
+    '새 버전이 나왔어요': '新しいバージョンがあります',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'ダウンロードは済んでいます。押すとすぐに切り替わり、学習記録はそのまま残ります。',
+    '지금 업데이트': '今すぐアップデート',
     '복습부터 하고 시작해요': 'まず復習しましょう',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '復習が{n}個たまっています。1回分（最大20語）を終えると、ほかの学習も開きます。',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今日の復習は1回終わりました。あと{n}個あります。',
@@ -1108,6 +1116,9 @@ const UI_TEXT = {
     '계속': 'Continuer',
     '레슨 완료!': 'Leçon terminée !',
     '복습 먼저 하기': 'Réviser d\'abord',
+    '새 버전이 나왔어요': 'Une nouvelle version est prête',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Elle est déjà téléchargée. Touchez pour l’appliquer tout de suite. Vos données d’apprentissage sont conservées.',
+    '지금 업데이트': 'Mettre à jour',
     '복습부터 하고 시작해요': 'D’abord, on révise',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} éléments à réviser. Terminez une courte révision (20 mots au maximum) et tout le reste s’ouvre.',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'La révision du jour est faite. Il en reste {n}.',
@@ -1520,6 +1531,9 @@ const UI_TEXT = {
     '계속': 'Weiter',
     '레슨 완료!': 'Lektion geschafft!',
     '복습 먼저 하기': 'Zuerst wiederholen',
+    '새 버전이 나왔어요': 'Eine neue Version ist da',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Sie ist schon geladen. Tippe, um sofort zu wechseln. Dein Lernstand bleibt erhalten.',
+    '지금 업데이트': 'Jetzt aktualisieren',
     '복습부터 하고 시작해요': 'Zuerst wird wiederholt',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '{n} Wiederholungen warten. Nach einer kurzen Runde (höchstens 20 Wörter) ist alles andere offen.',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Die heutige Wiederholung ist geschafft. {n} warten noch.',
@@ -1932,6 +1946,9 @@ const UI_TEXT = {
     '계속': 'Continuar',
     '레슨 완료!': '¡Lección completada!',
     '복습 먼저 하기': 'Repasar primero',
+    '새 버전이 나왔어요': 'Hay una versión nueva',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': 'Ya está descargada. Toca para cambiar al momento. Tu progreso se conserva.',
+    '지금 업데이트': 'Actualizar ahora',
     '복습부터 하고 시작해요': 'Primero, a repasar',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': 'Hay {n} repasos pendientes. Termina un repaso corto (hasta 20 palabras) y se abre todo lo demás.',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': 'Ya hiciste el repaso de hoy. Quedan {n}.',
@@ -2344,6 +2361,9 @@ const UI_TEXT = {
     '계속': '继续',
     '레슨 완료!': '课程完成！',
     '복습 먼저 하기': '先复习',
+    '새 버전이 나왔어요': '有新版本了',
+    '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.': '已经下载好了，点一下马上更新，学习记录会保留。',
+    '지금 업데이트': '立即更新',
     '복습부터 하고 시작해요': '先复习再开始',
     '복습할 것이 {n}개 있어요. 한 번(최대 20단어)만 끝내면 다른 학습도 열려요.': '有 {n} 项等着复习。完成一次复习（最多20个单词）后，就能进行其他学习。',
     '오늘 복습은 한 번 했어요. 아직 {n}개가 남아 있어요.': '今天已经复习过一次了，还有 {n} 项。',
@@ -3354,7 +3374,17 @@ function sfx(kind) {
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const pick = a => a[Math.floor(Math.random() * a.length)];
-function render(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
+// screen: 화면 이름. 보던 화면을 다시 그리는 것이면(설정을 바꿨을 때, 뒤에서 동기화가 끝났을 때) 보던 자리에 그대로 두고 true를 돌려줍니다.
+// 다른 화면이거나 이름이 없으면 맨 위부터 보여 줍니다
+let screenNow = '';
+function render(html, screen = '') {
+  const keep = !!screen && screen === screenNow, y = window.scrollY;
+  const x = keep ? $app.querySelector('.level-tabs')?.scrollLeft : 0;  // 옆으로 미는 급수 버튼
+  $app.innerHTML = html; screenNow = screen;
+  window.scrollTo(0, keep ? y : 0);
+  if (x) $app.querySelector('.level-tabs')?.scrollTo(x, 0);
+  return keep;
+}
 function on(sel, ev, fn) { $app.querySelectorAll(sel).forEach(el => el.addEventListener(ev, fn)); }
 function bindSpeak(root = $app) {
   root.querySelectorAll('[data-say]').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); speak(el.dataset.say); }));
@@ -5144,7 +5174,7 @@ function examHome() {
     }).join('')}
     <p class="hint">${tr('실제 시험 유형을 따라 새로 만든 연습 문제예요. 시험 기관의 기출문제가 아니고, 보기 수는 5개로 맞췄어요.')}</p>
     ${navBar()}
-  `);
+  `, `exam:${lang.id}`);
   bindNav();
   on('[data-level]', 'click', e => { L().examLevel = e.currentTarget.dataset.level; save(); examHome(); });
   on('[data-group]', 'click', e => startExam(examTake(exams.groups[Number(e.currentTarget.dataset.group)].qs, EXAM_SET)));
@@ -5439,7 +5469,7 @@ async function checkAppUpdate(force = false) {
     if (NATIVE && window.Native.canLiveUpdate) {
       try {
         const r = await window.Native.liveUpdate(REPO, (d, t) => showUpdateProgress(d, t), APP_VERSION);
-        if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed };
+        if (r.status === 'ready') updateInfo = { version: r.version, newer: true, live: true, changed: r.changed, notes: r.notes };
         else if (r.status === 'none') updateInfo = { version: APP_VERSION, newer: false, live: true };
         if (r.status === 'ready' || r.status === 'none') { localStorage.setItem('daily-lang:update-checked', String(Date.now())); return updateInfo; }
       } catch (e) { updateInfo = null; return null; }  // 잠깐 못 받은 것뿐이라 GitHub의 설치 파일로 보내지 않고 다음에 다시 시도해요
@@ -5487,6 +5517,45 @@ async function applyLiveUpdate(btn) {
   if (btn) btn.textContent = `⏳ ${tr('바꾸는 중…')}`;
   try { await window.Native.applyUpdate(); } catch (e) { if (btn) btn.textContent = tr('앱을 다시 켜 주세요'); }
 }
+/* 새 버전이 있으면 팝업으로 권합니다. "나중에"를 누르면 그 버전은 그날 다시 묻지 않아요(첫 화면의 버튼은 그대로 있음).
+   복습 팝업과 겹치지 않게 이것부터 띄우고, 넘기면 복습 팝업이 나옵니다. */
+const UPDATE_LATER_KEY = 'daily-lang:update-later';
+let updateWait = 0;
+const updatePopup = () => document.querySelector('.update-pop');
+// 새 app.js 의 CHANGES 에서 지금보다 새 버전의 설명만 꺼냅니다. 내려받은 글이라 실행하지 않고 글자로만 읽어요
+function parseChanges(text) {
+  return String(text || '').split('\n').map(l => [...l.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(m => m[1].replace(/\\(.)/g, '$1'))).filter(c => /^\d+\.\d+\.\d+$/.test(c[0] || '') && c[1] && newerThan(c[0], APP_VERSION));
+}
+const changesHtml = notes => notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es, zh]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es, zh })[uiLang] || en || t)}</li>`).join('')}</ul>` : '';
+function updateLater() {
+  try { localStorage.setItem(UPDATE_LATER_KEY, `${updateInfo ? updateInfo.version : ''} ${dayKey()}`); } catch (e) {}
+  const p = updatePopup(); if (p) p.remove();
+  if (tab === 'learn' && lang) showReviewGate();
+}
+function showUpdatePopup() {
+  clearTimeout(updateWait);
+  const u = NATIVE && updateInfo && updateInfo.newer && newerThan(updateInfo.version, APP_VERSION) ? updateInfo : null;
+  if (!u || !lang || S || X || SQ || updatePopup()) return;
+  if (localStorage.getItem(UPDATE_LATER_KEY) === `${u.version} ${dayKey()}`) return;
+  // 다른 창을 보고 있으면 닫을 때까지 기다립니다
+  if (document.querySelector('.sheet-bg:not(.review-gate)')) { updateWait = setTimeout(showUpdatePopup, 1500); return; }
+  closeReviewGate();
+  const pop = document.createElement('div');
+  pop.className = 'sheet-bg update-pop';
+  pop.innerHTML = `<div class="sheet updated-sheet" role="dialog" aria-modal="true" aria-labelledby="up-title">
+      <div class="center big-emoji">✨</div>
+      <h2 class="center" id="up-title">${tr('새 버전이 나왔어요')}</h2>
+      <p class="center muted">v${esc(APP_VERSION)} → <b>v${esc(u.version)}</b></p>
+      ${changesHtml(parseChanges(u.notes))}
+      <p class="center small muted">${tr(u.live ? '벌써 받아 뒀어요. 누르면 바로 바뀌고 학습 기록은 그대로 남아요.' : '받은 파일을 열어 설치하면 끝이에요. 지금 앱은 지우지 마세요. 그래야 학습 기록이 그대로 남아요.')}</p>
+      <button class="btn-block" id="up-go">${u.live ? tr('지금 업데이트') : `⬇️ ${tr('v{v} 설치 파일 받기', { v: esc(u.version) })}`}</button>
+      <button class="btn-ghost" id="up-later">${tr('나중에')}</button>
+    </div>`;
+  document.body.appendChild(pop);
+  pop.addEventListener('click', ev => { if (ev.target === pop) updateLater(); });
+  pop.querySelector('#up-later').addEventListener('click', updateLater);
+  pop.querySelector('#up-go').addEventListener('click', e => { if (u.live) applyLiveUpdate(e.currentTarget); else { openExternal(u.url); updateLater(); } });
+}
 function openExternal(url) { if (NATIVE) window.Native.openUrl(url); else window.open(url, '_blank', 'noopener'); }
 
 /* ================= 홈: 학습 경로 ================= */
@@ -5507,7 +5576,7 @@ function topStats() {
     </header>`;
 }
 function go(t) { tab = t; if (t !== 'words') wordQuery = ''; if (!lang && t !== 'settings') return coursePicker(); ({ learn: home, words: wordList, exam: examHome, me: profile, settings })[t](); }
-function bindNav() { on('[data-tab]', 'click', e => go(e.currentTarget.dataset.tab)); on('#course', 'click', showCourseSheet); }
+function bindNav() { on('[data-tab]', 'click', e => { screenNow = ''; go(e.currentTarget.dataset.tab); }); on('#course', 'click', showCourseSheet); }
 
 function home() {
   tab = 'learn';
@@ -5551,13 +5620,13 @@ function home() {
   }).join('');
 
   const upd = NATIVE && updateInfo && updateInfo.newer ? updateInfo : null;
-  const kept = keptSession();
+  const going = keptSession();
   // 오늘의 추천: 복습(아래 버튼에 이미 있음)·다음 레슨이 아닌, 약한 능력·단원이 있을 때만
   const homeRec = Object.keys(L().words).length >= 10 ? analyze().recs.find(r => r.go === 'skill' || r.go === 'unit' || r.go === 'weakWords') : null;
-  render(`
+  const kept = render(`
     ${topStats()}
     ${cur ? '' : `<section class="card center"><h2>${tr('모든 레슨 완료!')} 🎉</h2><p class="muted">${tr('복습과 자유 연습으로 실력을 유지하세요.')}</p></section>`}
-    ${kept ? `<button class="btn-block" id="resume">▶️ ${tr('이어서 하기 ({i}/{n})', { i: kept.i, n: kept.ex.length })}</button>` : ''}
+    ${going ? `<button class="btn-block" id="resume">▶️ ${tr('이어서 하기 ({i}/{n})', { i: going.i, n: going.ex.length })}</button>` : ''}
     ${cur && cur.unit + 1 < units.length ? `<button class="btn-ghost skip-cta" id="skip-test">⏩ ${tr('이미 아는 부분은 실력 테스트로 건너뛰기')}</button>` : ''}
     ${homeRec ? `<button class="btn-ghost rec home-rec" id="home-rec">💡 ${homeRec.icon} ${esc(homeRec.text)}</button>` : ''}
     ${from > 0 ? `<button class="btn-ghost" id="more-before">↑ ${tr('지난 단원 보기')}</button>` : ''}
@@ -5570,7 +5639,7 @@ function home() {
       ${speedPool().length >= SPEED_MIN_WORDS ? `<button class="dock-btn" id="speed">⏱️ ${tr('60초')}${L().speedBest ? ` <span class="small">${tr('최고 {n}', { n: L().speedBest })}</span>` : ''}</button>` : ''}
     </div>
     ${navBar()}
-  `);
+  `, `learn:${lang.id}`);
   bindNav();
   on('#review', 'click', () => runRec({ go: 'review' }));  // 잊어 가는 단어가 없으면 자유 연습
   on('#speed', 'click', startSpeed);
@@ -5583,8 +5652,8 @@ function home() {
   on('#skip-test', 'click', showSkipChooser);
   on('#more-before', 'click', () => { homeExpand.before = true; home(); });
   on('#more-after', 'click', () => { homeExpand.after = true; home(); });
-  const curEl = $app.querySelector('.node.current');
-  if (curEl && !homeExpand.before && !kept) setTimeout(() => curEl.scrollIntoView({ block: 'center' }), 0);
+  if (!kept && !going && !homeExpand.before) setTimeout(() => { const cur = $app.querySelector('.node.current'); if (cur) cur.scrollIntoView({ block: 'center' }); }, 0);
+  showUpdatePopup();
   showReviewGate();
 }
 const homeExpand = { before: false, after: false };
@@ -5597,7 +5666,7 @@ function reviewCount() { return lang ? dueWords().length + hardDue().length : 0;
 function closeReviewGate() { document.querySelectorAll('.review-gate').forEach(g => g.remove()); }
 function gateLater() { gateOn = false; closeReviewGate(); }
 function showReviewGate() {
-  const n = gateOn && !S && !X && !SQ ? reviewCount() : 0;
+  const n = gateOn && !S && !X && !SQ && !updatePopup() ? reviewCount() : 0;  // 새 버전 팝업이 먼저
   if (!n) return closeReviewGate();
   const done = L().reviewed === dayKey();
   const k0 = keptSession(), kept = k0 && (done || k0.kind === 'review' || k0.kind === 'hard') ? k0 : null;  // 필수 복습을 하던 중이면 그 자리부터
@@ -5771,7 +5840,7 @@ function coursePicker() {
     <div class="row spread native-now"><span class="small muted">${me.flag} ${tr('{L}로 배우는 과정', { L: esc(me.name) })}</span><button class="btn-small ghost" id="change-native">${tr('쓰는 언어 바꾸기')}</button></div>
     <div class="list packs">${languages.map(p => packRow(p) + strokeRow(p)).join('')}</div>
     ${backHome()}
-  `);
+  `, 'courses');
   on('#change-native', 'click', nativePicker);
   on('#back-home', 'click', () => go('learn'));
   bindPackRows(coursePicker);
@@ -5887,6 +5956,7 @@ function startSession(kind, lesson, pool, opt = {}) {
   else { ({ ex, words: ws } = buildPractice()); mixSentencePicks(ex, ws, 2); }
   if (!ex.length) return home();
   closeReviewGate();
+  if (updatePopup()) updatePopup().remove();  // 알림을 눌러 바로 들어온 때. 마치고 첫 화면으로 오면 다시 권합니다
   if (kind !== 'test' && kind !== 'hard') ({ ex, words: ws } = ensureSentences(ex, ws, from));
   if (['lesson', 'review', 'practice'].includes(kind)) mixHards(ex, kind === 'lesson' ? 4 : 6);
   S = { kind, lesson, ex, i: 0, words: ws, missed: new Set(), right: 0, total: 0, combo: 0, bestCombo: 0, start: Date.now() };
@@ -6704,7 +6774,8 @@ function wordList() {
     box.innerHTML = !hits.length ? `<p class="center muted">${tr('찾는 단어가 없어요.')}</p>`
       : `<div class="list">${hits.slice(0, MAX).map(x => item(x.w)).join('')}</div>${hits.length > MAX ? `<p class="hint">${tr('{n}개 가운데 {m}개만 보여요. 더 길게 써 보세요.', { n: hits.length, m: MAX })}</p>` : ''}`;
   };
-  render(`
+  const y = scrollY;
+  const kept = render(`
     ${topStats()}
     <h1>${tr('단어장')}</h1>
     <div class="seg">${['all', ...levels].map(l => `<button data-filter="${esc(l)}" class="${wordFilter === l ? 'on' : ''}">${l === 'all' ? tr('전체') : esc(l)}</button>`).join('')}</div>
@@ -6712,10 +6783,11 @@ function wordList() {
     <p class="small muted">${tr('기억 %는 지금 이 단어를 떠올릴 수 있을 확률을 추정한 값이에요.')}</p>
     <div class="stack" id="wl"></div>
     ${navBar()}
-  `);
+  `, `words:${lang.id}`);
   bindNav(); bindSpeak();
   on('[data-filter]', 'click', e => { wordFilter = e.currentTarget.dataset.filter; wordList(); });
   draw();
+  if (kept) scrollTo(0, y);  // 목록을 그린 뒤라야 보던 자리로 갈 수 있어요
   const find = document.getElementById('find');
   let wait = 0;
   find.addEventListener('input', () => { wordQuery = find.value; clearTimeout(wait); wait = setTimeout(draw, 120); });
@@ -6736,7 +6808,7 @@ function showUpdatedPopup() {
       <div class="center big-emoji">🎉</div>
       <h2 class="center">${tr('업데이트 완료!')}</h2>
       <p class="center muted">v${esc(prev)} → <b>v${esc(APP_VERSION)}</b></p>
-      ${notes.length ? `<ul class="changes">${notes.map(([v, t, en, ja, fr, de, es, zh]) => `<li><span class="small muted">v${esc(v)}</span> ${esc(uiLang === 'ko' ? t : ({ ja, fr, de, es, zh })[uiLang] || en || t)}</li>`).join('')}</ul>` : ''}
+      ${changesHtml(notes)}
       <button class="btn-block" id="upd-ok">${tr('알겠어요')}</button>
     </div>`;
   document.body.appendChild(sheet);
@@ -7037,7 +7109,7 @@ function profile() {
     <button class="btn-block btn-ghost" id="practice" ${learned < 4 ? 'disabled' : ''}>🎯 ${tr('배운 단어로 자유 연습 (+5 XP)')}</button>
     <button class="btn-block btn-ghost" id="speed" ${learned < SPEED_MIN_WORDS ? 'disabled' : ''}>⏱️ ${tr('60초 스피드 퀴즈')} ${L().speedBest ? `(${tr('최고 {n}점', { n: L().speedBest })})` : learned < SPEED_MIN_WORDS ? `(${tr('단어 {n}개부터', { n: SPEED_MIN_WORDS })})` : ''}</button>
     ${navBar()}
-  `);
+  `, `me:${lang.id}`);
   bindNav();
   on('#practice', 'click', () => startSession('practice'));
   on('#speed', 'click', startSpeed);
@@ -7404,7 +7476,7 @@ function settings() {
     <section class="card stack"><button class="btn-ghost danger" id="reset">${tr('학습 기록 초기화')}</button></section>
     <p class="hint">${tr('하루한입')} v${APP_VERSION} · <a href="https://github.com/qkaTlehdrnf/daily-lang">GitHub</a></p>
     ${navBar()}
-  `);
+  `, 'settings');
   bindNav();
   bindPackRows(settings);
   on('#change-native', 'click', nativePicker);
@@ -7480,13 +7552,14 @@ async function boot() {
     if (cloudOn()) cloudSync().catch(() => {});
     window.Native.onResume(() => { if (cloudOn() && Date.now() - (cloudInfo().at || 0) > 30 * 60e3) cloudSync().catch(() => {}); });
     window.Native.onPause(() => { if (cloudOn() && cloudDirty) cloudSync().catch(() => {}); });
-    const check = () => checkAppUpdate().then(u => { if (u && u.newer && !S && tab === 'learn') home(); });
+    const check = () => checkAppUpdate().then(u => { if (!u || !u.newer || S || X || SQ) return; if (tab === 'learn') home(); else showUpdatePopup(); });
     check();
     // 앱을 닫지 않고 다시 열었을 때도(뒤에서 깨어남) 확인합니다
     window.Native.onResume(() => { if (Date.now() - Number(localStorage.getItem('daily-lang:update-checked') || 0) > 15 * 60e3) { updateInfo = null; check(); } });
     window.Native.onBack(() => {
       if (document.querySelector('.gloss')) return closeGloss();
       const sheet = [...document.querySelectorAll('.sheet-bg')].pop();  // 맨 위 창부터
+      if (sheet && sheet.classList.contains('update-pop')) return updateLater();
       if (sheet && sheet.classList.contains('review-gate')) return sheet.dataset.lock ? window.Native.exit() : gateLater();
       if (sheet) return sheet.remove();
       if (S || X) return document.getElementById('quit') && document.getElementById('quit').click();

@@ -236,6 +236,8 @@ const SCENARIOS = {
     const t = Date.now(); await p.tap('[data-tab=words]', '단어장'); await p.page.waitForSelector('[data-word]');
     const ms = Date.now() - t, { n, screens, search } = await p.run(() => ({ n: document.querySelectorAll('[data-word]').length, screens: Math.round(document.documentElement.scrollHeight / innerHeight), search: !!document.querySelector('#app input') }));
     await p.shot('단어장');
+    await p.run(() => scrollTo(0, 400)); await p.run(() => document.querySelectorAll('[data-filter]')[1].click());
+    p.check(await p.run(() => scrollY) === 400, '단어장에서 급수를 바꾸면 보던 자리를 잃음'); await p.run(() => document.querySelector('[data-filter=all]').click());
     p.check(ms < 2500, `단어장 여는 데 ${ms}ms`);
     if (p.check(search || screens < 30, `단어 ${n}개가 ${screens}화면 길이인데 찾기 칸이 없음`) && search) {
       for (const q of ['yester', '어제']) { await p.page.fill('#app input', q); await p.page.waitForTimeout(250); p.check(await p.run(() => { const v = [...document.querySelectorAll('[data-word]')].filter(x => x.offsetParent); return v.length > 0 && v.length < 30 && v.some(x => /yesterday/.test(x.textContent)); }), `"${q}"로 yesterday를 못 찾음`); }

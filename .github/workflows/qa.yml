@@ -55,3 +55,6 @@ jobs:
       - name: 실사용 상황
         if: always()
         run: node qa/scenarios.mjs
+      - name: 새 버전 팝업과 업데이트
+        if: always()
+        run: node qa/update.mjs

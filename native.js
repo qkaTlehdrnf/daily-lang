@@ -92,6 +92,8 @@
     for (const p of Object.keys(local.files || {})) if (isWeb(p) && !got[p]) await load(p);
     return { commit: '', ref, files, got, pkg };
   }
+  // 새 app.js 에서 바뀐 점 목록(CHANGES)만 글자 그대로 떼어 냅니다 (업데이트를 권하는 팝업에 보여 줄 말)
+  const changesOf = buf => { const m = buf && /^const CHANGES = \[\n([\s\S]*?)\n\];/m.exec(new TextDecoder().decode(buf)); return m ? m[1] : ''; };
   async function doLiveUpdate(repo, onProgress, current) {
     if (!FS || !WV) return { status: 'unsupported' };
     if (prepared) return prepared;
@@ -138,7 +140,7 @@
     // 3) 바뀐 파일과 새 목록(bundle.json)을 씁니다. bundle.json 이 맨 마지막이에요.
     for (const p of fetchList) await write(p, got[p]);
     await write('bundle.json', new TextEncoder().encode(JSON.stringify({ commit, files: remote })).buffer);
-    prepared = { status: 'ready', version: pkg.version, changed: changed.length };
+    prepared = { status: 'ready', version: pkg.version, changed: changed.length, notes: changesOf(got['app.js']) };
     return prepared;
   }
   // 준비된 새 버전으로 바로 바꾸기 (다시 켤 때도 그 폴더로 시작합니다)
