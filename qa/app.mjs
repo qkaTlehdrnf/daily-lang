@@ -59,7 +59,13 @@ async function check(id) {
         while (S && n++ < 90) {
           const e = S.ex[S.i], where = `${l.key} ${e.mode} ${e.w?.word || ''}`; out.questions++;
           look(where);
-          if (e.type === 'choice') {
+          // 듣기·말하기는 건너뛸 수 있어야 하고, 건너뛴 것은 푼 문제로도 틀린 문제로도 세지 않아야 합니다
+          const sound = LISTEN_MODES.has(e.mode) || e.type === 'speak', skip = document.getElementById('pass');
+          if (sound !== !!skip) bad(`${where}: 건너뛰기 버튼이 ${skip ? '있으면 안 됨' : '없음'}`);
+          if (skip && n % 3 === 0) {
+            const before = [S.total, S.missed.size, S.i + 1].join(), s = S; skip.click();
+            if ([s.total, s.missed.size, s.i].join() !== before) bad(`${where}: 건너뛰기가 기록을 바꾸거나 넘어가지 않음`);
+          } else if (e.type === 'choice') {
             const v = e.options.map(o => o.v), right = v.filter(x => x === e.answer).length;
             if (new Set(v).size !== v.length || right !== 1) bad(`${where}: 보기에 정답이 ${right}개, 보기 ${v.join(' / ')}`);
             const wrong = n % 6 === 0, btn = [...$app.querySelectorAll('.option')].find(b => (b.dataset.v === e.answer) !== wrong);
