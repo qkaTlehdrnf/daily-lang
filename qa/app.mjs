@@ -104,6 +104,21 @@ async function check(id) {
         look(`${l.key} 마침`);
       } catch (x) { bad(`${l.key}: ${x.message}`); S = null; }
     }
+    // 단원 시험: 창, 떨어진 화면, 다시 배우기, 통과 화면까지
+    for (const miss of [true, false]) {
+      const l = unitTestOf(units[1]); openLesson(l.key); look('단원 시험 창'); document.querySelector('.sheet-bg').remove();
+      startSession('lesson', l); let n = 0;
+      while (S && n++ < 60) {
+        const e = S.ex[S.i]; if (e.type !== 'choice') { bad(`단원 시험에 ${e.type} 문제가 나옴`); S = null; break; }
+        look(`단원 시험 ${e.mode}`); const no = miss && n === 1;
+        if (no) document.getElementById('idk').click(); else [...$app.querySelectorAll('.option')].find(b => b.dataset.v === e.answer).click();
+        look('단원 시험 채점'); document.getElementById('cont').click(); out.questions++;
+      }
+      look('단원 시험 결과');
+      if (!!document.getElementById('learn') !== miss) bad(`단원 시험: ${miss ? '떨어졌는데 다시 배우기가 없음' : '다 맞혔는데 통과하지 못함'}`);
+      else if (miss) { document.getElementById('learn').click(); look('다시 배우기'); S.i = S.ex.length; step(); look('다시 배우기 마침'); if (!document.getElementById('then')) bad('다시 배운 뒤 시험으로 이어지지 않음'); }
+    }
+    home(); look('단원 시험 뒤 첫 화면');
     // 가장 긴 낱말들은 어쩌다 나오므로 따로 모아 좁은 폰(360px)에서도 넘치지 않는지 봅니다
     const longest = t => Math.max(...t.split(/[ ,;/]/).map(x => x.length));
     for (const key of ['word', 'reading', 'meaning']) {
