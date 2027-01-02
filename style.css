@@ -104,6 +104,8 @@ button:disabled { opacity: .45; cursor: default; }
 .sheet { background: var(--card); width: 100%; max-width: 520px; border-radius: 22px 22px 0 0; padding: 22px 18px calc(env(safe-area-inset-bottom) + 22px); display: grid; gap: 12px; max-height: calc(100dvh - env(safe-area-inset-top) - 12px); overflow-y: auto; animation: up .2s ease-out; color: var(--ink); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { padding: 4px 10px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 18px; }
+.chip.passed { opacity: .65; }
+.unit-passed { margin-top: 2px; opacity: .9; }
 @keyframes up { from { transform: translateY(100%); } }
 @keyframes fade { from { opacity: 0; } }
 
@@ -283,7 +285,7 @@ button:disabled { opacity: .45; cursor: default; }
 .dock-btn { pointer-events: auto; border: 2px solid var(--gold); background: var(--card); color: var(--ink); border-radius: 999px; padding: 10px 16px; font-weight: 800; font-size: 15px; box-shadow: 0 4px 14px rgba(0,0,0,.15); cursor: pointer; }
 .dock-btn b { color: var(--accent); }
 .dock-btn.upd { border-color: var(--accent); background: var(--accent-soft); }
-.dock-space { height: 64px; }
+.dock-space { height: 120px; }
 
 .pad.hidden { display: none; }
 .word-card.write-big { padding-left: 8px; padding-right: 8px; }

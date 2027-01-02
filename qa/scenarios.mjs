@@ -96,6 +96,11 @@ class Phone {
     if (e.type === 'choice' && how !== 'idk') {
       const v = await this.run(how => { const e = S.ex[S.i]; return e.options.find(o => (o.v === e.answer) === (how === 'right')).v; }, how);
       await this.tap(`.option[data-v=${CSSescape(v)}]`, `${e.mode} 보기`);
+    } else if (e.type === 'type' && how === 'right') {
+      await this.page.fill('#ans', await this.run(() => { const w = S.ex[S.i].w; return lang.typing === 'spelling' || lang.typing === 'hangul' ? w.word : w.reading; })); await this.tap('#check', '확인');
+    } else if (e.type === 'build' && how === 'right') {
+      for (const t of e.answer) { const i = await this.run(t => [...document.querySelectorAll('#bank .tile:not(.used)')].find(b => b.textContent === t)?.dataset.i, t); await this.tap(`#bank [data-i="${i}"]`, '문장 조각'); }
+      await this.tap('#check', '확인');
     } else if (e.type === 'speak') return this.tap('#pass', '말하기 건너뛰기');
     else await this.tap('#idk', '모르겠어요');
     await this.tap('#cont', '계속');
@@ -290,6 +295,47 @@ const SCENARIOS = {
     await p.shot('팝업'); await p.tap('#gate-go', '복습 시작'); const n = await p.finishSession(i => (i % 3 ? 'right' : 'idk'), 150); await p.shot('끝');
     p.note(`필수 복습 한 번에 ${n}문제 (셋 중 하나를 모를 때)`);
     p.check(await p.has('#home'), '복습을 끝내고 나갈 버튼이 없음'); await p.tap('#home', '계속하기'); p.check(!await p.has('.review-gate'), '한 번 복습했는데도 못 나감');
+  },
+  '단원 시험: 단어를 다 모르는데 단원 끝까지 왔다': async p => {
+    await p.open({ learned: 20, due: 0, lessons: 11 });  // 둘째 단원 시험 앞
+    const st = () => p.run(() => { const u = units[1]; return { cur: currentLesson().key, ok: u.words.filter(wordPassed).length, n: u.words.length, next: isUnlocked(lessonsOf(units[2])[0]) }; });
+    await p.shot('첫화면'); await p.tap('.node.current', '단원 시험'); await p.shot('창'); await p.tap('#go', '시험 보기');
+    // 단원 단어 둘을 모르고 나머지는 다 맞힘
+    const bad = await p.run(() => units[1].words.slice(0, 2).map(w => w.id)), unsure = () => p.run(bad => bad.includes(S.ex[S.i].w.id), bad);
+    const asked = await p.run(() => { const c = {}; S.ex.forEach(e => { c[e.w.id] = (c[e.w.id] || 0) + 1; }); return units[1].words.every(w => c[w.id] === 2); });
+    p.check(asked, '단원의 단어를 모두 두 번씩 묻지 않음');
+    let n = 0; while (await p.now() && n++ < 60) { const k = await unsure(); if (k && n < 20) await p.shot('문제'); await p.solve(k ? 'wrong' : 'right'); }
+    await p.shot('떨어짐'); let s = await st();
+    p.check(s.cur === '1-5' && !s.next, `모르는 단어가 있는데 다음 단원으로 넘어감: ${JSON.stringify(s)}`);
+    p.check(s.ok === s.n - 2, `맞힌 단어가 통과로 남지 않음: ${JSON.stringify(s)}`);
+    // 그 단어만 다시 배우고 시험
+    await p.tap('#learn', '모르는 단어 배우기');
+    p.check(await p.run(bad => bad.every(id => S.ex.some(e => e.type === 'intro' && e.w.id === id)) && S.ex.filter(e => e.type === 'intro').length === 2, bad), '틀린 단어의 단어 카드가 안 나옴');
+    await p.finishSession(); await p.shot('다시배움'); await p.tap('#then', '시험 보기');
+    const again = await p.run(() => ({ gate: units[1].words.filter(w => S.gate.includes(w.id)).length, n: S.ex.length })); p.note(`다시 보는 시험 ${again.n}문제`);
+    p.check(again.gate === 2, `다시 보는 시험에서 이미 맞힌 단어까지 물음: ${again.gate}개`);
+    await p.finishSession(); await p.shot('통과'); s = await st();
+    p.check(s.cur === '2-0' && s.next, `다 맞혔는데 다음 단원이 안 열림: ${JSON.stringify(s)}`);
+    // 통과한 단어를 나중에 복습에서 틀리면 다음 단원 시험에 다시 나옴
+    await p.run(id => { S = null; L().words[id].due = dayKey(); startSession('review'); }, bad[0]);
+    await p.finishSession(n => (n < 8 ? 'idk' : 'right'));
+    p.check(await p.run(id => { startSession('lesson', unitTestOf(units[2])); return S.gate.includes(id); }, bad[0]), '복습에서 틀린 앞 단원 단어가 다음 단원 시험에 안 나옴');
+    // 앱이 꺼져도 시험을 이어서
+    await p.solve(); await p.reopen(); await p.tap('#resume', '시험 이어서 하기'); p.check((await p.now())?.kind === 'unitTest', '단원 시험을 이어서 할 수 없음');
+  },
+  '건너뜀: 실력 테스트로 건너뛴 단원의 단어를 배운 적이 없다': async p => {
+    await p.open({ learned: 0, due: 0, lessons: 0 });
+    await p.run(() => startSession('test', null, null, { target: 4 })); await p.finishSession(); await p.tap('#home', '계속하기');
+    const left = await p.run(() => skippedWords().length); await p.shot('첫화면');
+    p.check(left > 0, '시험에 안 나온 단어까지 배운 것으로 침');
+    p.check(await p.run(() => { const t = dayKey(); skippedWords().forEach(w => { L().words[w.id].due = t; }); startSession('review'); const seen = new Set(); const ok = S.ex.every(e => { if (e.type === 'intro') { seen.add(e.w.id); return true; } return (e.words || [e.w]).every(w => !needsCard(w) || seen.has(w.id)); }); S = null; home(); closeReviewGate(); gateOn = false; return ok; }), '배운 적 없는 단어를 카드 없이 바로 물음');
+    await p.tap('#learn-skipped', '건너뛴 단어 배우기'); p.check((await p.now())?.type === 'intro', '건너뛴 단어 배우기가 단어 카드로 시작하지 않음');
+    await p.finishSession(); await p.shot('끝'); p.check(await p.run(() => skippedWords().length) === left - 8, '배운 단어가 안 배운 단어에서 빠지지 않음');
+    // v0.29까지 건너뛴 기록(fresh 표시가 없음)도 똑같이
+    p.check(await p.run(() => { Object.values(L().words).forEach(c => delete c.fresh); const n = Object.values(L().words).filter(c => !c.reps).length; return n > 0 && skippedWords().length === n; }), '예전에 건너뛴 단어를 못 알아봄');
+    // 바로 다음 단원으로만 건너뛰면 단원 시험
+    await p.run(() => { home(); openSkipTest(5); }); await p.tap('#go', '시험 보기'); p.check((await p.now())?.kind === 'unitTest', '한 단원 건너뛰기가 단원 시험이 아님');
+    await p.finishSession(); p.check(await p.run(() => currentLesson().key) === '5-0', '시험을 통과했는데 단원이 안 넘어감');
   },
 };
 
